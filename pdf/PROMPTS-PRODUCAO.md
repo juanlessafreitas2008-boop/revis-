@@ -1,3 +1,5 @@
+> **Atualizado (dez/2026):** a produção agora segue `pdf/producao/LEIA-PRIMEIRO.md` (formato do app, conferência automática e publicação). Este arquivo fica só como referência do gerador antigo.
+
 # Revisô · Prompts de produção de PDFs
 
 Como funciona: a IA **só escreve o conteúdo** (em JSON). O design já está pronto no gerador (`build.py`), igual ao piloto. Assim cada geração gasta poucos tokens e todos os PDFs saem com o mesmo padrão.

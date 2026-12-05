@@ -82,3 +82,7 @@ Versões travadas: vite 8.3.3, gsap 3.15.0, @fontsource-variable/archivo 5.3.0, 
 - O app (public/app/index.html) entra com e-mail e senha (telas: entrar, primeiro acesso, esqueci a senha e nova senha pelo link do e-mail), salva o estado em `estados` e chama a IA pela função `ia` (as chaves do Gemini NUNCA vão para o navegador). Sem conta, há o modo demonstração (só no aparelho).
 - O plano vem da tabela `assinaturas` (não do navegador). As vagas do site vêm da tabela `vagas` (com vagas.json como reserva).
 - Netlify: publicar a pasta `dist` (gerada por build/montar.py) com netlify.toml (publish = ".", sem build).
+
+## Produção dos materiais (dez/2026)
+- Kit em `pdf/producao/`: leia `LEIA-PRIMEIRO.md`. Ciclo: `proximo.py` (lote com BNCC oficial) → escrever JSON em `entrada/<ID>.json` no formato de `moldes/` → `validar.py` (formato, gabarito, BNCC) → `publicar.py --pdf` (põe no app, marca o catálogo, gera PDFs da professora em `pdf/saida/professora/`).
+- Não subir para o GitHub/Netlify sem o Juan mandar.

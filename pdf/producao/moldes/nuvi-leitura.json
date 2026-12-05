@@ -1,0 +1,73 @@
+{
+ "id": "l01",
+ "colecao": "Nuvi Leituras",
+ "faixa": "Alfabetização · 1º e 2º ano",
+ "titulo": "As vogais com a Nuvi",
+ "resumo": "Reconhecer as cinco vogais, o som de cada uma e a letra que começa as palavras.",
+ "blocos": [
+  {
+   "t": "silabas",
+   "titulo": "Leia em voz alta",
+   "itens": [
+    "A",
+    "E",
+    "I",
+    "O",
+    "U"
+   ]
+  },
+  {
+   "t": "palavras",
+   "titulo": "Cada palavra começa com uma vogal",
+   "itens": [
+    "ABACAXI",
+    "ELEFANTE",
+    "IGLU",
+    "OVO",
+    "UVA"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual vogal começa a palavra OVO?",
+   "alternativas": [
+    "A",
+    "O",
+    "U",
+    "E"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual vogal começa a palavra UVA?",
+   "alternativas": [
+    "U",
+    "I",
+    "A",
+    "O"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva as vogais que aparecem na palavra NUVEM:",
+   "resposta": "U, E",
+   "linha": true
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe uma coisa que começa com A.",
+   "altura": 50
+  },
+  {
+   "t": "dica",
+   "texto": "Leiam juntos, devagar, apontando cada letra. Diga o som da vogal (aaa, eee), não só o nome dela. Brinque de achar vogais nas embalagens da cozinha."
+  }
+ ],
+ "grupo": "leituras",
+ "turmas": [
+  "Alfabetização",
+  "1º ano"
+ ]
+}

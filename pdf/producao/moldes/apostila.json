@@ -1,0 +1,367 @@
+{
+ "tipo": "aluno",
+ "serie": "5º ano",
+ "etapa": "Ensino Fundamental · Anos iniciais",
+ "materia": "Ciências",
+ "titulo": "Matéria, água e vida",
+ "subtitulo": "Apostila de estudo · Ciências · 5º ano",
+ "apresentacao": "Esta apostila foi feita para você estudar no seu ritmo, em casa ou na escola. Cada capítulo começa com o que você vai aprender, traz explicações curtas, um experimento para fazer com materiais simples e exercícios para treinar. As respostas estão no final, para você ou um adulto conferir. Leia com calma, faça os experimentos com a ajuda de um adulto e marque o que já aprendeu!",
+ "capitulos": [
+  {
+   "titulo": "Do que as coisas são feitas",
+   "bncc": [
+    [
+     "EF05CI01",
+     "Explorar fenômenos da vida cotidiana que evidenciem propriedades físicas dos materiais"
+    ]
+   ],
+   "aprender": [
+    "O que são as propriedades físicas dos materiais",
+    "Como dureza, flexibilidade, transparência e condução de calor ajudam a escolher materiais",
+    "Por que cada objeto é feito de um material diferente"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Tudo ao nosso redor é feito de materiais"
+    },
+    {
+     "t": "p",
+     "x": "Olhe em volta: a mesa, o lápis, a janela, a sua roupa. Tudo isso é feito de materiais, como madeira, metal, plástico, vidro, tecido e borracha. Os materiais têm características que podemos observar e medir. Essas características se chamam propriedades físicas."
+    },
+    {
+     "t": "p",
+     "x": "Quando as pessoas inventam um objeto, elas escolhem o material pensando no uso. Uma panela precisa aguentar o fogo e esquentar a comida rápido; por isso é de metal. O cabo da panela não pode queimar a mão; por isso costuma ser de plástico resistente ou de madeira."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Algumas propriedades físicas",
+     "cab": [
+      "Propriedade",
+      "O que significa",
+      "Exemplo"
+     ],
+     "linhas": [
+      [
+       "Dureza",
+       "Resistir a riscos e amassados",
+       "O vidro é mais duro que o plástico"
+      ],
+      [
+       "Flexibilidade",
+       "Dobrar sem quebrar",
+       "A borracha é flexível"
+      ],
+      [
+       "Transparência",
+       "Deixar a luz passar",
+       "O vidro da janela"
+      ],
+      [
+       "Condução de calor",
+       "Deixar o calor passar",
+       "O metal da panela esquenta rápido"
+      ],
+      [
+       "Condução de eletricidade",
+       "Deixar a corrente elétrica passar",
+       "O fio de cobre"
+      ],
+      [
+       "Magnetismo",
+       "Ser atraído por ímã",
+       "Um clipe de aço"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Os fios elétricos são de cobre por dentro, porque o cobre conduz eletricidade muito bem. Por fora, eles têm uma capa de plástico, que não conduz eletricidade e nos protege de choques."
+    },
+    {
+     "t": "h",
+     "x": "Isolantes e condutores"
+    },
+    {
+     "t": "p",
+     "x": "Materiais que deixam o calor ou a eletricidade passar com facilidade são chamados de condutores, como os metais. Os que dificultam a passagem são isolantes, como a madeira, o plástico, a borracha e o isopor. É por isso que a caixa térmica de isopor mantém a bebida gelada por mais tempo."
+    },
+    {
+     "t": "experimento",
+     "titulo": "Experimento: quem esquenta primeiro?",
+     "materiais": [
+      "Uma colher de metal",
+      "Uma colher de plástico",
+      "Uma colher de madeira",
+      "Um copo com água morna (peça a um adulto)"
+     ],
+     "passos": [
+      "Coloque as três colheres no copo ao mesmo tempo, com o cabo para fora.",
+      "Espere 2 minutos.",
+      "Toque com cuidado o cabo de cada colher.",
+      "Anote qual está mais quente e qual está mais fria."
+     ],
+     "pergunta": "Qual colher conduziu melhor o calor? Por quê?"
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual material é o melhor para fazer a janela de uma sala?",
+     "a": [
+      "Madeira",
+      "Vidro",
+      "Metal",
+      "Borracha"
+     ],
+     "c": 1,
+     "r": "Vidro, porque é transparente e deixa a luz entrar."
+    },
+    {
+     "t": "multipla",
+     "e": "A panela é de metal porque o metal:",
+     "a": [
+      "É transparente",
+      "Conduz bem o calor",
+      "É flexível",
+      "Não esquenta"
+     ],
+     "c": 1,
+     "r": "O metal conduz bem o calor e esquenta a comida."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "A borracha é um material flexível.",
+       "V"
+      ],
+      [
+       "O plástico é um bom condutor de eletricidade.",
+       "F"
+      ],
+      [
+       "O ímã atrai clipes de aço.",
+       "V"
+      ],
+      [
+       "O isopor é um bom isolante térmico.",
+       "V"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: Materiais que deixam o calor passar com facilidade são chamados de __________. Os que dificultam são chamados de __________.",
+     "r": "condutores; isolantes"
+    },
+    {
+     "t": "aberta",
+     "e": "Por que o cabo da panela não é feito de metal? Explique com suas palavras.",
+     "r": "Porque o metal conduz calor e queimaria a mão; o cabo é de material isolante."
+    },
+    {
+     "t": "aberta",
+     "e": "Escolha um objeto da sua casa. Diga de que material ele é feito e por que esse material foi escolhido.",
+     "r": "Resposta pessoal. Ex.: a cadeira é de madeira porque é resistente e firme."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual objeto seria atraído por um ímã?",
+     "a": [
+      "Uma borracha",
+      "Um prego de ferro",
+      "Uma folha de papel",
+      "Uma tampinha de plástico"
+     ],
+     "c": 1,
+     "r": "O prego de ferro."
+    },
+    {
+     "t": "desafio",
+     "e": "Desafio: invente um objeto novo para levar sorvete à escola sem derreter. Desenhe e diga quais materiais você usaria.",
+     "r": "Resposta pessoal. Deve usar material isolante, como isopor."
+    }
+   ]
+  },
+  {
+   "titulo": "A viagem da água",
+   "bncc": [
+    [
+     "EF05CI02",
+     "Aplicar os conhecimentos sobre as mudanças de estado físico da água para explicar o ciclo hidrológico"
+    ]
+   ],
+   "aprender": [
+    "Os três estados físicos da água",
+    "As mudanças de estado: fusão, evaporação, condensação e solidificação",
+    "Como funciona o ciclo da água na natureza"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "A água muda de jeito"
+    },
+    {
+     "t": "p",
+     "x": "A água pode ser encontrada em três estados físicos: sólido (o gelo), líquido (a água da torneira, dos rios e do mar) e gasoso (o vapor de água, que não conseguimos ver). O que faz a água mudar de estado é o calor: quando ela recebe calor ou perde calor, muda de jeito."
+    },
+    {
+     "t": "tabela",
+     "titulo": "As mudanças de estado",
+     "cab": [
+      "Mudança",
+      "De … para …",
+      "Exemplo"
+     ],
+     "linhas": [
+      [
+       "Fusão",
+       "Sólido para líquido",
+       "O gelo derrete fora do congelador"
+      ],
+      [
+       "Solidificação",
+       "Líquido para sólido",
+       "A água vira gelo no congelador"
+      ],
+      [
+       "Evaporação",
+       "Líquido para gasoso",
+       "A roupa seca no varal"
+      ],
+      [
+       "Condensação",
+       "Gasoso para líquido",
+       "O espelho embaça depois do banho"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "O ciclo da água"
+    },
+    {
+     "t": "p",
+     "x": "O Sol aquece a água dos rios, lagos e mares. Essa água evapora e sobe como vapor. Lá no alto, onde o ar é mais frio, o vapor se condensa em gotinhas que formam as nuvens. Quando as gotinhas ficam pesadas, caem como chuva: é a precipitação. A água da chuva escorre para os rios, entra no solo e volta para o mar. E tudo começa de novo!"
+    },
+    {
+     "t": "passos",
+     "titulo": "As etapas do ciclo",
+     "itens": [
+      "Evaporação: o Sol aquece a água, que vira vapor.",
+      "Transpiração: as plantas também soltam vapor de água pelas folhas.",
+      "Condensação: o vapor esfria no alto e forma as nuvens.",
+      "Precipitação: a água cai como chuva, granizo ou neve.",
+      "Escoamento e infiltração: a água corre para os rios e entra no solo."
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "A água que você bebe hoje pode já ter passado por rios, nuvens e até pelo corpo de um dinossauro! A quantidade de água do planeta é praticamente a mesma há milhões de anos: ela só circula."
+    },
+    {
+     "t": "experimento",
+     "titulo": "Experimento: ciclo da água no saco",
+     "materiais": [
+      "Um saco plástico com fecho",
+      "Meio copo de água com corante azul",
+      "Fita adesiva",
+      "Canetinha"
+     ],
+     "passos": [
+      "Desenhe um sol e nuvens no saco com a canetinha.",
+      "Coloque a água dentro e feche bem.",
+      "Cole o saco numa janela que pegue sol.",
+      "Observe depois de 2 horas e no dia seguinte."
+     ],
+     "pergunta": "Onde apareceram gotinhas? Que etapa do ciclo elas representam?"
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Quando a roupa seca no varal, a água passa por:",
+     "a": [
+      "Fusão",
+      "Evaporação",
+      "Solidificação",
+      "Condensação"
+     ],
+     "c": 1,
+     "r": "Evaporação."
+    },
+    {
+     "t": "multipla",
+     "e": "As nuvens se formam por causa da:",
+     "a": [
+      "Condensação do vapor de água",
+      "Fusão do gelo",
+      "Solidificação da chuva",
+      "Infiltração no solo"
+     ],
+     "c": 0,
+     "r": "Condensação do vapor de água."
+    },
+    {
+     "t": "completar",
+     "e": "Complete: O gelo derretendo é um exemplo de __________. A água virando gelo é um exemplo de __________.",
+     "r": "fusão; solidificação"
+    },
+    {
+     "t": "vf",
+     "e": "Marque V ou F.",
+     "itens": [
+      [
+       "O Sol é a principal fonte de calor do ciclo da água.",
+       "V"
+      ],
+      [
+       "As plantas não participam do ciclo da água.",
+       "F"
+      ],
+      [
+       "A chuva é chamada de precipitação.",
+       "V"
+      ],
+      [
+       "O vapor de água pode ser visto a olho nu.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Por que o espelho do banheiro embaça depois de um banho quente?",
+     "r": "O vapor da água quente encontra o espelho frio e se condensa em gotinhas."
+    },
+    {
+     "t": "aberta",
+     "e": "Coloque em ordem as etapas: precipitação, evaporação, condensação.",
+     "r": "Evaporação, condensação, precipitação."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual destes NÃO é um estado físico da água?",
+     "a": [
+      "Sólido",
+      "Líquido",
+      "Gasoso",
+      "Pedra"
+     ],
+     "c": 3,
+     "r": "Pedra."
+    },
+    {
+     "t": "desafio",
+     "e": "Desafio: desenhe o ciclo da água com setas e escreva o nome de cada etapa.",
+     "r": "Desenho com evaporação, condensação, precipitação e escoamento."
+    }
+   ]
+  }
+ ],
+ "id": "AP000"
+}
