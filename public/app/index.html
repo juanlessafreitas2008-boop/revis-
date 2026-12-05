@@ -1492,6 +1492,17 @@
       .marcar button.on i { background: #2b1e33; border-color: #2b1e33; color: #fff; }
       .marcar button.on span { text-decoration: none; font-weight: 700; }
       .cartoes { display: grid; gap: 10px; }
+      /* telas de conta */
+      form.auth { display: grid; background: rgba(255, 249, 242, 0.6); color: #2c2440; }
+      form.auth .btn { margin-top: 14px; }
+      .senha-w { position: relative; }
+      .senha-w .inp { padding-right: 52px; }
+      .senha-w .olho { position: absolute; right: 4px; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; opacity: 0.55; font-size: 1.05rem; }
+      .senha-w .olho.on { opacity: 1; }
+      .link-auth { margin-top: 8px; padding: 8px 2px; font-size: 0.82rem; font-weight: 600; color: #3d3452; text-decoration: underline; text-underline-offset: 3px; }
+      .dica-senha { font-size: 0.76rem; color: #6d6380; margin: 8px 2px 0; }
+      .ou { display: flex; align-items: center; gap: 10px; margin: 18px 4px 4px; color: #6d6380; font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.08em; text-transform: uppercase; }
+      .ou::before, .ou::after { content: ""; flex: 1; height: 1px; background: rgba(61, 52, 82, 0.18); }
       /* botão que abre a lista de opções */
       .sel2 { position: relative; margin: 4px 0 12px; }
       .sel2 > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 12px; padding: 10px 12px 10px 16px; border-radius: 22px; background: rgba(255, 253, 250, 0.92); border: 1px solid var(--vidro-b); box-shadow: 0 8px 20px rgba(84, 58, 90, 0.08); }
@@ -2574,6 +2585,12 @@
               SB.auth.onAuthStateChange((ev, sessao) => {
                 const antes = SESSAO?.user?.id;
                 SESSAO = sessao;
+                if (ev === "PASSWORD_RECOVERY") {
+                  V.recuperando = true;
+                  V.auth = "nova-senha";
+                  setTimeout(render, 0);
+                  return;
+                }
                 if (sessao && sessao.user.id !== antes) setTimeout(() => aoEntrar(sessao), 0);
               });
               const { data } = await SB.auth.getSession();
@@ -2581,7 +2598,13 @@
                 SESSAO = data.session;
                 aoEntrar(data.session);
               }
-              if (location.hash.includes("access_token")) history.replaceState(null, "", location.pathname);
+              if (/access_token|type=recovery|error_description/.test(location.hash)) {
+                if (/error_description/.test(location.hash)) {
+                  const m = decodeURIComponent((location.hash.match(/error_description=([^&]*)/) || [])[1] || "").replace(/\+/g, " ");
+                  setTimeout(() => aviso(/expired|invalid/i.test(m) ? "Esse link expirou. Peça outro." : "Não deu certo: " + m), 300);
+                }
+                history.replaceState(null, "", location.pathname);
+              }
             } catch (e) {
               console.warn("nuvem indisponível", e);
             }
@@ -2591,8 +2614,8 @@
           document.head.appendChild(s);
         }
         let entrando = false;
-        async function aoEntrar(sessao) {
-          if (entrando) return;
+        async function aoEntrar(sessao, forcar) {
+          if (entrando || (V.recuperando && !forcar)) return;
           entrando = true;
           try {
             const u = sessao.user;
@@ -2609,7 +2632,8 @@
               // conta nova: aproveita o que já foi feito no modo demonstração deste aparelho
               const local = S.user && S.user.demo ? S : structuredClone(VAZIO);
               S = { ...structuredClone(VAZIO), ...local };
-              S.user = { nome: pend.nome || (S.user && S.user.nome) || (u.email || "").split("@")[0], email: u.email, papel: pend.papel || (S.user && S.user.papel) || "familia" };
+              const meta = u.user_metadata || {};
+              S.user = { nome: pend.nome || meta.nome || (S.user && S.user.nome) || (u.email || "").split("@")[0], email: u.email, papel: pend.papel || meta.papel || (S.user && S.user.papel) || "familia" };
             }
             V.criarConta = false;
             S.user.id = u.id;
@@ -2618,7 +2642,8 @@
             const { data: ass } = await SB.from("assinaturas").select("plano").eq("user_id", u.id).maybeSingle();
             S.plano = ass && ass.plano === "pro" ? "pro" : "essencial";
             localStorage.removeItem("reviso-pend");
-            V.linkEnviado = null;
+            V.auth = null;
+            V.msgAuth = null;
             salvar(true);
             if (!S.filhos.length && S.user.papel === "familia") V.tela = "perfil";
             render();
@@ -3121,7 +3146,7 @@
         /* ===== raiz ===== */
         function render() {
           const r = document.getElementById("raiz");
-          if (!S.user || V.criarConta) r.innerHTML = telaLogin();
+          if (!S.user || V.criarConta || V.recuperando) r.innerHTML = telaLogin();
           else if (V.crianca)
             r.innerHTML = `<div class="casca" style="display:block;max-width:460px">${telaCrianca()}</div>`;
           else r.innerHTML = S.user.papel === "prof" ? appProf() : appFamilia();
@@ -3129,19 +3154,92 @@
           ligar();
         }
 
+        /* ===== conta: entrar, primeiro acesso, esqueci a senha, nova senha ===== */
+        const campo = (id, rot, tipo, ph, extra = "") =>
+          `<span class="l" style="color:#6d6380">${rot}</span>${
+            tipo === "password"
+              ? `<div class="senha-w"><input class="inp" id="${id}" type="password" placeholder="${ph}" ${extra} style="background:#fff;color:#2c2440"><button type="button" class="olho" data-olho="${id}" aria-label="Mostrar senha"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#3d3452" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button></div>`
+              : `<input class="inp" id="${id}" type="${tipo}" placeholder="${ph}" ${extra} style="background:#fff;color:#2c2440">`
+          }`;
         function telaLogin() {
+          const modo = V.recuperando ? "nova-senha" : V.auth || (V.criarConta ? "cadastro" : "entrar");
+          const topo = {
+            entrar: ["Que bom te ver!", "Entre na sua conta para continuar."],
+            cadastro: ["Primeiro acesso", V.criarConta ? "Crie sua conta: o que você já fez aqui vai junto." : "Crie sua conta em menos de um minuto."],
+            esqueci: ["Esqueceu a senha?", "Acontece! A Nuvi manda um link para você criar outra."],
+            "nova-senha": ["Crie uma senha nova", "Escolha uma senha que você lembre. Depois é só entrar."],
+            enviado: [V.msgAuth?.tit || "Confira seu e-mail", ""],
+          }[modo];
+          const papel = (k, ic, n) =>
+            `<button type="button" class="btn2 papel" data-papel="${k}" style="margin:0;background:#fff8f0;color:#2c2440;${V.papel === k ? "box-shadow:0 0 0 2px #3d3452 inset" : ""}">${ic} ${n}</button>`;
+          let corpo;
+          if (modo === "entrar")
+            corpo = `<form class="vidro auth" id="f-entrar" novalidate>${campo("a-email", "E-mail", "email", "voce@email.com", 'autocomplete="email" inputmode="email"')}${campo("a-senha", "Senha", "password", "Sua senha", 'autocomplete="current-password"')}
+ <button type="button" class="link-auth" data-auth="esqueci" style="justify-self:end">Esqueci minha senha</button>
+ <button class="btn" type="submit" id="b-entrar" style="background:#3d3452;color:#fff4e8">Entrar</button></form>
+ <div class="ou"><span>primeira vez aqui?</span></div>
+ <button class="btn2" data-auth="cadastro" style="background:#fff8f0;color:#2c2440">✨ Primeiro acesso: criar minha conta</button>
+ <button class="btn2" id="entrar-demo" style="background:transparent;color:#3d3452">Só conhecer (modo demonstração)</button>`;
+          else if (modo === "cadastro")
+            corpo = `<form class="vidro auth" id="f-cadastro" novalidate><span class="l" style="color:#6d6380">Quem é você?</span><div class="grade2">${papel("familia", "👨‍👩‍👧", "Mãe ou pai")}${papel("prof", "🍎", "Professor(a)")}</div>
+ ${campo("a-nome", "Seu nome", "text", "Ex.: Juan", 'autocomplete="name"')}${campo("a-email", "E-mail", "email", "voce@email.com", 'autocomplete="email" inputmode="email"')}${campo("a-senha", "Crie uma senha", "password", "Mínimo de 8 caracteres", 'autocomplete="new-password"')}${campo("a-senha2", "Repita a senha", "password", "Igual à de cima", 'autocomplete="new-password"')}
+ <p class="dica-senha">Use pelo menos 8 caracteres, com letras e números.</p>
+ <button class="btn" type="submit" id="b-cadastro" style="background:#3d3452;color:#fff4e8">Criar minha conta</button></form>
+ <button class="btn2" data-auth="entrar" style="background:transparent;color:#3d3452">Já tenho conta · Entrar</button>
+ ${V.criarConta ? `<button class="btn2" id="entrar-demo" style="background:transparent;color:#3d3452">Voltar para a demonstração</button>` : `<button class="btn2" id="entrar-demo" style="background:transparent;color:#3d3452">Só conhecer (modo demonstração)</button>`}`;
+          else if (modo === "esqueci")
+            corpo = `<form class="vidro auth" id="f-esqueci" novalidate>${campo("a-email", "E-mail da sua conta", "email", "voce@email.com", 'autocomplete="email" inputmode="email"')}
+ <button class="btn" type="submit" id="b-esqueci" style="background:#3d3452;color:#fff4e8">Mandar o link</button></form>
+ <button class="btn2" data-auth="entrar" style="background:transparent;color:#3d3452">← Voltar para entrar</button>`;
+          else if (modo === "nova-senha")
+            corpo = `<form class="vidro auth" id="f-nova" novalidate>${campo("a-senha", "Nova senha", "password", "Mínimo de 8 caracteres", 'autocomplete="new-password"')}${campo("a-senha2", "Repita a nova senha", "password", "Igual à de cima", 'autocomplete="new-password"')}
+ <p class="dica-senha">Use pelo menos 8 caracteres, com letras e números.</p>
+ <button class="btn" type="submit" id="b-nova" style="background:#3d3452;color:#fff4e8">Salvar a nova senha</button></form>`;
+          else
+            corpo = `<div class="vidro" style="background:#fff8f0;color:#2c2440;text-align:center"><div style="font-size:2rem">📩</div><p class="sub" style="margin:6px 0 0;color:#4a405c">${V.msgAuth?.txt || ""}</p><p class="mono" style="font-size:.68rem;color:#6d6380;margin-top:10px">Não chegou? Olhe a caixa de spam ou promoções.</p></div>
+ <button class="btn2" data-auth="entrar" style="background:transparent;color:#3d3452">← Voltar para entrar</button>`;
           return `<div class="casca" style="display:block;max-width:460px;background:none;box-shadow:none;color:var(--ink)">
- <div style="text-align:center;margin-top:30px">${nuvi(120, "mascote")}<p class="mono" style="font-size:.75rem;letter-spacing:.1em;color:#6d6380">REVISÔ</p><h1 class="serif" style="font-size:2.6rem;color:#2c2440">Oi! Eu sou a Nuvi.</h1><p style="color:#6d6380;margin:6px 0 22px">Vamos criar sua conta.</p></div>
- <div class="vidro" style="background:rgba(255,249,242,.6);color:#2c2440"><span class="l" style="color:#6d6380">Quem é você?</span><div class="grade2"><button class="btn2 papel" data-papel="familia" style="margin:0;background:#fff8f0;color:#2c2440;${V.papel === "familia" ? "box-shadow:0 0 0 2px #3d3452 inset" : ""}">👨‍👩‍👧 Mãe ou pai</button><button class="btn2 papel" data-papel="prof" style="margin:0;background:#fff8f0;color:#2c2440;${V.papel === "prof" ? "box-shadow:0 0 0 2px #3d3452 inset" : ""}">🍎 Professor(a)</button></div>
- <span class="l" style="margin-top:14px;color:#6d6380">Seu nome</span><input class="inp" id="nome" placeholder="Ex.: Juan" style="background:#fff;color:#2c2440"><span class="l" style="color:#6d6380">E-mail</span><input class="inp" id="email" type="email" placeholder="voce@email.com" autocomplete="email" style="background:#fff;color:#2c2440"></div>
- ${
-   V.linkEnviado
-     ? `<div class="vidro" style="background:#fff8f0;color:#2c2440;text-align:center"><b>📩 Confira seu e-mail</b><p class="sub" style="margin:6px 0 0">Mandamos um link de acesso para <b>${esc(V.linkEnviado)}</b>. Abra o link neste aparelho para entrar. Não chegou? Olhe a caixa de spam ou toque em entrar de novo.</p></div>`
-     : ""
- }
- <button class="btn" id="entrar" style="background:#3d3452;color:#fff4e8" ${V.enviando ? "disabled" : ""}>${V.enviando ? "Enviando…" : "Entrar com meu e-mail"}</button>
- <button class="btn2" id="entrar-demo" style="background:transparent;color:#3d3452">Só conhecer (modo demonstração)</button>
- <p class="mono" style="font-size:.66rem;color:#6d6380;text-align:center;margin-top:14px">Sem senha: você recebe um link no e-mail. Seus filhos, materiais e revisões ficam salvos na sua conta.</p></div>`;
+ <div style="text-align:center;margin-top:24px">${nuvi(modo === "entrar" ? 110 : 84, "mascote")}<p class="mono" style="font-size:.75rem;letter-spacing:.1em;color:#6d6380">REVISÔ</p><h1 class="serif" style="font-size:${modo === "entrar" ? "2.4rem" : "2rem"};color:#2c2440">${topo[0]}</h1>${topo[1] ? `<p style="color:#6d6380;margin:6px 0 20px">${topo[1]}</p>` : '<div style="height:14px"></div>'}</div>
+ ${corpo}
+ <p class="mono" style="font-size:.66rem;color:#6d6380;text-align:center;margin-top:14px">Seus filhos, materiais e revisões ficam salvos na sua conta, em qualquer aparelho.</p></div>`;
+        }
+        function escolherPapelDemo() {
+          const r = document.getElementById("raiz");
+          r.innerHTML = `<div class="casca" style="display:block;max-width:460px;background:none;box-shadow:none;color:var(--ink)"><div style="text-align:center;margin-top:30px">${nuvi(96, "mascote")}<h1 class="serif" style="font-size:2rem;color:#2c2440">Quem vai conhecer?</h1><p style="color:#6d6380;margin:6px 0 20px">Na demonstração nada fica salvo na nuvem.</p></div><div class="vidro" style="background:rgba(255,249,242,.6)"><div class="grade2"><button class="btn2" data-demo="familia" style="margin:0;background:#fff8f0;color:#2c2440">👨‍👩‍👧 Mãe ou pai</button><button class="btn2" data-demo="prof" style="margin:0;background:#fff8f0;color:#2c2440">🍎 Professor(a)</button></div></div><button class="btn2" data-auth="entrar" style="background:transparent;color:#3d3452">← Voltar</button></div>`;
+          iconizar(r);
+          r.querySelectorAll("[data-auth]").forEach((b) => (b.onclick = () => ((V.auth = b.dataset.auth), render())));
+          r.querySelectorAll("[data-demo]").forEach((b) => (b.onclick = () => {
+            V.papel = b.dataset.demo;
+            S.user = { nome: "Visitante", email: "", papel: V.papel, demo: true };
+            V.auth = null;
+            salvar();
+            V.tela = V.papel === "familia" ? "perfil" : "hoje";
+            render();
+          }));
+        }
+        /* mensagens do Supabase em português */
+        function erroConta(e) {
+          const m = String((e && e.message) || e || "");
+          if (/invalid login credentials/i.test(m)) return "E-mail ou senha incorretos.";
+          if (/email not confirmed/i.test(m)) return "Falta confirmar o e-mail: abra o link que mandamos na hora do cadastro.";
+          if (/already registered|already exists/i.test(m)) return "Esse e-mail já tem conta. Toque em “Já tenho conta” ou recupere a senha.";
+          if (/rate limit|seconds|too many/i.test(m)) return "Muitas tentativas seguidas. Espere um minutinho e tente de novo.";
+          if (/password should be|weak|at least/i.test(m)) return "Senha fraca: use pelo menos 8 caracteres, com letras e números.";
+          if (/same.*password|different from the old/i.test(m)) return "A senha nova precisa ser diferente da antiga.";
+          if (/network|fetch/i.test(m)) return "Sem internet agora. Confira a conexão e tente de novo.";
+          return "Não deu certo: " + m;
+        }
+        const senhaBoa = (s) => s.length >= 8 && /[a-zA-Z]/.test(s) && /\d/.test(s);
+        const emailBom = (s) => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(s);
+        const voltaApp = () => location.origin + location.pathname;
+        function ocupado(id, sim, txt) {
+          const b = $(id);
+          if (!b) return;
+          if (sim) {
+            b.dataset.txt = b.textContent;
+            b.textContent = txt || "Um instante…";
+          } else if (b.dataset.txt) b.textContent = b.dataset.txt;
+          b.disabled = !!sim;
         }
 
         /* ===== família ===== */
@@ -4102,42 +4200,95 @@
                 all(".papel", (x) => (x.style.boxShadow = x === b ? "0 0 0 2px #3d3452 inset" : ""));
               }),
           );
-          on("entrar", async () => {
-            const nome = $("nome").value.trim();
-            const email = $("email").value.trim().toLowerCase();
-            if (!nome || !V.papel) return aviso("Escolha o perfil e digite seu nome.");
-            if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return aviso("Digite um e-mail válido.");
-            if (!SB) return aviso("Sem conexão com o servidor agora. Tente de novo ou use o modo demonstração.");
+          all("[data-auth]", (b) => (b.onclick = () => ((V.auth = b.dataset.auth), (V.msgAuth = null), render())));
+          all("[data-olho]", (b) => (b.onclick = () => {
+            const i = $(b.dataset.olho);
+            i.type = i.type === "password" ? "text" : "password";
+            b.setAttribute("aria-label", i.type === "password" ? "Mostrar senha" : "Esconder senha");
+            b.classList.toggle("on", i.type === "text");
+          }));
+          const semNuvem = () => (SB ? false : (aviso("Sem conexão com o servidor agora. Tente de novo ou use o modo demonstração."), true));
+          on("f-entrar", async (e) => {
+            e.preventDefault();
+            const email = $("a-email").value.trim().toLowerCase(),
+              senha = $("a-senha").value;
+            if (!emailBom(email)) return aviso("Digite um e-mail válido.");
+            if (!senha) return aviso("Digite sua senha.");
+            if (semNuvem()) return;
+            ocupado("b-entrar", true, "Entrando…");
+            const { error } = await SB.auth.signInWithPassword({ email, password: senha });
+            ocupado("b-entrar", false);
+            if (error) return aviso(erroConta(error));
+            // o resto acontece em aoEntrar (carrega a conta e abre o app)
+          }, "onsubmit");
+          on("f-cadastro", async (e) => {
+            e.preventDefault();
+            const nome = $("a-nome").value.trim(),
+              email = $("a-email").value.trim().toLowerCase(),
+              senha = $("a-senha").value,
+              senha2 = $("a-senha2").value;
+            if (!V.papel) return aviso("Escolha: mãe ou pai, ou professor(a).");
+            if (!nome) return aviso("Digite seu nome.");
+            if (!emailBom(email)) return aviso("Digite um e-mail válido.");
+            if (!senhaBoa(senha)) return aviso("Senha fraca: use pelo menos 8 caracteres, com letras e números.");
+            if (senha !== senha2) return aviso("As duas senhas não estão iguais.");
+            if (semNuvem()) return;
             localStorage.setItem("reviso-pend", JSON.stringify({ nome, papel: V.papel }));
-            V.enviando = true;
+            ocupado("b-cadastro", true, "Criando sua conta…");
+            const { data, error } = await SB.auth.signUp({ email, password: senha, options: { emailRedirectTo: voltaApp(), data: { nome, papel: V.papel } } });
+            ocupado("b-cadastro", false);
+            if (error) return aviso(erroConta(error));
+            if (data && data.user && Array.isArray(data.user.identities) && !data.user.identities.length)
+              return aviso("Esse e-mail já tem conta. Toque em “Já tenho conta” ou recupere a senha.");
+            if (data && data.session) return; // confirmação desligada: já entrou
+            V.auth = "enviado";
+            V.msgAuth = { tit: "Falta só confirmar", txt: `Mandamos um link para <b>${esc(email)}</b>. Abra o link para confirmar o e-mail e entrar. Depois, é só usar seu e-mail e senha.` };
             render();
-            const { error } = await SB.auth.signInWithOtp({ email, options: { emailRedirectTo: location.origin + location.pathname, data: { nome, papel: V.papel } } });
-            V.enviando = false;
-            if (error) {
-              render();
-              if ($("nome")) $("nome").value = nome;
-              if ($("email")) $("email").value = email;
-              return aviso(/rate|seconds/i.test(error.message) ? "Espere um minutinho antes de pedir outro link." : "Não consegui mandar o e-mail: " + error.message);
-            }
-            V.linkEnviado = email;
+          }, "onsubmit");
+          on("f-esqueci", async (e) => {
+            e.preventDefault();
+            const email = $("a-email").value.trim().toLowerCase();
+            if (!emailBom(email)) return aviso("Digite o e-mail da sua conta.");
+            if (semNuvem()) return;
+            ocupado("b-esqueci", true, "Mandando…");
+            const { error } = await SB.auth.resetPasswordForEmail(email, { redirectTo: voltaApp() });
+            ocupado("b-esqueci", false);
+            if (error) return aviso(erroConta(error));
+            V.auth = "enviado";
+            V.msgAuth = { tit: "Confira seu e-mail", txt: `Se <b>${esc(email)}</b> tiver conta na Revisô, chega um link para criar uma senha nova. Abra o link neste aparelho.` };
             render();
-            if ($("nome")) $("nome").value = nome;
-            if ($("email")) $("email").value = email;
-          });
+          }, "onsubmit");
+          on("f-nova", async (e) => {
+            e.preventDefault();
+            const senha = $("a-senha").value,
+              senha2 = $("a-senha2").value;
+            if (!senhaBoa(senha)) return aviso("Senha fraca: use pelo menos 8 caracteres, com letras e números.");
+            if (senha !== senha2) return aviso("As duas senhas não estão iguais.");
+            ocupado("b-nova", true, "Salvando…");
+            const { error } = await SB.auth.updateUser({ password: senha });
+            ocupado("b-nova", false);
+            if (error) return aviso(erroConta(error));
+            V.recuperando = false;
+            V.auth = null;
+            aviso("Senha nova salva!");
+            if (SESSAO) aoEntrar(SESSAO, true);
+            else render();
+          }, "onsubmit");
           on("criar-conta", () => {
             V.criarConta = true;
+            V.auth = "cadastro";
             V.papel = S.user.papel;
             render();
-            if ($("nome")) $("nome").value = S.user.nome === "Visitante" ? "" : S.user.nome;
+            if ($("a-nome")) $("a-nome").value = S.user.nome === "Visitante" ? "" : S.user.nome;
           });
           on("entrar-demo", () => {
             if (V.criarConta) {
               V.criarConta = false;
+              V.auth = null;
               return render();
             }
-            const nome = $("nome").value.trim() || "Visitante";
-            if (!V.papel) return aviso("Escolha o perfil primeiro.");
-            S.user = { nome, email: "", papel: V.papel, demo: true };
+            if (!V.papel || !$("f-cadastro")) return escolherPapelDemo();
+            S.user = { nome: ($("a-nome") && $("a-nome").value.trim()) || "Visitante", email: "", papel: V.papel, demo: true };
             salvar();
             V.tela = V.papel === "familia" ? "perfil" : "hoje";
             render();

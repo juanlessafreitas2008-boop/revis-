@@ -79,6 +79,6 @@ Versões travadas: vite 8.3.3, gsap 3.15.0, @fontsource-variable/archivo 5.3.0, 
 
 ## Supabase e Netlify (dez/2026)
 - Supabase: projeto `reviso` (id gjfycnjiasdozawkcnup, São Paulo). Detalhes em `supabase/LEIA.md`; tabelas em `supabase/migrations/`; função da IA em `supabase/functions/ia/index.ts`.
-- O app (public/app/index.html) entra por link mágico de e-mail, salva o estado em `estados` e chama a IA pela função `ia` (as chaves do Gemini NUNCA vão para o navegador). Sem conta, há o modo demonstração (só no aparelho).
+- O app (public/app/index.html) entra com e-mail e senha (telas: entrar, primeiro acesso, esqueci a senha e nova senha pelo link do e-mail), salva o estado em `estados` e chama a IA pela função `ia` (as chaves do Gemini NUNCA vão para o navegador). Sem conta, há o modo demonstração (só no aparelho).
 - O plano vem da tabela `assinaturas` (não do navegador). As vagas do site vêm da tabela `vagas` (com vagas.json como reserva).
 - Netlify: publicar a pasta `dist` (gerada por build/montar.py) com netlify.toml (publish = ".", sem build).

@@ -19,6 +19,7 @@ URL: https://gjfycnjiasdozawkcnup.supabase.co
 - Sem nenhuma chave, o app usa os exemplos (modo demonstração) em vez de dar erro.
 
 ## Login
-- Link mágico por e-mail (sem senha).
-- Em Authentication → URL Configuration: **Site URL** = endereço do site no Netlify, e o mesmo
-  endereço + `/app/index.html` em **Redirect URLs**.
+- E-mail e senha. Primeiro acesso = cadastro (confirma o e-mail por link). Esqueci a senha = link por e-mail
+  que abre o app na tela "Crie uma senha nova".
+- Em Authentication → URL Configuration: **Site URL** = `https://revisobr.netlify.app/app/` e, em
+  **Redirect URLs**, `https://revisobr.netlify.app/**`.
