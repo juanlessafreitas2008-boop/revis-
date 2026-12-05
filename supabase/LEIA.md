@@ -23,3 +23,19 @@ URL: https://gjfycnjiasdozawkcnup.supabase.co
   que abre o app na tela "Crie uma senha nova".
 - Em Authentication → URL Configuration: **Site URL** = `https://revisobr.netlify.app/app/` e, em
   **Redirect URLs**, `https://revisobr.netlify.app/**`.
+
+## Checklist de lançamento (o que o Juan faz nos painéis)
+1. **Netlify → revisobr → Project configuration → Access & security → Visitor access**: desligar a proteção
+   (hoje "Team login" está ligado para tudo, e só quem é da equipe abre o site).
+2. **Supabase → Authentication → URL Configuration**: Site URL `https://revisobr.netlify.app/app/`;
+   Redirect URLs `https://revisobr.netlify.app/**`.
+3. **Supabase → Authentication → Sign In / Providers → Email**: deixar "Confirm email" ligado;
+   em Passwords, mínimo de 8 caracteres (o app já exige letras e números).
+4. **Supabase → Authentication → Emails → SMTP**: o envio padrão do Supabase manda poucos e-mails por hora
+   (serve para teste, não para lançamento). Ligar um SMTP próprio (ex.: Resend, Brevo) antes de divulgar.
+   Em Templates, dá para traduzir os e-mails de confirmação e de nova senha para o português.
+5. **Supabase → Edge Functions → Secrets**: `GEMINI_KEY_1` … `GEMINI_KEY_5`.
+6. **Quem já pagou** (ex.: as 2 primeiras compras): depois que a pessoa criar a conta, Table Editor →
+   `assinaturas` → mudar `plano` para `pro` (se for Pro) e `vitalicio` = true.
+7. **Pagamento (depois)**: a plataforma de pagamento avisa o Supabase (webhook) → uma função marca o plano
+   em `assinaturas` e soma 1 em `vagas.vendidas`. Fica para a próxima etapa.
