@@ -1,0 +1,13 @@
+# Netlify monta o site com o script do projeto (só precisa de Python) e publica a pasta dist/
+[build]
+  command = "python3 montar.py . dist"
+  publish = "dist"
+
+[build.environment]
+  # não precisa instalar pacotes do npm: o site usa GSAP e fontes pelo CDN
+  NPM_FLAGS = "--version"
+
+[[headers]]
+  for = "/app/icones/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
