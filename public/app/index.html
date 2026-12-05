@@ -1492,17 +1492,91 @@
       .marcar button.on i { background: #2b1e33; border-color: #2b1e33; color: #fff; }
       .marcar button.on span { text-decoration: none; font-weight: 700; }
       .cartoes { display: grid; gap: 10px; }
-      /* telas de conta */
-      form.auth { display: grid; background: rgba(255, 249, 242, 0.6); color: #2c2440; }
-      form.auth .btn { margin-top: 14px; }
-      .senha-w { position: relative; }
-      .senha-w .inp { padding-right: 52px; }
-      .senha-w .olho { position: absolute; right: 4px; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; opacity: 0.55; font-size: 1.05rem; }
+      /* ===== telas de conta (entrar, primeiro acesso, esqueci, nova senha, questionário) ===== */
+      .lg { max-width: 440px; margin: 0 auto; padding: 18px 16px 30px; color: #2c2440; }
+      .lg-topo { text-align: center; padding-top: 10px; }
+      .lg-topo .nv { display: block; margin: 0 auto 2px; filter: drop-shadow(0 14px 22px rgba(160, 90, 140, 0.35)); animation: boia 4s ease-in-out infinite; overflow: visible; }
+      .lg-marca { font-size: 0.72rem; letter-spacing: 0.12em; color: #6d6380; }
+      .lg-topo h1 { font-size: 2.15rem; line-height: 1.05; margin: 4px 0 6px; color: #2c2440; }
+      .lg[data-modo="entrar"] .lg-topo h1 { font-size: 2.4rem; }
+      .lg-topo p#lg-sub { color: #6d6380; margin: 0 auto 18px; max-width: 34ch; min-height: 1.2em; }
+      .lg-cartao { position: relative; overflow: hidden; padding: 16px; border-radius: 34px; background: rgba(255, 250, 245, 0.72); border: 1px solid rgba(255, 255, 255, 0.9); box-shadow: 0 30px 60px rgba(84, 58, 90, 0.18), inset 0 1px 0 #fff; backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); }
+      .lg-chave { position: relative; display: grid; grid-template-columns: 1fr 1fr; padding: 5px; margin-bottom: 8px; border-radius: 999px; background: rgba(61, 52, 82, 0.08); transition: max-height 0.45s ease, opacity 0.3s, margin 0.45s, padding 0.45s; max-height: 70px; }
+      .lg-chave.some { max-height: 0; opacity: 0; margin: 0; padding: 0 5px; pointer-events: none; }
+      .lg-chave button { position: relative; z-index: 1; min-height: 44px; border-radius: 999px; font-weight: 700; font-size: 0.9rem; color: #6d6380; transition: color 0.3s; }
+      .lg-chave button[aria-selected="true"] { color: #fff4e8; }
+      .lg-pilula { position: absolute; top: 5px; bottom: 5px; left: 5px; width: calc(50% - 5px); border-radius: 999px; background: #3d3452; box-shadow: 0 8px 18px rgba(61, 52, 82, 0.3); transition: transform 0.55s cubic-bezier(0.3, 1.45, 0.45, 1); }
+      .lg[data-modo="cadastro"] .lg-pilula { transform: translateX(100%); }
+      .lg-form { display: grid; gap: 2px; padding: 4px 4px 2px; }
+      .lg-campo { display: grid; gap: 6px; margin-top: 10px; }
+      .lg-campo > span:first-child { font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.08em; text-transform: uppercase; color: #6d6380; }
+      .lg .inp { background: #fff; color: #2c2440; border: 1.5px solid transparent; transition: border-color 0.2s, box-shadow 0.2s; }
+      .lg .inp:focus { outline: none; border-color: #c9a8ff; box-shadow: 0 0 0 4px rgba(201, 168, 255, 0.28); }
+      .lg-btn { margin-top: 14px; background: #3d3452; color: #fff4e8; }
+      .lg-corpo.anima .lg-form > * { animation: lg-entra 0.5s cubic-bezier(0.25, 1.3, 0.45, 1) both; animation-delay: calc(var(--i, 0) * 55ms + 40ms); }
+      @keyframes lg-entra { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+      .lg-baixo { display: grid; gap: 6px; margin-top: 14px; }
+      .lg-demo { background: transparent; color: #3d3452; }
+      .lembrar { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 44px; font-size: 0.84rem; color: #4a405c; cursor: pointer; animation: lg-entra 0.5s 0.25s both; }
+      .lembrar input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+      .lembrar .tg { position: relative; width: 42px; height: 24px; border-radius: 999px; background: rgba(61, 52, 82, 0.2); transition: background 0.3s; flex: none; }
+      .lembrar .tg::after { content: ""; position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; border-radius: 50%; background: #fff; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2); transition: transform 0.4s cubic-bezier(0.3, 1.5, 0.5, 1); }
+      .lembrar input:checked + .tg { background: #8fd3a8; }
+      .lembrar input:checked + .tg::after { transform: translateX(18px); }
+      .lembrar input:focus-visible + .tg { box-shadow: 0 0 0 3px #c9a8ff; }
+      .lg-rodape { font-size: 0.64rem; color: #6d6380; text-align: center; margin-top: 16px; }
+      .lg-env { font-size: 2.2rem; }
+      .senha-w { position: relative; display: block; }
+      .senha-w .inp { padding-right: 52px; width: 100%; }
+      .senha-w .olho { position: absolute; right: 4px; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; opacity: 0.5; }
       .senha-w .olho.on { opacity: 1; }
-      .link-auth { margin-top: 8px; padding: 8px 2px; font-size: 0.82rem; font-weight: 600; color: #3d3452; text-decoration: underline; text-underline-offset: 3px; }
+      .link-auth { justify-self: end; margin-top: 6px; padding: 10px 2px; min-height: 44px; font-size: 0.82rem; font-weight: 600; color: #3d3452; text-decoration: underline; text-underline-offset: 3px; }
+      .link-auth.centro { justify-self: center; }
       .dica-senha { font-size: 0.76rem; color: #6d6380; margin: 8px 2px 0; }
-      .ou { display: flex; align-items: center; gap: 10px; margin: 18px 4px 4px; color: #6d6380; font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.08em; text-transform: uppercase; }
-      .ou::before, .ou::after { content: ""; flex: 1; height: 1px; background: rgba(61, 52, 82, 0.18); }
+      /* Nuvi viva */
+      .nv .nv-olhos { transform: translate(var(--ox, 0), var(--oy, 0)); transition: transform 0.25s ease, opacity 0.15s; }
+      .nv .nv-o { transform-box: fill-box; transform-origin: center; animation: nv-pisca 4.6s infinite; }
+      .nv .nv-fe, .nv .nv-fd, .nv .nv-boca2 { opacity: 0; transition: opacity 0.15s; }
+      .nv .nv-boca { transition: opacity 0.15s; }
+      .nv.fecha .nv-olhos { opacity: 0; }
+      .nv.fecha .nv-fe, .nv.fecha .nv-fd { opacity: 1; }
+      .nv.espia .nv-olhos { opacity: 1; }
+      .nv.espia .nv-oe { opacity: 0; }
+      .nv.espia .nv-fe { opacity: 1; }
+      .nv.espia .nv-fd { opacity: 0; }
+      .nv.feliz .nv-boca { opacity: 0; }
+      .nv.feliz .nv-boca2 { opacity: 1; }
+      .nv.feliz { animation: nv-pula 0.7s cubic-bezier(0.3, 1.6, 0.5, 1) 2 !important; }
+      .nv.nao { animation: nv-nao 0.5s ease-in-out !important; }
+      @keyframes nv-pisca { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(0.1); } }
+      @keyframes nv-pula { 0%, 100% { transform: translateY(0) scale(1); } 40% { transform: translateY(-16px) scale(1.06, 0.96); } 70% { transform: translateY(0) scale(1.04, 0.95); } }
+      @keyframes nv-nao { 0%, 100% { transform: rotate(0); } 20% { transform: rotate(-10deg); } 45% { transform: rotate(9deg); } 70% { transform: rotate(-6deg); } }
+      /* questionário */
+      .q-pontos { display: flex; justify-content: center; gap: 8px; margin: 6px 0 10px; }
+      .q-pontos i { width: 8px; height: 8px; border-radius: 999px; background: rgba(61, 52, 82, 0.18); transition: width 0.4s cubic-bezier(0.3, 1.4, 0.5, 1), background 0.3s; }
+      .q-pontos i.on { width: 26px; background: #3d3452; }
+      .q-pontos i.ok { background: #c9a8ff; }
+      .q-op { display: flex; align-items: center; gap: 14px; width: 100%; margin-top: 10px; padding: 16px; border-radius: 24px; background: #fff; text-align: left; color: #2c2440; border: 2px solid transparent; box-shadow: 0 8px 20px rgba(84, 58, 90, 0.08); transition: border-color 0.2s, transform 0.2s; }
+      .q-op.on { border-color: #3d3452; }
+      .q-op b { display: block; font-size: 1.05rem; }
+      .q-op small { display: block; color: #6d6380; font-size: 0.82rem; margin-top: 2px; }
+      .q-op .vai { margin-left: auto; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: rgba(61, 52, 82, 0.07); flex: none; }
+      .q-op-ic { flex: none; width: 52px; height: 52px; border-radius: 18px; display: grid; place-items: center; background: linear-gradient(140deg, #fff1e4, #f3dcf0); font-size: 1.5rem; }
+      .q-op-ic .ico { width: 40px; height: 40px; }
+      .q-nav { display: grid; grid-template-columns: 1fr 1.4fr; gap: 10px; margin-top: 14px; }
+      .q-nav .btn2, .q-nav .btn { margin: 0; }
+      @media (hover: hover) { .q-op:hover { transform: translateY(-2px); } }
+      /* chuva de nuvens */
+      .chuva { position: fixed; inset: 0; z-index: 300; overflow: hidden; pointer-events: all; transition: background 0.35s; }
+      .chuva.cheia { background: linear-gradient(170deg, #fdf1e7, #f6dfe6 55%, #e9def0); }
+      .chuva .gota { position: absolute; will-change: transform; }
+      .chuva-oi { position: absolute; left: 50%; top: 50%; z-index: 999; display: grid; justify-items: center; gap: 8px; transform: translate(-50%, -50%) scale(0.2); opacity: 0; pointer-events: none; }
+      .chuva-oi svg { filter: drop-shadow(0 16px 24px rgba(160, 90, 140, 0.4)); }
+      .chuva-oi b { font-family: var(--serif, Georgia, serif); font-size: 1.7rem; color: #2c2440; background: rgba(255, 250, 245, 0.9); padding: 8px 18px; border-radius: 999px; box-shadow: 0 10px 24px rgba(84, 58, 90, 0.18); white-space: nowrap; }
+      @media (prefers-reduced-motion: reduce) {
+        .lg-topo .nv, .nv .nv-o, .lg-corpo.anima .lg-form > *, .lembrar { animation: none !important; }
+        .lg-pilula, .lg-chave { transition: none; }
+      }
       /* botão que abre a lista de opções */
       .sel2 { position: relative; margin: 4px 0 12px; }
       .sel2 > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 12px; padding: 10px 12px 10px 16px; border-radius: 22px; background: rgba(255, 253, 250, 0.92); border: 1px solid var(--vidro-b); box-shadow: 0 8px 20px rgba(84, 58, 90, 0.08); }
@@ -2569,6 +2643,11 @@
           }
         })();
         if (S.user && !S.user.id) S.user.demo = true; // dados antigos, só deste aparelho
+        const naoLembrar = localStorage.getItem("reviso-lembrar") === "0" && !sessionStorage.getItem("reviso-aberto");
+        if (naoLembrar && S.user && S.user.id) {
+          S = structuredClone(VAZIO);
+          localStorage.removeItem("reviso2");
+        }
         /* ===== nuvem (Supabase): login por e-mail, dados salvos na conta, IA pelo servidor ===== */
         const SUPA_URL = "https://gjfycnjiasdozawkcnup.supabase.co";
         const SUPA_KEY = "sb_publishable_5HUZmsA-vyuEOvhUQ02XTQ_OZD_wTQd"; // chave pública (pode ficar no site)
@@ -2593,11 +2672,13 @@
                 }
                 if (sessao && sessao.user.id !== antes) setTimeout(() => aoEntrar(sessao), 0);
               });
+              if (naoLembrar) await SB.auth.signOut({ scope: "local" });
               const { data } = await SB.auth.getSession();
               if (data.session && !SESSAO) {
                 SESSAO = data.session;
                 aoEntrar(data.session);
               }
+              if (/access_token/.test(location.hash) && !/type=recovery/.test(location.hash)) V.festa = true;
               if (/access_token|type=recovery|error_description/.test(location.hash)) {
                 if (/error_description/.test(location.hash)) {
                   const m = decodeURIComponent((location.hash.match(/error_description=([^&]*)/) || [])[1] || "").replace(/\+/g, " ");
@@ -2633,7 +2714,8 @@
               const local = S.user && S.user.demo ? S : structuredClone(VAZIO);
               S = { ...structuredClone(VAZIO), ...local };
               const meta = u.user_metadata || {};
-              S.user = { nome: pend.nome || meta.nome || (S.user && S.user.nome) || (u.email || "").split("@")[0], email: u.email, papel: pend.papel || meta.papel || (S.user && S.user.papel) || "familia" };
+              const eraDemo = !!(S.user && S.user.demo);
+              S.user = { nome: pend.nome || meta.nome || (eraDemo && S.user.nome !== "Visitante" ? S.user.nome : ""), email: u.email, papel: pend.papel || meta.papel || (eraDemo ? S.user.papel : ""), onboard: false };
             }
             V.criarConta = false;
             S.user.id = u.id;
@@ -2645,8 +2727,12 @@
             V.auth = null;
             V.msgAuth = null;
             salvar(true);
-            if (!S.filhos.length && S.user.papel === "familia") V.tela = "perfil";
-            render();
+            if (S.user.onboard !== false && !S.filhos.length && S.user.papel === "familia") V.tela = "perfil";
+            if (V.festa) {
+              V.festa = false;
+              const primeiro = (S.user.nome || "").split(" ")[0];
+              chuvaDeNuvens(render, S.user.onboard === false ? "Oi! Que bom ter você aqui." : `Oi${primeiro ? ", " + primeiro : ""}!`);
+            } else render();
           } finally {
             entrando = false;
           }
@@ -3147,6 +3233,7 @@
         function render() {
           const r = document.getElementById("raiz");
           if (!S.user || V.criarConta || V.recuperando) r.innerHTML = telaLogin();
+          else if (S.user.onboard === false && !S.user.demo) r.innerHTML = telaQuestionario();
           else if (V.crianca)
             r.innerHTML = `<div class="casca" style="display:block;max-width:460px">${telaCrianca()}</div>`;
           else r.innerHTML = S.user.papel === "prof" ? appProf() : appFamilia();
@@ -3155,54 +3242,255 @@
         }
 
         /* ===== conta: entrar, primeiro acesso, esqueci a senha, nova senha ===== */
-        const campo = (id, rot, tipo, ph, extra = "") =>
-          `<span class="l" style="color:#6d6380">${rot}</span>${
-            tipo === "password"
-              ? `<div class="senha-w"><input class="inp" id="${id}" type="password" placeholder="${ph}" ${extra} style="background:#fff;color:#2c2440"><button type="button" class="olho" data-olho="${id}" aria-label="Mostrar senha"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#3d3452" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button></div>`
-              : `<input class="inp" id="${id}" type="${tipo}" placeholder="${ph}" ${extra} style="background:#fff;color:#2c2440">`
-          }`;
-        function telaLogin() {
-          const modo = V.recuperando ? "nova-senha" : V.auth || (V.criarConta ? "cadastro" : "entrar");
-          const topo = {
-            entrar: ["Que bom te ver!", "Entre na sua conta para continuar."],
-            cadastro: ["Primeiro acesso", V.criarConta ? "Crie sua conta: o que você já fez aqui vai junto." : "Crie sua conta em menos de um minuto."],
-            esqueci: ["Esqueceu a senha?", "Acontece! A Nuvi manda um link para você criar outra."],
-            "nova-senha": ["Crie uma senha nova", "Escolha uma senha que você lembre. Depois é só entrar."],
-            enviado: [V.msgAuth?.tit || "Confira seu e-mail", ""],
-          }[modo];
-          const papel = (k, ic, n) =>
-            `<button type="button" class="btn2 papel" data-papel="${k}" style="margin:0;background:#fff8f0;color:#2c2440;${V.papel === k ? "box-shadow:0 0 0 2px #3d3452 inset" : ""}">${ic} ${n}</button>`;
-          let corpo;
-          if (modo === "entrar")
-            corpo = `<form class="vidro auth" id="f-entrar" novalidate>${campo("a-email", "E-mail", "email", "voce@email.com", 'autocomplete="email" inputmode="email"')}${campo("a-senha", "Senha", "password", "Sua senha", 'autocomplete="current-password"')}
- <button type="button" class="link-auth" data-auth="esqueci" style="justify-self:end">Esqueci minha senha</button>
- <button class="btn" type="submit" id="b-entrar" style="background:#3d3452;color:#fff4e8">Entrar</button></form>
- <div class="ou"><span>primeira vez aqui?</span></div>
- <button class="btn2" data-auth="cadastro" style="background:#fff8f0;color:#2c2440">✨ Primeiro acesso: criar minha conta</button>
- <button class="btn2" id="entrar-demo" style="background:transparent;color:#3d3452">Só conhecer (modo demonstração)</button>`;
-          else if (modo === "cadastro")
-            corpo = `<form class="vidro auth" id="f-cadastro" novalidate><span class="l" style="color:#6d6380">Quem é você?</span><div class="grade2">${papel("familia", "👨‍👩‍👧", "Mãe ou pai")}${papel("prof", "🍎", "Professor(a)")}</div>
- ${campo("a-nome", "Seu nome", "text", "Ex.: Juan", 'autocomplete="name"')}${campo("a-email", "E-mail", "email", "voce@email.com", 'autocomplete="email" inputmode="email"')}${campo("a-senha", "Crie uma senha", "password", "Mínimo de 8 caracteres", 'autocomplete="new-password"')}${campo("a-senha2", "Repita a senha", "password", "Igual à de cima", 'autocomplete="new-password"')}
- <p class="dica-senha">Use pelo menos 8 caracteres, com letras e números.</p>
- <button class="btn" type="submit" id="b-cadastro" style="background:#3d3452;color:#fff4e8">Criar minha conta</button></form>
- <button class="btn2" data-auth="entrar" style="background:transparent;color:#3d3452">Já tenho conta · Entrar</button>
- ${V.criarConta ? `<button class="btn2" id="entrar-demo" style="background:transparent;color:#3d3452">Voltar para a demonstração</button>` : `<button class="btn2" id="entrar-demo" style="background:transparent;color:#3d3452">Só conhecer (modo demonstração)</button>`}`;
-          else if (modo === "esqueci")
-            corpo = `<form class="vidro auth" id="f-esqueci" novalidate>${campo("a-email", "E-mail da sua conta", "email", "voce@email.com", 'autocomplete="email" inputmode="email"')}
- <button class="btn" type="submit" id="b-esqueci" style="background:#3d3452;color:#fff4e8">Mandar o link</button></form>
- <button class="btn2" data-auth="entrar" style="background:transparent;color:#3d3452">← Voltar para entrar</button>`;
-          else if (modo === "nova-senha")
-            corpo = `<form class="vidro auth" id="f-nova" novalidate>${campo("a-senha", "Nova senha", "password", "Mínimo de 8 caracteres", 'autocomplete="new-password"')}${campo("a-senha2", "Repita a nova senha", "password", "Igual à de cima", 'autocomplete="new-password"')}
- <p class="dica-senha">Use pelo menos 8 caracteres, com letras e números.</p>
- <button class="btn" type="submit" id="b-nova" style="background:#3d3452;color:#fff4e8">Salvar a nova senha</button></form>`;
-          else
-            corpo = `<div class="vidro" style="background:#fff8f0;color:#2c2440;text-align:center"><div style="font-size:2rem">📩</div><p class="sub" style="margin:6px 0 0;color:#4a405c">${V.msgAuth?.txt || ""}</p><p class="mono" style="font-size:.68rem;color:#6d6380;margin-top:10px">Não chegou? Olhe a caixa de spam ou promoções.</p></div>
- <button class="btn2" data-auth="entrar" style="background:transparent;color:#3d3452">← Voltar para entrar</button>`;
-          return `<div class="casca" style="display:block;max-width:460px;background:none;box-shadow:none;color:var(--ink)">
- <div style="text-align:center;margin-top:24px">${nuvi(modo === "entrar" ? 110 : 84, "mascote")}<p class="mono" style="font-size:.75rem;letter-spacing:.1em;color:#6d6380">REVISÔ</p><h1 class="serif" style="font-size:${modo === "entrar" ? "2.4rem" : "2rem"};color:#2c2440">${topo[0]}</h1>${topo[1] ? `<p style="color:#6d6380;margin:6px 0 20px">${topo[1]}</p>` : '<div style="height:14px"></div>'}</div>
- ${corpo}
- <p class="mono" style="font-size:.66rem;color:#6d6380;text-align:center;margin-top:14px">Seus filhos, materiais e revisões ficam salvos na sua conta, em qualquer aparelho.</p></div>`;
+        const NUVEM_D = "M-30 24C-46 24-48 2-33 -1C-35-19-14-27-5-15C1-33 27-32 28-10C44-11 48 12 33 19C31 24 27 24 22 24Z";
+        const REDUZ = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+        /* Nuvi viva: olhos que seguem, fecham e espiam; balança no erro; pula de alegria */
+        const nuviViva = (w = 120) => `<svg class="nv" viewBox="-50 -50 100 100" width="${w}" height="${w}" aria-hidden="true">
+ <path d="${NUVEM_D}" fill="#2c2440" transform="translate(3 4)"/><path d="${NUVEM_D}" fill="url(#holo)" stroke="#2c2440" stroke-width="4.5" stroke-linejoin="round"/>
+ <path d="M-28 6C-30-6-20-12-12-8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".85"/>
+ <g class="nv-boch"><ellipse cx="-18" cy="13" rx="4.2" ry="2.5" fill="#ff7fa8" opacity=".5"/><ellipse cx="18" cy="13" rx="4.2" ry="2.5" fill="#ff7fa8" opacity=".5"/></g>
+ <g class="nv-olhos"><g class="nv-o nv-oe"><circle cx="-9" cy="6" r="3.2" fill="#2c2440"/><circle cx="-8" cy="5" r="1" fill="#fff"/></g><g class="nv-o nv-od"><circle cx="9" cy="6" r="3.2" fill="#2c2440"/><circle cx="10" cy="5" r="1" fill="#fff"/></g></g>
+ <g fill="none" stroke="#2c2440" stroke-width="2.6" stroke-linecap="round"><path class="nv-fe" d="M-13 6Q-9 9.5 -5 6"/><path class="nv-fd" d="M5 6Q9 9.5 13 6"/></g>
+ <path class="nv-boca" d="M-5 13Q0 17 5 13" fill="none" stroke="#2c2440" stroke-width="2.6" stroke-linecap="round"/>
+ <path class="nv-boca2" d="M-6 12Q0 21 6 12Z" fill="#2c2440"/>
+</svg>`;
+        function nuviFaz(ac) {
+          const n = document.querySelector(".lg .nv");
+          if (!n) return;
+          n.classList.remove("nao", "feliz");
+          void n.getBoundingClientRect();
+          n.classList.add(ac);
+          if (ac === "nao") {
+            const c = $("lg-cartao");
+            if (c && !REDUZ()) c.animate([{ transform: "translateX(0)" }, { transform: "translateX(-9px)" }, { transform: "translateX(8px)" }, { transform: "translateX(-5px)" }, { transform: "translateX(0)" }], { duration: 420, easing: "ease-out" });
+          }
         }
+        const falha = (m) => (aviso(m), nuviFaz("nao"));
+
+        const campo = (id, rot, tipo, ph, extra = "", i = 0) =>
+          `<label class="lg-campo" style="--i:${i}"><span>${rot}</span>${
+            tipo === "password"
+              ? `<span class="senha-w"><input class="inp" id="${id}" type="password" placeholder="${ph}" ${extra}><button type="button" class="olho" data-olho="${id}" aria-label="Mostrar senha"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#3d3452" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button></span>`
+              : `<input class="inp" id="${id}" type="${tipo}" placeholder="${ph}" ${extra}>`
+          }</label>`;
+        const TOPO_LG = {
+          entrar: ["Que bom te ver!", "Entre na sua conta para continuar."],
+          cadastro: ["Primeiro acesso", "Use o e-mail da sua compra e crie uma senha."],
+          esqueci: ["Esqueceu a senha?", "Acontece! A Nuvi manda um link para você criar outra."],
+          "nova-senha": ["Crie uma senha nova", "Escolha uma senha que você lembre."],
+          enviado: ["Confira seu e-mail", ""],
+        };
+        function corpoLogin(m) {
+          if (m === "entrar")
+            return `<form id="f-entrar" class="lg-form" novalidate>${campo("a-email", "E-mail", "email", "voce@email.com", 'autocomplete="email" inputmode="email"', 0)}${campo("a-senha", "Senha", "password", "Sua senha", 'autocomplete="current-password"', 1)}
+ <button type="button" class="link-auth" data-auth="esqueci" style="--i:2">Esqueci minha senha</button>
+ <button class="btn lg-btn" type="submit" id="b-entrar" style="--i:3">Entrar</button></form>`;
+          if (m === "cadastro")
+            return `<form id="f-cadastro" class="lg-form" novalidate>${campo("a-email", "E-mail da compra", "email", "voce@email.com", 'autocomplete="email" inputmode="email"', 0)}${campo("a-senha", "Crie uma senha", "password", "Mínimo de 8 caracteres", 'autocomplete="new-password"', 1)}${campo("a-senha2", "Repita a senha", "password", "Igual à de cima", 'autocomplete="new-password"', 2)}
+ <p class="dica-senha" style="--i:3">Pelo menos 8 caracteres, com letras e números.</p>
+ <button class="btn lg-btn" type="submit" id="b-cadastro" style="--i:4">Criar minha conta</button></form>`;
+          if (m === "esqueci")
+            return `<form id="f-esqueci" class="lg-form" novalidate>${campo("a-email", "E-mail da sua conta", "email", "voce@email.com", 'autocomplete="email" inputmode="email"', 0)}
+ <button class="btn lg-btn" type="submit" id="b-esqueci" style="--i:1">Mandar o link</button>
+ <button type="button" class="link-auth centro" data-auth="entrar" style="--i:2">← Voltar para entrar</button></form>`;
+          if (m === "nova-senha")
+            return `<form id="f-nova" class="lg-form" novalidate>${campo("a-senha", "Nova senha", "password", "Mínimo de 8 caracteres", 'autocomplete="new-password"', 0)}${campo("a-senha2", "Repita a nova senha", "password", "Igual à de cima", 'autocomplete="new-password"', 1)}
+ <p class="dica-senha" style="--i:2">Pelo menos 8 caracteres, com letras e números.</p>
+ <button class="btn lg-btn" type="submit" id="b-nova" style="--i:3">Salvar a nova senha</button></form>`;
+          return `<div class="lg-form" style="text-align:center"><div class="lg-env" style="--i:0">🔔</div><p class="sub" style="--i:1;color:#4a405c">${V.msgAuth?.txt || ""}</p><p class="mono" style="--i:2;font-size:.68rem;color:#6d6380;margin-top:10px">Não chegou? Olhe a caixa de spam ou promoções.</p>
+ <button type="button" class="link-auth centro" data-auth="entrar" style="--i:3">← Voltar para entrar</button></div>`;
+        }
+        function baixoLogin(m) {
+          if (m === "entrar")
+            return `<label class="lembrar"><input type="checkbox" id="a-lembrar" ${localStorage.getItem("reviso-lembrar") === "0" ? "" : "checked"}><span class="tg" aria-hidden="true"></span>Continuar conectado neste aparelho</label>
+ <button class="btn2 lg-demo" id="entrar-demo">Só conhecer (modo demonstração)</button>`;
+          if (m === "cadastro") return `<button class="btn2 lg-demo" id="entrar-demo">${V.criarConta ? "Voltar para a demonstração" : "Só conhecer (modo demonstração)"}</button>`;
+          return "";
+        }
+        function telaLogin() {
+          const m = V.recuperando ? "nova-senha" : V.auth || (V.criarConta ? "cadastro" : "entrar");
+          const tp = TOPO_LG[m];
+          const comChave = m === "entrar" || m === "cadastro";
+          return `<div class="lg" data-modo="${m}">
+ <div class="lg-topo">${nuviViva(m === "entrar" ? 118 : 96)}<p class="mono lg-marca">REVISÔ</p><h1 class="serif" id="lg-tit">${m === "enviado" ? esc(V.msgAuth?.tit || tp[0]) : tp[0]}</h1><p id="lg-sub">${tp[1]}</p></div>
+ <div class="lg-cartao" id="lg-cartao">
+  <div class="lg-chave ${comChave ? "" : "some"}" role="tablist" aria-label="Entrar ou criar conta"><span class="lg-pilula" aria-hidden="true"></span><button type="button" role="tab" data-auth="entrar" aria-selected="${m === "entrar"}">Entrar</button><button type="button" role="tab" data-auth="cadastro" aria-selected="${m === "cadastro"}">Primeiro acesso</button></div>
+  <div class="lg-corpo anima" id="lg-corpo">${corpoLogin(m)}</div>
+ </div>
+ <div class="lg-baixo" id="lg-baixo">${baixoLogin(m)}</div>
+ <p class="mono lg-rodape">Seus filhos, materiais e revisões ficam salvos na sua conta, em qualquer aparelho.</p></div>`;
+        }
+        /* troca de tela com o cartão "de mola", como na referência */
+        function lgModo(m) {
+          const c = $("lg-cartao"),
+            raiz = document.querySelector(".lg");
+          V.auth = m;
+          if (m !== "enviado") V.msgAuth = null;
+          if (!c || !raiz) return render();
+          const h0 = c.offsetHeight;
+          raiz.dataset.modo = m;
+          const tp = TOPO_LG[m];
+          $("lg-tit").textContent = m === "enviado" ? V.msgAuth?.tit || tp[0] : tp[0];
+          $("lg-sub").textContent = tp[1];
+          raiz.querySelector(".lg-chave").classList.toggle("some", !(m === "entrar" || m === "cadastro"));
+          raiz.querySelectorAll(".lg-chave [data-auth]").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.auth === m)));
+          const corpo = $("lg-corpo");
+          corpo.classList.remove("anima");
+          corpo.innerHTML = corpoLogin(m);
+          void corpo.offsetWidth;
+          corpo.classList.add("anima");
+          $("lg-baixo").innerHTML = baixoLogin(m);
+          iconizar(raiz);
+          ligar();
+          const h1 = c.offsetHeight;
+          if (!REDUZ() && Math.abs(h1 - h0) > 2) c.animate([{ height: h0 + "px" }, { height: h1 + "px" }], { duration: 620, easing: "cubic-bezier(.3,1.45,.45,1)" });
+        }
+
+        /* ===== chuva de nuvens: caem, empilham até lotar a tela, a Nuvi diz oi, e despencam revelando o app ===== */
+        let chovendo = false;
+        function chuvaDeNuvens(meio, frase) {
+          if (chovendo) return meio();
+          if (REDUZ()) {
+            meio();
+            return;
+          }
+          chovendo = true;
+          const W = innerWidth,
+            H = innerHeight;
+          const cols = W < 600 ? 5 : W < 1100 ? 8 : 11;
+          const cw = W / cols,
+            tam = cw * 1.75,
+            passoY = tam * 0.42;
+          const linhas = Math.ceil(H / passoY) + 2;
+          const CORES = [["#fff6ee", "#ffd9e4"], ["#fff8f0", "#e7d9ff"], ["#fffaf3", "#cdeef2"], ["#fff4e0", "#ffe3b8"], ["#fff6ee", "#ffcfc2"]];
+          const cob = document.createElement("div");
+          cob.className = "chuva";
+          cob.setAttribute("aria-hidden", "true");
+          let defs = "<svg width='0' height='0' style='position:absolute'><defs>";
+          CORES.forEach((c, i) => (defs += `<linearGradient id="cg${i}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c[0]}"/><stop offset="1" stop-color="${c[1]}"/></linearGradient>`));
+          cob.innerHTML = defs + "</defs></svg>";
+          const nuvens = [];
+          let ordem = 0;
+          for (let l = 0; l < linhas; l++) {
+            const idx = [...Array(cols + 1).keys()].sort(() => Math.random() - 0.5);
+            for (const c of idx) {
+              const x = c * cw - tam * 0.28 + (l % 2 ? cw * 0.5 : 0) + (Math.random() - 0.5) * cw * 0.3;
+              const y = H - (l + 1) * passoY - tam * 0.2 + (Math.random() - 0.5) * passoY * 0.4;
+              const s = tam * (0.92 + Math.random() * 0.22);
+              const d = document.createElement("div");
+              d.className = "gota";
+              d.style.cssText = `left:${x}px;top:${y}px;width:${s}px;height:${s}px;z-index:${l}`;
+              const k = Math.floor(Math.random() * CORES.length),
+                r = (Math.random() - 0.5) * 16;
+              d.innerHTML = `<svg viewBox="-50 -50 100 100" width="100%" height="100%" style="transform:rotate(${r}deg)"><path d="${NUVEM_D}" fill="rgba(80,40,80,.10)" transform="translate(2 5)"/><path d="${NUVEM_D}" fill="url(#cg${k})" stroke="rgba(61,52,82,.18)" stroke-width="2"/></svg>`;
+              cob.appendChild(d);
+              nuvens.push({ d, y, ordem: ordem++ });
+            }
+          }
+          const oi = document.createElement("div");
+          oi.className = "chuva-oi";
+          oi.innerHTML = `<svg width="130" height="130"><use href="#nuvi"/></svg><b>${esc(frase || "Oi!")}</b>`;
+          cob.appendChild(oi);
+          document.body.appendChild(cob);
+          const total = nuvens.length,
+            janela = 1150; // tempo para encher a tela
+          const quedas = nuvens.map(({ d, y, ordem }) => {
+            const atraso = (ordem / total) * janela + Math.random() * 60;
+            return d.animate(
+              [
+                { transform: `translateY(${-(y + tam * 1.4)}px)`, offset: 0 },
+                { transform: "translateY(0)", offset: 0.72, easing: "ease-out" },
+                { transform: "translateY(-7%) scaleY(1.02)", offset: 0.86, easing: "ease-in" },
+                { transform: "translateY(0)", offset: 1 },
+              ],
+              { duration: 560, delay: atraso, easing: "cubic-bezier(.55,0,.85,.35)", fill: "both" },
+            ).finished;
+          });
+          Promise.all(quedas).then(() => {
+            cob.classList.add("cheia");
+            oi.animate([{ transform: "translate(-50%,-50%) scale(.2)", opacity: 0 }, { transform: "translate(-50%,-50%) scale(1.08)", opacity: 1, offset: 0.7 }, { transform: "translate(-50%,-50%) scale(1)", opacity: 1 }], { duration: 480, easing: "cubic-bezier(.3,1.4,.5,1)", fill: "both" });
+            try {
+              meio();
+            } catch (e) {
+              console.error(e);
+            }
+            setTimeout(() => {
+              oi.animate([{ opacity: 1 }, { opacity: 0, transform: "translate(-50%,-50%) scale(.9) translateY(-30px)" }], { duration: 300, fill: "both" });
+              cob.classList.remove("cheia");
+              const saidas = nuvens.map(({ d, y, ordem }) =>
+                d.animate([{ transform: "translateY(0)" }, { transform: `translateY(${H - y + tam}px) rotate(${(Math.random() - 0.5) * 30}deg)` }], {
+                  duration: 640,
+                  delay: ((total - ordem) / total) * 420 + Math.random() * 90,
+                  easing: "cubic-bezier(.5,0,.9,.4)",
+                  fill: "both",
+                }).finished,
+              );
+              Promise.all(saidas).then(() => {
+                cob.remove();
+                chovendo = false;
+              });
+            }, 900);
+          });
+        }
+
+        /* ===== questionário do primeiro acesso ===== */
+        function telaQuestionario() {
+          const q = (V.q = V.q || { passo: 1, papel: S.user.papel || "", nome: S.user.nome || "", idade: S.user.idade || "", filho: "", serie: "3º ano", escola: (S.prof && S.prof.escola) || "" });
+          const tot = 3;
+          const pontos = `<div class="q-pontos" aria-label="Passo ${q.passo} de ${tot}">${[1, 2, 3].map((i) => `<i class="${i < q.passo ? "ok" : i === q.passo ? "on" : ""}"></i>`).join("")}</div>`;
+          let tit, sub, corpo;
+          if (q.passo === 1) {
+            tit = "Quem é você?";
+            sub = "Assim a Nuvi arruma o app do seu jeito.";
+            const op = (k, ic, n, d, i) => `<button type="button" class="q-op ${q.papel === k ? "on" : ""}" data-qpapel="${k}" style="--i:${i}"><span class="q-op-ic">${ic}</span><span><b>${n}</b><small>${d}</small></span><span class="vai">→</span></button>`;
+            corpo = `<div class="lg-form">${op("familia", "🏠", "Mãe ou pai", "Revisões e estudos para meu filho", 0)}${op("prof", "📝", "Professor(a)", "Provas, listas e planos para minhas turmas", 1)}</div>`;
+          } else if (q.passo === 2) {
+            tit = "Como você se chama?";
+            sub = "É assim que a Nuvi vai te chamar.";
+            corpo = `<form id="f-q2" class="lg-form" novalidate>${campo("q-nome", "Nome completo", "text", "Ex.: Juan Lessa", `autocomplete="name" value="${esc(q.nome)}"`, 0)}${campo("q-idade", "Idade", "number", "Ex.: 34", `inputmode="numeric" min="12" max="100" value="${esc(String(q.idade || ""))}"`, 1)}
+ <div class="q-nav" style="--i:2"><button type="button" class="btn2" data-qvolta>Voltar</button><button class="btn lg-btn" type="submit">Continuar</button></div></form>`;
+          } else if (q.passo === 3 && q.papel === "familia") {
+            tit = "Quem vai estudar?";
+            sub = "Pode adicionar mais filhos depois, no Perfil.";
+            corpo = `<form id="f-q3" class="lg-form" novalidate>${campo("q-filho", "Nome ou apelido do seu filho(a)", "text", "Ex.: Bia", `value="${esc(q.filho)}"`, 0)}
+ <label class="lg-campo" style="--i:1"><span>Série</span><select class="inp" id="q-serie">${SERIES.map((s) => `<option ${s === q.serie ? "selected" : ""}>${s}</option>`).join("")}</select></label>
+ <div class="q-nav" style="--i:2"><button type="button" class="btn2" data-qvolta>Voltar</button><button class="btn lg-btn" type="submit">Começar</button></div>
+ <button type="button" class="link-auth centro" data-qpular style="--i:3">Pular por agora</button></form>`;
+          } else {
+            tit = "Onde você dá aula?";
+            sub = "Vai no cabeçalho das suas provas. Pode mudar depois.";
+            corpo = `<form id="f-q3" class="lg-form" novalidate>${campo("q-escola", "Escola (opcional)", "text", "Ex.: Escola Municipal Sol Nascente", `value="${esc(q.escola)}"`, 0)}
+ <label class="lg-campo" style="--i:1"><span>Série que você mais ensina</span><select class="inp" id="q-serie">${SERIES.map((s) => `<option ${s === q.serie ? "selected" : ""}>${s}</option>`).join("")}</select></label>
+ <div class="q-nav" style="--i:2"><button type="button" class="btn2" data-qvolta>Voltar</button><button class="btn lg-btn" type="submit">Começar</button></div></form>`;
+          }
+          return `<div class="lg" data-modo="questionario">
+ <div class="lg-topo">${nuviViva(96)}${pontos}<h1 class="serif" id="lg-tit">${tit}</h1><p id="lg-sub">${sub}</p></div>
+ <div class="lg-cartao" id="lg-cartao"><div class="lg-corpo anima" id="lg-corpo">${corpo}</div></div></div>`;
+        }
+        function concluirQuestionario() {
+          const q = V.q;
+          S.user.papel = q.papel;
+          S.user.nome = q.nome;
+          S.user.idade = +q.idade || null;
+          S.user.onboard = true;
+          if (q.papel === "familia" && q.filho) {
+            const f = { id: uid(), nome: q.filho, serie: q.serie, dias: [], porDia: {}, xp: 0 };
+            S.filhos.push(f);
+            S.filhoId = f.id;
+          }
+          if (q.papel === "prof") {
+            S.prof = S.prof || { escola: "", dias: [], porDia: {} };
+            if (q.escola) S.prof.escola = q.escola;
+            S.prof.serie = q.serie;
+            V.p = V.p || { n: 10 };
+            V.p.serie = q.serie;
+          }
+          V.q = null;
+          V.tela = q.papel === "familia" && !S.filhos.length ? "perfil" : "hoje";
+          salvar(true);
+          chuvaDeNuvens(render, `Prontinho, ${q.nome.split(" ")[0]}!`);
+        }
+
         function escolherPapelDemo() {
           const r = document.getElementById("raiz");
           r.innerHTML = `<div class="casca" style="display:block;max-width:460px;background:none;box-shadow:none;color:var(--ink)"><div style="text-align:center;margin-top:30px">${nuvi(96, "mascote")}<h1 class="serif" style="font-size:2rem;color:#2c2440">Quem vai conhecer?</h1><p style="color:#6d6380;margin:6px 0 20px">Na demonstração nada fica salvo na nuvem.</p></div><div class="vidro" style="background:rgba(255,249,242,.6)"><div class="grade2"><button class="btn2" data-demo="familia" style="margin:0;background:#fff8f0;color:#2c2440">👨‍👩‍👧 Mãe ou pai</button><button class="btn2" data-demo="prof" style="margin:0;background:#fff8f0;color:#2c2440">🍎 Professor(a)</button></div></div><button class="btn2" data-auth="entrar" style="background:transparent;color:#3d3452">← Voltar</button></div>`;
@@ -3210,11 +3498,11 @@
           r.querySelectorAll("[data-auth]").forEach((b) => (b.onclick = () => ((V.auth = b.dataset.auth), render())));
           r.querySelectorAll("[data-demo]").forEach((b) => (b.onclick = () => {
             V.papel = b.dataset.demo;
-            S.user = { nome: "Visitante", email: "", papel: V.papel, demo: true };
+            S.user = { nome: "Visitante", email: "", papel: V.papel, demo: true, onboard: true };
             V.auth = null;
             salvar();
             V.tela = V.papel === "familia" ? "perfil" : "hoje";
-            render();
+            chuvaDeNuvens(render, "Oi! Vamos conhecer?");
           }));
         }
         /* mensagens do Supabase em português */
@@ -4200,80 +4488,141 @@
                 all(".papel", (x) => (x.style.boxShadow = x === b ? "0 0 0 2px #3d3452 inset" : ""));
               }),
           );
-          all("[data-auth]", (b) => (b.onclick = () => ((V.auth = b.dataset.auth), (V.msgAuth = null), render())));
+          all("[data-auth]", (b) => (b.onclick = () => lgModo(b.dataset.auth)));
+          /* Nuvi reage: segue o e-mail com os olhos, fecha na senha, espia se mostrar a senha */
+          const nv = document.querySelector(".lg .nv");
+          if (nv) {
+            const olhar = (x, y) => (nv.style.setProperty("--ox", x + "px"), nv.style.setProperty("--oy", y + "px"));
+            document.querySelectorAll(".lg input:not([type=password]):not([type=checkbox]), .lg select").forEach((i) => {
+              const seg = () => olhar(Math.min((i.value || "").length / 26, 1) * 7 - 3.5, 2.2);
+              i.addEventListener("input", seg);
+              i.addEventListener("focus", seg);
+              i.addEventListener("blur", () => olhar(0, 0));
+            });
+            document.querySelectorAll(".lg .senha-w input").forEach((i) => {
+              i.addEventListener("focus", () => nv.classList.toggle("fecha", i.type === "password") || nv.classList.toggle("espia", i.type === "text"));
+              i.addEventListener("blur", () => setTimeout(() => {
+                if (!document.activeElement || !document.activeElement.closest(".senha-w")) nv.classList.remove("fecha", "espia");
+              }, 60));
+            });
+          }
           all("[data-olho]", (b) => (b.onclick = () => {
             const i = $(b.dataset.olho);
             i.type = i.type === "password" ? "text" : "password";
             b.setAttribute("aria-label", i.type === "password" ? "Mostrar senha" : "Esconder senha");
             b.classList.toggle("on", i.type === "text");
+            const nv = document.querySelector(".lg .nv");
+            if (nv) nv.classList.toggle("espia", i.type === "text"), nv.classList.toggle("fecha", i.type === "password");
+            i.focus();
           }));
           const semNuvem = () => (SB ? false : (aviso("Sem conexão com o servidor agora. Tente de novo ou use o modo demonstração."), true));
           on("f-entrar", async (e) => {
             e.preventDefault();
             const email = $("a-email").value.trim().toLowerCase(),
               senha = $("a-senha").value;
-            if (!emailBom(email)) return aviso("Digite um e-mail válido.");
-            if (!senha) return aviso("Digite sua senha.");
+            if (!emailBom(email)) return falha("Digite um e-mail válido.");
+            if (!senha) return falha("Digite sua senha.");
             if (semNuvem()) return;
+            const lembrar = !$("a-lembrar") || $("a-lembrar").checked;
+            localStorage.setItem("reviso-lembrar", lembrar ? "1" : "0");
+            sessionStorage.setItem("reviso-aberto", "1");
             ocupado("b-entrar", true, "Entrando…");
+            V.festa = true;
             const { error } = await SB.auth.signInWithPassword({ email, password: senha });
             ocupado("b-entrar", false);
-            if (error) return aviso(erroConta(error));
+            if (error) {
+              V.festa = false;
+              return falha(erroConta(error));
+            }
+            nuviFaz("feliz");
             // o resto acontece em aoEntrar (carrega a conta e abre o app)
           }, "onsubmit");
           on("f-cadastro", async (e) => {
             e.preventDefault();
-            const nome = $("a-nome").value.trim(),
-              email = $("a-email").value.trim().toLowerCase(),
+            const email = $("a-email").value.trim().toLowerCase(),
               senha = $("a-senha").value,
               senha2 = $("a-senha2").value;
-            if (!V.papel) return aviso("Escolha: mãe ou pai, ou professor(a).");
-            if (!nome) return aviso("Digite seu nome.");
-            if (!emailBom(email)) return aviso("Digite um e-mail válido.");
-            if (!senhaBoa(senha)) return aviso("Senha fraca: use pelo menos 8 caracteres, com letras e números.");
-            if (senha !== senha2) return aviso("As duas senhas não estão iguais.");
+            if (!emailBom(email)) return falha("Digite um e-mail válido.");
+            if (!senhaBoa(senha)) return falha("Senha fraca: use pelo menos 8 caracteres, com letras e números.");
+            if (senha !== senha2) return falha("As duas senhas não estão iguais.");
             if (semNuvem()) return;
-            localStorage.setItem("reviso-pend", JSON.stringify({ nome, papel: V.papel }));
             ocupado("b-cadastro", true, "Criando sua conta…");
-            const { data, error } = await SB.auth.signUp({ email, password: senha, options: { emailRedirectTo: voltaApp(), data: { nome, papel: V.papel } } });
+            const { data, error } = await SB.auth.signUp({ email, password: senha, options: { emailRedirectTo: voltaApp() } });
             ocupado("b-cadastro", false);
-            if (error) return aviso(erroConta(error));
+            if (error) return falha(erroConta(error));
             if (data && data.user && Array.isArray(data.user.identities) && !data.user.identities.length)
-              return aviso("Esse e-mail já tem conta. Toque em “Já tenho conta” ou recupere a senha.");
-            if (data && data.session) return; // confirmação desligada: já entrou
-            V.auth = "enviado";
-            V.msgAuth = { tit: "Falta só confirmar", txt: `Mandamos um link para <b>${esc(email)}</b>. Abra o link para confirmar o e-mail e entrar. Depois, é só usar seu e-mail e senha.` };
-            render();
+              return falha("Esse e-mail já tem conta. Toque em “Entrar” ou recupere a senha.");
+            if (data && data.session) {
+              V.festa = true;
+              nuviFaz("feliz");
+              return;
+            }
+            V.msgAuth = { tit: "Falta só confirmar", txt: `Mandamos um link para <b>${esc(email)}</b>. Abra o link para confirmar o e-mail e entrar.` };
+            lgModo("enviado");
+            $("lg-sub").innerHTML = "";
+            document.querySelector("#lg-corpo .sub").innerHTML = V.msgAuth.txt;
           }, "onsubmit");
           on("f-esqueci", async (e) => {
             e.preventDefault();
             const email = $("a-email").value.trim().toLowerCase();
-            if (!emailBom(email)) return aviso("Digite o e-mail da sua conta.");
+            if (!emailBom(email)) return falha("Digite o e-mail da sua conta.");
             if (semNuvem()) return;
             ocupado("b-esqueci", true, "Mandando…");
             const { error } = await SB.auth.resetPasswordForEmail(email, { redirectTo: voltaApp() });
             ocupado("b-esqueci", false);
-            if (error) return aviso(erroConta(error));
-            V.auth = "enviado";
+            if (error) return falha(erroConta(error));
             V.msgAuth = { tit: "Confira seu e-mail", txt: `Se <b>${esc(email)}</b> tiver conta na Revisô, chega um link para criar uma senha nova. Abra o link neste aparelho.` };
-            render();
+            lgModo("enviado");
+            document.querySelector("#lg-corpo .sub").innerHTML = V.msgAuth.txt;
           }, "onsubmit");
           on("f-nova", async (e) => {
             e.preventDefault();
             const senha = $("a-senha").value,
               senha2 = $("a-senha2").value;
-            if (!senhaBoa(senha)) return aviso("Senha fraca: use pelo menos 8 caracteres, com letras e números.");
-            if (senha !== senha2) return aviso("As duas senhas não estão iguais.");
+            if (!senhaBoa(senha)) return falha("Senha fraca: use pelo menos 8 caracteres, com letras e números.");
+            if (senha !== senha2) return falha("As duas senhas não estão iguais.");
             ocupado("b-nova", true, "Salvando…");
             const { error } = await SB.auth.updateUser({ password: senha });
             ocupado("b-nova", false);
-            if (error) return aviso(erroConta(error));
+            if (error) return falha(erroConta(error));
+            V.festa = true;
             V.recuperando = false;
             V.auth = null;
             aviso("Senha nova salva!");
             if (SESSAO) aoEntrar(SESSAO, true);
             else render();
           }, "onsubmit");
+          all("[data-qpapel]", (b) => (b.onclick = () => {
+            V.q.papel = b.dataset.qpapel;
+            V.q.passo = 2;
+            render();
+          }));
+          all("[data-qvolta]", (b) => (b.onclick = () => {
+            if ($("q-nome")) (V.q.nome = $("q-nome").value.trim()), (V.q.idade = $("q-idade").value);
+            if ($("q-filho")) V.q.filho = $("q-filho").value.trim();
+            if ($("q-escola")) V.q.escola = $("q-escola").value.trim();
+            V.q.passo--;
+            render();
+          }));
+          on("f-q2", (e) => {
+            e.preventDefault();
+            const nome = $("q-nome").value.trim().replace(/\s+/g, " "),
+              idade = +$("q-idade").value;
+            if (nome.length < 2) return falha("Digite seu nome.");
+            if (!idade || idade < 12 || idade > 100) return falha("Digite sua idade (só o número).");
+            V.q.nome = nome;
+            V.q.idade = idade;
+            V.q.passo = 3;
+            render();
+          }, "onsubmit");
+          on("f-q3", (e) => {
+            e.preventDefault();
+            V.q.serie = $("q-serie").value;
+            if ($("q-filho")) V.q.filho = $("q-filho").value.trim();
+            if ($("q-escola")) V.q.escola = $("q-escola").value.trim();
+            concluirQuestionario();
+          }, "onsubmit");
+          all("[data-qpular]", (b) => (b.onclick = () => ((V.q.filho = ""), concluirQuestionario())));
           on("criar-conta", () => {
             V.criarConta = true;
             V.auth = "cadastro";
