@@ -1,0 +1,590 @@
+{
+ "versao": "2026-12-04",
+ "aviso": "Conteúdo inicial para revisão pedagógica. Códigos da BNCC conferidos contra a base oficial completa (bncc.dev / MEC).",
+ "novidades": [
+  {
+   "titulo": "Computação agora faz parte da Base",
+   "publico": "todos",
+   "texto": "Desde 2022 a BNCC ganhou um complemento de Computação, com três eixos: pensamento computacional, mundo digital e cultura digital. Na prática, seu filho vai aprender a organizar passos para resolver problemas, entender como a internet e os dados funcionam e usar a tecnologia com ética, do Infantil ao Ensino Médio.",
+   "fonte": "Parecer CNE/CEB nº 2/2022 e Resolução CNE/CEB nº 1/2022"
+  },
+  {
+   "titulo": "Educação Digital e Midiática nas escolas a partir de 2026",
+   "publico": "todos",
+   "texto": "As redes de ensino tiveram até o fim de 2025 para atualizar os currículos. Em 2026 começa a implementação da Educação Digital e Midiática: checar notícias, entender algoritmos, proteger dados pessoais e conviver bem nas redes passam a ser conteúdos da escola.",
+   "fonte": "Resolução CNE/CEB nº 2/2025"
+  },
+  {
+   "titulo": "Educação digital é lei",
+   "publico": "todos",
+   "texto": "A Política Nacional de Educação Digital determina que o letramento digital e o ensino de computação, programação e robótica sejam componente curricular do Ensino Fundamental e do Ensino Médio.",
+   "fonte": "Lei nº 14.533/2023 (PNED)"
+  },
+  {
+   "titulo": "Alfabetização até o fim do 2º ano",
+   "publico": "pais",
+   "texto": "A BNCC espera que a criança esteja alfabetizada até o fim do 2º ano do Ensino Fundamental. Por isso, no 1º e no 2º ano, ler e escrever palavras e pequenos textos é o foco principal. Atividades curtas e diárias em casa ajudam muito.",
+   "fonte": "BNCC (MEC, 2018)"
+  },
+  {
+   "titulo": "Inteligência artificial como conteúdo",
+   "publico": "professores",
+   "texto": "O MEC publicou orientações que tratam a IA de três jeitos: como objeto de conhecimento (o que é e como funciona), como recurso educativo e no ensino com IA, articulado à BNCC Computação e à Educação Digital e Midiática.",
+   "fonte": "MEC, Escolas Conectadas: orientações sobre IA"
+  },
+  {
+   "titulo": "Arte ganha diretrizes complementares",
+   "publico": "professores",
+   "texto": "O Conselho Nacional de Educação discute diretrizes para o ensino e a aprendizagem de Arte em complemento à BNCC. Vale acompanhar: podem mudar o planejamento de Arte nos próximos anos letivos.",
+   "fonte": "Pauta do CNE, fevereiro de 2026"
+  }
+ ],
+ "aulas": [
+  {
+   "id": "a01",
+   "serie": "1º ano",
+   "materia": "Português",
+   "titulo": "Caça-sons: a letra inicial do meu nome",
+   "bncc": [
+    "EF01LP07",
+    "EF01LP08"
+   ],
+   "duracao": "50 min",
+   "objetivos": [
+    "Perceber que as palavras são formadas por sons",
+    "Relacionar o som inicial de palavras à letra correspondente"
+   ],
+   "materiais": [
+    "Crachás com os nomes da turma",
+    "Figuras de objetos",
+    "Cartões com letras móveis"
+   ],
+   "etapas": [
+    {
+     "nome": "Roda de nomes",
+     "min": 10,
+     "texto": "Cada criança diz o próprio nome batendo palmas nas sílabas. A professora pergunta: com que som começa o seu nome?"
+    },
+    {
+     "nome": "Caça-sons",
+     "min": 20,
+     "texto": "Em duplas, as crianças procuram figuras que começam com o mesmo som do próprio nome e colam ao lado do crachá."
+    },
+    {
+     "nome": "Letra móvel",
+     "min": 15,
+     "texto": "Montam com letras móveis o próprio nome e uma palavra da figura escolhida; a professora circula corrigindo a escrita."
+    },
+    {
+     "nome": "Fechamento",
+     "min": 5,
+     "texto": "Mural coletivo: 'palavras que começam como o meu nome'."
+    }
+   ],
+   "avaliacao": "Observação: a criança identifica o som inicial e escolhe a letra correta em pelo menos 2 de 3 palavras.",
+   "adaptacao": "Para quem ainda não reconhece letras: trabalhar só com o som inicial e a figura, usando o crachá como apoio.",
+   "casa": "Encontrar em casa três objetos que começam com a mesma letra do próprio nome."
+  },
+  {
+   "id": "a02",
+   "serie": "1º ano",
+   "materia": "Matemática",
+   "titulo": "Quantos tem? Contagem com objetos da sala",
+   "bncc": [
+    "EF01MA01"
+   ],
+   "duracao": "50 min",
+   "objetivos": [
+    "Usar números naturais para indicar quantidade",
+    "Comparar quantidades (mais, menos, igual)"
+   ],
+   "materiais": [
+    "Tampinhas, lápis, blocos",
+    "Fichas numeradas de 0 a 20"
+   ],
+   "etapas": [
+    {
+     "nome": "Conversa inicial",
+     "min": 10,
+     "texto": "Onde vemos números? Listar com a turma (relógio, calendário, preços)."
+    },
+    {
+     "nome": "Estações de contagem",
+     "min": 25,
+     "texto": "Em grupos, contam objetos de caixas e colocam a ficha com o número certo; trocam de caixa ao sinal."
+    },
+    {
+     "nome": "Mais ou menos",
+     "min": 10,
+     "texto": "Comparam duas caixas e dizem qual tem mais, explicando como descobriram."
+    },
+    {
+     "nome": "Registro",
+     "min": 5,
+     "texto": "Desenham a caixa preferida e escrevem a quantidade."
+    }
+   ],
+   "avaliacao": "Registro do desenho com a quantidade correta e explicação oral da comparação.",
+   "adaptacao": "Quantidades até 10 com material concreto para quem precisar; até 20 para quem avançar.",
+   "casa": "Contar quantos pratos, copos e talheres há na mesa do jantar."
+  },
+  {
+   "id": "a03",
+   "serie": "2º ano",
+   "materia": "Ciências",
+   "titulo": "Do que são feitos os objetos?",
+   "bncc": [
+    "EF02CI01"
+   ],
+   "duracao": "50 min",
+   "objetivos": [
+    "Identificar materiais de que são feitos objetos do dia a dia",
+    "Relacionar o material ao uso do objeto"
+   ],
+   "materiais": [
+    "Objetos de plástico, metal, madeira, vidro (seguros) e tecido",
+    "Tabela para registro"
+   ],
+   "etapas": [
+    {
+     "nome": "Mistério",
+     "min": 10,
+     "texto": "Objetos dentro de um saco: a criança tateia e tenta adivinhar o material."
+    },
+    {
+     "nome": "Classificação",
+     "min": 20,
+     "texto": "Em grupos, separam os objetos por material e completam a tabela."
+    },
+    {
+     "nome": "Por que assim?",
+     "min": 15,
+     "texto": "Discussão: por que a panela é de metal e o cabo é de plástico ou madeira?"
+    },
+    {
+     "nome": "Fechamento",
+     "min": 5,
+     "texto": "Cada grupo apresenta um objeto e explica o material."
+    }
+   ],
+   "avaliacao": "Tabela preenchida e explicação de ao menos um uso relacionado ao material.",
+   "adaptacao": "Usar fotos grandes e palavras-chave para crianças em processo de alfabetização.",
+   "casa": "Fotografar ou desenhar 3 objetos da cozinha e dizer do que são feitos."
+  },
+  {
+   "id": "a04",
+   "serie": "3º ano",
+   "materia": "Geografia",
+   "titulo": "Meu bairro no mapa",
+   "bncc": [
+    "EF03GE01"
+   ],
+   "duracao": "2 aulas de 50 min",
+   "objetivos": [
+    "Representar o caminho casa-escola",
+    "Usar pontos de referência e legenda simples"
+   ],
+   "materiais": [
+    "Papel kraft",
+    "Canetinhas",
+    "Mapa impresso do entorno da escola"
+   ],
+   "etapas": [
+    {
+     "nome": "O que eu vejo no caminho",
+     "min": 15,
+     "texto": "Cada criança conta 3 lugares que passa no caminho para a escola."
+    },
+    {
+     "nome": "Croqui individual",
+     "min": 30,
+     "texto": "Desenham o caminho com pontos de referência e criam símbolos."
+    },
+    {
+     "nome": "Legenda",
+     "min": 20,
+     "texto": "Explicar o que é legenda e criar uma comum para a turma."
+    },
+    {
+     "nome": "Mapa coletivo",
+     "min": 35,
+     "texto": "No papel kraft, montam o mapa do entorno da escola com a legenda."
+    }
+   ],
+   "avaliacao": "Croqui com início, fim, 3 pontos de referência e legenda.",
+   "adaptacao": "Oferecer adesivos de símbolos prontos.",
+   "casa": "Com a família, observar o caminho e acrescentar um ponto de referência ao croqui."
+  },
+  {
+   "id": "a05",
+   "serie": "4º ano",
+   "materia": "Matemática",
+   "titulo": "Frações na receita de bolo",
+   "bncc": [
+    "EF04MA09"
+   ],
+   "duracao": "50 min",
+   "objetivos": [
+    "Reconhecer frações unitárias (1/2, 1/3, 1/4, 1/5, 1/10)",
+    "Usar frações para representar partes de um todo"
+   ],
+   "materiais": [
+    "Receita impressa",
+    "Círculos de papel para recortar",
+    "Copos medidores (opcional)"
+   ],
+   "etapas": [
+    {
+     "nome": "A receita",
+     "min": 10,
+     "texto": "Leitura de uma receita com 1/2 xícara e 1/4 de colher. O que significam esses números?"
+    },
+    {
+     "nome": "Pizza de papel",
+     "min": 20,
+     "texto": "Recortar círculos em 2, 3, 4 e 5 partes iguais e nomear cada parte."
+    },
+    {
+     "nome": "Comparação",
+     "min": 15,
+     "texto": "Qual pedaço é maior: 1/2 ou 1/4? Por quê? Montar a fila de frações."
+    },
+    {
+     "nome": "Fechamento",
+     "min": 5,
+     "texto": "Escrever uma frase usando uma fração do dia a dia."
+    }
+   ],
+   "avaliacao": "Lista com 4 frações representadas corretamente e comparação justificada.",
+   "adaptacao": "Usar apenas 1/2 e 1/4 com material concreto.",
+   "casa": "Reescrever a receita para fazer metade do bolo."
+  },
+  {
+   "id": "a06",
+   "serie": "5º ano",
+   "materia": "Ciências",
+   "titulo": "Ciclo da água num saco plástico",
+   "bncc": [
+    "EF05CI02"
+   ],
+   "duracao": "50 min + observação",
+   "objetivos": [
+    "Explicar as etapas do ciclo hidrológico",
+    "Relacionar o ciclo à vida no planeta"
+   ],
+   "materiais": [
+    "Saco plástico com fecho",
+    "Água com corante azul",
+    "Fita adesiva",
+    "Canetinha"
+   ],
+   "etapas": [
+    {
+     "nome": "Pergunta",
+     "min": 10,
+     "texto": "Para onde vai a água da poça depois da chuva?"
+    },
+    {
+     "nome": "Montagem",
+     "min": 15,
+     "texto": "Desenhar sol e nuvens no saco, colocar água e colar na janela ensolarada."
+    },
+    {
+     "nome": "Previsões",
+     "min": 15,
+     "texto": "Registrar o que deve acontecer em 2 horas e no dia seguinte."
+    },
+    {
+     "nome": "Observação",
+     "min": 10,
+     "texto": "Retomar no dia seguinte: gotas no alto (condensação) e escorrendo (precipitação)."
+    }
+   ],
+   "avaliacao": "Esquema do ciclo com evaporação, condensação e precipitação explicadas.",
+   "adaptacao": "Esquema com lacunas e palavras para completar.",
+   "casa": "Observar o espelho do banheiro após o banho e explicar por que embaça."
+  },
+  {
+   "id": "a07",
+   "serie": "6º ano",
+   "materia": "História",
+   "titulo": "Linha do tempo da minha família",
+   "bncc": [
+    "EF06HI01"
+   ],
+   "duracao": "2 aulas de 50 min",
+   "objetivos": [
+    "Compreender as noções de tempo e periodização",
+    "Relacionar história pessoal e história do Brasil"
+   ],
+   "materiais": [
+    "Fotos ou relatos familiares",
+    "Fita de papel",
+    "Cartões de acontecimentos históricos"
+   ],
+   "etapas": [
+    {
+     "nome": "Tempo de quem?",
+     "min": 20,
+     "texto": "Diferença entre tempo do relógio, tempo da natureza e tempo histórico."
+    },
+    {
+     "nome": "Entrevista",
+     "min": 20,
+     "texto": "Roteiro de entrevista com um familiar mais velho (feito em casa previamente)."
+    },
+    {
+     "nome": "Linha do tempo",
+     "min": 40,
+     "texto": "Cada estudante monta a linha com 5 fatos da família e 3 fatos do Brasil no mesmo período."
+    },
+    {
+     "nome": "Galeria",
+     "min": 20,
+     "texto": "Exposição e conversa: o que mudou e o que permaneceu?"
+    }
+   ],
+   "avaliacao": "Linha do tempo com escala, datas e relação entre fatos pessoais e nacionais.",
+   "adaptacao": "Linha do tempo pré-marcada por décadas.",
+   "casa": "Entrevistar um familiar com o roteiro da aula."
+  },
+  {
+   "id": "a08",
+   "serie": "7º ano",
+   "materia": "Português",
+   "titulo": "Isso é verdade? Checagem de notícias",
+   "bncc": [
+    "EF67LP03",
+    "EF69LP03"
+   ],
+   "duracao": "50 min",
+   "objetivos": [
+    "Diferenciar fato de opinião",
+    "Aplicar passos de checagem de informação"
+   ],
+   "materiais": [
+    "3 notícias impressas (uma falsa)",
+    "Celular ou computador (opcional)"
+   ],
+   "etapas": [
+    {
+     "nome": "Manchetes",
+     "min": 10,
+     "texto": "Votação: qual destas manchetes é falsa?"
+    },
+    {
+     "nome": "Checklist",
+     "min": 15,
+     "texto": "Construir com a turma: quem publicou, quando, outras fontes, a imagem é original?"
+    },
+    {
+     "nome": "Investigação",
+     "min": 20,
+     "texto": "Em grupos, aplicam o checklist às notícias e justificam a conclusão."
+    },
+    {
+     "nome": "Fechamento",
+     "min": 5,
+     "texto": "Combinado da turma: antes de compartilhar, checar."
+    }
+   ],
+   "avaliacao": "Checklist preenchido com justificativa para cada notícia.",
+   "adaptacao": "Notícias com texto curto e vocabulário glosado.",
+   "casa": "Checar uma mensagem recebida pela família e contar como fez."
+  },
+  {
+   "id": "a09",
+   "serie": "8º ano",
+   "materia": "Ciências",
+   "titulo": "Energia da minha casa: renovável ou não?",
+   "bncc": [
+    "EF08CI01"
+   ],
+   "duracao": "50 min",
+   "objetivos": [
+    "Classificar fontes de energia em renováveis e não renováveis",
+    "Discutir o uso consciente de energia"
+   ],
+   "materiais": [
+    "Conta de luz (cópia)",
+    "Cartões de fontes de energia",
+    "Mapa do Brasil"
+   ],
+   "etapas": [
+    {
+     "nome": "De onde vem a luz?",
+     "min": 10,
+     "texto": "Seguir o caminho da energia da usina até a tomada."
+    },
+    {
+     "nome": "Classificação",
+     "min": 15,
+     "texto": "Em grupos, classificar cartões (hidrelétrica, solar, eólica, petróleo, carvão, biomassa)."
+    },
+    {
+     "nome": "Na conta de luz",
+     "min": 15,
+     "texto": "Ler a conta: consumo em kWh e bandeira tarifária."
+    },
+    {
+     "nome": "Plano de economia",
+     "min": 10,
+     "texto": "Cada grupo propõe 3 ações de economia em casa."
+    }
+   ],
+   "avaliacao": "Tabela de classificação correta e plano com justificativas.",
+   "adaptacao": "Cartões com imagens e frases curtas.",
+   "casa": "Anotar o consumo da conta de luz de casa e uma ação de economia."
+  },
+  {
+   "id": "a10",
+   "serie": "9º ano",
+   "materia": "Matemática",
+   "titulo": "Pitágoras na quadra da escola",
+   "bncc": [
+    "EF09MA13"
+   ],
+   "duracao": "2 aulas de 50 min",
+   "objetivos": [
+    "Verificar a relação de Pitágoras",
+    "Aplicar o teorema para calcular distâncias"
+   ],
+   "materiais": [
+    "Trena ou barbante",
+    "Giz",
+    "Calculadora"
+   ],
+   "etapas": [
+    {
+     "nome": "Problema",
+     "min": 10,
+     "texto": "Qual a distância em diagonal da quadra? Dá para medir sem atravessar?"
+    },
+    {
+     "nome": "Triângulo 3-4-5",
+     "min": 30,
+     "texto": "No chão, marcar triângulos com lados 3, 4 e 5 metros e verificar o ângulo reto."
+    },
+    {
+     "nome": "Generalização",
+     "min": 30,
+     "texto": "Construir quadrados sobre os lados no papel quadriculado e comparar áreas."
+    },
+    {
+     "nome": "Aplicação",
+     "min": 30,
+     "texto": "Calcular a diagonal da quadra e conferir com a trena."
+    }
+   ],
+   "avaliacao": "Relatório com medidas, cálculo e comparação entre medido e calculado.",
+   "adaptacao": "Calculadora e tabela de quadrados disponível.",
+   "casa": "Calcular a diagonal da tela da TV ou do celular a partir da largura e altura."
+  },
+  {
+   "id": "a11",
+   "serie": "1ª série EM",
+   "materia": "Matemática",
+   "titulo": "Função afim na conta do celular",
+   "bncc": [
+    "EM13MAT302",
+    "EM13MAT401"
+   ],
+   "duracao": "50 min",
+   "objetivos": [
+    "Modelar situações com função afim",
+    "Interpretar coeficiente angular e linear"
+   ],
+   "materiais": [
+    "Planos de celular fictícios",
+    "Papel milimetrado ou planilha"
+   ],
+   "etapas": [
+    {
+     "nome": "Qual plano?",
+     "min": 10,
+     "texto": "Dois planos: fixo + valor por GB extra. Qual compensa?"
+    },
+    {
+     "nome": "Tabela e lei",
+     "min": 15,
+     "texto": "Montar tabelas e escrever a lei de cada função."
+    },
+    {
+     "nome": "Gráfico",
+     "min": 15,
+     "texto": "Representar no mesmo plano e encontrar o ponto de encontro."
+    },
+    {
+     "nome": "Decisão",
+     "min": 10,
+     "texto": "Cada dupla recomenda um plano para 3 perfis de uso."
+    }
+   ],
+   "avaliacao": "Leis corretas, gráfico e justificativa da recomendação.",
+   "adaptacao": "Planilha com fórmulas parcialmente prontas.",
+   "casa": "Comparar dois planos reais de internet ou celular da família."
+  },
+  {
+   "id": "a12",
+   "serie": "3ª série EM",
+   "materia": "Computação",
+   "titulo": "Como a IA aprende? Algoritmos e vieses",
+   "bncc": [
+    "EM13CO10"
+   ],
+   "duracao": "2 aulas de 50 min",
+   "objetivos": [
+    "Explicar de forma simples como modelos aprendem com dados",
+    "Identificar vieses e discutir uso ético da IA"
+   ],
+   "materiais": [
+    "Cartões de dados (fotos ou descrições)",
+    "Quadro"
+   ],
+   "etapas": [
+    {
+     "nome": "Treinando a turma",
+     "min": 25,
+     "texto": "Atividade desplugada: a turma 'aprende' a classificar cartões a partir de exemplos, como um modelo."
+    },
+    {
+     "nome": "Dados enviesados",
+     "min": 25,
+     "texto": "Repetir com um conjunto de exemplos desbalanceado e observar os erros."
+    },
+    {
+     "nome": "Casos reais",
+     "min": 30,
+     "texto": "Analisar notícias sobre vieses em sistemas automáticos."
+    },
+    {
+     "nome": "Carta de princípios",
+     "min": 20,
+     "texto": "A turma escreve 5 princípios para o uso de IA na escola."
+    }
+   ],
+   "avaliacao": "Carta de princípios e explicação, em grupo, de como o viés surgiu na atividade.",
+   "adaptacao": "Roteiro guiado com perguntas para cada etapa.",
+   "casa": "Perguntar a uma IA sobre um tema e checar a resposta em duas fontes confiáveis."
+  }
+ ],
+ "alunos": [
+  {
+   "id": "ap-5-ci",
+   "tipo": "apostila",
+   "titulo": "Matéria, água e vida",
+   "serie": "5º ano",
+   "materia": "Ciências",
+   "paginas": 34,
+   "arquivo": "apostilas/5ano-ciencias.json",
+   "temas": [
+    "Do que as coisas são feitas",
+    "A viagem da água",
+    "Plantas que protegem a água",
+    "Água no dia a dia",
+    "Consumo consciente e reciclagem",
+    "Como o corpo se alimenta"
+   ]
+  }
+ ]
+}

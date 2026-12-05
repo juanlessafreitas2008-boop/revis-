@@ -1,0 +1,56 @@
+/* Cores em papéis (nunca pelo nome), tipografia e tamanhos. Trocar a paleta é mudar só este arquivo
+   (e as duas cores do tema no <head> do index.html: névoa #f6d9bf e céu #3a3a78).
+   Céu de fim de tarde + marca em azul-marinho. Os tons da cena saem dos papéis por color-mix. */
+:root {
+  --cor-ceu-1: #3a3a78;
+  --cor-ceu-2: #5b4a8c;
+  --cor-ceu-3: #a46a8e;
+  --cor-ceu-4: #dc9a86;
+  --cor-ceu-5: #f0c7a2;
+  --cor-nevoa: #f6d9bf;
+  --cor-sol: #ffd7a8;
+  --cor-papel: #fff6ec;
+  --cor-papel-2: #f4e6d8;
+  --cor-tinta: #16213f;
+  --cor-tinta-2: #4a5472;
+  --cor-serra: color-mix(in srgb, var(--cor-ceu-3) 55%, var(--cor-ceu-4));
+  --cor-clarao: color-mix(in srgb, var(--cor-sol) 55%, var(--cor-ceu-5));
+  --cor-bruma: color-mix(in srgb, var(--cor-nevoa) 70%, var(--cor-ceu-5));
+  --cor-bruma-funda: color-mix(in srgb, var(--cor-ceu-5) 80%, var(--cor-ceu-4));
+  --cor-bruma-frente: color-mix(
+    in srgb,
+    var(--cor-ceu-5) 70%,
+    var(--cor-ceu-4)
+  );
+  --cor-bruma-pe: color-mix(in srgb, var(--cor-ceu-5) 85%, var(--cor-ceu-4));
+  --cor-nevoa-quente: color-mix(
+    in srgb,
+    var(--cor-nevoa) 50%,
+    var(--cor-papel)
+  );
+  --cor-ceu-sombra: color-mix(in srgb, var(--cor-ceu-2) 60%, var(--cor-ceu-3));
+  --cor-sombra: var(--cor-tinta);
+  --cor-halo: var(--cor-tinta);
+  --grotesca: "Archivo Variable", "Helvetica Neue", Arial, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --t-marca: min(17.6vw, 31svh);
+  --t-titulo: clamp(2rem, 4.4vw, 4.6rem);
+  --t-texto: clamp(1rem, 1.38vw, 1.4rem);
+  --t-nav: 0.9rem;
+  --t-hud: 0.78rem;
+  --t-micro: 0.72rem;
+  --sombra-texto: 0 1px 2px
+      color-mix(in srgb, var(--cor-tinta) 32%, transparent),
+    0 2px 18px color-mix(in srgb, var(--cor-tinta) 55%, transparent);
+  --margem: clamp(16px, 2.3vw, 40px);
+  --suave: cubic-bezier(0.22, 1, 0.36, 1);
+}
+@media (max-width: 760px) {
+  :root {
+    --t-marca: 29vw;
+    --t-texto: 1.02rem;
+    --t-hud: 0.75rem;
+    --t-micro: 0.75rem;
+    --t-nav: 0.8rem;
+  }
+}

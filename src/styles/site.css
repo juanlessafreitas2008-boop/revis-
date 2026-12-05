@@ -1,0 +1,8 @@
+/* Folha única do site, ligada por <link> no index.html. Ordem: fontes, tokens, base e uma folha por seção. */
+@import './fonts.css';
+@import './tokens.css';
+@import './base.css';
+@import '../sections/nav.css';
+@import '../sections/hero.css';
+@import '../sections/fecho.css';
+@import '../sections/lp.css';

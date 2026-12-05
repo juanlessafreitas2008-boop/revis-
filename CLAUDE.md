@@ -1,0 +1,84 @@
+# Guia do projeto · Revisô
+
+(Mesmo conteúdo serve como `AGENTS.md` para Codex/Cursor.) Leia também `docs/CONTEXTO-REVISO.md`: produto, preços, decisões e próximos passos.
+
+Site + app do **Revisô**: revisões escolares novas a partir da foto (famílias) e materiais BNCC/ABNT (professores). Landing feita em **Vite sem framework** (HTML, CSS e JS puros) + **GSAP** na entrada; o app é **um arquivo HTML único** em `public/app/`.
+
+## Rodar
+```
+npm install
+npm run dev      # http://localhost:5190
+npm run build    # gera dist/ (sobe em qualquer hospedagem estática, inclusive subpasta: base './')
+npm run preview
+```
+Versões travadas: vite 8.3.3, gsap 3.15.0, @fontsource-variable/archivo 5.3.0, @fontsource/ibm-plex-mono 5.3.0. Não rodar `npm audit fix --force`.
+
+## Estrutura
+| caminho | o que é |
+|---|---|
+| `index.html` | só o `<head>` (tema, estilo crítico, `<link>` do CSS, `<script>` do main.js) e a ordem das seções (`<!-- @secao nome -->`) |
+| `vite.config.js` | plugin `secoes`: troca cada `<!-- @secao nome -->` por `src/sections/nome.html` |
+| `src/sections/nav.html` + `nav.css` | barra de links (some ao descer, volta ao subir) |
+| `src/sections/hero.html` + `hero.css` | palco preso com as camadas (céu/serra, nuvens de longe, horizonte, **ilha da escolinha**, frente, sombra, muro, véu), nome "Revisô" + Nuvi, parágrafo, botão, dica, HUD. O `<svg>` no topo define a logo `#nuvem-reviso` |
+| `src/sections/landing.html` + `lp.css` | segunda parte: Como funciona, Professores, Planos (lançamento + Essencial/Pro), Teste grátis, rodapé, com **nuvens derivando** atrás |
+| `src/sections/simbolos.html` | ícones SVG da segunda parte + script do teste grátis |
+| `src/sections/fecho.css` | estilos-base da 1ª seção depois do hero (classe `.fecho`; o hero faz ela subir sobre o fim do palco) |
+| `src/styles/site.css` | folha única (por `@import`): fonts, tokens, base, nav, hero, fecho, lp |
+| `src/styles/tokens.css` | **cores em papéis** (céu de fim de tarde, névoa, papel, tinta marinho), tipos, tamanhos |
+| `src/main.js` | ordem de montagem; importa os módulos de `src/motion/` |
+| `src/motion/*.js` | `grao` (ruído), `letras` (nome letra a letra + ajuste), `ilha`, `nuvens` (deriva em loop pelos atributos), `hud`, `entrada` (tabela `ENTRADA`), `palco` (parallax + saída, tabela `SAIDA`), `nav` |
+| `public/img/` | `ilha-escola.webp` (1261×1323, recorte transparente) e as nuvens `nuvem-1..7` (sem a 5) |
+| `public/app/index.html` | **app inteiro** (família, criança com PIN, professor), sem build: edite direto |
+| `public/app/biblioteca.json` | novidades da BNCC + aulas prontas (carrega só ao abrir a aba) |
+| `public/app/bncc.json` | **BNCC completa**: 1.617 habilidades oficiais (EF, EM e Computação), formato `{c, s:[séries], m:[matérias], d, u, o}`. Gerada a partir de **bncc-dados** (bncc.dev, mantido pela Profy, CC BY 4.0: dar o crédito, já está em Configurações do app) |
+| `public/app/apostilas/*.json` | apostilas da biblioteca (PDF pelo tipo `"apostila"` do modelo: estilo **editorial misto** na personalizada) |
+| `public/app/pdf/modelo.js` | **modelo único dos PDFs** (revisão, plano de aula, material do professor), versões *personalizada* (colagem: papel, jornal, estrelas, ondas e a Nuvi) e *simples* (família: papel branco com a Nuvi; professor: ABNT). Divide as páginas sozinho. Texturas: `papel.jpg`, `jornal.jpg` (carregam só ao gerar) |
+| `public/app/nuvi.json` | **Aprenda com a Nuvi** (aba LER da família): Nuvi Leituras (alfabetização), Nuvi Livros (10 historinhas) e Nuvi Projetos (férias). Gerado por `pdf/conteudo/nuvi_conteudo.py`; PDF pelo tipo `"ficha"` do modelo |
+| `public/vagas.json` | **contador de vagas do lançamento**: `vendidas` = número REAL vendido; `hoje` + `data` (AAAA-MM-DD) = vendas reais do dia, que mostram o aviso só naquele dia. Nunca inventar números (propaganda enganosa, CDC art. 37). Depois do pagamento, o servidor atualiza |
+| `public/exemplos/` | PDFs e prévias (WebP) do teste grátis da landing (exemplos prontos, não chamam a IA) |
+| `pdf/gerar_pdf.py` | gera PDFs em lote com o **mesmo** `modelo.js` do app: `python3 pdf/gerar_pdf.py pdf/conteudo/exemplo-revisao.json` → `pdf/saida/` (as duas versões). Exemplos de JSON em `pdf/conteudo/exemplo-*.json` |
+| `pdf/build.py` | gerador antigo das apostilas longas e do caderno de aulas (design editorial); prompts de produção em `pdf/PROMPTS-PRODUCAO.md` |
+| `docs/` | contexto do projeto e o prompt original da biblioteca Zênite (base do hero) |
+
+## Regras que não se quebram
+- **Site leve:** nada de imagem nova pesada; reaproveitar as nuvens; `loading="lazy"` fora do hero; ícones em SVG inline (nunca emoji no app).
+- **Nenhuma linha reta horizontal** aparecendo na saída do hero (camadas terminam em degradê ou são maiores que a tela).
+- **Um grão só**, por cima de tudo.
+- Só `transform` e `opacity` por quadro; deriva e flutuação em CSS; pausam fora da tela.
+- **Celular nunca rola para o lado** (`document.documentElement.scrollWidth` = largura da tela). Hover só dentro de `@media (hover: hover)`. Alvos de toque de 44 px.
+- `prefers-reduced-motion`: sem deriva, entrada, parallax e saída.
+- CSS nunca importado pelo JS (no dev a página pintaria crua).
+- Cores sempre pelos papéis do `tokens.css`.
+- **Fato não se inventa:** preços, prazos, números e depoimentos só os que o Juan deu. Códigos BNCC só da tabela (validar).
+
+## App (public/app/index.html)
+- Dados por enquanto no `localStorage` (chave `reviso2`); vai para o **Supabase** quando liberado.
+- IA: Gemini (`gemini-2.5-flash`), chave em Configurações; sem chave = modo demonstração com respostas de exemplo (objeto `DEMO`).
+- Fluxos: `ia.ler` (foto → questões), `ia.transformar` (ações por questão), `ia.ferias` (Estude mais), `ia.prof` (materiais ABNT), `revisar` (2ª passada), `blocoBNCC`/`validarBase` (BNCC orientando e validando).
+- Layout: celular = vidro claro; computador (≥1000 px) = painel ameixa/coral com laterais.
+- Ícones: símbolos `#i-*` no `<defs>`; o texto com emoji é trocado por ícone em `iconizar()` (mapa `EMO`).
+
+## PDFs (regras)
+- Um design só: mudou o visual, muda em `public/app/pdf/modelo.js` (o app e o `gerar_pdf.py` usam o mesmo arquivo).
+- A IA só escreve o conteúdo (JSON); o modelo faz o desenho. Formato: `{"tipo": "revisao" | "plano" | "material", "dados": {...}}`.
+- Questão: `enunciado` + `alternativas` e `correta` (índice), ou `itens` (caixinhas), ou `linha: true` (completar), ou `linhas: n` (resposta escrita); `resposta` vai para o gabarito.
+- Folha sempre inteira (sem borda rasgada), para o texto nunca ficar escondido.
+- Estilos: **colagem** (revisão da família, materiais gerados), **editorial misto** (apostilas da biblioteca: capa e aberturas com número gigante + Nuvi, estrelas e ondinha só no canto), **branco** (simples da família) e **ABNT** (simples do professor).
+- Todo código BNCC de material pronto é conferido contra `bncc.json` (existe, série e matéria batem).
+
+## Como conferir depois de mudar
+1. `npm run build` sem erro; `npm run preview`.
+2. Hero em 1456×840 e 390×844: nome inteiro, parágrafo legível, nada cobrindo o botão.
+3. Rolar devagar: camadas se separam, ilha some na névoa, muro fecha em creme, segunda parte sobe; sem linha reta.
+4. Celular sem rolagem lateral; console sem erros.
+5. App: login família → adicionar filho → Gerar (modo demonstração) → resolver com PIN; login professor → Criar → Word/PDF.
+
+## Ícones 3D (dez/2026)
+- 32 ícones no estilo massinha 3D, nas cores da Nuvi, gerados no Higgsfield (GPT Image 2.6, teste grátis). App: `public/app/icones/<id>.webp` (160 px). Cópias grandes: `pdf/icones3d/grandes/`. Lista com links e o texto-base do estilo: `pdf/icones3d/lista.json`.
+- O app troca os emojis do mapa `EMO` pelos ícones (`ic()` / `IC3D`); um ícone novo precisa entrar em `EMO`, em `IC3D` e na pasta `icones/`.
+
+## Supabase e Netlify (dez/2026)
+- Supabase: projeto `reviso` (id gjfycnjiasdozawkcnup, São Paulo). Detalhes em `supabase/LEIA.md`; tabelas em `supabase/migrations/`; função da IA em `supabase/functions/ia/index.ts`.
+- O app (public/app/index.html) entra por link mágico de e-mail, salva o estado em `estados` e chama a IA pela função `ia` (as chaves do Gemini NUNCA vão para o navegador). Sem conta, há o modo demonstração (só no aparelho).
+- O plano vem da tabela `assinaturas` (não do navegador). As vagas do site vêm da tabela `vagas` (com vagas.json como reserva).
+- Netlify: publicar a pasta `dist` (gerada por build/montar.py) com netlify.toml (publish = ".", sem build).

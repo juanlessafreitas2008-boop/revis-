@@ -1,0 +1,160 @@
+{
+"tipo":"aluno",
+"serie":"5º ano",
+"etapa":"Ensino Fundamental · Anos iniciais",
+"materia":"Ciências",
+"titulo":"Matéria, água e vida",
+"subtitulo":"Apostila de estudo · Ciências · 5º ano",
+"apresentacao":"Esta apostila foi feita para você estudar no seu ritmo, em casa ou na escola. Cada capítulo começa com o que você vai aprender, traz explicações curtas, um experimento para fazer com materiais simples e exercícios para treinar. As respostas estão no final, para você ou um adulto conferir. Leia com calma, faça os experimentos com a ajuda de um adulto e marque o que já aprendeu!",
+"capitulos":[
+{
+"titulo":"Do que as coisas são feitas",
+"bncc":[["EF05CI01","Explorar fenômenos da vida cotidiana que evidenciem propriedades físicas dos materiais"]],
+"aprender":["O que são as propriedades físicas dos materiais","Como dureza, flexibilidade, transparência e condução de calor ajudam a escolher materiais","Por que cada objeto é feito de um material diferente"],
+"blocos":[
+{"t":"h","x":"Tudo ao nosso redor é feito de materiais"},
+{"t":"p","x":"Olhe em volta: a mesa, o lápis, a janela, a sua roupa. Tudo isso é feito de materiais, como madeira, metal, plástico, vidro, tecido e borracha. Os materiais têm características que podemos observar e medir. Essas características se chamam propriedades físicas."},
+{"t":"p","x":"Quando as pessoas inventam um objeto, elas escolhem o material pensando no uso. Uma panela precisa aguentar o fogo e esquentar a comida rápido; por isso é de metal. O cabo da panela não pode queimar a mão; por isso costuma ser de plástico resistente ou de madeira."},
+{"t":"tabela","titulo":"Algumas propriedades físicas","cab":["Propriedade","O que significa","Exemplo"],"linhas":[["Dureza","Resistir a riscos e amassados","O vidro é mais duro que o plástico"],["Flexibilidade","Dobrar sem quebrar","A borracha é flexível"],["Transparência","Deixar a luz passar","O vidro da janela"],["Condução de calor","Deixar o calor passar","O metal da panela esquenta rápido"],["Condução de eletricidade","Deixar a corrente elétrica passar","O fio de cobre"],["Magnetismo","Ser atraído por ímã","Um clipe de aço"]]},
+{"t":"saiba","titulo":"Você sabia?","x":"Os fios elétricos são de cobre por dentro, porque o cobre conduz eletricidade muito bem. Por fora, eles têm uma capa de plástico, que não conduz eletricidade e nos protege de choques."},
+{"t":"h","x":"Isolantes e condutores"},
+{"t":"p","x":"Materiais que deixam o calor ou a eletricidade passar com facilidade são chamados de condutores, como os metais. Os que dificultam a passagem são isolantes, como a madeira, o plástico, a borracha e o isopor. É por isso que a caixa térmica de isopor mantém a bebida gelada por mais tempo."},
+{"t":"experimento","titulo":"Experimento: quem esquenta primeiro?","materiais":["Uma colher de metal","Uma colher de plástico","Uma colher de madeira","Um copo com água morna (peça a um adulto)"],"passos":["Coloque as três colheres no copo ao mesmo tempo, com o cabo para fora.","Espere 2 minutos.","Toque com cuidado o cabo de cada colher.","Anote qual está mais quente e qual está mais fria."],"pergunta":"Qual colher conduziu melhor o calor? Por quê?"}
+],
+"exercicios":[
+{"t":"multipla","e":"Qual material é o melhor para fazer a janela de uma sala?","a":["Madeira","Vidro","Metal","Borracha"],"c":1,"r":"Vidro, porque é transparente e deixa a luz entrar."},
+{"t":"multipla","e":"A panela é de metal porque o metal:","a":["É transparente","Conduz bem o calor","É flexível","Não esquenta"],"c":1,"r":"O metal conduz bem o calor e esquenta a comida."},
+{"t":"vf","e":"Marque V para verdadeiro e F para falso.","itens":[["A borracha é um material flexível.","V"],["O plástico é um bom condutor de eletricidade.","F"],["O ímã atrai clipes de aço.","V"],["O isopor é um bom isolante térmico.","V"]]},
+{"t":"completar","e":"Complete: Materiais que deixam o calor passar com facilidade são chamados de __________. Os que dificultam são chamados de __________.","r":"condutores; isolantes"},
+{"t":"aberta","e":"Por que o cabo da panela não é feito de metal? Explique com suas palavras.","r":"Porque o metal conduz calor e queimaria a mão; o cabo é de material isolante."},
+{"t":"aberta","e":"Escolha um objeto da sua casa. Diga de que material ele é feito e por que esse material foi escolhido.","r":"Resposta pessoal. Ex.: a cadeira é de madeira porque é resistente e firme."},
+{"t":"multipla","e":"Qual objeto seria atraído por um ímã?","a":["Uma borracha","Um prego de ferro","Uma folha de papel","Uma tampinha de plástico"],"c":1,"r":"O prego de ferro."},
+{"t":"desafio","e":"Desafio: invente um objeto novo para levar sorvete à escola sem derreter. Desenhe e diga quais materiais você usaria.","r":"Resposta pessoal. Deve usar material isolante, como isopor."}
+]
+},
+{
+"titulo":"A viagem da água",
+"bncc":[["EF05CI02","Aplicar os conhecimentos sobre as mudanças de estado físico da água para explicar o ciclo hidrológico"]],
+"aprender":["Os três estados físicos da água","As mudanças de estado: fusão, evaporação, condensação e solidificação","Como funciona o ciclo da água na natureza"],
+"blocos":[
+{"t":"h","x":"A água muda de jeito"},
+{"t":"p","x":"A água pode ser encontrada em três estados físicos: sólido (o gelo), líquido (a água da torneira, dos rios e do mar) e gasoso (o vapor de água, que não conseguimos ver). O que faz a água mudar de estado é o calor: quando ela recebe calor ou perde calor, muda de jeito."},
+{"t":"tabela","titulo":"As mudanças de estado","cab":["Mudança","De … para …","Exemplo"],"linhas":[["Fusão","Sólido para líquido","O gelo derrete fora do congelador"],["Solidificação","Líquido para sólido","A água vira gelo no congelador"],["Evaporação","Líquido para gasoso","A roupa seca no varal"],["Condensação","Gasoso para líquido","O espelho embaça depois do banho"]]},
+{"t":"h","x":"O ciclo da água"},
+{"t":"p","x":"O Sol aquece a água dos rios, lagos e mares. Essa água evapora e sobe como vapor. Lá no alto, onde o ar é mais frio, o vapor se condensa em gotinhas que formam as nuvens. Quando as gotinhas ficam pesadas, caem como chuva: é a precipitação. A água da chuva escorre para os rios, entra no solo e volta para o mar. E tudo começa de novo!"},
+{"t":"passos","titulo":"As etapas do ciclo","itens":["Evaporação: o Sol aquece a água, que vira vapor.","Transpiração: as plantas também soltam vapor de água pelas folhas.","Condensação: o vapor esfria no alto e forma as nuvens.","Precipitação: a água cai como chuva, granizo ou neve.","Escoamento e infiltração: a água corre para os rios e entra no solo."]},
+{"t":"saiba","titulo":"Você sabia?","x":"A água que você bebe hoje pode já ter passado por rios, nuvens e até pelo corpo de um dinossauro! A quantidade de água do planeta é praticamente a mesma há milhões de anos: ela só circula."},
+{"t":"experimento","titulo":"Experimento: ciclo da água no saco","materiais":["Um saco plástico com fecho","Meio copo de água com corante azul","Fita adesiva","Canetinha"],"passos":["Desenhe um sol e nuvens no saco com a canetinha.","Coloque a água dentro e feche bem.","Cole o saco numa janela que pegue sol.","Observe depois de 2 horas e no dia seguinte."],"pergunta":"Onde apareceram gotinhas? Que etapa do ciclo elas representam?"}
+],
+"exercicios":[
+{"t":"multipla","e":"Quando a roupa seca no varal, a água passa por:","a":["Fusão","Evaporação","Solidificação","Condensação"],"c":1,"r":"Evaporação."},
+{"t":"multipla","e":"As nuvens se formam por causa da:","a":["Condensação do vapor de água","Fusão do gelo","Solidificação da chuva","Infiltração no solo"],"c":0,"r":"Condensação do vapor de água."},
+{"t":"completar","e":"Complete: O gelo derretendo é um exemplo de __________. A água virando gelo é um exemplo de __________.","r":"fusão; solidificação"},
+{"t":"vf","e":"Marque V ou F.","itens":[["O Sol é a principal fonte de calor do ciclo da água.","V"],["As plantas não participam do ciclo da água.","F"],["A chuva é chamada de precipitação.","V"],["O vapor de água pode ser visto a olho nu.","F"]]},
+{"t":"aberta","e":"Por que o espelho do banheiro embaça depois de um banho quente?","r":"O vapor da água quente encontra o espelho frio e se condensa em gotinhas."},
+{"t":"aberta","e":"Coloque em ordem as etapas: precipitação, evaporação, condensação.","r":"Evaporação, condensação, precipitação."},
+{"t":"multipla","e":"Qual destes NÃO é um estado físico da água?","a":["Sólido","Líquido","Gasoso","Pedra"],"c":3,"r":"Pedra."},
+{"t":"desafio","e":"Desafio: desenhe o ciclo da água com setas e escreva o nome de cada etapa.","r":"Desenho com evaporação, condensação, precipitação e escoamento."}
+]
+},
+{
+"titulo":"Plantas que protegem a água",
+"bncc":[["EF05CI03","Selecionar argumentos que justifiquem a importância da cobertura vegetal para a manutenção do ciclo da água, a conservação dos solos e dos cursos de água e a qualidade do ar"]],
+"aprender":["Como a vegetação ajuda o ciclo da água","Por que as matas protegem rios e nascentes","O que acontece com o solo sem plantas"],
+"blocos":[
+{"t":"h","x":"As plantas trabalham pelo planeta"},
+{"t":"p","x":"As árvores e outras plantas fazem muito mais do que dar sombra. Elas soltam vapor de água pelas folhas, o que ajuda a formar nuvens e chuvas. As raízes seguram o solo, como uma rede, e ajudam a água da chuva a entrar na terra e abastecer os lençóis subterrâneos e as nascentes."},
+{"t":"h","x":"Mata ciliar: a sobrancelha do rio"},
+{"t":"p","x":"A vegetação que cresce na beira dos rios se chama mata ciliar. O nome vem dos cílios, que protegem os olhos. Assim como os cílios, essa mata protege o rio: segura a terra das margens, filtra a água da chuva e impede que lixo e lama cheguem até a água."},
+{"t":"tabela","titulo":"Com plantas e sem plantas","cab":["Com vegetação","Sem vegetação"],"linhas":[["A água da chuva entra no solo","A água escorre rápido e leva a terra"],["As margens dos rios ficam firmes","A terra desmorona para dentro do rio"],["O ar fica mais úmido e fresco","O ar fica mais seco e quente"],["Os animais têm abrigo e alimento","Os animais perdem sua casa"]]},
+{"t":"saiba","titulo":"Você sabia?","x":"Quando a terra das margens cai no rio, ele fica raso e barrento. Esse processo se chama assoreamento e pode até fazer um rio secar em alguns trechos."},
+{"t":"p","x":"As plantas também ajudam a qualidade do ar: na fotossíntese, retiram gás carbônico e liberam oxigênio. Por isso, proteger as matas é proteger a água, o solo e o ar que respiramos."},
+{"t":"experimento","titulo":"Experimento: o solo protegido","materiais":["Duas bandejas ou garrafas PET cortadas ao meio","Terra","Um pedaço de grama ou plantinhas com raiz","Um regador ou copo com água"],"passos":["Encha as duas bandejas com terra.","Em uma delas, plante a grama.","Incline as duas e jogue a mesma quantidade de água.","Compare a cor e a quantidade de água que escorre."],"pergunta":"Em qual bandeja a água saiu mais barrenta? Por quê?"}
+],
+"exercicios":[
+{"t":"multipla","e":"A vegetação na beira dos rios se chama:","a":["Mata ciliar","Mata seca","Mata do topo","Mata urbana"],"c":0,"r":"Mata ciliar."},
+{"t":"multipla","e":"As raízes das plantas ajudam a:","a":["Esquentar o solo","Segurar o solo e reter a água","Secar os rios","Poluir a água"],"c":1,"r":"Segurar o solo e reter a água."},
+{"t":"vf","e":"Marque V ou F.","itens":[["As plantas liberam vapor de água pelas folhas.","V"],["Sem vegetação, a chuva entra melhor no solo.","F"],["O assoreamento deixa os rios mais rasos.","V"],["As plantas retiram gás carbônico do ar.","V"]]},
+{"t":"completar","e":"Complete: A terra que cai no rio e deixa ele raso causa o __________.","r":"assoreamento"},
+{"t":"aberta","e":"Explique por que a mata ciliar tem esse nome.","r":"Porque protege o rio como os cílios protegem os olhos."},
+{"t":"aberta","e":"Cite duas consequências de derrubar a vegetação perto de um rio.","r":"Ex.: assoreamento, erosão, água barrenta, perda de abrigo para animais."},
+{"t":"multipla","e":"Qual atitude ajuda a proteger as nascentes?","a":["Jogar lixo no rio","Plantar árvores nativas","Queimar a mata","Construir na beira do rio"],"c":1,"r":"Plantar árvores nativas."},
+{"t":"desafio","e":"Desafio: crie um cartaz convidando sua escola a proteger as plantas da cidade. Use pelo menos dois argumentos desta apostila.","r":"Resposta pessoal com argumentos sobre água, solo ou ar."}
+]
+},
+{
+"titulo":"Água no dia a dia",
+"bncc":[["EF05CI04","Identificar os principais usos da água e de outros materiais nas atividades cotidianas para discutir e propor formas sustentáveis de utilização desses recursos"]],
+"aprender":["Para que usamos a água em casa, na agricultura e na indústria","Quanto de água gastamos em atividades do dia a dia","Atitudes para economizar água"],
+"blocos":[
+{"t":"h","x":"Onde a água é usada"},
+{"t":"p","x":"Usamos água para beber, cozinhar, tomar banho, lavar roupas e louça. Mas a maior parte da água do Brasil vai para a agricultura, para irrigar plantações. A indústria também usa muita água para fabricar papel, roupas, alimentos e muitos outros produtos."},
+{"t":"p","x":"Embora o planeta tenha muita água, só uma pequena parte é doce e está fácil de usar, em rios, lagos e reservas subterrâneas. Por isso, cuidar da água é responsabilidade de todos."},
+{"t":"tabela","titulo":"Atitudes que fazem diferença","cab":["Em vez de…","Faça assim"],"linhas":[["Escovar os dentes com a torneira aberta","Feche a torneira enquanto escova"],["Tomar banhos muito longos","Banhos de até 5 minutos"],["Lavar a calçada com mangueira","Use vassoura e balde"],["Lavar pouca roupa várias vezes","Junte e lave a máquina cheia"],["Deixar vazamentos","Avise um adulto para consertar"]]},
+{"t":"saiba","titulo":"Você sabia?","x":"Uma torneira pingando pode desperdiçar muitos litros de água por dia. Pequenos vazamentos, somados, fazem uma grande diferença na conta e no planeta."},
+{"t":"h","x":"Reutilizar também é economizar"},
+{"t":"p","x":"A água que sai da máquina de lavar pode ser guardada para lavar o quintal. A água da chuva pode ser coletada em cisternas e usada para regar plantas. Reutilizar é usar de novo, para outra função, algo que iria para o ralo."},
+{"t":"experimento","titulo":"Investigação: detetive da água","materiais":["Caderno","Lápis","Um relógio ou celular"],"passos":["Durante um dia, anote todas as vezes que você usou água.","Marque quanto tempo a torneira ou o chuveiro ficou aberto.","Escolha duas atividades em que dá para economizar.","Combine com a família um desafio de economia por uma semana."],"pergunta":"Em qual atividade sua família mais gasta água?"}
+],
+"exercicios":[
+{"t":"multipla","e":"No Brasil, a atividade que mais usa água é:","a":["Tomar banho","A agricultura","Lavar o carro","Beber"],"c":1,"r":"A agricultura (irrigação)."},
+{"t":"multipla","e":"Qual atitude economiza água?","a":["Lavar a calçada com mangueira","Fechar a torneira ao escovar os dentes","Banhos de 30 minutos","Deixar a torneira pingando"],"c":1,"r":"Fechar a torneira ao escovar os dentes."},
+{"t":"completar","e":"Complete: Usar de novo a água da máquina para lavar o quintal é __________ a água.","r":"reutilizar"},
+{"t":"vf","e":"Marque V ou F.","itens":[["Toda a água do planeta é doce e fácil de usar.","F"],["A indústria usa água para fabricar produtos.","V"],["Cisternas guardam água da chuva.","V"],["Vazamentos pequenos não fazem diferença.","F"]]},
+{"t":"aberta","e":"Cite três usos da água na sua casa.","r":"Ex.: beber, cozinhar, tomar banho, lavar louça."},
+{"t":"aberta","e":"Proponha uma regra para economizar água na sua escola.","r":"Resposta pessoal. Ex.: avisar quando uma torneira estiver pingando."},
+{"t":"multipla","e":"Reutilizar a água significa:","a":["Jogar fora","Usar de novo para outra função","Esquentar a água","Colocar no congelador"],"c":1,"r":"Usar de novo para outra função."},
+{"t":"desafio","e":"Desafio: calcule. Se uma família economiza 20 litros por dia, quantos litros economiza em uma semana?","r":"140 litros."}
+]
+},
+{
+"titulo":"Consumo consciente e reciclagem",
+"bncc":[["EF05CI05","Construir propostas coletivas para um consumo mais consciente e criar soluções tecnológicas para o descarte adequado e a reutilização ou reciclagem de materiais consumidos na escola e/ou na vida cotidiana"]],
+"aprender":["O que é consumo consciente","A regra dos 3 Rs: reduzir, reutilizar e reciclar","Como separar o lixo corretamente"],
+"blocos":[
+{"t":"h","x":"Comprar só o que precisa"},
+{"t":"p","x":"Tudo o que compramos usa recursos da natureza: água, energia, madeira, petróleo, minérios. Consumir de forma consciente é pensar antes de comprar: eu preciso mesmo disso? Dá para consertar o que já tenho? Esse produto tem muita embalagem?"},
+{"t":"passos","titulo":"Os 3 Rs","itens":["Reduzir: comprar e usar menos, evitar desperdício.","Reutilizar: dar outro uso para o objeto, como pote de vidro virar porta-lápis.","Reciclar: transformar o material usado em matéria-prima para novos produtos."]},
+{"t":"tabela","titulo":"As cores da coleta seletiva","cab":["Cor","Material"],"linhas":[["Azul","Papel e papelão"],["Vermelho","Plástico"],["Verde","Vidro"],["Amarelo","Metal"],["Marrom","Resíduos orgânicos (restos de comida)"]]},
+{"t":"saiba","titulo":"Você sabia?","x":"Restos de frutas e verduras podem virar adubo numa composteira. O adubo volta para a terra e ajuda as plantas a crescer: nada se perde!"},
+{"t":"p","x":"Separar o lixo ajuda os catadores e as cooperativas de reciclagem, que fazem um trabalho muito importante para a cidade. Lembre-se de lavar rapidamente as embalagens antes de separar."},
+{"t":"experimento","titulo":"Projeto: a escola sem desperdício","materiais":["Caixas de papelão","Tinta ou papel colorido","Cartolina"],"passos":["Com a turma, faça coletores com as cores da coleta seletiva.","Crie cartazes explicando o que vai em cada um.","Durante uma semana, observe se o lixo está sendo separado.","Apresentem os resultados para a escola."],"pergunta":"Qual material apareceu mais no lixo da escola?"}
+],
+"exercicios":[
+{"t":"multipla","e":"Transformar uma garrafa PET em um vaso de planta é:","a":["Reduzir","Reutilizar","Reciclar","Desperdiçar"],"c":1,"r":"Reutilizar."},
+{"t":"multipla","e":"Na coleta seletiva, o vidro vai no coletor:","a":["Azul","Vermelho","Verde","Amarelo"],"c":2,"r":"Verde."},
+{"t":"completar","e":"Complete os 3 Rs: R__________, R__________ e R__________.","r":"Reduzir, reutilizar e reciclar."},
+{"t":"vf","e":"Marque V ou F.","itens":[["Restos de comida podem virar adubo.","V"],["O papel vai no coletor vermelho.","F"],["Consumir com consciência é pensar antes de comprar.","V"],["Reciclar não economiza recursos naturais.","F"]]},
+{"t":"aberta","e":"Dê um exemplo de como você pode reduzir o lixo na hora do lanche.","r":"Ex.: usar garrafinha e pote reutilizáveis."},
+{"t":"aberta","e":"Por que o trabalho dos catadores é importante?","r":"Porque recolhem materiais para reciclagem e diminuem o lixo nos aterros."},
+{"t":"multipla","e":"Qual pergunta ajuda no consumo consciente?","a":["Qual é o mais caro?","Eu preciso mesmo disso?","Qual tem mais embalagem?","Quantos posso comprar?"],"c":1,"r":"Eu preciso mesmo disso?"},
+{"t":"desafio","e":"Desafio: invente um objeto útil feito só com materiais reutilizados. Explique como fazer.","r":"Resposta pessoal."}
+]
+},
+{
+"titulo":"Como o corpo se alimenta",
+"bncc":[["EF05CI06","Selecionar argumentos que justifiquem por que os sistemas digestório e respiratório são considerados corresponsáveis pelo processo de nutrição do organismo"],["EF05CI08","Organizar um cardápio equilibrado com base nas características dos grupos alimentares"]],
+"aprender":["O caminho do alimento no sistema digestório","Por que respirar também faz parte da nutrição","Como montar um prato equilibrado"],
+"blocos":[
+{"t":"h","x":"A viagem do alimento"},
+{"t":"p","x":"A digestão começa na boca: os dentes cortam e trituram o alimento e a saliva o amolece. Depois, ele desce pelo esôfago até o estômago, onde é misturado com sucos digestivos. No intestino delgado, os nutrientes passam para o sangue. O que o corpo não aproveita segue para o intestino grosso e é eliminado como fezes."},
+{"t":"passos","titulo":"Órgãos do sistema digestório","itens":["Boca: mastigação e saliva.","Esôfago: tubo que leva o alimento ao estômago.","Estômago: mistura o alimento com sucos digestivos.","Intestino delgado: absorve os nutrientes.","Intestino grosso: absorve água e forma as fezes."]},
+{"t":"h","x":"Respirar também é nutrir"},
+{"t":"p","x":"Os nutrientes chegam às células pelo sangue. Mas, para que as células consigam tirar energia desses nutrientes, elas precisam de oxigênio, que entra no corpo pela respiração, pelos pulmões. Por isso dizemos que os sistemas digestório e respiratório trabalham juntos na nutrição, e o sistema circulatório leva tudo para o corpo inteiro."},
+{"t":"saiba","titulo":"Você sabia?","x":"O intestino delgado de um adulto mede vários metros! Ele fica dobrado dentro da barriga, e suas paredes cheias de dobrinhas aumentam a área para absorver os nutrientes."},
+{"t":"tabela","titulo":"Um prato equilibrado","cab":["Grupo","Para que serve","Exemplos"],"linhas":[["Energéticos","Dão energia","Arroz, pão, batata, mandioca"],["Construtores","Ajudam a crescer","Feijão, ovo, carne, leite"],["Reguladores","Protegem a saúde","Frutas, verduras e legumes"]]},
+{"t":"experimento","titulo":"Atividade: meu cardápio de um dia","materiais":["Folha de papel","Lápis de cor"],"passos":["Divida a folha em café da manhã, almoço, lanche e jantar.","Desenhe ou escreva o que vai em cada refeição.","Verifique se cada refeição tem alimentos dos três grupos.","Troque um alimento ultraprocessado por um natural."],"pergunta":"Que alimento você trocou e por quê?"}
+],
+"exercicios":[
+{"t":"multipla","e":"Os nutrientes passam para o sangue principalmente no:","a":["Esôfago","Estômago","Intestino delgado","Pulmão"],"c":2,"r":"Intestino delgado."},
+{"t":"multipla","e":"O oxigênio entra no corpo pelo sistema:","a":["Digestório","Respiratório","Ósseo","Nervoso"],"c":1,"r":"Respiratório."},
+{"t":"completar","e":"Complete: A digestão começa na __________, com a mastigação e a __________.","r":"boca; saliva"},
+{"t":"vf","e":"Marque V ou F.","itens":[["O esôfago leva o alimento ao estômago.","V"],["As células precisam de oxigênio para obter energia.","V"],["Frutas são alimentos construtores.","F"],["O intestino grosso absorve água.","V"]]},
+{"t":"aberta","e":"Por que dizemos que a respiração também faz parte da nutrição?","r":"Porque as células precisam do oxigênio para tirar energia dos nutrientes."},
+{"t":"aberta","e":"Monte um almoço equilibrado com um alimento de cada grupo.","r":"Ex.: arroz (energético), feijão (construtor) e salada (regulador)."},
+{"t":"multipla","e":"Qual sistema leva os nutrientes e o oxigênio para todo o corpo?","a":["Circulatório","Digestório","Respiratório","Urinário"],"c":0,"r":"Circulatório."},
+{"t":"desafio","e":"Desafio: desenhe o caminho de uma maçã dentro do corpo, da boca até o intestino grosso.","r":"Desenho com boca, esôfago, estômago, intestinos."}
+]
+}
+]
+}

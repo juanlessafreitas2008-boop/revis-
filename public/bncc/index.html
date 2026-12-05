@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BNCC completa · Revisô</title>
+    <meta name="description" content="Consulte todas as habilidades da BNCC, do 1º ano ao Ensino Médio, com Computação, separadas por turma e matéria. Na Revisô, cada material é feito a partir delas." />
+    <meta name="theme-color" content="#3a3a78" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&family=IBM+Plex+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'" />
+    <style>
+      /* Revisô · consulta pública da BNCC. Carrega ../app/bncc.json (o mesmo do app) só nesta página. */
+      :root {
+        --tinta: #16213f;
+        --tinta-2: #4a5472;
+        --papel: #fff6ec;
+        --papel-2: #f4e6d8;
+        --ceu-1: #3a3a78;
+        --ceu-2: #5b4a8c;
+        --rosa: #e0708c;
+        --azul: #cfe2f5;
+        --mono: "IBM Plex Mono", ui-monospace, monospace;
+      }
+      * { box-sizing: border-box; min-width: 0; }
+      body { margin: 0; font: 16px/1.55 "Archivo", system-ui, sans-serif; color: var(--tinta); background: var(--papel); overflow-x: clip; }
+      @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+      a { color: inherit; }
+      .topo { background: linear-gradient(170deg, var(--ceu-1), var(--ceu-2) 55%, #a46a8e); color: #fff6ec; padding: 22px max(5vw, 16px) 40px; }
+      .topo nav { display: flex; justify-content: space-between; align-items: center; gap: 12px; max-width: 1180px; margin: 0 auto 34px; }
+      .marca { display: flex; align-items: center; gap: 8px; font-weight: 800; font-size: 1.15rem; text-decoration: none; }
+      .marca svg { width: 34px; height: 34px; }
+      .voltar { font-family: var(--mono); font-size: 0.8rem; text-decoration: none; padding: 10px 16px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.4); }
+      .topo .in { max-width: 1180px; margin: 0 auto; }
+      .rot { font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.04em; opacity: 0.85; }
+      h1 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.02; letter-spacing: -0.035em; font-weight: 600; margin: 8px 0 12px; text-wrap: balance; }
+      .lead { max-width: 60ch; font-size: 1.06rem; opacity: 0.92; margin: 0; }
+      .nums { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+      .nums span { font-family: var(--mono); font-size: 0.8rem; padding: 8px 14px; border-radius: 999px; background: rgba(255, 255, 255, 0.14); }
+      .nums b { font-family: "Archivo"; font-size: 1rem; }
+      main { max-width: 1180px; margin: 0 auto; padding: 26px max(5vw, 16px) 60px; }
+      .filtros { position: static; z-index: 2; background: var(--papel); padding: 12px 0; display: grid; gap: 10px; border-bottom: 1px solid rgba(22, 33, 63, 0.1); }
+      .linha { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+      .linha small { font-family: var(--mono); font-size: 0.7rem; color: var(--tinta-2); margin-right: 4px; }
+      .chip { font: inherit; font-size: 0.85rem; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid rgba(22, 33, 63, 0.18); background: #fff; color: var(--tinta); cursor: pointer; }
+      .chip[aria-pressed="true"] { background: var(--tinta); color: var(--papel); border-color: var(--tinta); }
+      .chip:focus-visible, input:focus-visible { outline: 2px solid var(--rosa); outline-offset: 2px; }
+      .busca { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 16px; border-radius: 999px; background: #fff; border: 1px solid rgba(22, 33, 63, 0.18); }
+      .busca input { flex: 1; border: 0; font: inherit; font-size: 16px; background: none; color: inherit; outline: none; }
+      .conta { font-family: var(--mono); font-size: 0.78rem; color: var(--tinta-2); margin: 14px 0 8px; }
+      .lista { display: grid; gap: 8px; }
+      .hab { background: #fff; border-radius: 16px; padding: 14px 16px; border: 1px solid rgba(22, 33, 63, 0.08); display: grid; grid-template-columns: 132px 1fr; gap: 6px 16px; }
+      .hab code { font-family: var(--mono); font-weight: 500; font-size: 0.86rem; background: var(--azul); border-radius: 8px; padding: 3px 8px; align-self: start; justify-self: start; }
+      .hab p { margin: 0; }
+      .hab small { grid-column: 2; font-family: var(--mono); font-size: 0.7rem; color: var(--tinta-2); }
+      .mais { margin: 16px auto 0; display: block; }
+      .vazio { padding: 24px; text-align: center; color: var(--tinta-2); }
+      .chamada { margin-top: 34px; padding: 22px; border-radius: 24px; background: var(--tinta); color: var(--papel); display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; }
+      .chamada p { margin: 0; max-width: 56ch; }
+      .botao { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px; background: var(--papel); color: var(--tinta); font-weight: 600; text-decoration: none; }
+      .flutua { position: fixed; left: 50%; bottom: 16px; z-index: 5; width: min(560px, calc(100% - 24px)); transform: translateX(-50%); display: flex; align-items: center; gap: 14px; padding: 12px 12px 12px 14px; border-radius: 26px; background: rgba(255, 250, 244, 0.78); -webkit-backdrop-filter: blur(16px) saturate(1.2); backdrop-filter: blur(16px) saturate(1.2); border: 1px solid rgba(255, 255, 255, 0.85); box-shadow: 0 22px 50px rgba(84, 58, 90, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.9); animation: sobe 0.6s cubic-bezier(0.22, 1, 0.36, 1) both; }
+      @keyframes sobe { from { transform: translate(-50%, 130%); } }
+      .flutua .nuvi { width: 52px; height: 52px; flex: none; animation: boia 6s ease-in-out infinite; }
+      @keyframes boia { 50% { transform: translateY(-6%) rotate(-4deg); } }
+      .flutua p { margin: 0; flex: 1; font-size: 0.9rem; line-height: 1.3; color: var(--tinta); }
+      .flutua p b { display: block; font-size: 0.98rem; }
+      .flutua .acoes { display: flex; gap: 6px; flex: none; }
+      .flutua a { display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 6px 0 16px; border-radius: 999px; font-size: 0.88rem; font-weight: 600; text-decoration: none; white-space: nowrap; }
+      .flutua .sim { background: var(--tinta); color: var(--papel); }
+      .flutua .sim span { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--papel); color: var(--tinta); }
+      .flutua .sim svg { width: 14px; height: 14px; }
+      .flutua .nao { padding: 0 14px; color: var(--tinta); border: 1px solid rgba(22, 33, 63, 0.18); background: rgba(255, 255, 255, 0.5); }
+      .flutua a:focus-visible { outline: 2px solid var(--rosa); outline-offset: 2px; }
+      main { padding-bottom: 110px; }
+      @media (max-width: 600px) { .flutua { flex-wrap: wrap; gap: 10px; } .flutua .nuvi { width: 42px; height: 42px; } .flutua p { flex: 1; } .flutua .acoes { width: 100%; } .flutua a { flex: 1; justify-content: center; } main { padding-bottom: 170px; } }
+      footer { font-family: var(--mono); font-size: 0.72rem; color: var(--tinta-2); margin-top: 22px; }
+      @media (min-width: 900px) { .filtros { position: sticky; top: 0; } }
+      @media (max-width: 600px) {
+        .linha { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+        .linha::-webkit-scrollbar { display: none; }
+        .linha .chip, .linha small { flex: none; }
+        .hab { grid-template-columns: 1fr; }
+        .hab small { grid-column: 1; }
+      }
+    </style>
+  </head>
+  <body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="h" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7FE7F2"/><stop offset=".38" stop-color="#C9A8FF"/><stop offset=".7" stop-color="#FF9ECF"/><stop offset="1" stop-color="#FFD59A"/></linearGradient></defs></svg>
+    <header class="topo">
+      <nav>
+        <a class="marca" href="../index.html"><svg viewBox="-52 -52 104 104" aria-hidden="true"><path d="M-30 24C-46 24-48 2-33 -1C-35-19-14-27-5-15C1-33 27-32 28-10C44-11 48 12 33 19C31 24 27 24 22 24Z" fill="url(#h)" stroke="#16213f" stroke-width="5" stroke-linejoin="round"/><circle cx="-9" cy="6" r="3.4" fill="#16213f"/><circle cx="9" cy="6" r="3.4" fill="#16213f"/></svg>Revisô</a>
+        <a class="voltar" href="../index.html#planos">Ver os planos</a>
+      </nav>
+      <div class="in">
+        <p class="rot">[ BNCC completa ]</p>
+        <h1>Toda a BNCC, organizada por turma.</h1>
+        <p class="lead">Consulte as habilidades oficiais da Base Nacional Comum Curricular, do 1º ano ao Ensino Médio, com o complemento de Computação. É a partir delas que a Revisô monta cada revisão, aula e apostila.</p>
+        <div class="nums" id="nums"><span>carregando…</span></div>
+      </div>
+    </header>
+    <main>
+      <div class="filtros">
+        <div class="linha" id="f-serie" role="group" aria-label="Turma"></div>
+        <div class="linha" id="f-materia" role="group" aria-label="Matéria"></div>
+        <label class="busca"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Pesquisar: frações, ciclo da água, EF05CI02…" autocomplete="off" /></label>
+      </div>
+      <p class="conta" id="conta"></p>
+      <div class="lista" id="lista"></div>
+      <button class="chip mais" id="mais" type="button" hidden>Mostrar mais</button>
+      <div class="chamada">
+        <p><b>Na Revisô, cada material sai alinhado a essas habilidades.</b> Mande a foto da revisão ou escolha o tema, e a Nuvi monta o material pela BNCC da série.</p>
+        <a class="botao" href="../index.html#pedido">Testar grátis</a>
+      </div>
+      <footer>Textos oficiais da BNCC (MEC, 2018) e do complemento de Computação (Parecer CNE/CEB nº 2/2022). Dados estruturados por <a href="https://github.com/bncc-dev/bncc-dados" rel="noopener">bncc.dev (mantido pela Profy)</a>, licença CC BY 4.0. No Ensino Médio, as habilidades valem para as três séries.</footer>
+    </main>
+    <aside class="flutua" id="flutua" aria-label="Revisô">
+      <svg class="nuvi" viewBox="-52 -52 104 104" aria-hidden="true"><path d="M-30 24C-46 24-48 2-33 -1C-35-19-14-27-5-15C1-33 27-32 28-10C44-11 48 12 33 19C31 24 27 24 22 24Z" fill="#16213f" transform="translate(3 4)"/><path d="M-30 24C-46 24-48 2-33 -1C-35-19-14-27-5-15C1-33 27-32 28-10C44-11 48 12 33 19C31 24 27 24 22 24Z" fill="url(#h)" stroke="#16213f" stroke-width="4.5" stroke-linejoin="round"/><path d="M-28 6C-30-6-20-12-12-8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".85"/><circle cx="-9" cy="6" r="3.2" fill="#16213f"/><circle cx="9" cy="6" r="3.2" fill="#16213f"/><path d="M-5 13Q0 17 5 13" fill="none" stroke="#16213f" stroke-width="2.6" stroke-linecap="round"/></svg>
+      <p><b>Gere materiais com essas habilidades.</b>Lançamento: pague uma vez só e use para sempre, a partir de R$ 19,90.</p>
+      <div class="acoes"><a class="nao" href="../index.html">Voltar ao site</a><a class="sim" href="../index.html#planos">Ver os planos<span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5"/></svg></span></a></div>
+    </aside>
+    <script>
+      {
+        const SERIES = ["1º ano", "2º ano", "3º ano", "4º ano", "5º ano", "6º ano", "7º ano", "8º ano", "9º ano", "Ensino Médio"];
+        const $ = (id) => document.getElementById(id);
+        const sem = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+        const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+        let H = [], serie = "", materia = "", limite = 60;
+        function chips(el, itens, atual, chave) {
+          el.innerHTML = `<small>${chave === "serie" ? "Turma" : "Matéria"}</small>` + ["", ...itens].map((x) => `<button class="chip" type="button" data-${chave}="${esc(x)}" aria-pressed="${x === atual}">${x ? esc(x) : "Todas"}</button>`).join("");
+        }
+        function daSerie(h) {
+          if (!serie) return true;
+          return serie === "Ensino Médio" ? h.s.some((x) => x.includes("EM")) : h.s.includes(serie);
+        }
+        function mostrar() {
+          const mats = [...new Set(H.filter(daSerie).flatMap((h) => h.m))];
+          if (materia && !mats.includes(materia)) materia = "";
+          chips($("f-serie"), SERIES, serie, "serie");
+          chips($("f-materia"), mats, materia, "materia");
+          const q = sem($("q").value.trim()).split(/\s+/).filter(Boolean);
+          const r = H.filter((h) => daSerie(h) && (!materia || h.m.includes(materia)) && (!q.length || q.every((w) => h._b.includes(w.length > 4 ? w.slice(0, -2) : w))));
+          $("conta").textContent = `${r.length} habilidade${r.length === 1 ? "" : "s"}${serie ? " · " + serie : ""}${materia ? " · " + materia : ""}`;
+          $("lista").innerHTML = r.length
+            ? r.slice(0, limite).map((h) => `<article class="hab"><code>${esc(h.c)}</code><p>${esc(h.d)}</p><small>${esc(h.m.join(", "))} · ${esc(h.s.length > 3 ? h.s[0] + " a " + h.s[h.s.length - 1] : h.s.join(", "))}${h.u ? " · " + esc(h.u) : ""}</small></article>`).join("")
+            : '<p class="vazio">Nada encontrado. Tente outra palavra ou outra turma.</p>';
+          $("mais").hidden = r.length <= limite;
+        }
+        document.addEventListener("click", (e) => {
+          const b = e.target.closest("button");
+          if (!b) return;
+          if (b.dataset.serie !== undefined) { serie = b.dataset.serie; limite = 60; mostrar(); }
+          else if (b.dataset.materia !== undefined) { materia = b.dataset.materia; limite = 60; mostrar(); }
+          else if (b.id === "mais") { limite += 60; mostrar(); }
+        });
+        $("q").addEventListener("input", () => { limite = 60; mostrar(); });
+        fetch("../app/bncc.json")
+          .then((r) => r.json())
+          .then((j) => {
+            H = j.habilidades.map((h) => ({ ...h, _b: sem([h.c, h.d, h.u, h.o, h.m.join(" ")].join(" ")) }));
+            const conta = (f) => H.filter(f).length;
+            $("nums").innerHTML = `<span><b>${H.length}</b> habilidades</span><span><b>${conta((h) => h.c.startsWith("EF") && !h.c.includes("CO"))}</b> Fundamental</span><span><b>${conta((h) => h.c.startsWith("EM") && !h.c.includes("CO"))}</b> Médio</span><span><b>${conta((h) => h.c.includes("CO"))}</b> Computação</span>`;
+            mostrar();
+          })
+          .catch(() => { $("lista").innerHTML = '<p class="vazio">Não deu para carregar a BNCC agora. Tente de novo em instantes.</p>'; });
+      }
+    </script>
+  </body>
+</html>

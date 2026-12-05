@@ -1,0 +1,136 @@
+/* Base: reset leve, foco visível, texto só para leitor de tela (.sr), botão em pílula (.botao) e o grão de filme. */
+*,
+:before,
+:after {
+  box-sizing: border-box;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+body {
+  background: var(--cor-nevoa);
+  color: var(--cor-papel);
+  font-family: var(--grotesca);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.4;
+  overflow-x: hidden;
+}
+img {
+  max-width: none;
+  display: block;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+h1,
+h2,
+p,
+dl,
+dd {
+  margin: 0;
+}
+:focus-visible {
+  outline: 2px solid var(--cor-papel);
+  outline-offset: 3px;
+}
+.fecho :focus-visible {
+  outline-color: var(--cor-tinta);
+}
+.sr {
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  width: 1px;
+  height: 1px;
+  position: absolute;
+  overflow: hidden;
+}
+.botao {
+  background: var(--cor-papel);
+  height: 52px;
+  color: var(--cor-tinta);
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  transition: background-color 0.3s var(--suave);
+  border-radius: 999px;
+  align-items: center;
+  gap: 18px;
+  padding: 0 7px 0 26px;
+  font-size: 1.02rem;
+  font-weight: 500;
+  display: inline-flex;
+}
+.botao__seta {
+  background: var(--cor-tinta);
+  width: 38px;
+  height: 38px;
+  color: var(--cor-papel);
+  transition: transform 0.45s var(--suave);
+  border-radius: 50%;
+  place-items: center;
+  display: grid;
+}
+.botao__seta svg {
+  width: 16px;
+  height: 16px;
+}
+@media (hover: hover) {
+  .botao:hover .botao__seta {
+    transform: rotate(-45deg);
+  }
+}
+.botao--tinta {
+  background: var(--cor-tinta);
+  color: var(--cor-papel);
+}
+.botao--tinta .botao__seta {
+  background: var(--cor-papel);
+  color: var(--cor-tinta);
+}
+.grao {
+  z-index: 50;
+  pointer-events: none;
+  background-image: var(--grao);
+  opacity: 0.3;
+  mix-blend-mode: soft-light;
+  background-size: 160px 160px;
+  animation: 0.9s step-end infinite grao;
+  position: fixed;
+  inset: -50%;
+}
+@keyframes grao {
+  0% {
+    transform: translate(0);
+  }
+  12% {
+    transform: translate(-4%, 3%);
+  }
+  25% {
+    transform: translate(3%, -5%);
+  }
+  37% {
+    transform: translate(-6%, -2%);
+  }
+  50% {
+    transform: translate(5%, 4%);
+  }
+  62% {
+    transform: translate(-2%, 6%);
+  }
+  75% {
+    transform: translate(6%, -3%);
+  }
+  87% {
+    transform: translate(-5%, -6%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .grao {
+    animation: none;
+  }
+}

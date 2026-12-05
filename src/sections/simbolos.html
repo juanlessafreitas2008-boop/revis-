@@ -1,0 +1,163 @@
+<!-- Ícones da segunda parte (Nuvi, câmera, documento) e o script do teste grátis (mostra a prévia de exemplo). -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+      <linearGradient id="lpH" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7FE7F2"/><stop offset=".35" stop-color="#C9A8FF"/><stop offset=".65" stop-color="#FF9ECF"/><stop offset="1" stop-color="#FFD59A"/></linearGradient>
+      <linearGradient id="lpC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb8a6"/><stop offset="1" stop-color="#e0708c"/></linearGradient>
+      <linearGradient id="lpT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c4f3f6"/><stop offset="1" stop-color="#5fb8c6"/></linearGradient>
+      <linearGradient id="lpL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6d9ff"/><stop offset="1" stop-color="#9a7fe0"/></linearGradient>
+      <symbol id="lp-nuvi" viewBox="0 0 64 64"><g transform="translate(32 34) scale(.6)"><path d="M-30 24C-46 24-48 2-33 -1C-35-19-14-27-5-15C1-33 27-32 28-10C44-11 48 12 33 19C31 24 27 24 22 24Z" fill="#16213f" transform="translate(3 4)"/><path d="M-30 24C-46 24-48 2-33 -1C-35-19-14-27-5-15C1-33 27-32 28-10C44-11 48 12 33 19C31 24 27 24 22 24Z" fill="url(#lpH)" stroke="#16213f" stroke-width="4.5" stroke-linejoin="round"/><circle cx="-9" cy="6" r="3.2" fill="#16213f"/><circle cx="9" cy="6" r="3.2" fill="#16213f"/><path d="M-5 13Q0 17 5 13" fill="none" stroke="#16213f" stroke-width="2.6" stroke-linecap="round"/></g></symbol>
+      <symbol id="lp-camera" viewBox="0 0 64 64"><ellipse cx="32" cy="56" rx="20" ry="3.5" fill="#16213f" opacity=".15"/><rect x="22" y="12" width="20" height="10" rx="4" fill="url(#lpC)"/><rect x="8" y="18" width="48" height="34" rx="11" fill="url(#lpC)"/><rect x="11" y="20" width="42" height="6" rx="3" fill="#fff" opacity=".35"/><circle cx="32" cy="36" r="12" fill="#3d3452"/><circle cx="32" cy="36" r="8" fill="url(#lpT)"/><circle cx="29" cy="33" r="2.6" fill="#fff"/><rect x="44" y="24" width="7" height="4" rx="2" fill="#ffe0a0"/></symbol>
+      <symbol id="lp-doc" viewBox="0 0 64 64"><ellipse cx="32" cy="57" rx="18" ry="3.5" fill="#16213f" opacity=".15"/><path d="M14 10h26l10 10v34a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4V14a4 4 0 0 1 4-4z" fill="#fff8f0"/><path d="M40 10v8a2 2 0 0 0 2 2h8z" fill="url(#lpL)"/><rect x="16" y="26" width="26" height="4" rx="2" fill="url(#lpL)"/><rect x="16" y="34" width="22" height="4" rx="2" fill="url(#lpT)"/><rect x="16" y="42" width="18" height="4" rx="2" fill="url(#lpC)"/><circle cx="46" cy="48" r="9" fill="#3d9c6a"/><path d="M42 48l3 3 5-6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    </defs></svg>
+    
+    <div class="lp-aviso" id="vagas-aviso" role="status" aria-live="polite"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#lp-nuvi"/></svg><span id="vagas-aviso-txt"></span></div>
+    <script>
+      /* vagas do lançamento: SEMPRE o número real, lido de vagas.json (você atualiza; depois, o pagamento atualiza).
+         Nada aqui inventa venda: o aviso de hoje só aparece se vagas.json disser que houve vendas na data de hoje. */
+      (function () {
+        var pontos = document.getElementById('vagas-pontos'); if (!pontos) return;
+        /* lê do Supabase (tabela vagas, que você edita no painel); se falhar, usa vagas.json */
+        fetch('https://gjfycnjiasdozawkcnup.supabase.co/rest/v1/vagas?id=eq.1&select=total,vendidas,hoje,data', { headers: { apikey: 'sb_publishable_5HUZmsA-vyuEOvhUQ02XTQ_OZD_wTQd' }, cache: 'no-store' })
+          .then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (l) { if (!l[0]) throw 0; return l[0]; })
+          .catch(function () { return fetch('vagas.json', { cache: 'no-store' }).then(function (r) { return r.json(); }); })
+          .then(function (v) {
+          var total = +v.total || 100, vendidas = Math.max(0, Math.min(total, +v.vendidas || 0)), restam = total - vendidas;
+          var is = pontos.querySelectorAll('i');
+          for (var k = 0; k < vendidas && k < is.length; k++) is[k].classList.add('usada');
+          pontos.dataset.rot = restam === 0 ? 'vagas esgotadas' : 'restam ' + restam + ' de ' + total;
+          pontos.setAttribute('aria-label', 'Restam ' + restam + ' de ' + total + ' vagas de lançamento');
+          var ao = document.getElementById('vagas-ao'), txt = document.getElementById('vagas-txt');
+          var reduzido = matchMedia('(prefers-reduced-motion: reduce)').matches;
+          function escreve(n) { txt.textContent = n === 0 ? 'Vagas esgotadas' : 'Restam ' + n + (n === 1 ? ' vaga' : ' vagas'); }
+          ao.hidden = false; escreve(total);
+          // conta de 100 até o número real quando o banner aparece
+          var feito = false;
+          function contar() {
+            if (feito) return; feito = true;
+            if (reduzido || vendidas === 0) return escreve(restam);
+            var n = total, passo = Math.max(1, Math.round(vendidas / 25));
+            (function anda() { n = Math.max(restam, n - passo); escreve(n); if (n > restam) setTimeout(anda, 40); })();
+          }
+          if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { if (es[0].isIntersecting) contar(); }, { threshold: 0.4 }).observe(pontos);
+          else contar();
+          var frase = document.getElementById('vagas-frase');
+          if (frase && vendidas > 0) frase.innerHTML = frase.innerHTML.replace('São <b>só 100 vagas</b>', 'Restam <b>' + restam + ' de ' + total + ' vagas</b>');
+          // aviso real do dia
+          var d = new Date(), hoje = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+          if (+v.hoje > 0 && v.data === hoje) {
+            var av = document.getElementById('vagas-aviso');
+            document.getElementById('vagas-aviso-txt').textContent = v.hoje + (v.hoje == 1 ? ' pessoa garantiu' : ' pessoas garantiram') + ' a vaga hoje. Restam ' + restam + '.';
+            setTimeout(function () { av.classList.add('on'); setTimeout(function () { av.classList.remove('on'); }, 6000); }, 4000);
+          }
+        }).catch(function () {});
+      })();
+    </script>
+    <script>
+      /* teste grátis: simulação com exemplos prontos (nada é gerado de verdade, não gasta IA).
+         As imagens e os PDFs só carregam depois do clique, uma página por vez. */
+      (function () {
+        var box = document.getElementById('teste'); if (!box) return;
+        var $ = function (id) { return document.getElementById(id); };
+        var ver = $('teste-ver'), foto = $('teste-foto'), passos = $('teste-passos'), res = $('teste-res'), img = $('teste-img'), nav = $('teste-nav');
+        var reduzido = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var EX = {
+          familia: {
+            tt: 'Revisão da escola, por foto', ss: 'Ciências · 5º ano · 8 questões', botao: 'Testar com esta foto',
+            passos: ['Lendo a foto da revisão', 'Reescrevendo com outras palavras', 'Conferindo com a BNCC (EF05CI02)', 'Montando os PDFs'],
+            arq: 'revisao', pdf: 'revisao-exemplo-', pags: { personalizada: ['Página 1', '2', 'Gabarito'], simples: ['Página 1', '2', 'Gabarito'] },
+            desc: { personalizada: 'Com papel, ondas e a Nuvi. Bonita para imprimir colorida.', simples: 'Papel branco, só com a Nuvi. Gasta pouca tinta.' }
+          },
+          prof: {
+            tt: 'Plano de aula pronto', ss: 'Ciências · 5º ano · Ciclo da água num saco plástico', botao: 'Gerar o plano de aula',
+            passos: ['Escolhendo a habilidade da BNCC (EF05CI02)', 'Escrevendo objetivos e etapas', 'Revisando tempo e materiais', 'Montando os PDFs'],
+            arq: 'plano', pdf: 'plano-exemplo-', pags: { personalizada: ['Página 1'], simples: ['Página 1', '2'] },
+            desc: { personalizada: 'Visual da Revisô, com linha do tempo da aula. Para projetar ou imprimir colorido.', simples: 'Padrão ABNT: margens 3 e 2 cm, Arial 12, referência pela NBR 6023.' }
+          }
+        };
+        var q = 'familia', v = 'personalizada', pag = 1, timer = null, giro = null;
+        // (o exemplo do professor fica na seção de material de aula pronto)
+        function marcar(sel, attr, val) { box.querySelectorAll(sel).forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset[attr] === String(val))); }); }
+        function inicio() {
+          clearTimeout(timer); clearInterval(giro);
+          var ex = EX[q];
+          $('teste-tt').textContent = ex.tt; $('teste-ss').textContent = ex.ss; $('teste-ver-txt').textContent = ex.botao;
+          ver.hidden = false; passos.hidden = true; res.hidden = true; v = 'personalizada'; pag = 1;
+          foto.hidden = false; foto.classList.remove('lendo');
+          marcar('[data-q]', 'q', q);
+        }
+        function mostrar() {
+          var ex = EX[q], ps = ex.pags[v];
+          if (pag > ps.length) pag = 1;
+          img.src = 'exemplos/' + ex.arq + '-' + v + '-' + pag + '.webp';
+          img.alt = ps[pag - 1] + ' do exemplo, versão ' + v;
+          $('teste-pdf').href = 'exemplos/' + ex.pdf + v + '.pdf';
+          $('teste-desc').textContent = ex.desc[v];
+          nav.innerHTML = '';
+          ps.forEach(function (nome, i) {
+            var b = document.createElement('button'); b.type = 'button'; b.dataset.p = i + 1; b.textContent = nome;
+            b.setAttribute('aria-pressed', String(i + 1 === pag)); nav.appendChild(b);
+          });
+          nav.hidden = ps.length < 2;
+          marcar('[data-v]', 'v', v);
+        }
+        function gerar() {
+          var ex = EX[q], i = 0;
+          ver.hidden = true; passos.hidden = false; passos.innerHTML = ''; foto.classList.add('lendo');
+          ex.passos.forEach(function (t) { var li = document.createElement('li'); li.textContent = t; passos.appendChild(li); });
+          var lis = passos.children;
+          (function passo() {
+            if (i > 0) lis[i - 1].className = 'feito';
+            if (i < lis.length) { lis[i].className = 'agora'; i++; timer = setTimeout(passo, reduzido ? 0 : 650); return; }
+            passos.hidden = true; foto.hidden = true; foto.classList.remove('lendo'); res.hidden = false; mostrar();
+            if (!reduzido) giro = setInterval(function () { v = v === 'personalizada' ? 'simples' : 'personalizada'; pag = 1; mostrar(); }, 5000);
+            res.scrollIntoView({ behavior: reduzido ? 'auto' : 'smooth', block: 'nearest' });
+          })();
+        }
+        ver.addEventListener('click', gerar);
+        box.addEventListener('click', function (e) {
+          var b = e.target.closest('button'); if (!b || b === ver) return;
+          clearInterval(giro);
+                    if (b.dataset.v) { v = b.dataset.v; pag = 1; }
+          if (b.dataset.p) pag = +b.dataset.p;
+          if (!res.hidden) mostrar();
+        });
+        inicio();
+      })();
+      /* materiais prontos: carrossel simples (ABNT) ↔ personalizada a cada 5 s.
+         Para quando a pessoa toca num botão; não anda com "menos movimento"; a 2ª imagem só baixa quando a seção aparece. */
+      (function () {
+        var box = document.getElementById('material'); if (!box) return;
+        var imgs = box.querySelectorAll('img[data-mv]'), pdf = document.getElementById('mat-pdf'), tag = document.getElementById('mat-tag');
+        var TAG = { simples: 'ABNT · Arial 12 · margens 3/2', personalizada: 'Personalizada · com a Nuvi' };
+        var ordem = ['simples', 'personalizada'], atual = 0, relogio = null, parado = false;
+        var reduzido = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        function carregar() { imgs.forEach(function (im) { if (im.dataset.src) { im.src = im.dataset.src; im.removeAttribute('data-src'); } }); }
+        function mostrar(i) {
+          atual = i; var v = ordem[i]; carregar();
+          imgs.forEach(function (im) { im.classList.toggle('on', im.dataset.mv === v); });
+          tag.textContent = TAG[v];
+          pdf.href = 'exemplos/plano-exemplo-' + v + '.pdf';
+          box.querySelectorAll('button[data-mv]').forEach(function (x) { x.setAttribute('aria-pressed', String(x.dataset.mv === v)); });
+        }
+        function andar() { clearInterval(relogio); if (!parado && !reduzido) relogio = setInterval(function () { mostrar((atual + 1) % 2); }, 5000); }
+        box.addEventListener('click', function (e) {
+          var b = e.target.closest('button[data-mv]'); if (!b) return;
+          parado = true; clearInterval(relogio); mostrar(ordem.indexOf(b.dataset.mv));
+        });
+        if ('IntersectionObserver' in window) {
+          new IntersectionObserver(function (es) {
+            es.forEach(function (en) { if (en.isIntersecting) { carregar(); andar(); } else clearInterval(relogio); });
+          }, { threshold: 0.3 }).observe(box);
+        } else andar();
+      })();
+    </script>
+<script>
+  /* chegou com #planos (ou outro #) vindo de outra página: espera as animações montarem e rola até lá */
+  (function () {
+    if (!location.hash || location.hash.length < 2) return;
+    var ir = function () {
+      var el = document.getElementById(location.hash.slice(1));
+      if (el) el.scrollIntoView({ block: "start" });
+    };
+    addEventListener("load", function () { setTimeout(ir, 400); setTimeout(ir, 1500); });
+  })();
+</script>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Revisô · Revisões novas a partir da foto</title>
+    <meta name="description" content="Mande a foto da revisão ou o tema e receba um material novo pela BNCC, com versão no padrão ABNT, para estudar em casa ou aplicar na turma." />
+    <meta name="theme-color" content="#3a3a78" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <!-- primeira pintura: nunca a página crua. O tema (?tema=) e a cor da primeira tela ligam aqui, antes de qualquer
+         arquivo; a folha do site vem em <link> (segura a pintura até chegar), nunca pelo JS. Ao trocar a paleta em
+         tokens.css, troque aqui as duas cores do tema padrão (a --cor-nevoa e a --cor-ceu-1). -->
+    <script>
+      (function () {
+        var d = document.documentElement;
+        // [cor da primeira tela (a --cor-nevoa), cor do navegador no celular (a --cor-ceu-1)]
+        var temas = { reviso: ['#f6d9bf', '#3a3a78'] };
+        var t = new URLSearchParams(location.search).get('tema');
+        if (!temas[t]) t = 'reviso';
+        if (t !== 'reviso') d.dataset.tema = t;
+        d.style.backgroundColor = temas[t][0];
+        document.querySelector('meta[name="theme-color"]').content = temas[t][1];
+        d.classList.add('js');
+      })();
+    </script>
+    <style>body{margin:0}html.js:not(.armada) .palco>*,html.js:not(.armada) .nav{visibility:hidden}</style>
+    <link rel="preload" as="image" href="/img/ilha-escola.webp" fetchpriority="high" />
+    <script type="module" src="/src/main.js"></script>
+    <link rel="stylesheet" href="/src/styles/site.css" />
+  </head>
+  <body>
+    <!-- @secao nav -->
+    <!-- @secao hero -->
+    <main class="lp">
+      <!-- @secao landing -->
+    </main>
+    <!-- @secao simbolos -->
+    <div class="grao" aria-hidden="true"></div>
+  </body>
+</html>
