@@ -3639,7 +3639,7 @@
         }
         function trilhoFamilia() {
           if (V.tela === "ler") return trilho(NUVI && NUVI.colecoes ? NUVI.colecoes.map((c) => `<button class="av ${V.lerCol === c.id ? "on" : ""}" data-ler-col="${c.id}" title="${esc(c.nome)}" style="font-size:1.2rem">${IC_COL[c.id] || "📘"}</button>`).join("") : "");
-          if (V.tela === "biblio") return trilho(atalhosAbas([["alunos", "📚", "Por turma"], ["novidades", "🏛️", "Novidades da BNCC"]]));
+          if (V.tela === "biblio") return trilho(atalhosAbas([["minhas", "📓", "Minhas revisões"], ["alunos", "📚", "Por turma"], ["novidades", "🏛️", "Novidades da BNCC"]]));
           if (!["hoje", "gerar", "ferias"].includes(V.tela)) return trilho("");
           return `<aside class="trilho"><button class="av" data-ir="config" title="${esc(S.user.nome)}" style="background:#fff1d6;color:#2b1e33;font-weight:700">${esc(S.user.nome[0] || "?")}</button><div style="width:30px;height:1px;background:rgba(61,52,82,.18)"></div>
  ${S.filhos.map((f) => `<button class="av troca" data-id="${f.id}" title="${esc(f.nome)}">${nuvi(36)}${(f.dias || []).includes(HOJE()) ? "<i></i>" : ""}<em>${esc(f.nome.slice(0, 6))}</em></button>`).join("")}<button class="mais" style="margin-top:auto;border:1.5px dashed #c75b8a;color:#ff9e8a" data-ir="perfil" title="Adicionar filho">＋</button></aside>`;
@@ -4153,6 +4153,25 @@
               : `<div class="painel-cor" style="--c:#94dbe3;border-radius:32px;padding-bottom:22px;margin-top:8px"><span class="ic">${nuvi(34)}</span><h3>Nenhuma revisão ainda</h3><p>Cada revisão que você gerar fica guardada aqui, com a matéria, o filho e a data.</p><button class="btn" data-ir="gerar" style="margin-top:14px">Gerar revisão</button></div>`;
           }
           if (aba === "aulas") corpo = corpo.replace('<div class="aulas">', vazioBusca(quem, "aula") + '<div class="aulas">');
+          if (quem !== "prof") {
+            /* família: igual à aba Ler, primeiro as coleções, depois o conteúdo de cada uma */
+            const minhas = S.materiais.filter((m) => !m.prof).length;
+            const turmasCom = SERIES.filter((s) => BIB.alunos.some((m) => m.serie === s)).length;
+            const novs = BIB.novidades.filter((n) => n.publico === "todos" || n.publico === "pais").length;
+            const COLS = {
+              minhas: ["📓", "#c9a8ff", "Minhas revisões", `${minhas} ${minhas === 1 ? "revisão" : "revisões"}`, "Tudo o que você gerou fica guardado aqui, com a matéria, o filho e a data."],
+              alunos: ["📚", "#94dbe3", "Por turma", turmasCom ? `${turmasCom} ${turmasCom === 1 ? "turma com material" : "turmas com material"}` : "em produção", "Apostilas pela BNCC, com explicação, exercícios e gabarito, da sua série."],
+              novidades: ["🏛️", "#f6c86e", "Novidades da BNCC", `${novs} ${novs === 1 ? "novidade" : "novidades"}`, "O que mudou na Base Nacional e o que isso muda nos estudos do seu filho."],
+            };
+            if (!V.bAberta)
+              return `<h2 class="tit">Biblioteca</h2><p class="sub">Suas revisões guardadas, apostilas por turma e as novidades da BNCC. Toque em uma coleção para abrir.</p>
+ <div class="colecoes">${abas.map(([k]) => {
+   const c = COLS[k];
+   return `<button class="vidro colecao" data-bcol="${k}" style="--cor:${c[1]}"><span class="th">${c[0]}</span><b>${c[2]}</b><small>${c[3]}</small><em>${c[4]}</em></button>`;
+ }).join("")}</div>`;
+            const c = COLS[aba];
+            return `<div class="formulario"><button class="chip" id="voltar-bcol">← Biblioteca</button><h2 class="tit" style="margin-top:12px">${c[2]}</h2><p class="sub">${c[4]}</p></div>${corpo.replace('<p class="sub" style="margin:4px 0 12px">Todas as revisões que você gerou ficam guardadas aqui.</p>', "").replace('<p class="sub" style="margin:4px 0 12px">Conteúdos pela BNCC, separados por turma. Toque na turma para ver os materiais.</p>', "")}`;
+          }
           return `<h2 class="tit">${quem === "prof" ? "Aulas e materiais" : "Biblioteca"}</h2><div class="abas">${abas.map(([k, n]) => `<button class="aba ${k === aba ? "on" : ""}" data-aba="${k}">${n}</button>`).join("")}</div>${corpo}`;
         }
         function vazioBusca(quem, tipo) {
@@ -4366,6 +4385,7 @@
             "[data-ir]",
             (b) =>
               (b.onclick = () => {
+                if (b.dataset.ir === "biblio" && b.closest(".navb, .lado")) (V.bAberta = false), (V.turma = null), (V.apostila = null);
                 V.tela = b.dataset.ir;
                 V.aula = null;
                 if (V.tela === "gerar" && V.g?.passo === 3) V.g = null;
@@ -4426,6 +4446,7 @@
             (b) =>
               (b.onclick = () => {
                 V.bAba = b.dataset.aba;
+                V.bAberta = true;
                 V.aula = null;
                 render();
               }),
@@ -4447,6 +4468,8 @@
           all("[data-fmat]", (b) => (b.onclick = () => ((V.bMateria = b.dataset.fmat), render())));
           all("[data-mtipo]", (b) => (b.onclick = () => ((V.mTipo = b.dataset.mtipo), render())));
           all("[data-mdata]", (b) => (b.onclick = () => ((V.mData = b.dataset.mdata), render())));
+          all("[data-bcol]", (b) => (b.onclick = () => ((V.bAba = b.dataset.bcol), (V.bAberta = true), (V.turma = null), render(), scrollTo(0, 0))));
+          on("voltar-bcol", () => ((V.bAberta = false), (V.turma = null), render(), scrollTo(0, 0)));
           all("[data-bfilho]", (b) => (b.onclick = () => ((V.bFilho = b.dataset.bfilho), render())));
           all("[data-gmat]", (b) => (b.onclick = () => ((V.g.materia = b.dataset.gmat), render())));
           on(
