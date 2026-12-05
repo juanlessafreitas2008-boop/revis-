@@ -54,3 +54,24 @@ Historinha original com a Nuvi ou bichinhos, com começo, problema e final feliz
 
 Projeto temático (volta às aulas, festa junina etc.) para fazer em casa com materiais simples.
 - `blocos`: `texto` de abertura, `lista` de materiais, `passos`, 2 ou 3 `questao`, 1 `desenho`, 1 `dica` de segurança.
+
+---
+
+## 6 · Nuvi Livros curtas, fábulas e lendas (molde: `moldes/nuvi-livro.json`)
+
+- "História curta" (1º e 2º ano): 6 a 9 parágrafos de 1 ou 2 frases, palavras simples, 3 `questao` (com `alternativas`) e 1 `desenho`. `faixa`: "Leitura · 1º e 2º ano".
+- "Fábula recontada": reconte com palavras suas uma fábula de domínio público (Esopo, La Fontaine), com a moral no fim, em linguagem de hoje. Diga a origem no `resumo` (ex.: "Fábula de Esopo recontada pela Nuvi").
+- "Lenda brasileira recontada": Saci, Curupira, Iara, Boitatá, Vitória-régia, Mandioca etc. Versão leve para criança, sem susto forte, citando a região de origem no `resumo`.
+
+## 7 · Nuvi Interpretação (molde: `moldes/nuvi-leitura.json`, com bloco `texto`)
+
+Um texto original do gênero pedido, do tamanho da série, e perguntas de compreensão.
+- `colecao`: "Nuvi Interpretação"; `faixa`: "Interpretação · {série}"; `titulo`; `resumo`.
+- `blocos`: 1 `texto` (2º ano: 60 a 90 palavras; 3º: 100 a 150; 4º: 150 a 220; 5º: 200 a 280), depois 5 ou 6 `questao`:
+  localizar informação, sentido de uma palavra pelo contexto, finalidade do texto, inferência, opinião do leitor (`linhas: 3`). Termine com 1 `dica` para o adulto.
+
+## 8 · Nuvi Matemática (molde: `moldes/nuvi-leitura.json`)
+
+Ficha para fazer em casa com um adulto.
+- `colecao`: "Nuvi Matemática"; `faixa`: "Matemática · {série}"; `titulo`; `resumo`.
+- `blocos`: 1 `dica` curta explicando a ideia com um exemplo resolvido, depois 6 a 8 `questao` do mais fácil ao mais difícil (contas com `linha: true` e `resposta` exata; problemas do dia a dia com `alternativas`), 1 `desenho` quando ajudar (ex.: "desenhe 3 grupos de 4"). **Confira cada conta duas vezes.**

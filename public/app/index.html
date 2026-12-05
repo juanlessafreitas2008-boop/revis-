@@ -3638,7 +3638,7 @@
           return trilho("");
         }
         function trilhoFamilia() {
-          if (V.tela === "ler") return trilho(NUVI && NUVI.colecoes ? NUVI.colecoes.map((c) => `<button class="av ${V.lerCol === c.id ? "on" : ""}" data-ler-col="${c.id}" title="${esc(c.nome)}" style="font-size:1.2rem">${IC_COL[c.id] || "📘"}</button>`).join("") : "");
+          if (V.tela === "ler") return trilho(NUVI && NUVI.colecoes ? NUVI.colecoes.filter((c) => NUVI.itens.some((i) => i.grupo === c.id)).map((c) => `<button class="av ${V.lerCol === c.id ? "on" : ""}" data-ler-col="${c.id}" title="${esc(c.nome)}" style="font-size:1.2rem">${IC_COL[c.id] || "📘"}</button>`).join("") : "");
           if (V.tela === "biblio") return trilho(atalhosAbas([["minhas", "📓", "Minhas revisões"], ["alunos", "📚", "Por turma"], ["novidades", "🏛️", "Novidades da BNCC"]]));
           if (!["hoje", "gerar", "ferias"].includes(V.tela)) return trilho("");
           return `<aside class="trilho"><button class="av" data-ir="config" title="${esc(S.user.nome)}" style="background:#fff1d6;color:#2b1e33;font-weight:700">${esc(S.user.nome[0] || "?")}</button><div style="width:30px;height:1px;background:rgba(61,52,82,.18)"></div>
@@ -3974,8 +3974,8 @@
               render();
             });
         }
-        const IC_COL = { leituras: "📘", livros: "📖", projetos: "✨" };
-        const COR_COL = { leituras: "#94dbe3", livros: "#c9a8ff", projetos: "#f6c86e" };
+        const IC_COL = { leituras: "📘", livros: "📖", projetos: "✨", textos: "📝", contas: "📐" };
+        const COR_COL = { leituras: "#94dbe3", livros: "#c9a8ff", projetos: "#f6c86e", textos: "#ff9ecf", contas: "#f5b47c" };
         const nrmB = (s) =>
           String(s || "")
             .normalize("NFD")
@@ -4000,10 +4000,11 @@
           }
           return `<h2 class="tit">Aprenda com a Nuvi</h2><p class="sub">Fichas para aprender a ler, historinhas para ler junto e projetos para as férias, separados por turma. Leia na tela ou baixe em PDF.</p>
  <div class="colecoes">${NUVI.colecoes
+   .filter((c) => NUVI.itens.some((i) => i.grupo === c.id))
    .map((c) => {
      const its = NUVI.itens.filter((i) => i.grupo === c.id);
      const ts = [...new Set(its.flatMap((i) => i.turmas || []))];
-     return `<button class="vidro colecao" data-ler-col="${c.id}" style="--cor:${COR_COL[c.id]}"><span class="th">${IC_COL[c.id]}</span><b>${esc(c.nome)}</b><small>${its.length} ${c.id === "livros" ? "livros" : c.id === "projetos" ? "projetos" : "fichas"} · ${esc(ts[0] === "Alfabetização" ? "Alfabetização" : ts[0] || "")}${ts.length > 1 ? " a " + esc(ts[ts.length - 1]) : ""}</small><em>${esc(c.descricao)}</em></button>`;
+     return `<button class="vidro colecao" data-ler-col="${c.id}" style="--cor:${COR_COL[c.id]}"><span class="th">${IC_COL[c.id]}</span><b>${esc(c.nome)}</b><small>${its.length} ${c.id === "livros" ? "livros" : c.id === "projetos" ? "projetos" : c.id === "textos" ? "textos" : "fichas"} · ${esc(ts[0] === "Alfabetização" ? "Alfabetização" : ts[0] || "")}${ts.length > 1 ? " a " + esc(ts[ts.length - 1]) : ""}</small><em>${esc(c.descricao)}</em></button>`;
    })
    .join("")}</div>
  <label class="lupa" style="margin-top:14px"><span aria-hidden="true">🔍</span><input id="b-busca" type="search" placeholder="Pesquisar em tudo: rima, sapo, horta…" value="${esc(V.bBusca || "")}" autocomplete="off"></label>

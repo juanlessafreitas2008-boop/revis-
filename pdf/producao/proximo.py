@@ -16,7 +16,8 @@ n = int(sys.argv[2]) if len(sys.argv) > 2 else (1 if tipo == 'apostila' else 10)
 
 ja = {p.stem.upper() for p in ENTRADA.glob('*.json')} | {p.stem.upper() for p in PUBLICADOS.glob('*.json')} if PUBLICADOS.exists() else {p.stem.upper() for p in ENTRADA.glob('*.json')}
 B = bncc()
-fila = [i for i in catalogo() if tipo_do(i) == tipo and i['status'] == 'a produzir' and i['id'] not in ja][:n]
+so = sys.argv[3] if len(sys.argv) > 3 else None  # ex.: "Nuvi Leituras"
+fila = [i for i in catalogo() if tipo_do(i) == tipo and i['status'] == 'a produzir' and i['id'] not in ja and (not so or i['tipo'] == so)][:n]
 if not fila:
     sys.exit(f'Nada a produzir do tipo "{tipo}". 🎉')
 
@@ -29,6 +30,8 @@ for i in fila:
         linhas.append(f"- BNCC {c}: {h['d'] if h else '⚠ CÓDIGO NÃO ENCONTRADO NA TABELA (avise o Juan)'}")
     if i.get('habilidade') and not codigos(i.get('bncc', '')):
         linhas.append(f"- Habilidade: {i['habilidade']}")
+    if i['tipo'].startswith('Nuvi'):
+        linhas.append(f"- Coleção: {i['tipo']} (siga a seção dela em prompts.md)")
     if i.get('obs'):
         linhas.append(f"- Observação: {i['obs']}")
     linhas.append(f"- Salvar como: pdf/producao/entrada/{i['id']}.json")

@@ -14,7 +14,7 @@ import sys, re, json, shutil, asyncio, unicodedata
 from comum import catalogo, gravar, ler, tipo_do, turmas_de, ENTRADA, PUBLICADOS, CATALOGO, APP, RAIZ
 from validar import conferir
 
-GRUPO = {'Nuvi Leituras': 'leituras', 'Nuvi Livros': 'livros', 'Nuvi Projetos': 'projetos'}
+GRUPO = {'Nuvi Leituras': 'leituras', 'Nuvi Livros': 'livros', 'Nuvi Projetos': 'projetos', 'Nuvi Interpretação': 'textos', 'Nuvi Matemática': 'contas'}
 
 
 def slug(s):

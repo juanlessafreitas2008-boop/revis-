@@ -22,10 +22,13 @@ Então o trabalho aqui é só escrever bem, conferir e publicar. Nada de mexer e
 5. **Mostrar ao Juan:** diga quantos ficaram prontos e quantos faltam. Mande os PDFs da professora quando ele pedir.
 6. **Não subir** para o GitHub/Netlify sem o Juan mandar ("sobe").
 
-## Ordem sugerida
-1. Aulas prontas (97): lotes de 10, do 1º ano ao Ensino Médio.
-2. Apostilas (24): uma por vez, Português e Matemática.
-3. Nuvi (22): Leituras, Livros e Projetos.
+## Ordem sugerida (catálogo com 440 itens; 427 a produzir)
+1. **Nuvi Leituras (47) e Nuvi Livros (36)**: prioridade, é o que as famílias mais usam. Lotes de 5.
+2. **Nuvi Interpretação (20) e Nuvi Matemática (24)**: lotes de 5.
+3. **Aulas prontas (234)**: lotes de 10, do 1º ano ao Ensino Médio.
+4. **Apostilas (50)**: uma por vez (Português, Matemática, Ciências, História e Geografia).
+5. **Nuvi Projetos (16)**.
+Para pegar só um tipo da Nuvi: `python3 pdf/producao/proximo.py nuvi 5 "Nuvi Leituras"`.
 
 ## Qual modelo usar
 | trabalho | modelo | por quê |
