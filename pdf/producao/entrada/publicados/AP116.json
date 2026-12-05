@@ -1,0 +1,806 @@
+{
+ "tipo": "aluno",
+ "serie": "4º ano",
+ "etapa": "Ensino Fundamental · Anos iniciais",
+ "materia": "Português",
+ "titulo": "Ler e escrever no dia a dia",
+ "subtitulo": "Apostila de estudo · Português · 4º ano",
+ "apresentacao": "Olá! Esta apostila de Português foi feita para você ler e escrever textos que usamos todos os dias, como contas, cartas e tutoriais. Cada capítulo mostra o que você vai aprender, traz explicações curtas, atividades e exercícios. As respostas estão no final, para você ou um adulto conferir. Leia com atenção, escreva com capricho e peça ajuda sempre que precisar. Vamos aprender juntos!",
+ "capitulos": [
+  {
+   "titulo": "Regras da escrita: letras que dependem do contexto",
+   "bncc": [
+    [
+     "EF04LP01",
+     "Grafar palavras utilizando regras de correspondência fonema-grafema regulares diretas e contextuais"
+    ]
+   ],
+   "aprender": [
+    "Usar M antes de P e B",
+    "Usar Ç, C e S com atenção",
+    "Reconhecer outras regras da escrita"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "A escrita tem regras"
+    },
+    {
+     "t": "p",
+     "x": "Muitas palavras seguem regras. Quando conhecemos a regra, erramos menos. Veja algumas."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Algumas regras",
+     "cab": [
+      "Regra",
+      "Exemplos"
+     ],
+     "linhas": [
+      [
+       "Antes de P e B usamos M",
+       "campo, bomba, tempo"
+      ],
+      [
+       "Antes de A, O, U usamos Ç no meio da palavra",
+       "moça, maço, açude"
+      ],
+      [
+       "Antes de E, I usamos C",
+       "cebola, cinema"
+      ],
+      [
+       "Entre vogais o S soa Z",
+       "casa, mesa"
+      ],
+      [
+       "Para o som /s/ entre vogais usamos SS",
+       "passo, massa"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Nunca começamos uma palavra com Ç. Ele só aparece no meio das palavras."
+    },
+    {
+     "t": "h",
+     "x": "Palavras da mesma família"
+    },
+    {
+     "t": "p",
+     "x": "As palavras da mesma família ajudam a escrever certo. De PEDRA vem PEDREIRO e PEDREGULHO. Todas têm a mesma raiz."
+    },
+    {
+     "t": "h",
+     "x": "Usando o dicionário"
+    },
+    {
+     "t": "p",
+     "x": "Se ainda tiver dúvida, procure no dicionário. Ele mostra a escrita correta."
+    },
+    {
+     "t": "passos",
+     "titulo": "Corrija sua escrita",
+     "itens": [
+      "Releia o texto.",
+      "Marque as palavras em que tem dúvida.",
+      "Pense em uma regra.",
+      "Confira no dicionário.",
+      "Reescreva."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual palavra está escrita certa?",
+     "a": [
+      "canpo",
+      "campo",
+      "kampo",
+      "campho"
+     ],
+     "c": 1,
+     "r": "Antes de P usamos M."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual palavra está escrita certa?",
+     "a": [
+      "asude",
+      "assude",
+      "açsude",
+      "açude"
+     ],
+     "c": 3,
+     "r": "Ç antes de U no meio da palavra."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual palavra está escrita certa?",
+     "a": [
+      "cebola",
+      "sebola",
+      "cebolla",
+      "çebola"
+     ],
+     "c": 0,
+     "r": "Antes de E usamos C."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Antes de B usamos M: bomba.",
+       "V"
+      ],
+      [
+       "O Ç pode começar uma palavra.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: a pa__ocá (som /s/ com a letra ç, antes de O).",
+     "r": "ç"
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva três palavras com M antes de P ou B.",
+     "r": "Resposta pessoal. Ex.: campo, tempo, bomba."
+    }
+   ]
+  },
+  {
+   "titulo": "Lendo boletos, faturas e carnês",
+   "bncc": [
+    [
+     "EF04LP09",
+     "Ler e compreender, com autonomia, boletos, faturas e carnês, de acordo com as convenções do gênero (campos, itens elencados, medidas de consumo, código de barras)"
+    ]
+   ],
+   "aprender": [
+    "Conhecer os campos de uma conta",
+    "Ler informações de consumo",
+    "Entender para que serve o código de barras"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "O que é uma fatura?"
+    },
+    {
+     "t": "p",
+     "x": "FATURA é um documento que mostra quanto devemos pagar por algo que usamos, como água, luz ou internet. Boleto e carnê também servem para pagar."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Campos de uma conta de água (exemplo)",
+     "cab": [
+      "Campo",
+      "O que mostra"
+     ],
+     "linhas": [
+      [
+       "Nome do cliente",
+       "Quem usa o serviço"
+      ],
+      [
+       "Consumo",
+       "20 m³ de água"
+      ],
+      [
+       "Vencimento",
+       "Dia limite para pagar"
+      ],
+      [
+       "Valor",
+       "R$ 80,00"
+      ],
+      [
+       "Código de barras",
+       "Usado para pagar"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Medidas de consumo"
+    },
+    {
+     "t": "p",
+     "x": "O consumo de água é medido em metros cúbicos (m³). O consumo de luz é medido em quilowatts-hora (kWh). Quanto maior o consumo, maior a conta."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "O código de barras é lido por uma máquina. Ele guarda o valor e os dados do pagamento."
+    },
+    {
+     "t": "h",
+     "x": "Pague no prazo"
+    },
+    {
+     "t": "p",
+     "x": "O vencimento é a data limite. Se pagarmos depois, pode haver multa. Por isso é importante olhar a data."
+    },
+    {
+     "t": "passos",
+     "titulo": "Leia uma conta",
+     "itens": [
+      "Veja o nome da empresa.",
+      "Procure o vencimento.",
+      "Procure o valor a pagar.",
+      "Veja o consumo do mês.",
+      "Compare com o mês anterior."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Como é medido o consumo de água?",
+     "a": [
+      "Em quilômetros",
+      "Em gramas",
+      "Em metros cúbicos (m³)",
+      "Em graus"
+     ],
+     "c": 2,
+     "r": "Água é medida em m³."
+    },
+    {
+     "t": "multipla",
+     "e": "O que é o vencimento?",
+     "a": [
+      "O valor da conta",
+      "O nome da empresa",
+      "A data limite para pagar",
+      "O código de barras"
+     ],
+     "c": 2,
+     "r": "Vencimento é o prazo de pagamento."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "O código de barras é lido por máquinas.",
+       "V"
+      ],
+      [
+       "Quanto maior o consumo, menor a conta.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: o consumo de luz é medido em __________ (sigla kWh).",
+     "r": "quilowatts-hora"
+    },
+    {
+     "t": "aberta",
+     "e": "Peça a um adulto para mostrar uma conta e anote o vencimento e o valor.",
+     "r": "Resposta pessoal."
+    }
+   ]
+  },
+  {
+   "titulo": "Escrevendo uma carta de reclamação",
+   "bncc": [
+    [
+     "EF04LP11",
+     "Planejar e produzir, com autonomia, cartas pessoais de reclamação, de acordo com as convenções do gênero carta e com a estrutura própria desses textos (problema, opinião, argumentos)"
+    ]
+   ],
+   "aprender": [
+    "Organizar uma carta de reclamação",
+    "Apresentar problema, opinião e argumentos",
+    "Usar linguagem educada"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Para que serve?"
+    },
+    {
+     "t": "p",
+     "x": "A CARTA DE RECLAMAÇÃO é escrita quando algo está errado e queremos que seja resolvido. Ela deve ser educada e clara."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Estrutura da carta",
+     "cab": [
+      "Parte",
+      "O que escrever"
+     ],
+     "linhas": [
+      [
+       "Saudação",
+       "Prezado diretor,"
+      ],
+      [
+       "Problema",
+       "A quadra está com buracos"
+      ],
+      [
+       "Opinião",
+       "Acho perigoso para os alunos"
+      ],
+      [
+       "Argumentos",
+       "Alguém pode cair e se machucar"
+      ],
+      [
+       "Pedido",
+       "Peço que seja consertada"
+      ],
+      [
+       "Despedida e assinatura",
+       "Atenciosamente, Ana"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Reclamar com educação aumenta a chance de ser ouvido!"
+    },
+    {
+     "t": "h",
+     "x": "Escolhendo as palavras"
+    },
+    {
+     "t": "p",
+     "x": "Use palavras respeitosas, como peço, solicito e agradeço. Evite ofensas."
+    },
+    {
+     "t": "passos",
+     "titulo": "Planeje sua carta",
+     "itens": [
+      "Escolha um problema real.",
+      "Diga quem vai ler.",
+      "Escreva o problema.",
+      "Dê seus argumentos.",
+      "Faça o pedido com educação."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual é o objetivo da carta de reclamação?",
+     "a": [
+      "Pedir que um problema seja resolvido",
+      "Contar uma piada",
+      "Convidar para uma festa",
+      "Vender algo"
+     ],
+     "c": 0,
+     "r": "Ela busca resolver um problema."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual frase é mais educada?",
+     "a": [
+      "Consertem logo essa porcaria!",
+      "Vocês são ruins.",
+      "Não ligo.",
+      "Peço que a quadra seja consertada."
+     ],
+     "c": 3,
+     "r": "Pedir com educação é melhor."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "A carta de reclamação precisa de argumentos.",
+       "V"
+      ],
+      [
+       "Ofender ajuda a resolver o problema.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: a carta deve ter problema, opinião e __________.",
+     "r": "argumentos"
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva um parágrafo reclamando de um problema da escola, com um pedido educado.",
+     "r": "Resposta pessoal."
+    }
+   ]
+  },
+  {
+   "titulo": "Tutoriais em áudio e vídeo",
+   "bncc": [
+    [
+     "EF04LP12",
+     "Assistir, em vídeo digital, a programa infantil com instruções de montagem, de jogos e brincadeiras e, a partir dele, planejar e produzir tutoriais em áudio ou vídeo"
+    ]
+   ],
+   "aprender": [
+    "Observar como um tutorial ensina",
+    "Planejar um tutorial",
+    "Gravar com clareza"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "O que é tutorial?"
+    },
+    {
+     "t": "p",
+     "x": "TUTORIAL ensina a fazer algo passo a passo, por vídeo, áudio ou texto. Pode ensinar um jogo, uma brincadeira ou como montar um brinquedo."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Partes de um tutorial",
+     "cab": [
+      "Parte",
+      "Exemplo"
+     ],
+     "linhas": [
+      [
+       "Apresentação",
+       "Hoje vou ensinar um barquinho de papel"
+      ],
+      [
+       "Materiais",
+       "Uma folha"
+      ],
+      [
+       "Passos",
+       "1) Dobre ao meio..."
+      ],
+      [
+       "Fechamento",
+       "Pronto! Agora é só brincar"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Mostrar enquanto fala ajuda muito quem assiste."
+    },
+    {
+     "t": "h",
+     "x": "Planejando"
+    },
+    {
+     "t": "p",
+     "x": "Escolha algo simples. Escreva os materiais e os passos. Treine antes de gravar."
+    },
+    {
+     "t": "h",
+     "x": "Gravando"
+    },
+    {
+     "t": "p",
+     "x": "Fale devagar e mostre cada passo. Peça ajuda a um adulto para gravar."
+    },
+    {
+     "t": "passos",
+     "titulo": "Faça um tutorial",
+     "itens": [
+      "Escolha uma brincadeira.",
+      "Liste os materiais.",
+      "Escreva os passos.",
+      "Treine falando.",
+      "Grave com um adulto."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "O que é um tutorial?",
+     "a": [
+      "Uma música",
+      "Um passo a passo para ensinar algo",
+      "Uma carta",
+      "Um mapa"
+     ],
+     "c": 1,
+     "r": "Tutorial ensina com passos."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual parte apresenta o que será ensinado?",
+     "a": [
+      "Fechamento",
+      "Passos",
+      "Materiais",
+      "Apresentação"
+     ],
+     "c": 3,
+     "r": "A apresentação diz o tema."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Mostrar e falar ao mesmo tempo ajuda.",
+       "V"
+      ],
+      [
+       "Tutorial não precisa de passos.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: antes de gravar, é bom __________ o tutorial.",
+     "r": "treinar"
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva o roteiro de um tutorial de uma brincadeira.",
+     "r": "Resposta pessoal."
+    }
+   ]
+  },
+  {
+   "titulo": "Palavras com ai, ei e ou",
+   "bncc": [
+    [
+     "EF04LP02",
+     "Ler e escrever, corretamente, palavras com sílabas VV e CVV nas quais a combinação VV (ditongo) é reduzida na língua oral (ai, ei, ou)"
+    ]
+   ],
+   "aprender": [
+    "Perceber que falamos diferente do que escrevemos",
+    "Escrever AI, EI e OU corretamente",
+    "Ler palavras com ditongos"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Falamos de um jeito, escrevemos de outro"
+    },
+    {
+     "t": "p",
+     "x": "Em algumas palavras, falamos uma letra a menos. Dizemos CAXA, mas escrevemos CAIXA. Dizemos PEXE, mas escrevemos PEIXE. Dizemos ROPA, mas escrevemos ROUPA."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Escrita e fala",
+     "cab": [
+      "Escrevemos",
+      "Falamos"
+     ],
+     "linhas": [
+      [
+       "caixa",
+       "caxa"
+      ],
+      [
+       "peixe",
+       "pexe"
+      ],
+      [
+       "queijo",
+       "quejo"
+      ],
+      [
+       "roupa",
+       "ropa"
+      ],
+      [
+       "beijo",
+       "bejo"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Ditongo é um encontro de uma vogal e uma semivogal na mesma sílaba, como AI, EI e OU."
+    },
+    {
+     "t": "h",
+     "x": "Como lembrar"
+    },
+    {
+     "t": "p",
+     "x": "Escute com atenção e pense na família da palavra. De ROUPA vem ROUPEIRO, que mantém o OU."
+    },
+    {
+     "t": "passos",
+     "titulo": "Escreva com atenção",
+     "itens": [
+      "Fale a palavra devagar.",
+      "Veja se há um ditongo.",
+      "Escreva a palavra inteira.",
+      "Confira no dicionário."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual palavra está escrita certa?",
+     "a": [
+      "pexe",
+      "peixe",
+      "peixi",
+      "pexi"
+     ],
+     "c": 1,
+     "r": "Escrevemos PEIXE com EI."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual palavra está escrita certa?",
+     "a": [
+      "ropa",
+      "rouppa",
+      "roupa",
+      "ropoa"
+     ],
+     "c": 2,
+     "r": "Escrevemos ROUPA com OU."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Falamos CAXA, mas escrevemos CAIXA.",
+       "V"
+      ],
+      [
+       "A palavra beijo se escreve bejo.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: o qu__jo (queijo).",
+     "r": "ei"
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva duas palavras com OU e duas com EI.",
+     "r": "Resposta pessoal. Ex.: ouro, touro, peixe, feijão."
+    }
+   ]
+  },
+  {
+   "titulo": "Lendo uma carta de reclamação",
+   "bncc": [
+    [
+     "EF04LP10",
+     "Ler e compreender, com autonomia, cartas pessoais de reclamação, de acordo com as convenções do gênero carta e considerando a situação comunicativa e o tema/assunto/finalidade do texto"
+    ]
+   ],
+   "aprender": [
+    "Ler com atenção uma carta de reclamação",
+    "Identificar problema, opinião e pedido",
+    "Avaliar se a carta é educada e clara"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Lendo uma carta"
+    },
+    {
+     "t": "p",
+     "x": "Leia a carta: Prezada diretora, escrevo para falar sobre o bebedouro da escola. Ele está quebrado há uma semana e as crianças ficam sem água fresca. Acho que isso é ruim para a saúde de todos. Peço que o bebedouro seja consertado. Agradeço a atenção. Atenciosamente, Pedro."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Analisando a carta",
+     "cab": [
+      "Pergunta",
+      "Resposta"
+     ],
+     "linhas": [
+      [
+       "Qual é o problema?",
+       "O bebedouro está quebrado"
+      ],
+      [
+       "Qual é a opinião?",
+       "É ruim para a saúde"
+      ],
+      [
+       "O que o autor pede?",
+       "Que seja consertado"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "A carta é adequada?"
+    },
+    {
+     "t": "p",
+     "x": "A carta usa linguagem educada, apresenta o problema, dá uma opinião e faz um pedido. Por isso é adequada ao seu objetivo."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Cartas de reclamação também são enviadas por e-mail ou pelos sites das empresas."
+    },
+    {
+     "t": "passos",
+     "titulo": "Leia com atenção",
+     "itens": [
+      "Leia a carta inteira.",
+      "Marque o problema.",
+      "Marque o pedido.",
+      "Veja se a linguagem é educada.",
+      "Diga se concorda."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual é o problema da carta?",
+     "a": [
+      "O bebedouro quebrado",
+      "A quadra suja",
+      "A merenda ruim",
+      "A biblioteca fechada"
+     ],
+     "c": 0,
+     "r": "O bebedouro está quebrado."
+    },
+    {
+     "t": "multipla",
+     "e": "O que Pedro pede?",
+     "a": [
+      "Que a escola feche",
+      "Que o bebedouro seja consertado",
+      "Mais recreio",
+      "Menos tarefas"
+     ],
+     "c": 1,
+     "r": "Ele pede o conserto."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "A carta de Pedro é educada.",
+       "V"
+      ],
+      [
+       "A carta de Pedro não tem pedido.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: a carta termina com a despedida e a __________.",
+     "r": "assinatura"
+    },
+    {
+     "t": "aberta",
+     "e": "Você concorda com Pedro? Explique em duas frases.",
+     "r": "Resposta pessoal."
+    }
+   ]
+  }
+ ]
+}

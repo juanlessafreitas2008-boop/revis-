@@ -1,0 +1,789 @@
+{
+ "tipo": "aluno",
+ "serie": "4º ano",
+ "etapa": "Ensino Fundamental · Anos iniciais",
+ "materia": "Matemática",
+ "titulo": "Números, medidas e chances",
+ "subtitulo": "Apostila de estudo · Matemática · 4º ano",
+ "apresentacao": "Olá! Esta apostila de Matemática foi feita para você estudar com calma, em casa ou na escola. Cada capítulo mostra o que você vai aprender, traz explicações curtas, atividades e exercícios para treinar. As respostas ficam no final, para você ou um adulto conferir. Use lápis, régua, papel quadriculado e o que mais tiver em casa. Vamos descobrir como a Matemática está em todo lugar!",
+ "capitulos": [
+  {
+   "titulo": "Números até 99 999",
+   "bncc": [
+    [
+     "EF04MA01",
+     "Ler, escrever e ordenar números naturais até a ordem de dezenas de milhar"
+    ]
+   ],
+   "aprender": [
+    "Ler e escrever números até dezenas de milhar",
+    "Comparar e ordenar",
+    "Entender o valor de cada ordem"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Dezena de milhar"
+    },
+    {
+     "t": "p",
+     "x": "Depois do 9 999 vem o 10 000, que se lê dez mil. Um número de cinco algarismos tem dezenas de milhar, unidades de milhar, centenas, dezenas e unidades."
+    },
+    {
+     "t": "tabela",
+     "titulo": "O número 45 372",
+     "cab": [
+      "Dezena de milhar",
+      "Unidade de milhar",
+      "Centena",
+      "Dezena",
+      "Unidade"
+     ],
+     "linhas": [
+      [
+       "4",
+       "5",
+       "3",
+       "7",
+       "2"
+      ],
+      [
+       "40 000",
+       "5 000",
+       "300",
+       "70",
+       "2"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Lendo e escrevendo"
+    },
+    {
+     "t": "p",
+     "x": "45 372 se lê quarenta e cinco mil, trezentos e setenta e dois."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "O número 10 000 é igual a 10 unidades de milhar!"
+    },
+    {
+     "t": "h",
+     "x": "Comparando e ordenando"
+    },
+    {
+     "t": "p",
+     "x": "Para comparar, começamos pela maior ordem. 52 000 é maior que 48 999, porque 5 dezenas de milhar é mais que 4."
+    },
+    {
+     "t": "passos",
+     "titulo": "Ordene 12 345, 9 876 e 21 000",
+     "itens": [
+      "Compare a quantidade de algarismos.",
+      "9 876 tem quatro algarismos, os outros têm cinco.",
+      "Entre 12 345 e 21 000, compare as dezenas de milhar: 1 e 2.",
+      "Ordem crescente: 9 876, 12 345, 21 000."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Como se lê 45 372?",
+     "a": [
+      "quatrocentos e cinquenta e três mil",
+      "quarenta e cinco mil, trezentos e setenta e dois",
+      "quarenta mil e trezentos",
+      "cinco mil e trezentos"
+     ],
+     "c": 1,
+     "r": "45 372 = quarenta e cinco mil, trezentos e setenta e dois."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual é o maior número?",
+     "a": [
+      "48 999",
+      "9 999",
+      "47 500",
+      "52 000"
+     ],
+     "c": 3,
+     "r": "52 000 tem 5 dezenas de milhar."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual é a ordem crescente?",
+     "a": [
+      "9 876, 12 345, 21 000",
+      "21 000, 12 345, 9 876",
+      "12 345, 9 876, 21 000",
+      "9 876, 21 000, 12 345"
+     ],
+     "c": 0,
+     "r": "Do menor para o maior."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "10 000 se lê dez mil.",
+       "V"
+      ],
+      [
+       "9 999 é maior que 10 000.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva por extenso o número 30 405.",
+     "r": "trinta mil, quatrocentos e cinco"
+    }
+   ]
+  },
+  {
+   "titulo": "Sequências de múltiplos",
+   "bncc": [
+    [
+     "EF04MA11",
+     "Identificar regularidades em sequências numéricas compostas por múltiplos de um número natural"
+    ]
+   ],
+   "aprender": [
+    "Entender o que é múltiplo",
+    "Escrever sequências de múltiplos",
+    "Descobrir regularidades"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "O que é múltiplo?"
+    },
+    {
+     "t": "p",
+     "x": "Múltiplos de um número são os resultados da tabuada dele. Os múltiplos de 7 são 7, 14, 21, 28, 35, 42..."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Múltiplos",
+     "cab": [
+      "Número",
+      "Primeiros múltiplos"
+     ],
+     "linhas": [
+      [
+       "2",
+       "2, 4, 6, 8, 10, 12"
+      ],
+      [
+       "5",
+       "5, 10, 15, 20, 25, 30"
+      ],
+      [
+       "7",
+       "7, 14, 21, 28, 35, 42"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Regularidades"
+    },
+    {
+     "t": "p",
+     "x": "Os múltiplos de 5 sempre terminam em 0 ou 5. Os múltiplos de 2 terminam em 0, 2, 4, 6 ou 8 (são os números pares)."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "O zero é múltiplo de todos os números, porque qualquer número vezes zero é zero."
+    },
+    {
+     "t": "h",
+     "x": "Usando a regra"
+    },
+    {
+     "t": "p",
+     "x": "Para saber se 35 é múltiplo de 7, vemos que 7 × 5 = 35. Então 35 é múltiplo de 7."
+    },
+    {
+     "t": "passos",
+     "titulo": "Escreva os múltiplos de 6",
+     "itens": [
+      "Comece em 6.",
+      "Some 6 de cada vez.",
+      "Escreva 6 números.",
+      "Verifique com a tabuada."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual destes é múltiplo de 7?",
+     "a": [
+      "25",
+      "30",
+      "28",
+      "32"
+     ],
+     "c": 2,
+     "r": "7 × 4 = 28."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual sequência são os múltiplos de 5?",
+     "a": [
+      "5, 6, 7, 8",
+      "5, 12, 19, 26",
+      "5, 10, 15, 20",
+      "3, 6, 9, 12"
+     ],
+     "c": 2,
+     "r": "São os resultados da tabuada do 5."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Todos os múltiplos de 5 terminam em 0 ou 5.",
+       "V"
+      ],
+      [
+       "O 9 é múltiplo de 2.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: os múltiplos de 6 são 6, 12, 18, __, 30.",
+     "r": "24"
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva os 6 primeiros múltiplos de 4.",
+     "r": "4, 8, 12, 16, 20, 24"
+    }
+   ]
+  },
+  {
+   "titulo": "Malhas, mapas e plantas",
+   "bncc": [
+    [
+     "EF04MA16",
+     "Descrever deslocamentos e localização de pessoas e de objetos no espaço, por meio de malhas quadriculadas e representações como desenhos, mapas, planta baixa e croquis, empregando termos como direita e esquerda, mudanças de direção e sentido, intersecção, transversais, paralelas e perpendiculares"
+    ]
+   ],
+   "aprender": [
+    "Usar malhas quadriculadas",
+    "Ler mapas, plantas e croquis",
+    "Reconhecer retas paralelas e perpendiculares"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Malha quadriculada"
+    },
+    {
+     "t": "p",
+     "x": "Em uma MALHA QUADRICULADA, descrevemos o caminho contando quadradinhos. Exemplo: ande 3 quadradinhos para a direita e 2 para cima."
+    },
+    {
+     "t": "h",
+     "x": "Paralelas e perpendiculares"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Tipos de retas",
+     "cab": [
+      "Tipo",
+      "O que são",
+      "Exemplo"
+     ],
+     "linhas": [
+      [
+       "Paralelas",
+       "Nunca se cruzam",
+       "Os trilhos do trem"
+      ],
+      [
+       "Perpendiculares",
+       "Cruzam formando ângulo reto",
+       "As ruas em um cruzamento em cruz"
+      ],
+      [
+       "Transversais",
+       "Cruzam outras retas",
+       "Uma rua que corta duas ruas paralelas"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Intersecção é o ponto em que duas retas se encontram, como o cruzamento de duas ruas."
+    },
+    {
+     "t": "h",
+     "x": "Planta baixa"
+    },
+    {
+     "t": "p",
+     "x": "A PLANTA BAIXA é um desenho de um lugar visto de cima. Ela mostra os cômodos, as portas e as janelas."
+    },
+    {
+     "t": "passos",
+     "titulo": "Desenhe o caminho",
+     "itens": [
+      "Desenhe uma malha de 8 por 8 quadradinhos.",
+      "Marque o ponto de partida.",
+      "Escreva o caminho: 3 à direita, 2 para cima.",
+      "Marque o ponto de chegada."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Retas paralelas:",
+     "a": [
+      "nunca se cruzam",
+      "sempre se cruzam",
+      "formam um X",
+      "são curvas"
+     ],
+     "c": 0,
+     "r": "Paralelas não se encontram."
+    },
+    {
+     "t": "multipla",
+     "e": "Retas perpendiculares formam:",
+     "a": [
+      "ângulo de 180°",
+      "uma linha curva",
+      "nenhum ângulo",
+      "ângulo reto"
+     ],
+     "c": 3,
+     "r": "O encontro forma ângulo reto."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "A planta baixa mostra o lugar visto de cima.",
+       "V"
+      ],
+      [
+       "Os trilhos do trem são perpendiculares.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: o ponto onde duas retas se cruzam é a __________.",
+     "r": "intersecção"
+    },
+    {
+     "t": "aberta",
+     "e": "Desenhe um caminho de 4 quadradinhos à direita e 3 para cima.",
+     "r": "Resposta pessoal."
+    }
+   ]
+  },
+  {
+   "titulo": "Medindo comprimento, massa e capacidade",
+   "bncc": [
+    [
+     "EF04MA20",
+     "Medir e estimar comprimentos (incluindo perímetros), massas e capacidades, utilizando unidades de medida padronizadas mais usuais, valorizando e respeitando a cultura local"
+    ]
+   ],
+   "aprender": [
+    "Conhecer as unidades mais usadas",
+    "Estimar medidas",
+    "Calcular o perímetro"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "As unidades mais usadas"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Unidades",
+     "cab": [
+      "Grandeza",
+      "Unidades",
+      "Relação"
+     ],
+     "linhas": [
+      [
+       "Comprimento",
+       "metro (m), centímetro (cm), quilômetro (km)",
+       "1 km = 1 000 m"
+      ],
+      [
+       "Massa",
+       "grama (g), quilograma (kg)",
+       "1 kg = 1 000 g"
+      ],
+      [
+       "Capacidade",
+       "litro (L), mililitro (mL)",
+       "1 L = 1 000 mL"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Estimando"
+    },
+    {
+     "t": "p",
+     "x": "Estimar é adivinhar a medida antes de medir. Um lápis tem cerca de 15 cm. Uma garrafa de água tem 500 mL ou 1 L."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Cada região tem seus próprios jeitos de medir, como a palma, o litro e a légua. Respeitar a cultura local também é aprender."
+    },
+    {
+     "t": "h",
+     "x": "Perímetro"
+    },
+    {
+     "t": "p",
+     "x": "Perímetro é a medida do contorno de uma figura. Em um retângulo de 8 m por 5 m, o perímetro é 8 + 5 + 8 + 5 = 26 m."
+    },
+    {
+     "t": "passos",
+     "titulo": "Meça e calcule",
+     "itens": [
+      "Meça os lados de uma folha de caderno.",
+      "Anote em cm.",
+      "Some os quatro lados.",
+      "Escreva o perímetro."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Quantos gramas tem 1 kg?",
+     "a": [
+      "10",
+      "1 000",
+      "100",
+      "10 000"
+     ],
+     "c": 1,
+     "r": "1 kg = 1 000 g."
+    },
+    {
+     "t": "multipla",
+     "e": "O perímetro de um retângulo de 8 m por 5 m é:",
+     "a": [
+      "13 m",
+      "40 m",
+      "30 m",
+      "26 m"
+     ],
+     "c": 3,
+     "r": "8 + 5 + 8 + 5 = 26."
+    },
+    {
+     "t": "multipla",
+     "e": "Quantos mililitros tem 1 litro?",
+     "a": [
+      "10",
+      "1 000",
+      "100",
+      "1"
+     ],
+     "c": 1,
+     "r": "1 L = 1 000 mL."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "1 km tem 1 000 m.",
+       "V"
+      ],
+      [
+       "Perímetro é a medida do interior da figura.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Estime e depois meça o comprimento da sua mesa. Compare.",
+     "r": "Resposta pessoal."
+    }
+   ]
+  },
+  {
+   "titulo": "Chances de eventos",
+   "bncc": [
+    [
+     "EF04MA26",
+     "Identificar, entre eventos aleatórios cotidianos, aqueles que têm maior chance de ocorrência, reconhecendo características de resultados mais prováveis, sem utilizar frações"
+    ]
+   ],
+   "aprender": [
+    "Comparar chances",
+    "Reconhecer o que é mais provável",
+    "Fazer experimentos"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Maior chance, menor chance"
+    },
+    {
+     "t": "p",
+     "x": "Quando há mais resultados de um tipo, a chance desse resultado é maior. Em uma sacola com 7 bolas verdes e 3 amarelas, é mais provável tirar uma bola verde."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Comparando chances",
+     "cab": [
+      "Situação",
+      "Mais provável"
+     ],
+     "linhas": [
+      [
+       "7 verdes e 3 amarelas",
+       "Verde"
+      ],
+      [
+       "Moeda comum",
+       "Cara e coroa têm a mesma chance"
+      ],
+      [
+       "Dado comum",
+       "Qualquer número de 1 a 6 tem a mesma chance"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Mais provável não quer dizer que sempre vai acontecer. A bola amarela também pode sair!"
+    },
+    {
+     "t": "h",
+     "x": "Testando"
+    },
+    {
+     "t": "p",
+     "x": "Repita o experimento muitas vezes e anote. Com mais repetições, o resultado fica mais perto do esperado."
+    },
+    {
+     "t": "passos",
+     "titulo": "Experimento da sacola",
+     "itens": [
+      "Coloque 7 fichas verdes e 3 amarelas em um saco.",
+      "Tire uma sem olhar e anote.",
+      "Coloque de volta.",
+      "Repita 20 vezes.",
+      "Compare os resultados."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Em uma sacola com 7 bolas verdes e 3 amarelas, é mais provável tirar:",
+     "a": [
+      "verde",
+      "amarela",
+      "nenhuma",
+      "as duas com a mesma chance"
+     ],
+     "c": 0,
+     "r": "Há mais bolas verdes."
+    },
+    {
+     "t": "multipla",
+     "e": "Com uma moeda comum, a chance de cara é:",
+     "a": [
+      "maior",
+      "menor",
+      "igual à de coroa",
+      "zero"
+     ],
+     "c": 2,
+     "r": "As duas têm a mesma chance."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Mais provável quer dizer que sempre acontece.",
+       "F"
+      ],
+      [
+       "Podemos fazer experimentos para testar as chances.",
+       "V"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: quanto mais bolas de uma cor, __________ a chance de sair.",
+     "r": "maior"
+    },
+    {
+     "t": "aberta",
+     "e": "Dê um exemplo de algo que tem chance igual a de outro evento.",
+     "r": "Resposta pessoal. Ex.: cara e coroa em uma moeda."
+    }
+   ]
+  },
+  {
+   "titulo": "Compondo números com potências de 10",
+   "bncc": [
+    [
+     "EF04MA02",
+     "Mostrar, por decomposição e composição, que todo número natural pode ser escrito por meio de adições e multiplicações por potências de dez, para compreender o sistema de numeração decimal e desenvolver estratégias de cálculo"
+    ]
+   ],
+   "aprender": [
+    "Decompor números usando 10, 100, 1 000 e 10 000",
+    "Escrever números com multiplicações",
+    "Usar a decomposição para calcular"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Potências de dez"
+    },
+    {
+     "t": "p",
+     "x": "Os números 1, 10, 100, 1 000 e 10 000 são potências de 10. Cada um é 10 vezes o anterior."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Decompondo 45 372",
+     "cab": [
+      "Parte",
+      "Cálculo"
+     ],
+     "linhas": [
+      [
+       "Dezenas de milhar",
+       "4 × 10 000 = 40 000"
+      ],
+      [
+       "Unidades de milhar",
+       "5 × 1 000 = 5 000"
+      ],
+      [
+       "Centenas",
+       "3 × 100 = 300"
+      ],
+      [
+       "Dezenas",
+       "7 × 10 = 70"
+      ],
+      [
+       "Unidades",
+       "2 × 1 = 2"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Então 45 372 = 4 × 10 000 + 5 × 1 000 + 3 × 100 + 7 × 10 + 2."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Todo número natural pode ser escrito dessa forma. É por isso que nosso sistema se chama decimal!"
+    },
+    {
+     "t": "h",
+     "x": "Usando para calcular"
+    },
+    {
+     "t": "p",
+     "x": "Para somar 3 245 + 1 120, decomponha: 3 000 + 200 + 40 + 5 e 1 000 + 100 + 20. Some cada ordem: 4 000 + 300 + 60 + 5 = 4 365."
+    },
+    {
+     "t": "passos",
+     "titulo": "Decomponha e some",
+     "itens": [
+      "Escreva cada número decomposto.",
+      "Some as mesmas ordens.",
+      "Junte os resultados.",
+      "Confira."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "O número 6 408 é igual a:",
+     "a": [
+      "6 × 1 000 + 4 × 100 + 8",
+      "6 × 100 + 4 × 10 + 8",
+      "6 000 + 40 + 8",
+      "64 × 100 + 8"
+     ],
+     "c": 0,
+     "r": "6 mil, 4 centenas e 8 unidades."
+    },
+    {
+     "t": "multipla",
+     "e": "4 × 10 000 vale:",
+     "a": [
+      "4 000",
+      "40 000",
+      "400 000",
+      "10 004"
+     ],
+     "c": 1,
+     "r": "4 × 10 000 = 40 000."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "10 000 é 10 vezes 1 000.",
+       "V"
+      ],
+      [
+       "3 × 100 é igual a 30.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: 3 245 + 1 120 = __________.",
+     "r": "4 365"
+    },
+    {
+     "t": "aberta",
+     "e": "Decomponha 52 308 com multiplicações por potências de 10.",
+     "r": "5 × 10 000 + 2 × 1 000 + 3 × 100 + 0 × 10 + 8"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "colecao": "Nuvi Leituras",
+ "faixa": "Alfabetização · 2º ano",
+ "titulo": "Sílabas com BR, CR e PR",
+ "resumo": "Ler sílabas com BR, CR e PR, formar palavras e separar as sílabas de palavras com essas letras juntas.",
+ "blocos": [
+  {
+   "t": "silabas",
+   "titulo": "Leia em voz alta, uma fileira por vez",
+   "itens": [
+    "BRA",
+    "BRE",
+    "BRI",
+    "BRO",
+    "BRU",
+    "CRA",
+    "CRE",
+    "CRI",
+    "CRO",
+    "CRU",
+    "PRA",
+    "PRE",
+    "PRI",
+    "PRO",
+    "PRU"
+   ]
+  },
+  {
+   "t": "palavras",
+   "titulo": "Palavras para ler",
+   "itens": [
+    "BRAÇO",
+    "BRINCAR",
+    "CRIANÇA",
+    "CRESCER",
+    "PRATO",
+    "PRESENTE"
+   ]
+  },
+  {
+   "t": "frases",
+   "titulo": "Leia e marque quando conseguir",
+   "itens": [
+    "A CRIANÇA BRINCA NO PARQUE.",
+    "O PRATO É BRANCO.",
+    "EU GANHEI UM PRESENTE."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra começa com PR?",
+   "alternativas": [
+    "BRAÇO",
+    "CRIANÇA",
+    "PRATO",
+    "BRINCAR"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Junte as sílabas e escreva a palavra: PRE + SEN + TE",
+   "resposta": "PRESENTE",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Separe as sílabas da palavra CRIANÇA:",
+   "resposta": "CRI-AN-ÇA",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete a frase: A ___ está brincando no parque.",
+   "alternativas": [
+    "PRATO",
+    "CRIANÇA",
+    "BRAÇO",
+    "PRESENTE"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe um PRESENTE em cima de um PRATO.",
+   "altura": 45
+  },
+  {
+   "t": "dica",
+   "texto": "Em BRA, CRA e PRA, as duas primeiras letras ficam juntas na mesma sílaba. Não leia BE-RA: leia BRA de uma vez só. Treine com uma palavra por vez e comemore cada acerto."
+  }
+ ],
+ "turmas": [
+  "2º ano"
+ ]
+}

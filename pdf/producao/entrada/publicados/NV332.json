@@ -1,0 +1,74 @@
+{
+ "colecao": "Nuvi Leituras",
+ "faixa": "Alfabetização · 1º ano",
+ "titulo": "Letra inicial e letra final",
+ "resumo": "Descobrir com qual letra uma palavra começa e com qual termina.",
+ "blocos": [
+  {
+   "t": "palavras",
+   "titulo": "Palavras para ler",
+   "itens": [
+    "BOLA",
+    "GATO",
+    "SAPO",
+    "MESA",
+    "LUA"
+   ]
+  },
+  {
+   "t": "frases",
+   "titulo": "Veja como funciona",
+   "itens": [
+    "BOLA COMEÇA COM B E TERMINA COM A.",
+    "GATO COMEÇA COM G E TERMINA COM O.",
+    "SAPO COMEÇA COM S E TERMINA COM O."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com qual letra a palavra MESA começa?",
+   "alternativas": [
+    "M",
+    "E",
+    "S",
+    "A"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com qual letra a palavra LUA termina?",
+   "alternativas": [
+    "L",
+    "U",
+    "A",
+    "S"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva a letra final da palavra GATO:",
+   "resposta": "O",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva a letra inicial da palavra SAPO:",
+   "resposta": "S",
+   "linha": true
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe uma coisa que começa com a mesma letra do seu nome.",
+   "altura": 45
+  },
+  {
+   "t": "dica",
+   "texto": "Escreva uma palavra em um papel e cubra com o dedo todas as letras, menos a primeira. Depois faça o mesmo com a última. Repita com os nomes de objetos da casa."
+  }
+ ],
+ "turmas": [
+  "1º ano"
+ ]
+}

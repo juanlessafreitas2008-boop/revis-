@@ -1,0 +1,44 @@
+{
+ "serie": "6º ano",
+ "materia": "Computação",
+ "titulo": "Sequência, repetição e seleção em programação",
+ "bncc": [
+  "EF06CO02"
+ ],
+ "duracao": "50 min",
+ "objetivos": [
+  "Elaborar algoritmos com instruções sequenciais, de repetição e de seleção",
+  "Implementá-los em uma linguagem de programação (blocos ou texto)",
+  "Testar e depurar a solução"
+ ],
+ "materiais": [
+  "Computador ou celular com editor de blocos (Scratch ou similar) ou papel para pseudocódigo",
+  "Cartões de comandos",
+  "Folhas"
+ ],
+ "etapas": [
+  {
+   "nome": "Os três blocos",
+   "min": 10,
+   "texto": "A professora apresenta com exemplos do cotidiano: sequência (escovar os dentes em passos), repetição (repetir 10 vezes) e seleção (se chover, levo guarda-chuva)."
+  },
+  {
+   "nome": "Programando",
+   "min": 25,
+   "texto": "Em duplas, os alunos criam um programa que desenha um quadrado (repetir 4 vezes: andar e virar 90 graus) e um programa que pergunta um número e diz se é maior que 10 (seleção). Testam e corrigem erros."
+  },
+  {
+   "nome": "Desafio",
+   "min": 10,
+   "texto": "As duplas combinam os três elementos em um programa simples, como contar de 1 a 10 e informar quais são pares."
+  },
+  {
+   "nome": "Fechamento",
+   "min": 5,
+   "texto": "A turma explica o que cada estrutura faz e dá um exemplo da vida real."
+  }
+ ],
+ "avaliacao": "Observar se o aluno escreve um programa com sequência, repetição e seleção e corrige ao menos um erro por teste.",
+ "adaptacao": "Para alunos sem computador, fazer em pseudocódigo no papel e simular. Para quem avança, usar variáveis e contadores.",
+ "casa": "Escrever em pseudocódigo o algoritmo de uma rotina com uma repetição e uma decisão."
+}

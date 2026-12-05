@@ -1,0 +1,90 @@
+{
+ "colecao": "Nuvi Leituras",
+ "faixa": "Alfabetização · 2º ano",
+ "titulo": "Sílabas com FL e GL",
+ "resumo": "Ler sílabas com FL e GL e formar palavras como FLOR, FLAUTA e GLOBO.",
+ "blocos": [
+  {
+   "t": "silabas",
+   "titulo": "Leia em voz alta, uma fileira por vez",
+   "itens": [
+    "FLA",
+    "FLE",
+    "FLI",
+    "FLO",
+    "FLU",
+    "GLA",
+    "GLE",
+    "GLI",
+    "GLO",
+    "GLU"
+   ]
+  },
+  {
+   "t": "palavras",
+   "titulo": "Palavras para ler",
+   "itens": [
+    "FLOR",
+    "FLAUTA",
+    "FLOCO",
+    "GLOBO",
+    "IGLU"
+   ]
+  },
+  {
+   "t": "frases",
+   "titulo": "Leia e marque quando conseguir",
+   "itens": [
+    "A FLOR É PERFUMADA.",
+    "EU TOCO FLAUTA.",
+    "O GLOBO MOSTRA O MUNDO."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra começa com FL?",
+   "alternativas": [
+    "GLOBO",
+    "FLOR",
+    "IGLU",
+    "BOLA"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Junte as sílabas e escreva a palavra: GLO + BO",
+   "resposta": "GLOBO",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra é o nome de um instrumento musical?",
+   "alternativas": [
+    "GLOBO",
+    "IGLU",
+    "FLAUTA",
+    "FLOR"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Separe as sílabas da palavra FLOCO:",
+   "resposta": "FLO-CO",
+   "linha": true
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe uma FLOR ao lado de um GLOBO.",
+   "altura": 45
+  },
+  {
+   "t": "dica",
+   "texto": "Em FLA e GLA, as duas letras do começo ficam juntas, sem vogal no meio. Treine ler cada sílaba de uma vez só e depois as palavras. Procurem FLOR e GLOBO pela casa ou em livros."
+  }
+ ],
+ "turmas": [
+  "2º ano"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "titulo": "Triângulos: leis do seno e do cosseno",
+ "bncc": [
+  "EM13MAT308"
+ ],
+ "duracao": "50 min",
+ "objetivos": [
+  "Aplicar as leis do seno e do cosseno",
+  "Usar congruência e semelhança de triângulos",
+  "Resolver problemas em contextos variados"
+ ],
+ "materiais": [
+  "Régua e transferidor",
+  "Calculadora científica",
+  "Papel",
+  "Aplicativo de geometria (opcional)"
+ ],
+ "etapas": [
+  {
+   "nome": "Problema de abertura",
+   "min": 10,
+   "texto": "A professora propõe: duas estradas de 5 km e 8 km partem de um ponto formando 60 graus. Qual a distância entre as extremidades?"
+  },
+  {
+   "nome": "Resolvendo",
+   "min": 25,
+   "texto": "Em duplas, os alunos usam a lei dos cossenos: c² = 5² + 8² − 2 · 5 · 8 · cos 60° = 25 + 64 − 40 = 49, logo c = 7 km. Depois, usam a lei dos senos em um triângulo com A = 30°, B = 45° e a = 10: b = 10 · sen 45° ÷ sen 30° = 10√2, cerca de 14,1."
+  },
+  {
+   "nome": "Semelhança",
+   "min": 10,
+   "texto": "Aplicam semelhança para calcular a altura de uma árvore pela sombra, com uma proporção simples."
+  },
+  {
+   "nome": "Fechamento",
+   "min": 5,
+   "texto": "A turma diz quando usar cada lei."
+  }
+ ],
+ "avaliacao": "Observar se o aluno escolhe a lei adequada e resolve corretamente ao menos dois problemas.",
+ "adaptacao": "Para alunos com dificuldade, revisar o teorema de Pitágoras e razões trigonométricas. Para quem avança, resolver triângulos com ambiguidades.",
+ "casa": "Medir a sombra de um objeto e estimar sua altura por semelhança."
+}

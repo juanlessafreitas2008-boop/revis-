@@ -1,0 +1,84 @@
+{
+ "colecao": "Nuvi Leituras",
+ "faixa": "Alfabetização · 1º ano",
+ "titulo": "A família do C: CA, CO, CU",
+ "resumo": "Ler sílabas com CA, CO e CU e formar palavras.",
+ "blocos": [
+  {
+   "t": "silabas",
+   "titulo": "Leia em voz alta",
+   "itens": [
+    "CA",
+    "CO",
+    "CU"
+   ]
+  },
+  {
+   "t": "palavras",
+   "titulo": "Palavras para ler",
+   "itens": [
+    "CASA",
+    "CAMA",
+    "CAPA",
+    "COCO",
+    "COBRA",
+    "CUBO"
+   ]
+  },
+  {
+   "t": "frases",
+   "titulo": "Leia e marque quando conseguir",
+   "itens": [
+    "A CASA É AZUL.",
+    "O COCO É GOSTOSO.",
+    "A CAPA É VERMELHA."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra começa com CO?",
+   "alternativas": [
+    "CASA",
+    "COCO",
+    "CUBO",
+    "CAMA"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Junte as sílabas e escreva a palavra: CA + MA",
+   "resposta": "CAMA",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra começa com CU?",
+   "alternativas": [
+    "CUBO",
+    "CAPA",
+    "COBRA",
+    "CASA"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o lugar onde você mora. A palavra começa com CA:",
+   "resposta": "CASA",
+   "linha": true
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe uma CASA bem bonita.",
+   "altura": 45
+  },
+  {
+   "t": "dica",
+   "texto": "O C com A, O e U tem o som de K, como em CASA. Mais para frente a criança vai ver que o C com E e I muda de som. Por enquanto, treine só CA, CO e CU, com uma palavra por vez."
+  }
+ ],
+ "turmas": [
+  "1º ano"
+ ]
+}

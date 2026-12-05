@@ -1,0 +1,70 @@
+{
+ "colecao": "Nuvi Leituras",
+ "faixa": "Alfabetização · 2º ano",
+ "titulo": "Ordem alfabética",
+ "resumo": "Colocar letras e palavras em ordem alfabética.",
+ "blocos": [
+  {
+   "t": "palavras",
+   "titulo": "Palavras em ordem alfabética",
+   "itens": [
+    "ABELHA",
+    "BOLA",
+    "CASA",
+    "DADO",
+    "ELEFANTE"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra vem primeiro na ordem alfabética?",
+   "alternativas": [
+    "GATO",
+    "BOLA",
+    "FADA",
+    "ABELHA"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual letra vem logo depois do F?",
+   "alternativas": [
+    "E",
+    "G",
+    "H",
+    "D"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva em ordem alfabética: CASA, ABELHA, BOLA",
+   "resposta": "ABELHA, BOLA, CASA",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra vem por último na ordem alfabética: LUA, MESA, SOL, BOLA?",
+   "alternativas": [
+    "LUA",
+    "MESA",
+    "SOL",
+    "BOLA"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe três coisas e escreva o nome delas em ordem alfabética.",
+   "altura": 45
+  },
+  {
+   "t": "dica",
+   "texto": "Escreva o alfabeto em uma tira de papel e deixe à vista. Para ordenar palavras, olhe primeiro a letra inicial. Se for igual, olhe a segunda. Brinquem de ordenar os nomes da família."
+  }
+ ],
+ "turmas": [
+  "2º ano"
+ ]
+}

@@ -1,0 +1,942 @@
+{
+ "tipo": "aluno",
+ "serie": "8º ano",
+ "etapa": "Ensino Fundamental · Anos finais",
+ "materia": "Português",
+ "titulo": "Texto, opinião e gramática",
+ "subtitulo": "Apostila de estudo · Português · 8º ano",
+ "apresentacao": "Olá! Esta apostila de Português foi feita para você estudar o jornal, a argumentação e a gramática com mais autonomia. Cada capítulo traz o que você vai aprender, explicações com exemplos, tabelas, passos para praticar e exercícios. As respostas ficam no final, para você conferir. Leia com atenção, faça anotações e consulte o dicionário sempre que precisar. Vamos juntos!",
+ "capitulos": [
+  {
+   "titulo": "Editorias e escolhas do jornal",
+   "bncc": [
+    [
+     "EF08LP01",
+     "Identificar e comparar as várias editorias de jornais impressos e digitais e de sites noticiosos, de forma a refletir sobre os tipos de fato que são noticiados e comentados, as escolhas sobre o que noticiar e o que não noticiar e o destaque/enfoque dado e a fidedignidade da informação"
+    ]
+   ],
+   "aprender": [
+    "Conhecer as editorias de um jornal",
+    "Entender o que é noticiado e o que fica de fora",
+    "Avaliar a confiabilidade da informação"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "O que é uma editoria"
+    },
+    {
+     "t": "p",
+     "x": "EDITORIA é uma seção de um jornal ou site dedicada a um tipo de assunto. Ela organiza o conteúdo e ajuda o leitor a encontrar o que procura."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Editorias comuns",
+     "cab": [
+      "Editoria",
+      "O que cobre"
+     ],
+     "linhas": [
+      [
+       "Política",
+       "Governo, eleições, leis"
+      ],
+      [
+       "Economia",
+       "Preços, emprego, empresas"
+      ],
+      [
+       "Cidades",
+       "Serviços, trânsito, bairros"
+      ],
+      [
+       "Esportes",
+       "Campeonatos, atletas"
+      ],
+      [
+       "Cultura",
+       "Livros, cinema, música, teatro"
+      ],
+      [
+       "Ciência e tecnologia",
+       "Descobertas, inovações"
+      ],
+      [
+       "Opinião",
+       "Textos que defendem pontos de vista"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Escolhas e destaque"
+    },
+    {
+     "t": "p",
+     "x": "Nenhum veículo noticia tudo. Os editores escolhem o que entra, o que fica de fora e o que ganha destaque na capa. Essas escolhas dizem muito sobre os interesses do veículo e do público."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Observe a primeira página: o que está no topo e em letras grandes costuma ser considerado mais importante pelo veículo."
+    },
+    {
+     "t": "h",
+     "x": "Fidedignidade"
+    },
+    {
+     "t": "p",
+     "x": "FIDEDIGNIDADE é a qualidade do que é digno de fé, ou seja, confiável. Uma informação fidedigna tem fonte clara, dados verificados e atualização. Quanto mais checada, mais confiável."
+    },
+    {
+     "t": "passos",
+     "titulo": "Compare dois veículos",
+     "itens": [
+      "Escolha dois sites ou jornais.",
+      "Veja a primeira página de cada um.",
+      "Anote as editorias e os destaques.",
+      "Veja o que aparece em um e não no outro.",
+      "Avalie as fontes."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual editoria trata de eleições e leis?",
+     "a": [
+      "Esportes",
+      "Política",
+      "Cultura",
+      "Cidades"
+     ],
+     "c": 1,
+     "r": "Governo e eleições ficam em Política."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual editoria trata de livros e cinema?",
+     "a": [
+      "Economia",
+      "Política",
+      "Cidades",
+      "Cultura"
+     ],
+     "c": 3,
+     "r": "Cultura reúne artes e entretenimento."
+    },
+    {
+     "t": "multipla",
+     "e": "Fidedignidade é a qualidade do que é:",
+     "a": [
+      "confiável",
+      "curto",
+      "engraçado",
+      "colorido"
+     ],
+     "c": 0,
+     "r": "Digno de confiança."
+    },
+    {
+     "t": "multipla",
+     "e": "A editoria de Opinião reúne textos que:",
+     "a": [
+      "só relatam fatos sem autor",
+      "trazem apenas fotos",
+      "defendem pontos de vista",
+      "são sempre anúncios"
+     ],
+     "c": 2,
+     "r": "São textos argumentativos."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Os editores escolhem o que noticiar e o que destacar.",
+       "V"
+      ],
+      [
+       "Um jornal noticia absolutamente tudo que acontece.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Dê um exemplo de assunto de cada editoria: Economia e Esportes.",
+     "r": "Ex.: Economia: preço da gasolina. Esportes: final de campeonato."
+    }
+   ]
+  },
+  {
+   "titulo": "O artigo de opinião",
+   "bncc": [
+    [
+     "EF08LP03",
+     "Produzir artigos de opinião, tendo em vista o contexto de produção dado, a defesa de um ponto de vista, utilizando argumentos e contra-argumentos e articuladores de coesão que marquem relações de oposição, contraste, exemplificação, ênfase"
+    ]
+   ],
+   "aprender": [
+    "Conhecer a estrutura do artigo de opinião",
+    "Usar argumentos e contra-argumentos",
+    "Empregar articuladores de coesão"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Defendendo um ponto de vista"
+    },
+    {
+     "t": "p",
+     "x": "O ARTIGO DE OPINIÃO é um texto em que o autor defende um ponto de vista sobre um tema polêmico ou atual. Ele precisa convencer o leitor com bons motivos."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Estrutura",
+     "cab": [
+      "Parte",
+      "O que traz"
+     ],
+     "linhas": [
+      [
+       "Introdução",
+       "Apresenta o tema e a TESE, o ponto de vista defendido"
+      ],
+      [
+       "Desenvolvimento",
+       "Argumentos que sustentam a tese e contra-argumentos"
+      ],
+      [
+       "Conclusão",
+       "Retoma a tese e fecha com uma proposta ou reflexão"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Argumento e contra-argumento"
+    },
+    {
+     "t": "p",
+     "x": "ARGUMENTO é uma razão a favor da tese. CONTRA-ARGUMENTO é a ideia contrária que o autor reconhece e rebate, mostrando que pensou nos outros lados."
+    },
+    {
+     "t": "h",
+     "x": "Articuladores de coesão"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Conectivos",
+     "cab": [
+      "Relação",
+      "Exemplos"
+     ],
+     "linhas": [
+      [
+       "Oposição",
+       "mas, porém, no entanto, contudo"
+      ],
+      [
+       "Contraste",
+       "enquanto, ao passo que"
+      ],
+      [
+       "Exemplificação",
+       "por exemplo, como"
+      ],
+      [
+       "Ênfase",
+       "sobretudo, principalmente, de fato"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Uma opinião sem argumento é só palpite. Use dados, exemplos e razões."
+    },
+    {
+     "t": "passos",
+     "titulo": "Planeje seu artigo",
+     "itens": [
+      "Escolha um tema.",
+      "Defina sua tese.",
+      "Liste dois ou três argumentos.",
+      "Pense em um contra-argumento.",
+      "Escreva com os articuladores."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual conectivo marca oposição?",
+     "a": [
+      "por exemplo",
+      "sobretudo",
+      "no entanto",
+      "como"
+     ],
+     "c": 2,
+     "r": "Ele opõe duas ideias."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual conectivo marca exemplificação?",
+     "a": [
+      "por exemplo",
+      "porém",
+      "contudo",
+      "ao passo que"
+     ],
+     "c": 0,
+     "r": "Introduz um exemplo."
+    },
+    {
+     "t": "multipla",
+     "e": "A tese é:",
+     "a": [
+      "o título",
+      "a assinatura",
+      "o final da frase",
+      "o ponto de vista defendido"
+     ],
+     "c": 3,
+     "r": "É a opinião central."
+    },
+    {
+     "t": "multipla",
+     "e": "Um contra-argumento é:",
+     "a": [
+      "uma lista de dados",
+      "uma ideia contrária que o autor considera e rebate",
+      "a conclusão",
+      "o título do artigo"
+     ],
+     "c": 1,
+     "r": "Mostra que o autor pensou nos outros lados."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "O artigo de opinião defende um ponto de vista.",
+       "V"
+      ],
+      [
+       "O artigo de opinião não precisa de argumentos.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva uma tese sobre o uso de celular na escola e um argumento a favor.",
+     "r": "Resposta pessoal."
+    }
+   ]
+  },
+  {
+   "titulo": "Ortografia, regência e pontuação",
+   "bncc": [
+    [
+     "EF08LP04",
+     "Utilizar, ao produzir texto, conhecimentos linguísticos e gramaticais: ortografia, regências e concordâncias nominal e verbal, modos e tempos verbais, pontuação etc."
+    ]
+   ],
+   "aprender": [
+    "Revisar a ortografia de palavras com dúvida",
+    "Usar a regência de alguns verbos",
+    "Pontuar com a vírgula"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Ortografia"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Letras que confundem",
+     "cab": [
+      "Dúvida",
+      "Exemplos"
+     ],
+     "linhas": [
+      [
+       "x ou ch",
+       "enxada, mexer, chuva, cachorro"
+      ],
+      [
+       "g ou j",
+       "viagem, gente, lojinha, jeito"
+      ],
+      [
+       "s ou z",
+       "casa, mesa, azul, buzina"
+      ],
+      [
+       "ss ou ç",
+       "passo, pássaro, moça"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Regência verbal"
+    },
+    {
+     "t": "p",
+     "x": "REGÊNCIA é a relação entre o verbo e seu complemento, em especial com a preposição. Na norma-padrão: assistir AO filme, obedecer AOS pais, preferir cinema A teatro."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Prefira 'Prefiro cinema a teatro' na escrita formal. Na fala, o uso pode ser diferente, e tudo bem."
+    },
+    {
+     "t": "h",
+     "x": "Pontuação"
+    },
+    {
+     "t": "p",
+     "x": "A vírgula separa elementos de uma lista (maçã, pera e uva), isola o vocativo (Maria, venha cá!), o aposto (Ana, minha prima, chegou) e um adjunto adverbial deslocado (Ontem, choveu muito)."
+    },
+    {
+     "t": "h",
+     "x": "Tempos e modos"
+    },
+    {
+     "t": "p",
+     "x": "Use os tempos verbais com coerência. Se a história está no passado, mantenha os verbos no passado. O futuro do subjuntivo aparece em condições: 'Se eu fizer a lição, poderei sair'."
+    },
+    {
+     "t": "passos",
+     "titulo": "Revise seu texto",
+     "itens": [
+      "Leia em voz alta.",
+      "Marque palavras com dúvida e confira no dicionário.",
+      "Veja as preposições dos verbos.",
+      "Confira as vírgulas.",
+      "Releia no final."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual palavra está correta?",
+     "a": [
+      "encada",
+      "enchada",
+      "inxada",
+      "enxada"
+     ],
+     "c": 3,
+     "r": "Escreve-se com x."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual frase está de acordo com a norma-padrão?",
+     "a": [
+      "Assisti o filme ontem.",
+      "Assisti ao filme ontem.",
+      "Assisti no filme ontem.",
+      "Assisti do filme ontem."
+     ],
+     "c": 1,
+     "r": "Assistir (ver) pede a preposição a."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual frase tem a vírgula correta?",
+     "a": [
+      "Maria venha cá!",
+      "Maria venha, cá!",
+      "Maria, venha cá!",
+      "Maria venha cá,!"
+     ],
+     "c": 2,
+     "r": "O vocativo é isolado por vírgula."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual frase está correta?",
+     "a": [
+      "Prefiro cinema a teatro.",
+      "Prefiro cinema do que teatro.",
+      "Prefiro mais cinema que teatro.",
+      "Prefiro cinema que teatro."
+     ],
+     "c": 0,
+     "r": "Preferir pede a preposição a."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "O vocativo é separado por vírgula.",
+       "V"
+      ],
+      [
+       "Escreve-se 'viajem' para o substantivo (a viagem).",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Reescreva com a pontuação correta: 'Ana minha prima chegou ontem'.",
+     "r": "Ana, minha prima, chegou ontem."
+    }
+   ]
+  },
+  {
+   "titulo": "Comparando informações e checando fatos",
+   "bncc": [
+    [
+     "EF08LP02",
+     "Justificar diferenças ou semelhanças no tratamento dado a uma mesma informação veiculada em textos diferentes, consultando sites e serviços de checadores de fatos"
+    ]
+   ],
+   "aprender": [
+    "Comparar versões do mesmo fato",
+    "Reconhecer sinais de desinformação",
+    "Usar serviços de checagem de fatos"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Mesmo fato, tratamentos diferentes"
+    },
+    {
+     "t": "p",
+     "x": "Dois textos podem relatar o mesmo fato de formas diferentes. Muda o título, o destaque, as fontes e as palavras. Para entender essas diferenças, compare as versões e justifique o que mudou."
+    },
+    {
+     "t": "tabela",
+     "titulo": "O que comparar",
+     "cab": [
+      "Elemento",
+      "Pergunta"
+     ],
+     "linhas": [
+      [
+       "Título",
+       "Que ideia ele destaca?"
+      ],
+      [
+       "Fontes",
+       "Quem foi ouvido?"
+      ],
+      [
+       "Dados",
+       "Há números e origem dos dados?"
+      ],
+      [
+       "Linguagem",
+       "Há palavras que avaliam?"
+      ],
+      [
+       "Data e autoria",
+       "É atual? Quem assina?"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Sinais de desinformação"
+    },
+    {
+     "t": "p",
+     "x": "Desconfie de textos sem autor ou data, com título alarmista, sem fonte, que pedem para ser compartilhados com urgência ou que usam imagens fora de contexto."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Antes de compartilhar, confira. Compartilhar uma mentira ajuda a espalhá-la."
+    },
+    {
+     "t": "h",
+     "x": "Checadores de fatos"
+    },
+    {
+     "t": "p",
+     "x": "Existem serviços e agências de checagem de fatos que verificam se uma informação é verdadeira, falsa ou enganosa. Eles mostram as fontes que usaram. Faça também a leitura lateral: abra outras páginas para ver o que dizem sobre aquela informação."
+    },
+    {
+     "t": "passos",
+     "titulo": "Cheque uma informação",
+     "itens": [
+      "Leia o texto inteiro.",
+      "Veja autor, data e fonte.",
+      "Busque o fato em outros veículos.",
+      "Consulte um serviço de checagem.",
+      "Decida se compartilha."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual é um sinal de desinformação?",
+     "a": [
+      "Dados com origem",
+      "Título alarmista sem fonte",
+      "Autor identificado",
+      "Data de publicação"
+     ],
+     "c": 1,
+     "r": "Alarmismo e falta de fonte são alertas."
+    },
+    {
+     "t": "multipla",
+     "e": "O que é a leitura lateral?",
+     "a": [
+      "Ler só o título",
+      "Ler o texto de cabeça para baixo",
+      "Compartilhar sem ler",
+      "Abrir outras páginas para checar uma informação"
+     ],
+     "c": 3,
+     "r": "Consultar outras fontes."
+    },
+    {
+     "t": "multipla",
+     "e": "O que fazem as agências de checagem de fatos?",
+     "a": [
+      "Verificam se uma informação é verdadeira, falsa ou enganosa",
+      "Criam notícias falsas",
+      "Vendem anúncios",
+      "Escrevem só poemas"
+     ],
+     "c": 0,
+     "r": "Checam e mostram as fontes."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Comparar versões ajuda a entender escolhas do autor.",
+       "V"
+      ],
+      [
+       "Toda imagem compartilhada na internet é confiável.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Cite dois cuidados antes de compartilhar uma notícia.",
+     "r": "Ex.: ver a fonte e a data; checar em outros veículos."
+    }
+   ]
+  },
+  {
+   "titulo": "Palavras compostas e o hífen",
+   "bncc": [
+    [
+     "EF08LP05",
+     "Analisar processos de formação de palavras por composição (aglutinação e justaposição), apropriando-se de regras básicas de uso do hífen em palavras compostas"
+    ]
+   ],
+   "aprender": [
+    "Diferenciar justaposição e aglutinação",
+    "Reconhecer palavras compostas",
+    "Aplicar regras básicas do hífen"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Composição"
+    },
+    {
+     "t": "p",
+     "x": "COMPOSIÇÃO é a união de duas ou mais palavras para formar uma nova. Há dois tipos principais."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Tipos de composição",
+     "cab": [
+      "Tipo",
+      "Como é",
+      "Exemplos"
+     ],
+     "linhas": [
+      [
+       "Justaposição",
+       "As palavras mantêm sua forma",
+       "guarda-chuva, couve-flor, arco-íris, passatempo"
+      ],
+      [
+       "Aglutinação",
+       "Uma ou mais palavras perdem sons ou letras",
+       "plano + alto = planalto; água + ardente = aguardente; em + boa + hora = embora"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Hífen em palavras compostas"
+    },
+    {
+     "t": "p",
+     "x": "Usamos o hífen em muitos compostos em que as palavras mantêm sua ideia separada: guarda-chuva, couve-flor, arco-íris, beija-flor, segunda-feira."
+    },
+    {
+     "t": "p",
+     "x": "Quando a composição já não é sentida como duas palavras, o hífen não é usado: girassol, paraquedas, passatempo, pontapé."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Na dúvida, consulte o dicionário ou o vocabulário ortográfico. As regras têm exceções!"
+    },
+    {
+     "t": "passos",
+     "titulo": "Classifique a palavra",
+     "itens": [
+      "Separe as palavras que formam o composto.",
+      "Veja se alguma perdeu som ou letra.",
+      "Se perdeu, é aglutinação.",
+      "Se manteve, é justaposição.",
+      "Confira o hífen no dicionário."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Planalto (plano + alto) foi formada por:",
+     "a": [
+      "justaposição",
+      "prefixação",
+      "aglutinação",
+      "sufixação"
+     ],
+     "c": 2,
+     "r": "A palavra plano perdeu o final."
+    },
+    {
+     "t": "multipla",
+     "e": "Guarda-chuva foi formada por:",
+     "a": [
+      "aglutinação",
+      "derivação",
+      "justaposição",
+      "sufixação"
+     ],
+     "c": 2,
+     "r": "As palavras mantêm a forma."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual palavra se escreve com hífen?",
+     "a": [
+      "couve-flor",
+      "girassol",
+      "passatempo",
+      "paraquedas"
+     ],
+     "c": 0,
+     "r": "Couve-flor mantém as duas ideias."
+    },
+    {
+     "t": "multipla",
+     "e": "Aguardente (água + ardente) é formada por:",
+     "a": [
+      "justaposição",
+      "prefixação",
+      "sufixação",
+      "aglutinação"
+     ],
+     "c": 3,
+     "r": "Perdeu letras na união."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Na justaposição, as palavras mantêm sua forma.",
+       "V"
+      ],
+      [
+       "Girassol se escreve com hífen.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Dê um exemplo de composto por justaposição e outro por aglutinação.",
+     "r": "Ex.: arco-íris (justaposição); planalto (aglutinação)."
+    }
+   ]
+  },
+  {
+   "titulo": "Termos da oração",
+   "bncc": [
+    [
+     "EF08LP06",
+     "Identificar, em textos lidos ou de produção própria, os termos constitutivos da oração (sujeito e seus modificadores, verbo e seus complementos e modificadores)"
+    ]
+   ],
+   "aprender": [
+    "Reconhecer sujeito e predicado",
+    "Identificar complementos do verbo",
+    "Perceber os modificadores"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Sujeito e predicado"
+    },
+    {
+     "t": "p",
+     "x": "A oração tem duas partes principais. O SUJEITO é aquilo de que se fala. O PREDICADO é o que se diz do sujeito. O núcleo do predicado é o verbo."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Analisando uma oração",
+     "cab": [
+      "Termo",
+      "Exemplo"
+     ],
+     "linhas": [
+      [
+       "Sujeito",
+       "Os alunos curiosos"
+      ],
+      [
+       "Núcleo do sujeito",
+       "alunos"
+      ],
+      [
+       "Modificadores do sujeito (adjuntos adnominais)",
+       "os, curiosos"
+      ],
+      [
+       "Verbo",
+       "fizeram"
+      ],
+      [
+       "Objeto direto",
+       "perguntas"
+      ],
+      [
+       "Objeto indireto",
+       "ao professor"
+      ],
+      [
+       "Adjunto adverbial",
+       "ontem"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A frase completa é: Os alunos curiosos fizeram perguntas ao professor ontem."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Objetos completam o sentido do verbo. Adjuntos adverbiais acrescentam circunstâncias, como tempo, lugar e modo."
+    },
+    {
+     "t": "h",
+     "x": "Como identificar"
+    },
+    {
+     "t": "p",
+     "x": "Para achar o sujeito, pergunte ao verbo: quem fez isso? Para o objeto direto, pergunte: fez o quê? Para o indireto: a quem? de quê? Para o adjunto adverbial: quando? onde? como?"
+    },
+    {
+     "t": "passos",
+     "titulo": "Analise uma oração",
+     "itens": [
+      "Localize o verbo.",
+      "Pergunte: quem?",
+      "Procure os complementos.",
+      "Marque os modificadores.",
+      "Releia a oração."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Em 'Os alunos curiosos fizeram perguntas ao professor ontem', o sujeito é:",
+     "a": [
+      "fizeram",
+      "Os alunos curiosos",
+      "perguntas",
+      "ontem"
+     ],
+     "c": 1,
+     "r": "Quem fez? Os alunos curiosos."
+    },
+    {
+     "t": "multipla",
+     "e": "Nessa oração, o objeto direto é:",
+     "a": [
+      "ao professor",
+      "ontem",
+      "curiosos",
+      "perguntas"
+     ],
+     "c": 3,
+     "r": "Fizeram o quê? Perguntas."
+    },
+    {
+     "t": "multipla",
+     "e": "Nessa oração, o objeto indireto é:",
+     "a": [
+      "perguntas",
+      "ao professor",
+      "ontem",
+      "Os alunos"
+     ],
+     "c": 1,
+     "r": "Perguntas a quem? Ao professor."
+    },
+    {
+     "t": "multipla",
+     "e": "Nessa oração, o adjunto adverbial de tempo é:",
+     "a": [
+      "perguntas",
+      "curiosos",
+      "ontem",
+      "fizeram"
+     ],
+     "c": 2,
+     "r": "Indica quando."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "O núcleo do predicado é o verbo.",
+       "V"
+      ],
+      [
+       "O sujeito é sempre a primeira palavra da frase.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Identifique o sujeito e o verbo em: 'As crianças brincavam no pátio'.",
+     "r": "Sujeito: As crianças. Verbo: brincavam. (No pátio: adjunto adverbial de lugar.)"
+    }
+   ]
+  }
+ ]
+}

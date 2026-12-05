@@ -1,0 +1,71 @@
+{
+ "colecao": "Nuvi Leituras",
+ "faixa": "Leitura · 3º ano",
+ "titulo": "Bilhete e recado",
+ "resumo": "Ler um bilhete, achar as informações principais e escrever um bilhete.",
+ "blocos": [
+  {
+   "t": "texto",
+   "titulo": "Um bilhete na mesa",
+   "paragrafos": [
+    "Pedro,",
+    "Fui ao mercado com o vovô e volto às 4 horas.",
+    "Seu lanche está na mesa: pão com queijo e uma maçã.",
+    "Faça a lição antes de brincar!",
+    "Beijos, mamãe."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem escreveu o bilhete?",
+   "alternativas": [
+    "Pedro",
+    "A mãe de Pedro",
+    "O vovô",
+    "Um colega"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A que horas ela volta?",
+   "alternativas": [
+    "3 horas",
+    "4 horas",
+    "5 horas",
+    "6 horas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que Pedro tem para lanchar?",
+   "alternativas": [
+    "Pão com queijo e uma maçã",
+    "Bolo de cenoura",
+    "Suco e biscoito",
+    "Sopa"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para quem é o bilhete?",
+   "resposta": "Para o Pedro.",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva um bilhete para alguém da sua casa. Diga onde você está e quando volta.",
+   "resposta": "Resposta pessoal: o bilhete deve ter destinatário, mensagem e assinatura.",
+   "linhas": 3
+  },
+  {
+   "t": "dica",
+   "texto": "Um bilhete tem três partes: para quem é, o recado e quem escreveu. Peça para a criança escrever um bilhete de verdade e deixar em um lugar visível. Ler a resposta de alguém é parte da prática."
+  }
+ ],
+ "turmas": [
+  "3º ano"
+ ]
+}

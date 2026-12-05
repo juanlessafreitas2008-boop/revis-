@@ -1,0 +1,70 @@
+{
+ "colecao": "Nuvi Leituras",
+ "faixa": "Leitura · 3º ano",
+ "titulo": "Adivinhas da Nuvi",
+ "resumo": "Ler adivinhas, usar as pistas para descobrir a resposta e criar uma adivinha.",
+ "blocos": [
+  {
+   "t": "frases",
+   "titulo": "Leia e descubra",
+   "itens": [
+    "1. Sou branca e fofa, passeio pelo céu azul e, às vezes, faço chuva. Quem sou eu?",
+    "2. Tenho folhas, mas não sou livro. Tenho tronco, mas não sou elefante. Quem sou eu?",
+    "3. Tenho dois ponteiros, mas não tenho mãos. Sempre dou a hora certa. Quem sou eu?",
+    "4. Fico no chaveiro e abro portas sem usar as mãos. Quem sou eu?"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a resposta da adivinha 1?",
+   "alternativas": [
+    "Nuvem",
+    "Chuva",
+    "Vento",
+    "Sol"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a resposta da adivinha 2?",
+   "alternativas": [
+    "Livro",
+    "Árvore",
+    "Elefante",
+    "Caderno"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a resposta da adivinha 3?",
+   "alternativas": [
+    "Mesa",
+    "Relógio",
+    "Bicicleta",
+    "Janela"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva a resposta da adivinha 4:",
+   "resposta": "CHAVE",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente uma adivinha para um colega descobrir.",
+   "resposta": "Resposta pessoal.",
+   "linhas": 3
+  },
+  {
+   "t": "dica",
+   "texto": "Adivinhas ensinam a criança a procurar pistas e a pensar no sentido das palavras. Leia uma por vez e deixe a criança pensar antes de responder. Depois, peça que ela invente uma e desafie a família."
+  }
+ ],
+ "turmas": [
+  "3º ano"
+ ]
+}

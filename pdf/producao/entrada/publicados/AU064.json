@@ -1,0 +1,45 @@
+{
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "titulo": "Notação científica: números muito grandes e muito pequenos",
+ "bncc": [
+  "EF08MA01"
+ ],
+ "duracao": "50 min",
+ "objetivos": [
+  "Calcular potências de expoentes inteiros",
+  "Representar números muito grandes e muito pequenos em notação científica",
+  "Interpretar grandezas expressas em notação científica"
+ ],
+ "materiais": [
+  "Calculadora",
+  "Cartões com números e potências de 10",
+  "Tabela de grandezas (distância Terra-Sol, tamanho de uma célula)",
+  "Caderno"
+ ],
+ "etapas": [
+  {
+   "nome": "Números gigantes",
+   "min": 10,
+   "texto": "A professora escreve 150 000 000 000 m (distância aproximada Terra-Sol) e pergunta como escrever de forma mais curta. Introduz a ideia de usar potências de 10."
+  },
+  {
+   "nome": "Potências de 10",
+   "min": 15,
+   "texto": "Os alunos completam uma tabela: 10^1 = 10, 10^2 = 100, 10^3 = 1 000 e 10^-1 = 0,1, 10^-2 = 0,01. Observam o padrão dos zeros e da vírgula."
+  },
+  {
+   "nome": "Escrevendo em notação científica",
+   "min": 20,
+   "texto": "Em duplas, os alunos convertem números para a forma a × 10^n, com a entre 1 e 10. Exemplos: 3 500 000 = 3,5 × 10^6; 0,00042 = 4,2 × 10^-4. Conferem na calculadora."
+  },
+  {
+   "nome": "Fechamento",
+   "min": 5,
+   "texto": "A turma explica com suas palavras o que o expoente indica: quantas casas a vírgula andou."
+  }
+ ],
+ "avaliacao": "Observar se o aluno escreve corretamente ao menos 3 números em notação científica, incluindo um menor que 1, e explica o papel do expoente.",
+ "adaptacao": "Para alunos com dificuldade, começar pelas potências positivas e usar a tabela de zeros. Para quem avança, propor operações com notação científica.",
+ "casa": "Procurar em livros ou na internet uma grandeza muito grande ou muito pequena e escrevê-la em notação científica."
+}

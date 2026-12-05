@@ -1,0 +1,85 @@
+{
+ "colecao": "Nuvi Leituras",
+ "faixa": "Alfabetização · 1º ano",
+ "titulo": "Meu nome e o nome dos colegas",
+ "resumo": "Reconhecer a letra inicial, contar as letras e escrever o próprio nome e o de um colega.",
+ "blocos": [
+  {
+   "t": "palavras",
+   "titulo": "Nomes para ler",
+   "itens": [
+    "ANA",
+    "LUCAS",
+    "MARIA",
+    "PEDRO",
+    "JÚLIA"
+   ]
+  },
+  {
+   "t": "frases",
+   "titulo": "Leia e marque quando conseguir",
+   "itens": [
+    "O NOME ANA COMEÇA COM A.",
+    "LUCAS TEM 5 LETRAS.",
+    "PEDRO COMEÇA COM P."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual nome começa com a letra P?",
+   "alternativas": [
+    "ANA",
+    "PEDRO",
+    "LUCAS",
+    "MARIA"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas letras tem o nome ANA?",
+   "alternativas": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas sílabas tem o nome LUCAS?",
+   "alternativas": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o seu nome:",
+   "resposta": "Resposta pessoal.",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o nome de um colega:",
+   "resposta": "Resposta pessoal.",
+   "linha": true
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe você e escreva o seu nome embaixo.",
+   "altura": 45
+  },
+  {
+   "t": "dica",
+   "texto": "O nome é a primeira palavra que a criança aprende a ler e escrever, por isso tem muito valor para ela. Escreva o nome dela em letras de forma, bem grande, e deixe que ela copie. Depois, façam o mesmo com o nome de familiares."
+  }
+ ],
+ "turmas": [
+  "1º ano"
+ ]
+}

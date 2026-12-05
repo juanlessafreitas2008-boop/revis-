@@ -1,0 +1,45 @@
+{
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "titulo": "Sistemas de equações lineares",
+ "bncc": [
+  "EM13MAT301"
+ ],
+ "duracao": "50 min",
+ "objetivos": [
+  "Resolver sistemas de duas equações lineares por substituição e adição",
+  "Representar o sistema graficamente",
+  "Elaborar problemas do cotidiano que levam a sistemas"
+ ],
+ "materiais": [
+  "Papel quadriculado",
+  "Régua",
+  "Calculadora (opcional)",
+  "Problemas impressos"
+ ],
+ "etapas": [
+  {
+   "nome": "Problema de abertura",
+   "min": 10,
+   "texto": "A professora propõe: a soma de dois números é 10 e a diferença é 2. Quais são? Os alunos testam valores e chegam a 6 e 4. Em seguida, escrevem como sistema: x + y = 10 e x − y = 2."
+  },
+  {
+   "nome": "Métodos algébricos",
+   "min": 20,
+   "texto": "A professora mostra a resolução por adição (somando as equações: 2x = 12, x = 6, y = 4) e por substituição. Os alunos resolvem em duplas outro sistema: x + y = 12 e x − y = 4, obtendo x = 8 e y = 4."
+  },
+  {
+   "nome": "Gráfico e problema",
+   "min": 15,
+   "texto": "Em duplas, representam cada equação como reta no papel quadriculado e observam que o ponto de encontro é a solução. Depois, criam um problema do cotidiano (preço de caderno e caneta) que leve a um sistema."
+  },
+  {
+   "nome": "Fechamento",
+   "min": 5,
+   "texto": "A turma conclui quando um sistema tem uma solução, nenhuma ou infinitas."
+  }
+ ],
+ "avaliacao": "Observar se o aluno resolve um sistema por um método, confere a solução e a interpreta graficamente.",
+ "adaptacao": "Para alunos com dificuldade, usar tabelas de tentativa antes da álgebra. Para quem avança, propor sistemas com três incógnitas ou casos sem solução.",
+ "casa": "Resolver dois sistemas e inventar um problema que leve a eles."
+}

@@ -1,0 +1,913 @@
+{
+ "tipo": "aluno",
+ "serie": "2ª série EM",
+ "etapa": "Ensino Médio",
+ "materia": "Português",
+ "titulo": "Pesquisa, divulgação científica e linguagens",
+ "subtitulo": "Apostila de estudo · Português · 2ª série EM",
+ "apresentacao": "Olá! Esta apostila de Língua Portuguesa foi feita para você, estudante do Ensino Médio, que quer aprender a pesquisar, ler ciência com senso crítico e divulgar o que descobre. Cada capítulo traz o que você vai aprender, explicações com exemplos, tabelas, passos para praticar e exercícios. As respostas ficam no final, para você conferir. Leia com atenção, converse com colegas e faça anotações. Vamos pesquisar juntos!",
+ "capitulos": [
+  {
+   "titulo": "Produção individual e colaborativa em várias linguagens",
+   "bncc": [
+    [
+     "EM13LGG301",
+     "Participar de processos de produção individual e colaborativa em diferentes linguagens (artísticas, corporais e verbais), levando em conta suas formas e seus funcionamentos, para produzir sentidos em diferentes contextos"
+    ]
+   ],
+   "aprender": [
+    "Combinar linguagens verbal, visual, sonora e corporal",
+    "Trabalhar em equipe",
+    "Produzir sentidos pensando no contexto"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Cada linguagem tem seu jeito"
+    },
+    {
+     "t": "p",
+     "x": "Produzimos sentidos com palavras, imagens, sons, gestos, cores e ritmos. Cada linguagem tem formas e funcionamento próprios. Um cartaz usa texto e imagem; um podcast usa voz e som; uma peça de teatro usa corpo, voz e cenário."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Linguagens e recursos",
+     "cab": [
+      "Linguagem",
+      "Recursos"
+     ],
+     "linhas": [
+      [
+       "Verbal",
+       "Palavras, tom, ritmo, pontuação"
+      ],
+      [
+       "Visual",
+       "Imagem, cor, composição, tipografia"
+      ],
+      [
+       "Sonora",
+       "Voz, música, efeitos, silêncio"
+      ],
+      [
+       "Corporal",
+       "Gestos, expressão, postura, movimento"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Produzir em grupo"
+    },
+    {
+     "t": "p",
+     "x": "Em uma produção colaborativa, o grupo define objetivo, público e formato. Depois divide funções e combina prazos. Todos contribuem e respeitam as ideias dos colegas."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Papéis possíveis",
+     "cab": [
+      "Papel",
+      "O que faz"
+     ],
+     "linhas": [
+      [
+       "Roteirista",
+       "Organiza as ideias e o texto"
+      ],
+      [
+       "Responsável pela imagem ou som",
+       "Cuida da parte visual ou sonora"
+      ],
+      [
+       "Apresentador",
+       "Comunica ao público"
+      ],
+      [
+       "Revisor",
+       "Confere o resultado"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Um bom trabalho em grupo precisa de escuta: ouvir é tão importante quanto propor."
+    },
+    {
+     "t": "h",
+     "x": "Pensar no contexto"
+    },
+    {
+     "t": "p",
+     "x": "Um mesmo conteúdo ganha formas diferentes conforme o público e o local. O que funciona em uma feira de ciências pode não funcionar em um vídeo curto."
+    },
+    {
+     "t": "passos",
+     "titulo": "Planeje uma produção",
+     "itens": [
+      "Defina o objetivo e o público.",
+      "Escolha as linguagens.",
+      "Divida as tarefas.",
+      "Produza e teste.",
+      "Avalie e ajuste."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual linguagem usa gestos e expressão?",
+     "a": [
+      "visual apenas",
+      "corporal",
+      "sonora apenas",
+      "matemática"
+     ],
+     "c": 1,
+     "r": "Gestos e postura são linguagem corporal."
+    },
+    {
+     "t": "multipla",
+     "e": "Um podcast usa principalmente a linguagem:",
+     "a": [
+      "visual",
+      "corporal",
+      "tátil",
+      "sonora"
+     ],
+     "c": 3,
+     "r": "Voz, música e efeitos."
+    },
+    {
+     "t": "multipla",
+     "e": "Em uma produção colaborativa, é importante:",
+     "a": [
+      "ouvir as ideias dos colegas",
+      "decidir tudo sozinho",
+      "ignorar prazos",
+      "trabalhar sem plano"
+     ],
+     "c": 0,
+     "r": "A colaboração depende de escuta."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Um cartaz combina linguagem verbal e visual.",
+       "V"
+      ],
+      [
+       "O público não influencia a forma da produção.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Descreva como você combinaria duas linguagens para divulgar um evento da escola.",
+     "r": "Resposta pessoal."
+    }
+   ]
+  },
+  {
+   "titulo": "Tipos de pesquisa",
+   "bncc": [
+    [
+     "EM13LP30",
+     "Realizar pesquisas de diferentes tipos (bibliográfica, de campo, experimento científico, levantamento de dados etc.), usando fontes abertas e confiáveis, registrando o processo e comunicando os resultados, tendo em vista os objetivos pretendidos e demais elementos do contexto de produção, como forma de compreender como o conhecimento científico é produzido e apropriar-se dos procedimentos e dos gêneros textuais envolvidos na realização de pesquisas"
+    ]
+   ],
+   "aprender": [
+    "Conhecer diferentes tipos de pesquisa",
+    "Escolher fontes confiáveis",
+    "Registrar o processo e comunicar os resultados"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Como o conhecimento é produzido"
+    },
+    {
+     "t": "p",
+     "x": "Pesquisar é buscar respostas de forma organizada. O conhecimento científico é construído com perguntas, métodos, registros e comunicação dos resultados."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Tipos de pesquisa",
+     "cab": [
+      "Tipo",
+      "Como é feita"
+     ],
+     "linhas": [
+      [
+       "Bibliográfica",
+       "Leitura de livros, artigos e outras fontes"
+      ],
+      [
+       "De campo",
+       "Observação e coleta de dados no local"
+      ],
+      [
+       "Experimento",
+       "Teste controlado de uma hipótese"
+      ],
+      [
+       "Levantamento de dados",
+       "Coleta e análise de informações numéricas"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Fontes confiáveis"
+    },
+    {
+     "t": "p",
+     "x": "Prefira fontes abertas e confiáveis: instituições de ensino e pesquisa, órgãos oficiais, revistas científicas e livros de autores reconhecidos. Confira autoria, data e referências."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Registre o processo: anote o que fez, quando fez, onde buscou e o que encontrou. Isso dá transparência à sua pesquisa."
+    },
+    {
+     "t": "h",
+     "x": "Comunicar os resultados"
+    },
+    {
+     "t": "p",
+     "x": "Escolha o gênero adequado ao objetivo e ao público: relatório, apresentação, artigo de divulgação, cartaz. Mostre perguntas, método, resultados e conclusões."
+    },
+    {
+     "t": "passos",
+     "titulo": "Planeje uma pesquisa",
+     "itens": [
+      "Formule uma pergunta.",
+      "Escolha o tipo de pesquisa.",
+      "Selecione fontes confiáveis.",
+      "Registre cada etapa.",
+      "Comunique os resultados."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual pesquisa envolve observar e coletar dados no local?",
+     "a": [
+      "bibliográfica",
+      "somente de internet",
+      "de campo",
+      "só de opinião"
+     ],
+     "c": 2,
+     "r": "Campo significa no local."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual é uma fonte confiável?",
+     "a": [
+      "uma mensagem sem autor",
+      "um boato",
+      "uma instituição de pesquisa com autoria e data",
+      "um texto sem fonte"
+     ],
+     "c": 2,
+     "r": "Autoria, data e referências aumentam a confiança."
+    },
+    {
+     "t": "multipla",
+     "e": "Registrar o processo da pesquisa serve para:",
+     "a": [
+      "dar transparência ao trabalho",
+      "esconder erros",
+      "aumentar o texto",
+      "evitar o relatório"
+     ],
+     "c": 0,
+     "r": "Outras pessoas podem conferir."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Todo experimento científico testa uma hipótese.",
+       "V"
+      ],
+      [
+       "Toda fonte da internet é confiável.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Escolha um tema e indique que tipo de pesquisa você faria e por quê.",
+     "r": "Resposta pessoal."
+    }
+   ]
+  },
+  {
+   "titulo": "Divulgação científica",
+   "bncc": [
+    [
+     "EM13LP31",
+     "Compreender criticamente textos de divulgação científica orais, escritos e multissemióticos de diferentes áreas do conhecimento, identificando sua organização tópica e a hierarquização das informações, identificando e descartando fontes não confiáveis e problematizando enfoques tendenciosos ou superficiais"
+    ]
+   ],
+   "aprender": [
+    "Reconhecer textos de divulgação científica",
+    "Identificar organização e hierarquia de informações",
+    "Perceber enfoques tendenciosos ou superficiais"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "O que é divulgação científica"
+    },
+    {
+     "t": "p",
+     "x": "A DIVULGAÇÃO CIENTÍFICA traduz o conhecimento científico para o público em geral. Aparece em reportagens, podcasts, vídeos, infográficos e museus. Deve ser clara, mas também correta."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Como ler criticamente",
+     "cab": [
+      "Pergunta",
+      "O que observar"
+     ],
+     "linhas": [
+      [
+       "Qual é a ideia principal?",
+       "Título, subtítulos, abertura"
+      ],
+      [
+       "Como está organizado?",
+       "Tópicos e hierarquia das informações"
+      ],
+      [
+       "Quem é a fonte?",
+       "Cientista, instituição, estudo citado"
+      ],
+      [
+       "Há exagero?",
+       "Palavras como 'milagre', 'revolucionário'"
+      ],
+      [
+       "Há superficialidade?",
+       "Faltam dados, contexto ou limites"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Uma única pesquisa raramente prova algo de forma definitiva. Desconfie de manchetes que prometem certezas rápidas."
+    },
+    {
+     "t": "h",
+     "x": "Fontes não confiáveis"
+    },
+    {
+     "t": "p",
+     "x": "Descarte textos sem autoria, sem referências, que prometem curas ou resultados extraordinários sem evidências, ou que citam estudos que não existem."
+    },
+    {
+     "t": "passos",
+     "titulo": "Leia criticamente",
+     "itens": [
+      "Leia o título e a introdução.",
+      "Identifique a ideia principal.",
+      "Veja as fontes.",
+      "Procure exageros.",
+      "Compare com outro texto sobre o tema."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "A divulgação científica busca:",
+     "a": [
+      "esconder a ciência",
+      "enganar o leitor",
+      "evitar dados",
+      "comunicar a ciência de forma clara ao público"
+     ],
+     "c": 3,
+     "r": "Traduz o conhecimento para o público."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual sinal indica uma fonte pouco confiável?",
+     "a": [
+      "cita dados e referências",
+      "promete cura milagrosa sem evidência",
+      "tem autoria",
+      "traz data"
+     ],
+     "c": 1,
+     "r": "Promessas sem evidência são alerta."
+    },
+    {
+     "t": "multipla",
+     "e": "Organização tópica significa:",
+     "a": [
+      "texto sem ordem",
+      "só imagens",
+      "só títulos",
+      "a informação dividida em temas ou tópicos"
+     ],
+     "c": 3,
+     "r": "Os tópicos organizam o conteúdo."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Um único estudo sempre prova algo de forma definitiva.",
+       "F"
+      ],
+      [
+       "Comparar textos ajuda a identificar enfoques tendenciosos.",
+       "V"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Dê dois cuidados ao ler uma reportagem científica.",
+     "r": "Ex.: ver as fontes citadas; desconfiar de promessas exageradas."
+    }
+   ]
+  },
+  {
+   "titulo": "Selecionar e comparar informações",
+   "bncc": [
+    [
+     "EM13LP32",
+     "Selecionar informações e dados necessários para uma dada pesquisa (sem excedê-los) em diferentes fontes (orais, impressas, digitais etc.) e comparar autonomamente esses conteúdos, levando em conta seus contextos de produção, referências e índices de confiabilidade, e percebendo coincidências, complementaridades, contradições, erros ou imprecisões conceituais e de dados, de forma a compreender e posicionar-se criticamente sobre esses conteúdos e estabelecer recortes precisos"
+    ]
+   ],
+   "aprender": [
+    "Selecionar só o necessário",
+    "Comparar fontes",
+    "Fazer um recorte preciso"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Selecionar sem excesso"
+    },
+    {
+     "t": "p",
+     "x": "Muita informação nem sempre ajuda. Defina a pergunta da pesquisa e selecione apenas os dados necessários para respondê-la."
+    },
+    {
+     "t": "h",
+     "x": "Comparando fontes"
+    },
+    {
+     "t": "tabela",
+     "titulo": "O que observar",
+     "cab": [
+      "Relação",
+      "O que significa"
+     ],
+     "linhas": [
+      [
+       "Coincidências",
+       "Fontes dizem a mesma coisa"
+      ],
+      [
+       "Complementaridades",
+       "Cada fonte traz uma parte da resposta"
+      ],
+      [
+       "Contradições",
+       "Fontes dizem coisas opostas"
+      ],
+      [
+       "Erros ou imprecisões",
+       "Dados ou conceitos incorretos"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Quando duas fontes se contradizem, procure uma terceira confiável e veja qual tem melhores evidências."
+    },
+    {
+     "t": "h",
+     "x": "Contexto e confiabilidade"
+    },
+    {
+     "t": "p",
+     "x": "Observe quando e por quem a fonte foi produzida, que referências usa e se é atualizada. Dados antigos podem não valer mais."
+    },
+    {
+     "t": "h",
+     "x": "Recorte"
+    },
+    {
+     "t": "p",
+     "x": "Fazer um RECORTE é delimitar o tema: em vez de pesquisar 'água', pesquise 'consumo de água em casas de um bairro'. Quanto mais preciso o recorte, mais fácil achar respostas."
+    },
+    {
+     "t": "passos",
+     "titulo": "Compare fontes",
+     "itens": [
+      "Defina a pergunta.",
+      "Reúna três fontes.",
+      "Anote o que cada uma diz.",
+      "Marque coincidências e contradições.",
+      "Defina o recorte e conclua."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Quando duas fontes dizem a mesma coisa, há:",
+     "a": [
+      "contradição",
+      "coincidência",
+      "erro",
+      "apenas opinião"
+     ],
+     "c": 1,
+     "r": "Coincidem."
+    },
+    {
+     "t": "multipla",
+     "e": "Quando cada fonte traz uma parte da resposta, há:",
+     "a": [
+      "contradição",
+      "plágio",
+      "complementaridade",
+      "exagero"
+     ],
+     "c": 2,
+     "r": "As fontes se completam."
+    },
+    {
+     "t": "multipla",
+     "e": "O que fazer diante de uma contradição entre fontes?",
+     "a": [
+      "buscar uma terceira fonte confiável",
+      "escolher a mais curta",
+      "ignorar as duas",
+      "copiar uma"
+     ],
+     "c": 0,
+     "r": "Mais evidências ajudam a decidir."
+    },
+    {
+     "t": "multipla",
+     "e": "Um recorte mais preciso é:",
+     "a": [
+      "água",
+      "consumo de água em casas de um bairro",
+      "tudo sobre meio ambiente",
+      "planeta"
+     ],
+     "c": 1,
+     "r": "É mais delimitado."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "É preciso selecionar apenas os dados necessários à pergunta.",
+       "V"
+      ],
+      [
+       "Dados antigos sempre valem para hoje.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Delimite um tema amplo (esporte) em um recorte preciso para pesquisa.",
+     "r": "Ex.: Prática de esportes entre estudantes da minha escola."
+    }
+   ]
+  },
+  {
+   "titulo": "Instrumentos de coleta de dados",
+   "bncc": [
+    [
+     "EM13LP33",
+     "Selecionar, elaborar e utilizar instrumentos de coleta de dados e informações (questionários, enquetes, mapeamentos, opinários) e de tratamento e análise dos conteúdos obtidos, que atendam adequadamente a diferentes objetivos de pesquisa"
+    ]
+   ],
+   "aprender": [
+    "Escolher o instrumento adequado",
+    "Elaborar boas perguntas",
+    "Tratar e analisar os dados"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Instrumentos"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Instrumentos de coleta",
+     "cab": [
+      "Instrumento",
+      "Para que serve"
+     ],
+     "linhas": [
+      [
+       "Questionário",
+       "Perguntas padronizadas a um grupo"
+      ],
+      [
+       "Enquete",
+       "Consulta rápida de opinião sobre uma questão"
+      ],
+      [
+       "Mapeamento",
+       "Registro de onde algo acontece"
+      ],
+      [
+       "Opinário",
+       "Coleta de opiniões e percepções"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Boas perguntas"
+    },
+    {
+     "t": "p",
+     "x": "Perguntas FECHADAS têm opções de resposta e facilitam a contagem. Perguntas ABERTAS permitem respostas livres e trazem detalhes. Evite perguntas que induzem a resposta."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Pergunta ruim: 'Você não acha que o lixo na rua é horrível?'. Pergunta melhor: 'Como você avalia a limpeza da rua?'."
+    },
+    {
+     "t": "h",
+     "x": "Tratamento dos dados"
+    },
+    {
+     "t": "p",
+     "x": "Depois da coleta, organize as respostas em tabelas, calcule porcentagens, construa gráficos e interprete. Responda à pergunta da pesquisa com base nos dados."
+    },
+    {
+     "t": "passos",
+     "titulo": "Elabore um questionário",
+     "itens": [
+      "Defina o objetivo.",
+      "Escreva perguntas claras e neutras.",
+      "Teste com poucas pessoas.",
+      "Aplique.",
+      "Organize e analise."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual instrumento registra onde algo acontece?",
+     "a": [
+      "questionário",
+      "enquete",
+      "poema",
+      "mapeamento"
+     ],
+     "c": 3,
+     "r": "Mostra localização."
+    },
+    {
+     "t": "multipla",
+     "e": "Perguntas fechadas:",
+     "a": [
+      "têm opções de resposta",
+      "são sempre sem sentido",
+      "não podem ser contadas",
+      "são só para opinião"
+     ],
+     "c": 0,
+     "r": "Facilitam a contagem."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual pergunta é mais neutra?",
+     "a": [
+      "Você não acha que a rua é horrível?",
+      "Todo mundo odeia a sujeira, certo?",
+      "Como você avalia a limpeza da rua?",
+      "Concorda que o prefeito falhou?"
+     ],
+     "c": 2,
+     "r": "Não induz a resposta."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Perguntas que induzem a resposta prejudicam a pesquisa.",
+       "V"
+      ],
+      [
+       "Depois da coleta, não é preciso analisar os dados.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva duas perguntas neutras para uma enquete sobre o recreio da escola.",
+     "r": "Ex.: Como você avalia o tempo do recreio? O que você mais faz no recreio?"
+    }
+   ]
+  },
+  {
+   "titulo": "Divulgando o conhecimento",
+   "bncc": [
+    [
+     "EM13LP34",
+     "Produzir textos para a divulgação do conhecimento e de resultados de levantamentos e pesquisas - texto monográfico, ensaio, artigo de divulgação científica, verbete de enciclopédia (colaborativa ou não), infográfico (estático ou animado), relato de experimento, relatório, relatório multimidiático de campo, reportagem científica, podcast ou vlog científico, apresentações orais, seminários, comunicações em mesas redondas, mapas dinâmicos etc. -, considerando o contexto de produção e utilizando os conhecimentos sobre os gêneros de divulgação científica, de forma a engajar-se em processos significativos de socialização e divulgação do conhecimento"
+    ]
+   ],
+   "aprender": [
+    "Conhecer gêneros de divulgação",
+    "Estruturar um relatório",
+    "Adaptar o texto ao público"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Gêneros de divulgação"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Alguns gêneros",
+     "cab": [
+      "Gênero",
+      "Característica"
+     ],
+     "linhas": [
+      [
+       "Artigo de divulgação científica",
+       "Explica pesquisas ao público geral"
+      ],
+      [
+       "Relato de experimento",
+       "Descreve passo a passo um experimento"
+      ],
+      [
+       "Relatório",
+       "Apresenta método, resultados e conclusões"
+      ],
+      [
+       "Infográfico",
+       "Reúne texto, dados e imagens de forma sintética"
+      ],
+      [
+       "Seminário e apresentação oral",
+       "Comunica a um público presente"
+      ],
+      [
+       "Podcast ou vlog científico",
+       "Divulga em áudio ou vídeo"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Estrutura de um relatório"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Partes",
+     "cab": [
+      "Parte",
+      "O que traz"
+     ],
+     "linhas": [
+      [
+       "Introdução",
+       "Tema, pergunta e objetivo"
+      ],
+      [
+       "Metodologia",
+       "Como a pesquisa foi feita"
+      ],
+      [
+       "Resultados",
+       "Dados e gráficos"
+      ],
+      [
+       "Discussão",
+       "Interpretação dos resultados"
+      ],
+      [
+       "Conclusão",
+       "Resposta à pergunta"
+      ],
+      [
+       "Referências",
+       "Fontes usadas"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Linguagem clara, termos explicados e exemplos do dia a dia aproximam a ciência do público."
+    },
+    {
+     "t": "h",
+     "x": "Adaptando ao público"
+    },
+    {
+     "t": "p",
+     "x": "Mude a linguagem conforme o público: colegas, comunidade, professores. Use exemplos, imagens e gráficos para facilitar a compreensão."
+    },
+    {
+     "t": "passos",
+     "titulo": "Produza um relatório",
+     "itens": [
+      "Escolha o tema e a pergunta.",
+      "Resuma o método.",
+      "Apresente os resultados com gráficos.",
+      "Escreva a conclusão.",
+      "Liste as referências."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "O que traz a parte de metodologia?",
+     "a": [
+      "a conclusão",
+      "a lista de fontes",
+      "como a pesquisa foi feita",
+      "o título"
+     ],
+     "c": 2,
+     "r": "Descreve o método."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual gênero reúne texto, dados e imagens de forma sintética?",
+     "a": [
+      "infográfico",
+      "bilhete",
+      "poema",
+      "convite"
+     ],
+     "c": 0,
+     "r": "Combina informações visuais e textuais."
+    },
+    {
+     "t": "multipla",
+     "e": "Onde aparecem os dados e gráficos de um relatório?",
+     "a": [
+      "na conclusão apenas",
+      "nas referências",
+      "no título",
+      "nos resultados"
+     ],
+     "c": 3,
+     "r": "Resultados reúnem os dados."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "O texto de divulgação deve ser adaptado ao público.",
+       "V"
+      ],
+      [
+       "Um relatório não precisa citar as fontes.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Liste as partes de um relatório na ordem.",
+     "r": "Introdução, metodologia, resultados, discussão, conclusão e referências."
+    }
+   ]
+  }
+ ]
+}

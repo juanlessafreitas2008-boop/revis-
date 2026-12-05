@@ -1,0 +1,77 @@
+{
+ "colecao": "Nuvi Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Tabelas e gráficos",
+ "resumo": "Ler uma tabela e responder perguntas com os dados.",
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma tabela organiza informações em linhas e colunas. Para ler, olhe o título e depois cada linha. A tabela abaixo mostra a fruta favorita da turma do 4º ano."
+  },
+  {
+   "t": "lista",
+   "titulo": "Fruta favorita da turma (número de votos)",
+   "itens": [
+    "Banana: 8 votos",
+    "Maçã: 5 votos",
+    "Uva: 7 votos",
+    "Laranja: 4 votos"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual fruta teve mais votos?",
+   "alternativas": [
+    "Banana",
+    "Maçã",
+    "Uva",
+    "Laranja"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos votos a uva recebeu?",
+   "resposta": "7",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual fruta teve menos votos?",
+   "alternativas": [
+    "Banana",
+    "Maçã",
+    "Uva",
+    "Laranja"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos votos a banana teve a mais do que a laranja? (8 − 4)",
+   "resposta": "4",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos alunos votaram em maçã ou laranja? (5 + 4)",
+   "resposta": "9",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos alunos votaram ao todo? (8 + 5 + 7 + 4)",
+   "resposta": "24",
+   "linha": true
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe um gráfico de barras com os votos de cada fruta.",
+   "altura": 50
+  }
+ ],
+ "turmas": [
+  "4º ano"
+ ]
+}

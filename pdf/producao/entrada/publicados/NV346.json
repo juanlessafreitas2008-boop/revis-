@@ -1,0 +1,75 @@
+{
+ "colecao": "Nuvi Leituras",
+ "faixa": "Alfabetização · 2º ano",
+ "titulo": "L no fim da sílaba: sol e papel",
+ "resumo": "Ler e escrever palavras que terminam com L e perceber o som do L no fim da sílaba.",
+ "blocos": [
+  {
+   "t": "palavras",
+   "titulo": "Palavras para ler",
+   "itens": [
+    "SOL",
+    "SAL",
+    "PAPEL",
+    "ANEL",
+    "JORNAL",
+    "FUTEBOL"
+   ]
+  },
+  {
+   "t": "frases",
+   "titulo": "Leia e marque quando conseguir",
+   "itens": [
+    "O SOL BRILHA.",
+    "EU LEIO O JORNAL.",
+    "O PAPEL É BRANCO."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra termina com L?",
+   "alternativas": [
+    "BOLA",
+    "PAPEL",
+    "SAPO",
+    "GATO"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com L e escreva a palavra inteira: SO__",
+   "resposta": "SOL",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "O L no fim de SOL tem som parecido com qual letra?",
+   "alternativas": [
+    "U",
+    "R",
+    "Z",
+    "S"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Separe as sílabas da palavra FUTEBOL:",
+   "resposta": "FU-TE-BOL",
+   "linha": true
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe o SOL brilhando em cima de um campo de FUTEBOL.",
+   "altura": 45
+  },
+  {
+   "t": "dica",
+   "texto": "No fim da sílaba, o L tem som parecido com U: falamos SOU e escrevemos SOL. Por isso a criança pode trocar L por U na escrita. Mostre a palavra escrita e diga que ela se escreve com L."
+  }
+ ],
+ "turmas": [
+  "2º ano"
+ ]
+}

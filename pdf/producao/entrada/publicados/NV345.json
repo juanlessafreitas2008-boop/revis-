@@ -1,0 +1,85 @@
+{
+ "colecao": "Nuvi Leituras",
+ "faixa": "Alfabetização · 2º ano",
+ "titulo": "AN, EN, IN, ON, UN",
+ "resumo": "Ler sílabas e palavras com AN, EN, IN, ON e UN no meio da palavra.",
+ "blocos": [
+  {
+   "t": "silabas",
+   "titulo": "Leia em voz alta",
+   "itens": [
+    "AN",
+    "EN",
+    "IN",
+    "ON",
+    "UN"
+   ]
+  },
+  {
+   "t": "palavras",
+   "titulo": "Palavras para ler",
+   "itens": [
+    "BANCO",
+    "VENTO",
+    "PINTURA",
+    "ONTEM",
+    "MUNDO"
+   ]
+  },
+  {
+   "t": "frases",
+   "titulo": "Leia e marque quando conseguir",
+   "itens": [
+    "O VENTO É FORTE.",
+    "ONTEM EU FIZ UMA PINTURA.",
+    "O MUNDO É GRANDE."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra tem UN?",
+   "alternativas": [
+    "BANCO",
+    "MUNDO",
+    "VENTO",
+    "ONTEM"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com AN, EN, IN, ON ou UN e escreva a palavra inteira: V__TO",
+   "resposta": "VENTO",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra começa com ON?",
+   "alternativas": [
+    "ONTEM",
+    "VENTO",
+    "MUNDO",
+    "BANCO"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Separe as sílabas da palavra PINTURA:",
+   "resposta": "PIN-TU-RA",
+   "linha": true
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe o VENTO movendo as folhas de uma árvore.",
+   "altura": 45
+  },
+  {
+   "t": "dica",
+   "texto": "AN, EN, IN, ON e UN também têm som nasal. A diferença é que, nestas palavras, depois do N vem uma consoante que não é P nem B. Leia as palavras devagar, uma de cada vez."
+  }
+ ],
+ "turmas": [
+  "2º ano"
+ ]
+}

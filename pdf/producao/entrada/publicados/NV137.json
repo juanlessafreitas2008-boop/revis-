@@ -1,0 +1,85 @@
+{
+ "colecao": "Nuvi Leituras",
+ "faixa": "Alfabetização · 2º ano",
+ "titulo": "A família do NH",
+ "resumo": "Ler sílabas e palavras com NH, como GALINHA e NINHO, e completar palavras com NH.",
+ "blocos": [
+  {
+   "t": "silabas",
+   "titulo": "Leia em voz alta",
+   "itens": [
+    "NHA",
+    "NHE",
+    "NHI",
+    "NHO",
+    "NHU"
+   ]
+  },
+  {
+   "t": "palavras",
+   "titulo": "Palavras para ler",
+   "itens": [
+    "GALINHA",
+    "LINHA",
+    "UNHA",
+    "NINHO",
+    "BANHO"
+   ]
+  },
+  {
+   "t": "frases",
+   "titulo": "Leia e marque quando conseguir",
+   "itens": [
+    "A GALINHA ESTÁ NO NINHO.",
+    "EU TOMO BANHO TODO DIA.",
+    "A LINHA É FINA."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra tem NH?",
+   "alternativas": [
+    "BANCO",
+    "BANHO",
+    "BOLA",
+    "BICO"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Junte as sílabas e escreva a palavra: NI + NHO",
+   "resposta": "NINHO",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "A galinha bota os ovos no:",
+   "alternativas": [
+    "BANHO",
+    "LINHA",
+    "NINHO",
+    "UNHA"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com NH e escreva a palavra inteira: GALI__A",
+   "resposta": "GALINHA",
+   "linha": true
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe uma GALINHA sentada no NINHO.",
+   "altura": 45
+  },
+  {
+   "t": "dica",
+   "texto": "N e H juntos fazem um som só, como em GALINHA. Peça para a criança falar a palavra e prolongar o som do NH. Diga que NH nunca se separa: GA-LI-NHA."
+  }
+ ],
+ "turmas": [
+  "2º ano"
+ ]
+}

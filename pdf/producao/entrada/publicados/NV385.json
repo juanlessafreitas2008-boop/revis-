@@ -1,0 +1,84 @@
+{
+ "colecao": "Nuvi Interpretação",
+ "faixa": "Interpretação · 2º ano",
+ "titulo": "Interpretação: bilhete",
+ "resumo": "Ler um bilhete, achar as informações e entender para que ele serve.",
+ "blocos": [
+  {
+   "t": "texto",
+   "titulo": "Um bilhete da vovó",
+   "paragrafos": [
+    "Querida Laura,",
+    "Fui à feira comprar frutas e volto às 10 horas.",
+    "Seu leite está na mesa e o pão está no armário.",
+    "Não esqueça de regar a samambaia da sala, só com um pouquinho de água.",
+    "Depois, pode ler o seu livro novo até eu voltar.",
+    "Se o Zé chegar, peça para ele esperar.",
+    "Um beijo da vovó Neide."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem escreveu o bilhete?",
+   "alternativas": [
+    "Laura",
+    "A vovó Neide",
+    "O Zé",
+    "A mãe"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Aonde a vovó foi?",
+   "alternativas": [
+    "À escola",
+    "À feira",
+    "À praia",
+    "À padaria"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A que horas a vovó volta?",
+   "alternativas": [
+    "9 horas",
+    "10 horas",
+    "11 horas",
+    "12 horas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que Laura deve fazer com a samambaia?",
+   "resposta": "Regar com um pouquinho de água.",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que serve um bilhete?",
+   "alternativas": [
+    "Para dar um recado",
+    "Para contar uma piada",
+    "Para vender algo",
+    "Para ensinar uma receita"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que você faria enquanto espera alguém voltar para casa?",
+   "resposta": "Resposta pessoal.",
+   "linhas": 2
+  },
+  {
+   "t": "dica",
+   "texto": "Leia o texto duas vezes: a primeira para entender e a segunda para procurar as respostas. Peça para a criança apontar com o dedo a parte do texto que responde cada pergunta. Para a última, aceite qualquer resposta que faça sentido."
+  }
+ ],
+ "turmas": [
+  "2º ano"
+ ]
+}

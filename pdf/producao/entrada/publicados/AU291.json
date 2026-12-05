@@ -1,0 +1,45 @@
+{
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "titulo": "Espaço amostral e probabilidade",
+ "bncc": [
+  "EM13MAT311"
+ ],
+ "duracao": "50 min",
+ "objetivos": [
+  "Identificar e descrever o espaço amostral de eventos aleatórios",
+  "Contar as possibilidades",
+  "Calcular probabilidades"
+ ],
+ "materiais": [
+  "Dados e moedas",
+  "Papel e lápis",
+  "Tabela de registro",
+  "Calculadora"
+ ],
+ "etapas": [
+  {
+   "nome": "Experimento aleatório",
+   "min": 10,
+   "texto": "A professora lança uma moeda e um dado e pergunta: quais resultados são possíveis? Os alunos listam."
+  },
+  {
+   "nome": "Calculando",
+   "min": 25,
+   "texto": "Em duplas, os alunos descrevem o espaço amostral de dois dados (36 resultados) e calculam a probabilidade de soma 7 (6/36 = 1/6). Descrevem o espaço de três lançamentos de moeda (8 resultados) e calculam a probabilidade de exatamente duas caras (3/8). Conferem experimentalmente com 30 lançamentos."
+  },
+  {
+   "nome": "Comparando teoria e prática",
+   "min": 10,
+   "texto": "A turma compara os resultados experimentais com os teóricos e discute a lei dos grandes números de forma intuitiva."
+  },
+  {
+   "nome": "Fechamento",
+   "min": 5,
+   "texto": "Cada dupla explica o que é espaço amostral e evento."
+  }
+ ],
+ "avaliacao": "Observar se o aluno descreve corretamente o espaço amostral e calcula ao menos duas probabilidades.",
+ "adaptacao": "Para alunos com dificuldade, usar um dado e uma moeda. Para quem avança, calcular eventos complementares.",
+ "casa": "Fazer 20 lançamentos de um dado em casa e comparar a frequência do número 6 com a probabilidade teórica."
+}

@@ -1,0 +1,45 @@
+{
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "titulo": "Contagem: princípios multiplicativo e aditivo",
+ "bncc": [
+  "EM13MAT310"
+ ],
+ "duracao": "50 min",
+ "objetivos": [
+  "Resolver problemas de contagem com os princípios multiplicativo e aditivo",
+  "Distinguir agrupamentos ordenáveis e não ordenáveis",
+  "Usar diagrama de árvore"
+ ],
+ "materiais": [
+  "Papel e lápis",
+  "Cartões de letras (A, M, O, R)",
+  "Calculadora",
+  "Quadro"
+ ],
+ "etapas": [
+  {
+   "nome": "Quantas maneiras?",
+   "min": 10,
+   "texto": "A professora pergunta: de quantas maneiras podemos organizar as letras A, M, O, R? Os alunos tentam listar e percebem que são muitas."
+  },
+  {
+   "nome": "Calculando",
+   "min": 25,
+   "texto": "Em duplas, os alunos resolvem: anagramas de AMOR (4 × 3 × 2 × 1 = 24); escolher uma comissão de 3 pessoas entre 8 (agrupamento sem ordem: 8 · 7 · 6 ÷ 6 = 56); ir de A a B por 3 estradas ou 2 trilhas (3 + 2 = 5 caminhos, princípio aditivo). Montam o diagrama de árvore de um caso menor."
+  },
+  {
+   "nome": "Elaborando problemas",
+   "min": 10,
+   "texto": "Cada dupla cria um problema de contagem e o troca com outra dupla."
+  },
+  {
+   "nome": "Fechamento",
+   "min": 5,
+   "texto": "A turma explica quando multiplicar, quando somar e quando dividir pelas repetições."
+  }
+ ],
+ "avaliacao": "Observar se o aluno resolve corretamente ao menos três problemas de contagem e distingue casos com e sem ordem.",
+ "adaptacao": "Para alunos com dificuldade, usar conjuntos pequenos e árvores. Para quem avança, trabalhar com restrições.",
+ "casa": "Calcular quantos códigos de 4 dígitos existem e discutir a segurança de uma senha."
+}

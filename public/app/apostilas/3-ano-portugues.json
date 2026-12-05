@@ -1,0 +1,830 @@
+{
+ "tipo": "aluno",
+ "serie": "3º ano",
+ "etapa": "Ensino Fundamental · Anos iniciais",
+ "materia": "Português",
+ "titulo": "Ler, escrever e seguir instruções",
+ "subtitulo": "Apostila de estudo · Português · 3º ano",
+ "apresentacao": "Olá! Esta apostila de Português foi feita para você ler e escrever cada vez melhor. Cada capítulo mostra o que você vai aprender, traz textos curtos, atividades e exercícios para treinar. As respostas ficam no final, para você ou um adulto conferir. Leia com calma, escreva com capricho e peça ajuda sempre que precisar. Vamos aprender escrevendo cartas, diários e receitas!",
+ "capitulos": [
+  {
+   "titulo": "Letras e sons que mudam: c/qu, g/gu, r/rr, s/ss",
+   "bncc": [
+    [
+     "EF03LP01",
+     "Ler e escrever palavras com correspondências regulares contextuais entre grafemas e fonemas (c/qu, g/gu, r/rr, s/ss, o e e em sílaba átona final) e com marcas de nasalidade (til, m, n)"
+    ]
+   ],
+   "aprender": [
+    "Usar C ou QU e G ou GU",
+    "Usar R ou RR e S ou SS",
+    "Escrever palavras com til, M e N"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "C ou QU?"
+    },
+    {
+     "t": "p",
+     "x": "O som /k/ se escreve com C antes de A, O, U: casa, cola, cuia. Antes de E e I, usamos QU: queijo, quilo."
+    },
+    {
+     "t": "h",
+     "x": "G ou GU?"
+    },
+    {
+     "t": "p",
+     "x": "O som /g/ se escreve com G antes de A, O, U: gato, gola, gula. Antes de E e I, usamos GU: guerra, guitarra."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Regras de contexto",
+     "cab": [
+      "Regra",
+      "Exemplos"
+     ],
+     "linhas": [
+      [
+       "C antes de A, O, U",
+       "casa, cola, curva"
+      ],
+      [
+       "QU antes de E, I",
+       "queijo, quilo"
+      ],
+      [
+       "G antes de A, O, U",
+       "gato, gosto, gula"
+      ],
+      [
+       "GU antes de E, I",
+       "fogueira, guia"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "R ou RR? S ou SS?"
+    },
+    {
+     "t": "p",
+     "x": "O som forte do R entre vogais se escreve RR: carro, terra. No começo da palavra, usamos R: rato. O S entre vogais soa Z: casa. Para o som /s/ entre vogais, usamos SS: massa, passo."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "O E e o O no final das palavras soam I e U, mas escrevemos E e O: leite, gato."
+    },
+    {
+     "t": "h",
+     "x": "Til, M e N"
+    },
+    {
+     "t": "p",
+     "x": "Para marcar o som nasal, usamos o til (pão, mãe) ou M e N: bombom, canto, campo. Antes de P e B, usamos M: campo, bomba."
+    },
+    {
+     "t": "passos",
+     "titulo": "Confira a escrita",
+     "itens": [
+      "Escute o som da sílaba.",
+      "Veja a letra que vem depois.",
+      "Escolha a regra.",
+      "Escreva a palavra.",
+      "Confira no dicionário."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual palavra está escrita certa?",
+     "a": [
+      "keijo",
+      "queijo",
+      "ceijo",
+      "qeijo"
+     ],
+     "c": 1,
+     "r": "Antes de E usamos QU."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual palavra está escrita certa, com o som /s/ entre vogais?",
+     "a": [
+      "masa",
+      "masça",
+      "mása",
+      "massa"
+     ],
+     "c": 3,
+     "r": "Usamos SS entre vogais para o som /s/: massa."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual palavra está escrita certa, com o som forte de R entre vogais?",
+     "a": [
+      "terra",
+      "tera",
+      "terrra",
+      "têrra"
+     ],
+     "c": 0,
+     "r": "O som forte de R entre vogais se escreve RR: terra."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Antes de P e B usamos M: campo.",
+       "V"
+      ],
+      [
+       "O som /g/ antes de E se escreve só com G.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: o gato e a fo__ueira (G ou GU).",
+     "r": "gu"
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva duas palavras com RR e duas com SS.",
+     "r": "Resposta pessoal. Ex.: carro, terra, massa, passo."
+    }
+   ]
+  },
+  {
+   "titulo": "Lendo textos que ensinam: receitas e instruções",
+   "bncc": [
+    [
+     "EF03LP11",
+     "Ler e compreender, com autonomia, textos injuntivos instrucionais (receitas, instruções de montagem etc.), com a estrutura própria desses textos"
+    ]
+   ],
+   "aprender": [
+    "O que são textos instrucionais",
+    "Reconhecer verbos no imperativo",
+    "Seguir passos na ordem"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Textos que mandam fazer"
+    },
+    {
+     "t": "p",
+     "x": "TEXTO INSTRUCIONAL ensina a fazer alguma coisa. Exemplos: receitas, instruções de jogos, manuais de montagem."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Partes de uma receita",
+     "cab": [
+      "Parte",
+      "Para que serve"
+     ],
+     "linhas": [
+      [
+       "Título",
+       "Diz o nome da receita"
+      ],
+      [
+       "Ingredientes",
+       "Lista o que precisamos"
+      ],
+      [
+       "Modo de preparo",
+       "Diz os passos na ordem"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Verbos que dão ordens"
+    },
+    {
+     "t": "p",
+     "x": "Nesses textos usamos verbos no IMPERATIVO: misture, corte, mexa, asse. Eles dizem o que fazer."
+    },
+    {
+     "t": "p",
+     "x": "Exemplo de receita curta: Vitamina de banana. Ingredientes: 1 banana, 1 copo de leite, 1 colher de mel. Modo de preparo: 1) Descasque a banana. 2) Bata tudo no liquidificador, com a ajuda de um adulto. 3) Sirva em um copo."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Os números e as imagens ajudam a seguir a ordem. Troque a ordem e a receita pode dar errado!"
+    },
+    {
+     "t": "passos",
+     "titulo": "Como ler uma instrução",
+     "itens": [
+      "Leia o título.",
+      "Veja os materiais.",
+      "Leia todos os passos antes de começar.",
+      "Siga na ordem.",
+      "Peça ajuda a um adulto quando usar fogo ou faca."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual parte da receita lista o que precisamos?",
+     "a": [
+      "Título",
+      "Modo de preparo",
+      "Ingredientes",
+      "Assinatura"
+     ],
+     "c": 2,
+     "r": "Os ingredientes mostram o que usar."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual palavra é um verbo no imperativo?",
+     "a": [
+      "misturando",
+      "mistura-se (sem ordem)",
+      "misture",
+      "misturado"
+     ],
+     "c": 2,
+     "r": "Misture dá uma ordem."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "O modo de preparo deve ser seguido na ordem.",
+       "V"
+      ],
+      [
+       "Receitas servem para contar historinhas.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: os verbos do modo de preparo estão no __________ (imperativo).",
+     "r": "imperativo"
+    },
+    {
+     "t": "aberta",
+     "e": "Reescreva um passo da vitamina de banana com outras palavras.",
+     "r": "Resposta pessoal. Ex.: Retire a casca da banana."
+    }
+   ]
+  },
+  {
+   "titulo": "Cartas pessoais e diários",
+   "bncc": [
+    [
+     "EF03LP13",
+     "Planejar e produzir cartas pessoais e diários, com expressão de sentimentos e opiniões, de acordo com as convenções dos gêneros carta e diário"
+    ]
+   ],
+   "aprender": [
+    "Escrever uma carta pessoal",
+    "Escrever uma página de diário",
+    "Expressar sentimentos e opiniões"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Carta pessoal"
+    },
+    {
+     "t": "p",
+     "x": "A CARTA PESSOAL é escrita para alguém que conhecemos. Ela tem data, saudação, texto, despedida e assinatura. Podemos contar novidades e dizer o que sentimos."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Partes da carta",
+     "cab": [
+      "Parte",
+      "Exemplo"
+     ],
+     "linhas": [
+      [
+       "Data",
+       "12 de agosto"
+      ],
+      [
+       "Saudação",
+       "Querida tia Bia,"
+      ],
+      [
+       "Texto",
+       "Estou com saudade. Esta semana ganhei um cachorro."
+      ],
+      [
+       "Despedida",
+       "Com carinho,"
+      ],
+      [
+       "Assinatura",
+       "Luís"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Diário"
+    },
+    {
+     "t": "p",
+     "x": "O DIÁRIO é um caderno em que escrevemos o que aconteceu no nosso dia e o que pensamos. Cada página começa com a data. Escrevemos na primeira pessoa: eu fui, eu gostei, eu senti."
+    },
+    {
+     "t": "p",
+     "x": "Exemplo: Sábado, 3 de maio. Hoje fui ao parque com meu pai. Andei de bicicleta e fiquei muito feliz."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "O diário é um lugar para escrever o que sentimos, sem ninguém corrigir. É só seu!"
+    },
+    {
+     "t": "passos",
+     "titulo": "Escreva seu diário",
+     "itens": [
+      "Escreva a data.",
+      "Conte o que aconteceu.",
+      "Diga como você se sentiu.",
+      "Releia para ver se faltou algo."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual parte da carta traz o nome de quem escreve?",
+     "a": [
+      "Assinatura",
+      "Saudação",
+      "Data",
+      "Texto"
+     ],
+     "c": 0,
+     "r": "A assinatura é o nome de quem escreve."
+    },
+    {
+     "t": "multipla",
+     "e": "O diário é escrito na:",
+     "a": [
+      "terceira pessoa",
+      "segunda pessoa",
+      "quarta pessoa",
+      "primeira pessoa"
+     ],
+     "c": 3,
+     "r": "No diário falamos de nós mesmos: eu fui, eu gostei."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Todo diário começa com a data.",
+       "V"
+      ],
+      [
+       "Em uma carta pessoal não podemos falar de sentimentos.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: a carta começa com uma __________, como Querida vovó.",
+     "r": "saudação"
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva uma página de diário sobre o seu dia de ontem.",
+     "r": "Resposta pessoal. Deve ter data, fatos e sentimentos."
+    }
+   ]
+  },
+  {
+   "titulo": "Escrevendo instruções para fazer algo",
+   "bncc": [
+    [
+     "EF03LP14",
+     "Planejar e produzir textos injuntivos instrucionais, com a estrutura própria desses textos, mesclando palavras, imagens e recursos gráfico-visuais"
+    ]
+   ],
+   "aprender": [
+    "Planejar uma instrução",
+    "Escrever os passos com verbos no imperativo",
+    "Usar imagens para ajudar"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Antes de escrever"
+    },
+    {
+     "t": "p",
+     "x": "Para escrever uma instrução, pense: o que vou ensinar? Que materiais preciso? Quais são os passos? Em que ordem eles acontecem?"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Planejamento",
+     "cab": [
+      "Pergunta",
+      "Exemplo"
+     ],
+     "linhas": [
+      [
+       "O que vou ensinar?",
+       "Fazer um barquinho de papel"
+      ],
+      [
+       "Materiais",
+       "1 folha de papel"
+      ],
+      [
+       "Passos",
+       "Dobrar, dobrar de novo, abrir"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Escrevendo os passos"
+    },
+    {
+     "t": "p",
+     "x": "Escreva cada passo em uma frase curta, começando com um verbo no imperativo. Numere os passos. Exemplo: 1) Pegue uma folha. 2) Dobre ao meio. 3) Dobre os cantos."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Desenhos ao lado de cada passo ajudam muito o leitor!"
+    },
+    {
+     "t": "h",
+     "x": "Revisando"
+    },
+    {
+     "t": "p",
+     "x": "Releia seu texto e veja se alguém conseguiria fazer só lendo. Se um passo estiver confuso, reescreva."
+    },
+    {
+     "t": "passos",
+     "titulo": "Faça sua instrução",
+     "itens": [
+      "Escolha o que ensinar.",
+      "Liste os materiais.",
+      "Escreva os passos numerados.",
+      "Faça desenhos para ajudar.",
+      "Peça a um colega para testar."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual frase está no imperativo?",
+     "a": [
+      "Eu dobro a folha.",
+      "Dobre a folha ao meio.",
+      "Dobrando a folha.",
+      "A folha foi dobrada."
+     ],
+     "c": 1,
+     "r": "Dobre dá uma ordem."
+    },
+    {
+     "t": "multipla",
+     "e": "O que ajuda o leitor a entender os passos?",
+     "a": [
+      "Números e desenhos",
+      "Frases muito longas",
+      "Nenhuma imagem",
+      "Passos fora de ordem"
+     ],
+     "c": 0,
+     "r": "Números e desenhos organizam e esclarecem."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Os passos devem estar em ordem.",
+       "V"
+      ],
+      [
+       "Instruções não precisam de lista de materiais.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: o primeiro passo de uma instrução deve ser claro e __________ (curto ou longo).",
+     "r": "curto"
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva as instruções para escovar os dentes em 4 passos.",
+     "r": "Resposta pessoal. Passos curtos, no imperativo e na ordem."
+    }
+   ]
+  },
+  {
+   "titulo": "Receitas em áudio e vídeo",
+   "bncc": [
+    [
+     "EF03LP15",
+     "Assistir, em vídeo digital, a programa de culinária infantil e, a partir dele, planejar e produzir receitas em áudio ou vídeo"
+    ]
+   ],
+   "aprender": [
+    "Prestar atenção a um programa de culinária",
+    "Planejar uma receita em áudio ou vídeo",
+    "Falar com clareza"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Assistindo para aprender"
+    },
+    {
+     "t": "p",
+     "x": "Programas de culinária ensinam receitas falando e mostrando. Ao assistir, preste atenção nos ingredientes, nos passos e nos cuidados de segurança."
+    },
+    {
+     "t": "tabela",
+     "titulo": "O que observar",
+     "cab": [
+      "Pergunta",
+      "Para que serve"
+     ],
+     "linhas": [
+      [
+       "Quais ingredientes?",
+       "Para anotar a lista"
+      ],
+      [
+       "Quais passos?",
+       "Para seguir a ordem"
+      ],
+      [
+       "Que cuidados?",
+       "Para não se machucar"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Planejando sua receita"
+    },
+    {
+     "t": "p",
+     "x": "Para gravar a sua receita, escolha algo simples, como um sanduíche ou uma salada de frutas. Escreva a lista de ingredientes e os passos. Treine em voz alta."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Falar devagar e com voz clara ajuda quem está ouvindo!"
+    },
+    {
+     "t": "h",
+     "x": "Gravando"
+    },
+    {
+     "t": "p",
+     "x": "Grave em um lugar silencioso, com a ajuda de um adulto. Fale seu nome, o nome da receita, os ingredientes e depois cada passo."
+    },
+    {
+     "t": "passos",
+     "titulo": "Gravando em áudio",
+     "itens": [
+      "Escolha uma receita simples.",
+      "Escreva ingredientes e passos.",
+      "Treine em voz alta.",
+      "Grave com ajuda de um adulto.",
+      "Ouça e veja se está claro."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "O que devemos observar em um programa de culinária?",
+     "a": [
+      "Só a cor da roupa",
+      "Só a música",
+      "Nada",
+      "Ingredientes, passos e cuidados"
+     ],
+     "c": 3,
+     "r": "Esses são os elementos importantes da receita."
+    },
+    {
+     "t": "multipla",
+     "e": "Para gravar uma receita, devemos falar:",
+     "a": [
+      "muito rápido",
+      "devagar e com clareza",
+      "sem pensar",
+      "só no final"
+     ],
+     "c": 1,
+     "r": "Falar claro ajuda a entender."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Receitas em vídeo mostram os passos falando e fazendo.",
+       "V"
+      ],
+      [
+       "Para cozinhar, não é preciso de ajuda de adulto.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: antes de gravar, escreva os ingredientes e os __________.",
+     "r": "passos"
+    },
+    {
+     "t": "aberta",
+     "e": "Descreva em voz alta uma receita simples e peça a um adulto que ouça.",
+     "r": "Resposta pessoal."
+    }
+   ]
+  },
+  {
+   "titulo": "Formando sílabas: CV, V, CVC, CCV, VC, VV e CVV",
+   "bncc": [
+    [
+     "EF03LP02",
+     "Ler e escrever corretamente palavras com sílabas CV, V, CVC, CCV, VC, VV, CVV, identificando que existem vogais em todas as sílabas"
+    ]
+   ],
+   "aprender": [
+    "Entender que toda sílaba tem vogal",
+    "Reconhecer sílabas de vários tipos",
+    "Separar sílabas"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Toda sílaba tem vogal"
+    },
+    {
+     "t": "p",
+     "x": "Em todas as sílabas do português existe pelo menos uma VOGAL. Vogais são A, E, I, O, U. As outras letras são consoantes (C). Podemos representar sílabas com C (consoante) e V (vogal)."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Tipos de sílaba",
+     "cab": [
+      "Tipo",
+      "Exemplo",
+      "Palavra"
+     ],
+     "linhas": [
+      [
+       "CV",
+       "ca",
+       "ca-sa"
+      ],
+      [
+       "V",
+       "a",
+       "a-ve"
+      ],
+      [
+       "CVC",
+       "por",
+       "por-ta"
+      ],
+      [
+       "CCV",
+       "bra",
+       "bra-ço"
+      ],
+      [
+       "VC",
+       "ar",
+       "ar-te"
+      ],
+      [
+       "VV",
+       "oi",
+       "oi-to"
+      ],
+      [
+       "CVV",
+       "pei",
+       "pei-xe"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "As sílabas mais comuns em português são as do tipo CV, como CA, SA, BO, LA."
+    },
+    {
+     "t": "h",
+     "x": "Separando sílabas"
+    },
+    {
+     "t": "p",
+     "x": "Para separar, bata palmas. Em PRATO são duas palmas: PRA-TO. A primeira sílaba é CCV e a segunda é CV."
+    },
+    {
+     "t": "passos",
+     "titulo": "Separe e classifique",
+     "itens": [
+      "Escolha uma palavra.",
+      "Bata palmas para descobrir as sílabas.",
+      "Escreva as sílabas separadas por traço.",
+      "Classifique cada uma: CV, V, CVC...",
+      "Confirme que cada sílaba tem vogal."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual é o tipo da sílaba PA?",
+     "a": [
+      "V",
+      "CVC",
+      "CV",
+      "CCV"
+     ],
+     "c": 2,
+     "r": "P é consoante e A é vogal: CV."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual palavra tem uma sílaba CCV?",
+     "a": [
+      "bra-ço",
+      "ca-sa",
+      "a-ve",
+      "por-ta"
+     ],
+     "c": 0,
+     "r": "BRA é CCV."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual é o tipo de sílaba POR em por-ta?",
+     "a": [
+      "CV",
+      "CVC",
+      "VC",
+      "V"
+     ],
+     "c": 1,
+     "r": "P-O-R: consoante, vogal, consoante."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Toda sílaba tem pelo menos uma vogal.",
+       "V"
+      ],
+      [
+       "A sílaba AR é do tipo CV.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: a palavra ar-te tem a sílaba AR do tipo __________.",
+     "r": "VC"
+    },
+    {
+     "t": "aberta",
+     "e": "Escolha uma palavra de três sílabas e classifique cada sílaba.",
+     "r": "Resposta pessoal. Ex.: sa-pa-to: CV, CV, CV."
+    }
+   ]
+  }
+ ]
+}

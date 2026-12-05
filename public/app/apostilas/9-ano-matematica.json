@@ -1,0 +1,897 @@
+{
+ "tipo": "aluno",
+ "serie": "9º ano",
+ "etapa": "Ensino Fundamental · Anos finais",
+ "materia": "Matemática",
+ "titulo": "Números reais, funções e probabilidade",
+ "subtitulo": "Apostila de estudo · Matemática · 9º ano",
+ "apresentacao": "Olá! Esta apostila de Matemática foi feita para você estudar com autonomia os números reais, as funções, a geometria e a probabilidade. Cada capítulo traz o que você vai aprender, explicações com exemplos, tabelas, passos para praticar e exercícios. As respostas ficam no final, para você conferir. Tenha papel quadriculado e calculadora por perto, mas tente pensar primeiro por conta própria. Vamos nessa!",
+ "capitulos": [
+  {
+   "titulo": "Segmentos que não são racionais",
+   "bncc": [
+    [
+     "EF09MA01",
+     "Reconhecer que, uma vez fixada uma unidade de comprimento, existem segmentos de reta cujo comprimento não é expresso por número racional (como as medidas de diagonais de um polígono e alturas de um triângulo, quando se toma a medida de cada lado como unidade)"
+    ]
+   ],
+   "aprender": [
+    "Usar o teorema de Pitágoras",
+    "Reconhecer medidas que não são racionais",
+    "Estimar a medida da diagonal de um quadrado"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "A diagonal do quadrado"
+    },
+    {
+     "t": "p",
+     "x": "Considere um quadrado de lado 1. A diagonal forma um triângulo retângulo com dois lados do quadrado. Pelo teorema de Pitágoras: diagonal² = 1² + 1² = 2. Então a diagonal mede √2."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Teorema de Pitágoras: em um triângulo retângulo, a² = b² + c², em que a é a hipotenusa e b e c são os catetos."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Aproximações de √2",
+     "cab": [
+      "Número",
+      "Quadrado"
+     ],
+     "linhas": [
+      [
+       "1,4",
+       "1,96"
+      ],
+      [
+       "1,41",
+       "1,9881"
+      ],
+      [
+       "1,42",
+       "2,0164"
+      ],
+      [
+       "1,5",
+       "2,25"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Como 1,41² é menor que 2 e 1,42² é maior que 2, √2 está entre 1,41 e 1,42. Não há fração de números inteiros que seja exatamente igual a √2."
+    },
+    {
+     "t": "h",
+     "x": "Outras medidas"
+    },
+    {
+     "t": "p",
+     "x": "A altura de um triângulo equilátero de lado 1 também não é racional: ela vale √3 ÷ 2, cerca de 0,866. Por isso, os números racionais não bastam para medir todos os segmentos. Precisamos dos números reais."
+    },
+    {
+     "t": "passos",
+     "titulo": "Meça a diagonal",
+     "itens": [
+      "Desenhe um quadrado de lado 1.",
+      "Trace a diagonal.",
+      "Use Pitágoras: 1² + 1² = 2.",
+      "A diagonal vale √2, cerca de 1,41."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "A diagonal de um quadrado de lado 1 mede:",
+     "a": [
+      "2",
+      "√2",
+      "1",
+      "1,5"
+     ],
+     "c": 1,
+     "r": "1² + 1² = 2."
+    },
+    {
+     "t": "multipla",
+     "e": "Em um triângulo retângulo de catetos 3 e 4, a hipotenusa mede:",
+     "a": [
+      "7",
+      "12",
+      "25",
+      "5"
+     ],
+     "c": 3,
+     "r": "9 + 16 = 25 e √25 = 5."
+    },
+    {
+     "t": "multipla",
+     "e": "√2 está entre:",
+     "a": [
+      "1,4 e 1,5",
+      "1,2 e 1,3",
+      "1,6 e 1,7",
+      "2,0 e 2,1"
+     ],
+     "c": 0,
+     "r": "1,4² = 1,96 e 1,5² = 2,25."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "A diagonal de um quadrado de lado 1 não é um número racional.",
+       "V"
+      ],
+      [
+       "Toda medida de segmento é um número racional.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Um quadrado tem lado 1 m. Qual é a medida da diagonal? Dê o valor exato e uma aproximação com uma casa decimal.",
+     "r": "√2 m, cerca de 1,4 m"
+    }
+   ]
+  },
+  {
+   "titulo": "Funções",
+   "bncc": [
+    [
+     "EF09MA06",
+     "Compreender as funções como relações de dependência unívoca entre duas variáveis e suas representações numérica, algébrica e gráfica e utilizar esse conceito para analisar situações que envolvam relações funcionais entre duas variáveis"
+    ]
+   ],
+   "aprender": [
+    "Entender função como dependência unívoca",
+    "Representar funções por tabela, lei e gráfico",
+    "Resolver problemas com funções"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "O que é uma função"
+    },
+    {
+     "t": "p",
+     "x": "Uma FUNÇÃO é uma relação entre duas variáveis em que cada valor de x corresponde a um único valor de y. Dizemos que y depende de x."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Função y = 2x + 1",
+     "cab": [
+      "x",
+      "y"
+     ],
+     "linhas": [
+      [
+       "0",
+       "1"
+      ],
+      [
+       "1",
+       "3"
+      ],
+      [
+       "2",
+       "5"
+      ],
+      [
+       "3",
+       "7"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Forma algébrica: y = 2x + 1, também escrita f(x) = 2x + 1. Se x = 3, f(3) = 2 × 3 + 1 = 7."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "O gráfico de y = 2x + 1 é uma reta. Já o gráfico de y = x² é uma curva chamada parábola."
+    },
+    {
+     "t": "h",
+     "x": "Funções em situações reais"
+    },
+    {
+     "t": "p",
+     "x": "Em uma corrida de táxi, cobra-se uma bandeirada de R$ 5 mais R$ 2 por quilômetro. O preço p depende dos quilômetros k: p = 5 + 2k. Para 10 km, p = 5 + 20 = R$ 25."
+    },
+    {
+     "t": "passos",
+     "titulo": "Analise uma função",
+     "itens": [
+      "Identifique as variáveis.",
+      "Escreva a lei da função.",
+      "Monte uma tabela.",
+      "Marque os pontos no plano cartesiano.",
+      "Una os pontos, se fizer sentido."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Dada f(x) = 2x + 1, o valor de f(3) é:",
+     "a": [
+      "6",
+      "5",
+      "7",
+      "9"
+     ],
+     "c": 2,
+     "r": "2 × 3 + 1 = 7."
+    },
+    {
+     "t": "multipla",
+     "e": "Se y = x² e x = −2, então y é:",
+     "a": [
+      "−4",
+      "−2",
+      "4",
+      "2"
+     ],
+     "c": 2,
+     "r": "(−2)² = 4."
+    },
+    {
+     "t": "multipla",
+     "e": "O gráfico de y = 2x + 1 é:",
+     "a": [
+      "uma reta",
+      "uma circunferência",
+      "um ponto apenas",
+      "uma parábola"
+     ],
+     "c": 0,
+     "r": "É uma função de primeiro grau."
+    },
+    {
+     "t": "multipla",
+     "e": "Em uma função, a cada valor de x corresponde:",
+     "a": [
+      "vários valores de y",
+      "nenhum valor",
+      "qualquer valor de y",
+      "um único valor de y"
+     ],
+     "c": 3,
+     "r": "É a dependência unívoca."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Em uma função, cada x tem um único y.",
+       "V"
+      ],
+      [
+       "O gráfico de y = 2x + 1 é uma curva fechada.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Uma corrida de táxi cobra bandeirada de R$ 5 mais R$ 2 por km. Escreva a função e calcule o preço de 10 km.",
+     "r": "p = 5 + 2k; para 10 km, R$ 25,00"
+    }
+   ]
+  },
+  {
+   "titulo": "Paralelas cortadas por transversal",
+   "bncc": [
+    [
+     "EF09MA10",
+     "Demonstrar relações simples entre os ângulos formados por retas paralelas cortadas por uma transversal"
+    ]
+   ],
+   "aprender": [
+    "Reconhecer pares de ângulos",
+    "Usar as relações entre ângulos",
+    "Demonstrar relações simples"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Pares de ângulos"
+    },
+    {
+     "t": "p",
+     "x": "Quando uma reta transversal corta duas retas paralelas, formam-se oito ângulos. Alguns pares têm relações especiais."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Relações",
+     "cab": [
+      "Par",
+      "Relação"
+     ],
+     "linhas": [
+      [
+       "Correspondentes",
+       "Congruentes (iguais)"
+      ],
+      [
+       "Alternos internos",
+       "Congruentes"
+      ],
+      [
+       "Alternos externos",
+       "Congruentes"
+      ],
+      [
+       "Colaterais internos",
+       "Suplementares (somam 180°)"
+      ],
+      [
+       "Opostos pelo vértice",
+       "Congruentes"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Demonstração simples"
+    },
+    {
+     "t": "p",
+     "x": "Se dois ângulos correspondentes são iguais e um deles é oposto pelo vértice a um terceiro ângulo, esse terceiro também é igual a eles. Assim, os alternos internos são iguais."
+    },
+    {
+     "t": "p",
+     "x": "Exemplo: se um ângulo mede 70°, seu correspondente mede 70° e seu colateral interno mede 180° − 70° = 110°."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Essas relações valem apenas quando as retas cortadas são paralelas."
+    },
+    {
+     "t": "passos",
+     "titulo": "Ache os ângulos",
+     "itens": [
+      "Identifique o par de ângulos.",
+      "Veja a relação.",
+      "Use igualdade ou soma 180°.",
+      "Calcule."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Ângulos correspondentes entre paralelas são:",
+     "a": [
+      "suplementares sempre",
+      "congruentes",
+      "sempre agudos",
+      "complementares"
+     ],
+     "c": 1,
+     "r": "Têm a mesma medida."
+    },
+    {
+     "t": "multipla",
+     "e": "Se um ângulo mede 70°, o alterno interno mede:",
+     "a": [
+      "110°",
+      "20°",
+      "180°",
+      "70°"
+     ],
+     "c": 3,
+     "r": "Alternos internos são iguais."
+    },
+    {
+     "t": "multipla",
+     "e": "Se um ângulo mede 70°, o colateral interno mede:",
+     "a": [
+      "70°",
+      "110°",
+      "20°",
+      "290°"
+     ],
+     "c": 1,
+     "r": "Somam 180°."
+    },
+    {
+     "t": "multipla",
+     "e": "Ângulos opostos pelo vértice são:",
+     "a": [
+      "suplementares",
+      "complementares",
+      "congruentes",
+      "retos sempre"
+     ],
+     "c": 2,
+     "r": "São iguais."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Alternos internos são congruentes quando as retas são paralelas.",
+       "V"
+      ],
+      [
+       "Colaterais internos são sempre congruentes.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Duas paralelas cortadas por uma transversal formam um ângulo de 65°. Quanto mede o colateral interno?",
+     "r": "115°"
+    }
+   ]
+  },
+  {
+   "titulo": "Medidas muito grandes e muito pequenas",
+   "bncc": [
+    [
+     "EF09MA18",
+     "Reconhecer e empregar unidades usadas para expressar medidas muito grandes ou muito pequenas, tais como distância entre planetas e sistemas solares, tamanho de vírus ou de células, capacidade de armazenamento de computadores, entre outros"
+    ]
+   ],
+   "aprender": [
+    "Conhecer unidades para o muito grande e o muito pequeno",
+    "Usar a notação científica",
+    "Interpretar capacidade de armazenamento"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "O muito grande"
+    },
+    {
+     "t": "p",
+     "x": "Para distâncias no espaço, usamos unidades enormes. A UNIDADE ASTRONÔMICA (UA) é a distância média entre a Terra e o Sol, cerca de 150 milhões de km, ou 1,5 × 10⁸ km. O ANO-LUZ é a distância que a luz percorre em um ano, cerca de 9,46 × 10¹² km."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "O ano-luz é uma unidade de distância, não de tempo!"
+    },
+    {
+     "t": "h",
+     "x": "O muito pequeno"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Unidades pequenas",
+     "cab": [
+      "Unidade",
+      "Valor em metros"
+     ],
+     "linhas": [
+      [
+       "Milímetro (mm)",
+       "10⁻³ m"
+      ],
+      [
+       "Micrômetro (μm)",
+       "10⁻⁶ m"
+      ],
+      [
+       "Nanômetro (nm)",
+       "10⁻⁹ m"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Células costumam medir cerca de 10 μm. Vírus são menores, na ordem de dezenas a centenas de nanômetros."
+    },
+    {
+     "t": "h",
+     "x": "Armazenamento"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Unidades de armazenamento",
+     "cab": [
+      "Unidade",
+      "Valor aproximado"
+     ],
+     "linhas": [
+      [
+       "Byte (B)",
+       "uma letra"
+      ],
+      [
+       "Kilobyte (KB)",
+       "cerca de mil bytes"
+      ],
+      [
+       "Megabyte (MB)",
+       "cerca de mil KB"
+      ],
+      [
+       "Gigabyte (GB)",
+       "cerca de mil MB"
+      ],
+      [
+       "Terabyte (TB)",
+       "cerca de mil GB"
+      ]
+     ]
+    },
+    {
+     "t": "passos",
+     "titulo": "Escolha a unidade",
+     "itens": [
+      "Estime a ordem de grandeza.",
+      "Escolha a unidade adequada.",
+      "Escreva em notação científica.",
+      "Confira a conversão."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "1 nanômetro vale:",
+     "a": [
+      "10⁻⁹ m",
+      "10⁹ m",
+      "10⁻³ m",
+      "10⁻⁶ m"
+     ],
+     "c": 0,
+     "r": "Nano = um bilionésimo."
+    },
+    {
+     "t": "multipla",
+     "e": "A distância Terra–Sol é aproximadamente:",
+     "a": [
+      "1,5 × 10⁵ km",
+      "1,5 × 10⁸ km",
+      "1,5 × 10⁻⁸ km",
+      "1,5 × 10³ km"
+     ],
+     "c": 1,
+     "r": "Cerca de 150 milhões de km."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual é a maior unidade de armazenamento?",
+     "a": [
+      "GB",
+      "MB",
+      "KB",
+      "TB"
+     ],
+     "c": 3,
+     "r": "1 TB = cerca de mil GB."
+    },
+    {
+     "t": "multipla",
+     "e": "O ano-luz mede:",
+     "a": [
+      "distância",
+      "tempo",
+      "massa",
+      "temperatura"
+     ],
+     "c": 0,
+     "r": "Distância percorrida pela luz."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "O ano-luz é uma unidade de tempo.",
+       "F"
+      ],
+      [
+       "Vírus costumam ser medidos em nanômetros.",
+       "V"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva 0,0000001 m em notação científica.",
+     "r": "1 × 10⁻⁷ m"
+    }
+   ]
+  },
+  {
+   "titulo": "Eventos dependentes e independentes",
+   "bncc": [
+    [
+     "EF09MA20",
+     "Reconhecer, em experimentos aleatórios, eventos independentes e dependentes e calcular a probabilidade de sua ocorrência, nos dois casos"
+    ]
+   ],
+   "aprender": [
+    "Diferenciar eventos independentes e dependentes",
+    "Calcular probabilidade de dois eventos",
+    "Resolver problemas com e sem reposição"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Independentes"
+    },
+    {
+     "t": "p",
+     "x": "Dois eventos são INDEPENDENTES quando o resultado de um não altera a probabilidade do outro. Lançar uma moeda e um dado: a chance de cara é 1/2 e a de sair 6 é 1/6. A probabilidade de ocorrerem os dois é 1/2 × 1/6 = 1/12."
+    },
+    {
+     "t": "h",
+     "x": "Dependentes"
+    },
+    {
+     "t": "p",
+     "x": "Dois eventos são DEPENDENTES quando o resultado do primeiro altera as chances do segundo. É o caso de retirar bolas de uma urna sem reposição."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Urna com 3 bolas vermelhas e 2 azuis: duas retiradas, ambas vermelhas",
+     "cab": [
+      "Situação",
+      "Cálculo",
+      "Resultado"
+     ],
+     "linhas": [
+      [
+       "Sem reposição (dependentes)",
+       "3/5 × 2/4 = 6/20",
+       "3/10"
+      ],
+      [
+       "Com reposição (independentes)",
+       "3/5 × 3/5",
+       "9/25"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Probabilidade de dois eventos em sequência: multiplique a probabilidade do primeiro pela do segundo, já levando em conta o que mudou."
+    },
+    {
+     "t": "passos",
+     "titulo": "Calcule",
+     "itens": [
+      "Veja se o primeiro resultado muda o segundo.",
+      "Escreva a probabilidade de cada etapa.",
+      "Multiplique.",
+      "Simplifique."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Lançando uma moeda e um dado, a probabilidade de cara e 6 é:",
+     "a": [
+      "1/8",
+      "1/2",
+      "1/12",
+      "1/6"
+     ],
+     "c": 2,
+     "r": "1/2 × 1/6 = 1/12."
+    },
+    {
+     "t": "multipla",
+     "e": "Em uma urna com 3 vermelhas e 2 azuis, retirando duas sem reposição, a probabilidade de ambas vermelhas é:",
+     "a": [
+      "9/25",
+      "6/25",
+      "3/10",
+      "1/5"
+     ],
+     "c": 2,
+     "r": "3/5 × 2/4 = 6/20 = 3/10."
+    },
+    {
+     "t": "multipla",
+     "e": "Com reposição, a probabilidade de duas vermelhas é:",
+     "a": [
+      "9/25",
+      "3/10",
+      "6/25",
+      "3/5"
+     ],
+     "c": 0,
+     "r": "3/5 × 3/5 = 9/25."
+    },
+    {
+     "t": "multipla",
+     "e": "Eventos independentes são aqueles em que:",
+     "a": [
+      "um sempre depende do outro",
+      "a soma é zero",
+      "só há um resultado",
+      "o resultado de um não altera a probabilidade do outro"
+     ],
+     "c": 3,
+     "r": "É a definição."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Retirar sem reposição gera eventos dependentes.",
+       "V"
+      ],
+      [
+       "Dois lançamentos de moeda são eventos dependentes.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Em uma urna há 4 bolas azuis e 6 verdes. Retiram-se 2 bolas sem reposição. Qual a probabilidade de ambas serem azuis?",
+     "r": "4/10 × 3/9 = 12/90 = 2/15"
+    }
+   ]
+  },
+  {
+   "titulo": "Números irracionais e reais",
+   "bncc": [
+    [
+     "EF09MA02",
+     "Reconhecer um número irracional como um número real cuja representação decimal é infinita e não periódica, e estimar a localização de alguns deles na reta numérica"
+    ]
+   ],
+   "aprender": [
+    "Reconhecer números irracionais",
+    "Distinguir racionais e irracionais",
+    "Estimar posições na reta numérica"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Racionais e irracionais"
+    },
+    {
+     "t": "p",
+     "x": "Um número RACIONAL pode ser escrito como fração de inteiros e sua forma decimal é finita ou periódica. Exemplos: 0,5; 1/3 = 0,333... Um número IRRACIONAL tem forma decimal infinita e não periódica. Exemplos: √2, √3 e π."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Aproximações",
+     "cab": [
+      "Número",
+      "Valor aproximado"
+     ],
+     "linhas": [
+      [
+       "√2",
+       "1,41421..."
+      ],
+      [
+       "√3",
+       "1,73205..."
+      ],
+      [
+       "√5",
+       "2,23606..."
+      ],
+      [
+       "π",
+       "3,14159..."
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Os racionais e os irracionais juntos formam os números reais."
+    },
+    {
+     "t": "h",
+     "x": "Estimando na reta"
+    },
+    {
+     "t": "p",
+     "x": "√5 está entre 2 e 3, pois 2² = 4 e 3² = 9, e 5 está entre 4 e 9. Como 2,2² = 4,84 e 2,3² = 5,29, √5 está entre 2,2 e 2,3."
+    },
+    {
+     "t": "p",
+     "x": "Nem toda raiz é irracional: √9 = 3 e √16 = 4 são racionais, porque 9 e 16 são quadrados perfeitos."
+    },
+    {
+     "t": "passos",
+     "titulo": "Estime √10",
+     "itens": [
+      "Ache os quadrados perfeitos vizinhos: 9 e 16.",
+      "√10 está entre 3 e 4.",
+      "Teste 3,1² = 9,61 e 3,2² = 10,24.",
+      "√10 está entre 3,1 e 3,2."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual destes é irracional?",
+     "a": [
+      "0,5",
+      "√2",
+      "1/3",
+      "0,333..."
+     ],
+     "c": 1,
+     "r": "Sua decimal é infinita e não periódica."
+    },
+    {
+     "t": "multipla",
+     "e": "π é um número:",
+     "a": [
+      "inteiro",
+      "racional",
+      "negativo",
+      "irracional"
+     ],
+     "c": 3,
+     "r": "Decimal infinita e não periódica."
+    },
+    {
+     "t": "multipla",
+     "e": "0,333... é:",
+     "a": [
+      "irracional",
+      "racional",
+      "negativo",
+      "inteiro"
+     ],
+     "c": 1,
+     "r": "Equivale a 1/3."
+    },
+    {
+     "t": "multipla",
+     "e": "√5 está entre os inteiros:",
+     "a": [
+      "1 e 2",
+      "3 e 4",
+      "2 e 3",
+      "4 e 5"
+     ],
+     "c": 2,
+     "r": "2² = 4 e 3² = 9."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Todo número irracional tem decimal infinita e não periódica.",
+       "V"
+      ],
+      [
+       "0,333... é irracional.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Entre quais inteiros consecutivos está √10? Justifique.",
+     "r": "Entre 3 e 4, pois 3² = 9 e 4² = 16, e 10 está entre 9 e 16."
+    }
+   ]
+  }
+ ]
+}

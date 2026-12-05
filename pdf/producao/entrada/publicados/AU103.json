@@ -1,0 +1,45 @@
+{
+ "serie": "5º ano",
+ "materia": "Computação",
+ "titulo": "Listas: itens em sequência",
+ "bncc": [
+  "EF05CO01"
+ ],
+ "duracao": "50 min",
+ "objetivos": [
+  "Reconhecer objetos que podem ser representados por listas",
+  "Entender que uma lista tem ordem e número variável de itens",
+  "Fazer manipulações simples: adicionar, remover e trocar de posição"
+ ],
+ "materiais": [
+  "Fichas com nomes ou figuras",
+  "Barbante para pendurar fichas",
+  "Lista de compras e fila da cantina como exemplos",
+  "Folha de papel"
+ ],
+ "etapas": [
+  {
+   "nome": "Exemplos do dia a dia",
+   "min": 10,
+   "texto": "A professora pergunta: onde há listas? Os alunos citam lista de compras, fila e playlist. Discute-se que a ordem importa e que podemos acrescentar ou retirar itens."
+  },
+  {
+   "nome": "Mexendo na lista",
+   "min": 25,
+   "texto": "Em grupos, os alunos montam uma lista de 5 fichas penduradas em um barbante e seguem comandos: adicionar no fim, inserir na posição 2, remover o 3º item, trocar o 1º com o 5º. Registram a lista após cada comando."
+  },
+  {
+   "nome": "Criando desafios",
+   "min": 10,
+   "texto": "Cada grupo cria três comandos para outro grupo executar e conferir."
+  },
+  {
+   "nome": "Fechamento",
+   "min": 5,
+   "texto": "A turma conclui a diferença entre lista (sequência) e conjunto (sem ordem)."
+  }
+ ],
+ "avaliacao": "Observar se o aluno executa corretamente ao menos três comandos de manipulação e registra a lista resultante.",
+ "adaptacao": "Para alunos com dificuldade, usar listas curtas e comandos um a um. Para quem avança, propor comandos combinados.",
+ "casa": "Criar uma lista de tarefas do fim de semana, reordenar por prioridade e explicar por que."
+}

@@ -1,0 +1,571 @@
+{
+ "tipo": "aluno",
+ "serie": "2º ano",
+ "etapa": "Ensino Fundamental · Anos iniciais",
+ "materia": "Ciências",
+ "titulo": "Materiais, seres vivos e o Sol",
+ "subtitulo": "Apostila de estudo · Ciências · 2º ano",
+ "apresentacao": "Oi! Esta apostila de Ciências é para você descobrir como são feitos os objetos, como vivem as plantas e os animais e como o Sol muda as sombras. Leia com calma, faça as atividades e peça ajuda a um adulto quando precisar. Algumas experiências são feitas com um adulto por perto. Pegue o lápis e vamos descobrir!",
+ "capitulos": [
+  {
+   "titulo": "Materiais, usos e cuidados em casa",
+   "bncc": [
+    [
+     "EF02CI01",
+     "Identificar de que materiais (metais, madeira, vidro etc.) são feitos os objetos que fazem parte da vida cotidiana, como esses objetos são utilizados e com quais materiais eram produzidos no passado"
+    ]
+   ],
+   "aprender": [
+    "Reconhecer materiais e seus usos",
+    "Comparar objetos de hoje e de antigamente",
+    "Prevenir acidentes em casa"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Cada material tem um uso"
+    },
+    {
+     "t": "p",
+     "x": "Os objetos são feitos de MATERIAIS. Cada material tem PROPRIEDADES, ou seja, características. O vidro é transparente. O metal é duro. A madeira é resistente. O plástico é leve. O tecido é macio."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Materiais e usos",
+     "cab": [
+      "Material",
+      "Propriedade",
+      "Uso"
+     ],
+     "linhas": [
+      [
+       "Vidro",
+       "Transparente e frágil",
+       "Janela, copo"
+      ],
+      [
+       "Metal",
+       "Duro e conduz calor",
+       "Panela, talher"
+      ],
+      [
+       "Madeira",
+       "Resistente",
+       "Mesa, porta"
+      ],
+      [
+       "Plástico",
+       "Leve",
+       "Balde, brinquedo"
+      ],
+      [
+       "Tecido",
+       "Macio",
+       "Roupa, toalha"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Objetos de antigamente"
+    },
+    {
+     "t": "p",
+     "x": "Os objetos de antigamente eram feitos de outros materiais. Havia panelas de barro, jarros de cerâmica e ferros de passar que esquentavam no fogo. Hoje, muitos objetos são de metal, plástico e outros materiais."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Antes e agora",
+     "cab": [
+      "Antigamente",
+      "Hoje"
+     ],
+     "linhas": [
+      [
+       "Panela de barro",
+       "Panela de metal"
+      ],
+      [
+       "Lamparina a óleo",
+       "Lâmpada elétrica"
+      ],
+      [
+       "Cesto de palha",
+       "Sacola de plástico ou tecido"
+      ],
+      [
+       "Ferro de passar com brasa",
+       "Ferro elétrico"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Alguns materiais antigos ainda são usados, como o barro e a palha."
+    },
+    {
+     "t": "h",
+     "x": "Cuidado com os acidentes"
+    },
+    {
+     "t": "p",
+     "x": "Em casa, há objetos que podem causar acidentes. Fogão, tomadas, facas, produtos de limpeza e remédios devem ficar longe das crianças. Só um adulto pode usá-los."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Prevenção",
+     "cab": [
+      "Perigo",
+      "Cuidado"
+     ],
+     "linhas": [
+      [
+       "Fogão e panelas quentes",
+       "Não chegar perto sem adulto"
+      ],
+      [
+       "Tomadas",
+       "Não colocar os dedos nem objetos"
+      ],
+      [
+       "Facas e tesouras",
+       "Só usar com adulto"
+      ],
+      [
+       "Produtos de limpeza e remédios",
+       "Nunca provar e deixar fora do alcance"
+      ],
+      [
+       "Chão molhado",
+       "Andar devagar e limpar"
+      ]
+     ]
+    },
+    {
+     "t": "passos",
+     "titulo": "Faça uma lista de cuidados",
+     "itens": [
+      "Passeie pela casa com um adulto.",
+      "Procure lugares perigosos.",
+      "Anote um cuidado para cada lugar.",
+      "Conte para a turma."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual material é transparente?",
+     "a": [
+      "Madeira",
+      "Vidro",
+      "Metal",
+      "Tecido"
+     ],
+     "c": 1,
+     "r": "O vidro deixa passar a luz."
+    },
+    {
+     "t": "multipla",
+     "e": "Uma panela de barro é um objeto:",
+     "a": [
+      "Só do futuro",
+      "Que nunca existiu",
+      "Só de plástico",
+      "De antigamente"
+     ],
+     "c": 3,
+     "r": "Panelas de barro são antigas e ainda usadas em alguns lugares."
+    },
+    {
+     "t": "multipla",
+     "e": "Quem pode usar o fogão?",
+     "a": [
+      "Um adulto",
+      "Qualquer criança",
+      "Um bebê",
+      "Um animal"
+     ],
+     "c": 0,
+     "r": "O fogão é perigoso."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Remédios devem ficar fora do alcance das crianças.",
+       "V"
+      ],
+      [
+       "Posso colocar o dedo na tomada.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: o ferro de passar de hoje é __________ (funciona com eletricidade).",
+     "r": "elétrico"
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva um cuidado para evitar acidentes na cozinha.",
+     "r": "Resposta pessoal. Ex.: não mexer no fogão sem um adulto."
+    }
+   ]
+  },
+  {
+   "titulo": "Seres vivos e plantas no ambiente",
+   "bncc": [
+    [
+     "EF02CI04",
+     "Descrever características de plantas e animais (tamanho, forma, cor, fase da vida, local onde se desenvolvem etc.) que fazem parte de seu cotidiano e relacioná-las ao ambiente em que eles vivem"
+    ]
+   ],
+   "aprender": [
+    "Descrever plantas e animais",
+    "Relacionar os seres vivos ao ambiente",
+    "Conhecer as partes da planta"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Seres vivos"
+    },
+    {
+     "t": "p",
+     "x": "As plantas e os animais são SERES VIVOS. Eles nascem, crescem, se alimentam e morrem. Cada um vive em um AMBIENTE que atende a suas necessidades."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Animais e ambientes",
+     "cab": [
+      "Animal",
+      "Característica",
+      "Onde vive"
+     ],
+     "linhas": [
+      [
+       "Peixe",
+       "Tem nadadeiras e escamas",
+       "Na água"
+      ],
+      [
+       "Pássaro",
+       "Tem penas e asas",
+       "No ar e em ninhos nas árvores"
+      ],
+      [
+       "Camelo",
+       "Tem corcova que guarda gordura",
+       "No deserto"
+      ],
+      [
+       "Minhoca",
+       "Corpo mole e comprido",
+       "Na terra úmida"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "As plantas"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Partes da planta",
+     "cab": [
+      "Parte",
+      "Função"
+     ],
+     "linhas": [
+      [
+       "Raiz",
+       "Prende a planta e absorve água"
+      ],
+      [
+       "Caule",
+       "Sustenta a planta"
+      ],
+      [
+       "Folha",
+       "Faz o alimento da planta"
+      ],
+      [
+       "Flor",
+       "Atrai insetos e dá origem ao fruto"
+      ],
+      [
+       "Fruto",
+       "Protege as sementes"
+      ],
+      [
+       "Semente",
+       "Dá origem a novas plantas"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Muitas plantas precisam de luz, água e ar para viver."
+    },
+    {
+     "t": "h",
+     "x": "Fases da vida"
+    },
+    {
+     "t": "p",
+     "x": "Plantas e animais passam por fases. A semente brota, vira uma muda, cresce e dá frutos. O animal nasce filhote, cresce e vira adulto."
+    },
+    {
+     "t": "h",
+     "x": "Ambiente e características"
+    },
+    {
+     "t": "p",
+     "x": "O cacto vive em lugar seco e guarda água. O pinguim vive no frio e tem muita gordura. Cada ser vivo combina com o lugar onde vive."
+    },
+    {
+     "t": "experimento",
+     "titulo": "Feijão no algodão",
+     "materiais": [
+      "Um copo",
+      "Algodão",
+      "Feijões",
+      "Água"
+     ],
+     "passos": [
+      "Coloque o algodão no copo.",
+      "Ponha dois feijões sobre ele.",
+      "Molhe o algodão todo dia, com pouca água.",
+      "Observe por alguns dias."
+     ],
+     "pergunta": "O que aconteceu com o feijão?"
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual parte da planta prende a planta na terra?",
+     "a": [
+      "Folha",
+      "Flor",
+      "Raiz",
+      "Fruto"
+     ],
+     "c": 2,
+     "r": "A raiz fixa e absorve água."
+    },
+    {
+     "t": "multipla",
+     "e": "Onde vive o peixe?",
+     "a": [
+      "No deserto",
+      "No gelo seco",
+      "Na água",
+      "Em cima das árvores"
+     ],
+     "c": 2,
+     "r": "Peixes vivem na água."
+    },
+    {
+     "t": "multipla",
+     "e": "A semente dá origem a:",
+     "a": [
+      "Uma nova planta",
+      "Um animal",
+      "Uma pedra",
+      "Uma nuvem"
+     ],
+     "c": 0,
+     "r": "A semente brota."
+    },
+    {
+     "t": "multipla",
+     "e": "O que a planta precisa para viver?",
+     "a": [
+      "Só doces",
+      "Só barulho",
+      "Só sombra total",
+      "Luz, água e ar"
+     ],
+     "c": 3,
+     "r": "Esses elementos ajudam a planta."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "O cacto vive em lugares secos.",
+       "V"
+      ],
+      [
+       "Os animais não precisam de ambiente.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Escolha um animal e diga onde ele vive e como é o corpo dele.",
+     "r": "Resposta pessoal."
+    }
+   ]
+  },
+  {
+   "titulo": "O Sol, a sombra e o dia",
+   "bncc": [
+    [
+     "EF02CI07",
+     "Descrever as posições do Sol em diversos horários do dia e associá-las ao tamanho da sombra projetada"
+    ]
+   ],
+   "aprender": [
+    "Observar o Sol durante o dia",
+    "Relacionar a posição do Sol com a sombra",
+    "Entender que o Sol dá luz e calor"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "O Sol no céu"
+    },
+    {
+     "t": "p",
+     "x": "O Sol parece se mover no céu. De manhã, ele aparece de um lado do horizonte. Ao meio-dia, está bem alto. À tarde, vai descendo e se põe do outro lado. Esse movimento é APARENTE: parece que o Sol anda, mas quem gira é a Terra."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Posição do Sol e sombra",
+     "cab": [
+      "Horário",
+      "Posição do Sol",
+      "Sombra"
+     ],
+     "linhas": [
+      [
+       "Manhã cedo",
+       "Baixo, perto do horizonte",
+       "Comprida"
+      ],
+      [
+       "Meio-dia",
+       "Alto no céu",
+       "Curta"
+      ],
+      [
+       "Fim da tarde",
+       "Baixo de novo",
+       "Comprida"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "As sombras mudam de direção durante o dia, porque o Sol muda de posição."
+    },
+    {
+     "t": "h",
+     "x": "Luz e calor"
+    },
+    {
+     "t": "p",
+     "x": "O Sol é nossa principal fonte de LUZ e de CALOR. Ele ilumina o dia, aquece a Terra e ajuda as plantas a crescerem."
+    },
+    {
+     "t": "h",
+     "x": "Cuidados com o Sol"
+    },
+    {
+     "t": "p",
+     "x": "Nunca olhe diretamente para o Sol. Ele machuca os olhos. Use chapéu, óculos escuros e protetor solar. Beba água nos dias quentes e evite o sol forte do meio-dia."
+    },
+    {
+     "t": "experimento",
+     "titulo": "A sombra do lápis",
+     "materiais": [
+      "Um lápis",
+      "Massa de modelar",
+      "Uma folha de papel",
+      "Lugar com sol"
+     ],
+     "passos": [
+      "Fixe o lápis em pé com a massa de modelar sobre a folha.",
+      "Marque a ponta da sombra de manhã.",
+      "Marque de novo ao meio-dia.",
+      "Marque à tarde.",
+      "Compare o tamanho e a direção."
+     ],
+     "pergunta": "Em que horário a sombra foi menor?"
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Quando a sombra costuma ser menor?",
+     "a": [
+      "De manhã cedo",
+      "Ao meio-dia",
+      "No fim da tarde",
+      "À noite"
+     ],
+     "c": 1,
+     "r": "O Sol está mais alto."
+    },
+    {
+     "t": "multipla",
+     "e": "O que o Sol nos dá?",
+     "a": [
+      "Só chuva",
+      "Só vento",
+      "Só neve",
+      "Luz e calor"
+     ],
+     "c": 3,
+     "r": "O Sol ilumina e aquece."
+    },
+    {
+     "t": "multipla",
+     "e": "Podemos olhar diretamente para o Sol?",
+     "a": [
+      "Sim, sempre",
+      "Não",
+      "Sim, por um minuto",
+      "Só de óculos de brinquedo"
+     ],
+     "c": 1,
+     "r": "Isso machuca os olhos."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "As sombras são compridas de manhã cedo e no fim da tarde.",
+       "V"
+      ],
+      [
+       "O Sol fica no mesmo lugar o dia todo.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: o Sol é uma fonte de luz e de __________.",
+     "r": "calor"
+    },
+    {
+     "t": "aberta",
+     "e": "Desenhe a sua sombra de manhã e ao meio-dia. O que mudou?",
+     "r": "Resposta pessoal."
+    }
+   ]
+  }
+ ]
+}

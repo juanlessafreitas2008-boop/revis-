@@ -1,0 +1,75 @@
+{
+ "colecao": "Nuvi Livros",
+ "faixa": "Leitura · 1º e 2º ano",
+ "titulo": "A festa do pato Dudu",
+ "resumo": "O pato Dudu faz uma festa e convida todos os amigos.",
+ "blocos": [
+  {
+   "t": "texto",
+   "titulo": null,
+   "paragrafos": [
+    "O pato Dudu fez aniversário.",
+    "Ele convidou o gato, o sapo e a vaca.",
+    "O gato trouxe uma bola.",
+    "O sapo trouxe um balão.",
+    "A vaca trouxe um bolo de leite.",
+    "Todos cantaram parabéns para o Dudu.",
+    "Dudu soprou a vela e fez um pedido.",
+    "Foi a festa mais feliz da lagoa."
+   ]
+  },
+  {
+   "t": "palavras",
+   "titulo": "Palavras da história",
+   "itens": [
+    "PATO",
+    "FESTA",
+    "BOLO",
+    "BALÃO"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem fez aniversário?",
+   "alternativas": [
+    "O sapo",
+    "O pato Dudu",
+    "O gato",
+    "A vaca"
+   ],
+   "correta": 1,
+   "titulo": "Vamos conversar?"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que o sapo trouxe?",
+   "alternativas": [
+    "Uma bola",
+    "Um balão",
+    "Um bolo",
+    "Um chapéu"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que todos cantaram?",
+   "alternativas": [
+    "Parabéns",
+    "Uma parlenda",
+    "Uma cantiga de ninar",
+    "Nada"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe a festa do Dudu com os amigos.",
+   "altura": 55
+  }
+ ],
+ "turmas": [
+  "1º ano",
+  "2º ano"
+ ]
+}

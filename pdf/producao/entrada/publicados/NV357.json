@@ -1,0 +1,91 @@
+{
+ "colecao": "Nuvi Leituras",
+ "faixa": "Leitura · 3º ano",
+ "titulo": "Lista e receita",
+ "resumo": "Ler uma lista de compras e uma receita simples, reconhecendo ingredientes e passos.",
+ "blocos": [
+  {
+   "t": "lista",
+   "titulo": "Lista de compras",
+   "itens": [
+    "Pão",
+    "Leite",
+    "Ovos",
+    "Maçã",
+    "Banana"
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Salada de frutas: você vai precisar de",
+   "itens": [
+    "1 maçã",
+    "1 banana",
+    "1 laranja",
+    "1 fatia de mamão"
+   ]
+  },
+  {
+   "t": "passos",
+   "titulo": "Modo de fazer",
+   "itens": [
+    "Lave as mãos e as frutas.",
+    "Peça a um adulto para cortar as frutas em pedacinhos.",
+    "Coloque tudo em uma tigela.",
+    "Esprema a laranja por cima.",
+    "Misture e sirva."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que serve uma lista de compras?",
+   "alternativas": [
+    "Para lembrar o que comprar",
+    "Para contar uma história",
+    "Para dar um recado",
+    "Para fazer uma pergunta"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o primeiro passo da receita?",
+   "alternativas": [
+    "Lavar as mãos e as frutas",
+    "Servir",
+    "Misturar",
+    "Espremer a laranja"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma receita, onde ficam os ingredientes?",
+   "alternativas": [
+    "Na lista do que você vai precisar",
+    "Só no fim",
+    "No título",
+    "Em nenhum lugar"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas frutas aparecem na receita?",
+   "resposta": "4 (maçã, banana, laranja e mamão)",
+   "linha": true
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe a sua salada de frutas pronta.",
+   "altura": 45
+  },
+  {
+   "t": "dica",
+   "texto": "Cozinhar com a criança é uma ótima forma de ler. Leiam a receita juntos antes de começar e peça para ela marcar cada passo. Deixe que ela escreva a lista de compras da semana."
+  }
+ ],
+ "turmas": [
+  "3º ano"
+ ]
+}

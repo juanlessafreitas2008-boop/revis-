@@ -1,0 +1,89 @@
+{
+ "colecao": "Nuvi Leituras",
+ "faixa": "Alfabetização · 1º ano",
+ "titulo": "Encontros de vogais: AI, EI, OI, UI",
+ "resumo": "Ler palavras com AI, EI, OI e UI, em que duas vogais ficam juntas na mesma sílaba.",
+ "blocos": [
+  {
+   "t": "silabas",
+   "titulo": "Leia em voz alta",
+   "itens": [
+    "AI",
+    "EI",
+    "OI",
+    "UI"
+   ]
+  },
+  {
+   "t": "palavras",
+   "titulo": "Palavras para ler",
+   "itens": [
+    "PAI",
+    "REI",
+    "BOI",
+    "MUITO",
+    "LEITE"
+   ]
+  },
+  {
+   "t": "frases",
+   "titulo": "Leia e marque quando conseguir",
+   "itens": [
+    "O PAI TEM UM BOI.",
+    "O REI BEBE LEITE.",
+    "EU GOSTO MUITO DO PAI."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra tem o encontro OI?",
+   "alternativas": [
+    "PAI",
+    "BOI",
+    "REI",
+    "MUITO"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual encontro de vogais aparece em LEITE?",
+   "alternativas": [
+    "AI",
+    "EI",
+    "OI",
+    "UI"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com OI e escreva a palavra inteira: B__",
+   "resposta": "BOI",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra tem o encontro UI?",
+   "alternativas": [
+    "PAI",
+    "MUITO",
+    "LEITE",
+    "REI"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe um BOI no pasto.",
+   "altura": 45
+  },
+  {
+   "t": "dica",
+   "texto": "Encontro de vogais é quando duas vogais ficam juntas e se leem de uma vez só, como em PAI. Peça para a criança falar a palavra devagar e sentir a boca passar de uma vogal para a outra."
+  }
+ ],
+ "turmas": [
+  "1º ano"
+ ]
+}

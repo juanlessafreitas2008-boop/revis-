@@ -1,0 +1,813 @@
+{
+ "tipo": "aluno",
+ "serie": "6º ano",
+ "etapa": "Ensino Fundamental · Anos finais",
+ "materia": "Matemática",
+ "titulo": "Números, medidas e probabilidade",
+ "subtitulo": "Apostila de estudo · Matemática · 6º ano",
+ "apresentacao": "Olá! Esta apostila de Matemática foi feita para você estudar com atenção os números, as medidas, a localização no plano e a probabilidade. Cada capítulo traz o que você vai aprender, explicações com exemplos, tabelas, passos para praticar e exercícios. As respostas ficam no final, para você conferir. Tenha papel quadriculado, régua e calculadora por perto, mas tente pensar primeiro por conta própria. Vamos nessa!",
+ "capitulos": [
+  {
+   "titulo": "Naturais e decimais na reta numérica",
+   "bncc": [
+    [
+     "EF06MA01",
+     "Comparar, ordenar, ler e escrever números naturais e números racionais cuja representação decimal é finita, fazendo uso da reta numérica"
+    ]
+   ],
+   "aprender": [
+    "Ler e escrever números naturais e decimais",
+    "Comparar e ordenar",
+    "Localizar números na reta numérica"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Números naturais e decimais"
+    },
+    {
+     "t": "p",
+     "x": "Os números naturais são 0, 1, 2, 3... Os números decimais finitos têm vírgula, como 2,5 e 0,75. Os dois podem ser colocados em uma reta numérica."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Lendo decimais",
+     "cab": [
+      "Número",
+      "Leitura"
+     ],
+     "linhas": [
+      [
+       "0,5",
+       "cinco décimos"
+      ],
+      [
+       "2,75",
+       "dois inteiros e setenta e cinco centésimos"
+      ],
+      [
+       "0,125",
+       "cento e vinte e cinco milésimos"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Na reta numérica"
+    },
+    {
+     "t": "p",
+     "x": "Na reta, os números crescem para a direita. O 2,5 fica no meio entre 2 e 3. O 0,75 fica entre 0 e 1, mais perto do 1."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Quanto mais à direita na reta, maior o número."
+    },
+    {
+     "t": "h",
+     "x": "Comparando"
+    },
+    {
+     "t": "p",
+     "x": "Compare a parte inteira primeiro. Se for igual, compare os décimos, depois os centésimos. 3,4 > 3,25, pois 4 décimos é mais que 2 décimos."
+    },
+    {
+     "t": "passos",
+     "titulo": "Ordene 0,6; 0,06; 0,60 e 0,606",
+     "itens": [
+      "Escreva todos com três casas: 0,600; 0,060; 0,600; 0,606.",
+      "Compare os números.",
+      "0,06 é o menor.",
+      "0,6 e 0,60 são iguais.",
+      "0,606 é o maior."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual é o maior número?",
+     "a": [
+      "3,25",
+      "3,4",
+      "3,04",
+      "2,9"
+     ],
+     "c": 1,
+     "r": "3,4 > 3,25."
+    },
+    {
+     "t": "multipla",
+     "e": "Como se lê 0,5?",
+     "a": [
+      "cinco centésimos",
+      "cinco inteiros",
+      "cinquenta",
+      "cinco décimos"
+     ],
+     "c": 3,
+     "r": "Uma casa decimal: décimos."
+    },
+    {
+     "t": "multipla",
+     "e": "O número 2,5 fica entre:",
+     "a": [
+      "2 e 3",
+      "1 e 2",
+      "3 e 4",
+      "0 e 1"
+     ],
+     "c": 0,
+     "r": "2 < 2,5 < 3."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "0,6 é igual a 0,60.",
+       "V"
+      ],
+      [
+       "0,06 é maior que 0,6.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Ordene do menor para o maior: 0,6; 0,06; 0,606.",
+     "r": "0,06; 0,6; 0,606"
+    }
+   ]
+  },
+  {
+   "titulo": "Propriedades da igualdade",
+   "bncc": [
+    [
+     "EF06MA14",
+     "Reconhecer que a relação de igualdade matemática não se altera ao adicionar, subtrair, multiplicar ou dividir os seus dois membros por um mesmo número e utilizar essa noção para determinar valores desconhecidos na resolução de problemas"
+    ]
+   ],
+   "aprender": [
+    "Entender a igualdade como equilíbrio",
+    "Aplicar a mesma operação nos dois membros",
+    "Descobrir valores desconhecidos"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Equilíbrio"
+    },
+    {
+     "t": "p",
+     "x": "Uma igualdade tem dois membros, um de cada lado do sinal de =. Se fizermos a mesma operação nos dois membros, a igualdade continua verdadeira."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Exemplo: 6 + 4 = 10",
+     "cab": [
+      "Operação nos dois lados",
+      "Resultado"
+     ],
+     "linhas": [
+      [
+       "Somar 3",
+       "6 + 4 + 3 = 10 + 3, ou seja, 13 = 13"
+      ],
+      [
+       "Subtrair 2",
+       "6 + 4 − 2 = 10 − 2, ou seja, 8 = 8"
+      ],
+      [
+       "Multiplicar por 2",
+       "(6 + 4) × 2 = 10 × 2, ou seja, 20 = 20"
+      ],
+      [
+       "Dividir por 5",
+       "(6 + 4) ÷ 5 = 10 ÷ 5, ou seja, 2 = 2"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Esse raciocínio é a base para resolver equações!"
+    },
+    {
+     "t": "h",
+     "x": "Descobrindo o valor desconhecido"
+    },
+    {
+     "t": "p",
+     "x": "Em x + 7 = 15, subtraia 7 dos dois lados: x = 15 − 7 = 8. Em 3x = 18, divida por 3 dos dois lados: x = 6."
+    },
+    {
+     "t": "passos",
+     "titulo": "Resolva x + 9 = 20",
+     "itens": [
+      "Subtraia 9 dos dois lados.",
+      "x = 20 − 9.",
+      "x = 11.",
+      "Confira: 11 + 9 = 20."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Em x + 7 = 15, o valor de x é:",
+     "a": [
+      "22",
+      "7",
+      "8",
+      "15"
+     ],
+     "c": 2,
+     "r": "15 − 7 = 8."
+    },
+    {
+     "t": "multipla",
+     "e": "Em 3x = 18, o valor de x é:",
+     "a": [
+      "15",
+      "21",
+      "6",
+      "54"
+     ],
+     "c": 2,
+     "r": "18 ÷ 3 = 6."
+    },
+    {
+     "t": "multipla",
+     "e": "Se 6 + 4 = 10, então 6 + 4 + 3 é igual a:",
+     "a": [
+      "10 + 3",
+      "10 − 3",
+      "10 × 3",
+      "10 ÷ 3"
+     ],
+     "c": 0,
+     "r": "Somamos 3 dos dois lados."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "A mesma operação nos dois membros preserva a igualdade.",
+       "V"
+      ],
+      [
+       "Somar 3 só de um lado mantém a igualdade.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Resolva x − 5 = 12.",
+     "r": "x = 17"
+    }
+   ]
+  },
+  {
+   "titulo": "Plano cartesiano e polígonos",
+   "bncc": [
+    [
+     "EF06MA16",
+     "Associar pares ordenados de números a pontos do plano cartesiano do 1º quadrante, em situações como a localização dos vértices de um polígono"
+    ]
+   ],
+   "aprender": [
+    "Marcar pontos no plano cartesiano",
+    "Ler pares ordenados",
+    "Desenhar polígonos com coordenadas"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Pares ordenados"
+    },
+    {
+     "t": "p",
+     "x": "No PLANO CARTESIANO, o par ordenado (x, y) indica um ponto. O primeiro número é a posição no eixo horizontal; o segundo, no vertical. No 1º quadrante, x e y são positivos ou zero."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Vértices de um retângulo",
+     "cab": [
+      "Vértice",
+      "Par ordenado"
+     ],
+     "linhas": [
+      [
+       "A",
+       "(1, 1)"
+      ],
+      [
+       "B",
+       "(5, 1)"
+      ],
+      [
+       "C",
+       "(5, 4)"
+      ],
+      [
+       "D",
+       "(1, 4)"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Unindo A, B, C e D, forma-se um retângulo de base 4 e altura 3."
+    },
+    {
+     "t": "h",
+     "x": "Calculando"
+    },
+    {
+     "t": "p",
+     "x": "A base mede 5 − 1 = 4 unidades. A altura mede 4 − 1 = 3 unidades. A área do retângulo é 4 × 3 = 12 unidades quadradas."
+    },
+    {
+     "t": "passos",
+     "titulo": "Desenhe um polígono",
+     "itens": [
+      "Desenhe os eixos em papel quadriculado.",
+      "Marque os pontos A, B, C e D.",
+      "Una os pontos na ordem.",
+      "Identifique a figura."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "O ponto (5, 1) fica:",
+     "a": [
+      "1 à direita e 5 para cima",
+      "na origem",
+      "no eixo vertical",
+      "5 à direita e 1 para cima"
+     ],
+     "c": 3,
+     "r": "Primeiro x, depois y."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual é a base do retângulo ABCD?",
+     "a": [
+      "5",
+      "4",
+      "3",
+      "12"
+     ],
+     "c": 1,
+     "r": "5 − 1 = 4."
+    },
+    {
+     "t": "multipla",
+     "e": "A área do retângulo ABCD é:",
+     "a": [
+      "7 unidades quadradas",
+      "24 unidades quadradas",
+      "4 unidades quadradas",
+      "12 unidades quadradas"
+     ],
+     "c": 3,
+     "r": "4 × 3 = 12."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "No par (x, y), x vem primeiro.",
+       "V"
+      ],
+      [
+       "O ponto (0, 3) está no eixo horizontal.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Marque (2, 1), (6, 1) e (4, 5) e diga que polígono se forma.",
+     "r": "Triângulo"
+    }
+   ]
+  },
+  {
+   "titulo": "Problemas com medidas",
+   "bncc": [
+    [
+     "EF06MA24",
+     "Resolver e elaborar problemas que envolvam as grandezas comprimento, massa, tempo, temperatura, área (triângulos e retângulos), capacidade e volume (sólidos formados por blocos retangulares), sem uso de fórmulas, inseridos, sempre que possível, em contextos oriundos de situações reais e/ou relacionadas às outras áreas do conhecimento"
+    ]
+   ],
+   "aprender": [
+    "Resolver problemas com medidas",
+    "Calcular áreas sem fórmulas",
+    "Calcular volumes com cubinhos"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Área sem fórmula"
+    },
+    {
+     "t": "p",
+     "x": "Podemos contar quadradinhos. Um retângulo de 6 por 4 quadradinhos tem 24 quadradinhos, ou seja, 24 unidades de área. Um triângulo que é metade de um retângulo de 6 por 4 tem área 12."
+    },
+    {
+     "t": "h",
+     "x": "Volume com blocos"
+    },
+    {
+     "t": "p",
+     "x": "O VOLUME de um bloco é a quantidade de cubinhos que cabe nele. Um bloco de 3 cubinhos de comprimento, 2 de largura e 2 de altura tem 3 × 2 × 2 = 12 cubinhos."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Grandezas e unidades",
+     "cab": [
+      "Grandeza",
+      "Unidade"
+     ],
+     "linhas": [
+      [
+       "Comprimento",
+       "m, cm, km"
+      ],
+      [
+       "Massa",
+       "g, kg"
+      ],
+      [
+       "Tempo",
+       "s, min, h"
+      ],
+      [
+       "Temperatura",
+       "°C"
+      ],
+      [
+       "Área",
+       "m², cm²"
+      ],
+      [
+       "Capacidade",
+       "L, mL"
+      ],
+      [
+       "Volume",
+       "cm³, m³"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Antes de calcular, veja se todas as medidas estão na mesma unidade."
+    },
+    {
+     "t": "passos",
+     "titulo": "Resolva um problema",
+     "itens": [
+      "Leia e marque os dados.",
+      "Veja as unidades.",
+      "Desenhe, se ajudar.",
+      "Calcule.",
+      "Responda com a unidade."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Um bloco de 3 por 2 por 2 cubinhos tem volume:",
+     "a": [
+      "7 cubinhos",
+      "12 cubinhos",
+      "10 cubinhos",
+      "6 cubinhos"
+     ],
+     "c": 1,
+     "r": "3 × 2 × 2 = 12."
+    },
+    {
+     "t": "multipla",
+     "e": "Um retângulo de 6 por 4 quadradinhos tem área:",
+     "a": [
+      "10 quadradinhos",
+      "20 quadradinhos",
+      "24 quadradinhos",
+      "12 quadradinhos"
+     ],
+     "c": 2,
+     "r": "6 × 4 = 24."
+    },
+    {
+     "t": "multipla",
+     "e": "Um triângulo que é metade desse retângulo tem área:",
+     "a": [
+      "12 quadradinhos",
+      "24 quadradinhos",
+      "6 quadradinhos",
+      "8 quadradinhos"
+     ],
+     "c": 0,
+     "r": "24 ÷ 2 = 12."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "O volume mede o espaço ocupado por um sólido.",
+       "V"
+      ],
+      [
+       "A temperatura se mede em metros.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Um tanque de 40 L é esvaziado em 8 L por minuto. Quantos minutos leva?",
+     "r": "5 minutos"
+    }
+   ]
+  },
+  {
+   "titulo": "Probabilidade",
+   "bncc": [
+    [
+     "EF06MA30",
+     "Calcular a probabilidade de um evento aleatório, expressando-a por número racional (forma fracionária, decimal e percentual) e comparar esse número com a probabilidade obtida por meio de experimentos sucessivos"
+    ]
+   ],
+   "aprender": [
+    "Calcular probabilidade como razão",
+    "Escrever em fração, decimal e porcentagem",
+    "Comparar com experimentos"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Favoráveis sobre possíveis"
+    },
+    {
+     "t": "p",
+     "x": "A PROBABILIDADE de um evento é a razão entre o número de resultados favoráveis e o número total de resultados possíveis, quando todos têm a mesma chance."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Dado de seis faces: sair número par",
+     "cab": [
+      "Resultados favoráveis",
+      "Resultados possíveis",
+      "Probabilidade"
+     ],
+     "linhas": [
+      [
+       "2, 4 e 6 (3 resultados)",
+       "6",
+       "3/6 = 1/2 = 0,5 = 50%"
+      ]
+     ]
+    },
+    {
+     "t": "tabela",
+     "titulo": "Sacola com 3 bolas vermelhas e 2 azuis",
+     "cab": [
+      "Evento",
+      "Probabilidade"
+     ],
+     "linhas": [
+      [
+       "Sair vermelha",
+       "3/5 = 0,6 = 60%"
+      ],
+      [
+       "Sair azul",
+       "2/5 = 0,4 = 40%"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "A probabilidade vai de 0 (impossível) a 1 ou 100% (certo)."
+    },
+    {
+     "t": "h",
+     "x": "Experimentos"
+    },
+    {
+     "t": "p",
+     "x": "Quando repetimos o experimento muitas vezes, a frequência observada tende a se aproximar da probabilidade calculada."
+    },
+    {
+     "t": "passos",
+     "titulo": "Calcule",
+     "itens": [
+      "Conte os resultados possíveis.",
+      "Conte os favoráveis.",
+      "Divida favoráveis por possíveis.",
+      "Escreva em fração, decimal e %."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "A probabilidade de sair número par em um dado é:",
+     "a": [
+      "1/3",
+      "1/2",
+      "1/6",
+      "2/3"
+     ],
+     "c": 1,
+     "r": "3/6 = 1/2."
+    },
+    {
+     "t": "multipla",
+     "e": "Em uma sacola com 3 vermelhas e 2 azuis, a probabilidade de sair azul é:",
+     "a": [
+      "60%",
+      "50%",
+      "20%",
+      "40%"
+     ],
+     "c": 3,
+     "r": "2/5 = 0,4 = 40%."
+    },
+    {
+     "t": "multipla",
+     "e": "A probabilidade de um evento impossível é:",
+     "a": [
+      "0",
+      "1",
+      "0,5",
+      "100%"
+     ],
+     "c": 0,
+     "r": "Impossível = 0."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Probabilidade pode ser escrita como porcentagem.",
+       "V"
+      ],
+      [
+       "A probabilidade pode ser maior que 100%.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Qual a probabilidade de sair um número maior que 4 em um dado de 6 faces?",
+     "r": "2/6 = 1/3, cerca de 0,33 ou 33%"
+    }
+   ]
+  },
+  {
+   "titulo": "O sistema de numeração decimal",
+   "bncc": [
+    [
+     "EF06MA02",
+     "Reconhecer o sistema de numeração decimal, como o que prevaleceu no mundo ocidental, e destacar semelhanças e diferenças com outros sistemas, de modo a sistematizar suas principais características (base, valor posicional e função do zero), utilizando, inclusive, a composição e decomposição de números naturais e números racionais em sua representação decimal"
+    ]
+   ],
+   "aprender": [
+    "Conhecer base 10, valor posicional e função do zero",
+    "Comparar com outros sistemas",
+    "Decompor naturais e decimais"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Características do sistema"
+    },
+    {
+     "t": "p",
+     "x": "Nosso sistema é DECIMAL (base 10): agrupamos de 10 em 10. É POSICIONAL: o valor do algarismo depende da posição. E usa o ZERO para marcar ordens vazias."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Comparando sistemas",
+     "cab": [
+      "Sistema",
+      "Características"
+     ],
+     "linhas": [
+      [
+       "Decimal (indo-arábico)",
+       "Base 10, posicional, tem zero"
+      ],
+      [
+       "Romano",
+       "Usa letras (I, V, X, L, C, D, M), não é posicional"
+      ],
+      [
+       "Egípcio antigo",
+       "Usava símbolos para 1, 10, 100... e repetia o símbolo"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "O zero permite diferenciar 205 de 25: sem ele, a ordem das dezenas ficaria sem marcação."
+    },
+    {
+     "t": "h",
+     "x": "Decompondo"
+    },
+    {
+     "t": "p",
+     "x": "4 507 = 4 × 1 000 + 5 × 100 + 0 × 10 + 7. Já 3,205 = 3 + 0,2 + 0,005, ou seja, 3 + 2/10 + 5/1 000. Não há centésimos, por isso o zero marca essa ordem."
+    },
+    {
+     "t": "passos",
+     "titulo": "Decomponha",
+     "itens": [
+      "Identifique cada ordem.",
+      "Escreva o valor de cada algarismo.",
+      "Some os valores.",
+      "Confira."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Nosso sistema de numeração tem base:",
+     "a": [
+      "2",
+      "5",
+      "10",
+      "12"
+     ],
+     "c": 2,
+     "r": "É o sistema decimal."
+    },
+    {
+     "t": "multipla",
+     "e": "No número 4 507, o algarismo 5 vale:",
+     "a": [
+      "50",
+      "5",
+      "500",
+      "5 000"
+     ],
+     "c": 2,
+     "r": "Está na ordem das centenas."
+    },
+    {
+     "t": "multipla",
+     "e": "A função do zero é:",
+     "a": [
+      "marcar uma ordem vazia",
+      "ser igual a 1",
+      "ser sempre o maior",
+      "somar 10"
+     ],
+     "c": 0,
+     "r": "Marca a ausência de uma ordem."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "O sistema romano é posicional.",
+       "F"
+      ],
+      [
+       "O sistema decimal é posicional.",
+       "V"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Decomponha 6 308 usando potências de 10.",
+     "r": "6 × 1 000 + 3 × 100 + 0 × 10 + 8"
+    }
+   ]
+  }
+ ]
+}

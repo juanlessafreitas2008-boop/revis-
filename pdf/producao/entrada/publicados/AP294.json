@@ -1,0 +1,526 @@
+{
+ "tipo": "aluno",
+ "serie": "1º ano",
+ "etapa": "Ensino Fundamental · Anos iniciais",
+ "materia": "Ciências",
+ "titulo": "Descobrindo as Ciências",
+ "subtitulo": "Apostila de estudo · Ciências · 1º ano",
+ "apresentacao": "Oi! Esta apostila de Ciências é para você aprender sobre os materiais, o seu corpo e o tempo. Vamos ler juntos, olhar as figuras e fazer as atividades. Peça ajuda a um adulto sempre que precisar. Você vai descobrir como as coisas são feitas, como o seu corpo funciona e como contamos os dias. Pegue o lápis e vamos começar!",
+ "capitulos": [
+  {
+   "titulo": "Os materiais dos objetos",
+   "bncc": [
+    [
+     "EF01CI01",
+     "Comparar características de diferentes materiais presentes em objetos de uso cotidiano, discutindo sua origem, os modos como são descartados e como podem ser usados de forma mais consciente"
+    ]
+   ],
+   "aprender": [
+    "Conhecer materiais dos objetos",
+    "Saber de onde eles vêm",
+    "Cuidar do lixo e reaproveitar"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Objetos feitos de materiais"
+    },
+    {
+     "t": "p",
+     "x": "Tudo ao nosso redor é feito de algum MATERIAL. A cadeira pode ser de MADEIRA. O copo pode ser de VIDRO ou de PLÁSTICO. A panela é de METAL."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Materiais e características",
+     "cab": [
+      "Material",
+      "Como é",
+      "Exemplo de objeto"
+     ],
+     "linhas": [
+      [
+       "Madeira",
+       "Dura",
+       "Mesa"
+      ],
+      [
+       "Vidro",
+       "Liso e transparente",
+       "Janela"
+      ],
+      [
+       "Plástico",
+       "Leve",
+       "Balde"
+      ],
+      [
+       "Metal",
+       "Duro e brilhante",
+       "Colher"
+      ],
+      [
+       "Papel",
+       "Fino e leve",
+       "Caderno"
+      ],
+      [
+       "Tecido",
+       "Macio",
+       "Camiseta"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "De onde vêm?"
+    },
+    {
+     "t": "p",
+     "x": "Alguns materiais vêm da NATUREZA. A madeira vem das árvores. O algodão vem de uma planta. Outros são feitos pelas pessoas, como o plástico."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "O papel é feito de madeira. Por isso, não devemos desperdiçar papel!"
+    },
+    {
+     "t": "h",
+     "x": "Para onde vai o lixo?"
+    },
+    {
+     "t": "p",
+     "x": "Os objetos velhos viram LIXO. Mas nem todo lixo é igual. Papel, vidro, metal e plástico podem ser RECICLADOS. O lixo orgânico, como casca de fruta, pode virar adubo."
+    },
+    {
+     "t": "h",
+     "x": "Usar com cuidado"
+    },
+    {
+     "t": "p",
+     "x": "Podemos REDUZIR, REUTILIZAR e RECICLAR. Reduzir é usar menos. Reutilizar é usar de novo. Reciclar é transformar em algo novo."
+    },
+    {
+     "t": "experimento",
+     "titulo": "Afunda ou flutua?",
+     "materiais": [
+      "Uma bacia com água",
+      "Uma rolha",
+      "Uma pedrinha",
+      "Uma folha de papel",
+      "Uma colher de plástico"
+     ],
+     "passos": [
+      "Peça a um adulto para ajudar.",
+      "Coloque cada objeto na água.",
+      "Veja se afunda ou flutua.",
+      "Anote o resultado."
+     ],
+     "pergunta": "Quais objetos flutuam? Quais afundam?"
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual material vem das árvores?",
+     "a": [
+      "Vidro",
+      "Madeira",
+      "Metal",
+      "Plástico"
+     ],
+     "c": 1,
+     "r": "A madeira vem das árvores."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual objeto é feito de vidro?",
+     "a": [
+      "Cadeira de madeira",
+      "Camiseta",
+      "Caderno",
+      "Janela"
+     ],
+     "c": 3,
+     "r": "A janela costuma ser de vidro."
+    },
+    {
+     "t": "multipla",
+     "e": "Reciclar é:",
+     "a": [
+      "Transformar em algo novo",
+      "Jogar fora",
+      "Quebrar",
+      "Esconder"
+     ],
+     "c": 0,
+     "r": "Reciclar dá nova vida ao material."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "O papel e o vidro podem ser reciclados.",
+       "V"
+      ],
+      [
+       "Todo lixo vai para o mesmo lugar.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: o algodão vem de uma __________.",
+     "r": "planta"
+    },
+    {
+     "t": "aberta",
+     "e": "Dê um exemplo de como você pode reutilizar um objeto.",
+     "r": "Resposta pessoal. Ex.: usar um pote vazio para guardar lápis."
+    }
+   ]
+  },
+  {
+   "titulo": "O corpo humano e o respeito às diferenças",
+   "bncc": [
+    [
+     "EF01CI02",
+     "Localizar, nomear e representar graficamente (por meio de desenhos) partes do corpo humano e explicar suas funções"
+    ]
+   ],
+   "aprender": [
+    "Nomear as partes do corpo",
+    "Saber para que serve cada parte",
+    "Respeitar as diferenças entre as pessoas"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "As partes do corpo"
+    },
+    {
+     "t": "p",
+     "x": "O corpo tem três partes principais: CABEÇA, TRONCO e MEMBROS. Os membros são os braços e as pernas."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Partes e funções",
+     "cab": [
+      "Parte",
+      "Para que serve"
+     ],
+     "linhas": [
+      [
+       "Cabeça",
+       "Pensar, ver, ouvir, cheirar, comer"
+      ],
+      [
+       "Braços e mãos",
+       "Pegar, abraçar, escrever"
+      ],
+      [
+       "Pernas e pés",
+       "Andar, correr, pular"
+      ],
+      [
+       "Tronco",
+       "Guarda coração e pulmões"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Os cinco sentidos"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Sentidos",
+     "cab": [
+      "Sentido",
+      "Órgão",
+      "Para que serve"
+     ],
+     "linhas": [
+      [
+       "Visão",
+       "Olhos",
+       "Ver"
+      ],
+      [
+       "Audição",
+       "Orelhas",
+       "Ouvir"
+      ],
+      [
+       "Olfato",
+       "Nariz",
+       "Cheirar"
+      ],
+      [
+       "Paladar",
+       "Língua",
+       "Sentir o gosto"
+      ],
+      [
+       "Tato",
+       "Pele",
+       "Sentir o toque"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "A pele é o maior órgão do corpo. Ela nos protege!"
+    },
+    {
+     "t": "h",
+     "x": "Cada corpo é diferente"
+    },
+    {
+     "t": "p",
+     "x": "Cada pessoa tem um corpo diferente. Há pessoas altas e baixas, de cabelos lisos e cacheados, de cores de pele diferentes. Algumas usam óculos, cadeira de rodas ou aparelho para ouvir."
+    },
+    {
+     "t": "p",
+     "x": "Todos merecem RESPEITO. Não rimos das diferenças. Ajudamos quem precisa."
+    },
+    {
+     "t": "passos",
+     "titulo": "Desenhe o seu corpo",
+     "itens": [
+      "Pegue uma folha.",
+      "Desenhe a cabeça.",
+      "Desenhe o tronco.",
+      "Desenhe os braços e as pernas.",
+      "Escreva o nome das partes."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Com qual parte do corpo ouvimos?",
+     "a": [
+      "Olhos",
+      "Nariz",
+      "Orelhas",
+      "Mãos"
+     ],
+     "c": 2,
+     "r": "A audição está nas orelhas."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual sentido usamos para sentir o cheiro?",
+     "a": [
+      "Visão",
+      "Tato",
+      "Olfato",
+      "Audição"
+     ],
+     "c": 2,
+     "r": "O olfato usa o nariz."
+    },
+    {
+     "t": "multipla",
+     "e": "Os membros são:",
+     "a": [
+      "Braços e pernas",
+      "Olhos e nariz",
+      "Cabeça e tronco",
+      "Boca e língua"
+     ],
+     "c": 0,
+     "r": "Membros = braços e pernas."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Cada pessoa tem um corpo diferente.",
+       "V"
+      ],
+      [
+       "Devemos rir de quem é diferente.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: usamos a língua para sentir o __________.",
+     "r": "gosto"
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva uma forma de respeitar um colega que é diferente de você.",
+     "r": "Resposta pessoal. Ex.: brincar junto e não fazer piada."
+    }
+   ]
+  },
+  {
+   "titulo": "O tempo: manhã, tarde, noite, dias e meses",
+   "bncc": [
+    [
+     "EF01CI05",
+     "Identificar e nomear diferentes escalas de tempo: os períodos diários (manhã, tarde, noite) e a sucessão de dias, semanas, meses e anos"
+    ]
+   ],
+   "aprender": [
+    "Saber os períodos do dia",
+    "Conhecer os dias da semana",
+    "Conhecer os meses do ano"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Os períodos do dia"
+    },
+    {
+     "t": "p",
+     "x": "Cada dia tem três períodos: MANHÃ, TARDE e NOITE. De manhã, o Sol aparece. À tarde, ele está alto e depois desce. À noite, fica escuro."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Rotina do dia",
+     "cab": [
+      "Período",
+      "O que fazemos"
+     ],
+     "linhas": [
+      [
+       "Manhã",
+       "Acordar, tomar café, ir à escola"
+      ],
+      [
+       "Tarde",
+       "Almoçar, brincar, fazer tarefa"
+      ],
+      [
+       "Noite",
+       "Jantar, tomar banho, dormir"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Os dias da semana"
+    },
+    {
+     "t": "p",
+     "x": "A semana tem 7 dias: domingo, segunda-feira, terça-feira, quarta-feira, quinta-feira, sexta-feira e sábado."
+    },
+    {
+     "t": "h",
+     "x": "Os meses e o ano"
+    },
+    {
+     "t": "p",
+     "x": "O ano tem 12 MESES: janeiro, fevereiro, março, abril, maio, junho, julho, agosto, setembro, outubro, novembro e dezembro."
+    },
+    {
+     "t": "tabela",
+     "titulo": "O tempo em escalas",
+     "cab": [
+      "Escala",
+      "Quantos"
+     ],
+     "linhas": [
+      [
+       "Dia",
+       "3 períodos: manhã, tarde, noite"
+      ],
+      [
+       "Semana",
+       "7 dias"
+      ],
+      [
+       "Ano",
+       "12 meses"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Um calendário ajuda a organizar o tempo. Ele mostra os dias, as semanas e os meses."
+    },
+    {
+     "t": "passos",
+     "titulo": "Faça sua rotina",
+     "itens": [
+      "Pegue uma folha.",
+      "Divida em manhã, tarde e noite.",
+      "Desenhe o que você faz em cada parte.",
+      "Mostre para um colega."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Quantos dias tem a semana?",
+     "a": [
+      "5",
+      "10",
+      "12",
+      "7"
+     ],
+     "c": 3,
+     "r": "A semana tem 7 dias."
+    },
+    {
+     "t": "multipla",
+     "e": "Quantos meses tem o ano?",
+     "a": [
+      "7",
+      "12",
+      "10",
+      "30"
+     ],
+     "c": 1,
+     "r": "O ano tem 12 meses."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual é o primeiro período do dia?",
+     "a": [
+      "Noite",
+      "Tarde",
+      "Madrugada fria",
+      "Manhã"
+     ],
+     "c": 3,
+     "r": "O dia começa pela manhã."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "À noite o céu fica escuro.",
+       "V"
+      ],
+      [
+       "A semana tem 12 dias.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: depois de sábado vem __________.",
+     "r": "domingo"
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva o que você faz de manhã, à tarde e à noite.",
+     "r": "Resposta pessoal."
+    }
+   ]
+  }
+ ]
+}

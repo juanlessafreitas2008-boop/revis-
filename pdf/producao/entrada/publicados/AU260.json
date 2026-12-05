@@ -1,0 +1,45 @@
+{
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "titulo": "Problemas com números reais e notação científica",
+ "bncc": [
+  "EF09MA04"
+ ],
+ "duracao": "50 min",
+ "objetivos": [
+  "Resolver problemas com números reais e notação científica",
+  "Efetuar multiplicações e divisões em notação científica",
+  "Interpretar resultados em contexto"
+ ],
+ "materiais": [
+  "Calculadora",
+  "Dados de grandezas (velocidade da luz, distância Terra-Sol)",
+  "Papel e lápis",
+  "Quadro"
+ ],
+ "etapas": [
+  {
+   "nome": "Grandezas enormes",
+   "min": 10,
+   "texto": "A professora lembra que a velocidade da luz é aproximadamente 3 × 10^8 m/s e a distância Terra-Sol é cerca de 1,5 × 10^11 m. Pergunta: quanto tempo a luz do Sol leva para chegar à Terra?"
+  },
+  {
+   "nome": "Calculando",
+   "min": 25,
+   "texto": "Em duplas, os alunos calculam (3 × 10^4) × (2 × 10^3) = 6 × 10^7; (8 × 10^6) ÷ (2 × 10^2) = 4 × 10^4 e o tempo da luz: 1,5 × 10^11 ÷ 3 × 10^8 = 5 × 10^2 s, isto é, cerca de 500 segundos (aproximadamente 8 minutos). Conferem na calculadora."
+  },
+  {
+   "nome": "Elaborando",
+   "min": 10,
+   "texto": "Cada dupla cria um problema com notação científica e o troca com outra dupla."
+  },
+  {
+   "nome": "Fechamento",
+   "min": 5,
+   "texto": "A turma explica como operar com potências de 10."
+  }
+ ],
+ "avaliacao": "Observar se o aluno realiza corretamente operações em notação científica e interpreta o resultado em contexto.",
+ "adaptacao": "Para alunos com dificuldade, trabalhar primeiro com multiplicação. Para quem avança, incluir adição com potências diferentes.",
+ "casa": "Procurar uma grandeza muito grande ou muito pequena, escrevê-la em notação científica e propor um cálculo."
+}

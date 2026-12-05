@@ -1,0 +1,45 @@
+{
+ "serie": "9º ano",
+ "materia": "Computação",
+ "titulo": "Árvores e grafos: representando conexões",
+ "bncc": [
+  "EF09CO01"
+ ],
+ "duracao": "50 min",
+ "objetivos": [
+  "Reconhecer situações que podem ser representadas por árvores e grafos",
+  "Construir um grafo ou uma árvore para um problema real",
+  "Descrever como automatizar a busca de um caminho"
+ ],
+ "materiais": [
+  "Mapa simples de ruas ou do colégio",
+  "Barbante e fichas para montar grafos físicos",
+  "Papel e lápis",
+  "Computador (opcional)"
+ ],
+ "etapas": [
+  {
+   "nome": "Redes e hierarquias",
+   "min": 10,
+   "texto": "A professora mostra um organograma da escola (árvore) e um mapa de ônibus (grafo) e pergunta: o que cada um mostra? Introduz os termos nó e aresta."
+  },
+  {
+   "nome": "Construindo grafos",
+   "min": 25,
+   "texto": "Em grupos, os alunos transformam o mapa do colégio em um grafo (salas são nós, corredores são arestas) e encontram o caminho mais curto entre dois pontos. Escrevem os passos em pseudocódigo para uma busca simples."
+  },
+  {
+   "nome": "Árvore genealógica",
+   "min": 10,
+   "texto": "Cada grupo representa uma árvore (família, pastas do computador ou classificação de animais) e identifica raiz, ramos e folhas."
+  },
+  {
+   "nome": "Fechamento",
+   "min": 5,
+   "texto": "A turma diferencia árvore (sem ciclos, hierárquica) de grafo geral."
+  }
+ ],
+ "avaliacao": "Observar se o aluno representa um problema como grafo ou árvore e descreve em passos como encontrar um caminho.",
+ "adaptacao": "Para alunos com dificuldade, usar grafos com poucos nós. Para quem avança, discutir pesos nas arestas.",
+ "casa": "Desenhar o grafo de amizades ou de caminhos do bairro e identificar o trajeto mais curto."
+}

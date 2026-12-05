@@ -1,0 +1,889 @@
+{
+ "tipo": "aluno",
+ "serie": "7º ano",
+ "etapa": "Ensino Fundamental · Anos finais",
+ "materia": "Matemática",
+ "titulo": "Números, álgebra e porcentagem",
+ "subtitulo": "Apostila de estudo · Matemática · 7º ano",
+ "apresentacao": "Olá! Esta apostila de Matemática foi feita para você estudar com atenção os números, a linguagem algébrica, a geometria no plano e as porcentagens. Cada capítulo traz o que você vai aprender, explicações com exemplos, tabelas, passos para praticar e exercícios. As respostas ficam no final, para você conferir. Tenha papel quadriculado e calculadora por perto, mas tente pensar primeiro por conta própria. Vamos nessa!",
+ "capitulos": [
+  {
+   "titulo": "Múltiplos e divisores",
+   "bncc": [
+    [
+     "EF07MA01",
+     "Resolver e elaborar problemas com números naturais, envolvendo as noções de divisor e de múltiplo, podendo incluir máximo divisor comum ou mínimo múltiplo comum, por meio de estratégias diversas, sem a aplicação de algoritmos"
+    ]
+   ],
+   "aprender": [
+    "Listar múltiplos e divisores",
+    "Encontrar o MDC e o MMC por listas",
+    "Resolver problemas do dia a dia"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Múltiplos e divisores"
+    },
+    {
+     "t": "p",
+     "x": "Múltiplos de um número são os resultados da tabuada dele. Divisores de um número são os números que o dividem sem deixar resto."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Exemplos",
+     "cab": [
+      "Número",
+      "Múltiplos",
+      "Divisores"
+     ],
+     "linhas": [
+      [
+       "4",
+       "4, 8, 12, 16, 20, 24",
+       "1, 2, 4"
+      ],
+      [
+       "6",
+       "6, 12, 18, 24, 30",
+       "1, 2, 3, 6"
+      ],
+      [
+       "12",
+       "12, 24, 36",
+       "1, 2, 3, 4, 6, 12"
+      ],
+      [
+       "18",
+       "18, 36, 54",
+       "1, 2, 3, 6, 9, 18"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "MDC e MMC"
+    },
+    {
+     "t": "p",
+     "x": "O MÁXIMO DIVISOR COMUM (MDC) é o maior divisor que dois números têm em comum. Para 12 e 18, os divisores comuns são 1, 2, 3 e 6. Então MDC = 6."
+    },
+    {
+     "t": "p",
+     "x": "O MÍNIMO MÚLTIPLO COMUM (MMC) é o menor múltiplo comum diferente de zero. Para 4 e 6, os primeiros múltiplos comuns são 12 e 24. Então MMC = 12."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Use o MDC para dividir em grupos iguais e o MMC para situações que se repetem."
+    },
+    {
+     "t": "h",
+     "x": "Um problema"
+    },
+    {
+     "t": "p",
+     "x": "Dois ônibus saem juntos às 8 h. Um sai a cada 15 minutos e o outro a cada 20. Os múltiplos de 15 são 15, 30, 45, 60. Os de 20 são 20, 40, 60. Voltam a sair juntos após 60 minutos."
+    },
+    {
+     "t": "passos",
+     "titulo": "Ache o MMC de 6 e 8",
+     "itens": [
+      "Liste os múltiplos de 6: 6, 12, 18, 24.",
+      "Liste os de 8: 8, 16, 24.",
+      "O primeiro em comum é 24.",
+      "MMC = 24."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual é o MDC de 12 e 18?",
+     "a": [
+      "3",
+      "6",
+      "2",
+      "36"
+     ],
+     "c": 1,
+     "r": "O maior divisor comum é 6."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual é o MMC de 4 e 6?",
+     "a": [
+      "24",
+      "2",
+      "10",
+      "12"
+     ],
+     "c": 3,
+     "r": "12 é o primeiro múltiplo comum."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual número NÃO é divisor de 20?",
+     "a": [
+      "6",
+      "4",
+      "5",
+      "10"
+     ],
+     "c": 0,
+     "r": "20 ÷ 6 deixa resto."
+    },
+    {
+     "t": "multipla",
+     "e": "Dois ônibus saem juntos. Um a cada 15 min e outro a cada 20 min. Voltam a sair juntos após:",
+     "a": [
+      "35 min",
+      "30 min",
+      "60 min",
+      "300 min"
+     ],
+     "c": 2,
+     "r": "MMC(15, 20) = 60."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Todo número é divisor de si mesmo.",
+       "V"
+      ],
+      [
+       "O 7 é múltiplo de 14.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva os divisores de 24.",
+     "r": "1, 2, 3, 4, 6, 8, 12 e 24"
+    }
+   ]
+  },
+  {
+   "titulo": "Variável e incógnita",
+   "bncc": [
+    [
+     "EF07MA13",
+     "Compreender a ideia de variável, representada por letra ou símbolo, para expressar relação entre duas grandezas, diferenciando-a da ideia de incógnita"
+    ]
+   ],
+   "aprender": [
+    "Entender o que é variável",
+    "Diferenciar variável de incógnita",
+    "Escrever relações com letras"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Variável"
+    },
+    {
+     "t": "p",
+     "x": "VARIÁVEL é uma letra que pode assumir vários valores. Ela expressa a relação entre duas grandezas. Se um lápis custa R$ 2,00, o preço total P de n lápis é P = 2n."
+    },
+    {
+     "t": "tabela",
+     "titulo": "P = 2n",
+     "cab": [
+      "n (lápis)",
+      "P (preço em R$)"
+     ],
+     "linhas": [
+      [
+       "1",
+       "2"
+      ],
+      [
+       "2",
+       "4"
+      ],
+      [
+       "3",
+       "6"
+      ],
+      [
+       "5",
+       "10"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Incógnita"
+    },
+    {
+     "t": "p",
+     "x": "INCÓGNITA é um valor desconhecido que queremos descobrir em uma equação. Em x + 5 = 12, x vale apenas 7."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Diferença",
+     "cab": [
+      "Ideia",
+      "Exemplo"
+     ],
+     "linhas": [
+      [
+       "Variável",
+       "P = 2n: n pode ser 1, 2, 3, ..."
+      ],
+      [
+       "Incógnita",
+       "x + 5 = 12: x só pode ser 7"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Variável varia; incógnita tem valor a descobrir."
+    },
+    {
+     "t": "passos",
+     "titulo": "Escreva uma relação",
+     "itens": [
+      "Veja as grandezas.",
+      "Escolha letras.",
+      "Escreva a relação.",
+      "Teste com números."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Em P = 2n, n é:",
+     "a": [
+      "uma incógnita fixa",
+      "sempre igual a 2",
+      "uma variável",
+      "um número primo"
+     ],
+     "c": 2,
+     "r": "n assume vários valores."
+    },
+    {
+     "t": "multipla",
+     "e": "Em x + 5 = 12, x é:",
+     "a": [
+      "uma incógnita",
+      "uma variável",
+      "uma fração",
+      "um polígono"
+     ],
+     "c": 0,
+     "r": "Tem um valor a descobrir."
+    },
+    {
+     "t": "multipla",
+     "e": "Se P = 2n e n = 5, então P é:",
+     "a": [
+      "7",
+      "25",
+      "3",
+      "10"
+     ],
+     "c": 3,
+     "r": "2 × 5 = 10."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Variável pode assumir vários valores.",
+       "V"
+      ],
+      [
+       "Em x + 5 = 12, x pode valer qualquer número.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva uma expressão para o preço de n cadernos de R$ 8 cada.",
+     "r": "P = 8n"
+    }
+   ]
+  },
+  {
+   "titulo": "Transformações no plano cartesiano",
+   "bncc": [
+    [
+     "EF07MA19",
+     "Realizar transformações de polígonos representados no plano cartesiano, decorrentes da multiplicação das coordenadas de seus vértices por um número inteiro"
+    ]
+   ],
+   "aprender": [
+    "Multiplicar coordenadas por um inteiro",
+    "Obter figuras simétricas",
+    "Reconhecer ampliação e reflexão"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Ampliando"
+    },
+    {
+     "t": "p",
+     "x": "Se multiplicarmos as coordenadas dos vértices por um número inteiro, a figura muda de lugar e de tamanho. Veja o triângulo ABC."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Multiplicando por 2",
+     "cab": [
+      "Vértice",
+      "Original",
+      "Novo"
+     ],
+     "linhas": [
+      [
+       "A",
+       "(1, 1)",
+       "(2, 2)"
+      ],
+      [
+       "B",
+       "(3, 1)",
+       "(6, 2)"
+      ],
+      [
+       "C",
+       "(1, 2)",
+       "(2, 4)"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Multiplicar por 2 amplia a figura para o dobro do tamanho."
+    },
+    {
+     "t": "h",
+     "x": "Simétricos"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Simetrias do ponto (2, 3)",
+     "cab": [
+      "Em relação a",
+      "Ponto simétrico"
+     ],
+     "linhas": [
+      [
+       "eixo x",
+       "(2, −3)"
+      ],
+      [
+       "eixo y",
+       "(−2, 3)"
+      ],
+      [
+       "origem",
+       "(−2, −3)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Multiplicar por −1 as duas coordenadas dá o simétrico em relação à origem. Trocar só o sinal de y dá o simétrico em relação ao eixo x. Trocar só o sinal de x dá o simétrico em relação ao eixo y."
+    },
+    {
+     "t": "passos",
+     "titulo": "Transforme um ponto",
+     "itens": [
+      "Escolha um ponto.",
+      "Multiplique as coordenadas.",
+      "Marque o novo ponto.",
+      "Compare as posições."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Multiplicando por 2 as coordenadas de (3, 1), obtemos:",
+     "a": [
+      "(5, 3)",
+      "(6, 2)",
+      "(3, 2)",
+      "(6, 1)"
+     ],
+     "c": 1,
+     "r": "3 × 2 = 6 e 1 × 2 = 2."
+    },
+    {
+     "t": "multipla",
+     "e": "O simétrico de (2, 3) em relação ao eixo x é:",
+     "a": [
+      "(−2, 3)",
+      "(−2, −3)",
+      "(3, 2)",
+      "(2, −3)"
+     ],
+     "c": 3,
+     "r": "Troca o sinal de y."
+    },
+    {
+     "t": "multipla",
+     "e": "O simétrico de (2, 3) em relação ao eixo y é:",
+     "a": [
+      "(2, −3)",
+      "(−2, 3)",
+      "(−2, −3)",
+      "(3, 2)"
+     ],
+     "c": 1,
+     "r": "Troca o sinal de x."
+    },
+    {
+     "t": "multipla",
+     "e": "Multiplicando (2, 3) por −1:",
+     "a": [
+      "(2, −3)",
+      "(−2, 3)",
+      "(−2, −3)",
+      "(3, 2)"
+     ],
+     "c": 2,
+     "r": "Os dois sinais mudam."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Multiplicar as coordenadas por 2 amplia a figura.",
+       "V"
+      ],
+      [
+       "O simétrico de (4, 5) em relação à origem é (4, −5).",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "O triângulo tem vértices A(1, 1), B(2, 1) e C(1, 3). Quais são os vértices após multiplicar por 3?",
+     "r": "A'(3, 3), B'(6, 3), C'(3, 9)"
+    }
+   ]
+  },
+  {
+   "titulo": "Medidas são aproximadas",
+   "bncc": [
+    [
+     "EF07MA29",
+     "Resolver e elaborar problemas que envolvam medidas de grandezas inseridos em contextos oriundos de situações cotidianas ou de outras áreas do conhecimento, reconhecendo que toda medida empírica é aproximada"
+    ]
+   ],
+   "aprender": [
+    "Entender que toda medida tem aproximação",
+    "Escolher o instrumento adequado",
+    "Arredondar resultados"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Nenhuma medida é exata"
+    },
+    {
+     "t": "p",
+     "x": "Toda medida feita com um instrumento é aproximada. A régua escolar, por exemplo, tem marcas de 1 mm. Se a ponta do lápis cai entre duas marcas, arredondamos."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Escolhendo o instrumento",
+     "cab": [
+      "Medir",
+      "Instrumento"
+     ],
+     "linhas": [
+      [
+       "Largura de um caderno",
+       "régua"
+      ],
+      [
+       "Tamanho de uma sala",
+       "trena"
+      ],
+      [
+       "Massa de uma pessoa",
+       "balança"
+      ],
+      [
+       "Tempo de uma corrida",
+       "cronômetro"
+      ],
+      [
+       "Temperatura",
+       "termômetro"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Quanto menor a marca do instrumento, mais precisa é a medida."
+    },
+    {
+     "t": "h",
+     "x": "Arredondando"
+    },
+    {
+     "t": "p",
+     "x": "Se uma medida deu 15,37 cm e queremos arredondar para décimos, olhamos o centésimo: 7 ≥ 5, então sobe. Fica 15,4 cm."
+    },
+    {
+     "t": "passos",
+     "titulo": "Meça e registre",
+     "itens": [
+      "Meça um objeto com a régua.",
+      "Anote o valor.",
+      "Peça a outra pessoa para medir.",
+      "Compare as medidas.",
+      "Explique a diferença."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Toda medida feita com instrumento é:",
+     "a": [
+      "aproximada",
+      "exata",
+      "impossível",
+      "sempre inteira"
+     ],
+     "c": 0,
+     "r": "Há margem de erro."
+    },
+    {
+     "t": "multipla",
+     "e": "Arredondando 15,37 cm para décimos:",
+     "a": [
+      "15,3 cm",
+      "15,4 cm",
+      "15,37 cm",
+      "16 cm"
+     ],
+     "c": 1,
+     "r": "O centésimo é 7, sobe."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual instrumento mede melhor a massa de uma pessoa?",
+     "a": [
+      "régua",
+      "cronômetro",
+      "termômetro",
+      "balança"
+     ],
+     "c": 3,
+     "r": "Balança mede massa."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Duas pessoas podem obter medidas ligeiramente diferentes.",
+       "V"
+      ],
+      [
+       "Uma régua mede sem nenhum erro.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Um barbante de 2,5 m é cortado em pedaços de 0,5 m. Quantos pedaços saem?",
+     "r": "5 pedaços"
+    }
+   ]
+  },
+  {
+   "titulo": "Experimentos e probabilidade",
+   "bncc": [
+    [
+     "EF07MA34",
+     "Planejar e realizar experimentos aleatórios ou simulações que envolvem cálculo de probabilidades ou estimativas por meio de frequência de ocorrências"
+    ]
+   ],
+   "aprender": [
+    "Planejar um experimento aleatório",
+    "Calcular a frequência relativa",
+    "Comparar com a probabilidade teórica"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Frequência de ocorrências"
+    },
+    {
+     "t": "p",
+     "x": "Em um experimento aleatório, o resultado não é previsível. Se repetirmos muitas vezes, podemos estimar a probabilidade pela FREQUÊNCIA RELATIVA: o número de vezes que o evento ocorreu dividido pelo total de repetições."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Moeda lançada 30 vezes",
+     "cab": [
+      "Resultado",
+      "Vezes",
+      "Frequência relativa"
+     ],
+     "linhas": [
+      [
+       "Cara",
+       "18",
+       "18/30 = 0,6 = 60%"
+      ],
+      [
+       "Coroa",
+       "12",
+       "12/30 = 0,4 = 40%"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "A probabilidade teórica de cara em uma moeda honesta é 1/2 = 50%. Com mais repetições, a frequência tende a se aproximar dela."
+    },
+    {
+     "t": "h",
+     "x": "Simulações"
+    },
+    {
+     "t": "p",
+     "x": "Podemos simular situações com dados, moedas ou sorteios. Isso ajuda a estimar chances sem precisar realizar o evento real."
+    },
+    {
+     "t": "passos",
+     "titulo": "Faça o experimento",
+     "itens": [
+      "Escolha um objeto: moeda ou dado.",
+      "Repita 30 vezes.",
+      "Anote cada resultado.",
+      "Calcule a frequência relativa.",
+      "Compare com a probabilidade teórica."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Em 30 lançamentos saíram 18 caras. A frequência relativa de cara foi:",
+     "a": [
+      "60%",
+      "50%",
+      "18%",
+      "30%"
+     ],
+     "c": 0,
+     "r": "18/30 = 0,6."
+    },
+    {
+     "t": "multipla",
+     "e": "A probabilidade teórica de cara em uma moeda honesta é:",
+     "a": [
+      "1/3",
+      "1",
+      "1/2",
+      "0"
+     ],
+     "c": 2,
+     "r": "Dois resultados igualmente prováveis."
+    },
+    {
+     "t": "multipla",
+     "e": "O espaço amostral de uma moeda é:",
+     "a": [
+      "só cara",
+      "1 a 6",
+      "cara e coroa",
+      "azul e vermelho"
+     ],
+     "c": 2,
+     "r": "Dois resultados possíveis."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Mais repetições aproximam a frequência da probabilidade.",
+       "V"
+      ],
+      [
+       "Em um experimento aleatório, o resultado é previsível.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Em 40 lançamentos de um dado saiu o 6 por 8 vezes. Qual a frequência relativa do 6?",
+     "r": "8/40 = 0,2 = 20%"
+    }
+   ]
+  },
+  {
+   "titulo": "Porcentagem, acréscimos e descontos",
+   "bncc": [
+    [
+     "EF07MA02",
+     "Resolver e elaborar problemas que envolvam porcentagens, como os que lidam com acréscimos e decréscimos simples, utilizando estratégias pessoais, cálculo mental e calculadora, no contexto de educação financeira, entre outros"
+    ]
+   ],
+   "aprender": [
+    "Calcular porcentagens",
+    "Calcular acréscimos e descontos",
+    "Usar a porcentagem na educação financeira"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Porcentagem"
+    },
+    {
+     "t": "p",
+     "x": "Porcentagem é uma razão de denominador 100. 20% quer dizer 20 em cada 100, ou 20/100 = 0,2."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Atalhos de cálculo mental",
+     "cab": [
+      "Porcentagem",
+      "Como calcular"
+     ],
+     "linhas": [
+      [
+       "50%",
+       "metade"
+      ],
+      [
+       "25%",
+       "um quarto, metade da metade"
+      ],
+      [
+       "10%",
+       "dividir por 10"
+      ],
+      [
+       "20%",
+       "10% e dobrar"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Exemplo: 20% de 150. 10% de 150 é 15. Dobrando, 20% é 30."
+    },
+    {
+     "t": "h",
+     "x": "Desconto e acréscimo"
+    },
+    {
+     "t": "p",
+     "x": "Um produto de R$ 80 recebe acréscimo de 10%. 10% de 80 é 8. O novo preço é 80 + 8 = R$ 88. Um produto de R$ 40 recebe desconto de 25%. 25% de 40 é 10. O novo preço é 40 − 10 = R$ 30."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Em educação financeira, comparar descontos ajuda a decidir melhor uma compra."
+    },
+    {
+     "t": "passos",
+     "titulo": "Calcule um desconto",
+     "itens": [
+      "Encontre a porcentagem do preço.",
+      "Subtraia do preço, se for desconto.",
+      "Some ao preço, se for acréscimo.",
+      "Confira o resultado."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "20% de 150 é:",
+     "a": [
+      "30",
+      "20",
+      "15",
+      "300"
+     ],
+     "c": 0,
+     "r": "10% = 15; dobrando = 30."
+    },
+    {
+     "t": "multipla",
+     "e": "Um produto de R$ 80 com acréscimo de 10% passa a custar:",
+     "a": [
+      "R$ 90,00",
+      "R$ 81,00",
+      "R$ 70,00",
+      "R$ 88,00"
+     ],
+     "c": 3,
+     "r": "80 + 8 = 88."
+    },
+    {
+     "t": "multipla",
+     "e": "Um produto de R$ 40 com desconto de 25% passa a custar:",
+     "a": [
+      "R$ 10,00",
+      "R$ 30,00",
+      "R$ 25,00",
+      "R$ 35,00"
+     ],
+     "c": 1,
+     "r": "25% de 40 = 10; 40 − 10 = 30."
+    },
+    {
+     "t": "multipla",
+     "e": "10% de 360 é:",
+     "a": [
+      "3,6",
+      "360",
+      "3 600",
+      "36"
+     ],
+     "c": 3,
+     "r": "360 ÷ 10 = 36."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "50% é a metade.",
+       "V"
+      ],
+      [
+       "Um desconto de 100% deixa o produto com o dobro do preço.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Uma camiseta custa R$ 60 e tem 15% de desconto. Quanto passa a custar?",
+     "r": "R$ 51,00 (15% de 60 = 9; 60 − 9 = 51)"
+    }
+   ]
+  }
+ ]
+}

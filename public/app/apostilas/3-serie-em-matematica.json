@@ -1,0 +1,913 @@
+{
+ "tipo": "aluno",
+ "serie": "3ª série EM",
+ "etapa": "Ensino Médio",
+ "materia": "Matemática",
+ "titulo": "Funções e gráficos",
+ "subtitulo": "Apostila de estudo · Matemática · 3ª série EM",
+ "apresentacao": "Olá! Esta apostila de Matemática foi feita para você, estudante do Ensino Médio, que quer dominar funções e gráficos. Cada capítulo traz o que você vai aprender, explicações com exemplos, tabelas, passos para praticar e exercícios. As respostas ficam no final, para você conferir. Use papel quadriculado e aplicativos de gráficos quando quiser, mas tente primeiro entender o raciocínio. Vamos nessa!",
+ "capitulos": [
+  {
+   "titulo": "Função afim e gráfico",
+   "bncc": [
+    [
+     "EM13MAT401",
+     "Converter representações algébricas de funções polinomiais de 1º grau em representações geométricas no plano cartesiano, distinguindo os casos nos quais o comportamento é proporcional, recorrendo ou não a softwares ou aplicativos de álgebra e geometria dinâmica"
+    ]
+   ],
+   "aprender": [
+    "Passar da lei da função para o gráfico",
+    "Reconhecer a função proporcional",
+    "Interpretar coeficientes"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Da lei ao gráfico"
+    },
+    {
+     "t": "p",
+     "x": "A função afim tem a forma y = ax + b. Seu gráfico é uma reta. O coeficiente a é a inclinação. O coeficiente b é onde a reta corta o eixo y."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Exemplos",
+     "cab": [
+      "Função",
+      "Corta o eixo y em",
+      "Raiz (y = 0)",
+      "Comportamento"
+     ],
+     "linhas": [
+      [
+       "y = 2x + 3",
+       "(0, 3)",
+       "x = −1,5",
+       "crescente"
+      ],
+      [
+       "y = −x + 4",
+       "(0, 4)",
+       "x = 4",
+       "decrescente"
+      ],
+      [
+       "y = 2x",
+       "(0, 0)",
+       "x = 0",
+       "crescente e proporcional"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Função proporcional"
+    },
+    {
+     "t": "p",
+     "x": "Quando b = 0, a função é y = ax. Ela é PROPORCIONAL: a reta passa pela origem, e y/x é constante e igual a a. Se b é diferente de zero, a função é afim, mas não é proporcional."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "A raiz de y = ax + b é x = −b ÷ a: é o ponto em que a reta corta o eixo x."
+    },
+    {
+     "t": "h",
+     "x": "Esboçando"
+    },
+    {
+     "t": "p",
+     "x": "Para desenhar a reta, basta achar dois pontos. Para y = x + 2: se x = 0, y = 2; se x = 1, y = 3. Una os pontos (0, 2) e (1, 3)."
+    },
+    {
+     "t": "passos",
+     "titulo": "Esboce uma função afim",
+     "itens": [
+      "Escolha dois valores de x.",
+      "Calcule os valores de y.",
+      "Marque os pontos.",
+      "Trace a reta.",
+      "Identifique o comportamento."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual função é proporcional?",
+     "a": [
+      "y = 2x + 3",
+      "y = 2x",
+      "y = x − 1",
+      "y = x + 5"
+     ],
+     "c": 1,
+     "r": "Não tem termo independente."
+    },
+    {
+     "t": "multipla",
+     "e": "A raiz de y = 2x − 6 é:",
+     "a": [
+      "−3",
+      "6",
+      "−6",
+      "3"
+     ],
+     "c": 3,
+     "r": "2x − 6 = 0 dá x = 3."
+    },
+    {
+     "t": "multipla",
+     "e": "O gráfico de y = 2x + 3 corta o eixo y em:",
+     "a": [
+      "(0, 3)",
+      "(3, 0)",
+      "(0, 2)",
+      "(2, 3)"
+     ],
+     "c": 0,
+     "r": "O termo independente é 3."
+    },
+    {
+     "t": "multipla",
+     "e": "A função y = −x + 4 é:",
+     "a": [
+      "crescente",
+      "constante",
+      "decrescente",
+      "proporcional"
+     ],
+     "c": 2,
+     "r": "O coeficiente de x é negativo."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "O gráfico de uma função proporcional passa pela origem.",
+       "V"
+      ],
+      [
+       "Toda função afim é proporcional.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Dê dois pontos do gráfico de y = x + 2.",
+     "r": "Ex.: (0, 2) e (1, 3)"
+    }
+   ]
+  },
+  {
+   "titulo": "Padrões em tabelas e função afim",
+   "bncc": [
+    [
+     "EM13MAT501",
+     "Investigar relações entre números expressos em tabelas para representá-los no plano cartesiano, identificando padrões e criando conjecturas para generalizar e expressar algebricamente essa generalização, reconhecendo quando essa representação é de função polinomial de 1º grau"
+    ]
+   ],
+   "aprender": [
+    "Achar padrões em tabelas",
+    "Generalizar com uma lei algébrica",
+    "Reconhecer quando é função afim"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Lendo uma tabela"
+    },
+    {
+     "t": "p",
+     "x": "Observe a tabela: x = 1, 2, 3, 4 e y = 5, 8, 11, 14. A cada aumento de 1 em x, y aumenta 3. Essa DIFERENÇA CONSTANTE indica uma função afim."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Descobrindo a lei",
+     "cab": [
+      "Passo",
+      "Resultado"
+     ],
+     "linhas": [
+      [
+       "Taxa de variação",
+       "a = 3"
+      ],
+      [
+       "Valor quando x = 0",
+       "b = 5 − 3 = 2"
+      ],
+      [
+       "Lei",
+       "y = 3x + 2"
+      ],
+      [
+       "Teste com x = 4",
+       "3 × 4 + 2 = 14"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Uma conjectura é uma hipótese. Teste-a com vários valores antes de afirmar que vale sempre."
+    },
+    {
+     "t": "h",
+     "x": "Quando não é afim"
+    },
+    {
+     "t": "p",
+     "x": "Na tabela x = 0, 1, 2, 3 e y = 1, 2, 4, 8, as diferenças são 1, 2 e 4, que não são constantes. Logo, não é função afim."
+    },
+    {
+     "t": "passos",
+     "titulo": "Generalize",
+     "itens": [
+      "Calcule as diferenças entre os valores de y.",
+      "Se forem constantes, ache a taxa.",
+      "Ache o valor para x = 0.",
+      "Escreva a lei.",
+      "Teste com outros valores."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Na tabela x = 1, 2, 3, 4 e y = 5, 8, 11, 14, a lei é:",
+     "a": [
+      "y = 2x + 3",
+      "y = 5x",
+      "y = 3x + 2",
+      "y = x + 4"
+     ],
+     "c": 2,
+     "r": "Taxa 3 e valor inicial 2."
+    },
+    {
+     "t": "multipla",
+     "e": "Se as diferenças entre os valores de y são constantes, a função é:",
+     "a": [
+      "afim",
+      "quadrática",
+      "exponencial",
+      "nula"
+     ],
+     "c": 0,
+     "r": "Variação constante caracteriza a função afim."
+    },
+    {
+     "t": "multipla",
+     "e": "Na lei y = 3x + 2, para x = 10, y vale:",
+     "a": [
+      "30",
+      "23",
+      "12",
+      "32"
+     ],
+     "c": 3,
+     "r": "3 × 10 + 2 = 32."
+    },
+    {
+     "t": "multipla",
+     "e": "Na tabela x = 0, 1, 2, 3 e y = 1, 2, 4, 8:",
+     "a": [
+      "é função afim",
+      "não é função afim",
+      "é função constante",
+      "é proporcional"
+     ],
+     "c": 1,
+     "r": "As diferenças não são constantes."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Uma conjectura deve ser testada com vários valores.",
+       "V"
+      ],
+      [
+       "Diferenças iguais entre valores de y indicam função exponencial.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Descubra a lei: x = 1, 2, 3 e y = 7, 9, 11.",
+     "r": "y = 2x + 5"
+    }
+   ]
+  },
+  {
+   "titulo": "Função quadrática e parábola",
+   "bncc": [
+    [
+     "EM13MAT402",
+     "Converter representações algébricas de funções polinomiais de 2º grau em representações geométricas no plano cartesiano, distinguindo os casos nos quais uma variável for diretamente proporcional ao quadrado da outra, recorrendo ou não a softwares ou aplicativos de álgebra e geometria dinâmica, entre outros materiais"
+    ]
+   ],
+   "aprender": [
+    "Esboçar o gráfico da função quadrática",
+    "Identificar vértice e raízes",
+    "Reconhecer y = ax²"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "A parábola"
+    },
+    {
+     "t": "p",
+     "x": "O gráfico de y = ax² + bx + c é uma parábola. Se a > 0, abre para cima, com um ponto de mínimo. Se a < 0, abre para baixo, com um ponto de máximo."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Tabela de y = x² − 4",
+     "cab": [
+      "x",
+      "−2",
+      "−1",
+      "0",
+      "1",
+      "2"
+     ],
+     "linhas": [
+      [
+       "y",
+       "0",
+       "−3",
+       "−4",
+       "−3",
+       "0"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "As raízes são −2 e 2. O vértice é (0, −4). O gráfico é simétrico em relação ao eixo y."
+    },
+    {
+     "t": "h",
+     "x": "Caso especial: y = ax²"
+    },
+    {
+     "t": "p",
+     "x": "Quando b = 0 e c = 0, temos y = ax². Dizemos que y é diretamente proporcional ao quadrado de x. O vértice está na origem."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Ao desenhar uma parábola, ache o vértice, as raízes e o ponto onde corta o eixo y."
+    },
+    {
+     "t": "passos",
+     "titulo": "Esboce uma parábola",
+     "itens": [
+      "Calcule o vértice.",
+      "Ache as raízes, se existirem.",
+      "Calcule o ponto de corte do eixo y.",
+      "Marque os pontos.",
+      "Trace a curva."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "O gráfico de y = x² − 4 corta o eixo x em:",
+     "a": [
+      "−4 e 4",
+      "0 e 4",
+      "−1 e 1",
+      "−2 e 2"
+     ],
+     "c": 3,
+     "r": "x² = 4."
+    },
+    {
+     "t": "multipla",
+     "e": "O vértice de y = x² − 4 é:",
+     "a": [
+      "(0, 4)",
+      "(0, −4)",
+      "(−4, 0)",
+      "(2, 0)"
+     ],
+     "c": 1,
+     "r": "O mínimo está em x = 0."
+    },
+    {
+     "t": "multipla",
+     "e": "Em y = ax² com a > 0, a parábola:",
+     "a": [
+      "abre para baixo",
+      "é uma reta",
+      "abre para cima",
+      "é uma circunferência"
+     ],
+     "c": 2,
+     "r": "Tem ponto de mínimo."
+    },
+    {
+     "t": "multipla",
+     "e": "O vértice de y = −x² é:",
+     "a": [
+      "(0, 0)",
+      "(1, −1)",
+      "(0, 1)",
+      "(−1, 0)"
+     ],
+     "c": 0,
+     "r": "Está na origem."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "A parábola é simétrica em relação ao eixo que passa pelo vértice.",
+       "V"
+      ],
+      [
+       "Se a < 0, a parábola abre para cima.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Calcule y = x² para x = −2, −1, 0, 1, 2.",
+     "r": "4, 1, 0, 1, 4"
+    }
+   ]
+  },
+  {
+   "titulo": "A função y = ax² em tabelas",
+   "bncc": [
+    [
+     "EM13MAT502",
+     "Investigar relações entre números expressos em tabelas para representá-los no plano cartesiano, identificando padrões e criando conjecturas para generalizar e expressar algebricamente essa generalização, reconhecendo quando essa representação é de função polinomial de 2º grau do tipo y = ax²"
+    ]
+   ],
+   "aprender": [
+    "Identificar y = ax² em tabelas",
+    "Usar a razão y/x²",
+    "Aplicar em situações reais"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Reconhecendo y = ax²"
+    },
+    {
+     "t": "p",
+     "x": "Observe: x = 1, 2, 3 e y = 3, 12, 27. Se dividirmos y por x², obtemos 3, 3 e 3. A razão é constante, então y = 3x²."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Verificando",
+     "cab": [
+      "x",
+      "x²",
+      "y",
+      "y ÷ x²"
+     ],
+     "linhas": [
+      [
+       "1",
+       "1",
+       "3",
+       "3"
+      ],
+      [
+       "2",
+       "4",
+       "12",
+       "3"
+      ],
+      [
+       "3",
+       "9",
+       "27",
+       "3"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Em y = ax², dobrar x faz y ficar quatro vezes maior, porque (2x)² = 4x²."
+    },
+    {
+     "t": "h",
+     "x": "Situações reais"
+    },
+    {
+     "t": "p",
+     "x": "A área de um quadrado de lado l é A = l². A área de um círculo de raio r é A = πr², com a = π. Na queda livre, a altura percorrida é aproximadamente h = 5t², com g ≈ 10 m/s²."
+    },
+    {
+     "t": "passos",
+     "titulo": "Investigue uma tabela",
+     "itens": [
+      "Calcule x² de cada linha.",
+      "Divida y por x².",
+      "Se o quociente for constante, escreva y = ax².",
+      "Teste com novos valores."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Na tabela x = 1, 2, 3 e y = 3, 12, 27, a lei é:",
+     "a": [
+      "y = 3x",
+      "y = 3x²",
+      "y = x² + 2",
+      "y = 9x"
+     ],
+     "c": 1,
+     "r": "y ÷ x² = 3."
+    },
+    {
+     "t": "multipla",
+     "e": "Em y = 5t², para t = 3, y vale:",
+     "a": [
+      "15",
+      "30",
+      "25",
+      "45"
+     ],
+     "c": 3,
+     "r": "5 × 9 = 45."
+    },
+    {
+     "t": "multipla",
+     "e": "Em y = ax², se x dobra, y:",
+     "a": [
+      "fica quatro vezes maior",
+      "dobra",
+      "fica a metade",
+      "não muda"
+     ],
+     "c": 0,
+     "r": "(2x)² = 4x²."
+    },
+    {
+     "t": "multipla",
+     "e": "A área de um quadrado de lado l é:",
+     "a": [
+      "2l",
+      "4l",
+      "l²",
+      "l + 2"
+     ],
+     "c": 2,
+     "r": "É uma função quadrática."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Em y = ax², a razão y ÷ x² é constante.",
+       "V"
+      ],
+      [
+       "Em y = ax², se x dobra, y dobra.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Na queda livre, h = 5t² (com g ≈ 10 m/s²). Qual a altura percorrida em 4 s?",
+     "r": "5 × 16 = 80 m"
+    }
+   ]
+  },
+  {
+   "titulo": "Exponencial e logarítmica: tabelas e gráficos",
+   "bncc": [
+    [
+     "EM13MAT403",
+     "Analisar e estabelecer relações, com ou sem apoio de tecnologias digitais, entre as representações de funções exponencial e logarítmica expressas em tabelas e em plano cartesiano, para identificar as características fundamentais (domínio, imagem, crescimento) de cada função"
+    ]
+   ],
+   "aprender": [
+    "Comparar funções exponencial e logarítmica",
+    "Identificar domínio, imagem e crescimento",
+    "Relacionar as duas funções"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Exponencial"
+    },
+    {
+     "t": "p",
+     "x": "Para f(x) = 2ˣ, o domínio são todos os números reais. A imagem são os reais positivos. A função é crescente e o gráfico passa por (0, 1)."
+    },
+    {
+     "t": "h",
+     "x": "Logarítmica"
+    },
+    {
+     "t": "p",
+     "x": "Para g(x) = log₂ x, o domínio são os reais positivos. A imagem são todos os reais. A função é crescente e o gráfico passa por (1, 0)."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Tabela de g(x) = log₂ x",
+     "cab": [
+      "x",
+      "1/2",
+      "1",
+      "2",
+      "4",
+      "8"
+     ],
+     "linhas": [
+      [
+       "log₂ x",
+       "−1",
+       "0",
+       "1",
+       "2",
+       "3"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "As funções 2ˣ e log₂ x são inversas: os gráficos são simétricos em relação à reta y = x."
+    },
+    {
+     "t": "h",
+     "x": "Características"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Comparando",
+     "cab": [
+      "Característica",
+      "2ˣ",
+      "log₂ x"
+     ],
+     "linhas": [
+      [
+       "Domínio",
+       "reais",
+       "reais positivos"
+      ],
+      [
+       "Imagem",
+       "reais positivos",
+       "reais"
+      ],
+      [
+       "Crescimento",
+       "crescente",
+       "crescente"
+      ],
+      [
+       "Ponto fixo",
+       "(0, 1)",
+       "(1, 0)"
+      ]
+     ]
+    },
+    {
+     "t": "passos",
+     "titulo": "Compare os gráficos",
+     "itens": [
+      "Monte tabelas para as duas funções.",
+      "Marque os pontos.",
+      "Compare domínio e imagem.",
+      "Observe a simetria."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "O domínio de f(x) = 2ˣ é:",
+     "a": [
+      "só os positivos",
+      "só os inteiros",
+      "todos os números reais",
+      "só os negativos"
+     ],
+     "c": 2,
+     "r": "Qualquer x pode ser usado."
+    },
+    {
+     "t": "multipla",
+     "e": "A imagem de f(x) = 2ˣ é:",
+     "a": [
+      "os reais positivos",
+      "todos os reais",
+      "os reais negativos",
+      "só o zero"
+     ],
+     "c": 0,
+     "r": "2ˣ é sempre maior que zero."
+    },
+    {
+     "t": "multipla",
+     "e": "O valor de g(8), se g(x) = log₂ x, é:",
+     "a": [
+      "2",
+      "4",
+      "8",
+      "3"
+     ],
+     "c": 3,
+     "r": "2³ = 8."
+    },
+    {
+     "t": "multipla",
+     "e": "O gráfico de g(x) = log₂ x passa pelo ponto:",
+     "a": [
+      "(0, 1)",
+      "(1, 0)",
+      "(2, 0)",
+      "(0, 2)"
+     ],
+     "c": 1,
+     "r": "log₂ 1 = 0."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "A função 2ˣ é crescente.",
+       "V"
+      ],
+      [
+       "log₂ x está definida para x ≤ 0.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Complete os valores de log₂ x para x = 1/2, 1, 2 e 4.",
+     "r": "−1, 0, 1 e 2"
+    }
+   ]
+  },
+  {
+   "titulo": "Máximos e mínimos de funções quadráticas",
+   "bncc": [
+    [
+     "EM13MAT503",
+     "Investigar pontos de máximo ou de mínimo de funções quadráticas em contextos envolvendo superfícies, Matemática Financeira ou Cinemática, entre outros, com apoio de tecnologias digitais"
+    ]
+   ],
+   "aprender": [
+    "Achar o vértice como máximo ou mínimo",
+    "Aplicar em áreas, lucros e movimentos",
+    "Interpretar o resultado"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Vértice: máximo ou mínimo"
+    },
+    {
+     "t": "p",
+     "x": "O vértice da parábola é o ponto de máximo (se a < 0) ou de mínimo (se a > 0). Suas coordenadas são xv = −b ÷ 2a e yv = f(xv)."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Aplicações",
+     "cab": [
+      "Contexto",
+      "Função",
+      "Resultado"
+     ],
+     "linhas": [
+      [
+       "Lucro",
+       "L(x) = −x² + 20x − 75",
+       "Máximo em x = 10, com lucro 25"
+      ],
+      [
+       "Altura de uma bola",
+       "h(t) = 20t − 5t²",
+       "Máximo em t = 2 s, com h = 20 m"
+      ],
+      [
+       "Superfície",
+       "Retângulo de perímetro 40 m",
+       "Área máxima 100 m² (quadrado de lado 10 m)"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Na cinemática, a bola volta ao solo quando h = 0: 20t − 5t² = 0 dá t = 0 ou t = 4 s."
+    },
+    {
+     "t": "h",
+     "x": "Interpretar"
+    },
+    {
+     "t": "p",
+     "x": "O resultado só faz sentido no contexto: um lucro negativo é prejuízo; uma altura negativa não existe."
+    },
+    {
+     "t": "passos",
+     "titulo": "Ache o máximo",
+     "itens": [
+      "Identifique a e b.",
+      "Calcule xv = −b ÷ 2a.",
+      "Calcule yv.",
+      "Interprete no contexto."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Em L(x) = −x² + 20x − 75, o valor de x que dá o lucro máximo é:",
+     "a": [
+      "20",
+      "−10",
+      "75",
+      "10"
+     ],
+     "c": 3,
+     "r": "−20 ÷ (−2) = 10."
+    },
+    {
+     "t": "multipla",
+     "e": "O lucro máximo dessa função é:",
+     "a": [
+      "10",
+      "25",
+      "75",
+      "100"
+     ],
+     "c": 1,
+     "r": "−100 + 200 − 75 = 25."
+    },
+    {
+     "t": "multipla",
+     "e": "A altura máxima de h(t) = 20t − 5t² é:",
+     "a": [
+      "40 m",
+      "10 m",
+      "20 m",
+      "5 m"
+     ],
+     "c": 2,
+     "r": "Em t = 2: 40 − 20 = 20."
+    },
+    {
+     "t": "multipla",
+     "e": "A maior área de um retângulo de perímetro 40 m é:",
+     "a": [
+      "100 m²",
+      "400 m²",
+      "200 m²",
+      "50 m²"
+     ],
+     "c": 0,
+     "r": "Quadrado de lado 10."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Se a < 0, o vértice é ponto de máximo.",
+       "V"
+      ],
+      [
+       "Se a > 0, o vértice é ponto de máximo.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Em h(t) = 20t − 5t², em que instante a bola volta ao solo?",
+     "r": "t = 4 s"
+    }
+   ]
+  }
+ ]
+}

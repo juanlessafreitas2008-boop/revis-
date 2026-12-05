@@ -1,0 +1,96 @@
+{
+ "colecao": "Nuvi Leituras",
+ "faixa": "Alfabetização · 2º ano",
+ "titulo": "Sílabas com BL, CL e PL",
+ "resumo": "Ler sílabas com BL, CL e PL, formar palavras e separar as sílabas de palavras com essas letras juntas.",
+ "blocos": [
+  {
+   "t": "silabas",
+   "titulo": "Leia em voz alta, uma fileira por vez",
+   "itens": [
+    "BLA",
+    "BLE",
+    "BLI",
+    "BLO",
+    "BLU",
+    "CLA",
+    "CLE",
+    "CLI",
+    "CLO",
+    "CLU",
+    "PLA",
+    "PLE",
+    "PLI",
+    "PLO",
+    "PLU"
+   ]
+  },
+  {
+   "t": "palavras",
+   "titulo": "Palavras para ler",
+   "itens": [
+    "BLUSA",
+    "BLOCO",
+    "CLUBE",
+    "CLASSE",
+    "PLANTA",
+    "PLANETA"
+   ]
+  },
+  {
+   "t": "frases",
+   "titulo": "Leia e marque quando conseguir",
+   "itens": [
+    "A PLANTA CRESCE NO VASO.",
+    "O BLOCO É DE MADEIRA.",
+    "A BLUSA É DE ALGODÃO."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra começa com PL?",
+   "alternativas": [
+    "BLUSA",
+    "PLANETA",
+    "CLUBE",
+    "BLOCO"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Junte as sílabas e escreva a palavra: BLU + SA",
+   "resposta": "BLUSA",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Separe as sílabas da palavra PLANTA:",
+   "resposta": "PLAN-TA",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete a frase: Eu visto uma ___ quando faz frio.",
+   "alternativas": [
+    "PLANTA",
+    "CLUBE",
+    "BLUSA",
+    "BLOCO"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe uma PLANTA dentro de um vaso.",
+   "altura": 45
+  },
+  {
+   "t": "dica",
+   "texto": "Em BLA, CLA e PLA, as duas letras do começo ficam juntas na mesma sílaba. Leia BLA de uma vez, sem colocar um E no meio. Faça uma fileira por dia, sem pressa."
+  }
+ ],
+ "turmas": [
+  "2º ano"
+ ]
+}

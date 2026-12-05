@@ -1,0 +1,45 @@
+{
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "titulo": "Áreas e volumes de sólidos em situações reais",
+ "bncc": [
+  "EM13MAT309"
+ ],
+ "duracao": "50 min",
+ "objetivos": [
+  "Calcular áreas totais e volumes de prismas, pirâmides e corpos redondos",
+  "Aplicar em situações reais (revestimento, pintura, embalagens)",
+  "Usar tecnologias digitais para conferir"
+ ],
+ "materiais": [
+  "Caixas e latas",
+  "Régua e fita métrica",
+  "Calculadora",
+  "Planilha (opcional)"
+ ],
+ "etapas": [
+  {
+   "nome": "Medindo objetos",
+   "min": 10,
+   "texto": "A professora traz uma caixa e uma lata e pergunta: quanto material é necessário para cobri-las? Quanto cabe dentro de cada?"
+  },
+  {
+   "nome": "Calculando",
+   "min": 25,
+   "texto": "Em grupos, os alunos medem e calculam: caixa 4 × 3 × 2 (volume 24; área total 2(12 + 8 + 6) = 52); pirâmide de base quadrada com lado 6 e altura 4 (volume 1/3 · 36 · 4 = 48); lata cilíndrica com raio 5 cm e altura 10 cm (volume π · 25 · 10 ≈ 785 cm³; área total 2π · 5 · 15 ≈ 471 cm²)."
+  },
+  {
+   "nome": "Problema real",
+   "min": 10,
+   "texto": "Cada grupo calcula o material para forrar uma caixa e o volume de uma embalagem cilíndrica."
+  },
+  {
+   "nome": "Fechamento",
+   "min": 5,
+   "texto": "A turma conversa sobre como reduzir desperdício de material."
+  }
+ ],
+ "avaliacao": "Observar se o aluno calcula corretamente áreas totais e volumes de ao menos três sólidos.",
+ "adaptacao": "Para alunos com dificuldade, usar planificações e medidas inteiras. Para quem avança, calcular sólidos compostos.",
+ "casa": "Calcular o volume de uma embalagem de casa e comparar com o que está escrito no rótulo."
+}

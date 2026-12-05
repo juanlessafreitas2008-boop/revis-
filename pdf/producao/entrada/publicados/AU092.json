@@ -1,0 +1,45 @@
+{
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "titulo": "A parábola no plano cartesiano",
+ "bncc": [
+  "EM13MAT402"
+ ],
+ "duracao": "50 min",
+ "objetivos": [
+  "Converter a lei de uma função quadrática em gráfico no plano cartesiano",
+  "Reconhecer quando uma grandeza é diretamente proporcional ao quadrado da outra",
+  "Relacionar o gráfico a concavidade, vértice e raízes"
+ ],
+ "materiais": [
+  "Papel quadriculado",
+  "Régua",
+  "Calculadora ou aplicativo de geometria dinâmica (opcional)",
+  "Tabela de valores"
+ ],
+ "etapas": [
+  {
+   "nome": "Situação inicial",
+   "min": 10,
+   "texto": "A professora propõe: a área de um quadrado de lado x é A = x². Os alunos montam uma tabela com x = 0, 1, 2, 3 e A = 0, 1, 4, 9 e discutem por que o gráfico não é uma reta."
+  },
+  {
+   "nome": "Construindo parábolas",
+   "min": 20,
+   "texto": "Em duplas, os alunos constroem a tabela e o gráfico de y = x² usando x de −2 a 2 (y = 4, 1, 0, 1, 4) e de y = −x² + 4 (y = 0, 3, 4, 3, 0). Marcam o vértice e as raízes e comparam a concavidade."
+  },
+  {
+   "nome": "Proporcional ao quadrado",
+   "min": 15,
+   "texto": "A turma identifica que em y = k·x² a variável y é diretamente proporcional ao quadrado de x. Relacionam com exemplos físicos (queda livre, área do círculo) e com o uso de software para conferir os gráficos."
+  },
+  {
+   "nome": "Fechamento",
+   "min": 5,
+   "texto": "Cada dupla diz o que mudou no gráfico quando o sinal de a mudou."
+  }
+ ],
+ "avaliacao": "Observar se o aluno monta a tabela, desenha corretamente a parábola e identifica vértice, raízes e concavidade em pelo menos um exemplo.",
+ "adaptacao": "Para alunos com dificuldade, usar tabelas com valores prontos. Para quem avança, propor funções com o vértice fora da origem.",
+ "casa": "Construir o gráfico de y = x² − 1 e identificar vértice e raízes."
+}

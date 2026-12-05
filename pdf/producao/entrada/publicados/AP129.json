@@ -1,0 +1,882 @@
+{
+ "tipo": "aluno",
+ "serie": "1ª série EM",
+ "etapa": "Ensino Médio",
+ "materia": "Matemática",
+ "titulo": "Funções, estatística e finanças",
+ "subtitulo": "Apostila de estudo · Matemática · 1ª série EM",
+ "apresentacao": "Olá! Esta apostila de Matemática foi feita para você, estudante do Ensino Médio, que quer usar a Matemática para entender o mundo e tomar boas decisões. Cada capítulo traz o que você vai aprender, explicações com exemplos, tabelas, passos para praticar e exercícios. As respostas ficam no final, para você conferir. Use calculadora e planilha quando quiser, mas tente primeiro entender o raciocínio. Vamos nessa!",
+ "capitulos": [
+  {
+   "titulo": "Gráficos de funções e taxas de variação",
+   "bncc": [
+    [
+     "EM13MAT101",
+     "Interpretar criticamente situações econômicas, sociais e fatos relativos às Ciências da Natureza que envolvam a variação de grandezas, pela análise dos gráficos das funções representadas e das taxas de variação, com ou sem apoio de tecnologias digitais"
+    ]
+   ],
+   "aprender": [
+    "Interpretar gráficos de funções afins",
+    "Calcular e interpretar taxas de variação",
+    "Reconhecer crescimento e decrescimento"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Função afim e taxa de variação"
+    },
+    {
+     "t": "p",
+     "x": "Uma FUNÇÃO AFIM tem a forma y = ax + b. O número a é a TAXA DE VARIAÇÃO: mostra quanto y varia quando x aumenta uma unidade. O número b é o valor inicial."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Exemplos",
+     "cab": [
+      "Situação",
+      "Função",
+      "Taxa de variação"
+     ],
+     "linhas": [
+      [
+       "Conta de água com tarifa fixa de R$ 20 mais R$ 3 por m³",
+       "y = 3x + 20",
+       "3 reais por m³"
+      ],
+      [
+       "Temperatura que cai 2 °C por hora, partindo de 30 °C",
+       "T = 30 − 2t",
+       "−2 °C por hora"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Lendo o gráfico"
+    },
+    {
+     "t": "p",
+     "x": "Se a é positivo, o gráfico sobe (função crescente). Se a é negativo, o gráfico desce (função decrescente). Se a é zero, a função é constante."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "A taxa de variação é a inclinação da reta: quanto maior o valor absoluto de a, mais inclinada é a reta."
+    },
+    {
+     "t": "h",
+     "x": "Interpretação crítica"
+    },
+    {
+     "t": "p",
+     "x": "Antes de tirar conclusões de um gráfico, veja as escalas, as unidades e o intervalo mostrado. Um mesmo dado pode parecer mais ou menos impressionante conforme o gráfico."
+    },
+    {
+     "t": "passos",
+     "titulo": "Interprete uma função",
+     "itens": [
+      "Identifique x e y.",
+      "Ache a taxa de variação.",
+      "Diga se é crescente ou decrescente.",
+      "Calcule valores para alguns x.",
+      "Explique o resultado em palavras."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Em y = 3x + 20, a taxa de variação é:",
+     "a": [
+      "20",
+      "3",
+      "23",
+      "60"
+     ],
+     "c": 1,
+     "r": "É o coeficiente de x."
+    },
+    {
+     "t": "multipla",
+     "e": "Em T = 30 − 2t, a temperatura:",
+     "a": [
+      "aumenta 2 °C por hora",
+      "fica constante",
+      "diminui 30 °C por hora",
+      "diminui 2 °C por hora"
+     ],
+     "c": 3,
+     "r": "A taxa é −2."
+    },
+    {
+     "t": "multipla",
+     "e": "Uma função afim com taxa de variação positiva é:",
+     "a": [
+      "crescente",
+      "decrescente",
+      "constante",
+      "sempre negativa"
+     ],
+     "c": 0,
+     "r": "O gráfico sobe."
+    },
+    {
+     "t": "multipla",
+     "e": "O gráfico de uma função afim é:",
+     "a": [
+      "uma circunferência",
+      "um ponto",
+      "uma reta",
+      "uma parábola"
+     ],
+     "c": 2,
+     "r": "Funções afins formam retas."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Se a taxa de variação é negativa, a função é decrescente.",
+       "V"
+      ],
+      [
+       "Taxa de variação zero indica função crescente.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Uma conta tem taxa fixa de R$ 20 e R$ 3 por m³. Escreva a função e calcule o valor para 15 m³.",
+     "r": "y = 3x + 20; para x = 15, y = 65. Valor: R$ 65,00"
+    }
+   ]
+  },
+  {
+   "titulo": "Medições para a comunidade",
+   "bncc": [
+    [
+     "EM13MAT201",
+     "Propor ou participar de ações adequadas às demandas da região, preferencialmente para sua comunidade, envolvendo medições e cálculos de perímetro, de área, de volume, de capacidade ou de massa"
+    ]
+   ],
+   "aprender": [
+    "Aplicar medidas em projetos da comunidade",
+    "Calcular perímetro, área, volume e capacidade",
+    "Planejar uma ação com números"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Matemática a serviço da comunidade"
+    },
+    {
+     "t": "p",
+     "x": "Projetos como uma horta comunitária, a reforma de uma praça ou a instalação de uma cisterna exigem medições e cálculos. Veja um exemplo: uma horta retangular de 8 m por 5 m."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Cálculos da horta",
+     "cab": [
+      "Grandeza",
+      "Cálculo",
+      "Resultado"
+     ],
+     "linhas": [
+      [
+       "Perímetro (para cercar)",
+       "2 × (8 + 5)",
+       "26 m"
+      ],
+      [
+       "Área (para plantar)",
+       "8 × 5",
+       "40 m²"
+      ],
+      [
+       "Volume de terra de um canteiro de 8 m × 1 m × 0,3 m",
+       "8 × 1 × 0,3",
+       "2,4 m³"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "1 m³ equivale a 1 000 litros. Uma cisterna de 2 m³ armazena 2 000 L."
+    },
+    {
+     "t": "h",
+     "x": "Planejando"
+    },
+    {
+     "t": "p",
+     "x": "Antes de agir, levante as necessidades da comunidade, faça medições, calcule materiais e custos e compare alternativas. Registre tudo para apresentar e ajustar o projeto."
+    },
+    {
+     "t": "passos",
+     "titulo": "Planeje uma ação",
+     "itens": [
+      "Escolha uma demanda da comunidade.",
+      "Meça o espaço.",
+      "Calcule perímetro, área ou volume.",
+      "Estime materiais.",
+      "Apresente o plano."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "O perímetro de uma horta de 8 m por 5 m é:",
+     "a": [
+      "13 m",
+      "40 m",
+      "26 m",
+      "80 m"
+     ],
+     "c": 2,
+     "r": "2 × (8 + 5) = 26."
+    },
+    {
+     "t": "multipla",
+     "e": "A área dessa horta é:",
+     "a": [
+      "40 m²",
+      "13 m²",
+      "26 m²",
+      "80 m²"
+     ],
+     "c": 0,
+     "r": "8 × 5 = 40."
+    },
+    {
+     "t": "multipla",
+     "e": "O volume de um canteiro de 8 m × 1 m × 0,3 m é:",
+     "a": [
+      "9,3 m³",
+      "8 m³",
+      "0,24 m³",
+      "2,4 m³"
+     ],
+     "c": 3,
+     "r": "8 × 1 × 0,3 = 2,4."
+    },
+    {
+     "t": "multipla",
+     "e": "2 m³ equivalem a:",
+     "a": [
+      "20 L",
+      "2 000 L",
+      "200 L",
+      "20 000 L"
+     ],
+     "c": 1,
+     "r": "1 m³ = 1 000 L."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "1 m³ equivale a 1 000 litros.",
+       "V"
+      ],
+      [
+       "A área se mede em metros cúbicos.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Uma praça retangular mede 30 m por 20 m. Quantos metros de cerca são necessários para contorná-la? Qual é a área?",
+     "r": "Perímetro: 100 m. Área: 600 m²."
+    }
+   ]
+  },
+  {
+   "titulo": "Lendo gráficos e pesquisas com cuidado",
+   "bncc": [
+    [
+     "EM13MAT102",
+     "Analisar tabelas, gráficos e amostras de pesquisas estatísticas apresentadas em relatórios divulgados por diferentes meios de comunicação, identificando, quando for o caso, inadequações que possam induzir a erros de interpretação, como escalas e amostras não apropriadas"
+    ]
+   ],
+   "aprender": [
+    "Ler tabelas e gráficos criticamente",
+    "Identificar escalas enganosas",
+    "Avaliar se uma amostra é adequada"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Gráficos podem enganar"
+    },
+    {
+     "t": "p",
+     "x": "Um gráfico bem feito ajuda a entender dados. Um gráfico mal feito pode induzir a erros. Fique atento à escala, aos títulos e às unidades."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Problemas comuns",
+     "cab": [
+      "Problema",
+      "Efeito"
+     ],
+     "linhas": [
+      [
+       "Eixo vertical que não começa em zero",
+       "Exagera pequenas diferenças"
+      ],
+      [
+       "Escalas diferentes entre gráficos",
+       "Dificulta a comparação"
+      ],
+      [
+       "Falta de título ou de unidade",
+       "Impede a interpretação"
+      ],
+      [
+       "Gráfico de setores que não soma 100%",
+       "Indica erro"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Amostras"
+    },
+    {
+     "t": "p",
+     "x": "Uma AMOSTRA é uma parte da população estudada. Para ser confiável, deve ser representativa. Perguntar sobre o esporte favorito da cidade apenas na porta de um clube de futebol dá uma amostra enviesada."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Pergunte: quem foi ouvido? Quantas pessoas? Como foram escolhidas? Isso indica se a conclusão vale para todos."
+    },
+    {
+     "t": "passos",
+     "titulo": "Analise uma pesquisa",
+     "itens": [
+      "Leia o título e as unidades.",
+      "Veja a escala dos eixos.",
+      "Descubra o tamanho e a escolha da amostra.",
+      "Veja se as conclusões acompanham os dados.",
+      "Registre suas dúvidas."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Um eixo vertical que começa em um valor alto, e não em zero, pode:",
+     "a": [
+      "esconder o título",
+      "mudar o nome do autor",
+      "tornar o gráfico mais confiável",
+      "exagerar diferenças pequenas"
+     ],
+     "c": 3,
+     "r": "A escala distorce a percepção."
+    },
+    {
+     "t": "multipla",
+     "e": "Uma pesquisa sobre o esporte favorito da cidade feita só na porta de um clube de futebol tem problema de:",
+     "a": [
+      "falta de papel",
+      "amostra não representativa",
+      "excesso de dados",
+      "título longo"
+     ],
+     "c": 1,
+     "r": "As pessoas ouvidas não representam todos."
+    },
+    {
+     "t": "multipla",
+     "e": "Em um gráfico de setores, a soma das partes deve ser:",
+     "a": [
+      "50%",
+      "200%",
+      "100%",
+      "10%"
+     ],
+     "c": 2,
+     "r": "O círculo representa o total."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Toda amostra representa bem a população.",
+       "F"
+      ],
+      [
+       "Observar a escala ajuda a evitar erros de interpretação.",
+       "V"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Explique, em duas frases, por que uma amostra muito pequena pode levar a conclusões fracas.",
+     "r": "Poucas pessoas ouvidas podem não representar o grupo todo; a conclusão pode não valer para a população."
+    }
+   ]
+  },
+  {
+   "titulo": "Pesquisa amostral e medidas estatísticas",
+   "bncc": [
+    [
+     "EM13MAT202",
+     "Planejar e executar pesquisa amostral sobre questões relevantes, usando dados coletados diretamente ou em diferentes fontes, e comunicar os resultados por meio de relatório contendo gráficos e interpretação das medidas de tendência central e das medidas de dispersão (amplitude e desvio padrão), utilizando ou não recursos tecnológicos"
+    ]
+   ],
+   "aprender": [
+    "Calcular média, mediana e moda",
+    "Calcular amplitude e desvio padrão",
+    "Comunicar resultados de uma pesquisa"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Medidas de tendência central"
+    },
+    {
+     "t": "p",
+     "x": "Considere os dados: 2, 4, 4, 4, 5, 5, 7, 9."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Medidas",
+     "cab": [
+      "Medida",
+      "Como calcular",
+      "Resultado"
+     ],
+     "linhas": [
+      [
+       "Média",
+       "Soma dos valores ÷ quantidade: 40 ÷ 8",
+       "5"
+      ],
+      [
+       "Mediana",
+       "Valor central dos dados ordenados: (4 + 5) ÷ 2",
+       "4,5"
+      ],
+      [
+       "Moda",
+       "Valor que mais se repete",
+       "4"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Medidas de dispersão"
+    },
+    {
+     "t": "p",
+     "x": "A AMPLITUDE é a diferença entre o maior e o menor valor: 9 − 2 = 7. O DESVIO PADRÃO mede o quanto os valores se afastam da média. Calcule os quadrados das diferenças para a média: 9, 1, 1, 1, 0, 0, 4, 16. A soma é 32. Dividindo por 8, obtém-se a variância, 4. A raiz quadrada da variância é o desvio padrão: 2."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Desvio padrão pequeno: os dados estão perto da média. Desvio padrão grande: estão espalhados."
+    },
+    {
+     "t": "h",
+     "x": "Relatório"
+    },
+    {
+     "t": "p",
+     "x": "Ao comunicar os resultados, apresente a pergunta da pesquisa, a amostra, os gráficos e a interpretação das medidas. Use linguagem clara."
+    },
+    {
+     "t": "passos",
+     "titulo": "Faça uma pesquisa",
+     "itens": [
+      "Defina a pergunta.",
+      "Escolha uma amostra adequada.",
+      "Colete e organize os dados.",
+      "Calcule as medidas.",
+      "Escreva o relatório com gráficos."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "A média de 2, 4, 4, 4, 5, 5, 7, 9 é:",
+     "a": [
+      "5",
+      "4",
+      "4,5",
+      "7"
+     ],
+     "c": 0,
+     "r": "40 ÷ 8 = 5."
+    },
+    {
+     "t": "multipla",
+     "e": "A mediana desses dados é:",
+     "a": [
+      "4",
+      "4,5",
+      "5",
+      "7"
+     ],
+     "c": 1,
+     "r": "(4 + 5) ÷ 2 = 4,5."
+    },
+    {
+     "t": "multipla",
+     "e": "A moda desses dados é:",
+     "a": [
+      "5",
+      "9",
+      "2",
+      "4"
+     ],
+     "c": 3,
+     "r": "É o valor que mais se repete."
+    },
+    {
+     "t": "multipla",
+     "e": "A amplitude desses dados é:",
+     "a": [
+      "7",
+      "9",
+      "2",
+      "5"
+     ],
+     "c": 0,
+     "r": "9 − 2 = 7."
+    },
+    {
+     "t": "multipla",
+     "e": "O desvio padrão desses dados é:",
+     "a": [
+      "4",
+      "8",
+      "2",
+      "0"
+     ],
+     "c": 2,
+     "r": "A raiz quadrada de 4 é 2."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "A moda é o valor que mais se repete.",
+       "V"
+      ],
+      [
+       "A amplitude é a soma de todos os valores.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Calcule a média e a mediana de 3, 5, 7, 9, 11.",
+     "r": "Média: 7. Mediana: 7."
+    }
+   ]
+  },
+  {
+   "titulo": "Unidades de medida e tecnologia",
+   "bncc": [
+    [
+     "EM13MAT103",
+     "Interpretar e compreender textos científicos ou divulgados pelas mídias, que empregam unidades de medida de diferentes grandezas e as conversões possíveis entre elas, adotadas ou não pelo Sistema Internacional (SI), como as de armazenamento e velocidade de transferência de dados, ligadas aos avanços tecnológicos"
+    ]
+   ],
+   "aprender": [
+    "Conhecer unidades de armazenamento e de transferência",
+    "Converter entre bytes e bits",
+    "Calcular tempo de transferência"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Bits e bytes"
+    },
+    {
+     "t": "p",
+     "x": "A menor unidade de informação é o BIT. Um BYTE tem 8 bits. Armazenamento costuma ser medido em bytes (KB, MB, GB, TB), enquanto a velocidade de transferência de dados costuma ser medida em bits por segundo (Mbps)."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Unidades",
+     "cab": [
+      "Unidade",
+      "Valor aproximado"
+     ],
+     "linhas": [
+      [
+       "1 byte (B)",
+       "8 bits"
+      ],
+      [
+       "1 kilobyte (KB)",
+       "cerca de 1 000 bytes"
+      ],
+      [
+       "1 megabyte (MB)",
+       "cerca de 1 000 KB"
+      ],
+      [
+       "1 gigabyte (GB)",
+       "cerca de 1 000 MB"
+      ],
+      [
+       "Mbps",
+       "milhões de bits por segundo"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Atenção: MB (megabyte) e Mb (megabit) são diferentes. 1 MB = 8 Mb."
+    },
+    {
+     "t": "h",
+     "x": "Tempo de transferência"
+    },
+    {
+     "t": "p",
+     "x": "Um arquivo de 100 MB equivale a 800 Mb. Em uma conexão de 50 Mbps, o tempo é 800 ÷ 50 = 16 segundos."
+    },
+    {
+     "t": "h",
+     "x": "Dentro e fora do SI"
+    },
+    {
+     "t": "p",
+     "x": "Algumas unidades não são do SI, mas são aceitas, como o litro e a hora. Outras, como a polegada, são de uso em certos países ou áreas. Saber converter evita erros."
+    },
+    {
+     "t": "passos",
+     "titulo": "Calcule um tempo de download",
+     "itens": [
+      "Converta MB para Mb multiplicando por 8.",
+      "Divida pelo valor em Mbps.",
+      "Escreva o tempo em segundos.",
+      "Converta para minutos, se preciso."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Quantos bits há em 1 byte?",
+     "a": [
+      "4",
+      "10",
+      "8",
+      "16"
+     ],
+     "c": 2,
+     "r": "1 byte = 8 bits."
+    },
+    {
+     "t": "multipla",
+     "e": "Um arquivo de 100 MB em uma conexão de 50 Mbps leva:",
+     "a": [
+      "16 s",
+      "2 s",
+      "8 s",
+      "32 s"
+     ],
+     "c": 0,
+     "r": "800 Mb ÷ 50 Mbps = 16 s."
+    },
+    {
+     "t": "multipla",
+     "e": "O que mede Mbps?",
+     "a": [
+      "massa",
+      "temperatura",
+      "capacidade de um copo",
+      "velocidade de transferência de dados"
+     ],
+     "c": 3,
+     "r": "Milhões de bits por segundo."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "MB e Mb significam a mesma coisa.",
+       "F"
+      ],
+      [
+       "O litro é uma unidade aceita para uso com o SI.",
+       "V"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Quantos bits tem um arquivo de 5 bytes?",
+     "r": "40 bits"
+    }
+   ]
+  },
+  {
+   "titulo": "Planilhas, orçamento e juros",
+   "bncc": [
+    [
+     "EM13MAT203",
+     "Aplicar conceitos matemáticos no planejamento, na execução e na análise de ações envolvendo a utilização de aplicativos e a criação de planilhas (para o controle de orçamento familiar, simuladores de cálculos de juros simples e compostos, entre outros), para tomar decisões"
+    ]
+   ],
+   "aprender": [
+    "Montar um orçamento com planilha",
+    "Calcular juros simples e compostos",
+    "Tomar decisões financeiras fundamentadas"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Orçamento"
+    },
+    {
+     "t": "p",
+     "x": "Um orçamento compara receitas (o que entra) e despesas (o que sai). Saldo = receitas − despesas. Em uma planilha eletrônica, podemos organizar os valores em colunas e usar fórmulas, como =SOMA(B2:B6), que soma as células de B2 até B6."
+    },
+    {
+     "t": "h",
+     "x": "Juros simples"
+    },
+    {
+     "t": "p",
+     "x": "Nos juros simples, a taxa incide sempre sobre o capital inicial: J = C × i × t. Para C = R$ 1.000, i = 2% ao mês e t = 6 meses: J = 1.000 × 0,02 × 6 = R$ 120. O montante é R$ 1.120."
+    },
+    {
+     "t": "h",
+     "x": "Juros compostos"
+    },
+    {
+     "t": "p",
+     "x": "Nos juros compostos, a taxa incide sobre o montante do período anterior: M = C × (1 + i)ᵗ. Para C = R$ 1.000, i = 2% ao mês e t = 3 meses: M = 1.000 × 1,02³ = R$ 1.061,21."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Comparando",
+     "cab": [
+      "Tipo",
+      "Sobre o que incide",
+      "Crescimento"
+     ],
+     "linhas": [
+      [
+       "Simples",
+       "Capital inicial",
+       "Linear"
+      ],
+      [
+       "Composto",
+       "Montante acumulado",
+       "Exponencial"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Antes de comprar a prazo ou fazer um empréstimo, simule os juros em uma planilha. Isso ajuda a decidir melhor."
+    },
+    {
+     "t": "passos",
+     "titulo": "Simule um investimento",
+     "itens": [
+      "Anote capital, taxa e prazo.",
+      "Calcule os juros simples.",
+      "Calcule o montante composto.",
+      "Compare os resultados.",
+      "Decida."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Os juros simples de R$ 1.000 a 2% ao mês por 6 meses são:",
+     "a": [
+      "R$ 20,00",
+      "R$ 120,00",
+      "R$ 126,00",
+      "R$ 1.120,00"
+     ],
+     "c": 1,
+     "r": "1.000 × 0,02 × 6 = 120."
+    },
+    {
+     "t": "multipla",
+     "e": "O montante de R$ 1.000 a 2% ao mês, juros compostos, por 3 meses é:",
+     "a": [
+      "R$ 1.060,00",
+      "R$ 1.062,00",
+      "R$ 1.600,00",
+      "R$ 1.061,21"
+     ],
+     "c": 3,
+     "r": "1.000 × 1,02³ ≈ 1.061,21."
+    },
+    {
+     "t": "multipla",
+     "e": "O saldo de um orçamento é:",
+     "a": [
+      "despesas menos receitas",
+      "receitas menos despesas",
+      "receitas mais despesas",
+      "só as despesas"
+     ],
+     "c": 1,
+     "r": "Saldo = receitas − despesas."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual fórmula soma as células de B2 a B6 em uma planilha?",
+     "a": [
+      "=B2+B6",
+      "=SOMA(B2;B6)",
+      "=SOMA(B2:B6)",
+      "=B2:B6"
+     ],
+     "c": 2,
+     "r": "O intervalo vem com dois pontos."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Nos juros compostos, os juros incidem sobre o montante acumulado.",
+       "V"
+      ],
+      [
+       "Nos juros simples, a taxa incide sobre o montante do período anterior.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Uma dívida de R$ 500 tem juros simples de 10% ao mês por 4 meses. Calcule os juros e o montante.",
+     "r": "Juros: R$ 200,00. Montante: R$ 700,00."
+    }
+   ]
+  }
+ ]
+}

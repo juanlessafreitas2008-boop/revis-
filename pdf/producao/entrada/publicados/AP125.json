@@ -1,0 +1,1002 @@
+{
+ "tipo": "aluno",
+ "serie": "8º ano",
+ "etapa": "Ensino Fundamental · Anos finais",
+ "materia": "Matemática",
+ "titulo": "Potências, álgebra e geometria",
+ "subtitulo": "Apostila de estudo · Matemática · 8º ano",
+ "apresentacao": "Olá! Esta apostila de Matemática foi feita para você estudar potências, álgebra, geometria e probabilidade com mais autonomia. Cada capítulo traz o que você vai aprender, explicações com exemplos, tabelas, passos para praticar e exercícios. As respostas ficam no final, para você conferir. Tenha papel quadriculado, régua e calculadora por perto, mas tente pensar primeiro por conta própria. Vamos nessa!",
+ "capitulos": [
+  {
+   "titulo": "Potências e notação científica",
+   "bncc": [
+    [
+     "EF08MA01",
+     "Efetuar cálculos com potências de expoentes inteiros e aplicar esse conhecimento na representação de números em notação científica"
+    ]
+   ],
+   "aprender": [
+    "Calcular potências com expoente inteiro",
+    "Usar as propriedades das potências",
+    "Escrever números em notação científica"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Potências com expoente inteiro"
+    },
+    {
+     "t": "p",
+     "x": "Uma potência indica multiplicação repetida. 10³ = 10 × 10 × 10 = 1 000. Quando o expoente é negativo, obtemos o inverso: 10⁻¹ = 1/10 = 0,1."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Potências de 10",
+     "cab": [
+      "Potência",
+      "Valor"
+     ],
+     "linhas": [
+      [
+       "10³",
+       "1 000"
+      ],
+      [
+       "10²",
+       "100"
+      ],
+      [
+       "10¹",
+       "10"
+      ],
+      [
+       "10⁰",
+       "1"
+      ],
+      [
+       "10⁻¹",
+       "0,1"
+      ],
+      [
+       "10⁻²",
+       "0,01"
+      ],
+      [
+       "10⁻³",
+       "0,001"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Propriedades"
+    },
+    {
+     "t": "p",
+     "x": "Para multiplicar potências de mesma base, somamos os expoentes: 10³ × 10² = 10⁵. Para dividir, subtraímos: 10⁵ ÷ 10² = 10³."
+    },
+    {
+     "t": "h",
+     "x": "Notação científica"
+    },
+    {
+     "t": "p",
+     "x": "Um número está em NOTAÇÃO CIENTÍFICA quando é escrito como a × 10ⁿ, com 1 ≤ a < 10 e n inteiro. É útil para números muito grandes ou muito pequenos."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Exemplos",
+     "cab": [
+      "Número",
+      "Notação científica"
+     ],
+     "linhas": [
+      [
+       "45 000",
+       "4,5 × 10⁴"
+      ],
+      [
+       "0,0032",
+       "3,2 × 10⁻³"
+      ],
+      [
+       "3 500 000",
+       "3,5 × 10⁶"
+      ],
+      [
+       "0,072",
+       "7,2 × 10⁻²"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Para números grandes, o expoente é positivo. Para números pequenos, o expoente é negativo."
+    },
+    {
+     "t": "passos",
+     "titulo": "Escreva 45 000 em notação científica",
+     "itens": [
+      "Coloque a vírgula para ter um número entre 1 e 10: 4,5.",
+      "Conte quantas casas a vírgula andou: 4.",
+      "Escreva 4,5 × 10⁴."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "45 000 em notação científica é:",
+     "a": [
+      "4,5 × 10⁵",
+      "4,5 × 10⁴",
+      "4,5 × 10³",
+      "45 × 10⁴"
+     ],
+     "c": 1,
+     "r": "A vírgula andou 4 casas."
+    },
+    {
+     "t": "multipla",
+     "e": "0,0032 em notação científica é:",
+     "a": [
+      "3,2 × 10³",
+      "3,2 × 10⁻²",
+      "32 × 10⁻³",
+      "3,2 × 10⁻³"
+     ],
+     "c": 3,
+     "r": "A vírgula andou 3 casas para a direita."
+    },
+    {
+     "t": "multipla",
+     "e": "10⁻² vale:",
+     "a": [
+      "0,01",
+      "−100",
+      "0,1",
+      "−20"
+     ],
+     "c": 0,
+     "r": "10⁻² = 1/100."
+    },
+    {
+     "t": "multipla",
+     "e": "10³ × 10² é igual a:",
+     "a": [
+      "10⁶",
+      "10¹",
+      "10⁵",
+      "20⁵"
+     ],
+     "c": 2,
+     "r": "Somamos os expoentes."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "7,2 × 10⁻² = 0,072.",
+       "V"
+      ],
+      [
+       "10⁰ = 0.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva 3 500 000 em notação científica.",
+     "r": "3,5 × 10⁶"
+    }
+   ]
+  },
+  {
+   "titulo": "Valor numérico de expressões algébricas",
+   "bncc": [
+    [
+     "EF08MA06",
+     "Resolver e elaborar problemas que envolvam cálculo do valor numérico de expressões algébricas, utilizando as propriedades das operações"
+    ]
+   ],
+   "aprender": [
+    "Substituir letras por números",
+    "Respeitar a ordem das operações",
+    "Resolver problemas com fórmulas"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Substituindo"
+    },
+    {
+     "t": "p",
+     "x": "Uma expressão algébrica usa letras e números. Para achar o VALOR NUMÉRICO, trocamos as letras por números dados e calculamos."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Exemplos",
+     "cab": [
+      "Expressão",
+      "Valor da letra",
+      "Cálculo",
+      "Resultado"
+     ],
+     "linhas": [
+      [
+       "3x + 2",
+       "x = 4",
+       "3 × 4 + 2",
+       "14"
+      ],
+      [
+       "a² − 2a + 1",
+       "a = 3",
+       "9 − 6 + 1",
+       "4"
+      ],
+      [
+       "5x + 7",
+       "x = −2",
+       "5 × (−2) + 7",
+       "−3"
+      ],
+      [
+       "2(b + h)",
+       "b = 5, h = 3",
+       "2 × 8",
+       "16"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Respeite a ordem: parênteses, potências, multiplicações e divisões, depois somas e subtrações."
+    },
+    {
+     "t": "h",
+     "x": "Em problemas"
+    },
+    {
+     "t": "p",
+     "x": "O perímetro de um retângulo é P = 2(b + h). Para b = 5 m e h = 3 m, P = 2 × 8 = 16 m."
+    },
+    {
+     "t": "passos",
+     "titulo": "Calcule 4a − 3b com a = 5 e b = 2",
+     "itens": [
+      "Substitua: 4 × 5 − 3 × 2.",
+      "Multiplique: 20 − 6.",
+      "Subtraia: 14."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "O valor de 3x + 2 para x = 4 é:",
+     "a": [
+      "10",
+      "24",
+      "14",
+      "12"
+     ],
+     "c": 2,
+     "r": "3 × 4 + 2 = 14."
+    },
+    {
+     "t": "multipla",
+     "e": "O valor de a² − 2a + 1 para a = 3 é:",
+     "a": [
+      "4",
+      "2",
+      "8",
+      "16"
+     ],
+     "c": 0,
+     "r": "9 − 6 + 1 = 4."
+    },
+    {
+     "t": "multipla",
+     "e": "O valor de 5x + 7 para x = −2 é:",
+     "a": [
+      "17",
+      "3",
+      "−17",
+      "−3"
+     ],
+     "c": 3,
+     "r": "−10 + 7 = −3."
+    },
+    {
+     "t": "multipla",
+     "e": "O valor de 2(b + h) para b = 5 e h = 3 é:",
+     "a": [
+      "13",
+      "16",
+      "30",
+      "11"
+     ],
+     "c": 1,
+     "r": "2 × 8 = 16."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "O valor de x² para x = −3 é 9.",
+       "V"
+      ],
+      [
+       "O valor de 2x para x = 5 é 7.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Calcule 4a − 3b para a = 5 e b = 2.",
+     "r": "14"
+    }
+   ]
+  },
+  {
+   "titulo": "Congruência de triângulos e quadriláteros",
+   "bncc": [
+    [
+     "EF08MA14",
+     "Demonstrar propriedades de quadriláteros por meio da identificação da congruência de triângulos"
+    ]
+   ],
+   "aprender": [
+    "Reconhecer os casos de congruência",
+    "Relacionar triângulos e quadriláteros",
+    "Justificar propriedades"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Triângulos congruentes"
+    },
+    {
+     "t": "p",
+     "x": "Dois triângulos são CONGRUENTES quando têm a mesma forma e o mesmo tamanho. Seus lados e ângulos correspondentes são iguais."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Casos de congruência",
+     "cab": [
+      "Caso",
+      "Condição"
+     ],
+     "linhas": [
+      [
+       "LLL",
+       "Três lados congruentes"
+      ],
+      [
+       "LAL",
+       "Dois lados e o ângulo entre eles"
+      ],
+      [
+       "ALA",
+       "Dois ângulos e o lado entre eles"
+      ],
+      [
+       "LAAo",
+       "Um lado, um ângulo adjacente e o ângulo oposto"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Três ângulos iguais (AAA) não garantem congruência: o triângulo pode ser maior ou menor."
+    },
+    {
+     "t": "h",
+     "x": "Propriedades dos quadriláteros"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Algumas propriedades",
+     "cab": [
+      "Quadrilátero",
+      "Propriedade"
+     ],
+     "linhas": [
+      [
+       "Paralelogramo",
+       "Lados opostos congruentes; diagonais se cortam no ponto médio"
+      ],
+      [
+       "Retângulo",
+       "Diagonais congruentes"
+      ],
+      [
+       "Losango",
+       "Diagonais perpendiculares"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Uma demonstração"
+    },
+    {
+     "t": "p",
+     "x": "No paralelogramo ABCD, traçamos a diagonal AC. Como AB é paralelo a CD, os ângulos BAC e DCA são alternos internos e iguais. Como AD é paralelo a BC, os ângulos ACB e CAD também são iguais. O lado AC é comum. Pelo caso ALA, os triângulos ABC e CDA são congruentes. Logo, AB = CD e BC = DA: os lados opostos são congruentes."
+    },
+    {
+     "t": "passos",
+     "titulo": "Demonstre uma propriedade",
+     "itens": [
+      "Trace uma diagonal.",
+      "Identifique os triângulos formados.",
+      "Aponte lados e ângulos iguais.",
+      "Cite o caso de congruência.",
+      "Conclua a propriedade."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual NÃO é um caso de congruência de triângulos?",
+     "a": [
+      "LAL",
+      "ALA",
+      "LLL",
+      "AAA"
+     ],
+     "c": 3,
+     "r": "Ângulos iguais não garantem o mesmo tamanho."
+    },
+    {
+     "t": "multipla",
+     "e": "No paralelogramo, os lados opostos são:",
+     "a": [
+      "sempre perpendiculares",
+      "congruentes",
+      "sempre diferentes",
+      "paralelos aos adjacentes"
+     ],
+     "c": 1,
+     "r": "Isso é demonstrado pela congruência."
+    },
+    {
+     "t": "multipla",
+     "e": "As diagonais de um retângulo são:",
+     "a": [
+      "perpendiculares sempre",
+      "paralelas",
+      "congruentes",
+      "de medidas sempre diferentes"
+     ],
+     "c": 2,
+     "r": "Retângulo tem diagonais iguais."
+    },
+    {
+     "t": "multipla",
+     "e": "As diagonais do losango são:",
+     "a": [
+      "perpendiculares",
+      "paralelas",
+      "sempre diferentes",
+      "iguais a um lado"
+     ],
+     "c": 0,
+     "r": "Cruzam-se em ângulo reto."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Triângulos congruentes têm mesma forma e mesmo tamanho.",
+       "V"
+      ],
+      [
+       "Dois triângulos com os mesmos três ângulos são sempre congruentes.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Explique por que a diagonal de um paralelogramo o divide em dois triângulos congruentes.",
+     "r": "A diagonal é lado comum e os ângulos alternos internos são iguais; pelo caso ALA, os triângulos são congruentes."
+    }
+   ]
+  },
+  {
+   "titulo": "Áreas de figuras planas",
+   "bncc": [
+    [
+     "EF08MA19",
+     "Resolver e elaborar problemas que envolvam medidas de área de figuras geométricas, utilizando expressões de cálculo de área (quadriláteros, triângulos e círculos), em situações como determinar medida de terrenos"
+    ]
+   ],
+   "aprender": [
+    "Usar as expressões de área",
+    "Calcular a área de terrenos",
+    "Resolver problemas com unidades"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Expressões de área"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Fórmulas",
+     "cab": [
+      "Figura",
+      "Área"
+     ],
+     "linhas": [
+      [
+       "Retângulo",
+       "b × h"
+      ],
+      [
+       "Paralelogramo",
+       "b × h"
+      ],
+      [
+       "Triângulo",
+       "(b × h) ÷ 2"
+      ],
+      [
+       "Trapézio",
+       "(B + b) × h ÷ 2"
+      ],
+      [
+       "Losango",
+       "(D × d) ÷ 2"
+      ],
+      [
+       "Círculo",
+       "π × r² (use π ≈ 3,14)"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Exemplos"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Calculando",
+     "cab": [
+      "Figura",
+      "Dados",
+      "Área"
+     ],
+     "linhas": [
+      [
+       "Triângulo",
+       "b = 10, h = 6",
+       "30"
+      ],
+      [
+       "Trapézio",
+       "B = 8, b = 4, h = 5",
+       "30"
+      ],
+      [
+       "Círculo",
+       "r = 10",
+       "314"
+      ],
+      [
+       "Retângulo",
+       "20 por 15",
+       "300"
+      ],
+      [
+       "Losango",
+       "D = 8, d = 6",
+       "24"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "A área se mede em unidades quadradas: m², cm². Confira a unidade antes de calcular."
+    },
+    {
+     "t": "h",
+     "x": "Terrenos"
+    },
+    {
+     "t": "p",
+     "x": "Para medir um terreno irregular, podemos dividi-lo em retângulos e triângulos, calcular cada área e somar."
+    },
+    {
+     "t": "passos",
+     "titulo": "Calcule uma área",
+     "itens": [
+      "Identifique a figura.",
+      "Escolha a expressão.",
+      "Substitua os valores.",
+      "Calcule.",
+      "Escreva a unidade."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "A área de um triângulo com base 10 m e altura 6 m é:",
+     "a": [
+      "60 m²",
+      "30 m²",
+      "16 m²",
+      "20 m²"
+     ],
+     "c": 1,
+     "r": "(10 × 6) ÷ 2 = 30."
+    },
+    {
+     "t": "multipla",
+     "e": "A área de um trapézio com B = 8, b = 4 e h = 5 é:",
+     "a": [
+      "60",
+      "20",
+      "40",
+      "30"
+     ],
+     "c": 3,
+     "r": "(8 + 4) × 5 ÷ 2 = 30."
+    },
+    {
+     "t": "multipla",
+     "e": "A área de um círculo de raio 10 cm (π ≈ 3,14) é:",
+     "a": [
+      "314 cm²",
+      "62,8 cm²",
+      "31,4 cm²",
+      "100 cm²"
+     ],
+     "c": 0,
+     "r": "3,14 × 100 = 314."
+    },
+    {
+     "t": "multipla",
+     "e": "A área de um terreno retangular de 20 m por 15 m é:",
+     "a": [
+      "35 m²",
+      "70 m²",
+      "300 m²",
+      "150 m²"
+     ],
+     "c": 2,
+     "r": "20 × 15 = 300."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "A área do losango é (D × d) ÷ 2.",
+       "V"
+      ],
+      [
+       "A área do círculo é 2 × π × r.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Um terreno em forma de trapézio tem bases de 30 m e 20 m e altura de 10 m. Qual é a área?",
+     "r": "250 m²"
+    }
+   ]
+  },
+  {
+   "titulo": "Princípio multiplicativo e probabilidade",
+   "bncc": [
+    [
+     "EF08MA22",
+     "Calcular a probabilidade de eventos, com base na construção do espaço amostral, utilizando o princípio multiplicativo, e reconhecer que a soma das probabilidades de todos os elementos do espaço amostral é igual a 1"
+    ]
+   ],
+   "aprender": [
+    "Contar possibilidades com o princípio multiplicativo",
+    "Construir o espaço amostral",
+    "Reconhecer que as probabilidades somam 1"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Princípio multiplicativo"
+    },
+    {
+     "t": "p",
+     "x": "Se uma escolha pode ser feita de m maneiras e outra de n maneiras, as duas juntas podem ser feitas de m × n maneiras."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Exemplos",
+     "cab": [
+      "Situação",
+      "Cálculo",
+      "Resultado"
+     ],
+     "linhas": [
+      [
+       "3 camisas e 4 calças",
+       "3 × 4",
+       "12 combinações"
+      ],
+      [
+       "Um dado e uma moeda",
+       "6 × 2",
+       "12 resultados"
+      ],
+      [
+       "Senha de 2 dígitos de 0 a 9",
+       "10 × 10",
+       "100 senhas"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Espaço amostral"
+    },
+    {
+     "t": "p",
+     "x": "No lançamento de duas moedas, o espaço amostral é CC, CK, KC e KK (C = cara, K = coroa). São 2 × 2 = 4 resultados igualmente prováveis. A probabilidade de duas caras é 1/4."
+    },
+    {
+     "t": "h",
+     "x": "A soma é 1"
+    },
+    {
+     "t": "p",
+     "x": "Quando todos os resultados do espaço amostral têm a mesma chance, cada um vale 1/4 no exemplo. Somando 1/4 + 1/4 + 1/4 + 1/4, obtemos 1. A soma das probabilidades de todos os resultados possíveis é sempre 1."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "A probabilidade de um evento vai de 0 (impossível) a 1 (certo)."
+    },
+    {
+     "t": "passos",
+     "titulo": "Calcule uma probabilidade",
+     "itens": [
+      "Construa o espaço amostral.",
+      "Conte os resultados favoráveis.",
+      "Divida pelo total.",
+      "Confira se a soma dá 1."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Com 3 camisas e 4 calças, quantas combinações existem?",
+     "a": [
+      "7",
+      "34",
+      "12",
+      "24"
+     ],
+     "c": 2,
+     "r": "3 × 4 = 12."
+    },
+    {
+     "t": "multipla",
+     "e": "Lançando um dado e uma moeda, quantos resultados são possíveis?",
+     "a": [
+      "12",
+      "8",
+      "2",
+      "6"
+     ],
+     "c": 0,
+     "r": "6 × 2 = 12."
+    },
+    {
+     "t": "multipla",
+     "e": "A probabilidade de duas caras em dois lançamentos de moeda é:",
+     "a": [
+      "1/2",
+      "1/3",
+      "1/8",
+      "1/4"
+     ],
+     "c": 3,
+     "r": "Um resultado favorável em quatro."
+    },
+    {
+     "t": "multipla",
+     "e": "A soma das probabilidades de todos os resultados de um espaço amostral é:",
+     "a": [
+      "0",
+      "1",
+      "2",
+      "1/2"
+     ],
+     "c": 1,
+     "r": "É sempre 1."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Dois lançamentos de moeda têm 4 resultados possíveis.",
+       "V"
+      ],
+      [
+       "A probabilidade de um evento pode ser −0,5.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Uma lanchonete tem 4 sucos e 3 sanduíches. Quantos combos de um suco e um sanduíche existem?",
+     "r": "12"
+    }
+   ]
+  },
+  {
+   "titulo": "Potenciação e radiciação",
+   "bncc": [
+    [
+     "EF08MA02",
+     "Resolver e elaborar problemas usando a relação entre potenciação e radiciação, para representar uma raiz como potência de expoente fracionário"
+    ]
+   ],
+   "aprender": [
+    "Relacionar potência e raiz",
+    "Escrever raízes como potências com expoente fracionário",
+    "Calcular com expoentes fracionários"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "A raiz como potência"
+    },
+    {
+     "t": "p",
+     "x": "A radiciação é a operação inversa da potenciação. Como 3² = 9, dizemos que √9 = 3. Como 2³ = 8, a raiz cúbica de 8 é 2."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Raízes e potências",
+     "cab": [
+      "Raiz",
+      "Potência de expoente fracionário",
+      "Valor"
+     ],
+     "linhas": [
+      [
+       "√9",
+       "9^(1/2)",
+       "3"
+      ],
+      [
+       "∛8",
+       "8^(1/3)",
+       "2"
+      ],
+      [
+       "√16",
+       "16^(1/2)",
+       "4"
+      ],
+      [
+       "∛27",
+       "27^(1/3)",
+       "3"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Regra geral"
+    },
+    {
+     "t": "p",
+     "x": "A raiz de índice n de a é a^(1/n). Em geral, a^(m/n) é a raiz de índice n de a elevado a m. Por exemplo, 4^(3/2) = (√4)³ = 2³ = 8. E 27^(2/3) = (∛27)² = 3² = 9."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "O denominador do expoente é o índice da raiz; o numerador é a potência."
+    },
+    {
+     "t": "passos",
+     "titulo": "Calcule 8^(2/3)",
+     "itens": [
+      "O denominador 3 indica raiz cúbica: ∛8 = 2.",
+      "O numerador 2 indica elevar ao quadrado.",
+      "2² = 4.",
+      "Logo, 8^(2/3) = 4."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "√25 é igual a:",
+     "a": [
+      "12,5",
+      "625",
+      "10",
+      "5"
+     ],
+     "c": 3,
+     "r": "5² = 25."
+    },
+    {
+     "t": "multipla",
+     "e": "√16 escrita como potência é:",
+     "a": [
+      "16^2",
+      "16^(1/2)",
+      "16^(−2)",
+      "2^16"
+     ],
+     "c": 1,
+     "r": "Raiz quadrada = expoente 1/2."
+    },
+    {
+     "t": "multipla",
+     "e": "8^(1/3) é igual a:",
+     "a": [
+      "8/3",
+      "24",
+      "2",
+      "3"
+     ],
+     "c": 2,
+     "r": "A raiz cúbica de 8 é 2."
+    },
+    {
+     "t": "multipla",
+     "e": "4^(3/2) é igual a:",
+     "a": [
+      "8",
+      "6",
+      "16",
+      "2"
+     ],
+     "c": 0,
+     "r": "(√4)³ = 2³ = 8."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "√a = a^(1/2).",
+       "V"
+      ],
+      [
+       "A raiz cúbica de 27 é 9.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Calcule 27^(2/3).",
+     "r": "9"
+    }
+   ]
+  }
+ ]
+}

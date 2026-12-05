@@ -1,0 +1,793 @@
+{
+ "tipo": "aluno",
+ "serie": "2º ano",
+ "etapa": "Ensino Fundamental · Anos iniciais",
+ "materia": "Matemática",
+ "titulo": "Números, medidas e acaso",
+ "subtitulo": "Apostila de estudo · Matemática · 2º ano",
+ "apresentacao": "Olá! Esta apostila de Matemática foi feita para você estudar com calma, em casa ou na escola. Cada capítulo mostra o que você vai aprender, traz explicações curtas, atividades com materiais simples e exercícios para treinar. As respostas ficam no final, para você ou um adulto conferir. Use lápis, régua, tampinhas e o que mais tiver em casa. Vamos descobrir como os números ajudam a entender o mundo!",
+ "capitulos": [
+  {
+   "titulo": "Números até 999 e o valor de cada algarismo",
+   "bncc": [
+    [
+     "EF02MA01",
+     "Comparar e ordenar números naturais (até a ordem de centenas) pela compreensão de características do sistema de numeração decimal"
+    ]
+   ],
+   "aprender": [
+    "Ler e escrever números até 999",
+    "Entender centena, dezena e unidade",
+    "Comparar e ordenar números"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Centena, dezena e unidade"
+    },
+    {
+     "t": "p",
+     "x": "Um número com três algarismos tem CENTENAS, DEZENAS e UNIDADES. Veja o 345: 3 centenas (300), 4 dezenas (40) e 5 unidades (5)."
+    },
+    {
+     "t": "tabela",
+     "titulo": "O número 345",
+     "cab": [
+      "Centenas",
+      "Dezenas",
+      "Unidades"
+     ],
+     "linhas": [
+      [
+       "3",
+       "4",
+       "5"
+      ],
+      [
+       "300",
+       "40",
+       "5"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "O zero também tem valor"
+    },
+    {
+     "t": "p",
+     "x": "No número 205, o zero mostra que não há dezenas. Se tirarmos o zero, o número muda: 25 não é 205!"
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Cada algarismo vale mais ou menos conforme sua posição. Por isso falamos em valor posicional."
+    },
+    {
+     "t": "h",
+     "x": "Comparando números"
+    },
+    {
+     "t": "p",
+     "x": "Para comparar dois números, começamos pelas centenas. Quem tem mais centenas é maior. Se forem iguais, comparamos as dezenas e depois as unidades. Exemplo: 482 é maior que 478, porque têm as mesmas centenas e as dezenas são 8 e 7."
+    },
+    {
+     "t": "passos",
+     "titulo": "Como comparar 356 e 365",
+     "itens": [
+      "Compare as centenas: 3 e 3 são iguais.",
+      "Compare as dezenas: 5 e 6.",
+      "6 é maior que 5.",
+      "Então 365 é maior que 356."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "No número 345, o algarismo 4 vale:",
+     "a": [
+      "4",
+      "40",
+      "400",
+      "45"
+     ],
+     "c": 1,
+     "r": "O 4 está nas dezenas: 4 dezenas, ou seja, 40."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual número é maior?",
+     "a": [
+      "478",
+      "399",
+      "407",
+      "482"
+     ],
+     "c": 3,
+     "r": "482 é o maior entre as opções."
+    },
+    {
+     "t": "multipla",
+     "e": "O número 205 se lê:",
+     "a": [
+      "duzentos e cinco",
+      "vinte e cinco",
+      "dois mil e cinco",
+      "duzentos e cinquenta"
+     ],
+     "c": 0,
+     "r": "205 se lê duzentos e cinco."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "No número 300 há 3 centenas.",
+       "V"
+      ],
+      [
+       "25 é igual a 205.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva o número que tem 2 centenas, 3 dezenas e 6 unidades.",
+     "r": "236"
+    }
+   ]
+  },
+  {
+   "titulo": "Sequências de números",
+   "bncc": [
+    [
+     "EF02MA09",
+     "Construir sequências de números naturais em ordem crescente ou decrescente a partir de um número qualquer, utilizando uma regularidade estabelecida"
+    ]
+   ],
+   "aprender": [
+    "Continuar sequências crescentes",
+    "Continuar sequências decrescentes",
+    "Descobrir a regra"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Sequências"
+    },
+    {
+     "t": "p",
+     "x": "Uma SEQUÊNCIA é uma lista de números em ordem. Alguns aumentam (crescente) e outros diminuem (decrescente)."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Exemplos de sequências",
+     "cab": [
+      "Sequência",
+      "Regra"
+     ],
+     "linhas": [
+      [
+       "2, 4, 6, 8, 10",
+       "Aumenta de 2 em 2"
+      ],
+      [
+       "50, 45, 40, 35",
+       "Diminui de 5 em 5"
+      ],
+      [
+       "100, 200, 300",
+       "Aumenta de 100 em 100"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Achando a regra"
+    },
+    {
+     "t": "p",
+     "x": "Para achar a regra, veja a diferença entre os números vizinhos. Em 5, 10, 15, 20, a regra é somar 5."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Também podemos começar em qualquer número! Por exemplo: 7, 9, 11, 13 começa no 7 e soma 2."
+    },
+    {
+     "t": "h",
+     "x": "Sequências que diminuem"
+    },
+    {
+     "t": "p",
+     "x": "Em 30, 27, 24, 21, a regra é tirar 3. Cada número é 3 a menos que o anterior."
+    },
+    {
+     "t": "passos",
+     "titulo": "Crie uma sequência",
+     "itens": [
+      "Escolha um número para começar.",
+      "Escolha uma regra: somar ou tirar.",
+      "Escreva 5 números.",
+      "Peça a um colega para continuar."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual é o próximo número: 5, 10, 15, 20, __?",
+     "a": [
+      "22",
+      "30",
+      "25",
+      "21"
+     ],
+     "c": 2,
+     "r": "A regra é somar 5. 20 + 5 = 25."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual é a regra de 100, 90, 80, 70?",
+     "a": [
+      "Somar 10",
+      "Tirar 5",
+      "Tirar 10",
+      "Somar 20"
+     ],
+     "c": 2,
+     "r": "A cada passo tiramos 10."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Em 2, 4, 6, 8 a regra é somar 2.",
+       "V"
+      ],
+      [
+       "Uma sequência só pode começar no zero.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete a sequência: 10, 20, 30, __, 50.",
+     "r": "40"
+    },
+    {
+     "t": "aberta",
+     "e": "Invente uma sequência que comece no 12 e some 3. Escreva 5 números.",
+     "r": "12, 15, 18, 21, 24"
+    }
+   ]
+  },
+  {
+   "titulo": "Onde estou? Pontos de referência e mudanças de direção",
+   "bncc": [
+    [
+     "EF02MA12",
+     "Identificar e registrar a localização e os deslocamentos de pessoas e de objetos no espaço, considerando mais de um ponto de referência, e indicar as mudanças de direção e de sentido"
+    ]
+   ],
+   "aprender": [
+    "Usar pontos de referência",
+    "Indicar direção e sentido",
+    "Descrever caminhos"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Pontos de referência"
+    },
+    {
+     "t": "p",
+     "x": "PONTO DE REFERÊNCIA é um lugar ou objeto conhecido que ajuda a dizer onde algo está. Por exemplo: a padaria fica perto da praça."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Palavras para descrever lugares",
+     "cab": [
+      "Palavra",
+      "Exemplo"
+     ],
+     "linhas": [
+      [
+       "Perto de",
+       "A escola fica perto da praça"
+      ],
+      [
+       "Entre",
+       "O banco fica entre a padaria e a farmácia"
+      ],
+      [
+       "Em frente a",
+       "A pracinha fica em frente à igreja"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Direção e sentido"
+    },
+    {
+     "t": "p",
+     "x": "Quando seguimos um caminho, podemos virar à direita ou à esquerda, seguir em frente ou voltar. Isso muda a direção e o sentido."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Os aplicativos de mapas usam os mesmos pontos de referência para guiar as pessoas."
+    },
+    {
+     "t": "h",
+     "x": "Descrevendo um caminho"
+    },
+    {
+     "t": "p",
+     "x": "Exemplo: Saia da porta da sala, vire à direita, ande até o final do corredor, vire à esquerda e entre no pátio."
+    },
+    {
+     "t": "passos",
+     "titulo": "Crie o caminho da sua casa até a padaria",
+     "itens": [
+      "Escolha um ponto de partida.",
+      "Escolha um ponto de chegada.",
+      "Use pontos de referência, como uma praça.",
+      "Diga onde virar à direita ou à esquerda."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "O que é um ponto de referência?",
+     "a": [
+      "Um lugar conhecido que ajuda a localizar algo",
+      "Um número",
+      "Uma cor",
+      "Um jogo"
+     ],
+     "c": 0,
+     "r": "Ponto de referência ajuda a dizer onde algo está."
+    },
+    {
+     "t": "multipla",
+     "e": "Se você vira à direita e depois à esquerda, você:",
+     "a": [
+      "não mudou de direção",
+      "pulou",
+      "voltou para casa necessariamente",
+      "mudou de direção duas vezes"
+     ],
+     "c": 3,
+     "r": "Cada virada muda a direção."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Podemos usar mais de um ponto de referência.",
+       "V"
+      ],
+      [
+       "Virar à direita é o mesmo que virar à esquerda.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: a padaria fica __________ da praça (perto ou longe).",
+     "r": "perto"
+    },
+    {
+     "t": "aberta",
+     "e": "Descreva o caminho da porta da sua sala até o banheiro.",
+     "r": "Resposta pessoal. Deve ter pontos de referência e viradas."
+    }
+   ]
+  },
+  {
+   "titulo": "Medindo comprimentos: metro, centímetro e milímetro",
+   "bncc": [
+    [
+     "EF02MA16",
+     "Estimar, medir e comparar comprimentos de lados de salas e de polígonos, utilizando unidades de medida não padronizadas e padronizadas (metro, centímetro e milímetro)"
+    ]
+   ],
+   "aprender": [
+    "Medir com palmos e passos",
+    "Medir com régua em centímetros",
+    "Conhecer metro e milímetro"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Medidas não padronizadas"
+    },
+    {
+     "t": "p",
+     "x": "Podemos medir com o palmo, o pé ou o passo. Mas o palmo de um adulto é maior que o de uma criança. Por isso as medidas mudam de pessoa para pessoa."
+    },
+    {
+     "t": "h",
+     "x": "Medidas padronizadas"
+    },
+    {
+     "t": "p",
+     "x": "Para todos medirem igual, usamos o METRO, o CENTÍMETRO e o MILÍMETRO. Usamos a régua, a trena e a fita métrica."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Unidades de comprimento",
+     "cab": [
+      "Unidade",
+      "Símbolo",
+      "Relação"
+     ],
+     "linhas": [
+      [
+       "Metro",
+       "m",
+       "1 m = 100 cm"
+      ],
+      [
+       "Centímetro",
+       "cm",
+       "1 cm = 10 mm"
+      ],
+      [
+       "Milímetro",
+       "mm",
+       "O menor traço da régua"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "A régua de 30 cm tem 300 milímetros!"
+    },
+    {
+     "t": "h",
+     "x": "Contorno de uma figura"
+    },
+    {
+     "t": "p",
+     "x": "O contorno de um retângulo é a soma dos comprimentos de todos os lados. Se um retângulo tem lados de 3 cm e 2 cm, o contorno é 3 + 2 + 3 + 2 = 10 cm."
+    },
+    {
+     "t": "passos",
+     "titulo": "Meça o seu caderno",
+     "itens": [
+      "Pegue uma régua.",
+      "Coloque o zero no começo do caderno.",
+      "Leia o número onde o caderno termina.",
+      "Escreva a medida com cm."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Quantos centímetros tem 1 metro?",
+     "a": [
+      "10",
+      "100",
+      "1000",
+      "1"
+     ],
+     "c": 1,
+     "r": "1 metro tem 100 centímetros."
+    },
+    {
+     "t": "multipla",
+     "e": "Quantos milímetros tem 1 centímetro?",
+     "a": [
+      "100",
+      "1",
+      "1000",
+      "10"
+     ],
+     "c": 3,
+     "r": "1 cm tem 10 mm."
+    },
+    {
+     "t": "multipla",
+     "e": "O contorno de um retângulo de lados 3 cm e 2 cm é:",
+     "a": [
+      "5 cm",
+      "10 cm",
+      "6 cm",
+      "12 cm"
+     ],
+     "c": 1,
+     "r": "3 + 2 + 3 + 2 = 10 cm."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "O palmo de pessoas diferentes tem o mesmo tamanho.",
+       "F"
+      ],
+      [
+       "A régua mede em centímetros.",
+       "V"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Meça o comprimento do seu lápis e escreva em centímetros.",
+     "r": "Resposta pessoal, em cm."
+    }
+   ]
+  },
+  {
+   "titulo": "O acaso: muito provável, pouco provável, improvável e impossível",
+   "bncc": [
+    [
+     "EF02MA21",
+     "Classificar resultados de eventos cotidianos aleatórios como pouco prováveis, muito prováveis, improváveis e impossíveis"
+    ]
+   ],
+   "aprender": [
+    "Classificar a chance de um evento",
+    "Usar as palavras certas",
+    "Dar exemplos do dia a dia"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "O que é provável?"
+    },
+    {
+     "t": "p",
+     "x": "Alguns acontecimentos são muito possíveis. Outros são raros. Outros nunca acontecem. Usamos palavras para falar da chance de cada um."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Classificando eventos",
+     "cab": [
+      "Palavra",
+      "Quer dizer",
+      "Exemplo"
+     ],
+     "linhas": [
+      [
+       "Muito provável",
+       "Acontece quase sempre",
+       "Fazer calor no verão"
+      ],
+      [
+       "Pouco provável",
+       "Acontece poucas vezes",
+       "Nevar em uma cidade quente"
+      ],
+      [
+       "Improvável",
+       "Acontece raramente",
+       "Ganhar um prêmio grande no sorteio"
+      ],
+      [
+       "Impossível",
+       "Nunca acontece",
+       "Uma pessoa voar sem ajuda"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Quando jogamos um dado, qualquer número de 1 a 6 pode sair. Não dá para ter certeza!"
+    },
+    {
+     "t": "h",
+     "x": "Pense nas chances"
+    },
+    {
+     "t": "p",
+     "x": "Em uma sacola com 9 bolas vermelhas e 1 azul, é muito provável tirar uma bola vermelha. Tirar uma bola azul é pouco provável."
+    },
+    {
+     "t": "passos",
+     "titulo": "Faça o experimento",
+     "itens": [
+      "Coloque 5 bolinhas vermelhas e 1 azul em um saco.",
+      "Tire uma bolinha sem olhar.",
+      "Anote a cor e coloque de volta.",
+      "Repita 10 vezes.",
+      "Conte quantas vezes saiu cada cor."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual é impossível?",
+     "a": [
+      "Chover amanhã",
+      "Fazer calor no verão",
+      "Um gato falar como gente",
+      "Sair o número 3 no dado"
+     ],
+     "c": 2,
+     "r": "Gatos não falam como gente."
+    },
+    {
+     "t": "multipla",
+     "e": "Em uma sacola com 9 bolas vermelhas e 1 azul, tirar uma azul é:",
+     "a": [
+      "pouco provável",
+      "muito provável",
+      "certo",
+      "impossível"
+     ],
+     "c": 0,
+     "r": "Há só uma azul entre dez bolas."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Fazer calor no verão é muito provável.",
+       "V"
+      ],
+      [
+       "No dado, só pode sair o número 1.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: o que nunca acontece é __________.",
+     "r": "impossível"
+    },
+    {
+     "t": "aberta",
+     "e": "Dê um exemplo de algo muito provável e de algo impossível.",
+     "r": "Resposta pessoal."
+    }
+   ]
+  },
+  {
+   "titulo": "Estimando e contando quantidades",
+   "bncc": [
+    [
+     "EF02MA02",
+     "Fazer estimativas por meio de estratégias diversas a respeito da quantidade de objetos de coleções e registrar o resultado da contagem desses objetos (até 1000 unidades)"
+    ]
+   ],
+   "aprender": [
+    "Fazer estimativas",
+    "Contar de 10 em 10 e de 100 em 100",
+    "Registrar a contagem"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Adivinhar com atenção"
+    },
+    {
+     "t": "p",
+     "x": "ESTIMAR é dizer um valor aproximado, perto do resultado. Para estimar, olhamos o monte de objetos e comparamos com uma quantidade que já sabemos."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Estratégias para contar",
+     "cab": [
+      "Estratégia",
+      "Como fazer"
+     ],
+     "linhas": [
+      [
+       "Grupos de 10",
+       "Fazer grupos de 10 e contar: 10, 20, 30"
+      ],
+      [
+       "Grupos de 100",
+       "Juntar 10 grupos de 10"
+      ],
+      [
+       "Estimativa",
+       "Comparar com uma quantidade conhecida"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Contando coleções grandes"
+    },
+    {
+     "t": "p",
+     "x": "Para contar 120 tampinhas, podemos formar 12 grupos de 10 e contar de 10 em 10: 10, 20, ... até 120."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Cada 10 dezenas formam uma centena. 10 grupos de 10 formam 100!"
+    },
+    {
+     "t": "h",
+     "x": "Registrando"
+    },
+    {
+     "t": "p",
+     "x": "Depois de contar, anotamos o resultado com números. Exemplo: 120 tampinhas. Também podemos desenhar os grupos."
+    },
+    {
+     "t": "passos",
+     "titulo": "Conte uma coleção",
+     "itens": [
+      "Escolha uma coleção de objetos pequenos.",
+      "Faça uma estimativa.",
+      "Forme grupos de 10.",
+      "Conte os grupos.",
+      "Anote o resultado e compare com a estimativa."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Quantos grupos de 10 formam 100?",
+     "a": [
+      "5",
+      "10",
+      "20",
+      "100"
+     ],
+     "c": 1,
+     "r": "10 grupos de 10 formam 100."
+    },
+    {
+     "t": "multipla",
+     "e": "Contando de 10 em 10: 10, 20, 30, __. Qual é o próximo?",
+     "a": [
+      "35",
+      "31",
+      "50",
+      "40"
+     ],
+     "c": 3,
+     "r": "Somamos 10: 40."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Estimar é dizer um valor perto do resultado.",
+       "V"
+      ],
+      [
+       "Para contar muitas coisas, é melhor não formar grupos.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: 12 grupos de 10 formam __________.",
+     "r": "120"
+    },
+    {
+     "t": "aberta",
+     "e": "Estime quantas folhas tem em um caderno. Depois conte e compare.",
+     "r": "Resposta pessoal."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,763 @@
+{
+ "tipo": "aluno",
+ "serie": "1º ano",
+ "etapa": "Ensino Fundamental · Anos iniciais",
+ "materia": "Matemática",
+ "titulo": "Números e formas no dia a dia",
+ "subtitulo": "Apostila de estudo · Matemática · 1º ano",
+ "apresentacao": "Olá! Esta apostila de Matemática foi feita para você aprender os números, as formas e as medidas. Cada capítulo mostra o que você vai aprender, traz explicações curtas, atividades para fazer com materiais simples e exercícios. As respostas ficam no final, para você ou um adulto conferir. Use tampinhas, lápis e objetos da casa para ajudar. Leia com calma e peça ajuda sempre que precisar!",
+ "capitulos": [
+  {
+   "titulo": "Números no dia a dia",
+   "bncc": [
+    [
+     "EF01MA01",
+     "Utilizar números naturais como indicador de quantidade ou de ordem e reconhecer números como código"
+    ]
+   ],
+   "aprender": [
+    "Usar números para contar",
+    "Usar números para mostrar a ordem",
+    "Perceber números que são códigos, como o telefone"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Para que servem os números?"
+    },
+    {
+     "t": "p",
+     "x": "Os números estão em todo lugar! Eles servem para CONTAR quantas coisas existem, para dizer a ORDEM e também para identificar, como um CÓDIGO."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Três usos dos números",
+     "cab": [
+      "Uso",
+      "Exemplo"
+     ],
+     "linhas": [
+      [
+       "Quantidade",
+       "Tenho 3 lápis"
+      ],
+      [
+       "Ordem",
+       "Fui o 2º da fila"
+      ],
+      [
+       "Código",
+       "O número do telefone da casa"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Números que contam"
+    },
+    {
+     "t": "p",
+     "x": "Quando contamos, falamos um número para cada objeto: um, dois, três... O último número que falamos mostra QUANTOS objetos existem."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "O número do seu telefone não serve para contar. Ele é um código que ajuda a ligar para você!"
+    },
+    {
+     "t": "h",
+     "x": "Números que mostram a ordem"
+    },
+    {
+     "t": "p",
+     "x": "Em uma fila, quem está na frente é o 1º, o próximo é o 2º, depois o 3º. Esses números dizem quem vem antes e quem vem depois."
+    },
+    {
+     "t": "passos",
+     "titulo": "Vamos contar",
+     "itens": [
+      "Pegue 5 tampinhas.",
+      "Coloque uma ao lado da outra.",
+      "Aponte para cada uma e fale um número.",
+      "Diga quantas tampinhas existem."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual número mostra uma quantidade?",
+     "a": [
+      "Moro na casa 12",
+      "Tenho 4 bolinhas",
+      "Fui o 3º da fila",
+      "Ligue para 9 9999"
+     ],
+     "c": 1,
+     "r": "4 bolinhas mostra QUANTIDADE."
+    },
+    {
+     "t": "multipla",
+     "e": "Em uma fila, quem está na frente é o...",
+     "a": [
+      "3º",
+      "5º",
+      "10º",
+      "1º"
+     ],
+     "c": 3,
+     "r": "Quem está na frente é o 1º."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "O número do telefone é um código.",
+       "V"
+      ],
+      [
+       "Números só servem para contar.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: o último número que falamos ao contar mostra a __________.",
+     "r": "quantidade"
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva um número que está na sua casa ou na sua escola e diga para que ele serve.",
+     "r": "Resposta pessoal. Ex.: o número da sala de aula, que serve para identificar."
+    }
+   ]
+  },
+  {
+   "titulo": "Padrões e sequências",
+   "bncc": [
+    [
+     "EF01MA09",
+     "Organizar e ordenar objetos familiares ou representações por figuras, por meio de atributos, tais como cor, forma e medida"
+    ]
+   ],
+   "aprender": [
+    "O que é um padrão",
+    "Continuar uma sequência",
+    "Organizar objetos por cor, forma e tamanho"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Padrões que se repetem"
+    },
+    {
+     "t": "p",
+     "x": "Um PADRÃO é algo que se repete sempre do mesmo jeito. Veja: vermelho, azul, vermelho, azul... O que vem depois? Vermelho!"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Sequências",
+     "cab": [
+      "Sequência",
+      "O que vem depois?"
+     ],
+     "linhas": [
+      [
+       "Quadrado, círculo, quadrado, círculo",
+       "Quadrado"
+      ],
+      [
+       "1, 2, 3, 4",
+       "5"
+      ],
+      [
+       "Grande, pequeno, grande, pequeno",
+       "Grande"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Organizando por atributos"
+    },
+    {
+     "t": "p",
+     "x": "Atributos são as características de um objeto: COR, FORMA e TAMANHO. Podemos organizar os objetos juntando os que têm o mesmo atributo."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Os padrões aparecem no piso, na roupa, na natureza e na música!"
+    },
+    {
+     "t": "h",
+     "x": "Ordenando"
+    },
+    {
+     "t": "p",
+     "x": "Também podemos colocar os objetos em ordem, do menor para o maior ou do mais claro para o mais escuro."
+    },
+    {
+     "t": "passos",
+     "titulo": "Faça uma sequência",
+     "itens": [
+      "Pegue tampinhas de duas cores.",
+      "Coloque uma azul e uma amarela.",
+      "Repita: azul, amarela, azul, amarela.",
+      "Peça a um colega para dizer a próxima cor."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Na sequência azul, amarelo, azul, amarelo, qual é a próxima cor?",
+     "a": [
+      "Azul",
+      "Amarelo",
+      "Verde",
+      "Vermelho"
+     ],
+     "c": 0,
+     "r": "O padrão se repete e vem AZUL."
+    },
+    {
+     "t": "multipla",
+     "e": "Na sequência 2, 4, 6, 8, qual é o próximo número?",
+     "a": [
+      "9",
+      "7",
+      "10",
+      "12"
+     ],
+     "c": 2,
+     "r": "Os números aumentam de 2 em 2. Depois do 8 vem o 10."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Cor, forma e tamanho são atributos.",
+       "V"
+      ],
+      [
+       "Um padrão nunca se repete.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: cor, forma e tamanho são __________ dos objetos.",
+     "r": "atributos"
+    },
+    {
+     "t": "aberta",
+     "e": "Invente uma sequência com duas cores e desenhe.",
+     "r": "Resposta pessoal. A sequência deve ter um padrão que se repete."
+    }
+   ]
+  },
+  {
+   "titulo": "Onde está? Direita, esquerda, na frente e atrás",
+   "bncc": [
+    [
+     "EF01MA11",
+     "Descrever a localização de pessoas e de objetos no espaço em relação à sua própria posição"
+    ]
+   ],
+   "aprender": [
+    "Usar direita e esquerda",
+    "Usar na frente e atrás",
+    "Descrever onde as coisas estão"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Onde está o objeto?"
+    },
+    {
+     "t": "p",
+     "x": "Para dizer onde alguma coisa está, usamos palavras como DIREITA, ESQUERDA, NA FRENTE e ATRÁS. Elas mostram o lugar das coisas em relação a você."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Palavras de lugar",
+     "cab": [
+      "Palavra",
+      "Quer dizer"
+     ],
+     "linhas": [
+      [
+       "À direita",
+       "Do lado da mão direita"
+      ],
+      [
+       "À esquerda",
+       "Do lado da mão esquerda"
+      ],
+      [
+       "Na frente",
+       "Perto de onde você olha"
+      ],
+      [
+       "Atrás",
+       "Do lado das suas costas"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Para saber qual é a direita, lembre: é o lado da mão que você usa para escrever, se você for destro."
+    },
+    {
+     "t": "h",
+     "x": "Seu corpo é o ponto de partida"
+    },
+    {
+     "t": "p",
+     "x": "Quando você muda de lugar, o que estava na direita pode ficar na esquerda. Por isso dizemos sempre: em relação a mim."
+    },
+    {
+     "t": "passos",
+     "titulo": "Brincadeira da direita e da esquerda",
+     "itens": [
+      "Levante a mão direita.",
+      "Levante a mão esquerda.",
+      "Dê um passo na frente.",
+      "Dê um passo para trás.",
+      "Diga o que está à sua direita."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual mão você usa para escrever, se for destro?",
+     "a": [
+      "A direita",
+      "A esquerda",
+      "Nenhuma",
+      "As duas ao mesmo tempo"
+     ],
+     "c": 0,
+     "r": "Quem é destro escreve com a mão direita."
+    },
+    {
+     "t": "multipla",
+     "e": "Quem está atrás de você?",
+     "a": [
+      "Quem está na sua frente",
+      "Quem está sentado no teto",
+      "Quem está nas suas costas",
+      "Ninguém"
+     ],
+     "c": 2,
+     "r": "Atrás é o lado das suas costas."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Direita e esquerda dependem de onde a pessoa está.",
+       "V"
+      ],
+      [
+       "Atrás é a mesma coisa que na frente.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: o lado da mão que não é a direita é a __________.",
+     "r": "esquerda"
+    },
+    {
+     "t": "aberta",
+     "e": "Diga o que está à sua direita agora.",
+     "r": "Resposta pessoal."
+    }
+   ]
+  },
+  {
+   "titulo": "Comparando comprimentos, pesos e capacidades",
+   "bncc": [
+    [
+     "EF01MA15",
+     "Comparar comprimentos, capacidades ou massas, utilizando termos como mais alto, mais baixo, mais comprido, mais curto, mais pesado, mais leve, cabe mais, cabe menos"
+    ]
+   ],
+   "aprender": [
+    "Comparar tamanhos",
+    "Comparar o que é mais pesado e mais leve",
+    "Comparar o que cabe mais e o que cabe menos"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Comprido ou curto?"
+    },
+    {
+     "t": "p",
+     "x": "Para comparar o comprimento de dois objetos, colocamos um ao lado do outro, com o início no mesmo lugar. O que passa mais é o MAIS COMPRIDO. O outro é o MAIS CURTO."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Palavras para comparar",
+     "cab": [
+      "Medida",
+      "Palavras"
+     ],
+     "linhas": [
+      [
+       "Comprimento",
+       "mais comprido, mais curto, mais alto, mais baixo"
+      ],
+      [
+       "Massa",
+       "mais pesado, mais leve"
+      ],
+      [
+       "Capacidade",
+       "cabe mais, cabe menos"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Pesado ou leve?"
+    },
+    {
+     "t": "p",
+     "x": "Uma pedra é mais PESADA que uma pena. Uma pena é mais LEVE que uma pedra. Para comparar, podemos pegar um objeto em cada mão e sentir."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Uma balança de dois pratos fica mais baixa do lado do objeto mais pesado!"
+    },
+    {
+     "t": "h",
+     "x": "Cabe mais ou cabe menos?"
+    },
+    {
+     "t": "p",
+     "x": "Um balde cabe mais água que um copo. Um copo cabe menos água que um balde. Isso é capacidade."
+    },
+    {
+     "t": "passos",
+     "titulo": "Compare dois objetos",
+     "itens": [
+      "Pegue um lápis e uma borracha.",
+      "Coloque os dois lado a lado.",
+      "Diga qual é mais comprido.",
+      "Pegue um objeto em cada mão.",
+      "Diga qual é mais pesado."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual é mais leve?",
+     "a": [
+      "Uma pena",
+      "Uma pedra",
+      "Um tijolo",
+      "Um balde cheio"
+     ],
+     "c": 0,
+     "r": "A pena é mais leve."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual cabe mais água?",
+     "a": [
+      "Um copo",
+      "Uma colher",
+      "Uma tampinha",
+      "Um balde"
+     ],
+     "c": 3,
+     "r": "O balde cabe mais água."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Para comparar comprimentos, os objetos ficam lado a lado.",
+       "V"
+      ],
+      [
+       "Uma pedra é mais leve que uma pena.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: o objeto que passa mais é o mais __________.",
+     "r": "comprido"
+    },
+    {
+     "t": "aberta",
+     "e": "Escolha dois objetos da sua casa e diga qual é o mais pesado.",
+     "r": "Resposta pessoal."
+    }
+   ]
+  },
+  {
+   "titulo": "Vai acontecer? Talvez? Nunca?",
+   "bncc": [
+    [
+     "EF01MA20",
+     "Classificar eventos envolvendo o acaso, tais como acontecerá com certeza, talvez aconteça e é impossível acontecer"
+    ]
+   ],
+   "aprender": [
+    "Classificar o que acontece com certeza",
+    "Classificar o que talvez aconteça",
+    "Reconhecer o que é impossível"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "O acaso no dia a dia"
+    },
+    {
+     "t": "p",
+     "x": "Algumas coisas acontecem com CERTEZA. Outras TALVEZ aconteçam. E outras são IMPOSSÍVEIS."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Certeza, talvez ou impossível",
+     "cab": [
+      "Situação",
+      "Classificação"
+     ],
+     "linhas": [
+      [
+       "O Sol vai nascer amanhã",
+       "Certeza"
+      ],
+      [
+       "Vai chover amanhã",
+       "Talvez"
+      ],
+      [
+       "Um gato falar como gente",
+       "Impossível"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "O tempo é difícil de saber com certeza. Por isso a previsão do tempo diz talvez!"
+    },
+    {
+     "t": "h",
+     "x": "Pense com cuidado"
+    },
+    {
+     "t": "p",
+     "x": "Antes de falar se algo é certo, talvez ou impossível, pense: já aconteceu antes? Pode acontecer? Nunca pode acontecer?"
+    },
+    {
+     "t": "passos",
+     "titulo": "Vamos classificar",
+     "itens": [
+      "Escute uma frase.",
+      "Pense se pode acontecer.",
+      "Diga: CERTEZA, TALVEZ ou IMPOSSÍVEL.",
+      "Explique por quê."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "O que acontece com certeza?",
+     "a": [
+      "Chove todo dia",
+      "O dia vira noite",
+      "Um peixe voa",
+      "A bola ri"
+     ],
+     "c": 1,
+     "r": "Depois do dia vem a noite, sempre."
+    },
+    {
+     "t": "multipla",
+     "e": "O que é impossível?",
+     "a": [
+      "Chover amanhã",
+      "Eu comer lanche",
+      "Um passarinho cantar",
+      "Uma pedra nadar como peixe"
+     ],
+     "c": 3,
+     "r": "Pedras não nadam como peixes."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Talvez significa que pode ou não acontecer.",
+       "V"
+      ],
+      [
+       "Tudo o que pensamos acontece com certeza.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: o que pode ou não acontecer, ou seja, __________.",
+     "r": "talvez"
+    },
+    {
+     "t": "aberta",
+     "e": "Diga uma coisa que talvez aconteça amanhã.",
+     "r": "Resposta pessoal. Ex.: chover."
+    }
+   ]
+  },
+  {
+   "titulo": "Contando de muitas formas",
+   "bncc": [
+    [
+     "EF01MA02",
+     "Contar de maneira exata ou aproximada, utilizando diferentes estratégias como o pareamento e outros agrupamentos"
+    ]
+   ],
+   "aprender": [
+    "Contar de um em um",
+    "Contar fazendo grupos",
+    "Comparar quantidades com pareamento"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Contar bem"
+    },
+    {
+     "t": "p",
+     "x": "Quando temos muitas coisas, podemos contar de um jeito mais fácil. Podemos fazer GRUPOS. Por exemplo, grupos de 2, de 5 ou de 10."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Contar com grupos",
+     "cab": [
+      "Grupos",
+      "Como contar"
+     ],
+     "linhas": [
+      [
+       "3 grupos de 2",
+       "2, 4, 6"
+      ],
+      [
+       "2 grupos de 5",
+       "5, 10"
+      ],
+      [
+       "1 grupo de 10 e 3 sozinhos",
+       "10, 11, 12, 13"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Pareamento"
+    },
+    {
+     "t": "p",
+     "x": "PAREAR é colocar um objeto do lado do outro. Se cada criança tem um lápis e nenhum lápis sobra, então existem tantas crianças quanto lápis."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Contar aproximado também ajuda. Se vemos um monte de bolinhas, podemos dizer quase 20, ou perto de 20."
+    },
+    {
+     "t": "h",
+     "x": "Estimando"
+    },
+    {
+     "t": "p",
+     "x": "Antes de contar, podemos adivinhar quantas coisas existem. Depois contamos e vemos se chegamos perto."
+    },
+    {
+     "t": "passos",
+     "titulo": "Conte tampinhas",
+     "itens": [
+      "Pegue 12 tampinhas.",
+      "Faça grupos de 2.",
+      "Conte os grupos: 2, 4, 6, 8, 10, 12.",
+      "Diga quantas tampinhas existem."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Contando de 2 em 2: 2, 4, 6, 8, __. Qual vem depois?",
+     "a": [
+      "9",
+      "10",
+      "11",
+      "7"
+     ],
+     "c": 1,
+     "r": "De 2 em 2, depois do 8 vem o 10."
+    },
+    {
+     "t": "multipla",
+     "e": "Se cada criança tem um lápis e nenhum sobra, existem...",
+     "a": [
+      "mais lápis que crianças",
+      "menos lápis que crianças",
+      "tantas crianças quanto lápis",
+      "nenhum lápis"
+     ],
+     "c": 2,
+     "r": "Cada criança tem um lápis."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Contar em grupos ajuda a contar mais rápido.",
+       "V"
+      ],
+      [
+       "Estimar é contar exatamente.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: colocar um objeto ao lado do outro é __________.",
+     "r": "parear"
+    },
+    {
+     "t": "aberta",
+     "e": "Conte quantos amigos ou familiares moram na sua casa. Escreva o número.",
+     "r": "Resposta pessoal."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "serie": "1ª série EM",
+ "materia": "Computação",
+ "titulo": "Reutilizando partes de soluções",
+ "bncc": [
+  "EM13CO01"
+ ],
+ "duracao": "50 min",
+ "objetivos": [
+  "Explorar soluções existentes e identificar partes reutilizáveis",
+  "Adaptar e combinar partes para resolver um novo problema",
+  "Reconhecer o valor da reutilização e do crédito às fontes"
+ ],
+ "materiais": [
+  "Trechos de algoritmos em pseudocódigo ou blocos prontos",
+  "Computador (opcional)",
+  "Papel e lápis",
+  "Quadro de comparação"
+ ],
+ "etapas": [
+  {
+   "nome": "Para que reinventar?",
+   "min": 10,
+   "texto": "A professora pergunta: quando você faz uma receita, usa partes de outras? Introduz a ideia de reutilização de soluções."
+  },
+  {
+   "nome": "Combinando soluções",
+   "min": 25,
+   "texto": "Em duplas, os alunos recebem dois algoritmos prontos (calcular a média e verificar aprovação) e criam um terceiro (média e mensagem de aprovação ou reprovação) reaproveitando as partes. Testam com 3 casos."
+  },
+  {
+   "nome": "Pensando no uso responsável",
+   "min": 10,
+   "texto": "A turma discute: o que muda quando reutilizamos algo de outra pessoa? Falam de licenças abertas e de dar crédito."
+  },
+  {
+   "nome": "Fechamento",
+   "min": 5,
+   "texto": "Cada dupla diz qual parte reaproveitou e o que precisou adaptar."
+  }
+ ],
+ "avaliacao": "Observar se o aluno reutiliza corretamente partes de soluções, adapta o que for necessário e testa o resultado.",
+ "adaptacao": "Para alunos com dificuldade, fornecer partes mais simples. Para quem avança, propor modularizar o próprio código em funções.",
+ "casa": "Pensar em uma tarefa do dia a dia que sempre repete passos e listar as partes que poderiam ser reaproveitadas."
+}

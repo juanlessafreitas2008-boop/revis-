@@ -1,0 +1,75 @@
+{
+ "colecao": "Nuvi Livros",
+ "faixa": "Leitura · 1º e 2º ano",
+ "titulo": "O gato Fofo e a bola",
+ "resumo": "Um gato brinca com uma bola e a perde debaixo do sofá.",
+ "blocos": [
+  {
+   "t": "texto",
+   "titulo": null,
+   "paragrafos": [
+    "O gato Fofo viu uma bola vermelha.",
+    "Ele pulou na bola. Pof!",
+    "A bola rolou pela sala.",
+    "Fofo correu atrás da bola.",
+    "A bola entrou debaixo do sofá.",
+    "Fofo miou: “Miau! Cadê a bola?”",
+    "A menina Ana viu e pegou a bola com uma vassoura.",
+    "Fofo pulou de alegria e brincou de novo."
+   ]
+  },
+  {
+   "t": "palavras",
+   "titulo": "Palavras da história",
+   "itens": [
+    "GATO",
+    "BOLA",
+    "SOFÁ",
+    "MIAU"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "De que cor era a bola?",
+   "alternativas": [
+    "Azul",
+    "Vermelha",
+    "Verde",
+    "Amarela"
+   ],
+   "correta": 1,
+   "titulo": "Vamos conversar?"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Onde a bola entrou?",
+   "alternativas": [
+    "Debaixo do sofá",
+    "Na caixa",
+    "No quintal",
+    "Na mesa"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem ajudou o Fofo?",
+   "alternativas": [
+    "Ana",
+    "O pai",
+    "A vovó",
+    "O cachorro"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe o gato Fofo com a bola.",
+   "altura": 55
+  }
+ ],
+ "turmas": [
+  "1º ano",
+  "2º ano"
+ ]
+}

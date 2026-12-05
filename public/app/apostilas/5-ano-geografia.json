@@ -1,0 +1,957 @@
+{
+ "tipo": "aluno",
+ "serie": "5º ano",
+ "etapa": "Ensino Fundamental · Anos iniciais",
+ "materia": "Geografia",
+ "titulo": "População, cidades e trabalho",
+ "subtitulo": "Apostila de estudo · Geografia · 5º ano",
+ "apresentacao": "Olá! Esta apostila de Geografia ajuda você a entender como a população muda, quais são as desigualdades sociais, como as cidades crescem, como a tecnologia transforma o trabalho e como ler mapas e imagens de satélite. Leia, pesquise dados do seu estado e converse com a família. Cada capítulo tem tabelas, atividades e exercícios. Boa investigação!",
+ "capitulos": [
+  {
+   "titulo": "Dinâmica populacional",
+   "bncc": [
+    [
+     "EF05GE01",
+     "Descrever e analisar dinâmicas populacionais na Unidade da Federação em que vive, estabelecendo relações entre migrações e condições de infraestrutura"
+    ]
+   ],
+   "aprender": [
+    "Entender como a população muda",
+    "Relacionar migração e infraestrutura",
+    "Ler dados populacionais"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "População e suas mudanças"
+    },
+    {
+     "t": "p",
+     "x": "A população de um lugar muda ao longo do tempo. Ela cresce quando nascem mais pessoas do que morrem e quando chegam migrantes. Diminui quando muita gente se muda para outros lugares."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Conceitos",
+     "cab": [
+      "Termo",
+      "Significado"
+     ],
+     "linhas": [
+      [
+       "Natalidade",
+       "Número de nascimentos"
+      ],
+      [
+       "Mortalidade",
+       "Número de mortes"
+      ],
+      [
+       "Migração",
+       "Mudança de pessoas de um lugar a outro"
+      ],
+      [
+       "Densidade demográfica",
+       "Número de habitantes por quilômetro quadrado"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Migração e infraestrutura"
+    },
+    {
+     "t": "p",
+     "x": "Quando muitas pessoas chegam a um lugar, são necessários mais escolas, hospitais, moradias, transporte e saneamento. Se a INFRAESTRUTURA não acompanha o crescimento, surgem problemas, como falta de moradia, trânsito e filas nos serviços."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Migração e serviços",
+     "cab": [
+      "Situação",
+      "Efeito possível"
+     ],
+     "linhas": [
+      [
+       "Chegada de muitos migrantes",
+       "Mais demanda por escolas e moradia"
+      ],
+      [
+       "Saída de muita gente",
+       "Perda de trabalhadores e de consumidores"
+      ],
+      [
+       "Cidade bem planejada",
+       "Serviços acompanham o crescimento"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "O IBGE é o órgão que realiza o Censo, pesquisa que conta a população do Brasil."
+    },
+    {
+     "t": "passos",
+     "titulo": "Pesquise o seu estado",
+     "itens": [
+      "Descubra a população do seu estado no site do IBGE.",
+      "Veja se cresceu nos últimos anos.",
+      "Descubra de onde chegam migrantes.",
+      "Anote qual serviço mais precisa crescer."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "O que é natalidade?",
+     "a": [
+      "O número de mortes",
+      "O número de nascimentos",
+      "O número de casas",
+      "O número de rios"
+     ],
+     "c": 1,
+     "r": "Natalidade = nascimentos."
+    },
+    {
+     "t": "multipla",
+     "e": "O que é densidade demográfica?",
+     "a": [
+      "Número de escolas",
+      "Número de árvores",
+      "Altura dos prédios",
+      "Habitantes por quilômetro quadrado"
+     ],
+     "c": 3,
+     "r": "Relaciona população e área."
+    },
+    {
+     "t": "multipla",
+     "e": "O que pode ocorrer quando muita gente chega a um lugar sem planejamento?",
+     "a": [
+      "Falta de moradia e filas nos serviços",
+      "Mais silêncio",
+      "Menos trânsito",
+      "Menos pessoas"
+     ],
+     "c": 0,
+     "r": "A infraestrutura pode não acompanhar."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "O IBGE realiza o Censo.",
+       "V"
+      ],
+      [
+       "A população nunca muda.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: a mudança de pessoas de um lugar para outro chama-se __________.",
+     "r": "migração"
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva um problema causado pela chegada de muitas pessoas sem planejamento.",
+     "r": "Ex.: falta de moradia, escolas lotadas."
+    }
+   ]
+  },
+  {
+   "titulo": "Diferenças étnico-raciais, étnico-culturais e desigualdades",
+   "bncc": [
+    [
+     "EF05GE02",
+     "Identificar diferenças étnico-raciais e étnico-culturais e desigualdades sociais entre grupos em diferentes territórios"
+    ]
+   ],
+   "aprender": [
+    "Reconhecer a diversidade da população",
+    "Entender o que são desigualdades sociais",
+    "Valorizar o respeito e a igualdade"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "A diversidade da população"
+    },
+    {
+     "t": "p",
+     "x": "A população brasileira é formada por pessoas de muitas origens: indígenas, afrodescendentes, europeus, asiáticos e outros povos. Há diferenças ÉTNICO-RACIAIS, ligadas à ascendência e à cor, e ÉTNICO-CULTURAIS, ligadas a língua, costumes e tradições."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Raça não é ciência biológica, mas as diferenças de cor e origem existem na sociedade e merecem respeito."
+    },
+    {
+     "t": "h",
+     "x": "Desigualdades sociais"
+    },
+    {
+     "t": "p",
+     "x": "DESIGUALDADE SOCIAL é a diferença de acesso a direitos e oportunidades, como renda, educação, saúde, moradia e trabalho. Em muitos lugares, certos grupos têm menos acesso do que outros, por razões históricas."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Áreas onde há desigualdade",
+     "cab": [
+      "Área",
+      "Exemplo de desigualdade"
+     ],
+     "linhas": [
+      [
+       "Renda",
+       "Salários muito diferentes"
+      ],
+      [
+       "Educação",
+       "Dificuldade de acesso à escola de qualidade"
+      ],
+      [
+       "Saúde",
+       "Pouco acesso a postos e hospitais"
+      ],
+      [
+       "Moradia",
+       "Famílias sem casa adequada"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Respeito e igualdade"
+    },
+    {
+     "t": "p",
+     "x": "Combater o racismo e o preconceito é um dever de todos. Políticas públicas buscam garantir direitos iguais, como cotas, programas sociais e proteção às terras indígenas e quilombolas."
+    },
+    {
+     "t": "passos",
+     "titulo": "Observe seu território",
+     "itens": [
+      "Anote os grupos que vivem no seu bairro.",
+      "Pense em que serviços cada região tem.",
+      "Converse sobre o que pode ser mais justo."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "O que são desigualdades sociais?",
+     "a": [
+      "Diferenças de altura",
+      "Diferenças de cor de cabelo",
+      "Diferenças de acesso a direitos e oportunidades",
+      "Diferenças de gosto musical"
+     ],
+     "c": 2,
+     "r": "Falam de acesso."
+    },
+    {
+     "t": "multipla",
+     "e": "O que significa diversidade étnico-cultural?",
+     "a": [
+      "Variedade de clima",
+      "Variedade de relevo",
+      "Variedade de línguas, costumes e tradições",
+      "Variedade de rios"
+     ],
+     "c": 2,
+     "r": "É variedade cultural."
+    },
+    {
+     "t": "multipla",
+     "e": "O que devemos fazer diante do racismo?",
+     "a": [
+      "Combatê-lo e respeitar todas as pessoas",
+      "Ignorar",
+      "Repetir",
+      "Rir"
+     ],
+     "c": 0,
+     "r": "Racismo é crime e deve ser combatido."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "O acesso à educação pode ser desigual entre grupos.",
+       "V"
+      ],
+      [
+       "A diversidade enfraquece a sociedade.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: a diferença de acesso a direitos entre grupos chama-se __________ social.",
+     "r": "desigualdade"
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva uma atitude contra o preconceito.",
+     "r": "Ex.: respeitar e acolher quem é diferente."
+    }
+   ]
+  },
+  {
+   "titulo": "Território, redes e urbanização",
+   "bncc": [
+    [
+     "EF05GE03",
+     "Identificar as formas e funções das cidades e analisar as mudanças sociais, econômicas e ambientais provocadas pelo seu crescimento"
+    ]
+   ],
+   "aprender": [
+    "Conhecer as formas e funções das cidades",
+    "Entender a urbanização",
+    "Analisar os impactos do crescimento"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Formas e funções das cidades"
+    },
+    {
+     "t": "p",
+     "x": "As cidades têm diferentes FORMAS, isto é, jeitos de ser organizadas e construídas, e diferentes FUNÇÕES, o que fazem. Algumas são industriais, outras comerciais, turísticas, portuárias ou administrativas."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Funções",
+     "cab": [
+      "Função",
+      "Exemplo de atividade"
+     ],
+     "linhas": [
+      [
+       "Industrial",
+       "Fábricas e produção"
+      ],
+      [
+       "Comercial",
+       "Lojas, mercados e feiras"
+      ],
+      [
+       "Portuária",
+       "Entrada e saída de mercadorias por navios"
+      ],
+      [
+       "Turística",
+       "Hotéis, praias, museus"
+      ],
+      [
+       "Administrativa",
+       "Sedes de governo"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Urbanização"
+    },
+    {
+     "t": "p",
+     "x": "URBANIZAÇÃO é o crescimento das cidades e da população urbana. Ela traz empregos e serviços, mas também desafios."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Impactos do crescimento",
+     "cab": [
+      "Área",
+      "Impacto"
+     ],
+     "linhas": [
+      [
+       "Social",
+       "Desigualdade, falta de moradia, violência"
+      ],
+      [
+       "Econômica",
+       "Mais empregos, mais comércio"
+      ],
+      [
+       "Ambiental",
+       "Mais lixo, poluição do ar e da água, perda de áreas verdes"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Redes"
+    },
+    {
+     "t": "p",
+     "x": "As cidades se conectam por redes de transporte, comunicação, energia e comércio. Isso forma uma rede urbana, em que cidades grandes e pequenas dependem umas das outras."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Cidades bem planejadas têm transporte público, áreas verdes e moradia para todos."
+    },
+    {
+     "t": "passos",
+     "titulo": "Descubra a função da sua cidade",
+     "itens": [
+      "Liste as principais atividades.",
+      "Dê um nome à função principal.",
+      "Pense em um problema e uma solução."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "O que é urbanização?",
+     "a": [
+      "O crescimento das cidades e da população urbana",
+      "A formação de florestas",
+      "A criação de rios",
+      "O fim das cidades"
+     ],
+     "c": 0,
+     "r": "Urbanizar é crescer."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual função tem uma cidade com grande porto?",
+     "a": [
+      "Portuária",
+      "Turística apenas",
+      "Agrícola apenas",
+      "Nenhuma"
+     ],
+     "c": 0,
+     "r": "O porto recebe navios."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual é um impacto ambiental do crescimento urbano?",
+     "a": [
+      "Mais florestas sempre",
+      "Menos carros sempre",
+      "Mais chuva sempre",
+      "Mais lixo e poluição"
+     ],
+     "c": 3,
+     "r": "São efeitos ambientais comuns."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Cidades podem ser conectadas por redes de transporte.",
+       "V"
+      ],
+      [
+       "Todas as cidades têm a mesma função.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: o crescimento das cidades chama-se __________.",
+     "r": "urbanização"
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva uma função da sua cidade e um desafio dela.",
+     "r": "Resposta pessoal."
+    }
+   ]
+  },
+  {
+   "titulo": "Trabalho e inovação tecnológica",
+   "bncc": [
+    [
+     "EF05GE05",
+     "Identificar e comparar as mudanças dos tipos de trabalho e desenvolvimento tecnológico na agropecuária, na indústria, no comércio e nos serviços"
+    ]
+   ],
+   "aprender": [
+    "Conhecer os setores da economia",
+    "Comparar o trabalho antes e hoje",
+    "Entender como a tecnologia muda as profissões"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Setores da economia"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Os setores",
+     "cab": [
+      "Setor",
+      "O que faz",
+      "Exemplos"
+     ],
+     "linhas": [
+      [
+       "Agropecuária",
+       "Produz alimentos e matérias-primas",
+       "Agricultor, pecuarista"
+      ],
+      [
+       "Indústria",
+       "Transforma matérias-primas em produtos",
+       "Operário, engenheiro"
+      ],
+      [
+       "Comércio",
+       "Vende produtos",
+       "Vendedor, comerciante"
+      ],
+      [
+       "Serviços",
+       "Realizam atividades para as pessoas",
+       "Professor, médico, motorista"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Tecnologia e trabalho"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Antes e agora",
+     "cab": [
+      "Setor",
+      "Antes",
+      "Hoje"
+     ],
+     "linhas": [
+      [
+       "Agropecuária",
+       "Arado e enxada",
+       "Tratores, colheitadeiras e drones"
+      ],
+      [
+       "Indústria",
+       "Trabalho manual",
+       "Máquinas e robôs"
+      ],
+      [
+       "Comércio",
+       "Venda só na loja",
+       "Compras pela internet"
+      ],
+      [
+       "Serviços",
+       "Atendimento no balcão",
+       "Aplicativos e atendimento digital"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A tecnologia aumenta a produção e cria novas profissões. Mas algumas funções deixam de existir. Por isso, aprender continuamente é importante."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Nem todos os lugares têm o mesmo acesso à tecnologia. Isso influencia o trabalho e a renda."
+    },
+    {
+     "t": "passos",
+     "titulo": "Entreviste um trabalhador",
+     "itens": [
+      "Escolha um adulto que trabalha.",
+      "Pergunte como era o trabalho antes e como é hoje.",
+      "Anote o que mudou com a tecnologia."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual setor produz alimentos?",
+     "a": [
+      "O comércio",
+      "A agropecuária",
+      "Os serviços",
+      "O turismo"
+     ],
+     "c": 1,
+     "r": "Produz alimentos e matérias-primas."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual setor transforma matéria-prima em produto?",
+     "a": [
+      "O comércio",
+      "A agricultura",
+      "Os serviços",
+      "A indústria"
+     ],
+     "c": 3,
+     "r": "A indústria transforma."
+    },
+    {
+     "t": "multipla",
+     "e": "O que mudou no comércio com a internet?",
+     "a": [
+      "Acabaram as lojas",
+      "As compras podem ser feitas online",
+      "Todos pararam de comprar",
+      "Nada mudou"
+     ],
+     "c": 1,
+     "r": "Surgiu o comércio digital."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "A tecnologia pode criar novas profissões.",
+       "V"
+      ],
+      [
+       "A tecnologia nunca afeta o trabalho.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: o professor trabalha no setor de __________.",
+     "r": "serviços"
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva uma mudança no trabalho causada pela tecnologia.",
+     "r": "Ex.: tratores no campo ou compras pela internet."
+    }
+   ]
+  },
+  {
+   "titulo": "Mapas e imagens de satélite",
+   "bncc": [
+    [
+     "EF05GE08",
+     "Analisar transformações de paisagens nas cidades, comparando sequência de fotografias, fotografias aéreas e imagens de satélite de épocas diferentes"
+    ]
+   ],
+   "aprender": [
+    "Conhecer tipos de imagem do espaço",
+    "Comparar imagens de épocas diferentes",
+    "Perceber as transformações da paisagem"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Olhar a cidade de cima"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Tipos de imagem",
+     "cab": [
+      "Imagem",
+      "Como é obtida",
+      "O que mostra"
+     ],
+     "linhas": [
+      [
+       "Fotografia",
+       "Câmera no chão",
+       "A paisagem de perto"
+      ],
+      [
+       "Fotografia aérea",
+       "Avião ou drone",
+       "O lugar visto do alto"
+      ],
+      [
+       "Imagem de satélite",
+       "Satélite em órbita",
+       "Grandes áreas da Terra"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Comparar épocas"
+    },
+    {
+     "t": "p",
+     "x": "Ao comparar imagens do mesmo lugar em épocas diferentes, é possível ver mudanças: ruas novas, prédios, áreas verdes, rios e desmatamento."
+    },
+    {
+     "t": "tabela",
+     "titulo": "O que observar",
+     "cab": [
+      "Elemento",
+      "Pergunta"
+     ],
+     "linhas": [
+      [
+       "Áreas verdes",
+       "Aumentaram ou diminuíram?"
+      ],
+      [
+       "Construções",
+       "Surgiram novos bairros?"
+      ],
+      [
+       "Rios e lagos",
+       "Mudaram de forma?"
+      ],
+      [
+       "Ruas e estradas",
+       "Foram abertas novas vias?"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Hoje existem programas de mapas na internet que mostram imagens de satélite e permitem comparar épocas."
+    },
+    {
+     "t": "passos",
+     "titulo": "Analise uma sequência",
+     "itens": [
+      "Peça fotos antigas de um lugar.",
+      "Compare com uma foto atual.",
+      "Liste três mudanças.",
+      "Escreva o que causou cada uma."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Como é feita uma imagem de satélite?",
+     "a": [
+      "Por uma câmera de mão",
+      "Por desenho",
+      "Por um satélite em órbita",
+      "Por um barco"
+     ],
+     "c": 2,
+     "r": "É feita do espaço."
+    },
+    {
+     "t": "multipla",
+     "e": "O que a fotografia aérea mostra?",
+     "a": [
+      "O lugar visto de cima",
+      "O lugar visto de baixo",
+      "Só o céu",
+      "Só o mar"
+     ],
+     "c": 0,
+     "r": "É tirada do alto."
+    },
+    {
+     "t": "multipla",
+     "e": "Para que comparar imagens de épocas diferentes?",
+     "a": [
+      "Para pintar",
+      "Para perceber as transformações",
+      "Para dormir",
+      "Para brincar"
+     ],
+     "c": 1,
+     "r": "Mostra as mudanças."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Imagens de satélite mostram grandes áreas.",
+       "V"
+      ],
+      [
+       "As paisagens nunca mudam.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: a imagem feita de avião ou drone é a fotografia __________.",
+     "r": "aérea"
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva duas mudanças que você pode perceber ao comparar imagens antigas e atuais de uma cidade.",
+     "r": "Ex.: mais prédios e menos áreas verdes."
+    }
+   ]
+  },
+  {
+   "titulo": "Representação das cidades e do espaço urbano",
+   "bncc": [
+    [
+     "EF05GE09",
+     "Estabelecer conexões e hierarquias entre diferentes cidades, utilizando mapas temáticos e representações gráficas"
+    ]
+   ],
+   "aprender": [
+    "Ler mapas temáticos",
+    "Entender a hierarquia das cidades",
+    "Usar gráficos para representar dados"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Mapas temáticos"
+    },
+    {
+     "t": "p",
+     "x": "MAPAS TEMÁTICOS mostram um tema específico, como população, clima, rios, rodovias ou economia. As cores e símbolos da legenda ajudam a entender o tema."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Exemplos",
+     "cab": [
+      "Mapa temático",
+      "O que mostra"
+     ],
+     "linhas": [
+      [
+       "De população",
+       "Quantas pessoas vivem em cada lugar"
+      ],
+      [
+       "De rodovias",
+       "As estradas que ligam as cidades"
+      ],
+      [
+       "De relevo",
+       "Altitudes"
+      ],
+      [
+       "De clima",
+       "Tipos de clima"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Hierarquia das cidades"
+    },
+    {
+     "t": "p",
+     "x": "As cidades se organizam em HIERARQUIA. Cidades pequenas dependem de cidades maiores, que oferecem mais serviços, como hospitais especializados, universidades e aeroportos. No topo, ficam as grandes metrópoles."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Níveis",
+     "cab": [
+      "Nível",
+      "Exemplo de função"
+     ],
+     "linhas": [
+      [
+       "Pequena cidade",
+       "Comércio e serviços básicos"
+      ],
+      [
+       "Cidade média",
+       "Hospital, faculdade, comércio mais variado"
+      ],
+      [
+       "Metrópole",
+       "Aeroporto, grandes empresas, centros de pesquisa"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Gráficos e tabelas ajudam a comparar dados, como o número de habitantes de cada cidade."
+    },
+    {
+     "t": "passos",
+     "titulo": "Construa um gráfico",
+     "itens": [
+      "Pesquise a população de três cidades da região.",
+      "Faça um gráfico de barras.",
+      "Compare e escreva qual é a maior."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "O que é um mapa temático?",
+     "a": [
+      "Um mapa sem legenda",
+      "Um mapa de brinquedo",
+      "Um desenho livre",
+      "Um mapa que mostra um tema específico"
+     ],
+     "c": 3,
+     "r": "Foca em um assunto."
+    },
+    {
+     "t": "multipla",
+     "e": "O que a legenda explica?",
+     "a": [
+      "Os símbolos e as cores do mapa",
+      "Os nomes dos autores",
+      "A idade do mapa",
+      "O clima"
+     ],
+     "c": 0,
+     "r": "Ela ajuda a ler."
+    },
+    {
+     "t": "multipla",
+     "e": "O que há em uma metrópole?",
+     "a": [
+      "Só serviços básicos",
+      "Nenhum serviço",
+      "Serviços variados e de grande porte",
+      "Só plantações"
+     ],
+     "c": 2,
+     "r": "Metrópoles têm muitos serviços."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Cidades pequenas costumam depender de cidades maiores para alguns serviços.",
+       "V"
+      ],
+      [
+       "Todas as cidades têm os mesmos serviços.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: um mapa que mostra a população é um mapa __________.",
+     "r": "temático"
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva um serviço que sua cidade não tem e que você precisa buscar em outra.",
+     "r": "Resposta pessoal."
+    }
+   ]
+  }
+ ]
+}

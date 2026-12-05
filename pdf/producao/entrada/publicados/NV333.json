@@ -1,0 +1,78 @@
+{
+ "colecao": "Nuvi Leituras",
+ "faixa": "Alfabetização · 1º ano",
+ "titulo": "Contando sílabas com palmas",
+ "resumo": "Perceber as sílabas das palavras batendo palmas e contar quantas sílabas cada palavra tem.",
+ "blocos": [
+  {
+   "t": "palavras",
+   "titulo": "Bata uma palma para cada pedacinho da palavra",
+   "itens": [
+    "SOL",
+    "BOLA",
+    "SAPATO",
+    "BORBOLETA"
+   ]
+  },
+  {
+   "t": "frases",
+   "titulo": "Exemplos",
+   "itens": [
+    "SOL: 1 palma.",
+    "BOLA: BO-LA, 2 palmas.",
+    "SAPATO: SA-PA-TO, 3 palmas."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas palmas você bate para a palavra GATO?",
+   "alternativas": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas sílabas tem a palavra SAPATO?",
+   "alternativas": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas sílabas tem a palavra BORBOLETA?",
+   "alternativas": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Separe as sílabas da palavra JANELA:",
+   "resposta": "JA-NE-LA",
+   "linha": true
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe uma coisa que tem 3 sílabas no nome.",
+   "altura": 45
+  },
+  {
+   "t": "dica",
+   "texto": "Bata palmas junto com a criança, uma palma para cada pedaço da palavra, falando devagar. Faça com os nomes da família: cada palma é uma sílaba."
+  }
+ ],
+ "turmas": [
+  "1º ano"
+ ]
+}

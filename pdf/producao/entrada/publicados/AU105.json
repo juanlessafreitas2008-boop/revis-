@@ -1,0 +1,44 @@
+{
+ "serie": "7º ano",
+ "materia": "Computação",
+ "titulo": "Registros e listas na programação",
+ "bncc": [
+  "EF07CO01"
+ ],
+ "duracao": "50 min",
+ "objetivos": [
+  "Descrever informações usando registros e matrizes unidimensionais (listas)",
+  "Automatizar uma tarefa simples em uma linguagem de programação em blocos ou em pseudocódigo",
+  "Testar e corrigir a solução"
+ ],
+ "materiais": [
+  "Computador ou celular com Scratch ou editor de blocos (opcional)",
+  "Papel e lápis para pseudocódigo",
+  "Fichas de dados de alunos fictícios"
+ ],
+ "etapas": [
+  {
+   "nome": "Descrevendo um aluno",
+   "min": 10,
+   "texto": "A professora mostra a ficha de um aluno fictício com nome, idade e nota e explica que isso é um registro. Uma lista de 5 notas é uma matriz unidimensional."
+  },
+  {
+   "nome": "Automatizando",
+   "min": 25,
+   "texto": "Em duplas, os alunos escrevem (em blocos ou pseudocódigo) um programa que percorre a lista de 5 notas e calcula a média. Executam à mão com um exemplo e conferem o resultado."
+  },
+  {
+   "nome": "Teste e correção",
+   "min": 10,
+   "texto": "As duplas trocam programas e testam com outros valores, corrigindo erros que aparecerem."
+  },
+  {
+   "nome": "Fechamento",
+   "min": 5,
+   "texto": "A turma discute por que usar registros e listas torna a solução mais organizada."
+  }
+ ],
+ "avaliacao": "Observar se o aluno descreve um registro, usa uma lista e produz um programa que calcula corretamente a média em um teste.",
+ "adaptacao": "Para alunos com dificuldade, trabalhar com 3 notas e pseudocódigo guiado. Para quem avança, acrescentar a nota máxima.",
+ "casa": "Criar o registro de um amigo ou familiar com 4 campos e escrever os passos para listar três deles."
+}

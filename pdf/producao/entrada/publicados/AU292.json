@@ -1,0 +1,45 @@
+{
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "titulo": "Probabilidade em experimentos sucessivos",
+ "bncc": [
+  "EM13MAT312"
+ ],
+ "duracao": "50 min",
+ "objetivos": [
+  "Calcular probabilidades de eventos em experimentos aleatórios sucessivos",
+  "Distinguir com reposição e sem reposição",
+  "Usar diagramas de árvore"
+ ],
+ "materiais": [
+  "Urna com bolas coloridas (3 vermelhas e 2 azuis)",
+  "Papel e lápis",
+  "Calculadora",
+  "Quadro"
+ ],
+ "etapas": [
+  {
+   "nome": "Duas retiradas",
+   "min": 10,
+   "texto": "A professora pergunta: se retirarmos duas bolas de uma urna com 3 vermelhas e 2 azuis, qual a chance de ambas serem vermelhas?"
+  },
+  {
+   "nome": "Calculando",
+   "min": 25,
+   "texto": "Em duplas, os alunos usam a árvore: sem reposição, P = 3/5 · 2/4 = 6/20 = 3/10; com reposição, P = 3/5 · 3/5 = 9/25. Calculam também a chance de duas caras seguidas em uma moeda (1/4). Simulam 20 retiradas e comparam."
+  },
+  {
+   "nome": "Elaborando",
+   "min": 10,
+   "texto": "Cada dupla cria um problema de experimento sucessivo e o resolve."
+  },
+  {
+   "nome": "Fechamento",
+   "min": 5,
+   "texto": "A turma explica a diferença entre com e sem reposição."
+  }
+ ],
+ "avaliacao": "Observar se o aluno usa a árvore e a multiplicação das probabilidades, distinguindo com e sem reposição.",
+ "adaptacao": "Para alunos com dificuldade, simular com bolas reais. Para quem avança, calcular a chance de pelo menos um evento.",
+ "casa": "Simular em casa 20 retiradas de duas meias de uma gaveta com 3 pretas e 2 brancas e comparar com a probabilidade."
+}

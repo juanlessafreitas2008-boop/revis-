@@ -1,0 +1,805 @@
+{
+ "tipo": "aluno",
+ "serie": "1º ano",
+ "etapa": "Ensino Fundamental · Anos iniciais",
+ "materia": "Português",
+ "titulo": "Aprendendo a ler e escrever",
+ "subtitulo": "Apostila de estudo · Português · 1º ano",
+ "apresentacao": "Olá! Esta apostila foi feita para você aprender a ler e a escrever no seu ritmo. Cada capítulo mostra o que você vai aprender, traz textos curtos, atividades e exercícios. As palavras importantes estão escritas com LETRAS GRANDES. As respostas ficam no final, para você ou um adulto conferir. Leia com calma e peça ajuda sempre que precisar. Vamos descobrir o mundo das letras e das palavras!",
+ "capitulos": [
+  {
+   "titulo": "Como se lê: da esquerda para a direita",
+   "bncc": [
+    [
+     "EF01LP01",
+     "Reconhecer que textos são lidos e escritos da esquerda para a direita e de cima para baixo"
+    ]
+   ],
+   "aprender": [
+    "Por onde começar a ler",
+    "Que a leitura vai da esquerda para a direita",
+    "Que a leitura desce de linha em linha"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Ler tem um caminho"
+    },
+    {
+     "t": "p",
+     "x": "Quando lemos, os olhos seguem um caminho. Começamos no canto de CIMA, do lado ESQUERDO da página. Depois vamos para a DIREITA."
+    },
+    {
+     "t": "p",
+     "x": "Quando a linha acaba, descemos para a linha de baixo. Então voltamos para o lado esquerdo e seguimos de novo."
+    },
+    {
+     "t": "tabela",
+     "titulo": "O caminho da leitura",
+     "cab": [
+      "Passo",
+      "O que fazer"
+     ],
+     "linhas": [
+      [
+       "1",
+       "Começar em cima"
+      ],
+      [
+       "2",
+       "Ir da esquerda para a direita"
+      ],
+      [
+       "3",
+       "Descer para a próxima linha"
+      ],
+      [
+       "4",
+       "Voltar para a esquerda"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "O dedo ajuda! Muita gente aprende a ler passando o dedo embaixo das palavras, devagar. Vá apontando e falando."
+    },
+    {
+     "t": "h",
+     "x": "Palavras e espaços"
+    },
+    {
+     "t": "p",
+     "x": "Entre uma PALAVRA e outra existe um espacinho. O espaço mostra onde uma palavra termina e a outra começa."
+    },
+    {
+     "t": "passos",
+     "titulo": "Vamos treinar o caminho",
+     "itens": [
+      "Pegue um livro de historinhas.",
+      "Abra na primeira página.",
+      "Passe o dedo na primeira linha, da esquerda para a direita.",
+      "Desça o dedo para a segunda linha.",
+      "Conte quantas linhas você leu."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Por qual lado começamos a ler uma linha?",
+     "a": [
+      "Pelo lado direito",
+      "Pelo lado esquerdo",
+      "Pelo meio",
+      "Pelo final da página"
+     ],
+     "c": 1,
+     "r": "Começamos pelo lado ESQUERDO e vamos para a direita."
+    },
+    {
+     "t": "multipla",
+     "e": "Depois que a linha acaba, para onde vamos?",
+     "a": [
+      "Para a linha de cima",
+      "Para outro livro",
+      "Para a capa",
+      "Para a linha de baixo"
+     ],
+     "c": 3,
+     "r": "Descemos para a linha de baixo."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Lemos da esquerda para a direita.",
+       "V"
+      ],
+      [
+       "Lemos de baixo para cima.",
+       "F"
+      ],
+      [
+       "Entre as palavras existe um espaço.",
+       "V"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: lemos da __________ para a direita.",
+     "r": "esquerda"
+    },
+    {
+     "t": "aberta",
+     "e": "Pegue um livro e passe o dedo na primeira linha. Conte para um adulto o que você viu.",
+     "r": "Resposta pessoal. A criança deve mostrar o caminho da esquerda para a direita."
+    }
+   ]
+  },
+  {
+   "titulo": "Sons e letras",
+   "bncc": [
+    [
+     "EF01LP02",
+     "Escrever palavras e frases de forma alfabética, com letras que representem fonemas"
+    ]
+   ],
+   "aprender": [
+    "Que cada som da fala tem uma letra",
+    "Escrever palavras com o som que ouvimos",
+    "Escrever frases curtas"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Falar tem sons, escrever tem letras"
+    },
+    {
+     "t": "p",
+     "x": "Quando falamos, fazemos SONS. Quando escrevemos, usamos LETRAS para mostrar esses sons."
+    },
+    {
+     "t": "p",
+     "x": "A palavra BOLA tem quatro sons: B, O, L, A. Então escrevemos quatro letras."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Letras que começam as palavras",
+     "cab": [
+      "Palavra",
+      "Primeira letra"
+     ],
+     "linhas": [
+      [
+       "BANANA",
+       "B"
+      ],
+      [
+       "GATO",
+       "G"
+      ],
+      [
+       "SOL",
+       "S"
+      ],
+      [
+       "CASA",
+       "C"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Algumas letras têm o mesmo som! Por exemplo, a letra S e a letra Z podem ter o mesmo som no meio das palavras, como em CASA."
+    },
+    {
+     "t": "h",
+     "x": "Escrevendo palavras"
+    },
+    {
+     "t": "p",
+     "x": "Para escrever uma palavra, falamos devagar e vamos ouvindo cada som. Para cada som, escolhemos uma letra."
+    },
+    {
+     "t": "passos",
+     "titulo": "Como escrever a palavra SAPO",
+     "itens": [
+      "Fale devagar: S... A... P... O.",
+      "Escreva a letra do primeiro som: S.",
+      "Escreva a letra do segundo som: A.",
+      "Escreva as letras do terceiro e do quarto sons: P e O.",
+      "Leia a palavra inteira: SAPO."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Escrevendo frases"
+    },
+    {
+     "t": "p",
+     "x": "Uma FRASE tem várias palavras. Entre as palavras deixamos um espacinho. Exemplo: O SAPO PULA."
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual é a primeira letra da palavra GATO?",
+     "a": [
+      "G",
+      "B",
+      "S",
+      "C"
+     ],
+     "c": 0,
+     "r": "GATO começa com a letra G."
+    },
+    {
+     "t": "multipla",
+     "e": "Quantos sons tem a palavra SOL?",
+     "a": [
+      "Dois",
+      "Quatro",
+      "Três",
+      "Cinco"
+     ],
+     "c": 2,
+     "r": "SOL tem três sons: S, O, L."
+    },
+    {
+     "t": "completar",
+     "e": "Complete a palavra: BO__A (a letra que falta é L).",
+     "r": "L"
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Cada som da fala é mostrado por uma letra.",
+       "V"
+      ],
+      [
+       "Podemos escrever uma palavra sem nenhuma letra.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva uma palavra que comece com a letra do seu nome.",
+     "r": "Resposta pessoal. A criança escolhe uma palavra com a mesma letra inicial do próprio nome."
+    }
+   ]
+  },
+  {
+   "titulo": "O alfabeto e os outros sinais",
+   "bncc": [
+    [
+     "EF01LP04",
+     "Distinguir as letras do alfabeto de outros sinais gráficos"
+    ]
+   ],
+   "aprender": [
+    "O que são letras",
+    "Diferenciar letras de números e desenhos",
+    "Reconhecer as letras do seu nome"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "As letras do alfabeto"
+    },
+    {
+     "t": "p",
+     "x": "O alfabeto tem 26 letras: A B C D E F G H I J K L M N O P Q R S T U V W X Y Z. Com elas escrevemos todas as palavras."
+    },
+    {
+     "t": "p",
+     "x": "As letras são diferentes de outros sinais. Os NÚMEROS servem para contar: 1, 2, 3. Os DESENHOS mostram imagens. As LETRAS formam palavras."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Letras, números e desenhos",
+     "cab": [
+      "Sinal",
+      "O que é"
+     ],
+     "linhas": [
+      [
+       "A, B, C",
+       "LETRAS"
+      ],
+      [
+       "1, 2, 3",
+       "NÚMEROS"
+      ],
+      [
+       "um desenho de sol ou de cachorro",
+       "DESENHOS"
+      ],
+      [
+       "! ? .",
+       "SINAIS DE ESCRITA"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "As vogais são as letras A, E, I, O, U. Elas aparecem em quase todas as palavras!"
+    },
+    {
+     "t": "h",
+     "x": "Meu nome tem letras"
+    },
+    {
+     "t": "p",
+     "x": "O seu nome é escrito com letras. Cada letra está em um lugar certo. Procure a primeira letra do seu nome. É a letra maiúscula, grandona."
+    },
+    {
+     "t": "passos",
+     "titulo": "Descobrindo meu nome",
+     "itens": [
+      "Pegue o seu crachá.",
+      "Passe o dedo em cada letra.",
+      "Conte quantas letras tem o seu nome.",
+      "Escreva o seu nome em uma folha, devagar."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual destes é uma LETRA?",
+     "a": [
+      "7",
+      "#",
+      "M",
+      "?"
+     ],
+     "c": 2,
+     "r": "M é uma letra do alfabeto."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual destes é um NÚMERO?",
+     "a": [
+      "5",
+      "R",
+      "A",
+      "T"
+     ],
+     "c": 0,
+     "r": "5 é um número."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "O alfabeto tem 26 letras.",
+       "V"
+      ],
+      [
+       "Um desenho é uma letra.",
+       "F"
+      ],
+      [
+       "A, E, I, O, U são vogais.",
+       "V"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: as letras A, E, I, O, U são as __________.",
+     "r": "vogais"
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva as letras do seu nome. Quantas letras ele tem?",
+     "r": "Resposta pessoal. A criança escreve o próprio nome e conta as letras."
+    }
+   ]
+  },
+  {
+   "titulo": "Rimas e parlendas",
+   "bncc": [
+    [
+     "EF01LP19",
+     "Recitar parlendas, quadras, quadrinhas, trava-línguas, com entonação adequada e observando as rimas"
+    ]
+   ],
+   "aprender": [
+    "O que é rima",
+    "Recitar parlendas e quadrinhas",
+    "Falar com ritmo e emoção"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Palavras que combinam no final"
+    },
+    {
+     "t": "p",
+     "x": "RIMAS são palavras que terminam com sons parecidos. GATO rima com PATO. BOLA rima com COLA."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Pares de rima",
+     "cab": [
+      "Palavra",
+      "Rima com"
+     ],
+     "linhas": [
+      [
+       "GATO",
+       "PATO"
+      ],
+      [
+       "BOLA",
+       "COLA"
+      ],
+      [
+       "MÃO",
+       "PÃO"
+      ],
+      [
+       "LUA",
+       "RUA"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Uma parlenda para brincar"
+    },
+    {
+     "t": "p",
+     "x": "Parlenda é um versinho curto que as crianças recitam brincando. Veja uma parlenda inventada para esta apostila:"
+    },
+    {
+     "t": "p",
+     "x": "O GATO NA JANELA / OLHA A LUA TÃO BELA. / O PATO NO QUINTAL / FAZ UM BARULHO LEGAL."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Dica de leitura",
+     "x": "Falar com ritmo é falar batendo palmas devagarinho nas sílabas. Tente!"
+    },
+    {
+     "t": "h",
+     "x": "Falando com ritmo e emoção"
+    },
+    {
+     "t": "p",
+     "x": "Quando recitamos, usamos a voz de um jeito divertido. Podemos falar alto, baixinho, rápido ou devagar. A voz muda conforme a emoção."
+    },
+    {
+     "t": "passos",
+     "titulo": "Como recitar bem",
+     "itens": [
+      "Respire fundo.",
+      "Fale devagar e com voz clara.",
+      "Bata palmas no ritmo.",
+      "Faça uma pausa no fim de cada verso.",
+      "Capriche na carinha!"
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual palavra rima com GATO?",
+     "a": [
+      "BOLA",
+      "CASA",
+      "LUA",
+      "PATO"
+     ],
+     "c": 3,
+     "r": "GATO rima com PATO."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual palavra rima com PÃO?",
+     "a": [
+      "PEIXE",
+      "MÃO",
+      "SAPO",
+      "ROSA"
+     ],
+     "c": 1,
+     "r": "PÃO rima com MÃO."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Rimas são palavras com sons parecidos no final.",
+       "V"
+      ],
+      [
+       "Parlendas são brincadeiras de falar com ritmo.",
+       "V"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: BOLA rima com __________.",
+     "r": "COLA"
+    },
+    {
+     "t": "aberta",
+     "e": "Invente uma rima com a palavra LUA.",
+     "r": "Resposta pessoal. Ex.: LUA rima com RUA."
+    }
+   ]
+  },
+  {
+   "titulo": "Lendo versinhos e entendendo",
+   "bncc": [
+    [
+     "EF01LP16",
+     "Ler e compreender, em colaboração com colegas e com ajuda do professor, quadras, quadrinhas, parlendas, trava-línguas"
+    ]
+   ],
+   "aprender": [
+    "Ler versinhos com ajuda",
+    "Entender do que o texto fala",
+    "Descobrir para que serve um versinho"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Lendo juntos"
+    },
+    {
+     "t": "p",
+     "x": "Podemos ler com a ajuda de um colega, de um adulto ou da professora. Quando lemos juntos, aprendemos mais."
+    },
+    {
+     "t": "h",
+     "x": "Uma quadrinha para ler"
+    },
+    {
+     "t": "p",
+     "x": "O SAPO PULOU NO LAGO, / FEZ UM BARULHO TÃO FORTE. / QUEM OUVIU FICOU SORRINDO, / COM ESSA BRINCADEIRA DE SORTE."
+    },
+    {
+     "t": "p",
+     "x": "Essa é uma quadrinha. Ela tem quatro linhas e usa rimas para divertir."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Perguntas para entender",
+     "cab": [
+      "Pergunta",
+      "Resposta no texto"
+     ],
+     "linhas": [
+      [
+       "Quem é o personagem?",
+       "O sapo"
+      ],
+      [
+       "O que ele fez?",
+       "Pulou no lago"
+      ],
+      [
+       "O que aconteceu depois?",
+       "Fez barulho"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Para que servem?",
+     "x": "Os versinhos podem servir para brincar, cantar, ensinar e fazer rir!"
+    },
+    {
+     "t": "h",
+     "x": "Para que serve um texto"
+    },
+    {
+     "t": "p",
+     "x": "Cada texto serve para algo. Uma receita ensina. Um bilhete avisa. Uma parlenda diverte. Uma lista ajuda a lembrar."
+    },
+    {
+     "t": "passos",
+     "titulo": "Leia com um colega",
+     "itens": [
+      "Sente-se perto de um colega.",
+      "Leiam o versinho juntos, devagar.",
+      "Conversem sobre o que entenderam.",
+      "Contem para a turma de que o texto fala."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Quantas linhas tem uma quadrinha?",
+     "a": [
+      "Duas",
+      "Cinco",
+      "Dez",
+      "Quatro"
+     ],
+     "c": 3,
+     "r": "A quadrinha tem quatro linhas."
+    },
+    {
+     "t": "multipla",
+     "e": "Quem pulou no lago na quadrinha?",
+     "a": [
+      "O gato",
+      "O sapo",
+      "O pato",
+      "O cachorro"
+     ],
+     "c": 1,
+     "r": "O SAPO pulou no lago."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Podemos ler com a ajuda de um colega.",
+       "V"
+      ],
+      [
+       "Uma parlenda serve para ensinar uma receita.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: uma lista ajuda a __________ das coisas.",
+     "r": "lembrar"
+    },
+    {
+     "t": "aberta",
+     "e": "Conte com suas palavras de que fala a quadrinha do sapo.",
+     "r": "O sapo pulou no lago, fez barulho e as pessoas sorriram."
+    }
+   ]
+  },
+  {
+   "titulo": "Comparando como se escreve",
+   "bncc": [
+    [
+     "EF01LP03",
+     "Observar escritas convencionais, comparando-as às suas produções escritas, percebendo semelhanças e diferenças"
+    ]
+   ],
+   "aprender": [
+    "Comparar a sua escrita com a escrita das palavras do livro",
+    "Perceber o que é igual e o que é diferente",
+    "Corrigir com carinho"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Meu jeito e o jeito do livro"
+    },
+    {
+     "t": "p",
+     "x": "Quando você escreve, às vezes troca ou esquece uma letra. Isso é normal! Aprender leva tempo. Podemos comparar a nossa escrita com a escrita do livro e descobrir o que muda."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Comparando escritas",
+     "cab": [
+      "Como escrevi",
+      "Como está no livro",
+      "O que mudou"
+     ],
+     "linhas": [
+      [
+       "BOLA",
+       "BOLA",
+       "Nada, está igual!"
+      ],
+      [
+       "CAZA",
+       "CASA",
+       "A letra Z virou S"
+      ],
+      [
+       "GATU",
+       "GATO",
+       "A letra U virou O"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Lembre-se",
+     "x": "Errar faz parte de aprender. O importante é olhar de novo e tentar outra vez!"
+    },
+    {
+     "t": "h",
+     "x": "Olhando com atenção"
+    },
+    {
+     "t": "p",
+     "x": "Para comparar duas escritas, olhe letra por letra. Veja se todas as letras estão iguais e na mesma ordem."
+    },
+    {
+     "t": "passos",
+     "titulo": "Como corrigir uma palavra",
+     "itens": [
+      "Escreva a palavra do seu jeito.",
+      "Procure a mesma palavra em um livro.",
+      "Compare letra por letra.",
+      "Escreva de novo, do jeito certo.",
+      "Leia em voz alta."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Também usamos letra grande no começo do nome das pessoas. Veja: MARIA, JOÃO, ANA."
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual é o jeito certo de escrever a palavra da figura de uma casa?",
+     "a": [
+      "CAZA",
+      "KASA",
+      "CASA",
+      "CASSA"
+     ],
+     "c": 2,
+     "r": "A palavra certa é CASA."
+    },
+    {
+     "t": "multipla",
+     "e": "O que fazemos para comparar duas escritas?",
+     "a": [
+      "Olhamos letra por letra",
+      "Olhamos só a primeira",
+      "Não olhamos",
+      "Contamos as folhas"
+     ],
+     "c": 0,
+     "r": "Comparamos letra por letra."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Errar faz parte de aprender.",
+       "V"
+      ],
+      [
+       "Devemos comparar a nossa escrita com a do livro.",
+       "V"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: para corrigir, escrevo de novo, do jeito __________.",
+     "r": "certo"
+    },
+    {
+     "t": "aberta",
+     "e": "Escolha uma palavra do livro e escreva ao lado, do seu jeito. Veja se está igual.",
+     "r": "Resposta pessoal. A criança compara as duas escritas."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "titulo": "Princípio multiplicativo da contagem",
+ "bncc": [
+  "EF08MA03"
+ ],
+ "duracao": "50 min",
+ "objetivos": [
+  "Resolver problemas de contagem com o princípio multiplicativo",
+  "Representar possibilidades em diagramas de árvore",
+  "Elaborar problemas de contagem"
+ ],
+ "materiais": [
+  "Papel e lápis",
+  "Cartões de opções",
+  "Quadro",
+  "Calculadora para conferir"
+ ],
+ "etapas": [
+  {
+   "nome": "Quantas combinações?",
+   "min": 10,
+   "texto": "A professora propõe: 3 camisas, 4 calças e 2 pares de sapato. De quantas maneiras diferentes é possível se vestir?"
+  },
+  {
+   "nome": "Árvore de possibilidades",
+   "min": 25,
+   "texto": "Em duplas, os alunos montam a árvore de possibilidades e descobrem 3 × 4 × 2 = 24. Resolvem: quantas senhas de 3 dígitos existem? (10 × 10 × 10 = 1 000) e quantos números de 3 algarismos distintos existem? (9 × 9 × 8 = 648)."
+  },
+  {
+   "nome": "Criando problemas",
+   "min": 10,
+   "texto": "Cada dupla cria um problema de contagem com três etapas e o troca com outra dupla."
+  },
+  {
+   "nome": "Fechamento",
+   "min": 5,
+   "texto": "A turma explica por que multiplicamos o número de opções de cada etapa."
+  }
+ ],
+ "avaliacao": "Observar se o aluno aplica o princípio multiplicativo em ao menos dois problemas e representa as possibilidades.",
+ "adaptacao": "Para alunos com dificuldade, usar árvores com poucas opções. Para quem avança, discutir restrições (sem repetição).",
+ "casa": "Criar um cardápio de casa com três etapas (prato, bebida, sobremesa) e contar os menus possíveis."
+}

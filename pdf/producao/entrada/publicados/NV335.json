@@ -1,0 +1,73 @@
+{
+ "colecao": "Nuvi Leituras",
+ "faixa": "Alfabetização · 1º ano",
+ "titulo": "Palavras dentro de palavras",
+ "resumo": "Descobrir palavras pequenas escondidas dentro de palavras maiores.",
+ "blocos": [
+  {
+   "t": "palavras",
+   "titulo": "Palavras para ler",
+   "itens": [
+    "SAPATO",
+    "GIRASSOL",
+    "TELEFONE",
+    "BANANA"
+   ]
+  },
+  {
+   "t": "frases",
+   "titulo": "Veja o que está escondido",
+   "itens": [
+    "EM SAPATO TEM PATO.",
+    "EM GIRASSOL TEM SOL.",
+    "EM TELEFONE TEM FONE."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que palavra está escondida em SAPATO?",
+   "alternativas": [
+    "SAPO",
+    "PATO",
+    "GATO",
+    "TATO"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que palavra está escondida em GIRASSOL?",
+   "alternativas": [
+    "SOL",
+    "LUA",
+    "MAR",
+    "CÉU"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva a palavra escondida no final de TELEFONE:",
+   "resposta": "FONE",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva a palavra escondida no final de BANANA:",
+   "resposta": "NANA",
+   "linha": true
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe um PATO usando um SAPATO.",
+   "altura": 45
+  },
+  {
+   "t": "dica",
+   "texto": "Escreva a palavra grande e cubra as letras do começo para a palavra pequena aparecer. Procurem outras palavras escondidas, como as de SOL em GIRASSOL. Vale como brincadeira de detetive."
+  }
+ ],
+ "turmas": [
+  "1º ano"
+ ]
+}

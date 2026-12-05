@@ -1,0 +1,45 @@
+{
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "titulo": "Algoritmos e fluxogramas",
+ "bncc": [
+  "EF06MA04"
+ ],
+ "duracao": "50 min",
+ "objetivos": [
+  "Construir um algoritmo em linguagem natural",
+  "Representá-lo por fluxograma",
+  "Testar o algoritmo com exemplos (por exemplo, decidir se um número é par)"
+ ],
+ "materiais": [
+  "Papel e lápis",
+  "Régua e formas (retângulo, losango, oval)",
+  "Cartões com números",
+  "Quadro"
+ ],
+ "etapas": [
+  {
+   "nome": "Receita de decisão",
+   "min": 10,
+   "texto": "A professora pergunta: como saber se um número é par? Os alunos descrevem em passos: dividir por 2; se o resto for 0, é par; senão, é ímpar."
+  },
+  {
+   "nome": "Montando o fluxograma",
+   "min": 25,
+   "texto": "Em duplas, os alunos desenham o fluxograma com início (oval), entrada do número, operação 'dividir por 2' (retângulo), pergunta 'resto é 0?' (losango) e as saídas 'par' e 'ímpar'. Testam com 14, 21 e 100 (par, ímpar, par)."
+  },
+  {
+   "nome": "Outro problema",
+   "min": 10,
+   "texto": "Cada dupla cria um algoritmo e fluxograma para outro problema (por exemplo, se uma pessoa pode votar, ou se um número é maior que 10) e troca com outra dupla para testar."
+  },
+  {
+   "nome": "Fechamento",
+   "min": 5,
+   "texto": "A turma explica a função de cada símbolo."
+  }
+ ],
+ "avaliacao": "Observar se o aluno escreve um algoritmo claro, representa-o em fluxograma e testa com ao menos três números.",
+ "adaptacao": "Para alunos com dificuldade, fornecer o fluxograma com lacunas. Para quem avança, acrescentar uma segunda decisão.",
+ "casa": "Desenhar um fluxograma de uma rotina (por exemplo, se vai chover, levo guarda-chuva)."
+}

@@ -1,0 +1,815 @@
+{
+ "tipo": "aluno",
+ "serie": "2º ano",
+ "etapa": "Ensino Fundamental · Anos iniciais",
+ "materia": "Português",
+ "titulo": "Leitura, escrita e cantigas",
+ "subtitulo": "Apostila de estudo · Português · 2º ano",
+ "apresentacao": "Olá! Esta apostila de Português foi feita para você ler e escrever cada vez melhor. Cada capítulo mostra o que você vai aprender, traz textos curtos, atividades e exercícios para treinar. As respostas estão no final, para você ou um adulto conferir. Leia em voz alta, cante, brinque com as palavras e peça ajuda sempre que precisar. Vamos aprender com alegria!",
+ "capitulos": [
+  {
+   "titulo": "Maiúsculas, espaços e pontuação",
+   "bncc": [
+    [
+     "EF02LP01",
+     "Utilizar, ao produzir o texto, grafia correta de palavras conhecidas, letras maiúsculas em início de frases e em nomes próprios, segmentação entre as palavras, ponto final, ponto de interrogação e ponto de exclamação"
+    ]
+   ],
+   "aprender": [
+    "Usar letra maiúscula no começo da frase e nos nomes",
+    "Deixar espaço entre as palavras",
+    "Usar ponto final, de interrogação e de exclamação"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Letra maiúscula"
+    },
+    {
+     "t": "p",
+     "x": "Usamos LETRA MAIÚSCULA no começo de toda frase e nos nomes de pessoas, animais e lugares. Exemplo: Ana mora em São Paulo."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Quando usar maiúscula",
+     "cab": [
+      "Situação",
+      "Exemplo"
+     ],
+     "linhas": [
+      [
+       "Começo da frase",
+       "O gato dorme."
+      ],
+      [
+       "Nome de pessoa",
+       "Pedro"
+      ],
+      [
+       "Nome de lugar",
+       "Recife"
+      ],
+      [
+       "Nome de animal de estimação",
+       "Mel"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Espaço entre as palavras"
+    },
+    {
+     "t": "p",
+     "x": "Entre uma palavra e outra deixamos um espaço. Sem espaço fica difícil ler. Veja: OGATODORME. Com espaço: O gato dorme."
+    },
+    {
+     "t": "h",
+     "x": "Sinais no fim da frase"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Sinais de pontuação",
+     "cab": [
+      "Sinal",
+      "Para que serve",
+      "Exemplo"
+     ],
+     "linhas": [
+      [
+       ".",
+       "Termina a frase",
+       "Eu gosto de bolo."
+      ],
+      [
+       "?",
+       "Faz uma pergunta",
+       "Você gosta de bolo?"
+      ],
+      [
+       "!",
+       "Mostra emoção",
+       "Que bolo gostoso!"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Se você ler a frase em voz alta, sua voz muda de acordo com o sinal!"
+    },
+    {
+     "t": "passos",
+     "titulo": "Revise sua frase",
+     "itens": [
+      "Escreva uma frase.",
+      "Veja se começou com letra maiúscula.",
+      "Veja se deixou espaço entre as palavras.",
+      "Coloque o sinal no final.",
+      "Leia em voz alta."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual frase está escrita certa?",
+     "a": [
+      "o gato dorme no sofá",
+      "O gato dorme no sofá.",
+      "O gatodormenosofá",
+      "o gato Dorme no sofá?"
+     ],
+     "c": 1,
+     "r": "A frase começa com maiúscula, tem espaços e ponto final."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual sinal usamos no fim de uma pergunta?",
+     "a": [
+      ".",
+      "!",
+      ",",
+      "?"
+     ],
+     "c": 3,
+     "r": "Perguntas terminam com ponto de interrogação."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Nomes de pessoas começam com letra maiúscula.",
+       "V"
+      ],
+      [
+       "Podemos escrever as palavras sem espaço.",
+       "F"
+      ],
+      [
+       "O ponto de exclamação mostra emoção.",
+       "V"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: toda frase começa com letra __________.",
+     "r": "maiúscula"
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva uma frase sobre seu animal preferido. Use maiúscula e ponto final.",
+     "r": "Resposta pessoal. A frase deve começar com maiúscula, ter espaços e terminar com pontuação."
+    }
+   ]
+  },
+  {
+   "titulo": "Brincando com sílabas",
+   "bncc": [
+    [
+     "EF02LP02",
+     "Segmentar palavras em sílabas e remover e substituir sílabas iniciais, mediais ou finais para criar novas palavras"
+    ]
+   ],
+   "aprender": [
+    "Separar palavras em sílabas",
+    "Tirar uma sílaba e formar outra palavra",
+    "Trocar uma sílaba e criar palavra nova"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "O que é sílaba?"
+    },
+    {
+     "t": "p",
+     "x": "Sílaba é um pedacinho da palavra que falamos de uma vez só. Para descobrir, bata palmas: BO-LA tem duas palmas, então tem duas sílabas."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Separando sílabas",
+     "cab": [
+      "Palavra",
+      "Sílabas",
+      "Quantas"
+     ],
+     "linhas": [
+      [
+       "BOLA",
+       "BO-LA",
+       "2"
+      ],
+      [
+       "SAPATO",
+       "SA-PA-TO",
+       "3"
+      ],
+      [
+       "BORBOLETA",
+       "BOR-BO-LE-TA",
+       "4"
+      ],
+      [
+       "PÃO",
+       "PÃO",
+       "1"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Tirando sílabas"
+    },
+    {
+     "t": "p",
+     "x": "Podemos tirar uma sílaba de uma palavra e formar outra. Exemplo: SAPATO sem a sílaba SA fica PATO. BOLACHA sem a sílaba BO fica LACHA? Cuidado! Nem sempre sobra uma palavra que existe."
+    },
+    {
+     "t": "h",
+     "x": "Trocando sílabas"
+    },
+    {
+     "t": "p",
+     "x": "Também podemos trocar uma sílaba e criar uma palavra nova. Exemplo: BOLA trocando BO por MO vira MOLA. CASA trocando CA por MA vira MASA? Nesse caso a nova palavra não existe. Confira sempre!"
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Esse jogo se chama brincar com as palavras. Quanto mais você brinca, mais você aprende a ler e escrever!"
+    },
+    {
+     "t": "passos",
+     "titulo": "Jogo da troca",
+     "itens": [
+      "Escolha uma palavra, como BOLA.",
+      "Separe em sílabas: BO-LA.",
+      "Troque a primeira sílaba por outra: MO-LA.",
+      "Leia e veja se a palavra existe: MOLA!"
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Quantas sílabas tem a palavra SAPATO?",
+     "a": [
+      "3",
+      "1",
+      "2",
+      "4"
+     ],
+     "c": 0,
+     "r": "SA-PA-TO tem três sílabas."
+    },
+    {
+     "t": "multipla",
+     "e": "Tirando a sílaba SA da palavra SAPATO, sobra:",
+     "a": [
+      "SAPA",
+      "TO",
+      "PATO",
+      "SAPO"
+     ],
+     "c": 2,
+     "r": "SAPATO sem SA fica PATO."
+    },
+    {
+     "t": "multipla",
+     "e": "Trocando BO por MO na palavra BOLA, formamos:",
+     "a": [
+      "BOLO",
+      "COLA",
+      "MOLA",
+      "BELA"
+     ],
+     "c": 2,
+     "r": "BO vira MO e forma MOLA."
+    },
+    {
+     "t": "completar",
+     "e": "Complete: BORBOLETA tem __________ sílabas.",
+     "r": "quatro"
+    },
+    {
+     "t": "aberta",
+     "e": "Escolha uma palavra e separe em sílabas. Depois troque uma sílaba e crie outra palavra.",
+     "r": "Resposta pessoal. Ex.: CAMA vira LAMA, trocando CA por LA."
+    }
+   ]
+  },
+  {
+   "titulo": "Lendo cantigas e canções",
+   "bncc": [
+    [
+     "EF02LP12",
+     "Ler e compreender com certa autonomia cantigas, letras de canção, dentre outros gêneros do campo da vida cotidiana"
+    ]
+   ],
+   "aprender": [
+    "Ler uma cantiga com atenção",
+    "Entender do que a cantiga fala",
+    "Perceber para que serve uma cantiga"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "O que é uma cantiga?"
+    },
+    {
+     "t": "p",
+     "x": "Cantigas são músicas simples que as crianças cantam brincando. Elas têm ritmo, rimas e muitas vezes se repetem."
+    },
+    {
+     "t": "p",
+     "x": "Leia esta cantiga inventada:"
+    },
+    {
+     "t": "p",
+     "x": "A LUA PASSEIA NO CÉU, / A ESTRELA FAZ SEU CHAPÉU. / NA RODA, NA RODA, VAMOS CANTAR, / QUE A NOITE JÁ VAI CHEGAR."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Entendendo a cantiga",
+     "cab": [
+      "Pergunta",
+      "Resposta"
+     ],
+     "linhas": [
+      [
+       "Quem passeia no céu?",
+       "A lua"
+      ],
+      [
+       "O que a estrela faz?",
+       "Seu chapéu"
+      ],
+      [
+       "O que vai chegar?",
+       "A noite"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Para que serve?"
+    },
+    {
+     "t": "p",
+     "x": "Uma cantiga serve para brincar, ninar e se divertir. Cada música tem um tema, ou seja, do que ela fala. Nessa, o tema é a noite."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Muitas cantigas são cantadas há muitos e muitos anos e passam de pais para filhos!"
+    },
+    {
+     "t": "passos",
+     "titulo": "Para ler uma cantiga",
+     "itens": [
+      "Leia em voz baixa.",
+      "Leia de novo em voz alta.",
+      "Descubra do que ela fala.",
+      "Procure as palavras que rimam."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Quem passeia no céu na cantiga?",
+     "a": [
+      "A lua",
+      "O sol",
+      "O gato",
+      "O avião"
+     ],
+     "c": 0,
+     "r": "A LUA passeia no céu."
+    },
+    {
+     "t": "multipla",
+     "e": "O tema da cantiga é:",
+     "a": [
+      "A escola",
+      "O mar",
+      "O futebol",
+      "A noite"
+     ],
+     "c": 3,
+     "r": "A cantiga fala da noite."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Cantigas têm ritmo e rimas.",
+       "V"
+      ],
+      [
+       "Cantigas só servem para estudar matemática.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: na cantiga, a palavra CÉU rima com __________.",
+     "r": "CHAPÉU"
+    },
+    {
+     "t": "aberta",
+     "e": "Qual cantiga você mais gosta? Escreva o nome ou o tema dela.",
+     "r": "Resposta pessoal."
+    }
+   ]
+  },
+  {
+   "titulo": "Cantando com ritmo e melodia",
+   "bncc": [
+    [
+     "EF02LP15",
+     "Cantar cantigas e canções, obedecendo ao ritmo e à melodia"
+    ]
+   ],
+   "aprender": [
+    "Cantar acompanhando o ritmo",
+    "Cantar seguindo a melodia",
+    "Cantar junto com os colegas"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Ritmo e melodia"
+    },
+    {
+     "t": "p",
+     "x": "RITMO é o jeito de marcar o tempo da música, como bater palmas. MELODIA é o sobe e desce dos sons que formam a música."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Ritmo e melodia",
+     "cab": [
+      "Palavra",
+      "O que é",
+      "Como fazer"
+     ],
+     "linhas": [
+      [
+       "Ritmo",
+       "O tempo da música",
+       "Bater palmas ou os pés"
+      ],
+      [
+       "Melodia",
+       "Os sons que sobem e descem",
+       "Cantar com atenção"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Cantando juntos"
+    },
+    {
+     "t": "p",
+     "x": "Quando cantamos em grupo, todos precisam ouvir uns aos outros. Assim a música fica bonita e ninguém atrapalha."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Cantar também ajuda a aprender novas palavras e a memorizar o que lemos."
+    },
+    {
+     "t": "h",
+     "x": "Cuidando da voz"
+    },
+    {
+     "t": "p",
+     "x": "Para cantar bem, beba água, não grite e respire fundo antes de começar."
+    },
+    {
+     "t": "passos",
+     "titulo": "Vamos cantar",
+     "itens": [
+      "Escolha uma cantiga que você conheça.",
+      "Bata palmas no ritmo.",
+      "Cante devagar, ouvindo a melodia.",
+      "Cante com um colega.",
+      "Cante de novo, mais animado."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "O que é ritmo?",
+     "a": [
+      "O sobe e desce dos sons",
+      "O tempo marcado da música",
+      "O nome da música",
+      "A letra da música"
+     ],
+     "c": 1,
+     "r": "Ritmo é o tempo, como as palmas."
+    },
+    {
+     "t": "multipla",
+     "e": "Para cuidar da voz, devemos:",
+     "a": [
+      "Gritar muito",
+      "Ficar sem falar nada o dia todo",
+      "Cantar de boca fechada o tempo todo",
+      "Beber água"
+     ],
+     "c": 3,
+     "r": "Beber água ajuda a voz."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Cantar em grupo exige escutar os outros.",
+       "V"
+      ],
+      [
+       "Melodia é o sobe e desce dos sons.",
+       "V"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: o tempo da música marcamos com __________.",
+     "r": "palmas"
+    },
+    {
+     "t": "aberta",
+     "e": "Cante uma cantiga para a sua família. Depois conte como foi.",
+     "r": "Resposta pessoal."
+    }
+   ]
+  },
+  {
+   "titulo": "Escrevendo bilhetes e cartas",
+   "bncc": [
+    [
+     "EF02LP13",
+     "Planejar e produzir bilhetes e cartas, em meio impresso e/ou digital, considerando a situação comunicativa e o tema/assunto/finalidade do texto"
+    ]
+   ],
+   "aprender": [
+    "O que tem em um bilhete",
+    "O que tem em uma carta",
+    "Escrever um bilhete e uma carta"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Bilhete: um recado curto"
+    },
+    {
+     "t": "p",
+     "x": "O BILHETE é uma mensagem curta. Serve para dar um recado ou fazer um pedido. Tem quem escreve, para quem escreve e o recado."
+    },
+    {
+     "t": "p",
+     "x": "Exemplo: Mamãe, fui brincar na casa da Lia. Volto às 5 horas. Beijos, Ana."
+    },
+    {
+     "t": "h",
+     "x": "Carta: uma mensagem mais longa"
+    },
+    {
+     "t": "p",
+     "x": "A CARTA conta novidades e pode ter mais detalhes. Ela tem o lugar e a data, a saudação, o texto, a despedida e a assinatura."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Partes da carta",
+     "cab": [
+      "Parte",
+      "Exemplo"
+     ],
+     "linhas": [
+      [
+       "Data",
+       "10 de maio"
+      ],
+      [
+       "Saudação",
+       "Querida vovó,"
+      ],
+      [
+       "Texto",
+       "Estou com saudade. Na escola aprendi a escrever bilhetes."
+      ],
+      [
+       "Despedida",
+       "Beijos,"
+      ],
+      [
+       "Assinatura",
+       "Lia"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Hoje também escrevemos mensagens digitais, como e-mail. Elas têm as mesmas partes!"
+    },
+    {
+     "t": "passos",
+     "titulo": "Planeje seu bilhete",
+     "itens": [
+      "Pense: para quem eu escrevo?",
+      "Pense: qual é o recado?",
+      "Escreva de forma curta e clara.",
+      "Coloque seu nome no final.",
+      "Releia para ver se faltou algo."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual texto é um recado curto?",
+     "a": [
+      "Livro",
+      "Bilhete",
+      "Jornal",
+      "Dicionário"
+     ],
+     "c": 1,
+     "r": "O bilhete dá recados curtos."
+    },
+    {
+     "t": "multipla",
+     "e": "Em uma carta, a despedida é:",
+     "a": [
+      "Querida vovó,",
+      "10 de maio",
+      "Beijos,",
+      "Lia"
+     ],
+     "c": 2,
+     "r": "A despedida é, por exemplo, Beijos."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Todo bilhete diz quem escreveu.",
+       "V"
+      ],
+      [
+       "Uma carta não tem saudação.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: a carta começa com a __________, como Querido amigo.",
+     "r": "saudação"
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva um bilhete para um colega convidando-o para brincar.",
+     "r": "Resposta pessoal. O bilhete deve ter quem escreve, para quem e o convite."
+    }
+   ]
+  },
+  {
+   "titulo": "Letras e sons: f, v, t, d, p, b, c e q",
+   "bncc": [
+    [
+     "EF02LP03",
+     "Ler e escrever palavras com correspondências regulares diretas (f, v, t, d, p, b) e contextuais (c e q; e e o em posição átona em final de palavra)"
+    ]
+   ],
+   "aprender": [
+    "Diferenciar F e V, T e D, P e B",
+    "Saber quando usar C e QU",
+    "Perceber E e O no final das palavras"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Sons parecidos, letras diferentes"
+    },
+    {
+     "t": "p",
+     "x": "Algumas letras têm sons parecidos. Escutar com atenção ajuda a escolher a letra certa."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Pares de letras",
+     "cab": [
+      "Par",
+      "Exemplos"
+     ],
+     "linhas": [
+      [
+       "F e V",
+       "FACA e VACA"
+      ],
+      [
+       "T e D",
+       "TATO e DADO"
+      ],
+      [
+       "P e B",
+       "PATO e BATO"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "C e QU"
+    },
+    {
+     "t": "p",
+     "x": "O som /k/ pode ser escrito com C ou QU. Usamos C antes de A, O e U: CASA, COLA, CUBO. Usamos QU antes de E e I: QUEIJO, QUILO."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Nunca escrevemos Q sozinho nessas palavras: o Q sempre vem com o U!"
+    },
+    {
+     "t": "h",
+     "x": "E e O no final"
+    },
+    {
+     "t": "p",
+     "x": "No final das palavras, o E soa como I e o O soa como U. Mesmo assim, escrevemos E e O. Exemplos: LEITE (soa LEITI) e GATO (soa GATU)."
+    },
+    {
+     "t": "passos",
+     "titulo": "Escrevendo com atenção",
+     "itens": [
+      "Escute a palavra devagar.",
+      "Veja qual som aparece no começo.",
+      "Escolha a letra certa.",
+      "Releia.",
+      "Compare com o dicionário se tiver dúvida."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual palavra está escrita certa?",
+     "a": [
+      "QUEIJO",
+      "KEIJO",
+      "CEIJO",
+      "QEIJO"
+     ],
+     "c": 0,
+     "r": "Antes de E usamos QU: QUEIJO."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual palavra começa com o som de V?",
+     "a": [
+      "FACA",
+      "VACA",
+      "PACA",
+      "TACA"
+     ],
+     "c": 1,
+     "r": "VACA começa com V."
+    },
+    {
+     "t": "multipla",
+     "e": "Como escrevemos a palavra que soa GATU?",
+     "a": [
+      "GATU",
+      "GATUO",
+      "GATOU",
+      "GATO"
+     ],
+     "c": 3,
+     "r": "No final escrevemos O, mesmo soando U."
+    },
+    {
+     "t": "completar",
+     "e": "Complete: antes de A, O e U usamos a letra __________ para o som /k/.",
+     "r": "C"
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva duas palavras com QU e duas com C.",
+     "r": "Resposta pessoal. Ex.: queijo, quilo, casa, cola."
+    }
+   ]
+  }
+ ]
+}

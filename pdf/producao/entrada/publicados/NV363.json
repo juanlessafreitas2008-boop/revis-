@@ -1,0 +1,75 @@
+{
+ "colecao": "Nuvi Livros",
+ "faixa": "Leitura · 1º e 2º ano",
+ "titulo": "O cachorro Bob e o osso",
+ "resumo": "Bob esconde o osso e não lembra onde, até que encontra.",
+ "blocos": [
+  {
+   "t": "texto",
+   "titulo": null,
+   "paragrafos": [
+    "O cachorro Bob ganhou um osso grande.",
+    "Bob quis guardar o osso.",
+    "Cavou um buraco no jardim.",
+    "Colocou o osso e cobriu com terra.",
+    "No outro dia, Bob não lembrou onde era.",
+    "Cavou aqui, cavou ali, nada de osso.",
+    "Até que sentiu o cheirinho e achou o osso.",
+    "Bob abanou o rabo e roeu o osso, feliz."
+   ]
+  },
+  {
+   "t": "palavras",
+   "titulo": "Palavras da história",
+   "itens": [
+    "CACHORRO",
+    "OSSO",
+    "JARDIM",
+    "TERRA"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que Bob ganhou?",
+   "alternativas": [
+    "Uma bola",
+    "Um osso grande",
+    "Um brinquedo",
+    "Um biscoito"
+   ],
+   "correta": 1,
+   "titulo": "Vamos conversar?"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Onde Bob guardou o osso?",
+   "alternativas": [
+    "No jardim, na terra",
+    "Na cama",
+    "Na cozinha",
+    "No quarto"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como Bob achou o osso?",
+   "alternativas": [
+    "Pelo cheiro",
+    "Pela cor",
+    "Perguntando",
+    "Com um mapa"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe o Bob com o osso.",
+   "altura": 55
+  }
+ ],
+ "turmas": [
+  "1º ano",
+  "2º ano"
+ ]
+}

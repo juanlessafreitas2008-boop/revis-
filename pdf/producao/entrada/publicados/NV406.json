@@ -1,0 +1,78 @@
+{
+ "colecao": "Nuvi Matemática",
+ "faixa": "Matemática · 1º ano",
+ "titulo": "Contar e comparar: mais e menos",
+ "resumo": "Comparar quantidades usando as ideias de mais, menos e igual.",
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para comparar grupos, a gente conta cada um. O grupo com o número maior tem mais, e o com o número menor tem menos. Exemplo: 3 bolas e 5 pipas. Como 5 é maior que 3, há mais pipas do que bolas. Sinais: > (maior), < (menor), = (igual)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número é maior?",
+   "alternativas": [
+    "4",
+    "7",
+    "2",
+    "3"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Maria tem 6 balas e João tem 4. Quem tem mais balas?",
+   "alternativas": [
+    "Maria",
+    "João",
+    "Os dois têm a mesma quantidade",
+    "Nenhum deles"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas balas a mais Maria tem do que João? (6 − 4)",
+   "resposta": "2",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com > , < ou =: 5 __ 8",
+   "resposta": "<",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com > , < ou =: 9 __ 9",
+   "resposta": "=",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com > , < ou =: 10 __ 6",
+   "resposta": ">",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes números representa a menor quantidade?",
+   "alternativas": [
+    "5",
+    "8",
+    "10",
+    "9"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe um grupo de bolinhas que tenha mais do que 3.",
+   "altura": 50
+  }
+ ],
+ "turmas": [
+  "1º ano"
+ ]
+}

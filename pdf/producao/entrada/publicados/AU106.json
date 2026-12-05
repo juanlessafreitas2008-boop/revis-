@@ -1,0 +1,45 @@
+{
+ "serie": "8º ano",
+ "materia": "Computação",
+ "titulo": "Recursão: resolver um problema usando ele mesmo",
+ "bncc": [
+  "EF08CO01"
+ ],
+ "duracao": "50 min",
+ "objetivos": [
+  "Compreender a ideia de recursão (um problema resolvido por versões menores dele mesmo)",
+  "Construir uma solução recursiva simples",
+  "Automatizar a solução em pseudocódigo ou linguagem de programação"
+ ],
+ "materiais": [
+  "Bonecas russas ou copos encaixados (demonstração)",
+  "Papel e lápis",
+  "Computador com editor de código (opcional)",
+  "Cartões com passos"
+ ],
+ "etapas": [
+  {
+   "nome": "Bonecas que escondem bonecas",
+   "min": 10,
+   "texto": "A professora abre bonecas encaixadas e mostra que, para chegar à menor, repete-se o mesmo passo. Pergunta: qual é o caso mais simples em que paramos?"
+  },
+  {
+   "nome": "Fatorial e contagem",
+   "min": 25,
+   "texto": "Em duplas, os alunos calculam o fatorial de 4 (4 × 3 × 2 × 1 = 24) escrevendo a definição recursiva: fat(n) = n × fat(n−1) e fat(1) = 1. Executam passo a passo no papel e depois escrevem o pseudocódigo (ou o programa) da função."
+  },
+  {
+   "nome": "Testando",
+   "min": 10,
+   "texto": "As duplas trocam as soluções e testam com n = 3 e n = 5 (resultados 6 e 120), identificando a importância do caso base."
+  },
+  {
+   "nome": "Fechamento",
+   "min": 5,
+   "texto": "A turma explica o que acontece se esquecermos o caso base."
+  }
+ ],
+ "avaliacao": "Observar se o aluno identifica o caso base, escreve a regra recursiva e executa corretamente um exemplo.",
+ "adaptacao": "Para alunos com dificuldade, trabalhar com contagem regressiva antes do fatorial. Para quem avança, propor a sequência de Fibonacci.",
+ "casa": "Explicar a um familiar a ideia de recursão usando as bonecas russas ou outro exemplo."
+}

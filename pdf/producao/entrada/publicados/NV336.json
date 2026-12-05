@@ -1,0 +1,103 @@
+{
+ "colecao": "Nuvi Leituras",
+ "faixa": "Alfabetização · 2º ano",
+ "titulo": "Sílabas com TR, DR, FR, GR e VR",
+ "resumo": "Ler sílabas com TR, DR, FR, GR e VR, formar palavras e separar as sílabas de palavras com essas letras juntas.",
+ "blocos": [
+  {
+   "t": "silabas",
+   "titulo": "Leia em voz alta, uma fileira por vez",
+   "itens": [
+    "TRA",
+    "TRE",
+    "TRI",
+    "TRO",
+    "TRU",
+    "DRA",
+    "DRE",
+    "DRI",
+    "DRO",
+    "DRU",
+    "FRA",
+    "FRE",
+    "FRI",
+    "FRO",
+    "FRU",
+    "GRA",
+    "GRE",
+    "GRI",
+    "GRO",
+    "GRU",
+    "VRA",
+    "VRO"
+   ]
+  },
+  {
+   "t": "palavras",
+   "titulo": "Palavras para ler",
+   "itens": [
+    "TREM",
+    "DRAGÃO",
+    "FRUTA",
+    "GRANDE",
+    "LIVRO",
+    "PALAVRA"
+   ]
+  },
+  {
+   "t": "frases",
+   "titulo": "Leia e marque quando conseguir",
+   "itens": [
+    "O TREM É GRANDE.",
+    "A FRUTA ESTÁ NA MESA.",
+    "EU LEIO UM LIVRO."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra começa com DR?",
+   "alternativas": [
+    "TREM",
+    "DRAGÃO",
+    "FRUTA",
+    "GRANDE"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Junte as sílabas e escreva a palavra: FRU + TA",
+   "resposta": "FRUTA",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra tem VR?",
+   "alternativas": [
+    "LIVRO",
+    "TREM",
+    "GRANDE",
+    "FRUTA"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Separe as sílabas da palavra GRANDE:",
+   "resposta": "GRAN-DE",
+   "linha": true
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe um TREM carregando FRUTAS.",
+   "altura": 45
+  },
+  {
+   "t": "dica",
+   "texto": "Nessas sílabas, a segunda letra é sempre o R, e as duas primeiras ficam juntas, como em TRA. Peça para a criança ler cada sílaba de uma vez, sem colocar um E no meio. Treine uma fileira por dia."
+  }
+ ],
+ "turmas": [
+  "2º ano"
+ ]
+}

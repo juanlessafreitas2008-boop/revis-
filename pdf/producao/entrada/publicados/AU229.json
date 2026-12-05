@@ -1,0 +1,45 @@
+{
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "titulo": "Um problema, vários caminhos de cálculo",
+ "bncc": [
+  "EF07MA05"
+ ],
+ "duracao": "50 min",
+ "objetivos": [
+  "Resolver um mesmo problema por diferentes algoritmos",
+  "Comparar vantagens de cada procedimento",
+  "Justificar a escolha do caminho"
+ ],
+ "materiais": [
+  "Papel quadriculado",
+  "Material dourado",
+  "Calculadora para conferir",
+  "Cartões com problemas"
+ ],
+ "etapas": [
+  {
+   "nome": "Problema de abertura",
+   "min": 10,
+   "texto": "A professora propõe: 47 caixas com 23 lápis em cada. Quantos lápis? Pergunta: quem resolve de um jeito diferente?"
+  },
+  {
+   "nome": "Vários algoritmos",
+   "min": 25,
+   "texto": "Em duplas, os alunos resolvem 47 × 23 por (a) decomposição: 47 × 20 = 940 e 47 × 3 = 141, total 1 081; (b) algoritmo convencional; (c) quadro de multiplicação por área (retângulo dividido). Conferem que todos dão 1 081. Repetem com 1 000 ÷ 8 = 125 por duas estratégias."
+  },
+  {
+   "nome": "Comparando",
+   "min": 10,
+   "texto": "As duplas comparam os processos: qual é mais rápido, mais seguro e mais fácil de explicar?"
+  },
+  {
+   "nome": "Fechamento",
+   "min": 5,
+   "texto": "A turma conclui que a escolha depende do problema e de quem calcula."
+  }
+ ],
+ "avaliacao": "Observar se o aluno resolve um mesmo problema por ao menos dois algoritmos e compara os processos.",
+ "adaptacao": "Para alunos com dificuldade, usar números menores e o quadro de área. Para quem avança, propor um problema com decimais.",
+ "casa": "Resolver uma conta de multiplicação de dois jeitos e explicar a um familiar."
+}

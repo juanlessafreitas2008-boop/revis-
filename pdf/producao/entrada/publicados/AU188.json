@@ -1,0 +1,45 @@
+{
+ "serie": "3º ano",
+ "materia": "Computação",
+ "titulo": "Repetir até que...",
+ "bncc": [
+  "EF03CO02"
+ ],
+ "duracao": "50 min",
+ "objetivos": [
+  "Criar e simular algoritmos com repetições que dependem de uma condição",
+  "Trabalhar de forma independente e em colaboração",
+  "Testar e corrigir um algoritmo"
+ ],
+ "materiais": [
+  "Quadrícula no chão",
+  "Cartões de comandos (frente, vira, repita até chegar)",
+  "Objeto como alvo",
+  "Folhas"
+ ],
+ "etapas": [
+  {
+   "nome": "Robô até o alvo",
+   "min": 10,
+   "texto": "A professora faz o 'robô' andar para frente até encontrar a parede. Pergunta: quantos passos? Introduz a ideia de repetir até que uma condição aconteça."
+  },
+  {
+   "nome": "Escrevendo o algoritmo",
+   "min": 25,
+   "texto": "Em duplas, as crianças criam um percurso na quadrícula e escrevem um algoritmo com a instrução 'repita até chegar ao alvo: ande para frente'. Simulam, trocam de dupla e testam o algoritmo do colega, apontando falhas."
+  },
+  {
+   "nome": "Melhorando",
+   "min": 10,
+   "texto": "As duplas corrigem os algoritmos e comparam diferentes soluções para o mesmo problema."
+  },
+  {
+   "nome": "Fechamento",
+   "min": 5,
+   "texto": "A turma explica a diferença entre repetir um número de vezes e repetir até uma condição."
+  }
+ ],
+ "avaliacao": "Observar se o aluno escreve um algoritmo com repetição condicionada, simula-o e corrige falhas.",
+ "adaptacao": "Para alunos com dificuldade, usar caminhos curtos e comandos desenhados. Para quem avança, combinar duas condições.",
+ "casa": "Escrever um algoritmo para a rotina de arrumar a mesa, usando repita até que."
+}

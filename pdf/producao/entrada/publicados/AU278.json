@@ -1,0 +1,45 @@
+{
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "titulo": "Sistemas térmicos e sustentabilidade",
+ "bncc": [
+  "EM13CNT102"
+ ],
+ "duracao": "50 min",
+ "objetivos": [
+  "Realizar previsões e avaliar intervenções em sistemas térmicos sustentáveis",
+  "Construir um protótipo (como um forno solar de caixa)",
+  "Usar cálculo e tecnologias digitais para estimar resultados"
+ ],
+ "materiais": [
+  "Caixa de papelão e papel alumínio",
+  "Plástico transparente ou vidro",
+  "Termômetro",
+  "Calculadora ou planilha"
+ ],
+ "etapas": [
+  {
+   "nome": "Previsões",
+   "min": 10,
+   "texto": "A professora pergunta: como aquecer sem gastar energia elétrica ou gás? Os alunos desenham hipóteses e preveem a temperatura do protótipo."
+  },
+  {
+   "nome": "Construindo e medindo",
+   "min": 25,
+   "texto": "Em grupos, os alunos constroem um forno solar simples (caixa com refletor de alumínio e cobertura transparente), medem a temperatura a cada 5 minutos ao sol e registram em planilha. Calculam o calor recebido por 0,2 kg de água que sobe 30 graus Celsius: Q = m · c · ΔT = 0,2 × 4 200 × 30 = 25 200 J."
+  },
+  {
+   "nome": "Avaliando",
+   "min": 10,
+   "texto": "Os grupos comparam as previsões com as medições e propõem melhorias (isolamento, ângulo, refletores)."
+  },
+  {
+   "nome": "Fechamento",
+   "min": 5,
+   "texto": "A turma discute onde esse sistema é útil para a sustentabilidade."
+  }
+ ],
+ "avaliacao": "Observar se o aluno monta um protótipo, registra dados e relaciona o resultado às variáveis térmicas.",
+ "adaptacao": "Atenção ao calor e à luz refletida no protótipo; usar óculos escuros e luvas. Para alunos com dificuldade, fornecer roteiro de montagem. Para quem avança, calcular a eficiência.",
+ "casa": "Propor uma melhoria para o protótipo e prever o efeito na temperatura."
+}

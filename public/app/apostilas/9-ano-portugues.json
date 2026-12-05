@@ -1,0 +1,932 @@
+{
+ "tipo": "aluno",
+ "serie": "9º ano",
+ "etapa": "Ensino Fundamental · Anos finais",
+ "materia": "Português",
+ "titulo": "Ler, argumentar e escrever com precisão",
+ "subtitulo": "Apostila de estudo · Português · 9º ano",
+ "apresentacao": "Olá! Esta apostila de Português foi feita para você estudar com autonomia a leitura crítica, o artigo de opinião e a gramática do texto. Cada capítulo traz o que você vai aprender, explicações com exemplos, tabelas, passos para praticar e exercícios. As respostas ficam no final, para você conferir. Leia com atenção, faça anotações e consulte o dicionário sempre que precisar. Vamos lá!",
+ "capitulos": [
+  {
+   "titulo": "Notícias falsas e como reconhecê-las",
+   "bncc": [
+    [
+     "EF09LP01",
+     "Analisar o fenômeno da disseminação de notícias falsas nas redes sociais e desenvolver estratégias para reconhecê-las, a partir da verificação/avaliação do veículo, fonte, data e local da publicação, autoria, URL, da análise da formatação, da comparação de diferentes fontes, da consulta a sites de curadoria que atestam a fidedignidade do relato dos fatos e denunciam boatos etc."
+    ]
+   ],
+   "aprender": [
+    "Entender como as notícias falsas se espalham",
+    "Aplicar estratégias de verificação",
+    "Consultar sites de curadoria"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Por que se espalham"
+    },
+    {
+     "t": "p",
+     "x": "Notícias falsas se espalham rápido porque despertam emoções fortes, como medo e raiva, e porque as pessoas compartilham sem conferir. Nas redes sociais, algoritmos também podem mostrar mais o que gera reação."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Checklist de verificação",
+     "cab": [
+      "Item",
+      "O que observar"
+     ],
+     "linhas": [
+      [
+       "Veículo",
+       "É conhecido e confiável? Tem endereço e responsáveis?"
+      ],
+      [
+       "Fonte",
+       "Quem disse isso? Há documentos ou dados?"
+      ],
+      [
+       "Data e local",
+       "Quando e onde aconteceu? A data é atual?"
+      ],
+      [
+       "Autoria",
+       "Há autor identificado?"
+      ],
+      [
+       "URL",
+       "O endereço imita um site conhecido?"
+      ],
+      [
+       "Formatação",
+       "Há erros, caixa alta e exageros?"
+      ],
+      [
+       "Outras fontes",
+       "Veículos confiáveis noticiaram o mesmo fato?"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Uma imagem verdadeira pode ser usada fora de contexto para enganar. Pesquise a origem da imagem."
+    },
+    {
+     "t": "h",
+     "x": "Curadoria e checagem"
+    },
+    {
+     "t": "p",
+     "x": "Sites de curadoria e de checagem de fatos verificam informações, atestam o que é verdadeiro e denunciam boatos. Use-os para confirmar o que parece suspeito."
+    },
+    {
+     "t": "passos",
+     "titulo": "Verifique antes de compartilhar",
+     "itens": [
+      "Leia o texto inteiro.",
+      "Aplique o checklist.",
+      "Compare com outras fontes.",
+      "Consulte um site de checagem.",
+      "Só compartilhe se for confirmado."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual atitude ajuda a reconhecer uma notícia falsa?",
+     "a": [
+      "Compartilhar logo",
+      "Verificar autoria, data e fonte",
+      "Confiar apenas no título",
+      "Ver quantas curtidas tem"
+     ],
+     "c": 1,
+     "r": "Verificar é o primeiro passo."
+    },
+    {
+     "t": "multipla",
+     "e": "O que fazem os sites de checagem de fatos?",
+     "a": [
+      "Criam notícias falsas",
+      "Vendem seguidores",
+      "Apagam notícias",
+      "Verificam se uma informação é verdadeira ou boato"
+     ],
+     "c": 3,
+     "r": "Atestam a fidedignidade."
+    },
+    {
+     "t": "multipla",
+     "e": "Por que comparar diferentes fontes?",
+     "a": [
+      "Para ver se fontes confiáveis confirmam o fato",
+      "Para ter mais texto",
+      "Para copiar",
+      "Para evitar ler"
+     ],
+     "c": 0,
+     "r": "A confirmação por várias fontes aumenta a confiança."
+    },
+    {
+     "t": "multipla",
+     "e": "Uma URL que imita o nome de um site conhecido é:",
+     "a": [
+      "sempre confiável",
+      "um selo de qualidade",
+      "um sinal de alerta",
+      "sem importância"
+     ],
+     "c": 2,
+     "r": "Pode ser um site falso."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Notícias falsas costumam despertar emoções fortes.",
+       "V"
+      ],
+      [
+       "Quanto mais compartilhada, mais verdadeira a notícia é.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Descreva três passos que você seguiria para checar uma notícia recebida em um grupo de mensagens.",
+     "r": "Ex.: ver autoria e data; buscar o fato em veículos confiáveis; consultar site de checagem."
+    }
+   ]
+  },
+  {
+   "titulo": "Artigo de opinião e tipos de argumento",
+   "bncc": [
+    [
+     "EF09LP03",
+     "Produzir artigos de opinião, tendo em vista o contexto de produção dado, assumindo posição diante de tema polêmico, argumentando de acordo com a estrutura própria desse tipo de texto e utilizando diferentes tipos de argumentos – de autoridade, comprovação, exemplificação princípio etc."
+    ]
+   ],
+   "aprender": [
+    "Assumir uma posição diante de um tema polêmico",
+    "Conhecer diferentes tipos de argumento",
+    "Estruturar um artigo de opinião"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Tomando posição"
+    },
+    {
+     "t": "p",
+     "x": "No ARTIGO DE OPINIÃO, o autor assume uma posição sobre um tema polêmico e procura convencer o leitor. Para isso, usa argumentos bem escolhidos."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Tipos de argumento",
+     "cab": [
+      "Tipo",
+      "Como funciona",
+      "Exemplo"
+     ],
+     "linhas": [
+      [
+       "Autoridade",
+       "Cita um especialista ou instituição",
+       "Segundo uma pesquisadora de educação, ler todos os dias melhora a escrita"
+      ],
+      [
+       "Comprovação",
+       "Usa dados, pesquisas, estatísticas",
+       "Em uma pesquisa, 7 em cada 10 alunos disseram dormir pouco"
+      ],
+      [
+       "Exemplificação",
+       "Apresenta casos concretos",
+       "Na escola do meu bairro, o clube de leitura aumentou a participação"
+      ],
+      [
+       "Princípio",
+       "Apoia-se em um valor aceito",
+       "Toda criança tem direito à educação"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Estrutura"
+    },
+    {
+     "t": "p",
+     "x": "Introdução com a tese, desenvolvimento com argumentos e contra-argumentos e conclusão que retoma a posição e propõe uma solução. Use articuladores como 'além disso', 'no entanto' e 'por isso'."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Escolha o tipo de argumento mais adequado ao seu leitor. Dados convencem uns, exemplos convencem outros."
+    },
+    {
+     "t": "passos",
+     "titulo": "Escreva seu artigo",
+     "itens": [
+      "Escolha um tema polêmico.",
+      "Defina sua tese.",
+      "Reúna argumentos de tipos variados.",
+      "Pense em um contra-argumento.",
+      "Escreva e revise."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Argumento de autoridade usa:",
+     "a": [
+      "um desenho",
+      "uma piada",
+      "a fala de um especialista",
+      "um boato"
+     ],
+     "c": 2,
+     "r": "Cita alguém reconhecido no assunto."
+    },
+    {
+     "t": "multipla",
+     "e": "Argumento de comprovação usa:",
+     "a": [
+      "dados e pesquisas",
+      "opinião sem fonte",
+      "um boato",
+      "só emoção"
+     ],
+     "c": 0,
+     "r": "Apresenta evidências."
+    },
+    {
+     "t": "multipla",
+     "e": "Argumento de exemplificação usa:",
+     "a": [
+      "números aleatórios",
+      "citações inventadas",
+      "o título",
+      "casos concretos"
+     ],
+     "c": 3,
+     "r": "Mostra exemplos reais."
+    },
+    {
+     "t": "multipla",
+     "e": "Argumento de princípio usa:",
+     "a": [
+      "um caso isolado",
+      "um valor ou regra aceita, como o direito à educação",
+      "um dado sem fonte",
+      "um boato"
+     ],
+     "c": 1,
+     "r": "Apoia-se em um valor geral."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "O artigo de opinião combina vários tipos de argumento.",
+       "V"
+      ],
+      [
+       "A tese aparece só no final do artigo.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva um argumento de comprovação sobre a importância de dormir bem. Use um dado fictício, indicando que é um exemplo.",
+     "r": "Resposta pessoal."
+    }
+   ]
+  },
+  {
+   "titulo": "Norma-padrão e períodos complexos",
+   "bncc": [
+    [
+     "EF09LP04",
+     "Escrever textos corretamente, de acordo com a norma-padrão, com estruturas sintáticas complexas no nível da oração e do período"
+    ]
+   ],
+   "aprender": [
+    "Construir períodos compostos",
+    "Usar pronomes relativos e conjunções",
+    "Pontuar períodos longos"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Períodos compostos"
+    },
+    {
+     "t": "p",
+     "x": "PERÍODO COMPOSTO tem mais de uma oração. Na COORDENAÇÃO, as orações são independentes: 'Estudei, mas não passei.' Na SUBORDINAÇÃO, uma oração depende da outra: 'Quero que você venha.'"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Conjunções",
+     "cab": [
+      "Relação",
+      "Exemplos"
+     ],
+     "linhas": [
+      [
+       "Adição",
+       "e, nem"
+      ],
+      [
+       "Oposição",
+       "mas, porém, contudo"
+      ],
+      [
+       "Alternância",
+       "ou, ora... ora"
+      ],
+      [
+       "Conclusão",
+       "logo, portanto"
+      ],
+      [
+       "Explicação",
+       "pois, porque"
+      ],
+      [
+       "Causa",
+       "porque, já que"
+      ],
+      [
+       "Condição",
+       "se, caso"
+      ],
+      [
+       "Concessão",
+       "embora, ainda que"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Pronomes relativos"
+    },
+    {
+     "t": "p",
+     "x": "Pronomes relativos ligam orações e retomam um termo: que, quem, onde, cujo. 'O livro que li era ótimo.' 'A cidade onde moro é pequena.'"
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Use vírgula para separar orações coordenadas e adjuntos longos. Não separe o sujeito do verbo."
+    },
+    {
+     "t": "h",
+     "x": "Cuidados"
+    },
+    {
+     "t": "p",
+     "x": "Há ou a? Use 'há' para tempo passado ('Há dois anos') e 'a' para tempo futuro ou distância ('Daqui a dois anos', 'a dois metros')."
+    },
+    {
+     "t": "passos",
+     "titulo": "Revise o período",
+     "itens": [
+      "Marque os verbos.",
+      "Veja a relação entre as orações.",
+      "Escolha a conjunção adequada.",
+      "Cheque a pontuação.",
+      "Leia em voz alta."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual frase tem oração coordenada adversativa?",
+     "a": [
+      "Quero que você venha.",
+      "Faltei porque estava doente.",
+      "Se chover, fico em casa.",
+      "Estudei, mas não passei."
+     ],
+     "c": 3,
+     "r": "Mas indica oposição."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual frase usa corretamente o pronome relativo?",
+     "a": [
+      "O livro que li ele era ótimo.",
+      "O livro que li era ótimo.",
+      "O livro quem li era ótimo.",
+      "O livro onde li era ótimo."
+     ],
+     "c": 1,
+     "r": "Que retoma livro."
+    },
+    {
+     "t": "multipla",
+     "e": "'Há dois anos' indica:",
+     "a": [
+      "tempo futuro",
+      "lugar",
+      "tempo passado",
+      "modo"
+     ],
+     "c": 2,
+     "r": "Há = tempo passado."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual conjunção indica concessão?",
+     "a": [
+      "embora",
+      "porque",
+      "logo",
+      "e"
+     ],
+     "c": 0,
+     "r": "Embora marca concessão."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Orações subordinadas dependem de outra oração.",
+       "V"
+      ],
+      [
+       "Devemos separar o sujeito do verbo com vírgula.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Una as frases com 'porque': Faltei à aula. Estava doente.",
+     "r": "Faltei à aula porque estava doente."
+    }
+   ]
+  },
+  {
+   "titulo": "Cobertura da imprensa e curadoria",
+   "bncc": [
+    [
+     "EF09LP02",
+     "Analisar e comentar a cobertura da imprensa sobre fatos de relevância social, comparando diferentes enfoques por meio do uso de ferramentas de curadoria"
+    ]
+   ],
+   "aprender": [
+    "Comparar enfoques sobre um fato social",
+    "Usar ferramentas de curadoria",
+    "Comentar a cobertura da imprensa"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Enfoques diferentes"
+    },
+    {
+     "t": "p",
+     "x": "Um mesmo fato de relevância social, como uma greve ou uma enchente, pode ser coberto com enfoques diferentes. Um veículo destaca as causas; outro, as consequências; outro, as pessoas atingidas."
+    },
+    {
+     "t": "tabela",
+     "titulo": "O que comparar",
+     "cab": [
+      "Elemento",
+      "Pergunta"
+     ],
+     "linhas": [
+      [
+       "Enfoque",
+       "Que aspecto do fato é destacado?"
+      ],
+      [
+       "Fontes",
+       "Quem foi ouvido?"
+      ],
+      [
+       "Linguagem",
+       "Há termos que avaliam?"
+      ],
+      [
+       "Espaço dado",
+       "Foi manchete ou nota pequena?"
+      ],
+      [
+       "Imagens",
+       "Que imagens foram escolhidas?"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Ferramentas de curadoria"
+    },
+    {
+     "t": "p",
+     "x": "CURADORIA é selecionar, organizar e avaliar informações. Ferramentas como buscadores, alertas de notícias, agregadores e linhas do tempo ajudam a reunir várias coberturas sobre o mesmo tema."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Ler apenas um veículo mostra só uma parte da história. Reúna ao menos duas ou três coberturas."
+    },
+    {
+     "t": "h",
+     "x": "Comentando"
+    },
+    {
+     "t": "p",
+     "x": "Ao comentar a cobertura, justifique seu ponto de vista com exemplos dos textos: o que foi destacado, o que ficou de fora e que efeito isso produz no leitor."
+    },
+    {
+     "t": "passos",
+     "titulo": "Compare a cobertura",
+     "itens": [
+      "Escolha um fato social.",
+      "Reúna coberturas de veículos diferentes.",
+      "Preencha a tabela de comparação.",
+      "Aponte semelhanças e diferenças.",
+      "Escreva seu comentário."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "O que é curadoria de informação?",
+     "a": [
+      "Apagar notícias",
+      "Selecionar, organizar e avaliar informações",
+      "Inventar fatos",
+      "Copiar sem ler"
+     ],
+     "c": 1,
+     "r": "Curadoria é selecionar com critério."
+    },
+    {
+     "t": "multipla",
+     "e": "Enfoque significa:",
+     "a": [
+      "o tamanho da letra",
+      "o nome do jornal",
+      "o preço",
+      "o aspecto do fato que é destacado"
+     ],
+     "c": 3,
+     "r": "É o ângulo escolhido."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual ferramenta ajuda a reunir várias coberturas?",
+     "a": [
+      "um agregador de notícias",
+      "um álbum de fotos",
+      "uma calculadora",
+      "um dicionário de rimas"
+     ],
+     "c": 0,
+     "r": "Agregadores reúnem notícias."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "O mesmo fato pode ter enfoques diferentes em veículos diferentes.",
+       "V"
+      ],
+      [
+       "Ler um só veículo garante a visão completa do fato.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva dois enfoques possíveis para uma notícia sobre falta de água em um bairro.",
+     "r": "Ex.: causas da falta de água; consequências para os moradores."
+    }
+   ]
+  },
+  {
+   "titulo": "Sujeito, verbo de ligação e predicativo",
+   "bncc": [
+    [
+     "EF09LP05",
+     "Identificar, em textos lidos e em produções próprias, orações com a estrutura sujeito-verbo de ligação-predicativo"
+    ]
+   ],
+   "aprender": [
+    "Reconhecer o verbo de ligação",
+    "Identificar o predicativo do sujeito",
+    "Montar orações com essa estrutura"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Verbo de ligação"
+    },
+    {
+     "t": "p",
+     "x": "VERBO DE LIGAÇÃO não indica ação. Ele liga o sujeito a uma característica ou estado. A característica é o PREDICATIVO DO SUJEITO."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Analisando",
+     "cab": [
+      "Oração",
+      "Sujeito",
+      "Verbo de ligação",
+      "Predicativo"
+     ],
+     "linhas": [
+      [
+       "A prova estava difícil.",
+       "A prova",
+       "estava",
+       "difícil"
+      ],
+      [
+       "O céu ficou escuro.",
+       "O céu",
+       "ficou",
+       "escuro"
+      ],
+      [
+       "Ela é professora.",
+       "Ela",
+       "é",
+       "professora"
+      ],
+      [
+       "Os alunos pareciam cansados.",
+       "Os alunos",
+       "pareciam",
+       "cansados"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Teste: se der para trocar o verbo por 'é' sem mudar muito o sentido, ele provavelmente é de ligação."
+    },
+    {
+     "t": "h",
+     "x": "Diferença"
+    },
+    {
+     "t": "p",
+     "x": "'Ele ficou em casa' tem verbo de ação (ficar = permanecer) e 'em casa' é adjunto de lugar. 'Ele ficou feliz' tem verbo de ligação e 'feliz' é predicativo."
+    },
+    {
+     "t": "passos",
+     "titulo": "Identifique a estrutura",
+     "itens": [
+      "Ache o verbo.",
+      "Veja se indica ação ou estado.",
+      "Procure a característica ligada ao sujeito.",
+      "Marque sujeito, verbo e predicativo."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Em 'A prova estava difícil', o verbo de ligação é:",
+     "a": [
+      "prova",
+      "difícil",
+      "estava",
+      "A"
+     ],
+     "c": 2,
+     "r": "Liga o sujeito à característica."
+    },
+    {
+     "t": "multipla",
+     "e": "Em 'A prova estava difícil', o predicativo do sujeito é:",
+     "a": [
+      "estava",
+      "A prova",
+      "difícil",
+      "prova difícil"
+     ],
+     "c": 2,
+     "r": "Característica atribuída ao sujeito."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual oração tem verbo de ligação?",
+     "a": [
+      "O céu ficou escuro.",
+      "Ele correu.",
+      "Ela comprou pão.",
+      "Eles cantaram."
+     ],
+     "c": 0,
+     "r": "Ficou liga céu a escuro."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "O verbo de ligação liga o sujeito a uma característica.",
+       "V"
+      ],
+      [
+       "O verbo de ligação sempre indica ação.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva uma oração com o verbo ser e outra com o verbo ficar, usando predicativo.",
+     "r": "Ex.: Meu primo é gentil. Ela ficou nervosa."
+    }
+   ]
+  },
+  {
+   "titulo": "Ser, estar, ficar, parecer e permanecer",
+   "bncc": [
+    [
+     "EF09LP06",
+     "Diferenciar, em textos lidos e em produções próprias, o efeito de sentido do uso dos verbos de ligação “ser”, “estar”, “ficar”, “parecer” e “permanecer”"
+    ]
+   ],
+   "aprender": [
+    "Perceber o sentido de cada verbo de ligação",
+    "Escolher o verbo adequado",
+    "Interpretar o efeito de sentido"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Cada verbo, um sentido"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Efeitos de sentido",
+     "cab": [
+      "Verbo",
+      "Efeito",
+      "Exemplo"
+     ],
+     "linhas": [
+      [
+       "ser",
+       "Característica mais estável",
+       "Ele é calmo."
+      ],
+      [
+       "estar",
+       "Estado passageiro",
+       "Ele está calmo hoje."
+      ],
+      [
+       "ficar",
+       "Mudança de estado",
+       "Ela ficou triste com a notícia."
+      ],
+      [
+       "parecer",
+       "Aparência ou suposição",
+       "Ele parece cansado."
+      ],
+      [
+       "permanecer",
+       "Continuidade do estado",
+       "Os alunos permaneceram atentos."
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Trocar o verbo muda a mensagem. 'Ele é nervoso' fala do jeito dele; 'Ele está nervoso' fala de agora."
+    },
+    {
+     "t": "h",
+     "x": "Cuidado com ficar e permanecer"
+    },
+    {
+     "t": "p",
+     "x": "Ficar e permanecer nem sempre são verbos de ligação. Em 'Ele ficou em casa', ficar indica ação de permanecer em um lugar. Já em 'Ele ficou feliz', ficar liga o sujeito a um estado novo."
+    },
+    {
+     "t": "h",
+     "x": "Na escrita"
+    },
+    {
+     "t": "p",
+     "x": "Ao produzir um texto, escolha o verbo de ligação que traduz a ideia certa. Se algo é passageiro, use estar. Se mudou, use ficar. Se parece, mas não temos certeza, use parecer."
+    },
+    {
+     "t": "passos",
+     "titulo": "Escolha o verbo",
+     "itens": [
+      "Pense na ideia: característica, estado, mudança, aparência ou continuidade.",
+      "Escolha o verbo.",
+      "Releia a frase.",
+      "Veja se o sentido está claro."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "'Ele é calmo' indica:",
+     "a": [
+      "um estado passageiro",
+      "uma mudança",
+      "uma suposição",
+      "uma característica mais estável"
+     ],
+     "c": 3,
+     "r": "Ser indica o que é, em geral."
+    },
+    {
+     "t": "multipla",
+     "e": "'Ele está calmo' indica:",
+     "a": [
+      "uma característica fixa",
+      "um estado passageiro",
+      "uma mudança de estado",
+      "continuidade"
+     ],
+     "c": 1,
+     "r": "Estar indica estado do momento."
+    },
+    {
+     "t": "multipla",
+     "e": "'Ela ficou triste' indica:",
+     "a": [
+      "característica permanente",
+      "aparência",
+      "continuidade",
+      "mudança de estado"
+     ],
+     "c": 3,
+     "r": "Passou a estar triste."
+    },
+    {
+     "t": "multipla",
+     "e": "'Ele parece cansado' indica:",
+     "a": [
+      "certeza",
+      "aparência ou suposição",
+      "mudança",
+      "continuidade"
+     ],
+     "c": 1,
+     "r": "Parecer indica impressão."
+    },
+    {
+     "t": "multipla",
+     "e": "'Eles permaneceram calmos' indica:",
+     "a": [
+      "mudança",
+      "aparência",
+      "continuidade do estado",
+      "início"
+     ],
+     "c": 2,
+     "r": "Permanecer = continuar."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Trocar 'ser' por 'estar' pode mudar o sentido da frase.",
+       "V"
+      ],
+      [
+       "'Parecer' indica certeza.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva duas frases com o mesmo predicativo, uma com ser e outra com estar, e explique a diferença.",
+     "r": "Ex.: Ele é simpático (jeito dele). Ele está simpático hoje (estado do momento)."
+    }
+   ]
+  }
+ ]
+}

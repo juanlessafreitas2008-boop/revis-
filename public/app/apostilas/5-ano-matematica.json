@@ -1,0 +1,790 @@
+{
+ "tipo": "aluno",
+ "serie": "5º ano",
+ "etapa": "Ensino Fundamental · Anos iniciais",
+ "materia": "Matemática",
+ "titulo": "Números, medidas e probabilidade",
+ "subtitulo": "Apostila de estudo · Matemática · 5º ano",
+ "apresentacao": "Olá! Esta apostila de Matemática foi feita para você estudar com calma, em casa ou na escola. Cada capítulo mostra o que você vai aprender, traz explicações, exemplos e exercícios para treinar. As respostas ficam no final, para você ou um adulto conferir. Tenha lápis, borracha, régua e papel quadriculado por perto. Vamos descobrir como os números ajudam a entender o mundo!",
+ "capitulos": [
+  {
+   "titulo": "Números até 999 999",
+   "bncc": [
+    [
+     "EF05MA01",
+     "Ler, escrever e ordenar números naturais até a ordem das centenas de milhar com compreensão das principais características do sistema de numeração decimal"
+    ]
+   ],
+   "aprender": [
+    "Ler e escrever números até centenas de milhar",
+    "Comparar e ordenar",
+    "Entender o valor posicional"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Seis ordens"
+    },
+    {
+     "t": "p",
+     "x": "Depois do 99 999 vem o 100 000, que se lê cem mil. Um número com seis algarismos tem centenas de milhar, dezenas de milhar, unidades de milhar, centenas, dezenas e unidades."
+    },
+    {
+     "t": "tabela",
+     "titulo": "O número 435 762",
+     "cab": [
+      "Centena de milhar",
+      "Dezena de milhar",
+      "Unidade de milhar",
+      "Centena",
+      "Dezena",
+      "Unidade"
+     ],
+     "linhas": [
+      [
+       "4",
+       "3",
+       "5",
+       "7",
+       "6",
+       "2"
+      ],
+      [
+       "400 000",
+       "30 000",
+       "5 000",
+       "700",
+       "60",
+       "2"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Lemos: quatrocentos e trinta e cinco mil, setecentos e sessenta e dois."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "O valor de um algarismo depende da posição em que ele está. No 435 762, o 4 vale 400 000."
+    },
+    {
+     "t": "h",
+     "x": "Comparando"
+    },
+    {
+     "t": "p",
+     "x": "Compare primeiro a quantidade de algarismos. Se for igual, compare da esquerda para a direita. 520 100 é maior que 498 999, pois 5 centenas de milhar é mais que 4."
+    },
+    {
+     "t": "passos",
+     "titulo": "Ordene 98 765, 120 300 e 98 700",
+     "itens": [
+      "Veja os que têm menos algarismos: 98 765 e 98 700.",
+      "Entre eles, compare as unidades e dezenas: 98 700 é menor.",
+      "120 300 tem seis algarismos, é o maior.",
+      "Ordem crescente: 98 700, 98 765, 120 300."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Como se lê 435 762?",
+     "a": [
+      "quarenta e três mil e quinhentos",
+      "quatrocentos e trinta e cinco mil, setecentos e sessenta e dois",
+      "quatro mil e trezentos",
+      "trinta e cinco mil e setecentos"
+     ],
+     "c": 1,
+     "r": "Leia centena de milhar, depois o resto."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual é o maior número?",
+     "a": [
+      "498 999",
+      "99 999",
+      "410 500",
+      "520 100"
+     ],
+     "c": 3,
+     "r": "520 100 tem 5 centenas de milhar."
+    },
+    {
+     "t": "multipla",
+     "e": "No número 435 762, o algarismo 3 vale:",
+     "a": [
+      "30 000",
+      "3 000",
+      "300",
+      "300 000"
+     ],
+     "c": 0,
+     "r": "O 3 está na ordem das dezenas de milhar."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "100 000 se lê cem mil.",
+       "V"
+      ],
+      [
+       "99 999 é maior que 100 000.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva por extenso o número 305 040.",
+     "r": "trezentos e cinco mil e quarenta"
+    }
+   ]
+  },
+  {
+   "titulo": "Igualdades e equivalências",
+   "bncc": [
+    [
+     "EF05MA10",
+     "Concluir, por meio de investigações, que a relação de igualdade existente entre dois membros permanece ao adicionar, subtrair, multiplicar ou dividir cada um desses membros por um mesmo número, para construir a noção de equivalência"
+    ]
+   ],
+   "aprender": [
+    "Entender o que é uma igualdade",
+    "Manter o equilíbrio das operações",
+    "Descobrir valores desconhecidos"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "A balança de pratos"
+    },
+    {
+     "t": "p",
+     "x": "Uma IGUALDADE é como uma balança equilibrada. Se 5 + 3 = 8, os dois lados valem o mesmo."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Mantendo o equilíbrio",
+     "cab": [
+      "Operação nos dois lados",
+      "Resultado"
+     ],
+     "linhas": [
+      [
+       "5 + 3 = 8, some 2 aos dois lados",
+       "5 + 3 + 2 = 8 + 2, ou seja, 10 = 10"
+      ],
+      [
+       "5 + 3 = 8, multiplique os dois lados por 2",
+       "(5 + 3) × 2 = 8 × 2, ou seja, 16 = 16"
+      ],
+      [
+       "10 = 10, divida os dois lados por 5",
+       "10 ÷ 5 = 10 ÷ 5, ou seja, 2 = 2"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Se fizer a mesma operação com o mesmo número nos dois lados, a igualdade continua verdadeira."
+    },
+    {
+     "t": "h",
+     "x": "Descobrindo o desconhecido"
+    },
+    {
+     "t": "p",
+     "x": "Em 12 + ___ = 20, tire 12 dos dois lados: ___ = 20 − 12. O valor é 8."
+    },
+    {
+     "t": "passos",
+     "titulo": "Resolva",
+     "itens": [
+      "Escreva a igualdade.",
+      "Aplique a mesma operação aos dois lados.",
+      "Calcule.",
+      "Confira substituindo."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Se 6 + 4 = 10, então 6 + 4 + 5 é igual a:",
+     "a": [
+      "10 − 5",
+      "10 × 5",
+      "10 + 5",
+      "10 ÷ 5"
+     ],
+     "c": 2,
+     "r": "Somamos 5 aos dois lados."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual valor completa 12 + __ = 20?",
+     "a": [
+      "6",
+      "32",
+      "8",
+      "10"
+     ],
+     "c": 2,
+     "r": "20 − 12 = 8."
+    },
+    {
+     "t": "multipla",
+     "e": "Se 8 = 8, então 8 × 3 é igual a:",
+     "a": [
+      "8 × 3",
+      "8 + 3",
+      "8 − 3",
+      "8 ÷ 3"
+     ],
+     "c": 0,
+     "r": "A mesma operação dos dois lados."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "A igualdade se mantém ao fazer a mesma operação nos dois lados.",
+       "V"
+      ],
+      [
+       "Podemos somar só em um lado e manter a igualdade.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: 15 − __ = 9.",
+     "r": "6"
+    }
+   ]
+  },
+  {
+   "titulo": "O plano cartesiano",
+   "bncc": [
+    [
+     "EF05MA14",
+     "Utilizar e compreender diferentes representações para a localização de objetos no plano, como mapas, células em planilhas eletrônicas e coordenadas geográficas, a fim de desenvolver as primeiras noções de coordenadas cartesianas"
+    ]
+   ],
+   "aprender": [
+    "Localizar pontos com pares ordenados",
+    "Ler coordenadas",
+    "Comparar com planilhas e mapas"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Eixos e coordenadas"
+    },
+    {
+     "t": "p",
+     "x": "O PLANO CARTESIANO tem dois eixos: o horizontal (x) e o vertical (y). Cada ponto é indicado por um par (x, y). O ponto (3, 2) fica 3 unidades para a direita e 2 para cima."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Pontos",
+     "cab": [
+      "Par",
+      "Posição"
+     ],
+     "linhas": [
+      [
+       "(0, 0)",
+       "Origem"
+      ],
+      [
+       "(4, 0)",
+       "4 para a direita"
+      ],
+      [
+       "(0, 3)",
+       "3 para cima"
+      ],
+      [
+       "(4, 3)",
+       "4 direita, 3 para cima"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Sempre lemos primeiro o x (horizontal) e depois o y (vertical)."
+    },
+    {
+     "t": "h",
+     "x": "Outras representações"
+    },
+    {
+     "t": "p",
+     "x": "Planilhas usam letras e números para indicar células, como B3. Mapas usam coordenadas geográficas, como latitude e longitude. A ideia é parecida: encontrar um lugar com dois dados."
+    },
+    {
+     "t": "passos",
+     "titulo": "Localize um ponto",
+     "itens": [
+      "Comece na origem.",
+      "Ande no eixo x.",
+      "Suba no eixo y.",
+      "Marque o ponto."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "O ponto (3, 2) fica:",
+     "a": [
+      "2 para a direita e 3 para cima",
+      "3 para cima e 2 para a esquerda",
+      "na origem",
+      "3 para a direita e 2 para cima"
+     ],
+     "c": 3,
+     "r": "Primeiro x, depois y."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual é a origem do plano?",
+     "a": [
+      "(1, 1)",
+      "(0, 0)",
+      "(0, 1)",
+      "(1, 0)"
+     ],
+     "c": 1,
+     "r": "É o ponto de encontro dos eixos."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "O par (x, y) começa pelo valor horizontal.",
+       "V"
+      ],
+      [
+       "O ponto (0, 3) fica no eixo horizontal.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: no par (5, 1), o valor de y é __.",
+     "r": "1"
+    },
+    {
+     "t": "aberta",
+     "e": "Desenhe um plano e marque os pontos (1, 1), (4, 1) e (4, 3).",
+     "r": "Resposta pessoal, seguindo as coordenadas."
+    }
+   ]
+  },
+  {
+   "titulo": "Medidas e conversões",
+   "bncc": [
+    [
+     "EF05MA19",
+     "Resolver e elaborar problemas envolvendo medidas das grandezas comprimento, área, massa, tempo, temperatura e capacidade, recorrendo a transformações entre as unidades mais usuais em contextos socioculturais"
+    ]
+   ],
+   "aprender": [
+    "Converter unidades",
+    "Calcular área de retângulos",
+    "Resolver problemas com medidas"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Unidades e relações"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Relações usuais",
+     "cab": [
+      "Grandeza",
+      "Relação"
+     ],
+     "linhas": [
+      [
+       "Comprimento",
+       "1 m = 100 cm; 1 km = 1 000 m"
+      ],
+      [
+       "Massa",
+       "1 kg = 1 000 g; 1 t = 1 000 kg"
+      ],
+      [
+       "Capacidade",
+       "1 L = 1 000 mL"
+      ],
+      [
+       "Tempo",
+       "1 h = 60 min; 1 min = 60 s"
+      ],
+      [
+       "Temperatura",
+       "Em graus Celsius (°C)"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Área"
+    },
+    {
+     "t": "p",
+     "x": "A ÁREA mede a superfície. A área de um retângulo é base vezes altura. Um retângulo de 6 m por 4 m tem área 24 m²."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "O metro quadrado (m²) é a área de um quadrado de 1 m de lado."
+    },
+    {
+     "t": "h",
+     "x": "Convertendo"
+    },
+    {
+     "t": "p",
+     "x": "Para passar de metros para centímetros, multiplicamos por 100. 3 m = 300 cm. Para passar de gramas para quilogramas, dividimos por 1 000. 2 500 g = 2,5 kg."
+    },
+    {
+     "t": "passos",
+     "titulo": "Resolva um problema",
+     "itens": [
+      "Leia o problema.",
+      "Veja as unidades.",
+      "Converta, se precisar.",
+      "Calcule.",
+      "Confira o resultado."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Quantos centímetros tem 3 m?",
+     "a": [
+      "30",
+      "3 000",
+      "3",
+      "300"
+     ],
+     "c": 3,
+     "r": "1 m = 100 cm."
+    },
+    {
+     "t": "multipla",
+     "e": "A área de um retângulo de 6 m por 4 m é:",
+     "a": [
+      "10 m²",
+      "24 m²",
+      "20 m²",
+      "48 m²"
+     ],
+     "c": 1,
+     "r": "6 × 4 = 24."
+    },
+    {
+     "t": "multipla",
+     "e": "Quantos minutos há em 2 horas?",
+     "a": [
+      "60",
+      "100",
+      "120",
+      "200"
+     ],
+     "c": 2,
+     "r": "2 × 60 = 120."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "1 kg = 1 000 g.",
+       "V"
+      ],
+      [
+       "1 L = 100 mL.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Uma receita pede 1 500 mL de leite. Quantos litros são?",
+     "r": "1,5 L"
+    }
+   ]
+  },
+  {
+   "titulo": "Espaço amostral e chances",
+   "bncc": [
+    [
+     "EF05MA22",
+     "Apresentar todos os possíveis resultados de um experimento aleatório, estimando se esses resultados são igualmente prováveis ou não"
+    ]
+   ],
+   "aprender": [
+    "Listar todos os resultados possíveis",
+    "Reconhecer resultados igualmente prováveis",
+    "Comparar chances"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Todos os resultados"
+    },
+    {
+     "t": "p",
+     "x": "O ESPAÇO AMOSTRAL é o conjunto de todos os resultados possíveis de um experimento. Em um dado de seis faces, o espaço amostral é 1, 2, 3, 4, 5 e 6."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Exemplos",
+     "cab": [
+      "Experimento",
+      "Resultados possíveis",
+      "Igualmente prováveis?"
+     ],
+     "linhas": [
+      [
+       "Lançar uma moeda",
+       "cara, coroa",
+       "Sim"
+      ],
+      [
+       "Lançar um dado comum",
+       "1, 2, 3, 4, 5, 6",
+       "Sim"
+      ],
+      [
+       "Sorteio de uma bola de uma sacola com 3 vermelhas e 1 azul",
+       "vermelha, azul",
+       "Não: vermelha tem mais chance"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Resultados igualmente prováveis têm a mesma chance. Se a sacola tem mais bolas de uma cor, a chance de sair essa cor é maior."
+    },
+    {
+     "t": "h",
+     "x": "Testando"
+    },
+    {
+     "t": "p",
+     "x": "Repetir o experimento muitas vezes ajuda a ver quais resultados saem mais."
+    },
+    {
+     "t": "passos",
+     "titulo": "Liste e compare",
+     "itens": [
+      "Escreva todos os resultados possíveis.",
+      "Veja se as chances são iguais.",
+      "Teste algumas vezes.",
+      "Anote."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "O espaço amostral do lançamento de um dado de seis faces é:",
+     "a": [
+      "1, 2, 3, 4, 5 e 6",
+      "1 e 2",
+      "2, 4 e 6",
+      "1, 3 e 5"
+     ],
+     "c": 0,
+     "r": "Todos os resultados possíveis."
+    },
+    {
+     "t": "multipla",
+     "e": "Em uma sacola com 3 bolas vermelhas e 1 azul, é mais provável sair:",
+     "a": [
+      "vermelha",
+      "azul",
+      "as duas igualmente",
+      "nenhuma"
+     ],
+     "c": 0,
+     "r": "Há mais vermelhas."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Cara e coroa têm a mesma chance em uma moeda comum.",
+       "V"
+      ],
+      [
+       "Em um dado comum, o 6 sai sempre.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: na moeda, os resultados são cara e __________.",
+     "r": "coroa"
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva o espaço amostral de uma roleta com 4 cores: azul, verde, vermelho e amarelo.",
+     "r": "azul, verde, vermelho, amarelo"
+    }
+   ]
+  },
+  {
+   "titulo": "Números decimais",
+   "bncc": [
+    [
+     "EF05MA02",
+     "Ler, escrever e ordenar números racionais na forma decimal com compreensão das principais características do sistema de numeração decimal, utilizando, como recursos, a composição e decomposição e a reta numérica"
+    ]
+   ],
+   "aprender": [
+    "Ler e escrever números decimais",
+    "Comparar e ordenar",
+    "Localizar na reta numérica"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Décimos e centésimos"
+    },
+    {
+     "t": "p",
+     "x": "Os números decimais têm vírgula. À direita da vírgula estão as partes menores que 1. O 0,1 é um décimo, e o 0,01 é um centésimo."
+    },
+    {
+     "t": "tabela",
+     "titulo": "O número 3,47",
+     "cab": [
+      "Unidade",
+      "Décimo",
+      "Centésimo"
+     ],
+     "linhas": [
+      [
+       "3",
+       "4",
+       "7"
+      ],
+      [
+       "3",
+       "0,4",
+       "0,07"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Decomposição: 3,47 = 3 + 0,4 + 0,07. Lemos: três inteiros e quarenta e sete centésimos."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "0,5 é igual a 0,50. Acrescentar zero à direita da parte decimal não muda o valor."
+    },
+    {
+     "t": "h",
+     "x": "Comparando"
+    },
+    {
+     "t": "p",
+     "x": "Compare primeiro a parte inteira. Se for igual, compare os décimos, depois os centésimos. 2,75 é maior que 2,7, pois 2,7 é o mesmo que 2,70 e 75 centésimos é mais que 70."
+    },
+    {
+     "t": "passos",
+     "titulo": "Ordene 1,2, 1,05 e 1,25",
+     "itens": [
+      "Compare as partes inteiras: todas 1.",
+      "Compare os décimos: 2, 0 e 2.",
+      "1,05 é o menor.",
+      "Entre 1,2 e 1,25, escreva 1,20: 1,25 é maior.",
+      "Ordem: 1,05; 1,2; 1,25."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Como se decompõe 3,47?",
+     "a": [
+      "3 + 4 + 7",
+      "3 + 0,4 + 0,07",
+      "30 + 4 + 7",
+      "3 + 0,04 + 0,7"
+     ],
+     "c": 1,
+     "r": "Unidade, décimo, centésimo."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual é o maior número?",
+     "a": [
+      "2,7",
+      "2,07",
+      "2,5",
+      "2,75"
+     ],
+     "c": 3,
+     "r": "2,75 > 2,70."
+    },
+    {
+     "t": "multipla",
+     "e": "0,5 é igual a:",
+     "a": [
+      "0,50",
+      "0,05",
+      "5,0",
+      "0,005"
+     ],
+     "c": 0,
+     "r": "Zero à direita não muda o valor."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "0,1 é um décimo.",
+       "V"
+      ],
+      [
+       "0,25 é maior que 0,3.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Ordene do menor para o maior: 1,2; 1,05; 1,25.",
+     "r": "1,05; 1,2; 1,25"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,575 @@
+{
+ "tipo": "aluno",
+ "serie": "9º ano",
+ "etapa": "Ensino Fundamental · Anos finais",
+ "materia": "Ciências",
+ "titulo": "Matéria, hereditariedade e Universo",
+ "subtitulo": "Apostila de estudo · Ciências · 9º ano",
+ "apresentacao": "Olá! Esta apostila de Ciências do 9º ano reúne temas que vão do muito pequeno ao muito grande: as partículas da matéria e as transformações, as radiações, a hereditariedade, a evolução, a biodiversidade e o Sistema Solar no Universo. Leia com calma, faça os exercícios e confira o gabarito. Bons estudos e boas descobertas!",
+ "capitulos": [
+  {
+   "titulo": "Estados da matéria, estrutura da matéria e radiações",
+   "bncc": [
+    [
+     "EF09CI01",
+     "Investigar as mudanças de estado físico da matéria e explicar essas transformações com base no modelo de constituição submicroscópica"
+    ]
+   ],
+   "aprender": [
+    "Explicar as mudanças de estado com o modelo de partículas",
+    "Conhecer a estrutura da matéria e as transformações químicas",
+    "Entender radiações e suas aplicações na saúde"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Estados físicos e partículas"
+    },
+    {
+     "t": "p",
+     "x": "A matéria é formada por PARTÍCULAS muito pequenas, como átomos e moléculas, que estão sempre em movimento. A organização e o movimento delas explicam os estados físicos."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Modelo de partículas",
+     "cab": [
+      "Estado",
+      "Partículas",
+      "Forma e volume"
+     ],
+     "linhas": [
+      [
+       "Sólido",
+       "Muito próximas e organizadas, só vibram",
+       "Forma e volume definidos"
+      ],
+      [
+       "Líquido",
+       "Próximas, mas deslizam umas sobre as outras",
+       "Volume definido, forma do recipiente"
+      ],
+      [
+       "Gasoso",
+       "Muito afastadas e em movimento rápido",
+       "Sem forma nem volume definidos"
+      ]
+     ]
+    },
+    {
+     "t": "tabela",
+     "titulo": "Mudanças de estado",
+     "cab": [
+      "Mudança",
+      "De",
+      "Para"
+     ],
+     "linhas": [
+      [
+       "Fusão",
+       "Sólido",
+       "Líquido"
+      ],
+      [
+       "Solidificação",
+       "Líquido",
+       "Sólido"
+      ],
+      [
+       "Vaporização",
+       "Líquido",
+       "Gasoso"
+      ],
+      [
+       "Condensação",
+       "Gasoso",
+       "Líquido"
+      ],
+      [
+       "Sublimação",
+       "Sólido",
+       "Gasoso (ou o contrário)"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Ao receber calor, as partículas se movem mais rápido e se afastam. Ao perder calor, se aproximam."
+    },
+    {
+     "t": "h",
+     "x": "Estrutura da matéria"
+    },
+    {
+     "t": "p",
+     "x": "O ÁTOMO tem um núcleo, com prótons (carga positiva) e nêutrons (sem carga), e uma eletrosfera, onde estão os elétrons (carga negativa). Os elementos químicos estão organizados na tabela periódica."
+    },
+    {
+     "t": "h",
+     "x": "Transformações químicas e conservação de massa"
+    },
+    {
+     "t": "p",
+     "x": "Em uma reação química, os átomos se reorganizam. A massa total dos reagentes é igual à massa dos produtos, segundo a lei de conservação das massas, de Lavoisier. Exemplo: 2 g de hidrogênio e 16 g de oxigênio formam 18 g de água."
+    },
+    {
+     "t": "h",
+     "x": "Radiações e saúde"
+    },
+    {
+     "t": "p",
+     "x": "RADIAÇÕES são formas de energia que se propagam. Têm usos importantes na saúde: raios X mostram ossos, tomografias e ressonâncias geram imagens do corpo, e a radioterapia ajuda no tratamento do câncer. A exposição excessiva exige cuidado, como o uso de protetor solar contra a radiação ultravioleta."
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Em qual estado as partículas estão mais afastadas?",
+     "a": [
+      "Sólido",
+      "Gasoso",
+      "Líquido",
+      "Todos igual"
+     ],
+     "c": 1,
+     "r": "Os gases têm partículas bem afastadas."
+    },
+    {
+     "t": "multipla",
+     "e": "Como se chama a mudança de líquido para gasoso?",
+     "a": [
+      "Fusão",
+      "Solidificação",
+      "Condensação",
+      "Vaporização"
+     ],
+     "c": 3,
+     "r": "É a passagem para o estado gasoso."
+    },
+    {
+     "t": "multipla",
+     "e": "Quais partículas ficam no núcleo do átomo?",
+     "a": [
+      "Prótons e nêutrons",
+      "Só elétrons",
+      "Só prótons",
+      "Só nêutrons"
+     ],
+     "c": 0,
+     "r": "Os elétrons ficam na eletrosfera."
+    },
+    {
+     "t": "multipla",
+     "e": "Se 4 g de hidrogênio reagem totalmente com 32 g de oxigênio, quantos gramas de água se formam?",
+     "a": [
+      "28 g",
+      "32 g",
+      "36 g",
+      "4 g"
+     ],
+     "c": 2,
+     "r": "4 + 32 = 36 g."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Os raios X são usados para ver ossos.",
+       "V"
+      ],
+      [
+       "Em uma reação química, a massa total desaparece.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Explique por que o gelo derrete ao receber calor, usando o modelo de partículas.",
+     "r": "As partículas ganham energia, se movem mais e deixam de estar fixas."
+    }
+   ]
+  },
+  {
+   "titulo": "Hereditariedade, evolução e preservação da biodiversidade",
+   "bncc": [
+    [
+     "EF09CI08",
+     "Associar os gametas à transmissão das características hereditárias, estabelecendo relações entre ancestrais e descendentes"
+    ]
+   ],
+   "aprender": [
+    "Entender a transmissão de características",
+    "Conhecer as ideias evolucionistas",
+    "Compreender a importância de preservar a biodiversidade"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Hereditariedade"
+    },
+    {
+     "t": "p",
+     "x": "A HEREDITARIEDADE é a transmissão de características dos pais para os filhos, por meio dos GAMETAS: óvulo e espermatozoide. Cada gameta tem metade do material genético. Na fecundação, o ovo recebe informações dos dois pais."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Termos",
+     "cab": [
+      "Termo",
+      "Significado"
+     ],
+     "linhas": [
+      [
+       "DNA",
+       "Molécula que guarda as informações genéticas"
+      ],
+      [
+       "Gene",
+       "Trecho do DNA com uma instrução"
+      ],
+      [
+       "Cromossomo",
+       "Estrutura que reúne DNA; a espécie humana tem 46"
+      ],
+      [
+       "Alelo",
+       "Versão diferente de um gene"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Gregor Mendel, no século XIX, estudou ervilhas e descobriu leis básicas da hereditariedade."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Dominante e recessivo",
+     "cab": [
+      "Tipo",
+      "Característica"
+     ],
+     "linhas": [
+      [
+       "Dominante",
+       "Aparece mesmo com um só alelo"
+      ],
+      [
+       "Recessivo",
+       "Só aparece quando os dois alelos são recessivos"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Ideias evolucionistas"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Lamarck e Darwin",
+     "cab": [
+      "Pensador",
+      "Ideia"
+     ],
+     "linhas": [
+      [
+       "Lamarck",
+       "Os organismos se modificam pelo uso e transmitem as mudanças (ideia hoje superada)"
+      ],
+      [
+       "Darwin",
+       "SELEÇÃO NATURAL: os indivíduos mais adaptados sobrevivem e deixam mais descendentes"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Hoje, a evolução é explicada pela variabilidade genética, a seleção natural e outros processos, como a mutação."
+    },
+    {
+     "t": "h",
+     "x": "Preservação da biodiversidade"
+    },
+    {
+     "t": "p",
+     "x": "A BIODIVERSIDADE é a variedade de seres vivos. Ela garante serviços essenciais, como polinização, alimentos e remédios. As ameaças incluem desmatamento, poluição, caça ilegal e mudanças climáticas. Unidades de conservação, como parques nacionais, ajudam a proteger as espécies."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Ações de preservação",
+     "cab": [
+      "Ação",
+      "Exemplo"
+     ],
+     "linhas": [
+      [
+       "Áreas protegidas",
+       "Parques nacionais"
+      ],
+      [
+       "Fiscalização",
+       "Combate ao tráfico de animais"
+      ],
+      [
+       "Educação ambiental",
+       "Escolas e comunidades"
+      ],
+      [
+       "Consumo consciente",
+       "Evitar produtos de origem ilegal"
+      ]
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Quais células transmitem características dos pais aos filhos?",
+     "a": [
+      "Os glóbulos vermelhos",
+      "Os neurônios",
+      "Os gametas",
+      "As células da pele"
+     ],
+     "c": 2,
+     "r": "Óvulo e espermatozoide."
+    },
+    {
+     "t": "multipla",
+     "e": "O que é seleção natural?",
+     "a": [
+      "Sobrevivem mais os indivíduos mais adaptados",
+      "Os mais fortes sempre vencem",
+      "Os animais escolhem seus genes",
+      "Só os grandes sobrevivem"
+     ],
+     "c": 0,
+     "r": "Ideia central de Darwin."
+    },
+    {
+     "t": "multipla",
+     "e": "Quantos cromossomos tem a espécie humana?",
+     "a": [
+      "23",
+      "64",
+      "92",
+      "46"
+     ],
+     "c": 3,
+     "r": "São 23 pares."
+    },
+    {
+     "t": "multipla",
+     "e": "O que são alelos?",
+     "a": [
+      "Tipos de células",
+      "Versões diferentes de um mesmo gene",
+      "Tipos de ossos",
+      "Tipos de plantas"
+     ],
+     "c": 1,
+     "r": "Alelos são variantes."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Mendel estudou ervilhas.",
+       "V"
+      ],
+      [
+       "A biodiversidade não é importante para os seres humanos.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Explique por que preservar a biodiversidade é importante.",
+     "r": "Garante alimentos, remédios, polinização e equilíbrio ambiental."
+    }
+   ]
+  },
+  {
+   "titulo": "O Sistema Solar, a Galáxia e o Universo",
+   "bncc": [
+    [
+     "EF09CI14",
+     "Descrever a composição e a estrutura do Sistema Solar (Sol, planetas rochosos, planetas gigantes gasosos e corpos menores), assim como a localização do Sistema Solar na nossa Galáxia (a Via Láctea) e dela no Universo (apenas uma galáxia dentre bilhões)"
+    ]
+   ],
+   "aprender": [
+    "Conhecer os astros do Sistema Solar",
+    "Localizar o Sistema Solar na Via Láctea e no Universo",
+    "Entender a evolução estelar e as ordens de grandeza"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "O Sistema Solar"
+    },
+    {
+     "t": "p",
+     "x": "O SISTEMA SOLAR é formado pelo Sol, oito planetas, planetas-anões, luas, asteroides e cometas. O Sol concentra mais de 99% da massa do sistema."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Os planetas",
+     "cab": [
+      "Tipo",
+      "Planetas"
+     ],
+     "linhas": [
+      [
+       "Rochosos (terrestres)",
+       "Mercúrio, Vênus, Terra e Marte"
+      ],
+      [
+       "Gigantes gasosos",
+       "Júpiter e Saturno"
+      ],
+      [
+       "Gigantes gelados",
+       "Urano e Netuno"
+      ]
+     ]
+    },
+    {
+     "t": "tabela",
+     "titulo": "Corpos menores",
+     "cab": [
+      "Corpo",
+      "Característica"
+     ],
+     "linhas": [
+      [
+       "Asteroides",
+       "Corpos rochosos, muitos entre Marte e Júpiter"
+      ],
+      [
+       "Cometas",
+       "Corpos de gelo e poeira, com cauda perto do Sol"
+      ],
+      [
+       "Planetas-anões",
+       "Como Plutão e Ceres"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "A Galáxia e o Universo"
+    },
+    {
+     "t": "p",
+     "x": "O Sistema Solar fica na VIA LÁCTEA, uma galáxia em espiral com centenas de bilhões de estrelas. O Sol está em um dos braços. A Via Láctea é apenas uma entre bilhões de galáxias do UNIVERSO."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "A luz do Sol leva cerca de 8 minutos para chegar à Terra."
+    },
+    {
+     "t": "h",
+     "x": "Ordem de grandeza"
+    },
+    {
+     "t": "p",
+     "x": "As distâncias astronômicas são enormes. Usa-se a UNIDADE ASTRONÔMICA (UA), distância média da Terra ao Sol, cerca de 150 milhões de km, e o ANO-LUZ, distância que a luz percorre em um ano, cerca de 9,5 trilhões de km."
+    },
+    {
+     "t": "h",
+     "x": "Evolução estelar"
+    },
+    {
+     "t": "p",
+     "x": "As estrelas nascem em nuvens de gás e poeira, brilham por bilhões de anos e depois mudam. O Sol é uma estrela de tamanho médio, com cerca de 4,6 bilhões de anos. Estrelas bem maiores podem terminar em explosões chamadas supernovas."
+    },
+    {
+     "t": "h",
+     "x": "Astronomia, cultura e vida fora da Terra"
+    },
+    {
+     "t": "p",
+     "x": "Povos de todo o mundo observaram o céu para criar calendários, orientar plantios e navegações e criar mitos e constelações. Os povos indígenas brasileiros, por exemplo, têm leituras próprias do céu."
+    },
+    {
+     "t": "p",
+     "x": "A ciência procura sinais de vida em outros mundos, mas até agora não foram encontradas provas. Buscam-se planetas com água líquida e condições adequadas."
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual planeta é rochoso?",
+     "a": [
+      "Júpiter",
+      "Saturno",
+      "Netuno",
+      "Marte"
+     ],
+     "c": 3,
+     "r": "Marte é terrestre."
+    },
+    {
+     "t": "multipla",
+     "e": "Em qual galáxia está o Sistema Solar?",
+     "a": [
+      "Andrômeda",
+      "Via Láctea",
+      "Triângulo",
+      "Sombrero"
+     ],
+     "c": 1,
+     "r": "Estamos na Via Láctea."
+    },
+    {
+     "t": "multipla",
+     "e": "O que é um ano-luz?",
+     "a": [
+      "Um ano muito claro",
+      "Um tempo de 12 meses",
+      "A distância percorrida pela luz em um ano",
+      "Uma estrela"
+     ],
+     "c": 2,
+     "r": "É unidade de distância."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual é a estrela do Sistema Solar?",
+     "a": [
+      "O Sol",
+      "Sírius",
+      "A Lua",
+      "Marte"
+     ],
+     "c": 0,
+     "r": "O Sol é a nossa estrela."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Júpiter e Saturno são gigantes gasosos.",
+       "V"
+      ],
+      [
+       "A Via Láctea é a única galáxia do Universo.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Explique por que o Sol é importante para a vida na Terra.",
+     "r": "Fornece luz e calor e dá energia à cadeia alimentar."
+    }
+   ]
+  }
+ ]
+}

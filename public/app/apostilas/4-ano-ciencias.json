@@ -1,0 +1,591 @@
+{
+ "tipo": "aluno",
+ "serie": "4º ano",
+ "etapa": "Ensino Fundamental · Anos iniciais",
+ "materia": "Ciências",
+ "titulo": "Misturas, cadeias alimentares e orientação",
+ "subtitulo": "Apostila de estudo · Ciências · 4º ano",
+ "apresentacao": "Olá! Nesta apostila de Ciências, você vai descobrir como as misturas se formam, como a energia do Sol chega aos seres vivos e como usar uma vara e sua sombra para encontrar os pontos cardeais. Faça os experimentos com cuidado e peça ajuda a um adulto sempre que precisar. Cada capítulo tem explicações, tabelas, atividades e exercícios para você treinar e conferir o que aprendeu. Anote suas observações e compartilhe com os colegas. Vamos investigar juntos!",
+ "capitulos": [
+  {
+   "titulo": "Misturas e transformações",
+   "bncc": [
+    [
+     "EF04CI01",
+     "Identificar misturas na vida diária, com base em suas propriedades físicas observáveis, reconhecendo sua composição"
+    ]
+   ],
+   "aprender": [
+    "Reconhecer misturas do dia a dia",
+    "Separar misturas",
+    "Diferenciar transformações reversíveis e não reversíveis"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Misturas no dia a dia"
+    },
+    {
+     "t": "p",
+     "x": "MISTURA é a união de dois ou mais materiais. Muitas coisas que usamos são misturas: o ar, a água do mar, o leite com chocolate, a salada, o concreto."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Exemplos de misturas",
+     "cab": [
+      "Mistura",
+      "Materiais"
+     ],
+     "linhas": [
+      [
+       "Água com sal",
+       "Água e sal"
+      ],
+      [
+       "Suco",
+       "Água, fruta e açúcar"
+      ],
+      [
+       "Salada",
+       "Alface, tomate e outros vegetais"
+      ],
+      [
+       "Concreto",
+       "Cimento, areia, pedra e água"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Misturas homogêneas e heterogêneas"
+    },
+    {
+     "t": "p",
+     "x": "Em uma mistura HOMOGÊNEA, vemos uma só parte, como água com açúcar bem misturado. Em uma mistura HETEROGÊNEA, vemos partes diferentes, como água com areia."
+    },
+    {
+     "t": "h",
+     "x": "Separando misturas"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Métodos de separação",
+     "cab": [
+      "Método",
+      "Como funciona",
+      "Exemplo"
+     ],
+     "linhas": [
+      [
+       "Catação",
+       "Escolher com a mão",
+       "Tirar pedras do feijão"
+      ],
+      [
+       "Peneiração",
+       "Passar por uma peneira",
+       "Separar areia de pedras"
+      ],
+      [
+       "Filtração",
+       "Passar por um filtro",
+       "Coar café"
+      ],
+      [
+       "Decantação",
+       "Deixar os materiais mais pesados no fundo",
+       "Água com areia parada"
+      ],
+      [
+       "Evaporação",
+       "A água evapora e o sal fica",
+       "Sal marinho"
+      ]
+     ]
+    },
+    {
+     "t": "experimento",
+     "titulo": "Água com sal e água com areia",
+     "materiais": [
+      "2 copos transparentes",
+      "Água",
+      "Sal",
+      "Areia",
+      "Colher"
+     ],
+     "passos": [
+      "Coloque água nos dois copos.",
+      "Em um, ponha sal. No outro, areia.",
+      "Mexa e observe.",
+      "Deixe parado por alguns minutos."
+     ],
+     "pergunta": "Qual mistura mostra uma parte só? Qual mostra partes diferentes?"
+    },
+    {
+     "t": "h",
+     "x": "Transformações"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Dois tipos",
+     "cab": [
+      "Tipo",
+      "O que acontece",
+      "Exemplo"
+     ],
+     "linhas": [
+      [
+       "Reversível",
+       "É possível voltar ao material de antes",
+       "Derreter e congelar a água"
+      ],
+      [
+       "Não reversível",
+       "Não é possível voltar ao material de antes",
+       "Queimar papel, assar um bolo, fritar um ovo"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Quando o material muda de verdade e não volta, houve uma nova substância."
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual é uma mistura heterogênea?",
+     "a": [
+      "Água com açúcar bem misturado",
+      "Água com areia",
+      "Água pura",
+      "Ar limpo"
+     ],
+     "c": 1,
+     "r": "Vemos partes diferentes."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual método separa areia de água?",
+     "a": [
+      "Evaporação do café",
+      "Amassar",
+      "Colorir",
+      "Filtração"
+     ],
+     "c": 3,
+     "r": "O filtro retém a areia."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual é uma transformação não reversível?",
+     "a": [
+      "Assar um bolo",
+      "Derreter gelo",
+      "Dissolver sal",
+      "Congelar água"
+     ],
+     "c": 0,
+     "r": "O bolo não volta à massa."
+    },
+    {
+     "t": "multipla",
+     "e": "O que resta quando a água do mar evapora?",
+     "a": [
+      "A areia",
+      "O gelo",
+      "O sal",
+      "A espuma"
+     ],
+     "c": 2,
+     "r": "A água sai e o sal fica."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Derreter gelo é uma transformação reversível.",
+       "V"
+      ],
+      [
+       "Queimar papel é reversível.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Dê um exemplo de mistura do seu dia a dia e diga de quais materiais ela é feita.",
+     "r": "Resposta pessoal."
+    }
+   ]
+  },
+  {
+   "titulo": "Cadeias alimentares e microrganismos",
+   "bncc": [
+    [
+     "EF04CI04",
+     "Analisar e construir cadeias alimentares simples, reconhecendo a posição ocupada pelos seres vivos nessas cadeias e o papel do Sol como fonte primária de energia na produção de alimentos"
+    ]
+   ],
+   "aprender": [
+    "Montar cadeias alimentares simples",
+    "Reconhecer produtores, consumidores e decompositores",
+    "Entender o papel do Sol e dos microrganismos"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "O Sol e a energia"
+    },
+    {
+     "t": "p",
+     "x": "O SOL é a fonte primária de energia. As plantas usam a luz do Sol para produzir seu alimento, na fotossíntese. Por isso, são chamadas PRODUTORES."
+    },
+    {
+     "t": "h",
+     "x": "Cadeia alimentar"
+    },
+    {
+     "t": "p",
+     "x": "CADEIA ALIMENTAR mostra quem se alimenta de quem. A seta indica para onde vai a energia. Exemplo: capim → gafanhoto → sapo → cobra."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Posições na cadeia",
+     "cab": [
+      "Posição",
+      "Quem é",
+      "Exemplo"
+     ],
+     "linhas": [
+      [
+       "Produtor",
+       "Faz seu alimento com a luz do Sol",
+       "Capim, árvores"
+      ],
+      [
+       "Consumidor primário",
+       "Come plantas",
+       "Gafanhoto, coelho"
+      ],
+      [
+       "Consumidor secundário",
+       "Come consumidores primários",
+       "Sapo, raposa"
+      ],
+      [
+       "Consumidor terciário",
+       "Come outros consumidores",
+       "Cobra, gavião"
+      ],
+      [
+       "Decompositor",
+       "Decompõe restos de seres vivos",
+       "Fungos e bactérias"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "As setas apontam para quem recebe a energia, e não para quem é comido."
+    },
+    {
+     "t": "h",
+     "x": "Microrganismos"
+    },
+    {
+     "t": "p",
+     "x": "MICRORGANISMOS são seres muito pequenos, que só vemos ao microscópio, como bactérias, fungos e protozoários. Alguns causam doenças. Outros são úteis: fazem o pão crescer, o iogurte e o queijo, e ajudam a decompor restos, devolvendo nutrientes ao solo."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Importância dos microrganismos",
+     "cab": [
+      "Papel",
+      "Exemplo"
+     ],
+     "linhas": [
+      [
+       "Útil",
+       "Fermento no pão, bactérias no iogurte"
+      ],
+      [
+       "Decomposição",
+       "Fungos decompõem folhas caídas"
+      ],
+      [
+       "Podem causar doenças",
+       "Algumas bactérias e vírus"
+      ]
+     ]
+    },
+    {
+     "t": "passos",
+     "titulo": "Monte uma cadeia alimentar",
+     "itens": [
+      "Escolha um ambiente, como o quintal.",
+      "Liste três seres vivos que vivem nele.",
+      "Ordene quem come quem, com setas.",
+      "Indique o produtor, o consumidor e o decompositor."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Quem é o produtor em uma cadeia alimentar?",
+     "a": [
+      "O sapo",
+      "A cobra",
+      "A planta",
+      "O gafanhoto"
+     ],
+     "c": 2,
+     "r": "A planta produz seu alimento."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual é a fonte primária de energia?",
+     "a": [
+      "O Sol",
+      "A Lua",
+      "O vento",
+      "A chuva"
+     ],
+     "c": 0,
+     "r": "As plantas usam a luz do Sol."
+    },
+    {
+     "t": "multipla",
+     "e": "O que fazem os decompositores?",
+     "a": [
+      "Produzem luz",
+      "Voam",
+      "Plantam sementes",
+      "Decompõem restos de seres vivos"
+     ],
+     "c": 3,
+     "r": "Devolvem nutrientes ao solo."
+    },
+    {
+     "t": "multipla",
+     "e": "Na cadeia capim → gafanhoto → sapo, quem é o consumidor secundário?",
+     "a": [
+      "O capim",
+      "O sapo",
+      "O gafanhoto",
+      "O Sol"
+     ],
+     "c": 1,
+     "r": "O sapo come o gafanhoto."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Todos os microrganismos causam doenças.",
+       "F"
+      ],
+      [
+       "Fungos e bactérias ajudam a decompor restos.",
+       "V"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Monte uma cadeia alimentar com três seres vivos e indique o produtor.",
+     "r": "Ex.: capim → coelho → raposa. O produtor é o capim."
+    }
+   ]
+  },
+  {
+   "titulo": "Pontos cardeais, calendários e ciclos",
+   "bncc": [
+    [
+     "EF04CI09",
+     "Identificar os pontos cardeais, com base no registro de diferentes posições relativas do Sol e da sombra de uma vara (gnômon)"
+    ]
+   ],
+   "aprender": [
+    "Usar o Sol e a sombra para se orientar",
+    "Conhecer os pontos cardeais",
+    "Relacionar ciclos da natureza e calendários"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Os pontos cardeais"
+    },
+    {
+     "t": "p",
+     "x": "Os PONTOS CARDEAIS são Norte, Sul, Leste e Oeste. Servem para nos orientarmos. O Sol nasce, aproximadamente, no LESTE e se põe, aproximadamente, no OESTE."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Pontos cardeais",
+     "cab": [
+      "Ponto",
+      "Sigla",
+      "Posição em relação ao nascer do Sol"
+     ],
+     "linhas": [
+      [
+       "Norte",
+       "N",
+       "À frente de quem tem o Leste à direita"
+      ],
+      [
+       "Sul",
+       "S",
+       "Oposto ao Norte"
+      ],
+      [
+       "Leste",
+       "L",
+       "Onde o Sol nasce"
+      ],
+      [
+       "Oeste",
+       "O",
+       "Onde o Sol se põe"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Gnômon: a vara que mostra"
+    },
+    {
+     "t": "p",
+     "x": "O GNÔMON é uma vara fincada no chão. A sombra dela muda de lugar e de tamanho ao longo do dia. De manhã, a sombra aponta para o Oeste. À tarde, aponta para o Leste. Ao meio-dia, a sombra fica mais curta."
+    },
+    {
+     "t": "experimento",
+     "titulo": "A sombra do gnômon",
+     "materiais": [
+      "Uma vara reta",
+      "Giz",
+      "Um lugar com sol"
+     ],
+     "passos": [
+      "Fixe a vara no chão ou em um vaso.",
+      "Marque a ponta da sombra de hora em hora.",
+      "Observe como a sombra muda.",
+      "Ligue as marcas e descubra a direção Leste-Oeste."
+     ],
+     "pergunta": "Em que horário a sombra ficou mais curta?"
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Nunca olhe diretamente para o Sol."
+    },
+    {
+     "t": "h",
+     "x": "Ciclos e calendários"
+    },
+    {
+     "t": "p",
+     "x": "Os ciclos da natureza, como o dia e a noite, as fases da Lua e as estações do ano, ajudaram as pessoas a criar calendários. Povos diferentes usam calendários diferentes, ligados a suas culturas e festas."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Ciclos e medidas do tempo",
+     "cab": [
+      "Ciclo",
+      "Medida de tempo"
+     ],
+     "linhas": [
+      [
+       "Giro da Terra em torno de si",
+       "Um dia"
+      ],
+      [
+       "Fases da Lua",
+       "Cerca de um mês"
+      ],
+      [
+       "Volta da Terra em torno do Sol",
+       "Um ano"
+      ]
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Onde o Sol nasce, aproximadamente?",
+     "a": [
+      "No Oeste",
+      "No Norte",
+      "No Sul",
+      "No Leste"
+     ],
+     "c": 3,
+     "r": "O nascente é o Leste."
+    },
+    {
+     "t": "multipla",
+     "e": "O que é o gnômon?",
+     "a": [
+      "Uma estrela",
+      "Uma vara fincada no chão",
+      "Um tipo de relógio digital",
+      "Um mapa"
+     ],
+     "c": 1,
+     "r": "A sombra da vara mostra a direção do Sol."
+    },
+    {
+     "t": "multipla",
+     "e": "Quando a sombra é mais curta?",
+     "a": [
+      "De manhã cedo",
+      "No fim da tarde",
+      "Ao meio-dia",
+      "À noite"
+     ],
+     "c": 2,
+     "r": "O Sol está mais alto."
+    },
+    {
+     "t": "multipla",
+     "e": "O ciclo de uma volta da Terra em torno do Sol dura:",
+     "a": [
+      "Um ano",
+      "Um dia",
+      "Uma semana",
+      "Um mês"
+     ],
+     "c": 0,
+     "r": "Um ano."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Os pontos cardeais ajudam na orientação.",
+       "V"
+      ],
+      [
+       "A sombra do gnômon nunca muda.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: o Sol se põe, aproximadamente, no __________.",
+     "r": "Oeste"
+    }
+   ]
+  }
+ ]
+}

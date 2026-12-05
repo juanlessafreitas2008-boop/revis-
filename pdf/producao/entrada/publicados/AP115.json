@@ -1,0 +1,788 @@
+{
+ "tipo": "aluno",
+ "serie": "3º ano",
+ "etapa": "Ensino Fundamental · Anos iniciais",
+ "materia": "Matemática",
+ "titulo": "Números, medidas e acaso",
+ "subtitulo": "Apostila de estudo · Matemática · 3º ano",
+ "apresentacao": "Olá! Esta apostila de Matemática foi feita para você estudar com calma, em casa ou na escola. Cada capítulo mostra o que você vai aprender, traz explicações curtas, atividades com materiais simples e exercícios para treinar. As respostas ficam no final, para você ou um adulto conferir. Use lápis, régua, dados e o que mais tiver em casa. Vamos descobrir como os números nos ajudam todos os dias!",
+ "capitulos": [
+  {
+   "titulo": "Números até 9 999",
+   "bncc": [
+    [
+     "EF03MA01",
+     "Ler, escrever e comparar números naturais de até a ordem de unidade de milhar, estabelecendo relações entre os registros numéricos e em língua materna"
+    ]
+   ],
+   "aprender": [
+    "Ler e escrever números até 9 999",
+    "Comparar números",
+    "Escrever os números por extenso"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Unidade de milhar"
+    },
+    {
+     "t": "p",
+     "x": "Depois do 999 vem o 1 000, que se lê mil. Um número com quatro algarismos tem unidades de milhar, centenas, dezenas e unidades."
+    },
+    {
+     "t": "tabela",
+     "titulo": "O número 3 845",
+     "cab": [
+      "Milhar",
+      "Centena",
+      "Dezena",
+      "Unidade"
+     ],
+     "linhas": [
+      [
+       "3",
+       "8",
+       "4",
+       "5"
+      ],
+      [
+       "3 000",
+       "800",
+       "40",
+       "5"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Lendo e escrevendo"
+    },
+    {
+     "t": "p",
+     "x": "O número 3 845 se lê três mil, oitocentos e quarenta e cinco. Escrevemos um espaço entre o milhar e as centenas para facilitar a leitura."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "O número 1 000 tem 10 centenas ou 100 dezenas!"
+    },
+    {
+     "t": "h",
+     "x": "Comparando"
+    },
+    {
+     "t": "p",
+     "x": "Para comparar, começamos pelo milhar. Quem tem o maior milhar é maior. Se forem iguais, comparamos as centenas, e assim por diante. Exemplo: 4 205 é maior que 3 987, porque 4 mil é maior que 3 mil."
+    },
+    {
+     "t": "passos",
+     "titulo": "Como comparar 5 432 e 5 423",
+     "itens": [
+      "Compare os milhares: 5 e 5.",
+      "Compare as centenas: 4 e 4.",
+      "Compare as dezenas: 3 e 2.",
+      "3 é maior que 2.",
+      "Então 5 432 é maior que 5 423."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Como se lê 2 506?",
+     "a": [
+      "dois mil e cinquenta e seis",
+      "dois mil, quinhentos e seis",
+      "duzentos e cinco e seis",
+      "vinte e cinco mil e seis"
+     ],
+     "c": 1,
+     "r": "2 506 se lê dois mil, quinhentos e seis."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual é o maior número?",
+     "a": [
+      "3 987",
+      "3 999",
+      "2 999",
+      "4 205"
+     ],
+     "c": 3,
+     "r": "4 mil é maior que 3 mil e 2 mil."
+    },
+    {
+     "t": "multipla",
+     "e": "O algarismo 8 em 3 845 vale:",
+     "a": [
+      "800",
+      "8",
+      "80",
+      "8 000"
+     ],
+     "c": 0,
+     "r": "O 8 está nas centenas."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "1 000 é igual a 10 centenas.",
+       "V"
+      ],
+      [
+       "2 999 é maior que 3 000.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva por extenso o número 1 350.",
+     "r": "mil, trezentos e cinquenta"
+    }
+   ]
+  },
+  {
+   "titulo": "Sequências com adições ou subtrações sucessivas",
+   "bncc": [
+    [
+     "EF03MA10",
+     "Identificar regularidades em sequências ordenadas de números naturais, resultantes de adições ou subtrações sucessivas, por um mesmo número, descrever uma regra de formação da sequência e determinar elementos faltantes ou seguintes"
+    ]
+   ],
+   "aprender": [
+    "Descobrir a regra de uma sequência",
+    "Completar elementos que faltam",
+    "Criar sequências"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "A regra da sequência"
+    },
+    {
+     "t": "p",
+     "x": "Em uma sequência, os números seguem uma regra: somar ou tirar sempre o mesmo número. Para descobrir a regra, veja a diferença entre números vizinhos."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Exemplos",
+     "cab": [
+      "Sequência",
+      "Regra"
+     ],
+     "linhas": [
+      [
+       "4, 8, 12, 16, 20",
+       "Somar 4"
+      ],
+      [
+       "90, 80, 70, 60",
+       "Tirar 10"
+      ],
+      [
+       "15, 25, 35, 45",
+       "Somar 10"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Completando"
+    },
+    {
+     "t": "p",
+     "x": "Na sequência 7, 14, __, 28, a regra é somar 7. Depois de 14 vem 21 e, depois, 28."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "As tabuadas são sequências: a tabuada do 3 é 3, 6, 9, 12, 15..."
+    },
+    {
+     "t": "h",
+     "x": "Criando sequências"
+    },
+    {
+     "t": "p",
+     "x": "Escolha um número inicial e uma regra. Se começar em 5 e somar 6: 5, 11, 17, 23, 29."
+    },
+    {
+     "t": "passos",
+     "titulo": "Descubra a regra",
+     "itens": [
+      "Olhe os dois primeiros números.",
+      "Calcule a diferença.",
+      "Verifique se vale para os outros.",
+      "Descreva a regra.",
+      "Complete a sequência."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual é a regra de 6, 12, 18, 24?",
+     "a": [
+      "Somar 3",
+      "Somar 12",
+      "Somar 6",
+      "Tirar 6"
+     ],
+     "c": 2,
+     "r": "Cada número é 6 maior que o anterior."
+    },
+    {
+     "t": "multipla",
+     "e": "Complete: 50, 45, 40, __.",
+     "a": [
+      "30",
+      "41",
+      "35",
+      "44"
+     ],
+     "c": 2,
+     "r": "A regra é tirar 5."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Em 3, 6, 9, 12 a regra é somar 3.",
+       "V"
+      ],
+      [
+       "Uma sequência não pode ter regra.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete a sequência: 100, 200, 300, __, 500.",
+     "r": "400"
+    },
+    {
+     "t": "aberta",
+     "e": "Crie uma sequência que comece no 8 e some 5. Escreva 5 números.",
+     "r": "8, 13, 18, 23, 28"
+    }
+   ]
+  },
+  {
+   "titulo": "Trajetos, croquis e maquetes",
+   "bncc": [
+    [
+     "EF03MA12",
+     "Descrever e representar, por meio de esboços de trajetos ou utilizando croquis e maquetes, a movimentação de pessoas ou de objetos no espaço, incluindo mudanças de direção e sentido, com base em diferentes pontos de referência"
+    ]
+   ],
+   "aprender": [
+    "Descrever um trajeto",
+    "Desenhar um croqui",
+    "Usar pontos de referência"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Contando um caminho"
+    },
+    {
+     "t": "p",
+     "x": "Para explicar um trajeto, usamos pontos de referência e palavras como siga em frente, vire à direita, vire à esquerda e pare em frente à padaria."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Palavras do trajeto",
+     "cab": [
+      "Palavra",
+      "Para que serve"
+     ],
+     "linhas": [
+      [
+       "Siga em frente",
+       "Continuar na mesma direção"
+      ],
+      [
+       "Vire à direita",
+       "Mudar de direção"
+      ],
+      [
+       "Em frente a",
+       "Mostrar um ponto de referência"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Croqui"
+    },
+    {
+     "t": "p",
+     "x": "CROQUI é um desenho simples de um lugar, feito sem medidas exatas. Ele mostra ruas, lugares importantes e o trajeto."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Uma MAQUETE é uma versão pequena em três dimensões de um lugar, feita com caixas e papel!"
+    },
+    {
+     "t": "h",
+     "x": "Desenhando o caminho da escola"
+    },
+    {
+     "t": "p",
+     "x": "Desenhe sua casa, a escola e os pontos de referência no meio, como uma praça. Marque o caminho com uma linha e indique as viradas com setas."
+    },
+    {
+     "t": "passos",
+     "titulo": "Faça um croqui",
+     "itens": [
+      "Escolha o ponto de partida e o de chegada.",
+      "Desenhe os pontos de referência.",
+      "Trace o caminho com uma linha.",
+      "Marque as viradas com setas.",
+      "Mostre para um colega."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "O que é um croqui?",
+     "a": [
+      "Um desenho simples de um lugar",
+      "Um mapa feito por satélite",
+      "Uma conta de dividir",
+      "Uma tabuada"
+     ],
+     "c": 0,
+     "r": "Croqui é um desenho sem medidas exatas."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual frase indica mudança de direção?",
+     "a": [
+      "Siga em frente por toda a rua.",
+      "A escola é grande.",
+      "Hoje o dia está lindo.",
+      "Vire à direita na padaria."
+     ],
+     "c": 3,
+     "r": "Vire à direita muda a direção."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Pontos de referência ajudam a explicar um caminho.",
+       "V"
+      ],
+      [
+       "Uma maquete é um desenho em duas dimensões.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: uma versão pequena em 3D de um lugar é uma __________.",
+     "r": "maquete"
+    },
+    {
+     "t": "aberta",
+     "e": "Desenhe o caminho da sua casa até a escola com um ponto de referência.",
+     "r": "Resposta pessoal."
+    }
+   ]
+  },
+  {
+   "titulo": "A unidade de medida muda o resultado",
+   "bncc": [
+    [
+     "EF03MA17",
+     "Reconhecer que o resultado de uma medida depende da unidade de medida utilizada"
+    ]
+   ],
+   "aprender": [
+    "Medir com unidades diferentes",
+    "Entender que o número muda",
+    "Escolher a unidade adequada"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Medindo a mesma coisa"
+    },
+    {
+     "t": "p",
+     "x": "Se medirmos a mesma mesa com o palmo e com a régua, os números serão diferentes. A medida da mesa não mudou. Mudou a UNIDADE usada."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Mesma mesa, unidades diferentes",
+     "cab": [
+      "Unidade",
+      "Resultado"
+     ],
+     "linhas": [
+      [
+       "Palmo de uma criança",
+       "8 palmos"
+      ],
+      [
+       "Palmo de um adulto",
+       "6 palmos"
+      ],
+      [
+       "Centímetro",
+       "90 cm"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Unidade maior, número menor"
+    },
+    {
+     "t": "p",
+     "x": "Quanto MAIOR é a unidade, MENOR é o número de vezes que ela cabe. Medir uma sala em passos dá um número menor que em palmos."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Por isso usamos unidades padrão, como o metro, para que todos meçam igual."
+    },
+    {
+     "t": "h",
+     "x": "Qual unidade usar?"
+    },
+    {
+     "t": "p",
+     "x": "Para medir o comprimento da sala, o metro é melhor. Para medir uma formiga, o milímetro. Escolhemos a unidade que combina com o tamanho do objeto."
+    },
+    {
+     "t": "passos",
+     "titulo": "Meça uma mesa",
+     "itens": [
+      "Meça com palmos.",
+      "Meça com a régua.",
+      "Compare os números.",
+      "Escreva por que são diferentes."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Se usarmos uma unidade maior, o número de vezes que ela cabe é:",
+     "a": [
+      "maior",
+      "menor",
+      "igual",
+      "zero"
+     ],
+     "c": 1,
+     "r": "Unidade maior cabe menos vezes."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual unidade é melhor para medir uma sala?",
+     "a": [
+      "Milímetro",
+      "Palmo de bebê",
+      "Pelo de gato",
+      "Metro"
+     ],
+     "c": 3,
+     "r": "O metro é bom para comprimentos grandes."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "A mesma mesa pode ter números de medida diferentes.",
+       "V"
+      ],
+      [
+       "O palmo de todas as pessoas é igual.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: usamos unidades __________ para todos medirem igual (padrão).",
+     "r": "padrão"
+    },
+    {
+     "t": "aberta",
+     "e": "Meça a largura do seu caderno em palmos e em centímetros. Compare.",
+     "r": "Resposta pessoal. O número em cm é maior."
+    }
+   ]
+  },
+  {
+   "titulo": "O acaso e o espaço amostral",
+   "bncc": [
+    [
+     "EF03MA25",
+     "Identificar, em eventos familiares aleatórios, todos os resultados possíveis, estimando os que têm maiores ou menores chances de ocorrência"
+    ]
+   ],
+   "aprender": [
+    "Listar os resultados possíveis",
+    "Comparar as chances",
+    "Fazer experimentos"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Resultados possíveis"
+    },
+    {
+     "t": "p",
+     "x": "Quando lançamos um dado, os resultados possíveis são 1, 2, 3, 4, 5 e 6. A lista de todos os resultados possíveis se chama ESPAÇO AMOSTRAL."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Espaços amostrais",
+     "cab": [
+      "Experimento",
+      "Resultados possíveis"
+     ],
+     "linhas": [
+      [
+       "Lançar uma moeda",
+       "Cara ou coroa"
+      ],
+      [
+       "Lançar um dado",
+       "1, 2, 3, 4, 5, 6"
+      ],
+      [
+       "Sortear uma bola de uma sacola com 3 vermelhas e 1 azul",
+       "Vermelha ou azul"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Mais chance, menos chance"
+    },
+    {
+     "t": "p",
+     "x": "Na sacola com 3 bolas vermelhas e 1 azul, é mais provável tirar uma vermelha. Tirar a azul é menos provável."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Mesmo com mais chance, a azul também pode sair! É isso que chamamos de acaso."
+    },
+    {
+     "t": "h",
+     "x": "Testando"
+    },
+    {
+     "t": "p",
+     "x": "Faça o experimento muitas vezes e anote quantas vezes saiu cada resultado. Compare com o que você esperava."
+    },
+    {
+     "t": "passos",
+     "titulo": "Experimento da moeda",
+     "itens": [
+      "Lance a moeda 20 vezes.",
+      "Anote cara ou coroa a cada lançamento.",
+      "Conte quantas vezes saiu cada um.",
+      "Compare."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Quais são os resultados possíveis ao lançar uma moeda?",
+     "a": [
+      "Só cara",
+      "Cara ou coroa",
+      "Só coroa",
+      "Um, dois e três"
+     ],
+     "c": 1,
+     "r": "A moeda tem dois resultados possíveis."
+    },
+    {
+     "t": "multipla",
+     "e": "Em uma sacola com 3 vermelhas e 1 azul, qual cor é mais provável?",
+     "a": [
+      "Vermelha",
+      "Azul",
+      "As duas têm a mesma chance",
+      "Nenhuma"
+     ],
+     "c": 0,
+     "r": "Há mais bolas vermelhas."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Ao lançar um dado, pode sair o número 5.",
+       "V"
+      ],
+      [
+       "Em um dado normal pode sair o número 9.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: a lista de resultados possíveis é o espaço __________.",
+     "r": "amostral"
+    },
+    {
+     "t": "aberta",
+     "e": "Faça uma lista com todos os resultados possíveis ao lançar um dado.",
+     "r": "1, 2, 3, 4, 5 e 6"
+    }
+   ]
+  },
+  {
+   "titulo": "Compondo e decompondo números",
+   "bncc": [
+    [
+     "EF03MA02",
+     "Identificar características do sistema de numeração decimal, utilizando a composição e a decomposição de número natural de até quatro ordens"
+    ]
+   ],
+   "aprender": [
+    "Decompor números de quatro ordens",
+    "Compor números a partir das ordens",
+    "Entender o valor de cada algarismo"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Decompondo"
+    },
+    {
+     "t": "p",
+     "x": "Decompor é separar o número em partes. O número 4 372 é 4 000 + 300 + 70 + 2."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Decompondo 4 372",
+     "cab": [
+      "Ordem",
+      "Valor"
+     ],
+     "linhas": [
+      [
+       "Unidade de milhar",
+       "4 000"
+      ],
+      [
+       "Centena",
+       "300"
+      ],
+      [
+       "Dezena",
+       "70"
+      ],
+      [
+       "Unidade",
+       "2"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Compondo"
+    },
+    {
+     "t": "p",
+     "x": "Compor é juntar as partes. Se tenho 2 000 + 500 + 10 + 6, o número é 2 516."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "O sistema de numeração que usamos se chama decimal porque agrupamos de 10 em 10."
+    },
+    {
+     "t": "h",
+     "x": "Outras decomposições"
+    },
+    {
+     "t": "p",
+     "x": "O mesmo número pode ser decomposto de formas diferentes: 4 372 = 4 000 + 372 ou 4 372 = 3 000 + 1 372."
+    },
+    {
+     "t": "passos",
+     "titulo": "Decomponha",
+     "itens": [
+      "Escolha um número de quatro algarismos.",
+      "Escreva o valor de cada algarismo.",
+      "Some as partes para conferir."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual é a decomposição de 5 407?",
+     "a": [
+      "5 000 + 40 + 7",
+      "500 + 40 + 7",
+      "5 000 + 400 + 7",
+      "5 000 + 4 000 + 7"
+     ],
+     "c": 2,
+     "r": "O 0 das dezenas não aparece."
+    },
+    {
+     "t": "multipla",
+     "e": "Compondo 3 000 + 200 + 50 + 1, temos:",
+     "a": [
+      "3 251",
+      "3 215",
+      "3 521",
+      "32 051"
+     ],
+     "c": 0,
+     "r": "3 000 + 200 + 50 + 1 = 3 251."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "No número 6 823, o 8 vale 800.",
+       "V"
+      ],
+      [
+       "O número 2 005 tem dezenas.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: 7 000 + 600 + 30 + 4 = __________.",
+     "r": "7 634"
+    },
+    {
+     "t": "aberta",
+     "e": "Decomponha o número 8 192 de duas maneiras.",
+     "r": "8 000 + 100 + 90 + 2; 8 000 + 192"
+    }
+   ]
+  }
+ ]
+}

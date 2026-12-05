@@ -1,0 +1,45 @@
+{
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "titulo": "Medindo áreas por reconfiguração e aproximação",
+ "bncc": [
+  "EM13MAT307"
+ ],
+ "duracao": "50 min",
+ "objetivos": [
+  "Empregar diferentes métodos para obter áreas (reconfigurações, cortes, aproximações)",
+  "Deduzir expressões de cálculo",
+  "Aplicar em situações reais, como a distribuição de plantações"
+ ],
+ "materiais": [
+  "Papel quadriculado",
+  "Tesoura",
+  "Régua",
+  "Aplicativo de geometria (opcional)"
+ ],
+ "etapas": [
+  {
+   "nome": "Cortando e remontando",
+   "min": 10,
+   "texto": "A professora corta um paralelogramo e o transforma em retângulo, mostrando que a área é base × altura."
+  },
+  {
+   "nome": "Deduzindo fórmulas",
+   "min": 25,
+   "texto": "Em duplas, os alunos reconfiguram um trapézio juntando duas cópias para formar um paralelogramo e deduzem A = (B + b) · h / 2. Calculam um terreno com bases de 30 m e 20 m e altura de 10 m, obtendo 250 m². Aproximam a área de uma figura irregular em papel quadriculado contando quadrados inteiros e partes."
+  },
+  {
+   "nome": "Plantação",
+   "min": 10,
+   "texto": "A turma calcula quantas fileiras de 2 m² cabem no terreno (125) e discute como remanejar canteiros."
+  },
+  {
+   "nome": "Fechamento",
+   "min": 5,
+   "texto": "As duplas explicam como cada método leva à fórmula."
+  }
+ ],
+ "avaliacao": "Observar se o aluno usa reconfiguração para deduzir uma área e aplica a fórmula do trapézio corretamente.",
+ "adaptacao": "Para alunos com dificuldade, usar papel e tesoura. Para quem avança, aproximar áreas por integrais de forma intuitiva.",
+ "casa": "Medir uma superfície em casa (um cômodo ou canteiro) e calcular sua área por dois métodos."
+}

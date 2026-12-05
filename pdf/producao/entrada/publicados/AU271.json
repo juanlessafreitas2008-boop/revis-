@@ -1,0 +1,45 @@
+{
+ "serie": "9º ano",
+ "materia": "Computação",
+ "titulo": "Programando soluções para problemas de outras áreas",
+ "bncc": [
+  "EF09CO02"
+ ],
+ "duracao": "50 min",
+ "objetivos": [
+  "Construir soluções computacionais para problemas de diferentes áreas",
+  "Escolher estruturas de dados e técnicas adequadas",
+  "Trabalhar em colaboração e aperfeiçoar a solução"
+ ],
+ "materiais": [
+  "Computador ou papel",
+  "Problemas de matemática, ciências e geografia",
+  "Quadro de planejamento",
+  "Editor de código em blocos ou texto"
+ ],
+ "etapas": [
+  {
+   "nome": "Escolhendo o problema",
+   "min": 10,
+   "texto": "A turma escolhe um problema de outra área (calcular a média da turma, converter temperaturas, ordenar populações de cidades) e discute quais dados são necessários."
+  },
+  {
+   "nome": "Construindo a solução",
+   "min": 25,
+   "texto": "Em grupos, os alunos escolhem a estrutura de dados (lista, registro), planejam o algoritmo, escrevem em linguagem de programação (ou pseudocódigo) e testam com dados reais. Dividem papéis: planejar, programar, testar."
+  },
+  {
+   "nome": "Aperfeiçoando",
+   "min": 10,
+   "texto": "Os grupos trocam as soluções, testam e sugerem melhorias."
+  },
+  {
+   "nome": "Fechamento",
+   "min": 5,
+   "texto": "Cada grupo apresenta como articulou matemática, ciência ou geografia ao programa."
+  }
+ ],
+ "avaliacao": "Observar se o grupo produz uma solução funcional, justifica a escolha da estrutura de dados e colabora na melhoria.",
+ "adaptacao": "Para alunos sem computador, trabalhar em pseudocódigo e simulação. Para quem avança, usar funções e testes automáticos.",
+ "casa": "Escrever o plano de um programa que ajude em uma tarefa de casa."
+}

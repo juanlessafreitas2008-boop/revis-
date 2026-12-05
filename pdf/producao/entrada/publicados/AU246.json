@@ -1,0 +1,45 @@
+{
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "titulo": "Dízimas periódicas e fração geratriz",
+ "bncc": [
+  "EF08MA05"
+ ],
+ "duracao": "50 min",
+ "objetivos": [
+  "Reconhecer dízimas periódicas",
+  "Obter a fração geratriz de uma dízima periódica simples",
+  "Verificar o resultado dividindo numerador por denominador"
+ ],
+ "materiais": [
+  "Calculadora",
+  "Papel e lápis",
+  "Tabela de decimais",
+  "Quadro"
+ ],
+ "etapas": [
+  {
+   "nome": "Decimais que não acabam",
+   "min": 10,
+   "texto": "A professora pede que os alunos dividam 1 por 3 e 2 por 9 na calculadora e observem o padrão infinito."
+  },
+  {
+   "nome": "Descobrindo a fração",
+   "min": 25,
+   "texto": "Em duplas, os alunos aplicam o método: x = 0,333...; 10x = 3,333...; 9x = 3; x = 3/9 = 1/3. Repetem com 0,444... (4/9), 0,1212... (12/99 = 4/33) e 1,666... (x = 1,666...; 10x = 16,666...; 9x = 15; x = 15/9 = 5/3). Conferem na calculadora."
+  },
+  {
+   "nome": "Registro",
+   "min": 10,
+   "texto": "Cada aluno escolhe uma dízima e obtém a fração geratriz, conferindo por divisão."
+  },
+  {
+   "nome": "Fechamento",
+   "min": 5,
+   "texto": "A turma explica por que multiplicamos por 10 ou por 100 antes de subtrair."
+  }
+ ],
+ "avaliacao": "Observar se o aluno obtém corretamente a fração geratriz de ao menos duas dízimas periódicas simples e confere por divisão.",
+ "adaptacao": "Para alunos com dificuldade, começar por dízimas de período 1. Para quem avança, tratar de dízimas compostas.",
+ "casa": "Encontrar a fração geratriz de 0,555... e de 0,2323... e conferir na calculadora."
+}

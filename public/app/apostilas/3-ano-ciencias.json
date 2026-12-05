@@ -1,0 +1,594 @@
+{
+ "tipo": "aluno",
+ "serie": "3º ano",
+ "etapa": "Ensino Fundamental · Anos iniciais",
+ "materia": "Ciências",
+ "titulo": "Som, luz, animais e a Terra",
+ "subtitulo": "Apostila de estudo · Ciências · 3º ano",
+ "apresentacao": "Oi! Esta apostila de Ciências é para você descobrir como o som é produzido, como a luz atravessa os materiais, como vivem os animais e como é a Terra. Você vai fazer experimentos simples, observar o ambiente e anotar suas descobertas. Peça ajuda a um adulto sempre que quiser. Vamos investigar!",
+ "capitulos": [
+  {
+   "titulo": "Som, luz e cuidados com a audição e a visão",
+   "bncc": [
+    [
+     "EF03CI01",
+     "Produzir diferentes sons a partir da vibração de variados objetos e identificar variáveis que influem nesse fenômeno"
+    ]
+   ],
+   "aprender": [
+    "Entender que o som vem de vibrações",
+    "Conhecer o que muda o som",
+    "Cuidar da audição e da visão"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Som é vibração"
+    },
+    {
+     "t": "p",
+     "x": "O SOM é produzido quando um objeto VIBRA, isto é, treme rapidamente. A vibração faz o ar vibrar e o som chega aos nossos ouvidos. Um tambor soa quando batemos nele. Uma corda de violão soa quando a tocamos."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Objetos que vibram e produzem som",
+     "cab": [
+      "Objeto",
+      "Como produz som"
+     ],
+     "linhas": [
+      [
+       "Tambor",
+       "Batemos na pele esticada"
+      ],
+      [
+       "Violão",
+       "Puxamos as cordas"
+      ],
+      [
+       "Régua na mesa",
+       "Seguramos uma ponta e batemos na outra"
+      ],
+      [
+       "Elástico esticado",
+       "Puxamos e soltamos"
+      ],
+      [
+       "Voz",
+       "As pregas vocais vibram na garganta"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "O que muda o som?"
+    },
+    {
+     "t": "p",
+     "x": "O som pode ser FORTE ou FRACO, AGUDO ou GRAVE. Isso depende de algumas VARIÁVEIS."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Variáveis",
+     "cab": [
+      "Variável",
+      "Efeito"
+     ],
+     "linhas": [
+      [
+       "Força aplicada",
+       "Mais força, som mais forte"
+      ],
+      [
+       "Tamanho do objeto",
+       "Cordas ou réguas curtas fazem som mais agudo"
+      ],
+      [
+       "Material",
+       "Madeira, metal e plástico têm sons diferentes"
+      ],
+      [
+       "Esticamento",
+       "Mais esticado, mais agudo"
+      ]
+     ]
+    },
+    {
+     "t": "experimento",
+     "titulo": "Elástico sonoro",
+     "materiais": [
+      "Uma caixa sem tampa",
+      "Elásticos de espessuras diferentes",
+      "Um adulto por perto"
+     ],
+     "passos": [
+      "Estique um elástico sobre a caixa.",
+      "Puxe e solte.",
+      "Troque por um elástico mais grosso.",
+      "Estique mais ou menos.",
+      "Escute as diferenças."
+     ],
+     "pergunta": "Que elástico fez o som mais agudo?"
+    },
+    {
+     "t": "h",
+     "x": "Luz e materiais"
+    },
+    {
+     "t": "tabela",
+     "titulo": "A luz e os materiais",
+     "cab": [
+      "Tipo",
+      "O que acontece",
+      "Exemplo"
+     ],
+     "linhas": [
+      [
+       "Transparente",
+       "A luz passa por completo",
+       "Vidro de janela"
+      ],
+      [
+       "Translúcido",
+       "A luz passa em parte",
+       "Papel de seda"
+      ],
+      [
+       "Opaco",
+       "A luz não passa e forma sombra",
+       "Madeira, pedra"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Cuidados com a saúde"
+    },
+    {
+     "t": "p",
+     "x": "Sons muito altos, como fones em volume alto, podem prejudicar a audição. Nunca olhe diretamente para o Sol. Leia com boa luz. Se você tem dificuldade para ouvir ou enxergar, avise um adulto. Médicos e outros profissionais podem ajudar."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Proteger os ouvidos e os olhos é cuidar de dois sentidos muito importantes!"
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "O que produz o som?",
+     "a": [
+      "O silêncio",
+      "A vibração dos objetos",
+      "A sombra",
+      "A cor"
+     ],
+     "c": 1,
+     "r": "Sem vibração, não há som."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual material deixa a luz passar por completo?",
+     "a": [
+      "Madeira",
+      "Pedra",
+      "Papelão",
+      "Vidro transparente"
+     ],
+     "c": 3,
+     "r": "Transparente deixa a luz passar."
+    },
+    {
+     "t": "multipla",
+     "e": "O que pode prejudicar a audição?",
+     "a": [
+      "Sons muito altos por muito tempo",
+      "Conversa em voz baixa",
+      "Silêncio",
+      "Música suave"
+     ],
+     "c": 0,
+     "r": "Volume alto machuca os ouvidos."
+    },
+    {
+     "t": "multipla",
+     "e": "Uma corda mais esticada produz um som:",
+     "a": [
+      "Mais grave",
+      "Sem som",
+      "Mais agudo",
+      "Mais fraco sempre"
+     ],
+     "c": 2,
+     "r": "Mais tensão, som mais agudo."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Objetos opacos formam sombra.",
+       "V"
+      ],
+      [
+       "Podemos olhar diretamente para o Sol.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Explique, com suas palavras, como se produz um som com uma régua.",
+     "r": "Ao bater na ponta da régua, ela vibra e produz som."
+    }
+   ]
+  },
+  {
+   "titulo": "Animais: como vivem e se desenvolvem",
+   "bncc": [
+    [
+     "EF03CI04",
+     "Identificar características sobre o modo de vida (o que comem, como se reproduzem, como se deslocam etc.) dos animais mais comuns no ambiente próximo"
+    ]
+   ],
+   "aprender": [
+    "Conhecer o que os animais comem",
+    "Entender como se reproduzem e se deslocam",
+    "Perceber as fases de desenvolvimento"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "O que os animais comem"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Alimentação",
+     "cab": [
+      "Grupo",
+      "O que come",
+      "Exemplo"
+     ],
+     "linhas": [
+      [
+       "Herbívoros",
+       "Plantas",
+       "Vaca, coelho"
+      ],
+      [
+       "Carnívoros",
+       "Carne de outros animais",
+       "Onça, jacaré"
+      ],
+      [
+       "Onívoros",
+       "Plantas e carne",
+       "Galinha, urso, gente"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Como nascem"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Reprodução",
+     "cab": [
+      "Grupo",
+      "Como nascem",
+      "Exemplo"
+     ],
+     "linhas": [
+      [
+       "Ovíparos",
+       "Nascem de ovos",
+       "Galinha, tartaruga"
+      ],
+      [
+       "Vivíparos",
+       "Nascem da barriga da mãe",
+       "Cachorro, vaca"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Como se deslocam"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Deslocamento",
+     "cab": [
+      "Forma",
+      "Exemplo"
+     ],
+     "linhas": [
+      [
+       "Voar",
+       "Pássaros, abelhas"
+      ],
+      [
+       "Nadar",
+       "Peixes, golfinhos"
+      ],
+      [
+       "Andar e correr",
+       "Cavalos, cães"
+      ],
+      [
+       "Rastejar",
+       "Cobras, minhocas"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Desenvolvimento"
+    },
+    {
+     "t": "p",
+     "x": "Os animais mudam durante a vida. A borboleta passa por fases: ovo, lagarta, casulo (pupa) e adulto. O sapo nasce de ovos na água, vira girino, depois ganha patas. Outros animais nascem parecidos com os adultos, só menores, como o cachorro."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Esse tipo de mudança, em que o corpo muda muito, chama-se METAMORFOSE."
+    },
+    {
+     "t": "passos",
+     "titulo": "Observe um animal do seu ambiente",
+     "itens": [
+      "Escolha um animal que você conhece.",
+      "Descubra o que ele come.",
+      "Descubra como nasce e como se desloca.",
+      "Registre em uma ficha."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual animal é herbívoro?",
+     "a": [
+      "Onça",
+      "Jacaré",
+      "Vaca",
+      "Tubarão"
+     ],
+     "c": 2,
+     "r": "A vaca come plantas."
+    },
+    {
+     "t": "multipla",
+     "e": "Os animais ovíparos nascem:",
+     "a": [
+      "De ovos",
+      "Da barriga da mãe",
+      "Da terra",
+      "Da água da chuva"
+     ],
+     "c": 0,
+     "r": "Ovíparos nascem de ovos."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual animal rasteja?",
+     "a": [
+      "Pássaro",
+      "Peixe",
+      "Cavalo",
+      "Cobra"
+     ],
+     "c": 3,
+     "r": "A cobra rasteja."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual é a ordem das fases da borboleta?",
+     "a": [
+      "Adulto, ovo, casulo, lagarta",
+      "Ovo, lagarta, casulo, adulto",
+      "Casulo, ovo, adulto, lagarta",
+      "Lagarta, adulto, ovo, casulo"
+     ],
+     "c": 1,
+     "r": "Esse é o ciclo da borboleta."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "O cachorro é um animal vivíparo.",
+       "V"
+      ],
+      [
+       "Todos os animais comem só plantas.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Escolha um animal do seu ambiente. Escreva o que ele come e como ele se desloca.",
+     "r": "Resposta pessoal."
+    }
+   ]
+  },
+  {
+   "titulo": "A Terra: forma, água e solo",
+   "bncc": [
+    [
+     "EF03CI07",
+     "Identificar características da Terra (como seu formato esférico, a presença de água, solo etc.), com base na observação, manipulação e comparação de diferentes formas de representação do planeta (mapas, globos, fotografias etc.)"
+    ]
+   ],
+   "aprender": [
+    "Conhecer o formato da Terra",
+    "Reconhecer água e solo",
+    "Comparar globo, mapa e fotografia"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "O planeta Terra"
+    },
+    {
+     "t": "p",
+     "x": "A Terra é um planeta. Seu formato é quase ESFÉRICO, como uma bola. Ela tem água, ar e solo. Isso permite a vida."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Características",
+     "cab": [
+      "Característica",
+      "O que é"
+     ],
+     "linhas": [
+      [
+       "Água",
+       "A maior parte da superfície é coberta por água, em mares e oceanos"
+      ],
+      [
+       "Solo",
+       "Camada de terra onde plantas crescem e onde construímos"
+      ],
+      [
+       "Ar",
+       "Camada de gases em volta da Terra"
+      ],
+      [
+       "Formato",
+       "Quase esférico"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Como representamos a Terra"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Representações",
+     "cab": [
+      "Forma",
+      "Vantagem",
+      "Limite"
+     ],
+     "linhas": [
+      [
+       "Globo",
+       "Mostra a forma esférica",
+       "Não cabe no bolso"
+      ],
+      [
+       "Mapa",
+       "Mostra todos os lugares em uma folha",
+       "Deforma a forma da Terra"
+      ],
+      [
+       "Fotografia de satélite",
+       "Mostra a Terra vista de longe",
+       "Não mostra nomes nem limites"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Um mapa-múndi é uma folha plana que representa a Terra esférica. Por isso, os tamanhos aparecem um pouco deformados."
+    },
+    {
+     "t": "h",
+     "x": "Observação do céu"
+    },
+    {
+     "t": "p",
+     "x": "Do chão, vemos o Sol, a Lua e as estrelas. De dia, o Sol ilumina. À noite, a Lua e as estrelas aparecem. Isso muda ao longo do dia e do mês."
+    },
+    {
+     "t": "h",
+     "x": "Usos do solo"
+    },
+    {
+     "t": "p",
+     "x": "O solo é usado para plantar, criar animais, construir casas, ruas e fábricas. Precisamos cuidar dele para não ser degradado."
+    },
+    {
+     "t": "passos",
+     "titulo": "Compare as representações",
+     "itens": [
+      "Observe um globo.",
+      "Procure o mesmo lugar em um mapa.",
+      "Procure o lugar em uma foto de satélite.",
+      "Anote o que é igual e o que é diferente."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual é o formato aproximado da Terra?",
+     "a": [
+      "Quadrado",
+      "Triangular",
+      "Plano",
+      "Esférico"
+     ],
+     "c": 3,
+     "r": "A Terra é quase uma esfera."
+    },
+    {
+     "t": "multipla",
+     "e": "O que cobre a maior parte da superfície da Terra?",
+     "a": [
+      "Gelo apenas",
+      "Água",
+      "Areia",
+      "Montanhas"
+     ],
+     "c": 1,
+     "r": "Mares e oceanos cobrem a maior parte."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual representação mostra melhor a forma esférica?",
+     "a": [
+      "O mapa plano",
+      "A foto de uma rua",
+      "O globo",
+      "Um desenho"
+     ],
+     "c": 2,
+     "r": "O globo é uma esfera."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "O solo é usado para plantar e construir.",
+       "V"
+      ],
+      [
+       "A Terra é plana como uma folha.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "completar",
+     "e": "Complete: o mapa-múndi representa a Terra em uma folha __________.",
+     "r": "plana"
+    },
+    {
+     "t": "aberta",
+     "e": "Dê dois usos do solo.",
+     "r": "Ex.: plantar alimentos e construir casas."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,620 @@
+{
+ "tipo": "aluno",
+ "serie": "8º ano",
+ "etapa": "Ensino Fundamental · Anos finais",
+ "materia": "Ciências",
+ "titulo": "Energia, reprodução e o sistema Sol-Terra-Lua",
+ "subtitulo": "Apostila de estudo · Ciências · 8º ano",
+ "apresentacao": "Olá! Esta apostila de Ciências do 8º ano aborda as fontes e transformações de energia, os circuitos elétricos, a reprodução e a sexualidade, e o sistema formado por Sol, Terra e Lua, com suas fases, eclipses e estações. Faça os modelos propostos, leia com atenção e resolva os exercícios. Confira o gabarito. Bons estudos e boas descobertas!",
+ "capitulos": [
+  {
+   "titulo": "Energia: fontes, transformações, consumo e circuitos",
+   "bncc": [
+    [
+     "EF08CI01",
+     "Identificar e classificar diferentes fontes (renováveis e não renováveis) e tipos de energia utilizados em residências, comunidades ou cidades"
+    ]
+   ],
+   "aprender": [
+    "Classificar fontes de energia",
+    "Entender transformações de energia e circuitos",
+    "Calcular consumo e usar energia com consciência"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Fontes de energia"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Renováveis e não renováveis",
+     "cab": [
+      "Tipo",
+      "Fonte",
+      "Exemplo de uso"
+     ],
+     "linhas": [
+      [
+       "Renovável",
+       "Solar",
+       "Painéis em telhados"
+      ],
+      [
+       "Renovável",
+       "Eólica",
+       "Aerogeradores"
+      ],
+      [
+       "Renovável",
+       "Hidráulica",
+       "Usinas hidrelétricas"
+      ],
+      [
+       "Renovável",
+       "Biomassa",
+       "Etanol e lenha"
+      ],
+      [
+       "Não renovável",
+       "Petróleo",
+       "Gasolina e diesel"
+      ],
+      [
+       "Não renovável",
+       "Carvão mineral",
+       "Usinas térmicas"
+      ],
+      [
+       "Não renovável",
+       "Gás natural",
+       "Cozinha e indústria"
+      ],
+      [
+       "Não renovável",
+       "Urânio",
+       "Usinas nucleares"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "As fontes renováveis se regeneram em tempo humano. As não renováveis levam milhões de anos para se formar."
+    },
+    {
+     "t": "h",
+     "x": "Transformação de energia"
+    },
+    {
+     "t": "p",
+     "x": "A energia não é criada nem destruída, mas se transforma. Na lâmpada, energia elétrica vira luz e calor. No liquidificador, vira energia mecânica. Na bateria, energia química vira elétrica."
+    },
+    {
+     "t": "h",
+     "x": "Circuitos elétricos"
+    },
+    {
+     "t": "p",
+     "x": "Um CIRCUITO ELÉTRICO é um caminho fechado por onde passa a corrente elétrica. Tem fonte (pilha), fios, receptor (lâmpada) e interruptor."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Tipos de circuito",
+     "cab": [
+      "Tipo",
+      "Como é",
+      "Efeito"
+     ],
+     "linhas": [
+      [
+       "Em série",
+       "Componentes em um só caminho",
+       "Se um falha, todos param"
+      ],
+      [
+       "Em paralelo",
+       "Componentes em caminhos separados",
+       "Se um falha, os outros continuam"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Consumo de energia elétrica"
+    },
+    {
+     "t": "p",
+     "x": "O consumo é medido em quilowatt-hora (kWh). Para calcular: potência (kW) x tempo (h). Exemplo: um chuveiro de 5.000 W (5 kW) usado 1 hora por dia consome 5 kWh por dia, o que dá 150 kWh em 30 dias."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Dicas de uso consciente",
+     "cab": [
+      "Hábito",
+      "Efeito"
+     ],
+     "linhas": [
+      [
+       "Apagar luzes",
+       "Economiza energia"
+      ],
+      [
+       "Trocar por lâmpadas LED",
+       "Gastam menos"
+      ],
+      [
+       "Banhos mais curtos",
+       "Reduz o consumo do chuveiro"
+      ],
+      [
+       "Desligar aparelhos da tomada",
+       "Evita consumo em espera"
+      ]
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual é uma fonte renovável?",
+     "a": [
+      "Petróleo",
+      "Solar",
+      "Carvão mineral",
+      "Gás natural"
+     ],
+     "c": 1,
+     "r": "O Sol é inesgotável em escala humana."
+    },
+    {
+     "t": "multipla",
+     "e": "Um chuveiro de 5 kW usado 2 h por dia consome por dia:",
+     "a": [
+      "5 kWh",
+      "2,5 kWh",
+      "15 kWh",
+      "10 kWh"
+     ],
+     "c": 3,
+     "r": "5 kW x 2 h = 10 kWh."
+    },
+    {
+     "t": "multipla",
+     "e": "No circuito em paralelo, se uma lâmpada queima:",
+     "a": [
+      "As outras continuam acesas",
+      "Todas apagam",
+      "Todas queimam",
+      "A pilha explode"
+     ],
+     "c": 0,
+     "r": "Há caminhos separados."
+    },
+    {
+     "t": "multipla",
+     "e": "Em uma lâmpada, a energia elétrica se transforma em:",
+     "a": [
+      "Só som",
+      "Só movimento",
+      "Luz e calor",
+      "Só energia química"
+     ],
+     "c": 2,
+     "r": "A lâmpada produz luz e calor."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "A energia pode se transformar de uma forma em outra.",
+       "V"
+      ],
+      [
+       "O petróleo é uma fonte renovável.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Escreva duas atitudes para economizar energia em casa.",
+     "r": "Ex.: apagar luzes e tomar banhos curtos."
+    }
+   ]
+  },
+  {
+   "titulo": "Reprodução e sexualidade",
+   "bncc": [
+    [
+     "EF08CI07",
+     "Comparar diferentes processos reprodutivos em plantas e animais em relação aos mecanismos adaptativos e evolutivos"
+    ]
+   ],
+   "aprender": [
+    "Diferenciar reprodução assexuada e sexuada",
+    "Conhecer a reprodução de plantas e animais",
+    "Entender a sexualidade com respeito e saúde"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Reprodução assexuada e sexuada"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Dois tipos",
+     "cab": [
+      "Tipo",
+      "Como é",
+      "Exemplos"
+     ],
+     "linhas": [
+      [
+       "Assexuada",
+       "Um só organismo gera descendentes idênticos",
+       "Bactérias, estacas de plantas, estrelas-do-mar"
+      ],
+      [
+       "Sexuada",
+       "Há união de gametas de dois indivíduos, com variabilidade",
+       "Mamíferos, aves, plantas com flores"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "A reprodução sexuada gera variabilidade genética, o que ajuda a evolução e a adaptação."
+    },
+    {
+     "t": "h",
+     "x": "Reprodução em animais"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Tipos",
+     "cab": [
+      "Tipo",
+      "Como é",
+      "Exemplo"
+     ],
+     "linhas": [
+      [
+       "Ovípara",
+       "Desenvolvimento do embrião em ovos fora do corpo",
+       "Aves e répteis"
+      ],
+      [
+       "Vivípara",
+       "Desenvolvimento dentro do corpo da mãe",
+       "Mamíferos"
+      ],
+      [
+       "Ovovivípara",
+       "Ovos que eclodem dentro do corpo da mãe",
+       "Algumas cobras e tubarões"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Reprodução em plantas"
+    },
+    {
+     "t": "p",
+     "x": "Nas plantas com flores, o grão de pólen chega ao ovário pela POLINIZAÇÃO, feita por vento, insetos, aves e outros animais. Depois da fecundação, formam-se o fruto e as sementes. Algumas plantas também se reproduzem por partes, como estacas e bulbos."
+    },
+    {
+     "t": "h",
+     "x": "Sexualidade"
+    },
+    {
+     "t": "p",
+     "x": "A SEXUALIDADE faz parte da vida humana e envolve corpo, afetos, respeito e responsabilidade. Na adolescência, ocorrem mudanças físicas e emocionais. É importante conhecer o próprio corpo, respeitar as diferenças e se informar sobre prevenção de gravidez e de infecções sexualmente transmissíveis."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Cuidados e respeito",
+     "cab": [
+      "Tema",
+      "Orientação"
+     ],
+     "linhas": [
+      [
+       "Informação",
+       "Procurar fontes confiáveis, como profissionais de saúde"
+      ],
+      [
+       "Respeito",
+       "Ninguém pode ser tocado sem consentimento"
+      ],
+      [
+       "Prevenção",
+       "Uso de preservativo e acompanhamento médico"
+      ],
+      [
+       "Diálogo",
+       "Conversar com a família e com pessoas de confiança"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Se alguém sofrer violência ou abuso, é importante pedir ajuda a um adulto de confiança. O Disque 100 recebe denúncias de violações de direitos de crianças e adolescentes."
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Qual é uma característica da reprodução sexuada?",
+     "a": [
+      "Gera clones idênticos",
+      "Só ocorre em bactérias",
+      "Gera variabilidade genética",
+      "Não precisa de gametas"
+     ],
+     "c": 2,
+     "r": "A união de gametas gera variedade."
+    },
+    {
+     "t": "multipla",
+     "e": "O que é polinização?",
+     "a": [
+      "O transporte do pólen até a flor",
+      "O crescimento da raiz",
+      "A queda das folhas",
+      "A formação do solo"
+     ],
+     "c": 0,
+     "r": "Fundamental para a reprodução."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual animal é vivíparo?",
+     "a": [
+      "A galinha",
+      "A tartaruga",
+      "O jacaré",
+      "O cachorro"
+     ],
+     "c": 3,
+     "r": "Os mamíferos são vivíparos."
+    },
+    {
+     "t": "multipla",
+     "e": "O que é importante na sexualidade?",
+     "a": [
+      "Pressão",
+      "Respeito e responsabilidade",
+      "Segredo",
+      "Desinformação"
+     ],
+     "c": 1,
+     "r": "Envolve respeito e informação."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "A reprodução assexuada gera descendentes idênticos.",
+       "V"
+      ],
+      [
+       "A sexualidade não envolve respeito.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Explique por que a variabilidade é importante para a sobrevivência de uma espécie.",
+     "r": "Ajuda a espécie a se adaptar às mudanças do ambiente."
+    }
+   ]
+  },
+  {
+   "titulo": "Sol, Terra e Lua e o clima",
+   "bncc": [
+    [
+     "EF08CI12",
+     "Justificar, por meio da construção de modelos e da observação da Lua no céu, a ocorrência das fases da Lua e dos eclipses, com base nas posições relativas entre Sol, Terra e Lua"
+    ]
+   ],
+   "aprender": [
+    "Explicar as fases da Lua",
+    "Entender os eclipses",
+    "Relacionar o Sistema Sol-Terra-Lua e o clima"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "As fases da Lua"
+    },
+    {
+     "t": "p",
+     "x": "A Lua não tem luz própria: ela reflete a luz do Sol. Como a Lua gira em torno da Terra, vemos partes diferentes da face iluminada. As FASES se repetem em cerca de 29,5 dias."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Fases principais",
+     "cab": [
+      "Fase",
+      "O que vemos"
+     ],
+     "linhas": [
+      [
+       "Lua nova",
+       "Quase não vemos a Lua"
+      ],
+      [
+       "Quarto crescente",
+       "Metade iluminada, crescendo"
+      ],
+      [
+       "Lua cheia",
+       "Face inteira iluminada"
+      ],
+      [
+       "Quarto minguante",
+       "Metade iluminada, diminuindo"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Eclipses"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Tipos de eclipse",
+     "cab": [
+      "Eclipse",
+      "Quando ocorre",
+      "Alinhamento"
+     ],
+     "linhas": [
+      [
+       "Solar",
+       "A Lua passa entre o Sol e a Terra",
+       "Sol, Lua, Terra; acontece na lua nova"
+      ],
+      [
+       "Lunar",
+       "A Terra passa entre o Sol e a Lua",
+       "Sol, Terra, Lua; acontece na lua cheia"
+      ]
+     ]
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Nunca olhe diretamente para um eclipse solar sem proteção adequada."
+    },
+    {
+     "t": "h",
+     "x": "Clima e estações"
+    },
+    {
+     "t": "p",
+     "x": "O eixo da Terra é inclinado cerca de 23,5 graus. Durante a translação, um hemisfério recebe luz solar de forma mais direta e outro de forma mais inclinada. Isso causa as ESTAÇÕES DO ANO. A inclinação do eixo, e não a distância do Sol, é a causa das estações."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Estações no Hemisfério Sul",
+     "cab": [
+      "Estação",
+      "Início aproximado"
+     ],
+     "linhas": [
+      [
+       "Verão",
+       "Dezembro"
+      ],
+      [
+       "Outono",
+       "Março"
+      ],
+      [
+       "Inverno",
+       "Junho"
+      ],
+      [
+       "Primavera",
+       "Setembro"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Marés"
+    },
+    {
+     "t": "p",
+     "x": "A atração gravitacional da Lua e do Sol sobre os oceanos causa as MARÉS. Quando a Lua está nova ou cheia, as marés são mais intensas."
+    },
+    {
+     "t": "passos",
+     "titulo": "Modelo das fases da Lua",
+     "itens": [
+      "Use uma bola de isopor (Lua) e uma lanterna (Sol).",
+      "Em um quarto escuro, gire a bola em torno de sua cabeça.",
+      "Observe as partes iluminadas.",
+      "Desenhe as fases."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "O que é um eclipse solar?",
+     "a": [
+      "A Terra passa entre o Sol e a Lua",
+      "O Sol desaparece",
+      "A Lua fica vermelha",
+      "A Lua passa entre o Sol e a Terra"
+     ],
+     "c": 3,
+     "r": "O alinhamento é Sol, Lua e Terra."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual é a causa das estações do ano?",
+     "a": [
+      "A distância do Sol",
+      "A inclinação do eixo da Terra",
+      "A posição da Lua",
+      "As marés"
+     ],
+     "c": 1,
+     "r": "A inclinação muda a luz recebida."
+    },
+    {
+     "t": "multipla",
+     "e": "A Lua brilha porque:",
+     "a": [
+      "Tem luz própria",
+      "Queima",
+      "Reflete a luz do Sol",
+      "Tem lâmpadas"
+     ],
+     "c": 2,
+     "r": "A Lua é iluminada."
+    },
+    {
+     "t": "multipla",
+     "e": "Qual é a causa principal das marés?",
+     "a": [
+      "A atração gravitacional da Lua",
+      "O vento",
+      "A chuva",
+      "A temperatura"
+     ],
+     "c": 0,
+     "r": "A Lua e o Sol atraem a água."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Um eclipse lunar acontece na lua cheia.",
+       "V"
+      ],
+      [
+       "A Terra está mais perto do Sol no verão do Hemisfério Sul.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Explique em uma frase por que existem fases da Lua.",
+     "r": "Vemos partes diferentes da face iluminada da Lua."
+    }
+   ]
+  }
+ ]
+}

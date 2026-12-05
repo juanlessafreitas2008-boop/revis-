@@ -1,0 +1,45 @@
+{
+ "serie": "7º ano",
+ "materia": "Computação",
+ "titulo": "Encontrando e corrigindo erros em programas",
+ "bncc": [
+  "EF07CO02"
+ ],
+ "duracao": "50 min",
+ "objetivos": [
+  "Analisar programas para detectar erros",
+  "Remover erros por meio de testes e leitura cuidadosa",
+  "Ganhar confiança na correção do programa"
+ ],
+ "materiais": [
+  "Programas com erros (em blocos ou pseudocódigo)",
+  "Computador ou papel",
+  "Tabela de testes",
+  "Lápis"
+ ],
+ "etapas": [
+  {
+   "nome": "O que é um bug?",
+   "min": 10,
+   "texto": "A professora mostra um programa que deveria somar dois números, mas dá resultado errado, e pergunta: onde pode estar o erro?"
+  },
+  {
+   "nome": "Depurando",
+   "min": 25,
+   "texto": "Em duplas, os alunos recebem três programas com erros (de sequência, de condição, de repetição). Para cada um, testam com valores diferentes, preenchem a tabela de testes (entrada, esperado, obtido), localizam a linha errada e corrigem."
+  },
+  {
+   "nome": "Provando que funciona",
+   "min": 10,
+   "texto": "As duplas elaboram ao menos três testes (incluindo casos extremos como zero) para provar que a correção funciona."
+  },
+  {
+   "nome": "Fechamento",
+   "min": 5,
+   "texto": "A turma conversa sobre como testar ajuda a confiar no programa."
+  }
+ ],
+ "avaliacao": "Observar se o aluno localiza e corrige ao menos dois erros e usa testes para verificar a correção.",
+ "adaptacao": "Para alunos sem computador, usar pseudocódigo em papel. Para quem avança, depurar programas maiores.",
+ "casa": "Escrever um passo a passo com um erro de propósito e pedir a alguém da família que o encontre."
+}

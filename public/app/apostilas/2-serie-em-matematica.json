@@ -1,0 +1,896 @@
+{
+ "tipo": "aluno",
+ "serie": "2ª série EM",
+ "etapa": "Ensino Médio",
+ "materia": "Matemática",
+ "titulo": "Funções e modelos matemáticos",
+ "subtitulo": "Apostila de estudo · Matemática · 2ª série EM",
+ "apresentacao": "Olá! Esta apostila de Matemática foi feita para você, estudante do Ensino Médio, que quer usar funções e modelos para entender fenômenos do mundo real. Cada capítulo traz o que você vai aprender, explicações com exemplos, tabelas, passos para praticar e exercícios. As respostas ficam no final, para você conferir. Use calculadora e aplicativos de gráficos quando quiser, mas tente primeiro entender o raciocínio. Vamos nessa!",
+ "capitulos": [
+  {
+   "titulo": "Sistemas de equações lineares",
+   "bncc": [
+    [
+     "EM13MAT301",
+     "Resolver e elaborar problemas do cotidiano, da Matemática e de outras áreas do conhecimento, que envolvem equações lineares simultâneas, usando técnicas algébricas e gráficas, com ou sem apoio de tecnologias digitais"
+    ]
+   ],
+   "aprender": [
+    "Resolver sistemas pelos métodos da adição e da substituição",
+    "Interpretar graficamente",
+    "Resolver problemas com sistemas"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "O que é um sistema"
+    },
+    {
+     "t": "p",
+     "x": "Um SISTEMA LINEAR 2 × 2 tem duas equações e duas incógnitas. Resolver é achar valores de x e y que satisfaçam as duas equações ao mesmo tempo."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Exemplo: x + y = 10 e x − y = 2",
+     "cab": [
+      "Passo",
+      "Resultado"
+     ],
+     "linhas": [
+      [
+       "Somando as equações",
+       "2x = 12"
+      ],
+      [
+       "Então",
+       "x = 6"
+      ],
+      [
+       "Substituindo em x + y = 10",
+       "y = 4"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Método da substituição"
+    },
+    {
+     "t": "p",
+     "x": "Isole uma incógnita em uma equação e substitua na outra. Em a + b = 8, temos a = 8 − b. Em 3a + 2b = 19: 3(8 − b) + 2b = 19, então 24 − b = 19 e b = 5. Logo a = 3."
+    },
+    {
+     "t": "h",
+     "x": "Interpretação gráfica"
+    },
+    {
+     "t": "p",
+     "x": "Cada equação é uma reta. A solução do sistema é o ponto de interseção. Se as retas forem paralelas distintas, não há solução. Se coincidirem, há infinitas soluções."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Sempre confira a solução nas duas equações originais."
+    },
+    {
+     "t": "passos",
+     "titulo": "Resolva um problema",
+     "itens": [
+      "Defina as incógnitas.",
+      "Monte as duas equações.",
+      "Escolha adição ou substituição.",
+      "Resolva.",
+      "Confira e responda."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "A solução de x + y = 10 e x − y = 2 é:",
+     "a": [
+      "x = 4 e y = 6",
+      "x = 6 e y = 4",
+      "x = 8 e y = 2",
+      "x = 5 e y = 5"
+     ],
+     "c": 1,
+     "r": "Somando: 2x = 12."
+    },
+    {
+     "t": "multipla",
+     "e": "Em 3a + 2b = 19 e a + b = 8, o valor de a é:",
+     "a": [
+      "5",
+      "8",
+      "2",
+      "3"
+     ],
+     "c": 3,
+     "r": "a = 3 e b = 5."
+    },
+    {
+     "t": "multipla",
+     "e": "Graficamente, a solução de um sistema 2 × 2 com solução única é:",
+     "a": [
+      "o ponto de interseção das retas",
+      "a reta mais inclinada",
+      "a origem sempre",
+      "a distância entre as retas"
+     ],
+     "c": 0,
+     "r": "As duas equações se cumprem no ponto comum."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Um sistema de duas equações lineares pode ter uma única solução.",
+       "V"
+      ],
+      [
+       "Duas retas paralelas distintas têm solução única.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "A soma de dois números é 15 e a diferença é 3. Quais são os números?",
+     "r": "9 e 6"
+    }
+   ]
+  },
+  {
+   "titulo": "Funções polinomiais de 1º e 2º graus",
+   "bncc": [
+    [
+     "EM13MAT302",
+     "Construir modelos empregando as funções polinomiais de 1º ou 2º graus, para resolver problemas em contextos diversos, com ou sem apoio de tecnologias digitais"
+    ]
+   ],
+   "aprender": [
+    "Modelar situações com funções",
+    "Resolver equações do 2º grau",
+    "Interpretar o vértice da parábola"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Função do 2º grau"
+    },
+    {
+     "t": "p",
+     "x": "Uma função quadrática tem a forma y = ax² + bx + c, com a ≠ 0. Seu gráfico é uma PARÁBOLA. Se a > 0, abre para cima. Se a < 0, abre para baixo."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Elementos",
+     "cab": [
+      "Elemento",
+      "Como achar"
+     ],
+     "linhas": [
+      [
+       "Discriminante (Δ)",
+       "Δ = b² − 4ac"
+      ],
+      [
+       "Raízes",
+       "x = (−b ± √Δ) ÷ 2a"
+      ],
+      [
+       "Vértice (abscissa)",
+       "xv = −b ÷ 2a"
+      ],
+      [
+       "Vértice (ordenada)",
+       "yv = −Δ ÷ 4a"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Exemplo: x² − 5x + 6 = 0. Δ = 25 − 24 = 1. As raízes são (5 ± 1) ÷ 2, ou seja, 3 e 2."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Se Δ > 0, há duas raízes reais. Se Δ = 0, uma raiz. Se Δ < 0, nenhuma raiz real."
+    },
+    {
+     "t": "h",
+     "x": "Um modelo"
+    },
+    {
+     "t": "p",
+     "x": "Um retângulo tem perímetro 20 m. Se um lado mede x, o outro mede 10 − x e a área é A = x(10 − x) = −x² + 10x. O vértice está em x = 5, com área máxima de 25 m²: um quadrado."
+    },
+    {
+     "t": "passos",
+     "titulo": "Modele um problema",
+     "itens": [
+      "Defina a variável.",
+      "Escreva a função.",
+      "Ache o vértice ou as raízes.",
+      "Interprete o resultado no contexto."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "As raízes de x² − 5x + 6 = 0 são:",
+     "a": [
+      "−2 e −3",
+      "1 e 6",
+      "2 e 3",
+      "5 e 6"
+     ],
+     "c": 2,
+     "r": "(5 ± 1) ÷ 2."
+    },
+    {
+     "t": "multipla",
+     "e": "A abscissa do vértice de y = −x² + 10x é:",
+     "a": [
+      "10",
+      "−5",
+      "5",
+      "25"
+     ],
+     "c": 2,
+     "r": "−b ÷ 2a = −10 ÷ (−2) = 5."
+    },
+    {
+     "t": "multipla",
+     "e": "A área máxima de um retângulo de perímetro 20 m é:",
+     "a": [
+      "25 m²",
+      "20 m²",
+      "100 m²",
+      "50 m²"
+     ],
+     "c": 0,
+     "r": "Quadrado de lado 5."
+    },
+    {
+     "t": "multipla",
+     "e": "O valor de Δ em x² − 5x + 6 = 0 é:",
+     "a": [
+      "25",
+      "−1",
+      "49",
+      "1"
+     ],
+     "c": 3,
+     "r": "25 − 24 = 1."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Se Δ < 0, não há raízes reais.",
+       "V"
+      ],
+      [
+       "A parábola de y = −x² + 10x abre para cima.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Resolva x² − 7x + 12 = 0.",
+     "r": "Δ = 1; as raízes são 4 e 3."
+    }
+   ]
+  },
+  {
+   "titulo": "Juros simples e compostos: comparação",
+   "bncc": [
+    [
+     "EM13MAT303",
+     "Interpretar e comparar situações que envolvam juros simples com as que envolvem juros compostos, por meio de representações gráficas ou análise de planilhas, destacando o crescimento linear ou exponencial de cada caso"
+    ]
+   ],
+   "aprender": [
+    "Comparar juros simples e compostos",
+    "Reconhecer crescimento linear e exponencial",
+    "Usar tabelas e gráficos"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Duas formas de crescer"
+    },
+    {
+     "t": "p",
+     "x": "Com C = R$ 1.000 e taxa de 10% ao mês, veja a evolução do montante."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Montante ao longo dos meses",
+     "cab": [
+      "Mês",
+      "Juros simples",
+      "Juros compostos"
+     ],
+     "linhas": [
+      [
+       "0",
+       "1.000",
+       "1.000"
+      ],
+      [
+       "1",
+       "1.100",
+       "1.100"
+      ],
+      [
+       "2",
+       "1.200",
+       "1.210"
+      ],
+      [
+       "3",
+       "1.300",
+       "1.331"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Nos simples, o montante sobe R$ 100 por mês (crescimento linear). Nos compostos, sobe cada vez mais, porque os juros incidem sobre os juros anteriores (crescimento exponencial)."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Em prazos curtos a diferença é pequena. Em prazos longos, os juros compostos crescem muito mais."
+    },
+    {
+     "t": "h",
+     "x": "Na planilha"
+    },
+    {
+     "t": "p",
+     "x": "Em uma planilha, podemos criar duas colunas, uma com a fórmula dos juros simples e outra com a dos compostos, e comparar os resultados em um gráfico."
+    },
+    {
+     "t": "passos",
+     "titulo": "Compare as duas formas",
+     "itens": [
+      "Monte a tabela mês a mês.",
+      "Calcule os dois montantes.",
+      "Construa o gráfico.",
+      "Descreva a diferença."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "O montante de R$ 1.000 a 10% ao mês, juros simples, em 3 meses é:",
+     "a": [
+      "R$ 1.331,00",
+      "R$ 1.300,00",
+      "R$ 1.030,00",
+      "R$ 1.100,00"
+     ],
+     "c": 1,
+     "r": "1.000 + 3 × 100."
+    },
+    {
+     "t": "multipla",
+     "e": "O montante de R$ 1.000 a 10% ao mês, juros compostos, em 3 meses é:",
+     "a": [
+      "R$ 1.300,00",
+      "R$ 1.310,00",
+      "R$ 1.033,00",
+      "R$ 1.331,00"
+     ],
+     "c": 3,
+     "r": "1.000 × 1,1³."
+    },
+    {
+     "t": "multipla",
+     "e": "O crescimento dos juros simples é:",
+     "a": [
+      "exponencial",
+      "linear",
+      "quadrático",
+      "nulo"
+     ],
+     "c": 1,
+     "r": "Aumenta o mesmo valor a cada período."
+    },
+    {
+     "t": "multipla",
+     "e": "O crescimento dos juros compostos é:",
+     "a": [
+      "linear",
+      "constante",
+      "exponencial",
+      "decrescente"
+     ],
+     "c": 2,
+     "r": "Os juros incidem sobre os juros."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Em prazos longos, juros compostos rendem mais que simples.",
+       "V"
+      ],
+      [
+       "Juros simples crescem exponencialmente.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Calcule o montante de R$ 1.000 a 10% ao mês, juros compostos, por 4 meses.",
+     "r": "R$ 1.464,10"
+    }
+   ]
+  },
+  {
+   "titulo": "Funções exponenciais",
+   "bncc": [
+    [
+     "EM13MAT304",
+     "Resolver e elaborar problemas com funções exponenciais nos quais seja necessário compreender e interpretar a variação das grandezas envolvidas, em contextos como o da Matemática Financeira, entre outros"
+    ]
+   ],
+   "aprender": [
+    "Reconhecer a função exponencial",
+    "Interpretar crescimento e decaimento",
+    "Aplicar em situações reais"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "Crescimento exponencial"
+    },
+    {
+     "t": "p",
+     "x": "Uma FUNÇÃO EXPONENCIAL tem a forma f(x) = a · bˣ, com b > 0 e b ≠ 1. Se b > 1, a função cresce. Se 0 < b < 1, a função decresce."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Valores de 2ˣ",
+     "cab": [
+      "x",
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "linhas": [
+      [
+       "2ˣ",
+       "1",
+       "2",
+       "4",
+       "8",
+       "16"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Exemplo: uma colônia de bactérias que dobra a cada hora, começando com 100: N = 100 · 2ᵗ. Em 3 horas, N = 100 · 8 = 800."
+    },
+    {
+     "t": "h",
+     "x": "Decaimento"
+    },
+    {
+     "t": "p",
+     "x": "Uma substância que se reduz à metade a cada hora, partindo de 80 g, tem massa 80 · (1/2)ᵗ. Após 3 horas: 80 → 40 → 20 → 10 g."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "O montante dos juros compostos, M = C · (1 + i)ᵗ, é uma função exponencial do tempo."
+    },
+    {
+     "t": "passos",
+     "titulo": "Modele a situação",
+     "itens": [
+      "Identifique o valor inicial.",
+      "Identifique o fator de crescimento ou decaimento.",
+      "Escreva a função.",
+      "Calcule para o tempo pedido."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Em N = 100 · 2ᵗ, o valor de N para t = 3 é:",
+     "a": [
+      "800",
+      "600",
+      "300",
+      "1 000"
+     ],
+     "c": 0,
+     "r": "100 · 8 = 800."
+    },
+    {
+     "t": "multipla",
+     "e": "Uma função exponencial com base maior que 1 é:",
+     "a": [
+      "decrescente",
+      "crescente",
+      "constante",
+      "sempre negativa"
+     ],
+     "c": 1,
+     "r": "Aumenta com x."
+    },
+    {
+     "t": "multipla",
+     "e": "Uma substância de 80 g que se reduz à metade a cada hora tem, após 3 horas:",
+     "a": [
+      "40 g",
+      "20 g",
+      "0 g",
+      "10 g"
+     ],
+     "c": 3,
+     "r": "80, 40, 20, 10."
+    },
+    {
+     "t": "multipla",
+     "e": "Em f(x) = 3ˣ, o valor de f(2) é:",
+     "a": [
+      "9",
+      "6",
+      "5",
+      "8"
+     ],
+     "c": 0,
+     "r": "3² = 9."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "Nos juros compostos, o montante varia de forma exponencial.",
+       "V"
+      ],
+      [
+       "A função 2ˣ é decrescente.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Bactérias dobram a cada hora; havia 50. Quantas há após 4 horas?",
+     "r": "50 · 16 = 800"
+    }
+   ]
+  },
+  {
+   "titulo": "Funções logarítmicas",
+   "bncc": [
+    [
+     "EM13MAT305",
+     "Resolver e elaborar problemas com funções logarítmicas nos quais seja necessário compreender e interpretar a variação das grandezas envolvidas, em contextos como os de abalos sísmicos, pH, radioatividade, Matemática Financeira, entre outros"
+    ]
+   ],
+   "aprender": [
+    "Entender o logaritmo como expoente",
+    "Calcular logaritmos simples",
+    "Aplicar em pH e abalos sísmicos"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "O que é logaritmo"
+    },
+    {
+     "t": "p",
+     "x": "O LOGARITMO de a na base b é o expoente x tal que bˣ = a. Escrevemos log_b a = x. Exemplos: log₂ 8 = 3, pois 2³ = 8; log₁₀ 1 000 = 3, pois 10³ = 1 000."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Exemplos",
+     "cab": [
+      "Logaritmo",
+      "Valor",
+      "Porque"
+     ],
+     "linhas": [
+      [
+       "log₂ 8",
+       "3",
+       "2³ = 8"
+      ],
+      [
+       "log₁₀ 1 000",
+       "3",
+       "10³ = 1 000"
+      ],
+      [
+       "log₁₀ 0,01",
+       "−2",
+       "10⁻² = 0,01"
+      ],
+      [
+       "log₁₀ 1",
+       "0",
+       "10⁰ = 1"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Aplicações"
+    },
+    {
+     "t": "p",
+     "x": "O pH mede a acidez de uma solução: pH = −log₁₀[H⁺]. Se [H⁺] = 10⁻⁷ mol/L, então pH = 7. Na escala de abalos sísmicos, cada aumento de 1 ponto indica uma amplitude de onda cerca de 10 vezes maior."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "O logaritmo transforma multiplicações em somas: log(a · b) = log a + log b."
+    },
+    {
+     "t": "passos",
+     "titulo": "Calcule um logaritmo",
+     "itens": [
+      "Escreva log_b a = x.",
+      "Reescreva como bˣ = a.",
+      "Descubra x.",
+      "Confira."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "O valor de log₂ 8 é:",
+     "a": [
+      "2",
+      "4",
+      "3",
+      "8"
+     ],
+     "c": 2,
+     "r": "2³ = 8."
+    },
+    {
+     "t": "multipla",
+     "e": "O valor de log₁₀ 1 000 é:",
+     "a": [
+      "10",
+      "100",
+      "3",
+      "1"
+     ],
+     "c": 2,
+     "r": "10³ = 1 000."
+    },
+    {
+     "t": "multipla",
+     "e": "O pH de uma solução com [H⁺] = 10⁻⁷ mol/L é:",
+     "a": [
+      "7",
+      "−7",
+      "1",
+      "14"
+     ],
+     "c": 0,
+     "r": "−log₁₀(10⁻⁷) = 7."
+    },
+    {
+     "t": "multipla",
+     "e": "O valor de log₁₀ 0,01 é:",
+     "a": [
+      "2",
+      "−1",
+      "0,01",
+      "−2"
+     ],
+     "c": 3,
+     "r": "10⁻² = 0,01."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "log₁₀ 1 = 0.",
+       "V"
+      ],
+      [
+       "log₂ 8 = 4.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Calcule log₃ 81.",
+     "r": "4, pois 3⁴ = 81"
+    }
+   ]
+  },
+  {
+   "titulo": "Fenômenos periódicos: seno e cosseno",
+   "bncc": [
+    [
+     "EM13MAT306",
+     "Resolver e elaborar problemas em contextos que envolvem fenômenos periódicos reais (ondas sonoras, fases da lua, movimentos cíclicos, entre outros) e comparar suas representações com as funções seno e cosseno, no plano cartesiano, com ou sem apoio de aplicativos de álgebra e geometria"
+    ]
+   ],
+   "aprender": [
+    "Reconhecer fenômenos periódicos",
+    "Conhecer período e amplitude",
+    "Relacionar com seno e cosseno"
+   ],
+   "blocos": [
+    {
+     "t": "h",
+     "x": "O que é periódico"
+    },
+    {
+     "t": "p",
+     "x": "Um fenômeno é PERIÓDICO quando se repete em intervalos regulares. O intervalo é o PERÍODO. A FREQUÊNCIA é quantas vezes ele ocorre por unidade de tempo. Exemplos: fases da Lua (cerca de 29,5 dias), batimentos cardíacos, ondas sonoras, marés."
+    },
+    {
+     "t": "tabela",
+     "titulo": "Valores notáveis",
+     "cab": [
+      "Ângulo",
+      "Seno",
+      "Cosseno"
+     ],
+     "linhas": [
+      [
+       "0°",
+       "0",
+       "1"
+      ],
+      [
+       "90°",
+       "1",
+       "0"
+      ],
+      [
+       "180°",
+       "0",
+       "−1"
+      ],
+      [
+       "270°",
+       "−1",
+       "0"
+      ],
+      [
+       "360°",
+       "0",
+       "1"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Seno e cosseno"
+    },
+    {
+     "t": "p",
+     "x": "As funções seno e cosseno modelam movimentos cíclicos. Seus valores ficam sempre entre −1 e 1. O período de sen x e de cos x é 2π, ou 360°."
+    },
+    {
+     "t": "saiba",
+     "titulo": "Você sabia?",
+     "x": "Frequência e período são inversos: T = 1 ÷ f. Um som de 50 Hz tem período 1 ÷ 50 = 0,02 s."
+    },
+    {
+     "t": "passos",
+     "titulo": "Analise um fenômeno",
+     "itens": [
+      "Descubra o intervalo de repetição.",
+      "Calcule o período.",
+      "Calcule a frequência.",
+      "Compare com seno ou cosseno."
+     ]
+    }
+   ],
+   "exercicios": [
+    {
+     "t": "multipla",
+     "e": "Os valores de sen x ficam entre:",
+     "a": [
+      "0 e 2π",
+      "−1 e 1",
+      "0 e 1 apenas",
+      "−π e π"
+     ],
+     "c": 1,
+     "r": "Seno é limitado."
+    },
+    {
+     "t": "multipla",
+     "e": "O período de sen x é:",
+     "a": [
+      "π",
+      "1",
+      "π/2",
+      "2π"
+     ],
+     "c": 3,
+     "r": "Uma volta completa."
+    },
+    {
+     "t": "multipla",
+     "e": "O valor de sen 90° é:",
+     "a": [
+      "0",
+      "1",
+      "−1",
+      "1/2"
+     ],
+     "c": 1,
+     "r": "Seno máximo."
+    },
+    {
+     "t": "multipla",
+     "e": "O valor de cos 180° é:",
+     "a": [
+      "1",
+      "0",
+      "−1",
+      "1/2"
+     ],
+     "c": 2,
+     "r": "Cosseno mínimo."
+    },
+    {
+     "t": "multipla",
+     "e": "Um som de 50 Hz tem período de:",
+     "a": [
+      "0,02 s",
+      "0,5 s",
+      "50 s",
+      "0,2 s"
+     ],
+     "c": 0,
+     "r": "1 ÷ 50 = 0,02."
+    },
+    {
+     "t": "vf",
+     "e": "Marque V para verdadeiro e F para falso.",
+     "itens": [
+      [
+       "As fases da Lua são um fenômeno periódico.",
+       "V"
+      ],
+      [
+       "cos 0° = 0.",
+       "F"
+      ]
+     ]
+    },
+    {
+     "t": "aberta",
+     "e": "Uma roda-gigante dá uma volta a cada 20 minutos. Qual é a frequência em voltas por minuto?",
+     "r": "1/20 = 0,05 volta por minuto"
+    }
+   ]
+  }
+ ]
+}
