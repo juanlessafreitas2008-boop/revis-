@@ -91,4 +91,5 @@ Versões travadas: vite 8.3.3, gsap 3.15.0, @fontsource-variable/archivo 5.3.0, 
 - Checkouts Wiapy: Essencial https://pay.wiapy.com/6b1d9717c72f7a6448711fb2 · Pro https://pay.wiapy.com/6b1d993ab341cf9c6b3467d0 (botões "Quero o…" da landing).
 - Webhook da Wiapy → função `wiapy` → tabela `compras` → libera `assinaturas.ativo`. A função `ia` só responde para quem tem `ativo`. Detalhes em `supabase/LEIA.md` (seção "Vendas").
 - App → Configurações → "Adicionar e-mail da compra" (`resgatar_compra`) para quem comprou com outro e-mail.
-- IA: `gemini-3.5-flash` em todos os pedidos (reserva: `gemini-3.5-flash-lite`); 7 chaves em `GEMINI_KEY_1…7`.
+- IA: `gemini-3.5-flash` (reservas `gemini-3-flash-preview` e `gemini-3.5-flash-lite`, cada uma passando pelas 7 chaves `GEMINI_KEY_1…7`).
+- Raciocínio (Configurações → "Raciocínio da IA"): Automático (caprichado em Matemática/Física/Química, rápido no resto), Rápido (thinkingLevel minimal, ~6 s) ou Caprichado (pensamento padrão, ~20 s). O app manda `raciocinio` para a função `ia` e mostra barra de progresso estimada.

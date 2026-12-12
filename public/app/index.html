@@ -872,6 +872,25 @@
         padding: 40px 0;
         color: var(--ink2);
       }
+      .prog {
+        width: min(280px, 80%);
+        height: 10px;
+        border-radius: 99px;
+        background: color-mix(in srgb, var(--ink2) 18%, transparent);
+        overflow: hidden;
+      }
+      .prog i {
+        display: block;
+        height: 100%;
+        width: 0;
+        border-radius: 99px;
+        background: linear-gradient(90deg, #7fe7f2, #c9a8ff, #ff9ecf);
+        transition: width 0.25s linear;
+      }
+      .prog-n {
+        font-family: var(--mono, monospace);
+        font-size: 0.8rem;
+      }
       .carregando svg {
         width: 70px;
         height: 70px;
@@ -2665,7 +2684,7 @@
           geracoes: { sem: SEM(), n: 0 },
           plano: "essencial", // mesmo plano para família e professor; o Pro só tira o limite de gerações
           prof: { escola: "", dias: [], porDia: {} },
-          cfg: { key: "", model: "gemini-3.5-flash" },
+          cfg: { key: "", model: "gemini-3.5-flash", raciocinio: "auto" },
         };
         let S = (() => {
           try {
@@ -2777,7 +2796,7 @@
         }
         async function enviarNuvem() {
           if (!naNuvem() || !S.user || !S.user.id) return;
-          const dados = { ...S, cfg: { model: S.cfg.model } };
+          const dados = { ...S, cfg: { model: S.cfg.model, raciocinio: S.cfg.raciocinio || "auto" } };
           const { error } = await SB.from("estados").upsert({ user_id: SESSAO.user.id, dados, atualizado: new Date().toISOString() });
           if (error) console.warn("não salvou na nuvem", error.message);
         }
@@ -2836,10 +2855,26 @@
         const iaReal = () => naNuvem() || !!S.cfg.key;
         async function gemini(prompt, imgs = []) {
           if (naNuvem()) {
+            const raciocinio = raciocinioDe(prompt);
+            IA_PROG = {
+              ini: Date.now(),
+              esperado: (raciocinio === "caprichado" ? 24 : 9) + (imgs.length ? 6 : 0),
+              rotulo: raciocinio === "caprichado" ? "raciocínio caprichado" : "modo rápido",
+            };
+            try {
+              return await geminiNuvem(prompt, imgs, raciocinio);
+            } finally {
+              IA_PROG = null;
+            }
+          }
+          return geminiLocal(prompt, imgs);
+        }
+        async function geminiNuvem(prompt, imgs, raciocinio) {
+          {
             // tenta de novo sozinho (até 2 vezes) antes de mostrar erro; plano/limite/pedido inválido não adiantam repetir
             let data, error;
             for (let tentativa = 0; tentativa < 3; tentativa++) {
-              ({ data, error } = await SB.functions.invoke("ia", { body: { prompt, imgs } }));
+              ({ data, error } = await SB.functions.invoke("ia", { body: { prompt, imgs, raciocinio } }));
               if (!error && data && data.resultado) break;
               const st = error && error.context && error.context.status;
               if (st && [400, 401, 402, 429].includes(st)) break;
@@ -2859,6 +2894,8 @@
             if (!data || !data.resultado) throw new Error("A IA não respondeu. Tente de novo.");
             return data.resultado;
           }
+        }
+        async function geminiLocal(prompt, imgs) {
           if (!S.cfg.key) {
             // modo demonstração: não usa IA, mostra um exemplo pronto (e avisa)
             aviso("Exemplo pronto do modo demonstração. Entre na sua conta para gerar com a IA.");
@@ -3183,7 +3220,46 @@
           }
         }
         const nuvi = (w = 40, cls = "") => `<svg width="${w}" height="${w}" class="${cls}"><use href="#nuvi"/></svg>`;
-        const carregando = (t) => `<div class="carregando">${nuvi(70)}<p>${esc(t)}</p></div>`;
+        // barra de progresso estimada enquanto a IA trabalha (IA_PROG é ligado em gemini())
+        let IA_PROG = null;
+        const pctIA = () => {
+          if (!IA_PROG) return 0;
+          const t = (Date.now() - IA_PROG.ini) / 1000;
+          return Math.min(96, 96 * (1 - Math.exp((-2.2 * t) / IA_PROG.esperado)));
+        };
+        const carregando = (t) =>
+          `<div class="carregando">${nuvi(70)}<p>${esc(t)}</p><div class="prog" aria-hidden="true" ${IA_PROG ? "" : "hidden"}><i style="width:${pctIA().toFixed(0)}%"></i></div><p class="prog-n" aria-live="off" ${IA_PROG ? "" : "hidden"}>${IA_PROG ? pctIA().toFixed(0) + "% · " + IA_PROG.rotulo : ""}</p></div>`;
+        // a barra já está na tela antes do pedido começar; aqui ela aparece e anda
+        setInterval(() => {
+          if (!IA_PROG) return;
+          const p = pctIA();
+          document.querySelectorAll(".prog").forEach((e) => (e.hidden = false));
+          document.querySelectorAll(".prog i").forEach((e) => (e.style.width = p.toFixed(1) + "%"));
+          document.querySelectorAll(".prog-n").forEach((e) => {
+            e.hidden = false;
+            e.textContent = p.toFixed(0) + "% · " + IA_PROG.rotulo;
+          });
+          // botão ocupado também mostra a porcentagem
+          document.querySelectorAll("button[disabled]").forEach((e) => {
+            const base = e.dataset.base || (/^(Gerando|Pensando)/.test(e.textContent) ? e.textContent.replace(/\s*\d+%$/, "") : "");
+            if (!base) return;
+            e.dataset.base = base;
+            e.textContent = base + " " + p.toFixed(0) + "%";
+          });
+          // leva a tela até a barra uma vez, se ela estiver fora de vista
+          const barra = document.querySelector(".prog");
+          if (barra && !IA_PROG.rolou) {
+            IA_PROG.rolou = true;
+            const r = barra.getBoundingClientRect();
+            if (r.top > innerHeight - 140 || r.bottom < 0) barra.closest(".carregando").scrollIntoView({ behavior: "smooth", block: "center" });
+          }
+        }, 250);
+        // raciocínio da IA: automático = caprichado em exatas (gabarito com conta), rápido no resto
+        function raciocinioDe(prompt) {
+          const r = (S.cfg && S.cfg.raciocinio) || "auto";
+          if (r !== "auto") return r;
+          return /Matemática|Física|Química/i.test(String(prompt).slice(0, 1500)) ? "caprichado" : "rapido";
+        }
         function faixaDias(dias) {
           const s = new Set(dias || []);
           const out = [];
@@ -3775,7 +3851,11 @@
  <div class="folha"><h4>${esc(m.titulo)}</h4><p style="text-align:center">Nome: ${esc(f?.nome || "")} · ${esc(f?.serie || "")} · Data: ___/___/____</p>${m.questoes.map((q, i) => `<p><b>${i + 1}.</b> ${esc(q.enunciado)}</p>${q.alternativas ? `<p style="margin-left:14px">${q.alternativas.map((a, j) => `(${"abcd"[j]}) ${esc(a)}`).join("<br>")}</p>` : "<p>________________________________________</p>"}${V.gab ? `<p style="color:#0a7a3a;font-size:10pt">Gabarito: ${q.correta != null && q.alternativas ? "(" + "abcd"[q.correta] + ") " : ""}${esc(q.resposta || "")}</p>` : ""}`).join("")}</div></div>`;
         }
         function telaConfig() {
+          const rc = (S.cfg && S.cfg.raciocinio) || "auto";
+          const opR = (v, t, d) =>
+            `<button class="${rc === v ? "btn" : "btn2"}" data-raciocinio="${v}" aria-pressed="${rc === v}" style="text-align:left"><b>${t}</b><br><span style="font-weight:400;font-size:.85rem">${d}</span></button>`;
           return `<div class="formulario"><h2 class="tit">Configurações</h2>
+ <div class="vidro"><b>Raciocínio da IA</b><p class="sub" style="margin:6px 0">Quanto mais a Nuvi pensa, mais certeiro fica o gabarito, mas demora mais.</p>${opR("auto", "Automático (recomendado)", "Caprichado em Matemática, Física e Química; rápido no resto.")}${opR("rapido", "Rápido", "Cerca de 5 a 10 segundos. Bom para textos, leitura e ideias.")}${opR("caprichado", "Caprichado", "Cerca de 20 a 30 segundos. Pensa melhor antes de responder.")}</div>
  <div class="vidro"><b>Base da BNCC</b><p class="sub" style="margin:6px 0 0">${BNCC ? BNCC.length : "…"} habilidades oficiais da BNCC (MEC, 2018) e do complemento de Computação (2022). Dados estruturados por <a href="https://github.com/bncc-dev/bncc-dados" target="_blank" rel="noopener">bncc.dev (mantido pela Profy)</a>, licença CC BY 4.0.</p></div>
  <div class="vidro" id="caixa-plano"><b>Plano</b>${
    naNuvem() && !S.ativo
@@ -5071,6 +5151,13 @@
             render();
             scrollTo(0, 0);
           });
+          document.querySelectorAll("[data-raciocinio]").forEach((b) =>
+            b.addEventListener("click", () => {
+              S.cfg.raciocinio = b.dataset.raciocinio;
+              salvar();
+              render();
+            })
+          );
           on("compra-liberar", async () => {
             const m = $("compra-msg");
             const email = $("compra-email").value.trim();

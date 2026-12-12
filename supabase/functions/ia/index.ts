@@ -46,7 +46,7 @@ Deno.serve(async (req) => {
   if (!u?.user) return resp(401, { erro: "entrar", mensagem: "Entre na sua conta para usar a IA." });
   const admin = createClient(URL, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
 
-  let corpo: { prompt?: string; imgs?: { mime: string; b64: string }[] };
+  let corpo: { prompt?: string; imgs?: { mime: string; b64: string }[]; raciocinio?: string };
   try {
     corpo = await req.json();
   } catch {
@@ -54,6 +54,8 @@ Deno.serve(async (req) => {
   }
   const prompt = String(corpo.prompt || "");
   const imgs = Array.isArray(corpo.imgs) ? corpo.imgs.slice(0, 6) : [];
+  // "rapido" = pensamento mínimo (~6 s); "caprichado" = pensamento padrão do modelo (~20 s, gabarito mais certeiro)
+  const caprichado = corpo.raciocinio === "caprichado";
   if (!prompt || prompt.length > 60000) return resp(400, { erro: "pedido", mensagem: "Pedido vazio ou grande demais." });
   if (imgs.some((i) => !/^image\//.test(i?.mime || "") || String(i?.b64 || "").length > 8_000_000))
     return resp(400, { erro: "imagem", mensagem: "Foto inválida ou grande demais." });
@@ -74,13 +76,13 @@ Deno.serve(async (req) => {
   // rodízio: começa pela próxima chave da fila
   const { data: rod } = await admin.from("ia_rodizio").select("proxima").eq("id", 1).maybeSingle();
   const inicio = (rod?.proxima || 0) % ks.length;
-  // "pensamento" mínimo: no teste de 12/12, o 3.5-flash caiu de ~19 s para ~6 s com a mesma qualidade de formato
+  // pensamento mínimo no modo rápido: no teste de 12/12, o 3.5-flash caiu de ~19 s para ~6 s
   const conteudo = (modelo: string) => ({
     contents: [{ parts: [{ text: prompt }, ...imgs.map((i) => ({ inline_data: { mime_type: i.mime, data: i.b64 } }))] }],
     generationConfig: {
       responseMimeType: "application/json",
       temperature: 0.7,
-      ...(/lite/.test(modelo) ? {} : { thinkingConfig: { thinkingLevel: "minimal" } }),
+      ...(caprichado || /lite/.test(modelo) ? {} : { thinkingConfig: { thinkingLevel: "minimal" } }),
     },
   });
 
@@ -107,7 +109,7 @@ Deno.serve(async (req) => {
           }
           await admin.from("ia_rodizio").update({ proxima: (i + 1) % ks.length, atualizado: new Date().toISOString() }).eq("id", 1);
           await admin.rpc("contar_uso", { p_user: u.user.id, p_semana: sem });
-          return resp(200, { resultado, chave: i + 1, modelo });
+          return resp(200, { resultado, chave: i + 1, modelo, raciocinio: caprichado ? "caprichado" : "rapido" });
         }
         ultimoErro = `chave ${i + 1}: ${r.status} ${j?.error?.status || ""}`;
         // erro do pedido em si (não da chave): não adianta trocar de chave; tenta o próximo modelo
