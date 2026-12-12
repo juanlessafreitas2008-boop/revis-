@@ -3286,6 +3286,8 @@
         /* ===== raiz ===== */
         function render() {
           const r = document.getElementById("raiz");
+          // modo demonstração foi removido (dez/2026): quem tinha entrado nele volta para o login
+          if (S.user && S.user.demo) S.user = null;
           if (!S.user || V.criarConta || V.recuperando) r.innerHTML = telaLogin();
           else if (S.user.onboard === false && !S.user.demo) r.innerHTML = telaQuestionario();
           else if (V.crianca)
@@ -3356,9 +3358,7 @@
         }
         function baixoLogin(m) {
           if (m === "entrar")
-            return `<label class="lembrar"><input type="checkbox" id="a-lembrar" ${localStorage.getItem("reviso-lembrar") === "0" ? "" : "checked"}><span class="tg" aria-hidden="true"></span>Continuar conectado neste aparelho</label>
- <button class="btn2 lg-demo" id="entrar-demo">Só conhecer (modo demonstração)</button>`;
-          if (m === "cadastro") return `<button class="btn2 lg-demo" id="entrar-demo">${V.criarConta ? "Voltar para a demonstração" : "Só conhecer (modo demonstração)"}</button>`;
+            return `<label class="lembrar"><input type="checkbox" id="a-lembrar" ${localStorage.getItem("reviso-lembrar") === "0" ? "" : "checked"}><span class="tg" aria-hidden="true"></span>Continuar conectado neste aparelho</label>`;
           return "";
         }
         function telaLogin() {
