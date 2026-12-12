@@ -872,6 +872,40 @@
         padding: 40px 0;
         color: var(--ink2);
       }
+      .rc {
+        margin: 14px 0 10px;
+      }
+      .rc-ops {
+        display: flex;
+        gap: 6px;
+        flex-wrap: wrap;
+        margin-top: 6px;
+      }
+      .rc-op {
+        flex: 1 1 0;
+        min-height: 44px;
+        border-radius: 14px;
+        border: 1px solid color-mix(in srgb, var(--ink2) 25%, transparent);
+        background: transparent;
+        color: inherit;
+        font: inherit;
+        font-size: 0.9rem;
+        cursor: pointer;
+      }
+      .rc-op.on {
+        background: var(--ink, #2d2440);
+        color: #fff;
+        border-color: transparent;
+      }
+      .rc-op:focus-visible {
+        outline: 2px solid #c9a8ff;
+        outline-offset: 2px;
+      }
+      .rc-dica {
+        font-size: 0.8rem;
+        opacity: 0.75;
+        margin: 6px 0 0;
+      }
       .prog {
         width: min(280px, 80%);
         height: 10px;
@@ -3254,6 +3288,26 @@
             if (r.top > innerHeight - 140 || r.bottom < 0) barra.closest(".carregando").scrollIntoView({ behavior: "smooth", block: "center" });
           }
         }, 250);
+        // escolha do raciocínio, mostrada logo acima de cada botão de gerar
+        function seletorRaciocinio() {
+          const rc = (S.cfg && S.cfg.raciocinio) || "auto";
+          const op = (v, t) => `<button type="button" class="rc-op${rc === v ? " on" : ""}" data-raciocinio="${v}" aria-pressed="${rc === v}">${t}</button>`;
+          const dica = { auto: "Caprichado em Matemática, Física e Química; rápido no resto.", rapido: "Cerca de 5 a 10 segundos.", caprichado: "Cerca de 20 a 30 segundos, pensa melhor antes de responder." }[rc];
+          return `<div class="rc"><span class="l">Raciocínio da Nuvi</span><div class="rc-ops">${op("auto", "Automático")}${op("rapido", "Rápido")}${op("caprichado", "Caprichado")}</div><p class="rc-dica">${dica}</p></div>`;
+        }
+        function ligarRaciocinio() {
+          document.querySelectorAll("[data-raciocinio]").forEach((b) => {
+            b.onclick = () => {
+              // troca sem redesenhar a tela (não perde o que a pessoa já digitou)
+              S.cfg.raciocinio = b.dataset.raciocinio;
+              salvar();
+              const t = document.createElement("div");
+              t.innerHTML = seletorRaciocinio();
+              b.closest(".rc").replaceWith(t.firstElementChild);
+              ligarRaciocinio();
+            };
+          });
+        }
         // raciocínio da IA: automático = caprichado em exatas (gabarito com conta), rápido no resto
         function raciocinioDe(prompt) {
           const r = (S.cfg && S.cfg.raciocinio) || "auto";
@@ -3812,7 +3866,7 @@
  <div class="painel-cor" style="--c:#94dbe3"><span class="ic">📷</span><small class="mono" style="font-size:.68rem;letter-spacing:.08em">PASSO 1 DE 3</small><h3>Foto da revisão</h3><p>Pode mandar mais de uma página. A Nuvi lê as questões e escreve uma revisão nova pela BNCC.</p></div>
  <div class="folha2 formulario">${ps}<label class="foto">📷<br>Toque para fotografar ou escolher<input type="file" id="fotos" accept="image/*" multiple hidden></label><div class="thumbs">${g.fotos.map((x) => `<img src="${x.url}" alt="">`).join("")}</div>
  ${seletor("Matéria", esc(g.materia), "📚", "#94dbe3", MATERIAS.map((m) => `<button type="button" class="sel2__o ${m === g.materia ? "on" : ""}" data-gmat="${m}">${m}</button>`).join(""), true)}
- ${!iaReal() ? '<div class="aviso">Modo demonstração: usa uma revisão de exemplo.</div>' : ""}<button class="btn" id="ler">Ler questões</button>${g.erro ? `<p style="color:var(--erro);margin-top:10px">${esc(g.erro)}</p>` : ""}</div>`;
+ ${!iaReal() ? '<div class="aviso">Modo demonstração: usa uma revisão de exemplo.</div>' : ""}${naNuvem() ? seletorRaciocinio() : ""}<button class="btn" id="ler">Ler questões</button>${g.erro ? `<p style="color:var(--erro);margin-top:10px">${esc(g.erro)}</p>` : ""}</div>`;
           if (g.passo === 2)
             return `<div class="painel-cor" style="--c:#c9a8ff"><span class="ic">✍️</span><small class="mono" style="font-size:.68rem;letter-spacing:.08em">PASSO 2 DE 3</small><h3>Encontrei ${g.questoes.length} questões</h3><p>Escolha o que fazer com cada uma.</p></div><div class="folha2 formulario">${ps}
  ${g.questoes
@@ -3829,7 +3883,7 @@
          .join("")}</div></div>`,
    )
    .join("")}
- <span class="l">Pedido a mais (opcional)</span><textarea class="inp" id="g-extra" rows="2" placeholder="Ex.: usar exemplos de futebol">${esc(g.extra || "")}</textarea><button class="btn" id="transformar">Gerar revisão nova</button>${g.erro ? `<p style="color:var(--erro);margin-top:10px">${esc(g.erro)}</p>` : ""}</div>`;
+ <span class="l">Pedido a mais (opcional)</span><textarea class="inp" id="g-extra" rows="2" placeholder="Ex.: usar exemplos de futebol">${esc(g.extra || "")}</textarea>${naNuvem() ? seletorRaciocinio() : ""}<button class="btn" id="transformar">Gerar revisão nova</button>${g.erro ? `<p style="color:var(--erro);margin-top:10px">${esc(g.erro)}</p>` : ""}</div>`;
           return `<div class="formulario">${ps}<h2 class="tit">Pronto ✨</h2><p class="sub">${esc(g.titulo)}</p>${g.novas.map((q, i) => `<div class="q"><small>ANTES</small><span style="opacity:.6;text-decoration:line-through">${esc(g.antes[i]?.enunciado || "")}</span><small style="margin-top:8px;color:var(--ok)">DEPOIS</small>${esc(q.enunciado)}${q.alternativas ? `<ol type="a" style="margin:6px 0 0 18px;font-size:.88rem;opacity:.8">${q.alternativas.map((a) => `<li>${esc(a)}</li>`).join("")}</ol>` : ""}</div>`).join("")}
  <div class="aviso" style="margin:10px 0">📚 Guardada na Biblioteca, em Minhas revisões.</div><button class="btn" data-abrir="${g.materialId}">Ver material</button><button class="btn2" id="nova">Fazer outra</button></div>`;
         }
@@ -3839,7 +3893,7 @@
           if (fz.carregando) return carregando("Montando o seu caderno…");
           return `<div class="formulario"><h2 class="tit">Modo caderno</h2><p class="sub">Escolha a matéria e o tema e gere mais exercícios para praticar, pela BNCC da série. Cada caderno conta como uma geração.</p><span class="l">Para quem</span><div class="aviso">${f ? esc(f.nome) + " · " + esc(f.serie) : "Cadastre um filho"}</div>
  <span class="l">Matéria</span><select class="inp" id="fz-materia">${MATERIAS.map((m) => `<option>${m}</option>`).join("")}</select><span class="l">Tema (opcional)</span><input class="inp" id="fz-tema" value="${esc(fz.tema || "")}" placeholder="Ex.: frações"><span class="l">Quantidade</span><select class="inp" id="fz-n"><option>5</option><option selected>10</option><option>15</option></select>
- <button class="btn" id="gerar-ferias" ${f ? "" : "disabled"}>Gerar caderno</button>${fz.erro ? `<p style="color:var(--erro);margin-top:10px">${esc(fz.erro)}</p>` : ""}</div>`;
+ ${naNuvem() ? seletorRaciocinio() : ""}<button class="btn" id="gerar-ferias" ${f ? "" : "disabled"}>Gerar caderno</button>${fz.erro ? `<p style="color:var(--erro);margin-top:10px">${esc(fz.erro)}</p>` : ""}</div>`;
         }
         function telaMaterial() {
           const m = S.materiais.find((x) => x.id === V.materialId);
@@ -3851,11 +3905,7 @@
  <div class="folha"><h4>${esc(m.titulo)}</h4><p style="text-align:center">Nome: ${esc(f?.nome || "")} · ${esc(f?.serie || "")} · Data: ___/___/____</p>${m.questoes.map((q, i) => `<p><b>${i + 1}.</b> ${esc(q.enunciado)}</p>${q.alternativas ? `<p style="margin-left:14px">${q.alternativas.map((a, j) => `(${"abcd"[j]}) ${esc(a)}`).join("<br>")}</p>` : "<p>________________________________________</p>"}${V.gab ? `<p style="color:#0a7a3a;font-size:10pt">Gabarito: ${q.correta != null && q.alternativas ? "(" + "abcd"[q.correta] + ") " : ""}${esc(q.resposta || "")}</p>` : ""}`).join("")}</div></div>`;
         }
         function telaConfig() {
-          const rc = (S.cfg && S.cfg.raciocinio) || "auto";
-          const opR = (v, t, d) =>
-            `<button class="${rc === v ? "btn" : "btn2"}" data-raciocinio="${v}" aria-pressed="${rc === v}" style="text-align:left"><b>${t}</b><br><span style="font-weight:400;font-size:.85rem">${d}</span></button>`;
           return `<div class="formulario"><h2 class="tit">Configurações</h2>
- <div class="vidro"><b>Raciocínio da IA</b><p class="sub" style="margin:6px 0">Quanto mais a Nuvi pensa, mais certeiro fica o gabarito, mas demora mais.</p>${opR("auto", "Automático (recomendado)", "Caprichado em Matemática, Física e Química; rápido no resto.")}${opR("rapido", "Rápido", "Cerca de 5 a 10 segundos. Bom para textos, leitura e ideias.")}${opR("caprichado", "Caprichado", "Cerca de 20 a 30 segundos. Pensa melhor antes de responder.")}</div>
  <div class="vidro"><b>Base da BNCC</b><p class="sub" style="margin:6px 0 0">${BNCC ? BNCC.length : "…"} habilidades oficiais da BNCC (MEC, 2018) e do complemento de Computação (2022). Dados estruturados por <a href="https://github.com/bncc-dev/bncc-dados" target="_blank" rel="noopener">bncc.dev (mantido pela Profy)</a>, licença CC BY 4.0.</p></div>
  <div class="vidro" id="caixa-plano"><b>Plano</b>${
    naNuvem() && !S.ativo
@@ -3989,7 +4039,7 @@
  <div class="painel-cor" style="--c:#f6c86e"><span class="ic">💡</span><small class="mono" style="font-size:.68rem;letter-spacing:.08em">PERGUNTE À NUVI</small><h3>O que você precisa hoje?</h3><p>Uma aula diferente, uma turma agitada, uma dúvida de avaliação. Ela responde e sugere ideias.</p></div>
  <div class="folha2 formulario"><span class="l">Seu pedido</span><textarea class="inp" id="id-q" rows="3" placeholder="Ex.: uma aula diferente sobre frações para uma turma agitada">${esc(d.q)}</textarea>
  <div class="grade2"><div><span class="l">Série</span><select class="inp" id="id-serie">${SERIES.map((s) => `<option ${s === d.serie ? "selected" : ""}>${s}</option>`).join("")}</select></div><div><span class="l">Matéria</span><select class="inp" id="id-materia">${MATERIAS.map((m) => `<option ${m === d.materia ? "selected" : ""}>${m}</option>`).join("")}</select></div></div>
- <button class="btn" id="id-pedir" ${d.carregando ? "disabled" : ""}>${d.carregando ? "Pensando…" : "Pedir à Nuvi"}</button>${d.erro ? `<p style="color:var(--erro);margin-top:10px">${esc(d.erro)}</p>` : ""}<p class="mono" style="font-size:.68rem;opacity:.7;margin-top:8px">Cada pedido conta como uma geração.</p></div>
+ ${naNuvem() ? seletorRaciocinio() : ""}<button class="btn" id="id-pedir" ${d.carregando ? "disabled" : ""}>${d.carregando ? "Pensando…" : "Pedir à Nuvi"}</button>${d.erro ? `<p style="color:var(--erro);margin-top:10px">${esc(d.erro)}</p>` : ""}<p class="mono" style="font-size:.68rem;opacity:.7;margin-top:8px">Cada pedido conta como uma geração.</p></div>
  ${
    d.carregando
      ? carregando("A Nuvi está pensando em ideias…")
@@ -4079,7 +4129,7 @@
  <span class="l">Sua ideia (opcional)</span><textarea class="inp" id="p-ideia" rows="2" placeholder="Ex.: quero uma prova com situações do dia a dia da feira">${esc(p.ideia || "")}</textarea>
  <span class="l">Exemplo para seguir (opcional)</span><textarea class="inp" id="p-exemplo" rows="3" placeholder="Cole aqui uma ${esc(p.tipo.toLowerCase())} que você já usa: a Nuvi segue o mesmo modelo, com conteúdo novo">${esc(p.exemplo || "")}</textarea>
  <label class="foto-ex"><input type="file" id="p-exfotos" accept="image/*" multiple hidden>📷 ${(p.exFotos || []).length ? `${p.exFotos.length} foto(s) do exemplo · trocar` : "Ou mande foto do exemplo"}</label>${(p.exFotos || []).length ? '<button type="button" class="chip" id="p-exlimpa" style="margin-left:6px">tirar fotos</button>' : ""}</details>
- <button class="btn" id="p-gerar" ${p.carregando ? "disabled" : ""}>${p.carregando ? "Gerando…" : "Gerar " + esc(p.tipo.toLowerCase())}</button>${p.erro ? `<p style="color:var(--erro);margin-top:10px">${esc(p.erro)}</p>` : ""}</div>
+ ${naNuvem() ? seletorRaciocinio() : ""}<button class="btn" id="p-gerar" ${p.carregando ? "disabled" : ""}>${p.carregando ? "Gerando…" : "Gerar " + esc(p.tipo.toLowerCase())}</button>${p.erro ? `<p style="color:var(--erro);margin-top:10px">${esc(p.erro)}</p>` : ""}</div>
  ${p.carregando ? carregando("Escrevendo no padrão ABNT…") : p.doc ? `${p.doc.base ? `<div class="aviso" style="margin-top:14px">${p.doc.base.tipo === "nova" ? "💡 Ideia nova: nenhuma habilidade da BNCC cadastrada corresponde exatamente. Revise antes de usar." : p.doc.base.tipo === "escolhida" ? "✓ Baseado na habilidade escolhida: " + esc(p.doc.base.codigos.join(", ")) : "✓ Baseado em: " + esc(p.doc.base.codigos.join(", "))}${p.doc.base.removidos?.length ? " · códigos não reconhecidos removidos: " + esc(p.doc.base.removidos.join(", ")) : ""}</div>` : ""}${painelAjuste(p)}<div style="margin:14px 0;max-width:420px"><button class="btn" id="baixar-word">Baixar Word</button>${botoesPDF("prof")}</div><p class="mono dica-ed">✏️ Toque no texto da folha para editar. Fica salvo sozinho.</p><div class="folha editavel" style="padding:3cm 2cm 2cm 3cm;max-width:820px">${htmlABNT(p.doc, true)}</div>` : ""}`;
         }
         function painelAjuste(p) {
@@ -5151,13 +5201,7 @@
             render();
             scrollTo(0, 0);
           });
-          document.querySelectorAll("[data-raciocinio]").forEach((b) =>
-            b.addEventListener("click", () => {
-              S.cfg.raciocinio = b.dataset.raciocinio;
-              salvar();
-              render();
-            })
-          );
+          ligarRaciocinio();
           on("compra-liberar", async () => {
             const m = $("compra-msg");
             const email = $("compra-email").value.trim();
