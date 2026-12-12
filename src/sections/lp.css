@@ -619,6 +619,8 @@ main.lp > .fecho {
   font-size: 0.9rem;
   transform: translateY(140%);
   transition: transform 0.5s var(--suave);
+  text-decoration: none;
+  cursor: pointer;
 }
 .lp-aviso.on {
   transform: none;

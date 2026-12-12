@@ -9,10 +9,10 @@
       <symbol id="lp-doc" viewBox="0 0 64 64"><ellipse cx="32" cy="57" rx="18" ry="3.5" fill="#16213f" opacity=".15"/><path d="M14 10h26l10 10v34a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4V14a4 4 0 0 1 4-4z" fill="#fff8f0"/><path d="M40 10v8a2 2 0 0 0 2 2h8z" fill="url(#lpL)"/><rect x="16" y="26" width="26" height="4" rx="2" fill="url(#lpL)"/><rect x="16" y="34" width="22" height="4" rx="2" fill="url(#lpT)"/><rect x="16" y="42" width="18" height="4" rx="2" fill="url(#lpC)"/><circle cx="46" cy="48" r="9" fill="#3d9c6a"/><path d="M42 48l3 3 5-6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     </defs></svg>
     
-    <div class="lp-aviso" id="vagas-aviso" role="status" aria-live="polite"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#lp-nuvi"/></svg><span id="vagas-aviso-txt"></span></div>
+    <a class="lp-aviso" id="vagas-aviso" href="#planos" role="status" aria-live="polite"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#lp-nuvi"/></svg><span id="vagas-aviso-txt"></span></a>
     <script>
       /* vagas do lançamento: SEMPRE o número real, lido de vagas.json (você atualiza; depois, o pagamento atualiza).
-         Nada aqui inventa venda: o aviso de hoje só aparece se vagas.json disser que houve vendas na data de hoje. */
+         Nada aqui inventa venda: o aviso mostra as vendas reais (de hoje, ou o total já vendido). */
       (function () {
         var pontos = document.getElementById('vagas-pontos'); if (!pontos) return;
         /* lê do Supabase (tabela vagas, que você edita no painel); se falhar, usa vagas.json */
@@ -43,10 +43,24 @@
           if (frase && vendidas > 0) frase.innerHTML = frase.innerHTML.replace('São <b>só 100 vagas</b>', 'Restam <b>' + restam + ' de ' + total + ' vagas</b>');
           // aviso real do dia
           var d = new Date(), hoje = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
-          if (+v.hoje > 0 && v.data === hoje) {
-            var av = document.getElementById('vagas-aviso');
-            document.getElementById('vagas-aviso-txt').textContent = v.hoje + (v.hoje == 1 ? ' pessoa garantiu' : ' pessoas garantiram') + ' a vaga hoje. Restam ' + restam + '.';
-            setTimeout(function () { av.classList.add('on'); setTimeout(function () { av.classList.remove('on'); }, 6000); }, 4000);
+          // números sempre reais (tabela vagas): vendas de hoje, se houver; senão, o total já vendido
+          var av = document.getElementById('vagas-aviso'), msg = '';
+          if (restam > 0 && +v.hoje > 0 && v.data === hoje) {
+            msg = v.hoje + (v.hoje == 1 ? ' pessoa garantiu' : ' pessoas garantiram') + ' a vaga hoje por apenas R$ 19,90. Restam só ' + restam + ': garanta a sua antes de acabar!';
+          } else if (restam > 0 && vendidas > 0) {
+            msg = vendidas + (vendidas == 1 ? ' pessoa já garantiu' : ' pessoas já garantiram') + ' a vaga de lançamento por apenas R$ 19,90. Restam só ' + restam + ': toque e garanta a sua!';
+          }
+          if (av && msg) {
+            document.getElementById('vagas-aviso-txt').textContent = msg;
+            var mostra = function () { av.classList.add('on'); setTimeout(function () { av.classList.remove('on'); }, 8000); };
+            setTimeout(mostra, 3500);
+            // volta a aparecer quando a pessoa chega nos planos
+            var planos = document.getElementById('planos'), visto = false;
+            av.addEventListener('click', function () { av.classList.remove('on'); visto = true; });
+            if (planos && 'IntersectionObserver' in window) {
+              var ob = new IntersectionObserver(function (es) { if (es[0].isIntersecting && !visto) { visto = true; mostra(); ob.disconnect(); } }, { threshold: 0.3 });
+              ob.observe(planos);
+            }
           }
         }).catch(function () {});
       })();
