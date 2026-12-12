@@ -1,0 +1,145 @@
+{
+ "id": "k11-mat-14",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Problemas de contagem com árvore e casos",
+ "resumo": "Resolver problemas de contagem variados com árvore de possibilidades, divisão em casos, contagem pelo complementar e princípio da inclusão e exclusão.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT310"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Em problemas de contagem mais difíceis, três estratégias ajudam. 1) Árvore de possibilidades: desenhar cada etapa como galhos. 2) Dividir em casos: quando uma restrição muda as contas, conte cada caso separado e some. 3) Contar o contrário: total menos os casos indesejados. Exemplo: números de 2 algarismos com pelo menos um 5. Total: 90. Sem nenhum 5: 8 x 9 = 72. Com pelo menos um 5: 90 - 72 = 18."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma moeda é lançada 3 vezes. Quantas sequências de resultados (cara ou coroa) são possíveis? Escreva todas.",
+   "linha": true,
+   "resposta": "8: CCC, CCK, CKC, CKK, KCC, KCK, KKC, KKK (C = cara, K = coroa)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois dados comuns, um azul e um vermelho, são lançados. Quantos pares de resultados são possíveis?",
+   "alternativas": [
+    "12",
+    "36",
+    "21",
+    "6"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nesse lançamento de dois dados, em quantos pares a soma dos pontos é 7? Liste.",
+   "linha": true,
+   "resposta": "6: (1, 6), (2, 5), (3, 4), (4, 3), (5, 2), (6, 1)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um lanche tem 2 tipos de pão, 3 recheios e uma bebida opcional (suco, refrigerante ou nenhuma). Quantos lanches diferentes são possíveis?",
+   "alternativas": [
+    "18",
+    "12",
+    "8",
+    "6"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos números de 3 algarismos distintos podem ser formados com 0, 1, 2, 3 e 4?",
+   "linha": true,
+   "resposta": "O primeiro não pode ser 0: 4 x 4 x 3 = 48."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Desses números da questão anterior, quantos são pares?",
+   "alternativas": [
+    "24",
+    "12",
+    "18",
+    "30"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos números de 4 algarismos têm pelo menos um algarismo repetido?",
+   "linha": true,
+   "resposta": "Total: 9 000. Sem repetir: 9 x 9 x 8 x 7 = 4 536. Com repetição: 9 000 - 4 536 = 4 464."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma malha quadriculada, uma formiga sai do canto de baixo à esquerda e vai até o ponto 3 casas à direita e 2 casas acima, andando só para a direita ou para cima. Quantos caminhos diferentes ela pode fazer?",
+   "alternativas": [
+    "5",
+    "6",
+    "10",
+    "20"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um torneio tem 6 times. Quantos jogos há se cada time joga contra cada outro duas vezes (turno e returno)?",
+   "linha": true,
+   "resposta": "6 x 5 = 30 jogos (15 em cada turno)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um restaurante oferece 2 entradas, 4 pratos principais e 3 sobremesas. O cliente escolhe um prato principal e pelo menos um entre entrada e sobremesa (pode pegar os dois). Quantos pedidos diferentes são possíveis?",
+   "alternativas": [
+    "44",
+    "24",
+    "36",
+    "20"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Três prêmios diferentes serão sorteados entre 5 pessoas, e uma mesma pessoa pode ganhar mais de um prêmio. Quantos resultados são possíveis?",
+   "linha": true,
+   "resposta": "5 x 5 x 5 = 125"
+  },
+  {
+   "t": "questao",
+   "enunciado": "E se cada pessoa puder ganhar no máximo um prêmio?",
+   "alternativas": [
+    "125",
+    "10",
+    "60",
+    "15"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos números de 1 a 100 são múltiplos de 2 ou de 3?",
+   "linha": true,
+   "resposta": "50 múltiplos de 2 + 33 de 3 - 16 de 6 (contados duas vezes) = 67."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos números de 2 algarismos não têm nenhum algarismo 5?",
+   "alternativas": [
+    "81",
+    "18",
+    "80",
+    "72"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Laura tem 2 camisetas (azul e branca) e 3 bermudas (preta, jeans e cinza). Desenhe ou descreva a árvore de possibilidades e diga quantos conjuntos ela pode montar.",
+   "linhas": 3,
+   "resposta": "Primeiro galho: azul ou branca. De cada um saem 3 galhos: preta, jeans e cinza. São 2 x 3 = 6 conjuntos: azul-preta, azul-jeans, azul-cinza, branca-preta, branca-jeans e branca-cinza."
+  }
+ ]
+}

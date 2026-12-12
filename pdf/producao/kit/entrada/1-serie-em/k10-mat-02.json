@@ -1,0 +1,176 @@
+{
+ "id": "k10-mat-02",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Unidades de medida e dados digitais",
+ "resumo": "Converter unidades de comprimento, massa, capacidade, tempo e velocidade, e calcular com unidades de armazenamento e de transferência de dados.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT103"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para converter unidades, descubra quantas vezes uma cabe na outra. Os prefixos ajudam: quilo (k) = 1 000, mega (M) = 1 000 000, giga (G) = 1 000 000 000. No mundo digital, 1 byte (B) tem 8 bits (b). A velocidade da internet costuma vir em megabits por segundo (Mbps). Exemplo: uma internet de 100 Mbps transfere no máximo 100 ÷ 8 = 12,5 megabytes por segundo. Nesta atividade, use 1 kB = 1 000 B, 1 MB = 1 000 kB e 1 GB = 1 000 MB (alguns sistemas usam 1 024 no lugar de 1 000)."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Conversões úteis",
+   "cab": [
+    "De",
+    "Para",
+    "Faça"
+   ],
+   "linhas": [
+    [
+     "km/h",
+     "m/s",
+     "divida por 3,6"
+    ],
+    [
+     "m/s",
+     "km/h",
+     "multiplique por 3,6"
+    ],
+    [
+     "m³",
+     "litros",
+     "multiplique por 1 000"
+    ],
+    [
+     "bits",
+     "bytes",
+     "divida por 8"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos metros há em 3,5 km?",
+   "linha": true,
+   "resposta": "3 500 m"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva 250 cm em metros.",
+   "linha": true,
+   "resposta": "2,5 m"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos gramas há em 2,4 kg?",
+   "alternativas": [
+    "24 g",
+    "240 g",
+    "2 400 g",
+    "24 000 g"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos mililitros há em 1,5 L?",
+   "linha": true,
+   "resposta": "1 500 mL"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um carro está a 72 km/h. Qual é essa velocidade em m/s?",
+   "alternativas": [
+    "20 m/s",
+    "72 m/s",
+    "7,2 m/s",
+    "259,2 m/s"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um atleta corre a 5 m/s. Qual é essa velocidade em km/h?",
+   "linha": true,
+   "resposta": "18 km/h (5 × 3,6 = 18)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa-d'água tem volume de 1 m³. Quantos litros ela comporta?",
+   "alternativas": [
+    "10 L",
+    "100 L",
+    "10 000 L",
+    "1 000 L"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um filme dura 2 h 15 min. Quantos minutos ele tem?",
+   "linha": true,
+   "resposta": "135 minutos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos bits há em 1 byte?",
+   "alternativas": [
+    "8",
+    "2",
+    "4",
+    "16"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um arquivo tem 3 GB. Quantos MB ele tem?",
+   "linha": true,
+   "resposta": "3 000 MB"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um pen drive tem 16 GB livres. Quantas fotos de 4 MB cabem nele?",
+   "alternativas": [
+    "400",
+    "4 000",
+    "40 000",
+    "64"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma internet tem velocidade máxima de 80 Mbps. Quantos megabytes por segundo ela transfere, no máximo?",
+   "linha": true,
+   "resposta": "10 MB/s (80 ÷ 8 = 10)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com uma internet de 40 Mbps funcionando na velocidade máxima, quanto tempo leva para baixar um arquivo de 600 MB?",
+   "alternativas": [
+    "15 segundos",
+    "1 minuto",
+    "20 minutos",
+    "2 minutos"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um hectare (ha) equivale a 10 000 m². Um sítio de 3,2 ha tem quantos metros quadrados?",
+   "alternativas": [
+    "320 m²",
+    "32 000 m²",
+    "3 200 m²",
+    "320 000 m²"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um celular tem 128 GB de memória, e 75% já estão ocupados. Quantos GB estão livres? Quantos vídeos de 800 MB ainda cabem?",
+   "linhas": 3,
+   "resposta": "Livres: 25% de 128 = 32 GB = 32 000 MB. Cabem 32 000 ÷ 800 = 40 vídeos."
+  }
+ ]
+}

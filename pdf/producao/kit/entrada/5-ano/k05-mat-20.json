@@ -1,0 +1,160 @@
+{
+ "id": "k05-mat-20",
+ "colecao": "Kit de atividades",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Proporcionalidade em receitas e preços",
+ "resumo": "Resolver problemas em que duas grandezas variam juntas, como quantidade e preço, receitas e escalas de mapas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF05MA12"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Duas grandezas são diretamente proporcionais quando, se uma dobra, a outra também dobra; se uma fica pela metade, a outra também fica. Exemplo: 2 kg de arroz custam R$ 12,00. Então 4 kg custam R$ 24,00 e 1 kg custa R$ 6,00. Em uma receita, se dobramos o número de pessoas, dobramos todos os ingredientes. Nos mapas, a escala também funciona assim."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Preço do arroz",
+   "cab": [
+    "Quilos",
+    "1",
+    "2",
+    "4",
+    "6"
+   ],
+   "linhas": [
+    [
+     "Preço (R$)",
+     "6,00",
+     "12,00",
+     "24,00",
+     "36,00"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um caderno custa R$ 8,00. Quanto custam 5 cadernos?",
+   "linha": true,
+   "resposta": "R$ 40,00"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Três pães custam R$ 2,40. Quanto custam 6 pães iguais?",
+   "alternativas": [
+    "R$ 4,80",
+    "R$ 4,40",
+    "R$ 3,40",
+    "R$ 7,20"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma receita de bolo leva 4 ovos e 2 xícaras de farinha. Quanto de cada ingrediente é preciso para fazer 3 bolos?",
+   "linhas": 2,
+   "resposta": "12 ovos e 6 xícaras de farinha."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma receita para 6 pessoas usa 300 g de macarrão. Quanto usar para 3 pessoas?",
+   "alternativas": [
+    "100 g",
+    "600 g",
+    "150 g",
+    "200 g"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma receita para 4 pessoas leva 2 copos de leite. Quantos copos são necessários para 12 pessoas?",
+   "linha": true,
+   "resposta": "6 copos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma passagem de ônibus custa R$ 4,50. Complete: 2 passagens custam R$ 9,00; 4 passagens custam ____; 10 passagens custam ____.",
+   "linha": true,
+   "resposta": "R$ 18,00 e R$ 45,00"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um carro anda 12 km com 1 litro de combustível. Quantos quilômetros ele anda com 5 litros?",
+   "alternativas": [
+    "17 km",
+    "50 km",
+    "60 km",
+    "72 km"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mapa, cada 1 cm representa 5 km. Duas cidades estão a 7 cm de distância no mapa. Qual é a distância real?",
+   "linha": true,
+   "resposta": "35 km"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mesmo mapa (1 cm representa 5 km), uma estrada de 40 km aparece com quantos centímetros?",
+   "alternativas": [
+    "8 cm",
+    "35 cm",
+    "45 cm",
+    "200 cm"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma torneira enche 20 litros em 4 minutos. Quantos litros ela enche em 10 minutos, com a mesma vazão?",
+   "linha": true,
+   "resposta": "50 litros"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um pacote com 8 figurinhas custa R$ 2,00. Quanto custam 40 figurinhas?",
+   "alternativas": [
+    "R$ 8,00",
+    "R$ 10,00",
+    "R$ 16,00",
+    "R$ 20,00"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para fazer suco, mistura-se 1 copo de suco concentrado com 4 copos de água. Quantos copos de água usar com 3 copos de concentrado?",
+   "linha": true,
+   "resposta": "12 copos de água"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas situações NÃO é de proporcionalidade direta?",
+   "alternativas": [
+    "Quantidade de pães e preço a pagar",
+    "Idade e altura de uma pessoa",
+    "Litros de combustível e distância percorrida",
+    "Número de pessoas e ingredientes da receita"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma impressora imprime 30 páginas em 2 minutos. Quantas páginas ela imprime em 9 minutos?",
+   "linha": true,
+   "resposta": "135 páginas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma receita de 12 biscoitos usa 200 g de manteiga. Quanto de manteiga é preciso para 30 biscoitos? Explique como pensou.",
+   "linhas": 3,
+   "resposta": "500 g. Para 6 biscoitos são 100 g; 30 biscoitos são 5 vezes 6, então 5 x 100 = 500 g."
+  }
+ ]
+}

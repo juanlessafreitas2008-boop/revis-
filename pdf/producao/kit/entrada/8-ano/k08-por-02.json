@@ -1,0 +1,195 @@
+{
+ "id": "k08-por-02",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Português",
+ "faixa": "Português · 8º ano",
+ "titulo": "Editorias e escolhas do jornal",
+ "resumo": "Reconhecer as editorias de um jornal e refletir sobre o que é notícia, o destaque dado a cada fato e a confiabilidade da informação.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08LP01",
+  "EF89LP01"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Jornais e sites de notícia dividem os assuntos em editorias, ou seções: Política, Economia, Cidades (ou Cotidiano), Esportes, Cultura, Ciência, Mundo etc. Nenhum veículo publica tudo o que acontece: a equipe escolhe o que noticiar e o que fica na capa, com que título e com que foto. Essas escolhas mostram o que o veículo considera importante e também dependem dos interesses de quem o mantém, como anunciantes. Exemplo: \"Time da cidade vence final do campeonato\" vai para Esportes; \"Prefeitura anuncia nova linha de ônibus\" vai para Cidades."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Algumas editorias",
+   "cab": [
+    "Editoria",
+    "Que fatos costuma trazer"
+   ],
+   "linhas": [
+    [
+     "Política",
+     "Governo, eleições, leis, decisões de autoridades"
+    ],
+    [
+     "Economia",
+     "Preços, empregos, empresas, salários"
+    ],
+    [
+     "Cidades",
+     "Trânsito, saúde, escolas, obras, fatos do bairro"
+    ],
+    [
+     "Esportes",
+     "Jogos, campeonatos, atletas"
+    ],
+    [
+     "Cultura",
+     "Filmes, livros, shows, exposições"
+    ],
+    [
+     "Ciência",
+     "Pesquisas, descobertas, saúde, meio ambiente"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual editoria seria publicada a notícia \"Preço do feijão sobe pelo terceiro mês seguido\"?",
+   "alternativas": [
+    "Esportes",
+    "Cultura",
+    "Economia",
+    "Ciência"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "E a notícia \"Museu da cidade abre exposição de artistas locais\"?",
+   "alternativas": [
+    "Cultura",
+    "Política",
+    "Economia",
+    "Esportes"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "\"Câmara de Vereadores aprova nova lei sobre ciclovias\" seria publicada em:",
+   "alternativas": [
+    "Ciência",
+    "Política",
+    "Esportes",
+    "Cultura"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "\"Pesquisadores descobrem nova espécie de sapo na mata\" seria publicada em:",
+   "alternativas": [
+    "Economia",
+    "Esportes",
+    "Política",
+    "Ciência"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual editoria ficaria \"Buraco na Rua das Palmeiras causa congestionamento\"?",
+   "linha": true,
+   "resposta": "Cidades (ou Cotidiano)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que significa dizer que o jornal faz \"escolhas\" ao noticiar?",
+   "alternativas": [
+    "Que o jornal inventa os fatos",
+    "Que o jornal decide quais fatos publicar e com que destaque",
+    "Que o leitor escolhe as notícias do dia",
+    "Que todas as notícias têm o mesmo espaço"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um mesmo fato aparece na capa de um site com foto grande e, em outro site, apenas em uma nota curta no fim da página. Isso mostra que:",
+   "alternativas": [
+    "os dois sites erraram",
+    "o fato é falso",
+    "cada veículo deu um destaque diferente ao fato",
+    "o fato aconteceu em dias diferentes"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que é importante perceber que um jornal pode ter interesses, como os de anunciantes ou donos?",
+   "linhas": 2,
+   "resposta": "Porque esses interesses podem influenciar o que é noticiado, o que é deixado de fora e o enfoque dado, e o leitor precisa ler de forma crítica."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual atitude ajuda a avaliar se uma notícia é confiável?",
+   "alternativas": [
+    "Ler só o título",
+    "Ver se o texto diz quem são as fontes e conferir em outros veículos",
+    "Compartilhar logo para todo mundo",
+    "Acreditar porque a foto é bonita"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Compare os títulos sobre o mesmo fato. Título A: \"Chuva forte alaga ruas do centro\". Título B: \"Descaso: ruas do centro alagam outra vez\". Qual afirmação é correta?",
+   "alternativas": [
+    "Os dois títulos são idênticos no enfoque",
+    "O título B mostra uma avaliação crítica, com a palavra \"descaso\"",
+    "O título A dá opinião e o B é neutro",
+    "Nenhum dos dois fala do alagamento"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No título B da questão anterior, qual palavra revela uma opinião?",
+   "linha": true,
+   "resposta": "Descaso."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que, em um site de notícias, a informação pode ser tratada como \"mercadoria\"?",
+   "alternativas": [
+    "Porque a notícia é vendida em feiras",
+    "Porque os veículos precisam de leitores e cliques para ganhar dinheiro com assinaturas e anúncios",
+    "Porque toda notícia é falsa",
+    "Porque o leitor paga para cada palavra"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que tipo de fato do seu bairro você acha que costuma ficar de fora dos grandes jornais? Por quê?",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se que o aluno cite fatos locais (eventos culturais, problemas de rua, iniciativas da comunidade) e perceba que grandes veículos priorizam fatos de maior alcance."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Imagine que você é editor do jornal da escola. Escolha qual destes fatos iria para a capa e justifique: (1) troca da cor do portão; (2) campanha de vacinação na escola na próxima semana; (3) aniversário de um professor.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal bem justificada. Espera-se a escolha do fato 2, por ser de interesse de todos e ligado à saúde."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual das manchetes abaixo é mais adequada para a editoria de Esportes?",
+   "alternativas": [
+    "Atleta da cidade conquista medalha em torneio nacional de natação",
+    "Nova ponte liga dois bairros da zona norte",
+    "Festival de cinema recebe inscrições até sexta",
+    "Inflação do mês fica abaixo do esperado"
+   ],
+   "correta": 0
+  }
+ ]
+}

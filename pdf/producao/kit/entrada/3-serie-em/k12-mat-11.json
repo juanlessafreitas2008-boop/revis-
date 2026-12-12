@@ -1,0 +1,145 @@
+{
+ "id": "k12-mat-11",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Geometria analítica: distância e ponto médio",
+ "resumo": "Localizar pontos no plano cartesiano, calcular a distância entre dois pontos e as coordenadas do ponto médio e do baricentro, e aplicar em problemas.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT308"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Na geometria analítica, cada ponto do plano é um par (x, y). A distância entre A(xA, yA) e B(xB, yB) vem do teorema de Pitágoras: d = raiz de [(xB - xA)^2 + (yB - yA)^2]. O ponto médio de AB é M = ((xA + xB) ÷ 2, (yA + yB) ÷ 2). Exemplo: A(1, 2) e B(4, 6). A diferença em x é 3 e em y é 4, então d = raiz de (9 + 16) = 5. O ponto médio é (2,5; 4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual quadrante está o ponto (-3, 5)?",
+   "alternativas": [
+    "1º quadrante",
+    "3º quadrante",
+    "2º quadrante",
+    "4º quadrante"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a distância entre os pontos (-2, 3) e (4, -5).",
+   "linha": true,
+   "resposta": "10 (raiz de 36 + 64)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a distância da origem até o ponto (5, 12)?",
+   "alternativas": [
+    "17",
+    "13",
+    "7",
+    "60"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Determine o ponto médio do segmento de extremos (2, 3) e (8, 11).",
+   "linha": true,
+   "resposta": "(5, 7)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ponto médio de AB é M(3, 5) e A = (1, 2). Quais são as coordenadas de B?",
+   "alternativas": [
+    "(2; 3,5)",
+    "(4, 7)",
+    "(5, 8)",
+    "(7, 12)"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a distância entre (1, 1) e (7, 9)?",
+   "linha": true,
+   "resposta": "10 (raiz de 36 + 64)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule o perímetro do triângulo de vértices (0, 0), (3, 0) e (3, 4).",
+   "linha": true,
+   "resposta": "12 (lados 3, 4 e 5)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O triângulo de vértices A(0, 0), B(4, 0) e C(2, 3) é:",
+   "alternativas": [
+    "equilátero",
+    "escaleno",
+    "retângulo em A",
+    "isósceles, com AC = BC"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O baricentro de um triângulo tem coordenadas iguais às médias das coordenadas dos vértices. Qual é o baricentro do triângulo de vértices (0, 0), (6, 0) e (3, 9)?",
+   "linha": true,
+   "resposta": "(3, 3)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que a distância entre (1, k) e (4, 1) seja 5, os valores possíveis de k são:",
+   "alternativas": [
+    "5 ou -3",
+    "4 ou -4",
+    "3 ou -5",
+    "apenas 5"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a distância entre (2, -1) e (-1, 3)?",
+   "linha": true,
+   "resposta": "5 (raiz de 9 + 16)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mapa quadriculado em que cada unidade vale 1 km, a escola fica em (2, 1) e a biblioteca em (8, 9). Em linha reta, a distância entre elas é:",
+   "alternativas": [
+    "14 km",
+    "10 km",
+    "12 km",
+    "8 km"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ponto médio de um segmento é sempre:",
+   "alternativas": [
+    "equidistante dos dois extremos",
+    "a origem do plano",
+    "um ponto do eixo x",
+    "o ponto mais distante dos extremos"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os pontos A(0, 0), B(6, 0), C(6, 4) e D(0, 4) são vértices de um retângulo. Mostre que as diagonais AC e BD têm o mesmo ponto médio e o mesmo comprimento.",
+   "linhas": 3,
+   "resposta": "Ponto médio de AC: (3, 2); de BD: (3, 2). Comprimento de AC: raiz de (36 + 16) = raiz de 52; de BD: raiz de (36 + 16) = raiz de 52. As diagonais se cortam ao meio e são iguais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Encontre um ponto do eixo x que esteja à mesma distância de A(0, 4) e de B(6, 2). Mostre a conta.",
+   "linhas": 3,
+   "resposta": "O ponto é (x, 0). x^2 + 16 = (x - 6)^2 + 4, então 16 = -12x + 40 e x = 2. O ponto é (2, 0), que fica a raiz de 20 de A e de B."
+  }
+ ]
+}

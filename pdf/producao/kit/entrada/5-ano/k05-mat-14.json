@@ -1,0 +1,135 @@
+{
+ "id": "k05-mat-14",
+ "colecao": "Kit de atividades",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Multiplicar e dividir decimais por naturais",
+ "resumo": "Multiplicar e dividir números decimais por números naturais, inclusive por 10 e 100, em problemas do dia a dia.",
+ "tipo": "lista",
+ "bncc": [
+  "EF05MA08"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para multiplicar um decimal por um número natural, fazemos a conta como se não houvesse vírgula e, no fim, colocamos no resultado a mesma quantidade de casas decimais. Exemplo: 2,35 x 3. Fazemos 235 x 3 = 705 e deixamos duas casas: 7,05. Na divisão, dividimos normalmente e colocamos a vírgula no quociente quando passamos para os décimos: 7,5 ÷ 3 = 2,5. Multiplicar por 10 anda a vírgula uma casa para a direita; por 100, duas casas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 1,2 x 3 =",
+   "linha": true,
+   "resposta": "3,6"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 2,5 x 4 =",
+   "linha": true,
+   "resposta": "10"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 3,15 x 6 =",
+   "linha": true,
+   "resposta": "18,9 (ou 18,90)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 8,4 ÷ 2 =",
+   "linha": true,
+   "resposta": "4,2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 9,6 ÷ 4 =",
+   "linha": true,
+   "resposta": "2,4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 0,75 x 8?",
+   "alternativas": [
+    "6",
+    "0,6",
+    "5,6",
+    "60"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule: 3,45 x 10 e 3,45 x 100.",
+   "linha": true,
+   "resposta": "34,5 e 345"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 12,5 ÷ 5?",
+   "alternativas": [
+    "25",
+    "2,05",
+    "0,25",
+    "2,5"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Gabriel comprou 5 cadernos de R$ 7,90 cada. Quanto gastou?",
+   "linha": true,
+   "resposta": "R$ 39,50"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quatro amigos dividiram igualmente uma conta de R$ 50,00. Quanto cada um pagou?",
+   "alternativas": [
+    "R$ 12,00",
+    "R$ 12,50",
+    "R$ 13,50",
+    "R$ 10,50"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma fita de 6,3 m foi cortada em 9 pedaços iguais. Qual é o tamanho de cada pedaço?",
+   "linha": true,
+   "resposta": "0,7 m"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O quilo da banana custa R$ 4,80. Quanto custam 3 quilos?",
+   "linha": true,
+   "resposta": "R$ 14,40"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma corredora treina 2,4 km por dia. Quantos quilômetros ela corre em 7 dias?",
+   "alternativas": [
+    "14,8 km",
+    "16,8 km",
+    "28 km",
+    "9,4 km"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 45 ÷ 10?",
+   "alternativas": [
+    "450",
+    "0,45",
+    "4,5",
+    "45,10"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um pacote com 6 caixinhas de suco custa R$ 13,20. Cada caixinha avulsa custa R$ 2,40. Qual compra sai mais barata por caixinha? Mostre a conta.",
+   "linhas": 3,
+   "resposta": "O pacote: 13,20 ÷ 6 = 2,20 por caixinha, que é menos que R$ 2,40."
+  }
+ ]
+}

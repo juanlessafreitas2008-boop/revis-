@@ -1,0 +1,166 @@
+{
+ "id": "k09-mat-03",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Radicais e potências de expoente fracionário",
+ "resumo": "Transformar potências de expoente fracionário em radicais, simplificar raízes e operar com elas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09MA03"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma potência com expoente fracionário pode ser escrita como raiz: o denominador da fração é o índice da raiz e o numerador é o expoente do radicando. Assim, a^(m/n) = ⁿ√(aᵐ). Exemplo: 8^(2/3) = ³√(8²) = ³√64 = 4. Para simplificar uma raiz, procure um fator que seja quadrado perfeito: √18 = √(9 · 2) = 3√2. Só se somam radicais iguais: 3√2 + 5√2 = 8√2."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Potência e raiz",
+   "cab": [
+    "Potência",
+    "Raiz",
+    "Valor"
+   ],
+   "linhas": [
+    [
+     "49^(1/2)",
+     "√49",
+     "7"
+    ],
+    [
+     "27^(1/3)",
+     "³√27",
+     "3"
+    ],
+    [
+     "16^(3/4)",
+     "⁴√(16³)",
+     "8"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o valor de 25^(1/2)?",
+   "alternativas": [
+    "5",
+    "12,5",
+    "625",
+    "1/25"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 27^(1/3).",
+   "linha": true,
+   "resposta": "3"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 81^(1/4).",
+   "linha": true,
+   "resposta": "3"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A potência 5^(2/3) é o mesmo que:",
+   "alternativas": [
+    "³√(5²)",
+    "²√(5³)",
+    "5 · 2/3",
+    "√5 : 3"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 32^(1/5).",
+   "linha": true,
+   "resposta": "2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Simplificando √50, obtemos:",
+   "alternativas": [
+    "25√2",
+    "10√5",
+    "2√5",
+    "5√2"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Simplifique √72.",
+   "linha": true,
+   "resposta": "6√2 (pois 72 = 36 · 2)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Simplifique √48.",
+   "linha": true,
+   "resposta": "4√3 (pois 48 = 16 · 3)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o resultado de 3√2 + 5√2?",
+   "alternativas": [
+    "8√4",
+    "15√2",
+    "8√2",
+    "8"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Simplifique e some: √12 + √75.",
+   "linha": true,
+   "resposta": "2√3 + 5√3 = 7√3"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é √2 · √8?",
+   "alternativas": [
+    "√10",
+    "4",
+    "16",
+    "2√10"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o valor de 16^(3/4)?",
+   "alternativas": [
+    "12",
+    "6",
+    "8",
+    "64"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Racionalize o denominador: 6/√3.",
+   "linha": true,
+   "resposta": "6√3/3 = 2√3"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Caio escreveu √9 + √16 = √25 = 5. Ele errou. Explique o erro e dê o resultado correto.",
+   "linhas": 2,
+   "resposta": "A raiz de uma soma não é a soma das raízes. O correto é √9 + √16 = 3 + 4 = 7."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 1000^(2/3) explicando cada passo.",
+   "linhas": 3,
+   "resposta": "1000^(2/3) = ³√(1000²). Como ³√1000 = 10, temos 10² = 100."
+  }
+ ]
+}

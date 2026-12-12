@@ -1,0 +1,176 @@
+{
+ "id": "k11-por-20",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Português",
+ "faixa": "Português · 2ª série EM",
+ "titulo": "Regência e crase",
+ "resumo": "Usar a regência de verbos e nomes de acordo com a norma-padrão e empregar corretamente o acento grave da crase.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13LP08",
+  "EM13LP15"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Regência é a relação entre um termo e o seu complemento: alguns verbos e nomes pedem preposição, outros não. A crase é a fusão da preposição “a” com o artigo feminino “a” (ou com “aquele”, “aquela”, “aquilo”), marcada pelo acento grave. Exemplo: “Vou à escola” tem crase porque “ir” pede a preposição “a” (vou a algum lugar) e “escola” aceita o artigo “a” (a escola). Teste: troque por uma palavra masculina. “Vou ao colégio.” Se aparecer “ao”, há crase no feminino."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Regência verbal: casos importantes"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Verbos que mudam de sentido ou que geram erro",
+   "cab": [
+    "Verbo",
+    "Norma-padrão",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "Assistir (ver)",
+     "pede “a”",
+     "Assisti ao filme."
+    ],
+    [
+     "Assistir (ajudar)",
+     "sem preposição",
+     "O médico assistiu o paciente."
+    ],
+    [
+     "Visar (ter como objetivo)",
+     "pede “a”",
+     "O projeto visa ao bem-estar da turma."
+    ],
+    [
+     "Preferir",
+     "preferir algo a algo",
+     "Prefiro suco a refrigerante."
+    ],
+    [
+     "Obedecer",
+     "pede “a”",
+     "Obedeça às regras."
+    ],
+    [
+     "Chegar, ir",
+     "pedem “a”",
+     "Cheguei a casa tarde. Fui ao mercado."
+    ],
+    [
+     "Namorar",
+     "sem preposição",
+     "Ele namora Júlia."
+    ],
+    [
+     "Implicar (acarretar)",
+     "sem preposição",
+     "A decisão implica mudanças."
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Quando usar a crase"
+  },
+  {
+   "t": "lista",
+   "titulo": "Regras principais",
+   "itens": [
+    "Há crase antes de palavra feminina que aceita artigo, quando o termo anterior pede “a”: Fui à praia.",
+    "Há crase nas horas e em locuções femininas: às 8h, à noite, às vezes, à medida que.",
+    "Não há crase antes de palavra masculina, de verbo, de pronome pessoal e da maioria dos pronomes de tratamento: a pé, a partir de, a ela, a Vossa Senhoria.",
+    "Não há crase quando o “a” está no singular e a palavra seguinte no plural: Falei a pessoas estranhas.",
+    "A crase é facultativa antes de pronome possessivo feminino singular e de nome próprio feminino: Entreguei o livro a (à) minha irmã."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase segue a norma-padrão?",
+   "alternativas": [
+    "Assisti ao jogo pela televisão.",
+    "Assisti o jogo pela televisão.",
+    "Assisti no jogo pela televisão.",
+    "Assisti com o jogo pela televisão."
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase está correta quanto à regência de “preferir”?",
+   "alternativas": [
+    "Prefiro mais ler do que assistir televisão.",
+    "Prefiro ler do que assistir televisão.",
+    "Prefiro muito mais ler que assistir televisão.",
+    "Prefiro ler a assistir televisão."
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Corrija, segundo a norma-padrão: “Cheguei na escola atrasado.”",
+   "linha": true,
+   "resposta": "“Cheguei à escola atrasado.”"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual frase o acento grave está correto?",
+   "alternativas": [
+    "Entregamos o prêmio à vencedora.",
+    "Fomos à pé até a praça.",
+    "Começou à chover.",
+    "Refiro-me à você."
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "“A reunião será ___ 15h.” Complete:",
+   "alternativas": [
+    "as",
+    "a",
+    "às",
+    "há"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Use o teste da troca pelo masculino para decidir se há crase: “Fui ___ farmácia.”",
+   "linha": true,
+   "resposta": "Há crase: “Fui à farmácia” (no masculino ficaria “Fui ao mercado”)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual frase NÃO deve haver crase?",
+   "alternativas": [
+    "Voltamos à cidade natal.",
+    "Ele saiu a cavalo.",
+    "Fiz uma visita à avó.",
+    "Assisti à peça."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique a diferença de sentido entre “O médico assistiu o paciente” e “O torcedor assistiu ao jogo”.",
+   "linhas": 2,
+   "resposta": "Sem preposição, “assistir” significa ajudar, dar assistência. Com a preposição “a”, significa ver, presenciar."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Corrija o bilhete, segundo a norma-padrão: “Obedeça as regras da biblioteca e entregue os livros a partir das 14h à professora Marta, a qual você deve se dirigir.”",
+   "linhas": 2,
+   "resposta": "“Obedeça às regras da biblioteca e entregue os livros, a partir das 14h, à professora Marta, a quem (à qual) você deve se dirigir.”"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma frase com crase obrigatória e outra em que a crase seja proibida, explicando cada caso.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: “Vou à biblioteca” (verbo pede “a” e palavra feminina com artigo). “Vou a pé” (antes de palavra masculina não há crase)."
+  }
+ ]
+}

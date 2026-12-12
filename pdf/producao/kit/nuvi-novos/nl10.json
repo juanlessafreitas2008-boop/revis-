@@ -1,0 +1,77 @@
+{
+ "id": "nl10",
+ "colecao": "Nuvi Leituras",
+ "faixa": "Alfabetização · 1º e 2º ano",
+ "titulo": "Cantigas de roda: Sapo cururu e Borboletinha",
+ "resumo": "Ler e cantar duas cantigas populares, achar palavras que rimam e localizar informações.",
+ "blocos": [
+  {
+   "t": "texto",
+   "paragrafos": [
+    "Sapo cururu / na beira do rio. / Quando o sapo canta, ó maninha, / é que está com frio."
+   ],
+   "titulo": "Sapo cururu (cantiga popular)"
+  },
+  {
+   "t": "texto",
+   "paragrafos": [
+    "Borboletinha / tá na cozinha / fazendo chocolate / para a madrinha.",
+    "Poti, poti, / perna de pau, / olho de vidro / e nariz de pica-pau, pau, pau."
+   ],
+   "titulo": "Borboletinha (cantiga popular)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Onde está o sapo cururu?",
+   "alternativas": [
+    "Na beira do rio",
+    "Na cozinha",
+    "No telhado",
+    "Na escola"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o sapo canta, segundo a cantiga?",
+   "alternativas": [
+    "Porque está feliz",
+    "Porque está com frio",
+    "Porque está com fome"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que a borboletinha está fazendo na cozinha?",
+   "resposta": "Chocolate para a madrinha.",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra rima com COZINHA?",
+   "alternativas": [
+    "CHOCOLATE",
+    "VIDRO",
+    "MADRINHA",
+    "PAU"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe a borboletinha na cozinha.",
+   "altura": 45
+  },
+  {
+   "t": "dica",
+   "texto": "Cantem juntos primeiro e depois leiam apontando cada palavra. Como a criança já sabe a letra de cor, ela consegue ligar o que fala ao que está escrito. As barras ( / ) separam os versos. Batam palmas no ritmo e procurem as rimas."
+  }
+ ],
+ "grupo": "leituras",
+ "turmas": [
+  "Alfabetização",
+  "1º ano",
+  "2º ano"
+ ]
+}

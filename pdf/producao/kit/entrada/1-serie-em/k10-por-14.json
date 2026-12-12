@@ -1,0 +1,191 @@
+{
+ "id": "k10-por-14",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Português",
+ "faixa": "Português · 1ª série EM",
+ "titulo": "Fonema, letra, dígrafo e encontros",
+ "resumo": "Diferenciar fonema e letra, reconhecer dígrafos, encontros vocálicos e consonantais e dividir sílabas.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13LP15"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Fonema é o som que distingue palavras (como /p/ e /b/ em “pato” e “bato”). Letra é o sinal gráfico que representa o som na escrita. Nem sempre o número de letras é igual ao de fonemas. Exemplo: “chave” tem 5 letras e 4 fonemas, porque “ch” representa um único som; é um dígrafo. Já “táxi” tem 4 letras e 5 fonemas, porque o “x” representa dois sons (/ks/). E o “h” inicial de “hora” não representa som nenhum."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Encontros e dígrafos",
+   "cab": [
+    "Nome",
+    "O que é",
+    "Exemplos"
+   ],
+   "linhas": [
+    [
+     "Dígrafo",
+     "Duas letras para um só som",
+     "ch, lh, nh, rr, ss, qu, gu, sc; am, en (vogal nasal)"
+    ],
+    [
+     "Ditongo",
+     "Vogal + semivogal na mesma sílaba",
+     "pai, céu, mãe, quase"
+    ],
+    [
+     "Tritongo",
+     "Semivogal + vogal + semivogal na mesma sílaba",
+     "Uruguai, iguais"
+    ],
+    [
+     "Hiato",
+     "Vogais em sílabas diferentes",
+     "sa-í-da, po-e-ta, lu-a"
+    ],
+    [
+     "Encontro consonantal",
+     "Consoantes seguidas, cada uma com seu som",
+     "pr-a-to, pla-ne-ta, ad-vo-ga-do"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos fonemas há na palavra “chuva”?",
+   "alternativas": [
+    "5",
+    "4",
+    "6",
+    "3"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual palavra o número de fonemas é maior que o de letras?",
+   "alternativas": [
+    "casa",
+    "táxi",
+    "chave",
+    "guerra"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas letras e quantos fonemas há em “hora”?",
+   "linha": true,
+   "resposta": "4 letras e 3 fonemas (o h não representa som)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra tem dígrafo?",
+   "alternativas": [
+    "carro",
+    "prato",
+    "pai",
+    "flor"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra tem hiato?",
+   "alternativas": [
+    "saúde",
+    "pai",
+    "quase",
+    "mãe"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Separe as sílabas de “pássaro” e indique o dígrafo.",
+   "linha": true,
+   "resposta": "pás-sa-ro; dígrafo ss."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em “Paraguai”, o grupo “uai” forma um:",
+   "alternativas": [
+    "tritongo",
+    "ditongo",
+    "hiato",
+    "dígrafo"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual palavra o “gu” é um dígrafo, com o “u” sem som?",
+   "alternativas": [
+    "guerra",
+    "água",
+    "linguiça",
+    "aguentar"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Indique o encontro consonantal em “planeta”.",
+   "linha": true,
+   "resposta": "pl."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra tem um dígrafo nasal?",
+   "alternativas": [
+    "rua",
+    "cama",
+    "nada",
+    "campo"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas letras e quantos fonemas há em “guerra”?",
+   "linha": true,
+   "resposta": "6 letras e 4 fonemas (gu e rr são dígrafos)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A separação silábica correta de “nascer” é:",
+   "alternativas": [
+    "na-scer",
+    "nasc-er",
+    "n-as-cer",
+    "nas-cer"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual alternativa tem apenas palavras com ditongo?",
+   "alternativas": [
+    "lua, rio, saída",
+    "pai, céu, mãe",
+    "chave, filho, ninho",
+    "prato, livro, blusa"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que “fonema” e “letra” não são a mesma coisa. Use um exemplo.",
+   "linhas": 3,
+   "resposta": "Fonema é a unidade sonora e letra é o sinal gráfico. Exemplo: em “chave”, as letras c e h juntas representam um só fonema; em “táxi”, a letra x representa dois fonemas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Separe as sílabas de “poesia” e de “quarto” e diga qual tem hiato e qual tem ditongo.",
+   "linhas": 2,
+   "resposta": "po-e-si-a (hiato em o-e e em i-a); quar-to (ditongo crescente ua, depois de q)."
+  }
+ ]
+}

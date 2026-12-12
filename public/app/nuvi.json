@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-04",
+ "versao": "2026-12-12",
  "aviso": "Materiais da Revisô. Conteúdo inicial: passa pela revisão da professora antes da publicação.",
  "colecoes": [
   {
@@ -415,7 +415,7 @@
    "colecao": "Nuvi Leituras",
    "faixa": "Alfabetização · 1º e 2º ano",
    "titulo": "A família do T e do D",
-   "resumo": "Ler e juntar as sílabas com T e do D, formar palavras e ler frases curtas.",
+   "resumo": "Ler e juntar as sílabas com T e com D, formar palavras e ler frases curtas.",
    "blocos": [
     {
      "t": "silabas",
@@ -475,6 +475,17 @@
       "TOMATE"
      ],
      "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual palavra começa com TO?",
+     "alternativas": [
+      "DADO",
+      "TOMATE",
+      "DEDO",
+      "TATU"
+     ],
+     "correta": 1
     },
     {
      "t": "desenho",
@@ -557,6 +568,11 @@
      "enunciado": "Escreva uma palavra que rima com BOLA:",
      "resposta": "Ex.: COLA, MOLA, SOLA",
      "linha": true
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe um GATO dormindo dentro de um SAPATO.",
+     "altura": 45
     },
     {
      "t": "dica",
@@ -650,7 +666,7 @@
       "Era uma vez uma nuvem pequena chamada Nuvi.",
       "Lá embaixo, o jardim da dona Rosa estava seco. As flores estavam murchas, e a terra estava rachada.",
       "A Nuvi queria fazer chover, mas ela era pequena demais.",
-      "Então ela chamou as amigas: — Nuvens, vamos nos juntar?",
+      "Então ela chamou as amigas: “Nuvens, vamos nos juntar?”",
       "As nuvens se abraçaram e ficaram grandes e cinzentas. E a chuva caiu, plic, plic, plic!",
       "No dia seguinte, as flores estavam abertas e coloridas. A Nuvi sorriu lá de cima.",
       "Ela aprendeu que, juntas, as nuvens conseguem muito mais."
@@ -669,6 +685,18 @@
     },
     {
      "t": "questao",
+     "enunciado": "Como estava o jardim da dona Rosa no começo?",
+     "alternativas": [
+      "Cheio de flores",
+      "Seco, com as flores murchas",
+      "Molhado de chuva",
+      "Coberto de neve"
+     ],
+     "correta": 1,
+     "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
      "enunciado": "Por que a Nuvi não conseguia fazer chover sozinha?",
      "alternativas": [
       "Porque era pequena demais",
@@ -676,8 +704,7 @@
       "Porque não gostava de chuva",
       "Porque era noite"
      ],
-     "correta": 0,
-     "titulo": "Vamos conversar?"
+     "correta": 0
     },
     {
      "t": "questao",
@@ -714,11 +741,11 @@
      "t": "texto",
      "paragrafos": [
       "Na beira da lagoa morava o sapo Tito.",
-      "Todo dia ele olhava os passarinhos e suspirava: — Eu queria voar!",
+      "Todo dia ele olhava os passarinhos e suspirava: “Eu queria voar!”",
       "Tito subiu numa pedra, abriu os braços e pulou. Tchibum! Caiu na água.",
-      "A garça Lia riu baixinho e disse: — Tito, você não voa, mas pula como ninguém!",
+      "A garça Lia riu baixinho e disse: “Tito, você não voa, mas pula como ninguém!”",
       "Tito pensou e pulou de folha em folha, bem longe, bem alto.",
-      "Os passarinhos pararam para olhar. — Que salto incrível! — disseram.",
+      "Os passarinhos pararam para olhar. “Que salto incrível!”, disseram.",
       "Naquele dia, Tito ficou feliz sendo um sapo pulador."
      ]
     },
@@ -735,6 +762,18 @@
     },
     {
      "t": "questao",
+     "enunciado": "Onde morava o sapo Tito?",
+     "alternativas": [
+      "Numa árvore",
+      "Na cidade",
+      "Na beira da lagoa",
+      "No mar"
+     ],
+     "correta": 2,
+     "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
      "enunciado": "O que o sapo Tito queria fazer?",
      "alternativas": [
       "Nadar",
@@ -742,8 +781,7 @@
       "Cantar",
       "Dormir"
      ],
-     "correta": 1,
-     "titulo": "Vamos conversar?"
+     "correta": 1
     },
     {
      "t": "questao",
@@ -781,10 +819,10 @@
      "paragrafos": [
       "Bia ganhou um guarda-chuva amarelo, grande e bonito.",
       "Quando começou a chover, ela abriu o guarda-chuva e saiu para a escola.",
-      "No caminho, viu o Caio molhado. — Vem comigo! — disse Bia.",
+      "No caminho, viu o Caio molhado. “Vem comigo!”, disse Bia.",
       "Depois viram a Duda e o cachorrinho Pipoca. Todos entraram embaixo do guarda-chuva.",
       "Ficou apertado, mas ninguém se molhou.",
-      "Na escola, a professora perguntou: — Quem trouxe esse guarda-chuva tão cheio de amigos?",
+      "Na escola, a professora perguntou: “Quem trouxe esse guarda-chuva tão cheio de amigos?”",
       "Bia riu. Dividir deixou o dia de chuva muito mais alegre."
      ]
     },
@@ -810,6 +848,17 @@
      ],
      "correta": 2,
      "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Para onde a Bia estava indo?",
+     "alternativas": [
+      "Para o parque",
+      "Para a escola",
+      "Para a casa da avó",
+      "Para o mercado"
+     ],
+     "correta": 1
     },
     {
      "t": "questao",
@@ -846,8 +895,8 @@
      "t": "texto",
      "paragrafos": [
       "O dente da frente da Lili estava mole. Mexia para lá e para cá.",
-      "Lili ficou com medo. — E se doer? E se eu ficar sem dente para sempre?",
-      "A vovó explicou: — Esse é um dente de leite. Ele cai para dar lugar a um dente novo e forte.",
+      "Lili ficou com medo: “E se doer? E se eu ficar sem dente para sempre?”",
+      "A vovó explicou: “Esse é um dente de leite. Ele cai para dar lugar a um dente novo e forte.”",
       "Na hora do lanche, Lili mordeu uma maçã. E o dente saiu!",
       "Não doeu quase nada. Lili olhou no espelho e deu um sorriso janelinha.",
       "Alguns dias depois, um dentinho novo começou a aparecer.",
@@ -876,6 +925,17 @@
      ],
      "correta": 1,
      "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quem explicou para a Lili por que o dente cai?",
+     "alternativas": [
+      "A mamãe",
+      "A professora",
+      "A vovó",
+      "O dentista"
+     ],
+     "correta": 2
     },
     {
      "t": "questao",
@@ -912,7 +972,7 @@
      "t": "texto",
      "paragrafos": [
       "O caracol Juca queria chegar primeiro na festa da floresta.",
-      "— Rápido, rápido! — dizia ele, mas andava devagarinho.",
+      "“Rápido, rápido!”, dizia ele, mas andava devagarinho.",
       "No caminho, a joaninha mostrou uma flor nova. O grilo tocou uma música. A formiga deu uma folha fresquinha.",
       "Juca parou para ver, ouvir e provar cada coisa.",
       "Quando chegou à festa, a festa já tinha começado.",
@@ -951,6 +1011,17 @@
     },
     {
      "t": "questao",
+     "enunciado": "O que a formiga deu para o Juca?",
+     "alternativas": [
+      "Uma flor nova",
+      "Uma música",
+      "Uma folha fresquinha",
+      "Um presente"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
      "enunciado": "O que você gosta de ver no caminho de casa até a escola?",
      "resposta": "Resposta pessoal.",
      "linhas": 2
@@ -978,7 +1049,7 @@
      "t": "texto",
      "paragrafos": [
       "Numa noite quente, Davi e Ana viram uma luz piscando no quintal.",
-      "— Uma estrela caiu! — gritou Ana.",
+      "“Uma estrela caiu!”, gritou Ana.",
       "Os dois foram bem devagar até a luz. Ela piscava, apagava e piscava de novo.",
       "Davi chegou bem pertinho e viu: era um vaga-lume!",
       "Logo apareceu outro, e mais outro. O quintal ficou cheio de luzinhas.",
@@ -1008,6 +1079,17 @@
      ],
      "correta": 2,
      "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quem chegou bem pertinho da luz e descobriu o que era?",
+     "alternativas": [
+      "Ana",
+      "Davi",
+      "A mamãe",
+      "O cachorro"
+     ],
+     "correta": 1
     },
     {
      "t": "questao",
@@ -1043,10 +1125,10 @@
     {
      "t": "texto",
      "paragrafos": [
-      "Bento ganhou uma bicicleta azul, mas não sabia andar.",
+      "Bento ganhou uma bicicleta verde, mas não sabia andar.",
       "Na primeira vez, ele caiu. Na segunda, caiu de novo.",
-      "Bento ficou bravo e disse: — Eu nunca vou conseguir!",
-      "O papai segurou o banco da bicicleta e falou: — Olhe para a frente e pedale devagar.",
+      "Bento ficou bravo e disse: “Eu nunca vou conseguir!”",
+      "O papai segurou o banco da bicicleta e falou: “Olhe para a frente e pedale devagar.”",
       "Bento tentou mais uma vez. E mais uma. E mais uma.",
       "De repente, olhou para trás e viu: o papai já tinha soltado o banco havia tempo!",
       "Bento estava andando sozinho. Tentar de novo tinha valido a pena."
@@ -1057,7 +1139,7 @@
      "titulo": "Palavras da história",
      "itens": [
       "BICICLETA",
-      "AZUL",
+      "VERDE",
       "PEDALAR",
       "PAPAI",
       "TENTAR"
@@ -1072,7 +1154,7 @@
       "Verde",
       "Amarela"
      ],
-     "correta": 0,
+     "correta": 2,
      "titulo": "Vamos conversar?"
     },
     {
@@ -1080,6 +1162,12 @@
      "enunciado": "O que o papai ensinou ao Bento?",
      "resposta": "Olhar para a frente e pedalar devagar.",
      "linhas": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que o Bento descobriu quando olhou para trás?",
+     "resposta": "Que o papai já tinha soltado o banco havia tempo e ele estava andando sozinho.",
+     "linha": true
     },
     {
      "t": "questao",
@@ -1104,18 +1192,18 @@
    "colecao": "Nuvi Livros",
    "faixa": "Leitura · 1º ao 3º ano",
    "titulo": "A formiga que contava",
-   "resumo": "Uma formiga organizada ajuda as amigas a contar de 1 a 10.",
+   "resumo": "Uma formiga que adora contar percebe que falta uma amiga e ajuda a trazê-la de volta.",
    "blocos": [
     {
      "t": "texto",
      "paragrafos": [
       "A formiga Fifi adorava contar.",
       "De manhã, ela contou as folhas do caminho: 1, 2, 3, 4, 5.",
-      "À tarde, contou as amigas que voltaram para o formigueiro: 6, 7, 8, 9, 10!",
-      "Mas faltava uma. Fifi contou de novo: só 10. Quem estava faltando?",
-      "Era a formiga Nina, que tinha ficado presa numa pedrinha.",
+      "À tarde, contou as formigas que voltavam para o formigueiro: 1, 2, 3... até 10!",
+      "Mas a turma da Fifi tinha 11 formigas. Ela contou de novo: só 10. Quem estava faltando?",
+      "Era a formiga Nina, que tinha ficado presa atrás de uma pedrinha no caminho.",
       "Fifi chamou as outras, e todas juntas empurraram a pedra.",
-      "Agora eram 11 formigas em casa. Fifi sorriu: contar também serve para cuidar dos amigos."
+      "Agora as 11 formigas estavam em casa. Fifi sorriu: “Contar também serve para cuidar dos amigos.”"
      ]
     },
     {
@@ -1143,8 +1231,19 @@
     },
     {
      "t": "questao",
+     "enunciado": "Quantas formigas Fifi contou à tarde, antes de achar a Nina?",
+     "alternativas": [
+      "9",
+      "10",
+      "11",
+      "12"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
      "enunciado": "Quem estava faltando e por quê?",
-     "resposta": "A formiga Nina, presa numa pedrinha.",
+     "resposta": "A formiga Nina, que tinha ficado presa atrás de uma pedrinha no caminho.",
      "linhas": 1
     },
     {
@@ -1177,8 +1276,8 @@
      "paragrafos": [
       "Um dia, a Nuvi acordou cinza. Ela não sabia bem por quê.",
       "Não quis brincar e ficou paradinha num canto do céu.",
-      "O Sol chegou perto e perguntou: — Nuvi, o que você está sentindo?",
-      "A Nuvi pensou um pouco e respondeu: — Estou triste. Minha amiga foi morar longe.",
+      "O Sol chegou perto e perguntou: “Nuvi, o que você está sentindo?”",
+      "A Nuvi pensou um pouco e respondeu: “Estou triste. Minha amiga foi morar longe.”",
       "O Sol não disse que ia passar logo. Ele só ficou ali com ela.",
       "Pouco a pouco, a Nuvi foi ficando mais clarinha.",
       "Ela descobriu que contar o que sente para alguém deixa o coração mais leve."
@@ -1206,6 +1305,17 @@
      ],
      "correta": 2,
      "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Por que a Nuvi estava triste?",
+     "alternativas": [
+      "Porque choveu",
+      "Porque perdeu um brinquedo",
+      "Porque estava com sono",
+      "Porque a amiga dela foi morar longe"
+     ],
+     "correta": 3
     },
     {
      "t": "questao",
@@ -1245,9 +1355,9 @@
       "A Maria levou morangos vermelhos. O João levou bananas amarelas.",
       "A Laura levou uvas roxas, e o Pedro levou alface verde.",
       "O Téo levou laranjas cor de laranja, claro!",
-      "Quando colocaram tudo na toalha, olharam e gritaram: — Um arco-íris de comida!",
+      "Quando colocaram tudo na toalha, olharam e gritaram: “Um arco-íris de comida!”",
       "Todos comeram um pouco de cada cor e ficaram com a barriga feliz.",
-      "No fim, a Maria disse: — Quanto mais cores, mais gostoso fica."
+      "No fim, a Maria disse: “Quanto mais cores, mais gostoso fica.”"
      ]
     },
     {
@@ -1272,6 +1382,17 @@
      ],
      "correta": 2,
      "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Que comida o Pedro levou?",
+     "alternativas": [
+      "Bananas",
+      "Uvas",
+      "Alface verde",
+      "Laranjas"
+     ],
+     "correta": 2
     },
     {
      "t": "questao",
@@ -4395,7 +4516,7 @@
       "MAMÃE",
       "PÃES",
       "BALÕES",
-      "LIÕES"
+      "LEÕES"
      ]
     },
     {
@@ -4439,6 +4560,12 @@
      "t": "questao",
      "enunciado": "Complete com ÃE e escreva a palavra inteira: MAM__",
      "resposta": "MAMÃE",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva o plural de PÃO:",
+     "resposta": "PÃES",
      "linha": true
     },
     {
@@ -5127,6 +5254,17 @@
     },
     {
      "t": "questao",
+     "enunciado": "Em qual frase o nome da cidade está escrito certo?",
+     "alternativas": [
+      "Eu moro em recife.",
+      "Eu moro em Recife.",
+      "eu moro em recife.",
+      "Eu Moro em recife."
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
      "enunciado": "Reescreva a frase usando letra maiúscula onde precisa: maria gosta de brincar.",
      "resposta": "Maria gosta de brincar.",
      "linha": true
@@ -5144,7 +5282,7 @@
     },
     {
      "t": "dica",
-     "texto": "Mostre que toda frase começa com maiúscula, e que nomes de pessoas, cidades e países também. Procurem em um livro ou jornal as palavras que começam com letra grande e expliquem por que."
+     "texto": "Mostre que toda frase começa com maiúscula, e que nomes de pessoas, cidades e países também. Procurem em um livro ou jornal as palavras que começam com letra grande e expliquem por quê."
     }
    ],
    "turmas": [
@@ -5365,75 +5503,75 @@
    "colecao": "Nuvi Leituras",
    "faixa": "Leitura · 3º ano",
    "titulo": "Parlendas para ler e recitar",
-   "resumo": "Ler parlendas, perceber as rimas e recitar com ritmo.",
+   "resumo": "Ler parlendas populares, perceber as rimas e recitar com ritmo.",
    "blocos": [
     {
-     "t": "frases",
-     "titulo": "Parlenda das nuvens",
-     "itens": [
-      "Nuvem branca, nuvem cinza,",
-      "onde você vai, ó nuvem do céu?",
-      "Foi o vento que te levou",
-      "e a chuva que desceu."
-     ]
-    },
-    {
-     "t": "frases",
-     "titulo": "Parlenda dos balões",
-     "itens": [
-      "Um balão subiu pro céu,",
-      "dois balões foram atrás,",
-      "três balões dançaram juntos",
-      "e ninguém voltou pra trás."
-     ]
-    },
-    {
-     "t": "questao",
-     "enunciado": "Que palavra rima com CÉU na primeira parlenda?",
-     "alternativas": [
-      "DESCEU",
-      "NUVEM",
-      "VENTO",
-      "CINZA"
+     "t": "texto",
+     "paragrafos": [
+      "Um, dois, / feijão com arroz. / Três, quatro, / feijão no prato. / Cinco, seis, / chegou minha vez. / Sete, oito, / comer biscoito. / Nove, dez, / comer pastéis."
      ],
-     "correta": 0
+     "titulo": "Um, dois, feijão com arroz (parlenda popular)"
+    },
+    {
+     "t": "texto",
+     "paragrafos": [
+      "A galinha do vizinho / bota ovo amarelinho. / Bota um, bota dois, / bota três, bota quatro, / bota cinco, bota seis, / bota sete, bota oito, / bota nove, bota dez!"
+     ],
+     "titulo": "A galinha do vizinho (parlenda popular)"
     },
     {
      "t": "questao",
-     "enunciado": "Quantos balões aparecem na segunda parlenda?",
+     "enunciado": "Na parlenda Um, dois, que palavra rima com DOIS?",
      "alternativas": [
-      "2",
-      "3",
-      "4",
-      "5"
+      "PRATO",
+      "ARROZ",
+      "BISCOITO",
+      "VEZ"
      ],
      "correta": 1
     },
     {
      "t": "questao",
-     "enunciado": "Qual é o assunto da primeira parlenda?",
+     "enunciado": "Até que número a galinha do vizinho bota ovos?",
      "alternativas": [
-      "Nuvens e chuva",
-      "Comida",
-      "Animais da fazenda",
-      "Esportes"
+      "5",
+      "8",
+      "10",
+      "12"
      ],
-     "correta": 0
+     "correta": 2
     },
     {
      "t": "questao",
-     "enunciado": "Escreva duas palavras que rimam com BALÃO:",
-     "resposta": "MÃO, PÃO (outras respostas possíveis: CORAÇÃO, FEIJÃO)",
+     "enunciado": "De que cor é o ovo da galinha do vizinho?",
+     "alternativas": [
+      "Branco",
+      "Azul",
+      "Marrom",
+      "Amarelinho"
+     ],
+     "correta": 3
+    },
+    {
+     "t": "questao",
+     "enunciado": "Que rima a parlenda usa para o número OITO?",
+     "resposta": "BISCOITO (Sete, oito, comer biscoito).",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva duas palavras que rimam com PRATO:",
+     "resposta": "Resposta pessoal (exemplos: GATO, SAPATO, PATO, RATO).",
      "linha": true
     },
     {
      "t": "desenho",
-     "enunciado": "Desenhe os balões da parlenda subindo no céu.",
+     "enunciado": "Desenhe a galinha do vizinho com os dez ovos amarelinhos.",
      "altura": 45
     },
     {
      "t": "dica",
-     "texto": "Parlendas são versinhos que as crianças recitam com ritmo. Batam palmas no ritmo e recitem juntos. Depois, peça para a criança inventar um verso novo que rime."
+     "texto": "Parlendas são versinhos populares que as crianças recitam com ritmo, muitas vezes para contar ou escolher quem começa uma brincadeira. As barras ( / ) separam os versos. Batam palmas no ritmo e recitem juntos; depois, peça para a criança inventar um verso novo que rime."
     }
    ],
    "turmas": [
@@ -5670,6 +5808,11 @@
      "linhas": 3
     },
     {
+     "t": "desenho",
+     "enunciado": "Desenhe a resposta de uma das adivinhas, sem escrever o nome, e peça para alguém adivinhar.",
+     "altura": 45
+    },
+    {
      "t": "dica",
      "texto": "Adivinhas ensinam a criança a procurar pistas e a pensar no sentido das palavras. Leia uma por vez e deixe a criança pensar antes de responder. Depois, peça que ela invente uma e desafie a família."
     }
@@ -5679,6 +5822,2039 @@
    ],
    "id": "nv358",
    "grupo": "leituras"
+  },
+  {
+   "id": "nl01",
+   "colecao": "Nuvi Leituras",
+   "faixa": "Alfabetização · 2º ano",
+   "titulo": "H no começo da palavra",
+   "resumo": "Perceber que o H no começo da palavra não tem som e ler palavras como HORA, HOJE e HIPOPÓTAMO.",
+   "blocos": [
+    {
+     "t": "silabas",
+     "titulo": "Leia em voz alta: o H fica quietinho",
+     "itens": [
+      "HA",
+      "HE",
+      "HI",
+      "HO",
+      "HU"
+     ]
+    },
+    {
+     "t": "palavras",
+     "titulo": "Palavras para ler",
+     "itens": [
+      "HORA",
+      "HOJE",
+      "HOMEM",
+      "HOTEL",
+      "HORTA",
+      "HIPOPÓTAMO"
+     ]
+    },
+    {
+     "t": "frases",
+     "titulo": "Leia e marque quando conseguir",
+     "itens": [
+      "HOJE É DIA DE CUIDAR DA HORTA.",
+      "O HIPOPÓTAMO TOMA BANHO NO RIO.",
+      "QUE HORAS SÃO?"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual palavra começa com a letra H?",
+     "alternativas": [
+      "OVO",
+      "HORA",
+      "UVA",
+      "ILHA"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Complete com H e escreva a palavra inteira: __OJE",
+     "resposta": "HOJE",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual palavra está escrita certa?",
+     "alternativas": [
+      "OMEM",
+      "HOMEM",
+      "HOMÉM",
+      "ONEM"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Separe as sílabas da palavra HIPOPÓTAMO:",
+     "resposta": "HI-PO-PÓ-TA-MO",
+     "linha": true
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe um HIPOPÓTAMO cuidando de uma HORTA.",
+     "altura": 45
+    },
+    {
+     "t": "dica",
+     "texto": "No começo da palavra, o H não tem som: lemos HORA como se fosse ORA. Mesmo sem som, ele precisa ser escrito. Tape o H com o dedo, leia a palavra e mostre que o som não muda, mas a escrita certa tem H."
+    }
+   ],
+   "grupo": "leituras",
+   "turmas": [
+    "2º ano"
+   ]
+  },
+  {
+   "id": "nl02",
+   "colecao": "Nuvi Leituras",
+   "faixa": "Alfabetização · 2º ano",
+   "titulo": "K, W e Y: letras que vêm de longe",
+   "resumo": "Conhecer as letras K, W e Y, que aparecem em nomes de pessoas, em símbolos e em palavras de outras línguas.",
+   "blocos": [
+    {
+     "t": "palavras",
+     "titulo": "Nomes com K, W e Y",
+     "itens": [
+      "KAUÃ",
+      "KÁTIA",
+      "WILSON",
+      "WAGNER",
+      "YASMIN",
+      "YURI"
+     ]
+    },
+    {
+     "t": "palavras",
+     "titulo": "Palavras que vieram de outras línguas",
+     "itens": [
+      "KIWI",
+      "KARATÊ",
+      "YAKISOBA"
+     ]
+    },
+    {
+     "t": "frases",
+     "titulo": "Leia e marque quando conseguir",
+     "itens": [
+      "YASMIN COMEU UM KIWI.",
+      "YURI FAZ AULA DE KARATÊ.",
+      "O ALFABETO TEM 26 LETRAS, COM K, W E Y."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual nome começa com a letra Y?",
+     "alternativas": [
+      "KAUÃ",
+      "WILSON",
+      "YASMIN",
+      "KÁTIA"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual fruta é escrita com K?",
+     "alternativas": [
+      "MAMÃO",
+      "KIWI",
+      "UVA",
+      "PERA"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva a letra que vem antes e a letra que vem depois do W no alfabeto:",
+     "resposta": "V e X (V, W, X).",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva um nome de pessoa que comece com K, W ou Y:",
+     "resposta": "Resposta pessoal (exemplos: KAUÃ, WILSON, YURI).",
+     "linha": true
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe a YASMIN comendo um KIWI.",
+     "altura": 45
+    },
+    {
+     "t": "dica",
+     "texto": "As letras K, W e Y aparecem pouco no português: em nomes de pessoas, em símbolos como km e kg e em palavras de outras línguas. O W pode ter som de U, como em WILSON, ou de V, como em WAGNER. Procurem essas letras em nomes de conhecidos."
+    }
+   ],
+   "grupo": "leituras",
+   "turmas": [
+    "2º ano"
+   ]
+  },
+  {
+   "id": "nl03",
+   "colecao": "Nuvi Leituras",
+   "faixa": "Alfabetização · 2º ano",
+   "titulo": "QUA e GUA: quadro e água",
+   "resumo": "Ler palavras com QUA e GUA, em que o U é pronunciado, e comparar com QUE e QUI.",
+   "blocos": [
+    {
+     "t": "silabas",
+     "titulo": "Leia em voz alta e escute o U",
+     "itens": [
+      "QUA",
+      "GUA",
+      "QUE",
+      "QUI"
+     ]
+    },
+    {
+     "t": "palavras",
+     "titulo": "Palavras para ler",
+     "itens": [
+      "QUADRO",
+      "QUATRO",
+      "QUARTO",
+      "AQUÁRIO",
+      "ÁGUA",
+      "ÉGUA",
+      "LÍNGUA",
+      "GUARDA-CHUVA"
+     ]
+    },
+    {
+     "t": "frases",
+     "titulo": "Leia e marque quando conseguir",
+     "itens": [
+      "O PEIXE NADA NO AQUÁRIO.",
+      "EU TENHO QUATRO LÁPIS.",
+      "A ÉGUA BEBE ÁGUA."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual palavra tem QUA?",
+     "alternativas": [
+      "QUEIJO",
+      "QUADRO",
+      "QUINTAL",
+      "PARQUE"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Complete com QUA e escreva a palavra inteira: __TRO (o número que vem depois do três)",
+     "resposta": "QUATRO",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Complete com GUA e escreva a palavra inteira: Á__",
+     "resposta": "ÁGUA",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Em qual palavra o U NÃO é falado?",
+     "alternativas": [
+      "QUADRO",
+      "ÁGUA",
+      "QUEIJO",
+      "QUATRO"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe um AQUÁRIO com QUATRO peixes.",
+     "altura": 45
+    },
+    {
+     "t": "dica",
+     "texto": "Em QUA e GUA, o U é falado: lemos QUA-DRO e Á-GUA. Já em QUE e QUI, quase sempre o U fica mudo, como em QUEIJO. Leia em voz alta QUADRO e QUEIJO e peça para a criança perceber a diferença."
+    }
+   ],
+   "grupo": "leituras",
+   "turmas": [
+    "2º ano"
+   ]
+  },
+  {
+   "id": "nl04",
+   "colecao": "Nuvi Leituras",
+   "faixa": "Alfabetização · 2º ano",
+   "titulo": "CE e CI: cebola e cidade",
+   "resumo": "Perceber que o C antes de E e I tem som de S e ler palavras como CEBOLA, CIDADE e CINEMA.",
+   "blocos": [
+    {
+     "t": "silabas",
+     "titulo": "Leia em voz alta e compare os sons",
+     "itens": [
+      "CA",
+      "CE",
+      "CI",
+      "CO",
+      "CU"
+     ]
+    },
+    {
+     "t": "palavras",
+     "titulo": "Palavras para ler",
+     "itens": [
+      "CEBOLA",
+      "CENOURA",
+      "CIDADE",
+      "CINEMA",
+      "CIRCO",
+      "BICICLETA"
+     ]
+    },
+    {
+     "t": "frases",
+     "titulo": "Leia e marque quando conseguir",
+     "itens": [
+      "A CENOURA E A CEBOLA ESTÃO NA SOPA.",
+      "O CIRCO CHEGOU NA CIDADE.",
+      "EU ANDO DE BICICLETA."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Em qual palavra o C tem som de S?",
+     "alternativas": [
+      "CASA",
+      "COCO",
+      "CENOURA",
+      "CUBO"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Junte as sílabas e escreva a palavra: CI + NE + MA",
+     "resposta": "CINEMA",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Complete com CE ou CI e escreva a palavra inteira: __DADE",
+     "resposta": "CIDADE",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Separe as sílabas da palavra BICICLETA:",
+     "resposta": "BI-CI-CLE-TA",
+     "linha": true
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe o CIRCO chegando na CIDADE.",
+     "altura": 45
+    },
+    {
+     "t": "dica",
+     "texto": "O C muda de som conforme a vogal que vem depois. Com A, O e U, ele soa como K. Com E e I, soa como S. Faça duas colunas num papel, uma para cada som, e peça para a criança colocar as palavras no lugar certo."
+    }
+   ],
+   "grupo": "leituras",
+   "turmas": [
+    "2º ano"
+   ]
+  },
+  {
+   "id": "nl05",
+   "colecao": "Nuvi Leituras",
+   "faixa": "Alfabetização · 2º ano",
+   "titulo": "Acento agudo e circunflexo: vovó e vovô",
+   "resumo": "Perceber que o acento muda o som e o sentido da palavra, comparando VOVÓ e VOVÔ, e ler palavras acentuadas.",
+   "blocos": [
+    {
+     "t": "palavras",
+     "titulo": "Acento agudo ( ´ ): som aberto",
+     "itens": [
+      "CAFÉ",
+      "PÉ",
+      "SOFÁ",
+      "VOVÓ",
+      "PICOLÉ"
+     ]
+    },
+    {
+     "t": "palavras",
+     "titulo": "Acento circunflexo ( ^ ): som fechado",
+     "itens": [
+      "VOVÔ",
+      "BEBÊ",
+      "VOCÊ",
+      "ÔNIBUS",
+      "PÊSSEGO"
+     ]
+    },
+    {
+     "t": "frases",
+     "titulo": "Leia e marque quando conseguir",
+     "itens": [
+      "O VOVÔ E A VOVÓ TOMAM CAFÉ.",
+      "O BEBÊ ESTÁ NO SOFÁ.",
+      "VOCÊ GOSTA DE PICOLÉ?"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual palavra tem acento circunflexo?",
+     "alternativas": [
+      "CAFÉ",
+      "SOFÁ",
+      "BEBÊ",
+      "PÉ"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual palavra tem acento agudo?",
+     "alternativas": [
+      "VOCÊ",
+      "PICOLÉ",
+      "ÔNIBUS",
+      "VOVÔ"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Coloque o acento certo e escreva a palavra: CAFE",
+     "resposta": "CAFÉ",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual é a diferença entre VOVÓ e VOVÔ?",
+     "resposta": "VOVÓ, com acento agudo e som aberto, é a avó. VOVÔ, com acento circunflexo e som fechado, é o avô.",
+     "linhas": 2
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe o VOVÔ e a VOVÓ tomando CAFÉ.",
+     "altura": 45
+    },
+    {
+     "t": "dica",
+     "texto": "O acento agudo deixa o som da vogal aberto, como em CAFÉ. O circunflexo deixa o som fechado, como em VOCÊ. Leia VOVÓ e VOVÔ exagerando o movimento da boca: bem aberta no Ó, mais fechada no Ô."
+    }
+   ],
+   "grupo": "leituras",
+   "turmas": [
+    "2º ano"
+   ]
+  },
+  {
+   "id": "nl06",
+   "colecao": "Nuvi Leituras",
+   "faixa": "Alfabetização · 2º ano",
+   "titulo": "Z no fim da palavra: luz e nariz",
+   "resumo": "Ler e escrever palavras terminadas em Z, como LUZ, NARIZ e FELIZ.",
+   "blocos": [
+    {
+     "t": "palavras",
+     "titulo": "Palavras para ler",
+     "itens": [
+      "LUZ",
+      "PAZ",
+      "GIZ",
+      "NARIZ",
+      "FELIZ",
+      "ARROZ"
+     ]
+    },
+    {
+     "t": "frases",
+     "titulo": "Leia e marque quando conseguir",
+     "itens": [
+      "A LUZ ESTÁ ACESA.",
+      "O PALHAÇO TEM UM NARIZ VERMELHO.",
+      "EU ESTOU FELIZ."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual palavra termina com Z?",
+     "alternativas": [
+      "ARROZ",
+      "MESA",
+      "CASA",
+      "ROSA"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Complete com Z e escreva a palavra inteira: NARI__",
+     "resposta": "NARIZ",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Complete a frase: A professora escreve no quadro com ___.",
+     "alternativas": [
+      "ARROZ",
+      "GIZ",
+      "LUZ",
+      "PAZ"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Separe as sílabas da palavra FELIZ:",
+     "resposta": "FE-LIZ",
+     "linha": true
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe um PALHAÇO FELIZ com NARIZ vermelho.",
+     "altura": 45
+    },
+    {
+     "t": "dica",
+     "texto": "No fim da palavra, o Z tem som parecido com o do S, e por isso a criança pode escrever LUS em vez de LUZ. Mostre as palavras escritas e diga que elas se escrevem com Z. Façam um cartaz com as palavras terminadas em Z que encontrarem."
+    }
+   ],
+   "grupo": "leituras",
+   "turmas": [
+    "2º ano"
+   ]
+  },
+  {
+   "id": "nl07",
+   "colecao": "Nuvi Leituras",
+   "faixa": "Alfabetização · 2º ano",
+   "titulo": "Sílabas de três letras: MAR, SOL e PAZ",
+   "resumo": "Ler sílabas formadas por consoante, vogal e consoante, como MAR, SOL e PAZ, e encontrá-las dentro das palavras.",
+   "blocos": [
+    {
+     "t": "silabas",
+     "titulo": "Leia em voz alta",
+     "itens": [
+      "MAR",
+      "SOL",
+      "PAZ",
+      "MEL",
+      "COR",
+      "LUZ",
+      "PAS",
+      "TEM"
+     ]
+    },
+    {
+     "t": "palavras",
+     "titulo": "Palavras para ler",
+     "itens": [
+      "MARTELO",
+      "PASTEL",
+      "CORDA",
+      "PANDEIRO",
+      "BALDE",
+      "PORTA"
+     ]
+    },
+    {
+     "t": "frases",
+     "titulo": "Leia e marque quando conseguir",
+     "itens": [
+      "O PASTEL ESTÁ QUENTE.",
+      "PULEI CORDA NO PÁTIO.",
+      "O BALDE TEM ÁGUA."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual palavra começa com uma sílaba de três letras?",
+     "alternativas": [
+      "BOLA",
+      "PASTEL",
+      "CASA",
+      "SAPO"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Separe as sílabas da palavra MARTELO:",
+     "resposta": "MAR-TE-LO",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual é a primeira sílaba de PANDEIRO?",
+     "alternativas": [
+      "PA",
+      "PAN",
+      "PAND",
+      "DEI"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Junte as sílabas e escreva a palavra: BAL + DE",
+     "resposta": "BALDE",
+     "linha": true
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe um PANDEIRO e uma CORDA.",
+     "altura": 45
+    },
+    {
+     "t": "dica",
+     "texto": "Algumas sílabas têm três letras: uma consoante, uma vogal e outra consoante no fim, como MAR e SOL. Peça para a criança bater uma palma para cada sílaba em MAR-TE-LO e mostrar com os dedos quantas letras tem cada pedaço."
+    }
+   ],
+   "grupo": "leituras",
+   "turmas": [
+    "2º ano"
+   ]
+  },
+  {
+   "id": "nl08",
+   "colecao": "Nuvi Leituras",
+   "faixa": "Alfabetização · 1º ano",
+   "titulo": "Monte a frase",
+   "resumo": "Colocar palavras em ordem para formar frases com sentido e ler as frases prontas.",
+   "blocos": [
+    {
+     "t": "palavras",
+     "titulo": "Palavras soltas",
+     "itens": [
+      "O",
+      "GATO",
+      "BEBE",
+      "LEITE"
+     ]
+    },
+    {
+     "t": "frases",
+     "titulo": "Leia as frases prontas",
+     "itens": [
+      "O GATO BEBE LEITE.",
+      "A MENINA PULA CORDA.",
+      "O SOL É AMARELO."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual frase está na ordem certa?",
+     "alternativas": [
+      "GATO O LEITE BEBE.",
+      "O GATO BEBE LEITE.",
+      "LEITE BEBE GATO O."
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Coloque as palavras em ordem e escreva a frase: PULA, O, SAPO",
+     "resposta": "O SAPO PULA.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Coloque as palavras em ordem e escreva a frase: É, A, BOLA, AZUL",
+     "resposta": "A BOLA É AZUL.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual palavra completa a frase? A VACA COME ___.",
+     "alternativas": [
+      "PEDRA",
+      "SAPATO",
+      "CAPIM"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe a frase: O GATO BEBE LEITE.",
+     "altura": 45
+    },
+    {
+     "t": "dica",
+     "texto": "Escreva cada palavra num pedacinho de papel e misture. A criança monta a frase como um quebra-cabeça e depois lê em voz alta. Lembre que a frase começa com letra maiúscula e termina com ponto."
+    }
+   ],
+   "grupo": "leituras",
+   "turmas": [
+    "1º ano"
+   ]
+  },
+  {
+   "id": "nl09",
+   "colecao": "Nuvi Leituras",
+   "faixa": "Alfabetização · 1º ano",
+   "titulo": "Começa igual: a primeira sílaba",
+   "resumo": "Perceber palavras que começam com a mesma sílaba e encontrar novas palavras a partir dela.",
+   "blocos": [
+    {
+     "t": "silabas",
+     "titulo": "Leia em voz alta",
+     "itens": [
+      "BO",
+      "CA",
+      "MA",
+      "PA",
+      "SA"
+     ]
+    },
+    {
+     "t": "palavras",
+     "titulo": "Palavras que começam igual",
+     "itens": [
+      "BOLA · BOTA · BONÉ",
+      "CAMA · CASA · CAJU",
+      "MALA · MACACO · MAPA"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual palavra começa com a mesma sílaba de BOLA?",
+     "alternativas": [
+      "BOTA",
+      "CASA",
+      "MAPA",
+      "SAPO"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual palavra começa com a mesma sílaba de CAMA?",
+     "alternativas": [
+      "MALA",
+      "CAJU",
+      "BOTA",
+      "PATO"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual palavra NÃO começa com SA?",
+     "alternativas": [
+      "SAPO",
+      "SAPATO",
+      "SALADA",
+      "PIPOCA"
+     ],
+     "correta": 3
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva uma palavra que começa com PA, como PATO:",
+     "resposta": "Resposta pessoal (exemplos: PANELA, PAPEL, PAÇOCA).",
+     "linha": true
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe duas coisas que começam com a sílaba MA.",
+     "altura": 45
+    },
+    {
+     "t": "dica",
+     "texto": "Fale duas palavras em voz alta e pergunte: elas começam com o mesmo pedacinho? Brinquem de corrente: um fala BOLA, o outro precisa achar uma palavra com BO, como BOCA, e assim por diante."
+    }
+   ],
+   "grupo": "leituras",
+   "turmas": [
+    "1º ano"
+   ]
+  },
+  {
+   "id": "nl10",
+   "colecao": "Nuvi Leituras",
+   "faixa": "Alfabetização · 1º e 2º ano",
+   "titulo": "Cantigas de roda: Sapo cururu e Borboletinha",
+   "resumo": "Ler e cantar duas cantigas populares, achar palavras que rimam e localizar informações.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "Sapo cururu / na beira do rio. / Quando o sapo canta, ó maninha, / é que está com frio."
+     ],
+     "titulo": "Sapo cururu (cantiga popular)"
+    },
+    {
+     "t": "texto",
+     "paragrafos": [
+      "Borboletinha / tá na cozinha / fazendo chocolate / para a madrinha.",
+      "Poti, poti, / perna de pau, / olho de vidro / e nariz de pica-pau, pau, pau."
+     ],
+     "titulo": "Borboletinha (cantiga popular)"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Onde está o sapo cururu?",
+     "alternativas": [
+      "Na beira do rio",
+      "Na cozinha",
+      "No telhado",
+      "Na escola"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Por que o sapo canta, segundo a cantiga?",
+     "alternativas": [
+      "Porque está feliz",
+      "Porque está com frio",
+      "Porque está com fome"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que a borboletinha está fazendo na cozinha?",
+     "resposta": "Chocolate para a madrinha.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual palavra rima com COZINHA?",
+     "alternativas": [
+      "CHOCOLATE",
+      "VIDRO",
+      "MADRINHA",
+      "PAU"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe a borboletinha na cozinha.",
+     "altura": 45
+    },
+    {
+     "t": "dica",
+     "texto": "Cantem juntos primeiro e depois leiam apontando cada palavra. Como a criança já sabe a letra de cor, ela consegue ligar o que fala ao que está escrito. As barras ( / ) separam os versos. Batam palmas no ritmo e procurem as rimas."
+    }
+   ],
+   "grupo": "leituras",
+   "turmas": [
+    "Alfabetização",
+    "1º ano",
+    "2º ano"
+   ]
+  },
+  {
+   "id": "nl11",
+   "colecao": "Nuvi Leituras",
+   "faixa": "Alfabetização · 2º ano",
+   "titulo": "Sinônimos: palavras de sentido parecido",
+   "resumo": "Descobrir palavras que têm sentido igual ou parecido e trocar uma pela outra na frase.",
+   "blocos": [
+    {
+     "t": "palavras",
+     "titulo": "Pares de sinônimos",
+     "itens": [
+      "BONITO · LINDO",
+      "ALEGRE · FELIZ",
+      "GRANDE · ENORME",
+      "RÁPIDO · VELOZ",
+      "FALAR · DIZER"
+     ]
+    },
+    {
+     "t": "frases",
+     "titulo": "Leia e marque quando conseguir",
+     "itens": [
+      "O GATO É BONITO. O GATO É LINDO.",
+      "A MENINA ESTÁ ALEGRE. A MENINA ESTÁ FELIZ."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual palavra tem sentido parecido com FELIZ?",
+     "alternativas": [
+      "TRISTE",
+      "ALEGRE",
+      "BRAVO",
+      "CANSADO"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual palavra tem sentido parecido com GRANDE?",
+     "alternativas": [
+      "PEQUENO",
+      "BAIXO",
+      "ENORME",
+      "MAGRO"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Troque a palavra RÁPIDO por um sinônimo e escreva a frase: O cavalo é rápido.",
+     "resposta": "O cavalo é veloz.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva um sinônimo para a palavra CASA:",
+     "resposta": "LAR (também valem MORADIA e RESIDÊNCIA).",
+     "linha": true
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe uma coisa bem BONITA, ou LINDA, como preferir.",
+     "altura": 45
+    },
+    {
+     "t": "dica",
+     "texto": "Sinônimos são palavras de sentido parecido. Leia uma frase e pergunte: dá para dizer isso de outro jeito? Trocar palavras aumenta o vocabulário e ajuda a criança a não repetir sempre as mesmas palavras quando escreve."
+    }
+   ],
+   "grupo": "leituras",
+   "turmas": [
+    "2º ano"
+   ]
+  },
+  {
+   "id": "nl12",
+   "colecao": "Nuvi Leituras",
+   "faixa": "Alfabetização · 2º ano",
+   "titulo": "Antônimos: o jogo do contrário",
+   "resumo": "Reconhecer palavras de sentido contrário, como GRANDE e PEQUENO, e usar os opostos em frases.",
+   "blocos": [
+    {
+     "t": "palavras",
+     "titulo": "Pares de antônimos",
+     "itens": [
+      "GRANDE · PEQUENO",
+      "QUENTE · FRIO",
+      "ALTO · BAIXO",
+      "CHEIO · VAZIO",
+      "DIA · NOITE",
+      "ABRIR · FECHAR"
+     ]
+    },
+    {
+     "t": "frases",
+     "titulo": "Leia e marque quando conseguir",
+     "itens": [
+      "O ELEFANTE É GRANDE. A FORMIGA É PEQUENA.",
+      "O SUCO ESTÁ FRIO. O CHÁ ESTÁ QUENTE."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual é o contrário de ALTO?",
+     "alternativas": [
+      "GRANDE",
+      "BAIXO",
+      "LONGE",
+      "FORTE"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual é o contrário de CHEIO?",
+     "alternativas": [
+      "VAZIO",
+      "LIMPO",
+      "NOVO",
+      "LEVE"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva o contrário de ABRIR:",
+     "resposta": "FECHAR",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Complete com o contrário de DIA: Eu durmo à ___.",
+     "resposta": "NOITE",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva o contrário de FELIZ:",
+     "resposta": "TRISTE",
+     "linha": true
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe uma coisa GRANDE e uma coisa PEQUENA.",
+     "altura": 45
+    },
+    {
+     "t": "dica",
+     "texto": "Antônimos são palavras de sentido contrário. Brinquem do jogo do contrário: você fala uma palavra e a criança responde o oposto, bem rápido. Depois troquem de papel e vejam quem acerta mais."
+    }
+   ],
+   "grupo": "leituras",
+   "turmas": [
+    "2º ano"
+   ]
+  },
+  {
+   "id": "nl13",
+   "colecao": "Nuvi Leituras",
+   "faixa": "Alfabetização · 2º ano",
+   "titulo": "Um e muitos: o plural com S",
+   "resumo": "Perceber que, para falar de mais de uma coisa, acrescentamos S no fim da palavra, e ajustar a frase toda.",
+   "blocos": [
+    {
+     "t": "palavras",
+     "titulo": "Um só",
+     "itens": [
+      "BOLA",
+      "GATO",
+      "CASA",
+      "LIVRO"
+     ]
+    },
+    {
+     "t": "palavras",
+     "titulo": "Mais de um",
+     "itens": [
+      "BOLAS",
+      "GATOS",
+      "CASAS",
+      "LIVROS"
+     ]
+    },
+    {
+     "t": "frases",
+     "titulo": "Leia e marque quando conseguir",
+     "itens": [
+      "O GATO DORME. OS GATOS DORMEM.",
+      "A CASA É BRANCA. AS CASAS SÃO BRANCAS.",
+      "O LIVRO É NOVO. OS LIVROS SÃO NOVOS."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual é o plural de PATO?",
+     "alternativas": [
+      "PATA",
+      "PATOS",
+      "PATINHO",
+      "PATÃO"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva o plural de BONECA:",
+     "resposta": "BONECAS",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual frase está certa?",
+     "alternativas": [
+      "OS MENINO CORRE.",
+      "OS MENINOS CORREM.",
+      "O MENINOS CORREM.",
+      "OS MENINOS CORRE."
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Passe para o plural e escreva a frase: A BOLA É NOVA.",
+     "resposta": "AS BOLAS SÃO NOVAS.",
+     "linha": true
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe uma BOLA e, ao lado, três BOLAS.",
+     "altura": 45
+    },
+    {
+     "t": "dica",
+     "texto": "Plural quer dizer mais de um. Na maioria das palavras, basta colocar S no fim: GATO, GATOS. Mostre que as outras palavras da frase também mudam: O vira OS, A vira AS, É vira SÃO. Pegue objetos da casa e brinquem de um e muitos."
+    }
+   ],
+   "grupo": "leituras",
+   "turmas": [
+    "2º ano"
+   ]
+  },
+  {
+   "id": "nl14",
+   "colecao": "Nuvi Leituras",
+   "faixa": "Alfabetização · 2º ano",
+   "titulo": "Masculino e feminino",
+   "resumo": "Reconhecer palavras no masculino e no feminino, como MENINO e MENINA, e usar O e A antes delas.",
+   "blocos": [
+    {
+     "t": "palavras",
+     "titulo": "Masculino e feminino",
+     "itens": [
+      "MENINO · MENINA",
+      "GATO · GATA",
+      "TIO · TIA",
+      "PROFESSOR · PROFESSORA",
+      "LEÃO · LEOA",
+      "BOI · VACA"
+     ]
+    },
+    {
+     "t": "frases",
+     "titulo": "Leia e marque quando conseguir",
+     "itens": [
+      "O MENINO E A MENINA BRINCAM.",
+      "O LEÃO E A LEOA DORMEM.",
+      "O TIO E A TIA CHEGARAM."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual é o feminino de GATO?",
+     "alternativas": [
+      "GATOS",
+      "GATA",
+      "GATINHO",
+      "GATÃO"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual é o feminino de BOI?",
+     "alternativas": [
+      "BOIA",
+      "BOIS",
+      "VACA",
+      "BOIZINHO"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva o masculino de PROFESSORA:",
+     "resposta": "PROFESSOR",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Complete com O ou A: ___ LEOA dorme na sombra.",
+     "resposta": "A",
+     "linha": true
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe o LEÃO e a LEOA.",
+     "altura": 45
+    },
+    {
+     "t": "dica",
+     "texto": "Mostre que muitas palavras mudam só o final: o O de MENINO vira A em MENINA. Algumas mudam a palavra toda, como BOI e VACA. Brinquem de família dos bichos: o galo e a galinha, o cavalo e a égua."
+    }
+   ],
+   "grupo": "leituras",
+   "turmas": [
+    "2º ano"
+   ]
+  },
+  {
+   "id": "nl15",
+   "colecao": "Nuvi Leituras",
+   "faixa": "Alfabetização · 2º ano",
+   "titulo": "Aumentativo e diminutivo",
+   "resumo": "Usar INHO e INHA para coisas pequenas e ÃO e ONA para coisas grandes, como GATINHO e GATÃO.",
+   "blocos": [
+    {
+     "t": "palavras",
+     "titulo": "Pequeno: diminutivo",
+     "itens": [
+      "GATINHO",
+      "BOLINHA",
+      "CARRINHO",
+      "PEZINHO"
+     ]
+    },
+    {
+     "t": "palavras",
+     "titulo": "Grande: aumentativo",
+     "itens": [
+      "GATÃO",
+      "BOLONA",
+      "CARRÃO",
+      "PEZÃO"
+     ]
+    },
+    {
+     "t": "frases",
+     "titulo": "Leia e marque quando conseguir",
+     "itens": [
+      "O GATINHO DORME NA CAIXA.",
+      "O CARRÃO PASSOU NA RUA.",
+      "A BOLINHA ROLOU PARA DEBAIXO DA MESA."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual palavra indica uma coisa pequena?",
+     "alternativas": [
+      "CARRÃO",
+      "CARRINHO",
+      "CARRO",
+      "CARROS"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual é o aumentativo de PÉ?",
+     "alternativas": [
+      "PEZINHO",
+      "PEZÃO",
+      "PÉS",
+      "PEZINHOS"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva o diminutivo de SAPO:",
+     "resposta": "SAPINHO",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva o aumentativo de DEDO:",
+     "resposta": "DEDÃO",
+     "linha": true
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe um GATINHO ao lado de um GATÃO.",
+     "altura": 45
+    },
+    {
+     "t": "dica",
+     "texto": "O diminutivo fala de coisas pequenas ou queridas: GATINHO. O aumentativo fala de coisas grandes: GATÃO. Leia as palavras com voz fininha no diminutivo e com voz grossa no aumentativo. A criança costuma adorar a brincadeira."
+    }
+   ],
+   "grupo": "leituras",
+   "turmas": [
+    "2º ano"
+   ]
+  },
+  {
+   "id": "nl16",
+   "colecao": "Nuvi Leituras",
+   "faixa": "Alfabetização · 2º ano",
+   "titulo": "Onomatopeias: os sons das coisas",
+   "resumo": "Ler palavras que imitam sons, como AU-AU, TIQUE-TAQUE e ATCHIM, e ligar cada som a quem o faz.",
+   "blocos": [
+    {
+     "t": "palavras",
+     "titulo": "Palavras que imitam sons",
+     "itens": [
+      "AU-AU",
+      "MIAU",
+      "MUUU",
+      "TIQUE-TAQUE",
+      "PLIC-PLOC",
+      "ATCHIM",
+      "TRIM-TRIM",
+      "TOC-TOC"
+     ]
+    },
+    {
+     "t": "frases",
+     "titulo": "Leia e marque quando conseguir",
+     "itens": [
+      "O CACHORRO FAZ AU-AU.",
+      "O RELÓGIO FAZ TIQUE-TAQUE.",
+      "TOC-TOC! QUEM ESTÁ NA PORTA?"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Que som faz o relógio?",
+     "alternativas": [
+      "MIAU",
+      "TIQUE-TAQUE",
+      "ATCHIM",
+      "MUUU"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quem faz ATCHIM?",
+     "alternativas": [
+      "Quem dorme",
+      "Quem canta",
+      "Quem espirra",
+      "Quem corre"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual som combina com a chuva caindo?",
+     "alternativas": [
+      "AU-AU",
+      "PLIC-PLOC",
+      "TRIM-TRIM",
+      "MIAU"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva o som que a vaca faz:",
+     "resposta": "MUUU (ou MU).",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Invente uma palavra para o som da campainha da sua casa:",
+     "resposta": "Resposta pessoal (exemplo: DIM-DOM).",
+     "linha": true
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe um animal e escreva, num balãozinho, o som que ele faz.",
+     "altura": 45
+    },
+    {
+     "t": "dica",
+     "texto": "Onomatopeias são palavras que imitam sons e aparecem muito em histórias em quadrinhos. Brinquem de fazer os sons com a voz e depois tentem escrever cada um. Para um som inventado, não existe um jeito só de escrever."
+    }
+   ],
+   "grupo": "leituras",
+   "turmas": [
+    "2º ano"
+   ]
+  },
+  {
+   "id": "nl17",
+   "colecao": "Nuvi Leituras",
+   "faixa": "Alfabetização · 2º ano",
+   "titulo": "Poema da Nuvi: versos, estrofes e rimas",
+   "resumo": "Ler um poema de três estrofes, contar versos e estrofes e encontrar as rimas.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "Lá no céu, bem lá no alto, / mora a Nuvi, tão fofinha. / Ela brinca, dá um salto / e passeia com a andorinha.",
+      "Quando o sol esquenta o chão, / ela chove de mansinho. / Molha a planta, o feijão / e a casinha do passarinho.",
+      "De noite, ela vai deitar / num colchão de estrela e lua. / Sonha que vai visitar / as crianças da sua rua."
+     ],
+     "titulo": "A Nuvi lá no alto"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantas estrofes tem o poema?",
+     "alternativas": [
+      "2",
+      "3",
+      "4",
+      "12"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantos versos tem cada estrofe?",
+     "alternativas": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual palavra rima com CHÃO?",
+     "alternativas": [
+      "MANSINHO",
+      "PLANTA",
+      "FEIJÃO",
+      "CASINHA"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Onde a Nuvi deita de noite?",
+     "resposta": "Num colchão de estrela e lua.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva a palavra do poema que rima com LUA:",
+     "resposta": "RUA",
+     "linha": true
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe a Nuvi dormindo no colchão de estrela e lua.",
+     "altura": 45
+    },
+    {
+     "t": "dica",
+     "texto": "No poema, as barras ( / ) separam os versos e cada parágrafo é uma estrofe. Leiam em voz alta, com calma, marcando as rimas com a voz. Depois, a criança lê uma estrofe e você lê a outra."
+    }
+   ],
+   "grupo": "leituras",
+   "turmas": [
+    "2º ano"
+   ]
+  },
+  {
+   "id": "nl18",
+   "colecao": "Nuvi Leituras",
+   "faixa": "Alfabetização · 1º e 2º ano",
+   "titulo": "Cantigas: Meu limão, meu limoeiro e Peixe vivo",
+   "resumo": "Ler e cantar duas cantigas populares do Brasil, achar palavras repetidas e localizar informações.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "Meu limão, meu limoeiro, / meu pé de jacarandá, / uma vez, tindolelê, / outra vez, tindolalá."
+     ],
+     "titulo": "Meu limão, meu limoeiro (cantiga popular)"
+    },
+    {
+     "t": "texto",
+     "paragrafos": [
+      "Como pode o peixe vivo / viver fora da água fria? / Como pode o peixe vivo / viver fora da água fria?",
+      "Como poderei viver, / como poderei viver / sem a tua, sem a tua, / sem a tua companhia?"
+     ],
+     "titulo": "Peixe vivo (cantiga popular)"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Na cantiga do limoeiro, que outra árvore aparece?",
+     "alternativas": [
+      "Mangueira",
+      "Jacarandá",
+      "Bananeira",
+      "Coqueiro"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual palavra inventada aparece na cantiga do limoeiro?",
+     "alternativas": [
+      "PIRULITO",
+      "TINDOLELÊ",
+      "BORBOLETA",
+      "CIRANDA"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Segundo a cantiga, o peixe vivo não consegue viver fora de quê?",
+     "resposta": "Da água fria.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva a pergunta que se repete na cantiga Peixe vivo:",
+     "resposta": "Como pode o peixe vivo viver fora da água fria?",
+     "linhas": 1
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe um peixe nadando na água fria e um limoeiro na beira do rio.",
+     "altura": 45
+    },
+    {
+     "t": "dica",
+     "texto": "Cantigas populares passam de geração em geração. Cante as duas com a criança e conte qual você cantava na infância. Mostre que nas cantigas alguns versos se repetem, e isso ajuda a ler e a decorar."
+    }
+   ],
+   "grupo": "leituras",
+   "turmas": [
+    "Alfabetização",
+    "1º ano",
+    "2º ano"
+   ]
+  },
+  {
+   "id": "nl19",
+   "colecao": "Nuvi Leituras",
+   "faixa": "Leitura · 3º ano",
+   "titulo": "Convite de aniversário",
+   "resumo": "Ler um convite, achar as informações principais (o quê, quando, onde e quem convida) e escrever um convite.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "Querida turma do 3º ano,",
+      "Vocês estão convidados para a festa de 8 anos da Helena!",
+      "Dia: sábado, 14 de março.",
+      "Horário: das 15h às 18h.",
+      "Local: salão do prédio, Rua das Acácias, 120.",
+      "Vai ter bolo de cenoura, brincadeiras e muita música.",
+      "Confirmem a presença com a mãe da Helena até quinta-feira.",
+      "Esperamos vocês!",
+      "Helena"
+     ],
+     "titulo": "Convite"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quem está fazendo aniversário?",
+     "alternativas": [
+      "A turma do 3º ano",
+      "A mãe da Helena",
+      "Helena",
+      "A professora"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Onde vai ser a festa?",
+     "alternativas": [
+      "Na escola",
+      "No salão do prédio, na Rua das Acácias, 120",
+      "No parque",
+      "Na casa da avó"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quanto tempo vai durar a festa?",
+     "alternativas": [
+      "1 hora",
+      "2 horas",
+      "3 horas",
+      "4 horas"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Até quando é preciso confirmar a presença?",
+     "resposta": "Até quinta-feira.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva um convite para uma festa ou um passeio. Diga o que é, o dia, o horário, o local e quem convida.",
+     "resposta": "Resposta pessoal: o convite deve ter destinatário, evento, data, horário, local e quem convida.",
+     "linhas": 4
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe o bolo de cenoura da festa da Helena.",
+     "altura": 45
+    },
+    {
+     "t": "dica",
+     "texto": "Todo convite responde a perguntas importantes: o quê, quando, onde e quem convida. Peça para a criança sublinhar cada informação com uma cor diferente. Depois, façam juntos um convite de verdade para um lanche em família."
+    }
+   ],
+   "grupo": "leituras",
+   "turmas": [
+    "3º ano"
+   ]
+  },
+  {
+   "id": "nl20",
+   "colecao": "Nuvi Leituras",
+   "faixa": "Alfabetização · 2º ano",
+   "titulo": "Texto para ler: a horta da escola",
+   "resumo": "Ler um texto curto do começo ao fim, localizar informações e dar uma opinião.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "A turma do 2º ano fez uma horta no pátio da escola.",
+      "Cada criança plantou uma semente. O Caíque plantou alface, a Luana plantou cenoura e o Bernardo plantou tomate.",
+      "Todos os dias, eles regavam a terra com um regador pequeno.",
+      "Depois de alguns dias, apareceram as primeiras folhinhas verdes.",
+      "No fim do mês, a turma colheu a alface e fez uma salada para o lanche. Todos acharam deliciosa."
+     ],
+     "titulo": "A horta da escola"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Onde a turma fez a horta?",
+     "alternativas": [
+      "No quintal de casa",
+      "No pátio da escola",
+      "Na praça",
+      "No sítio"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que a Luana plantou?",
+     "alternativas": [
+      "Alface",
+      "Tomate",
+      "Cenoura",
+      "Feijão"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que as crianças faziam todos os dias?",
+     "resposta": "Regavam a terra.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que a turma fez com a alface?",
+     "alternativas": [
+      "Vendeu na feira",
+      "Fez uma salada para o lanche",
+      "Deu para os coelhos",
+      "Guardou na geladeira"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Que planta você gostaria de plantar? Por quê?",
+     "resposta": "Resposta pessoal.",
+     "linhas": 2
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe a horta da escola com as plantas da turma.",
+     "altura": 45
+    },
+    {
+     "t": "dica",
+     "texto": "Leia o título e pergunte do que o texto vai falar antes de começar. Depois, a criança lê sozinha, uma frase por vez. Se der, plantem um feijão no algodão e acompanhem juntos o crescimento."
+    }
+   ],
+   "grupo": "leituras",
+   "turmas": [
+    "2º ano"
+   ]
+  },
+  {
+   "id": "nl21",
+   "colecao": "Nuvi Leituras",
+   "faixa": "Alfabetização · 2º ano",
+   "titulo": "Texto para ler: a feira de domingo",
+   "resumo": "Ler um texto curto, localizar informações e recontar a história na ordem certa.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "No domingo, a Rafaela foi à feira com o avô Severino.",
+      "A feira estava cheia de barracas coloridas.",
+      "Na barraca de frutas, eles compraram banana, laranja e abacaxi.",
+      "Na barraca de verduras, o avô escolheu couve e alface.",
+      "A Rafaela ajudou a carregar a sacola mais leve.",
+      "Antes de voltar, os dois tomaram um caldo de cana bem gelado."
+     ],
+     "titulo": "A feira de domingo"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Com quem a Rafaela foi à feira?",
+     "alternativas": [
+      "Com a mãe",
+      "Com o avô Severino",
+      "Com a professora",
+      "Sozinha"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quais frutas eles compraram?",
+     "resposta": "Banana, laranja e abacaxi.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que eles tomaram antes de voltar?",
+     "alternativas": [
+      "Suco de uva",
+      "Leite",
+      "Caldo de cana",
+      "Água de coco"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que aconteceu primeiro na história?",
+     "alternativas": [
+      "Tomaram caldo de cana",
+      "Compraram frutas",
+      "Escolheram couve e alface",
+      "Voltaram para casa"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva o nome de uma coisa que você compraria na feira:",
+     "resposta": "Resposta pessoal.",
+     "linha": true
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe uma barraca da feira cheia de frutas.",
+     "altura": 45
+    },
+    {
+     "t": "dica",
+     "texto": "Antes de ler, conversem sobre o que se vende numa feira. Depois da leitura, peça para a criança recontar a história na ordem: o que aconteceu primeiro, depois e no fim. Na próxima ida à feira ou ao mercado, deixe que ela leia as plaquinhas de preço."
+    }
+   ],
+   "grupo": "leituras",
+   "turmas": [
+    "2º ano"
+   ]
+  },
+  {
+   "id": "nl22",
+   "colecao": "Nuvi Leituras",
+   "faixa": "Leitura · 3º ano",
+   "titulo": "Carta para a vovó",
+   "resumo": "Ler uma carta pessoal, reconhecer as partes dela e escrever uma carta curta.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "Belém, 10 de maio.",
+      "Querida vovó Lourdes,",
+      "Estou com muita saudade da senhora e dos bolinhos de chuva que a gente fazia juntas.",
+      "Aqui em casa está tudo bem. Comecei a aprender flauta na escola e já sei tocar uma música inteira.",
+      "Na semana passada, o meu dente da frente caiu. Agora estou com um sorriso janelinha!",
+      "A mamãe disse que nas férias de julho vamos visitar a senhora. Vou levar a flauta para a senhora ouvir.",
+      "Um abraço bem apertado da sua neta,",
+      "Marília"
+     ],
+     "titulo": "Uma carta"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quem escreveu a carta?",
+     "alternativas": [
+      "A vovó Lourdes",
+      "A mamãe",
+      "A neta Marília",
+      "A professora"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Para quem é a carta?",
+     "resposta": "Para a vovó Lourdes.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Que instrumento Marília está aprendendo?",
+     "alternativas": [
+      "Violão",
+      "Flauta",
+      "Piano",
+      "Tambor"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "No texto, o que quer dizer sorriso janelinha?",
+     "alternativas": [
+      "Um sorriso com um dente faltando",
+      "Um sorriso perto da janela",
+      "Um sorriso muito grande",
+      "Um sorriso triste"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva uma carta curta para alguém de quem você sente saudade. Use local e data, saudação, mensagem, despedida e assinatura.",
+     "resposta": "Resposta pessoal: a carta deve ter local e data, saudação, mensagem, despedida e assinatura.",
+     "linhas": 4
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe a Marília tocando flauta para a vovó.",
+     "altura": 45
+    },
+    {
+     "t": "dica",
+     "texto": "A carta tem partes fixas: local e data, saudação, mensagem, despedida e assinatura. Peça para a criança circular cada parte com uma cor. Se der, escrevam e enviem uma carta ou uma mensagem de verdade para um parente."
+    }
+   ],
+   "grupo": "leituras",
+   "turmas": [
+    "3º ano"
+   ]
+  },
+  {
+   "id": "nl23",
+   "colecao": "Nuvi Leituras",
+   "faixa": "Leitura · 3º ano",
+   "titulo": "Notícia do jornal da escola",
+   "resumo": "Ler uma notícia, reconhecer a manchete e responder o quê, quem, quando e onde.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "Alunos plantam 30 árvores na praça do bairro",
+      "Na manhã da última sexta-feira, os alunos do 3º ano da Escola Municipal Jardim das Flores plantaram 30 mudas de árvores na praça do bairro.",
+      "A atividade fez parte do projeto Bairro Mais Verde, criado pela professora Débora.",
+      "As crianças cavaram os buracos com a ajuda de funcionários da prefeitura e de familiares. Cada aluno ficou responsável por regar uma muda durante o mês.",
+      "“Agora a praça vai ter mais sombra e mais passarinhos”, disse a aluna Lívia, de 8 anos.",
+      "O próximo passo do projeto será colocar placas com o nome de cada árvore."
+     ],
+     "titulo": "Jornal da escola"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual é a manchete, isto é, o título da notícia?",
+     "resposta": "Alunos plantam 30 árvores na praça do bairro.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantas mudas foram plantadas?",
+     "alternativas": [
+      "13",
+      "20",
+      "30",
+      "300"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quem criou o projeto Bairro Mais Verde?",
+     "alternativas": [
+      "A aluna Lívia",
+      "A professora Débora",
+      "A prefeitura",
+      "Os familiares"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quando as árvores foram plantadas?",
+     "alternativas": [
+      "No domingo à tarde",
+      "Na manhã da última sexta-feira",
+      "Nas férias",
+      "À noite"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Para que serve uma notícia?",
+     "alternativas": [
+      "Para contar um fato que aconteceu de verdade",
+      "Para ensinar uma receita",
+      "Para convidar para uma festa",
+      "Para contar uma história inventada"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe a praça do bairro com as árvores novas.",
+     "altura": 45
+    },
+    {
+     "t": "dica",
+     "texto": "A notícia conta um fato e responde a perguntas: o quê, quem, quando, onde e como. Releia o texto procurando cada resposta. Se tiverem um jornal em casa, leiam juntos uma manchete e conversem sobre ela."
+    }
+   ],
+   "grupo": "leituras",
+   "turmas": [
+    "3º ano"
+   ]
+  },
+  {
+   "id": "nl24",
+   "colecao": "Nuvi Leituras",
+   "faixa": "Leitura · 3º ano",
+   "titulo": "Texto informativo: as abelhas",
+   "resumo": "Ler um texto informativo, localizar informações e entender a palavra polinização pelo texto.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "Muitas espécies de abelhas vivem em grupos, numa casa chamada colmeia.",
+      "Numa colmeia há uma rainha, que bota os ovos, e muitas operárias, que trabalham o tempo todo.",
+      "As operárias voam de flor em flor para buscar o néctar, um líquido doce. Com o néctar, elas fabricam o mel.",
+      "Quando pousam nas flores, as abelhas levam o pólen de uma flor para outra. Isso ajuda as plantas a formar frutos e sementes. Esse trabalho se chama polinização.",
+      "Sem as abelhas, muitas frutas que comemos ficariam mais difíceis de produzir. Por isso, é importante proteger as abelhas e as plantas floridas."
+     ],
+     "titulo": "As abelhas"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Como se chama a casa onde muitas abelhas vivem?",
+     "alternativas": [
+      "Ninho",
+      "Colmeia",
+      "Toca",
+      "Formigueiro"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que a abelha rainha faz?",
+     "alternativas": [
+      "Fabrica o mel",
+      "Busca néctar",
+      "Bota os ovos",
+      "Protege as flores"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Com o que as abelhas fabricam o mel?",
+     "resposta": "Com o néctar das flores.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que é polinização, segundo o texto?",
+     "resposta": "É quando as abelhas levam o pólen de uma flor para outra, o que ajuda as plantas a formar frutos e sementes.",
+     "linhas": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Para que serve este texto?",
+     "alternativas": [
+      "Para contar uma história inventada",
+      "Para informar sobre as abelhas",
+      "Para ensinar uma brincadeira",
+      "Para convidar para uma festa"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe uma abelha pousada numa flor.",
+     "altura": 45
+    },
+    {
+     "t": "dica",
+     "texto": "Textos informativos explicam assuntos de verdade. Antes de ler, pergunte o que a criança já sabe sobre abelhas. Depois, peça para ela grifar uma informação nova. Lembre que abelhas devem ser observadas de longe, sem mexer nelas."
+    }
+   ],
+   "grupo": "leituras",
+   "turmas": [
+    "3º ano"
+   ]
+  },
+  {
+   "id": "nl25",
+   "colecao": "Nuvi Leituras",
+   "faixa": "Leitura · 3º ano",
+   "titulo": "Poema: A chuva no telhado",
+   "resumo": "Ler um poema com rimas e sons de chuva, contar estrofes e versos e perceber uma comparação.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "A chuva chegou cantando / no telhado da cozinha: / plic, ploc, vai batucando / feito banda pequenininha.",
+      "O gato espia da janela, / o cachorro foi dormir, / a vovó mexe a panela / e a casa começa a sorrir.",
+      "Quando a chuva vai embora, / fica um cheiro de chão molhado, / e o sol, que estava lá fora, / volta e pinta tudo dourado."
+     ],
+     "titulo": "A chuva no telhado"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantas estrofes e quantos versos tem o poema?",
+     "resposta": "3 estrofes e 12 versos (4 em cada estrofe).",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Que palavras do poema imitam o som da chuva?",
+     "alternativas": [
+      "Miau, au-au",
+      "Plic, ploc",
+      "Tique-taque",
+      "Trim-trim"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Com o que o poema compara o barulho da chuva?",
+     "alternativas": [
+      "Com um trovão",
+      "Com um gato",
+      "Com uma banda pequenininha",
+      "Com uma panela"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual palavra rima com JANELA?",
+     "alternativas": [
+      "DORMIR",
+      "PANELA",
+      "GATO",
+      "SORRIR"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que acontece quando a chuva vai embora?",
+     "resposta": "Fica um cheiro de chão molhado, e o sol volta e deixa tudo dourado.",
+     "linhas": 2
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe a casa do poema num dia de chuva.",
+     "altura": 45
+    },
+    {
+     "t": "dica",
+     "texto": "Leia o poema em voz alta duas vezes: uma devagar e outra com ritmo, batucando na mesa no plic, ploc. Mostre que as barras ( / ) separam os versos e que cada parágrafo é uma estrofe. Depois, a criança pode inventar mais uma estrofe."
+    }
+   ],
+   "grupo": "leituras",
+   "turmas": [
+    "3º ano"
+   ]
   },
   {
    "colecao": "Nuvi Livros",
@@ -5759,33 +7935,33 @@
   {
    "colecao": "Nuvi Livros",
    "faixa": "Leitura · 3º ao 5º ano",
-   "titulo": "O cachorro Bidu e o dia da mudança",
+   "titulo": "O cachorro Feijão e o dia da mudança",
    "resumo": "Um cachorro fica triste com a mudança de casa e faz um novo amigo no prédio.",
    "blocos": [
     {
      "t": "texto",
      "titulo": null,
      "paragrafos": [
-      "Bidu era um cachorro caramelo de orelhas caídas e rabo sempre em movimento.",
+      "Feijão era um cachorro caramelo de orelhas caídas e rabo sempre em movimento.",
       "Ele morava numa casa com quintal, mas, certa manhã, a casa ficou cheia de caixas.",
-      "“Vamos nos mudar para um apartamento”, disse o pai de Bidu, o Henrique.",
-      "Bidu não entendeu muito bem, mas percebeu que o quintal ficaria para trás. Seu rabo parou de balançar.",
-      "No caminhão da mudança, ele foi sentado no colo da Marina, a dona dele, olhando a rua passar pela janela.",
+      "“Vamos nos mudar para um apartamento”, disse o seu Henrique, pai da Marina.",
+      "Feijão não entendeu muito bem, mas percebeu que o quintal ficaria para trás. Seu rabo parou de balançar.",
+      "No caminhão da mudança, Feijão foi sentado no colo da Marina, a dona dele, olhando a rua passar pela janela.",
       "O apartamento era no terceiro andar. Tinha um corredor comprido, uma sala pequena e uma varanda.",
-      "Bidu cheirou cada canto e deitou perto da porta, de cabeça baixa.",
+      "Feijão cheirou cada canto e deitou perto da porta, de cabeça baixa.",
       "À tarde, ouviu um barulhinho do outro lado do corredor. Era um arranhado, nhec, nhec, nhec.",
-      "A porta da frente se abriu um pouco e apareceu uma gata cinza, de olhos verdes.",
+      "A porta do apartamento da frente se abriu um pouco e apareceu uma gata cinza, de olhos verdes.",
       "“Eu sou a Pérola”, miou ela. “Moro aqui há muito tempo. Quer conhecer o prédio?”",
-      "Bidu hesitou, mas foi atrás dela. Passaram pela escada, pelo jardim da entrada e pela lavanderia.",
-      "No jardim, Bidu descobriu uma grama macia e um canto cheio de borboletas.",
+      "Feijão hesitou, mas foi atrás dela. Passaram pela escada, pelo jardim da entrada e pela lavanderia.",
+      "No jardim, Feijão descobriu uma grama macia e um canto cheio de borboletas.",
       "“Aqui também dá para correr!”, latiu ele, e seu rabo voltou a balançar.",
-      "Todas as tardes, Bidu e Pérola passaram a explorar o prédio juntos.",
-      "Na hora de dormir, Bidu se deitou na caminha nova e pensou: “Casa nova é diferente, mas amigo novo faz tudo ficar bom.”"
+      "Todas as tardes, Feijão e Pérola passaram a explorar o prédio juntos.",
+      "Na hora de dormir, Feijão se deitou na caminha nova e pensou: “Casa nova é diferente, mas amigo novo faz tudo ficar bom.”"
      ]
     },
     {
      "t": "questao",
-     "enunciado": "Por que o rabo de Bidu parou de balançar?",
+     "enunciado": "Por que o rabo de Feijão parou de balançar?",
      "alternativas": [
       "Ele estava com fome",
       "Ele ficou triste com a mudança",
@@ -5808,7 +7984,18 @@
     },
     {
      "t": "questao",
-     "enunciado": "O que Bidu descobriu no jardim do prédio?",
+     "enunciado": "Em que andar ficava o apartamento novo?",
+     "alternativas": [
+      "No primeiro",
+      "No segundo",
+      "No terceiro",
+      "No décimo"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que Feijão descobriu no jardim do prédio?",
      "resposta": "Grama macia e borboletas.",
      "linha": true
     },
@@ -5820,7 +8007,7 @@
     },
     {
      "t": "desenho",
-     "enunciado": "Desenhe o Bidu e a Pérola no jardim do prédio.",
+     "enunciado": "Desenhe o Feijão e a Pérola no jardim do prédio.",
      "altura": 55
     }
    ],
@@ -6215,33 +8402,33 @@
   {
    "colecao": "Nuvi Livros",
    "faixa": "Leitura · 3º ao 5º ano",
-   "titulo": "O gato Mingau e o telhado",
-   "resumo": "Um gato curioso fica preso no telhado e os vizinhos se unem para ajudá-lo.",
+   "titulo": "O gato Algodão e o telhado",
+   "resumo": "Um gato curioso fica preso no telhado e os vizinhos se unem para ajudá-lo com segurança.",
    "blocos": [
     {
      "t": "texto",
      "titulo": null,
      "paragrafos": [
-      "Mingau era um gato branco, de patas macias e olhos curiosos.",
+      "Algodão era o gato do Pedro: branco, de patas macias e olhos curiosos.",
       "Todo dia, ele passeava pelo muro do quintal e olhava para cima, onde os pássaros pousavam no telhado.",
       "“Um dia eu subo lá”, pensava. “Deve ter uma vista incrível.”",
-      "Numa tarde de sol, Mingau esticou as patas, deu um impulso e subiu, de muro em muro, até o telhado da casa vizinha.",
+      "Numa tarde de sol, Algodão esticou as patas, deu um impulso e subiu, de muro em muro, até o telhado da casa vizinha.",
       "A vista era mesmo linda. Dava para ver a rua inteira, as árvores e as nuvens bem de perto.",
-      "Mas, na hora de descer, Mingau olhou para baixo e sentiu um frio na barriga. Estava muito alto.",
+      "Mas, na hora de descer, Algodão olhou para baixo e sentiu um frio na barriga. Estava muito alto.",
       "“Miau! Miau!”, chamou ele, com a voz fininha.",
-      "O som chegou até a janela da dona Olga, que olhou para cima e viu o gatinho preso.",
-      "“Tadinho do Mingau!”, exclamou ela. Chamou o seu Lúcio, que tinha uma escada grande.",
-      "Seu Lúcio posicionou a escada com cuidado. A vizinha Marta segurou a base para ela não escorregar.",
-      "O filho da dona Olga, o Pedro, subiu devagar e estendeu a mão para o gato.",
-      "Mingau hesitou, mas confiou e pulou nos braços do menino.",
-      "Todos aplaudiram quando Pedro desceu com o gatinho no colo.",
-      "Naquela noite, Mingau dormiu no sofá, cercado de carinho, e sonhou com nuvens.",
+      "O som chegou até a janela da dona Olga, a mãe do Pedro, que olhou para cima e viu o gatinho preso.",
+      "“Tadinho do Algodão!”, exclamou ela. E chamou o seu Lúcio, o vizinho, que tinha uma escada grande.",
+      "Seu Lúcio posicionou a escada com cuidado, e a vizinha Marta segurou a base para ela não escorregar.",
+      "Pedro ficou lá embaixo, chamando o gato com voz calma: “Vem, Algodão, está tudo bem.”",
+      "Seu Lúcio subiu devagar e estendeu os braços. Algodão hesitou, mas ouviu a voz do Pedro, confiou e pulou no colo do vizinho.",
+      "Todos aplaudiram quando seu Lúcio desceu e entregou o gatinho ao Pedro.",
+      "Naquela noite, Algodão dormiu no sofá, cercado de carinho, e sonhou com nuvens.",
       "A partir daquele dia, ele continuou olhando para o telhado, mas só de longe, do muro do quintal."
      ]
     },
     {
      "t": "questao",
-     "enunciado": "Aonde Mingau queria subir?",
+     "enunciado": "Aonde Algodão queria subir?",
      "alternativas": [
       "Na árvore",
       "No telhado",
@@ -6253,7 +8440,7 @@
     },
     {
      "t": "questao",
-     "enunciado": "Quem ajudou a descer Mingau?",
+     "enunciado": "Quem ajudou Algodão a descer?",
      "alternativas": [
       "Os vizinhos",
       "Os bombeiros",
@@ -6264,7 +8451,18 @@
     },
     {
      "t": "questao",
-     "enunciado": "Por que Mingau ficou preso no telhado?",
+     "enunciado": "Quem subiu a escada para buscar o gato?",
+     "alternativas": [
+      "Pedro",
+      "Seu Lúcio",
+      "Dona Olga",
+      "Marta"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Por que Algodão ficou preso no telhado?",
      "resposta": "Porque olhou para baixo, sentiu medo e achou que estava muito alto.",
      "linha": true
     },
@@ -6276,7 +8474,7 @@
     },
     {
      "t": "desenho",
-     "enunciado": "Desenhe o Mingau no telhado e os vizinhos com a escada.",
+     "enunciado": "Desenhe o Algodão no telhado e os vizinhos com a escada.",
      "altura": 55
     }
    ],
@@ -6443,20 +8641,20 @@
   {
    "colecao": "Nuvi Livros",
    "faixa": "Leitura · 1º e 2º ano",
-   "titulo": "A Nuvi e o guarda-chuva amarelo",
-   "resumo": "A Nuvi encontra um guarda-chuva amarelo e descobre para que ele serve.",
+   "titulo": "O guarda-chuva esquecido na praça",
+   "resumo": "A Nuvi encontra um guarda-chuva esquecido e descobre para que ele serve.",
    "blocos": [
     {
      "t": "texto",
      "titulo": null,
      "paragrafos": [
-      "A Nuvi viu um guarda-chuva amarelo no chão.",
+      "A Nuvi viu um guarda-chuva verde no chão da praça.",
       "“O que é isso?”, perguntou a Nuvi.",
-      "Era do Davi. Ele tinha esquecido o guarda-chuva na praça.",
-      "De repente, começou a chover. Plic, plic, plic!",
-      "A Nuvi chovia e o Davi corria, sem guarda-chuva.",
-      "A Nuvi entendeu: o guarda-chuva era para o Davi.",
-      "Ela soprou o guarda-chuva até as mãos dele.",
+      "Era do Davi. Ele tinha esquecido o guarda-chuva perto do banco.",
+      "De repente, a Nuvi começou a chover. Plic, plic, plic!",
+      "Lá na rua, o Davi corria, todo molhado.",
+      "A Nuvi entendeu: o guarda-chuva servia para o Davi não se molhar.",
+      "Ela soprou um ventinho, e o guarda-chuva rolou até os pés dele.",
       "Davi abriu o guarda-chuva e sorriu. A Nuvi sorriu também."
      ]
     },
@@ -6466,8 +8664,8 @@
      "itens": [
       "NUVI",
       "CHUVA",
-      "AMARELO",
-      "PRAÇA"
+      "PRAÇA",
+      "BANCO"
      ]
     },
     {
@@ -6475,8 +8673,8 @@
      "enunciado": "De que cor era o guarda-chuva?",
      "alternativas": [
       "Azul",
-      "Amarelo",
       "Verde",
+      "Amarelo",
       "Vermelho"
      ],
      "correta": 1,
@@ -6486,27 +8684,28 @@
      "t": "questao",
      "enunciado": "Quem esqueceu o guarda-chuva?",
      "alternativas": [
-      "Davi",
-      "Nuvi",
+      "A Nuvi",
       "A professora",
+      "Davi",
       "O vento"
      ],
-     "correta": 0
+     "correta": 2
     },
     {
      "t": "questao",
-     "enunciado": "O que a Nuvi fez com o guarda-chuva?",
-     "alternativas": [
-      "Escondeu",
-      "Soprou até as mãos do Davi",
-      "Rasgou",
-      "Jogou fora"
-     ],
-     "correta": 1
+     "enunciado": "O que a Nuvi fez para ajudar o Davi?",
+     "resposta": "Soprou um ventinho, e o guarda-chuva rolou até os pés dele.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Para que serve um guarda-chuva?",
+     "resposta": "Para proteger da chuva, para a gente não se molhar.",
+     "linha": true
     },
     {
      "t": "desenho",
-     "enunciado": "Desenhe o Davi com o guarda-chuva amarelo.",
+     "enunciado": "Desenhe o Davi com o guarda-chuva verde.",
      "altura": 55
     }
    ],
@@ -6936,35 +9135,41 @@
      "t": "questao",
      "enunciado": "Quem era o Nino?",
      "alternativas": [
-      "Um peixe",
       "Um sapo",
+      "Um peixe",
       "Um pato",
       "Um gato"
      ],
-     "correta": 0,
+     "correta": 1,
      "titulo": "Vamos conversar?"
     },
     {
      "t": "questao",
      "enunciado": "Onde estava a tartaruga Tuca?",
      "alternativas": [
-      "Em cima da pedra",
       "Na areia",
       "Na água",
+      "Em cima da pedra",
       "Na grama"
      ],
-     "correta": 0
+     "correta": 2
     },
     {
      "t": "questao",
      "enunciado": "O que Tuca fazia na pedra?",
      "alternativas": [
-      "Tomava sol e contava histórias",
       "Cantava",
       "Pescava",
-      "Dormia"
+      "Dormia",
+      "Tomava sol e contava histórias"
      ],
-     "correta": 0
+     "correta": 3
+    },
+    {
+     "t": "questao",
+     "enunciado": "Como você faz um amigo novo?",
+     "resposta": "Resposta pessoal.",
+     "linhas": 2
     },
     {
      "t": "desenho",
@@ -6983,7 +9188,7 @@
    "colecao": "Nuvi Livros",
    "faixa": "Leitura · 1º e 2º ano",
    "titulo": "A vaca Mimosa e o capim",
-   "resumo": "A vaca Mimosa procura o capim mais gostoso do pasto.",
+   "resumo": "A vaca Mimosa procura capim verde num dia seco e encontra um lugar novo no pasto.",
    "blocos": [
     {
      "t": "texto",
@@ -6991,12 +9196,12 @@
      "paragrafos": [
       "A vaca Mimosa vivia no pasto.",
       "Ela adorava comer capim.",
-      "Mimosa procurou o capim mais verde.",
-      "Achou um capim alto e cheiroso.",
-      "“Muuu!”, disse ela, feliz.",
-      "Mimosa comeu o capim e bebeu água.",
+      "Mas, naquele dia, o capim perto da porteira estava seco.",
+      "Mimosa andou devagar até a beira do riacho.",
+      "Lá achou um capim verde, alto e cheiroso.",
+      "“Muuu!”, disse ela, feliz. Comeu o capim e bebeu água fresquinha.",
       "À tarde, deitou na sombra da árvore.",
-      "Dormiu com a barriga cheia."
+      "Dormiu com a barriga cheia, sonhando com capim verdinho."
      ]
     },
     {
@@ -7005,7 +9210,7 @@
      "itens": [
       "VACA",
       "CAPIM",
-      "PASTO",
+      "RIACHO",
       "SOMBRA"
      ]
     },
@@ -7013,35 +9218,41 @@
      "t": "questao",
      "enunciado": "Onde vivia a vaca Mimosa?",
      "alternativas": [
-      "No pasto",
       "Na cidade",
+      "No pasto",
       "No mar",
       "Na escola"
      ],
-     "correta": 0,
+     "correta": 1,
      "titulo": "Vamos conversar?"
     },
     {
      "t": "questao",
-     "enunciado": "O que Mimosa mais gostava de comer?",
+     "enunciado": "Como estava o capim perto da porteira?",
      "alternativas": [
-      "Capim",
-      "Pão",
-      "Fruta",
-      "Bolo"
+      "Verde",
+      "Molhado",
+      "Seco",
+      "Florido"
      ],
-     "correta": 0
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Onde Mimosa achou capim verde?",
+     "resposta": "Na beira do riacho.",
+     "linha": true
     },
     {
      "t": "questao",
      "enunciado": "O que Mimosa fez à tarde?",
      "alternativas": [
-      "Deitou na sombra",
       "Foi nadar",
       "Correu",
-      "Pulou"
+      "Pulou",
+      "Deitou na sombra da árvore"
      ],
-     "correta": 0
+     "correta": 3
     },
     {
      "t": "desenho",
@@ -7090,35 +9301,41 @@
      "t": "questao",
      "enunciado": "De que cor era o balão da Bia?",
      "alternativas": [
-      "Azul",
       "Rosa",
       "Verde",
+      "Azul",
       "Amarelo"
      ],
-     "correta": 0,
+     "correta": 2,
      "titulo": "Vamos conversar?"
     },
     {
      "t": "questao",
      "enunciado": "O que fez o balão escapar?",
      "alternativas": [
-      "O vento",
       "A chuva",
+      "O vento",
       "O sol",
       "O gato"
      ],
-     "correta": 0
+     "correta": 1
     },
     {
      "t": "questao",
      "enunciado": "Quem entregou o balão para a Bia?",
      "alternativas": [
-      "A Nuvi",
       "O pai",
       "A professora",
-      "O vento"
+      "O vento",
+      "A Nuvi"
      ],
-     "correta": 0
+     "correta": 3
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que a Bia fez para o balão não fugir de novo?",
+     "resposta": "Amarrou o balão no pulso.",
+     "linha": true
     },
     {
      "t": "desenho",
@@ -7167,35 +9384,41 @@
      "t": "questao",
      "enunciado": "Como estava o dia?",
      "alternativas": [
+      "De chuva forte",
       "De sol",
       "De neve",
-      "De chuva forte",
       "De noite"
      ],
-     "correta": 0,
+     "correta": 1,
      "titulo": "Vamos conversar?"
     },
     {
      "t": "questao",
      "enunciado": "O que apareceu quando a Nuvi soltou umas gotinhas?",
      "alternativas": [
-      "Um arco-íris",
       "Uma estrela",
       "Um pássaro",
+      "Um arco-íris",
       "Uma lua"
      ],
-     "correta": 0
+     "correta": 2
     },
     {
      "t": "questao",
      "enunciado": "Quem disse “Olá, Nuvi!”?",
      "alternativas": [
-      "O sol",
       "O mar",
       "O vento",
-      "Um pássaro"
+      "Um pássaro",
+      "O sol"
      ],
-     "correta": 0
+     "correta": 3
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que a Nuvi viu brilhando lá embaixo?",
+     "resposta": "O mar.",
+     "linha": true
     },
     {
      "t": "desenho",
@@ -7365,14 +9588,14 @@
   {
    "colecao": "Nuvi Livros",
    "faixa": "Leitura · 3º ao 5º ano",
-   "titulo": "A formiguinha Lúcia e a folha gigante",
+   "titulo": "Lúcia, a formiga que não queria ajuda",
    "resumo": "Uma formiga e suas amigas aprendem que o trabalho em equipe vence o que parece impossível.",
    "blocos": [
     {
      "t": "texto",
      "titulo": null,
      "paragrafos": [
-      "Lúcia era a formiguinha mais pequena do formigueiro, mas também a mais teimosa.",
+      "Lúcia era a menor formiguinha do formigueiro, mas também a mais teimosa.",
       "Certa manhã, ela encontrou uma folha de bananeira enorme, caída no chão da floresta.",
       "“Vou levar essa folha para casa sozinha!”, anunciou, estufando o peito.",
       "Puxou, empurrou, tentou levantar. A folha nem se mexeu.",
@@ -7417,6 +9640,17 @@
      "enunciado": "Para que a folha serviu no formigueiro?",
      "resposta": "Serviu de teto para o novo salão.",
      "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantas formigas ajudaram a Lúcia a carregar a folha?",
+     "alternativas": [
+      "3",
+      "10",
+      "13",
+      "15"
+     ],
+     "correta": 2
     },
     {
      "t": "questao",
@@ -7828,21 +10062,21 @@
      "t": "texto",
      "titulo": null,
      "paragrafos": [
-      "O mercadinho da dona Rita ficava na esquina da rua do Caio, de nove anos.",
-      "Toda tarde, depois da escola, Caio ia lá comprar pão para a avó.",
+      "O mercadinho da dona Rita ficava na esquina da rua do Ícaro, de nove anos.",
+      "Toda tarde, depois da escola, Ícaro ia lá comprar pão para a avó.",
       "Dona Rita atendia todo mundo com um sorriso e conhecia cada cliente pelo nome.",
-      "Naquele dia, Caio entregou uma nota de dez reais para pagar o pão, que custava seis.",
+      "Naquele dia, Ícaro entregou uma nota de dez reais para pagar o pão, que custava seis.",
       "Dona Rita, distraída, conversando com outra cliente, devolveu um troco de dez reais em vez de quatro.",
-      "Caio guardou o dinheiro no bolso e saiu, mas caminhou devagar pela calçada.",
+      "Ícaro guardou o dinheiro no bolso e saiu, mas caminhou devagar pela calçada.",
       "“Será que ela errou?”, pensou ele, contando as moedas e notas. Eram seis reais a mais.",
       "Por um instante, imaginou o que faria com o dinheiro: comprar figurinhas, balas, um brinquedo.",
       "Mas lembrou-se da avó dizendo: “Dinheiro que não é nosso pesa no bolso.”",
-      "Caio deu meia-volta e voltou ao mercado, quase correndo.",
+      "Ícaro deu meia-volta e voltou ao mercado, quase correndo.",
       "“Dona Rita, a senhora me deu troco a mais”, disse ele, estendendo as notas.",
-      "A mercadinha arregalou os olhos, conferiu o caixa e viu que era verdade.",
-      "“Obrigada, Caio!”, exclamou ela, emocionada. “Poucas pessoas fariam isso.”",
+      "Dona Rita arregalou os olhos, conferiu o caixa e viu que era verdade.",
+      "“Obrigada, Ícaro!”, exclamou ela, emocionada. “Poucas pessoas fariam isso.”",
       "Como agradecimento, ela deu a ele um bombom e um abraço apertado.",
-      "Caminhando para casa, Caio sentiu o coração leve. Aquele bombom tinha o melhor gosto do mundo."
+      "Caminhando para casa, Ícaro sentiu o coração leve. Aquele bombom tinha o melhor gosto do mundo."
      ]
     },
     {
@@ -7859,7 +10093,18 @@
     },
     {
      "t": "questao",
-     "enunciado": "O que Caio fez ao perceber o troco a mais?",
+     "enunciado": "Quanto Ícaro deveria ter recebido de troco?",
+     "alternativas": [
+      "Quatro reais",
+      "Dois reais",
+      "Seis reais",
+      "Dez reais"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que Ícaro fez ao perceber o troco a mais?",
      "alternativas": [
       "Ficou com o dinheiro",
       "Voltou e devolveu",
@@ -7870,7 +10115,7 @@
     },
     {
      "t": "questao",
-     "enunciado": "Quantos reais a mais Caio recebeu de troco?",
+     "enunciado": "Quantos reais a mais Ícaro recebeu de troco?",
      "resposta": "Seis reais.",
      "linha": true
     },
@@ -7882,7 +10127,7 @@
     },
     {
      "t": "desenho",
-     "enunciado": "Desenhe o Caio entregando o dinheiro para dona Rita.",
+     "enunciado": "Desenhe o Ícaro entregando o dinheiro para dona Rita.",
      "altura": 55
     }
    ],
@@ -8425,6 +10670,1861 @@
    ],
    "id": "nv384",
    "grupo": "livros"
+  },
+  {
+   "id": "nh01",
+   "colecao": "Nuvi Livros",
+   "faixa": "Leitura · 1º e 2º ano",
+   "titulo": "A Nuvi e o varal de roupas",
+   "resumo": "A Nuvi para na frente do sol sem perceber e aprende a reparar nos outros.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "Era um dia de sol, e a dona Cida estendeu a roupa no varal.",
+      "A Nuvi passou por cima do quintal e parou para descansar.",
+      "Ela ficou bem na frente do sol. O quintal ficou todo na sombra.",
+      "“Ué, a roupa não seca!”, disse a dona Cida, olhando para o céu.",
+      "O menino Tião apontou: “É a Nuvi! Ela está tampando o sol.”",
+      "A Nuvi ouviu e ficou vermelhinha de vergonha.",
+      "Ela andou um pouquinho para o lado, e o sol voltou a brilhar.",
+      "No fim da tarde, a roupa estava sequinha. A dona Cida acenou: “Obrigada, Nuvi!”"
+     ]
+    },
+    {
+     "t": "palavras",
+     "titulo": "Palavras da história",
+     "itens": [
+      "VARAL",
+      "ROUPA",
+      "SOL",
+      "SOMBRA"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Por que a roupa não secava?",
+     "alternativas": [
+      "Porque estava chovendo",
+      "Porque a Nuvi tampava o sol",
+      "Porque era noite",
+      "Porque o varal caiu"
+     ],
+     "correta": 1,
+     "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quem percebeu que era a Nuvi?",
+     "alternativas": [
+      "A dona Cida",
+      "O menino Tião",
+      "O gato",
+      "A vizinha"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que a Nuvi fez para ajudar?",
+     "resposta": "Andou um pouquinho para o lado e deixou o sol brilhar.",
+     "linha": true
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe o varal com a roupa secando ao sol.",
+     "altura": 55
+    }
+   ],
+   "grupo": "livros",
+   "turmas": [
+    "1º ano",
+    "2º ano"
+   ]
+  },
+  {
+   "id": "nh02",
+   "colecao": "Nuvi Livros",
+   "faixa": "Leitura · 1º e 2º ano",
+   "titulo": "O feijão da Malu",
+   "resumo": "A Malu planta um feijão no algodão e aprende a esperar.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "A Malu ganhou um feijão da professora.",
+      "Ela colocou o feijão num copo com algodão molhado.",
+      "Todo dia, a Malu olhava o copo. Nada!",
+      "“Quando ele vai crescer?”, perguntou ela à mãe.",
+      "“Tenha paciência. E não esqueça de molhar o algodão”, disse a mãe.",
+      "Um dia, a Malu acordou e viu uma raiz branquinha.",
+      "Depois apareceram um caule e duas folhinhas verdes.",
+      "A Malu bateu palmas: “Meu feijão nasceu!”"
+     ]
+    },
+    {
+     "t": "palavras",
+     "titulo": "Palavras da história",
+     "itens": [
+      "FEIJÃO",
+      "COPO",
+      "ALGODÃO",
+      "FOLHA"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Onde a Malu colocou o feijão?",
+     "alternativas": [
+      "Na terra do quintal",
+      "Num copo com algodão molhado",
+      "Na geladeira",
+      "Numa panela"
+     ],
+     "correta": 1,
+     "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que apareceu primeiro?",
+     "alternativas": [
+      "Uma flor",
+      "Duas folhinhas",
+      "Uma raiz branquinha",
+      "Um fruto"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que a mãe pediu para a Malu ter?",
+     "resposta": "Paciência (e não esquecer de molhar o algodão).",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Você já plantou alguma coisa? O que foi?",
+     "resposta": "Resposta pessoal.",
+     "linhas": 2
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe o feijão da Malu com as duas folhinhas.",
+     "altura": 55
+    }
+   ],
+   "grupo": "livros",
+   "turmas": [
+    "1º ano",
+    "2º ano"
+   ]
+  },
+  {
+   "id": "nh03",
+   "colecao": "Nuvi Livros",
+   "faixa": "Leitura · 1º e 2º ano",
+   "titulo": "O banho do cachorro Paçoca",
+   "resumo": "O Gael inventa um jeito divertido de dar banho no cachorro que fugia da água.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "O cachorro Paçoca adorava brincar na terra.",
+      "Um dia, ele voltou para casa todo sujo de lama.",
+      "“Hora do banho!”, disse o Gael, com a bacia cheia de água.",
+      "Paçoca correu e se escondeu atrás do sofá.",
+      "O Gael teve uma ideia: jogou a bolinha amarela dentro da bacia.",
+      "Paçoca pulou atrás da bolinha. Tchibum!",
+      "Com espuma e água morninha, o Gael lavou o amigo.",
+      "Paçoca saiu cheiroso, se sacudiu todo e molhou o Gael. Os dois riram juntos."
+     ]
+    },
+    {
+     "t": "palavras",
+     "titulo": "Palavras da história",
+     "itens": [
+      "CACHORRO",
+      "LAMA",
+      "BANHO",
+      "ESPUMA"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Por que o Paçoca precisava de banho?",
+     "alternativas": [
+      "Estava com calor",
+      "Estava sujo de lama",
+      "Era aniversário dele",
+      "Ia passear"
+     ],
+     "correta": 1,
+     "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Onde o Paçoca se escondeu?",
+     "alternativas": [
+      "Atrás do sofá",
+      "Debaixo da cama",
+      "No quintal",
+      "Na caixa"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Como o Gael fez o Paçoca entrar na bacia?",
+     "resposta": "Jogou a bolinha amarela dentro da bacia.",
+     "linha": true
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe o Paçoca na bacia, cheio de espuma.",
+     "altura": 55
+    }
+   ],
+   "grupo": "livros",
+   "turmas": [
+    "1º ano",
+    "2º ano"
+   ]
+  },
+  {
+   "id": "nh04",
+   "colecao": "Nuvi Livros",
+   "faixa": "Leitura · 1º e 2º ano",
+   "titulo": "A abelha Zuzu e a flor fechada",
+   "resumo": "A abelha Zuzu quer néctar bem cedo e aprende que cada coisa tem a sua hora.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "Bem cedinho, a abelha Zuzu saiu da colmeia.",
+      "Ela voou até a flor amarela do jardim.",
+      "Mas a flor ainda estava fechada.",
+      "“Abre, flor! Eu quero néctar!”, zumbiu a Zuzu.",
+      "A joaninha Tetê disse: “Calma, Zuzu. Esta flor abre quando o sol esquenta.”",
+      "A Zuzu sentou numa folha e esperou.",
+      "O sol subiu, e a flor abriu as pétalas devagar.",
+      "A Zuzu tomou o néctar e disse: “Valeu a pena esperar!”"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que a Zuzu queria da flor?",
+     "alternativas": [
+      "Néctar",
+      "Água",
+      "Uma folha",
+      "Sombra"
+     ],
+     "correta": 0,
+     "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quando a flor abriu?",
+     "alternativas": [
+      "À noite",
+      "Quando choveu",
+      "Quando o sol esquentou",
+      "Quando a Zuzu gritou"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quem ensinou a Zuzu a esperar?",
+     "alternativas": [
+      "A formiga",
+      "A joaninha Tetê",
+      "O sol",
+      "A flor"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que você faz enquanto espera alguma coisa?",
+     "resposta": "Resposta pessoal.",
+     "linhas": 2
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe a Zuzu tomando néctar na flor amarela.",
+     "altura": 55
+    }
+   ],
+   "grupo": "livros",
+   "turmas": [
+    "1º ano",
+    "2º ano"
+   ]
+  },
+  {
+   "id": "nh05",
+   "colecao": "Nuvi Livros",
+   "faixa": "Leitura · 1º e 2º ano",
+   "titulo": "O jacaré que escovava os dentes",
+   "resumo": "O jacaré Juvenal cuida dos dentes e ensina um amigo a fazer o mesmo.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "O jacaré Juvenal tinha muitos dentes.",
+      "Toda manhã, ele pegava a escova e escovava um por um.",
+      "Os bichos do rio achavam graça: “Para que tanto cuidado?”",
+      "“Dente limpo é dente forte”, respondia o Juvenal.",
+      "Um dia, o macaco Lelo apareceu com dor de dente.",
+      "Ele comia muito doce e quase nunca escovava os dentes.",
+      "A mãe do Lelo o levou ao dentista, que cuidou do dente dodói.",
+      "Depois, o Juvenal deu uma escova nova para o amigo e ensinou como escovar.",
+      "Desde então, o Lelo escova os dentes depois de comer e sorri sem dor."
+     ]
+    },
+    {
+     "t": "palavras",
+     "titulo": "Palavras da história",
+     "itens": [
+      "JACARÉ",
+      "DENTE",
+      "ESCOVA",
+      "DENTISTA"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que o Juvenal fazia toda manhã?",
+     "alternativas": [
+      "Nadava no rio",
+      "Escovava os dentes",
+      "Comia doce",
+      "Dormia na areia"
+     ],
+     "correta": 1,
+     "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Por que o Lelo ficou com dor de dente?",
+     "alternativas": [
+      "Porque caiu da árvore",
+      "Porque comia muito doce e quase não escovava os dentes",
+      "Porque mordeu uma pedra",
+      "Porque estava com frio"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quando você escova os dentes?",
+     "resposta": "Resposta pessoal (espera-se: depois das refeições e antes de dormir).",
+     "linhas": 2
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe o Juvenal e o Lelo escovando os dentes.",
+     "altura": 55
+    }
+   ],
+   "grupo": "livros",
+   "turmas": [
+    "1º ano",
+    "2º ano"
+   ]
+  },
+  {
+   "id": "nh06",
+   "colecao": "Nuvi Livros",
+   "faixa": "Leitura · 1º e 2º ano",
+   "titulo": "A joaninha que contava pintinhas",
+   "resumo": "A joaninha Dedé descobre que cada joaninha tem o seu jeito e aprende a somar com a amiga.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "A joaninha Dedé tinha sete pintinhas pretas.",
+      "Ela contava todo dia: um, dois, três, quatro, cinco, seis, sete.",
+      "Um dia, Dedé encontrou outra joaninha, a Lulu.",
+      "“Quantas pintinhas você tem?”, perguntou Dedé.",
+      "Lulu contou: “Eu tenho duas.”",
+      "Dedé ficou preocupada: “Só duas? Está faltando pintinha!”",
+      "Lulu riu: “Não está faltando nada. Cada joaninha tem o seu jeito.”",
+      "Dedé pensou e sorriu. Juntas, as duas tinham nove pintinhas para contar."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantas pintinhas a Dedé tinha?",
+     "alternativas": [
+      "Duas",
+      "Cinco",
+      "Sete",
+      "Nove"
+     ],
+     "correta": 2,
+     "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantas pintinhas as duas joaninhas tinham juntas?",
+     "resposta": "Nove (7 + 2 = 9).",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que a Lulu ensinou para a Dedé?",
+     "alternativas": [
+      "Que é preciso ter sete pintinhas",
+      "Que cada joaninha tem o seu jeito",
+      "Que contar é chato",
+      "Que pintinha cai"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe a Dedé com sete pintinhas e a Lulu com duas.",
+     "altura": 55
+    }
+   ],
+   "grupo": "livros",
+   "turmas": [
+    "1º ano",
+    "2º ano"
+   ]
+  },
+  {
+   "id": "nh07",
+   "colecao": "Nuvi Livros",
+   "faixa": "Leitura · 1º e 2º ano",
+   "titulo": "O macaco Biló e as bananas",
+   "resumo": "O macaco Biló quer todas as bananas para si e descobre que dividir é mais gostoso.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "O macaco Biló achou um cacho de bananas.",
+      "“São todas minhas!”, gritou ele, abraçando o cacho.",
+      "Biló comeu uma, duas, três bananas.",
+      "Depois ficou de barriga cheia e não aguentou mais.",
+      "Lá embaixo, o quati e o tucano olhavam com fome.",
+      "Biló olhou o cacho e pensou: “Sobrou muita banana.”",
+      "Ele desceu da árvore e dividiu as bananas com os amigos.",
+      "Todos comeram juntos, e o Biló achou aquela a melhor festa da floresta."
+     ]
+    },
+    {
+     "t": "palavras",
+     "titulo": "Palavras da história",
+     "itens": [
+      "MACACO",
+      "BANANA",
+      "QUATI",
+      "TUCANO"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que o Biló achou?",
+     "alternativas": [
+      "Um cacho de bananas",
+      "Um coco",
+      "Uma laranja",
+      "Um ninho"
+     ],
+     "correta": 0,
+     "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantas bananas o Biló comeu?",
+     "alternativas": [
+      "Uma",
+      "Duas",
+      "Três",
+      "Quatro"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que o Biló fez com as bananas que sobraram?",
+     "resposta": "Dividiu com os amigos, o quati e o tucano.",
+     "linha": true
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe o Biló dividindo as bananas com os amigos.",
+     "altura": 55
+    }
+   ],
+   "grupo": "livros",
+   "turmas": [
+    "1º ano",
+    "2º ano"
+   ]
+  },
+  {
+   "id": "nh08",
+   "colecao": "Nuvi Livros",
+   "faixa": "Leitura · 1º e 2º ano",
+   "titulo": "O tatu Teco e o túnel",
+   "resumo": "O tatu Teco cava um túnel comprido e descobre um lugar novo e uma amiga.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "O tatu Teco gostava de cavar.",
+      "Um dia, ele cavou um túnel bem comprido debaixo do capim.",
+      "No fim do túnel, ele saiu num lugar que nunca tinha visto.",
+      "Era um lago, com patos nadando e flores na beira.",
+      "“Que lugar bonito!”, disse o Teco.",
+      "A pata Filó chegou perto: “Oi! Você veio de onde?”",
+      "“Do outro lado do campo, pelo meu túnel”, respondeu o Teco.",
+      "Desde aquele dia, o túnel do Teco virou o caminho da amizade."
+     ]
+    },
+    {
+     "t": "palavras",
+     "titulo": "Palavras da história",
+     "itens": [
+      "TATU",
+      "TÚNEL",
+      "LAGO",
+      "PATA"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que o tatu Teco gostava de fazer?",
+     "alternativas": [
+      "Nadar",
+      "Cavar",
+      "Voar",
+      "Cantar"
+     ],
+     "correta": 1,
+     "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que o Teco encontrou no fim do túnel?",
+     "alternativas": [
+      "Uma cidade",
+      "Um lago com patos e flores",
+      "Uma caverna escura",
+      "Uma escola"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quem falou com o Teco no lago?",
+     "resposta": "A pata Filó.",
+     "linha": true
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe o Teco saindo do túnel perto do lago.",
+     "altura": 55
+    }
+   ],
+   "grupo": "livros",
+   "turmas": [
+    "1º ano",
+    "2º ano"
+   ]
+  },
+  {
+   "id": "nh09",
+   "colecao": "Nuvi Livros",
+   "faixa": "Leitura · 1º ao 3º ano",
+   "titulo": "A meia sem par",
+   "resumo": "Otávio procura uma meia que sumiu e descobre um jeito criativo de usar a que sobrou.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "Na casa do Otávio, uma meia listrada sumiu.",
+      "A outra meia ficou sozinha na gaveta, sem par.",
+      "Otávio procurou debaixo da cama, atrás da porta e dentro do cesto de roupa. Nada.",
+      "No fim da tarde, ele viu a gata Mimi dormindo na almofada, enroladinha numa coisa colorida.",
+      "Era a meia listrada! A Mimi tinha feito dela uma caminha.",
+      "Otávio riu e teve uma ideia. Pegou a meia da gaveta, desenhou olhos e uma boca e fez um fantoche.",
+      "“Agora as duas meias têm trabalho”, disse ele. “Uma é a cama da Mimi e a outra é a minha amiga de teatro.”",
+      "Naquela noite, o fantoche contou uma história para a família, e a Mimi dormiu quentinha."
+     ]
+    },
+    {
+     "t": "palavras",
+     "titulo": "Palavras da história",
+     "itens": [
+      "MEIA",
+      "GAVETA",
+      "GATA",
+      "FANTOCHE"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Onde estava a meia listrada que sumiu?",
+     "alternativas": [
+      "Na gaveta",
+      "Com a gata Mimi, na almofada",
+      "No varal",
+      "No cesto de roupa"
+     ],
+     "correta": 1,
+     "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que Otávio fez com a outra meia?",
+     "resposta": "Um fantoche: desenhou olhos e uma boca na meia.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Na história, o que quer dizer SEM PAR?",
+     "alternativas": [
+      "Sem a outra meia igual",
+      "Sem cor",
+      "Sem furo",
+      "Sem dono"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Invente outro jeito de usar uma meia sem par.",
+     "resposta": "Resposta pessoal.",
+     "linhas": 2
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe o fantoche de meia do Otávio.",
+     "altura": 55
+    }
+   ],
+   "grupo": "livros",
+   "turmas": [
+    "2º ano",
+    "3º ano"
+   ]
+  },
+  {
+   "id": "nh10",
+   "colecao": "Nuvi Livros",
+   "faixa": "Leitura · 1º ao 3º ano",
+   "titulo": "O espantalho que fazia amigos",
+   "resumo": "Um espantalho que gosta de passarinhos encontra um jeito de proteger o milho sem espantar ninguém.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "No meio da plantação de milho do seu Raimundo, morava um espantalho chamado Zé Palha.",
+      "O trabalho dele era espantar os passarinhos, mas o Zé Palha achava os passarinhos lindos.",
+      "Um dia, uma rolinha pousou no chapéu dele. “Você não vai me espantar?”, perguntou ela.",
+      "“Não quero espantar ninguém”, disse o Zé Palha. “Mas o milho é do seu Raimundo.”",
+      "A rolinha teve uma ideia: “No canto do sítio tem um capinzal cheio de sementes. Podemos comer lá!”",
+      "Ela avisou os outros passarinhos, e todos passaram a comer no capinzal, longe do milho.",
+      "Em troca, eles cantavam para o Zé Palha todas as manhãs.",
+      "Quando o seu Raimundo colheu o milho, viu o espantalho cercado de passarinhos cantando e entendeu que ali tinha um acordo de amigos."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual era o trabalho do espantalho?",
+     "alternativas": [
+      "Plantar milho",
+      "Espantar os passarinhos",
+      "Cantar",
+      "Colher o milho"
+     ],
+     "correta": 1,
+     "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Onde os passarinhos passaram a comer?",
+     "alternativas": [
+      "No milho",
+      "No capinzal do canto do sítio",
+      "Na casa do seu Raimundo",
+      "Na cidade"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que os passarinhos faziam em troca?",
+     "resposta": "Cantavam para o Zé Palha todas as manhãs.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Você acha que o acordo foi bom para todos? Por quê?",
+     "resposta": "Resposta pessoal (espera-se perceber que o milho ficou protegido e os passarinhos tiveram comida).",
+     "linhas": 2
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe o Zé Palha cercado de passarinhos.",
+     "altura": 55
+    }
+   ],
+   "grupo": "livros",
+   "turmas": [
+    "2º ano",
+    "3º ano"
+   ]
+  },
+  {
+   "id": "nh11",
+   "colecao": "Nuvi Livros",
+   "faixa": "Leitura · 1º ao 3º ano",
+   "titulo": "A primeira noite na casa da tia",
+   "resumo": "Sofia dorme fora de casa pela primeira vez e descobre como vencer a saudade.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "Pela primeira vez, a Sofia ia dormir na casa da tia Bete.",
+      "Ela levou a mochila, a escova de dentes e o coelho de pano, o Bolota.",
+      "À noite, o quarto parecia diferente. Os barulhos também: o relógio, o vento, um cachorro latindo longe.",
+      "A Sofia apertou o Bolota e sentiu saudade de casa.",
+      "A tia Bete sentou na beira da cama. “Quer que eu deixe a luz do corredor acesa?”",
+      "A Sofia fez que sim. Depois, a tia contou como a mãe da Sofia era quando pequena.",
+      "A Sofia riu tanto que esqueceu os barulhos e dormiu abraçada ao Bolota.",
+      "De manhã, tinha panqueca no café. “Posso voltar no outro sábado?”, perguntou ela."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que a Sofia levou para a casa da tia?",
+     "resposta": "A mochila, a escova de dentes e o coelho de pano Bolota.",
+     "linha": true,
+     "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Como a Sofia se sentiu à noite?",
+     "alternativas": [
+      "Com saudade de casa",
+      "Com raiva",
+      "Com fome",
+      "Com vontade de jogar"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que ajudou a Sofia a dormir?",
+     "alternativas": [
+      "A televisão",
+      "A luz do corredor e as histórias da tia",
+      "Um copo de leite",
+      "O barulho do vento"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que ajuda você quando dorme num lugar diferente?",
+     "resposta": "Resposta pessoal.",
+     "linhas": 2
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe a Sofia dormindo abraçada ao Bolota.",
+     "altura": 55
+    }
+   ],
+   "grupo": "livros",
+   "turmas": [
+    "2º ano",
+    "3º ano"
+   ]
+  },
+  {
+   "id": "nh12",
+   "colecao": "Nuvi Livros",
+   "faixa": "Leitura · 3º ao 5º ano",
+   "titulo": "O relógio do vovô Benedito",
+   "resumo": "Heitor ajuda o avô relojoeiro a consertar o relógio da sala e descobre que cada peça importa.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "O vovô Benedito consertava relógios havia muitos anos, numa oficina pequena nos fundos da casa.",
+      "Nas férias, o neto Heitor, de nove anos, adorava ficar ali, ouvindo o tique-taque de dezenas de relógios ao mesmo tempo.",
+      "Na sala ficava o relógio mais especial de todos: um relógio de parede, de madeira escura, que tocava a cada hora cheia.",
+      "Numa segunda-feira, o relógio da sala amanheceu parado. Os ponteiros marcavam três e quinze, e nada de tique-taque.",
+      "“Vovô, o relógio parou!”, avisou Heitor, preocupado.",
+      "O vovô sorriu. “Relógio não para à toa. Vamos descobrir o que aconteceu?”",
+      "Os dois levaram o relógio para a oficina. O vovô abriu a portinha de trás com cuidado e mostrou o que havia dentro.",
+      "Eram rodinhas douradas cheias de dentes, encaixadas umas nas outras. “São as engrenagens”, explicou o vovô. “Quando uma gira, faz a outra girar também.”",
+      "Com uma lupa, Heitor encontrou o problema: uma das rodinhas estava torta, e um dentinho não encaixava mais.",
+      "“Podemos trocar logo?”, perguntou ele, ansioso. “Calma”, disse o vovô. “Primeiro a gente limpa, depois conserta, depois testa.”",
+      "Passaram a tarde inteira trabalhando. Heitor limpava as peças com um pincel macio, e o vovô endireitava a rodinha com uma pinça.",
+      "Quando montaram tudo de novo, o vovô deu corda no relógio e empurrou o pêndulo de leve.",
+      "Por um instante, nada aconteceu. Heitor prendeu a respiração. Então veio o som: tique-taque, tique-taque.",
+      "Às seis em ponto, o relógio tocou seis badaladas pela casa inteira. A vovó apareceu na porta, sorrindo: “Ele voltou!”",
+      "Naquela noite, Heitor escreveu no caderno: “Uma rodinha pequena pode parar um relógio inteiro. Cada parte importa.”"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que o vovô Benedito fazia?",
+     "alternativas": [
+      "Consertava bicicletas",
+      "Consertava relógios",
+      "Vendia relógios na feira",
+      "Fazia móveis de madeira"
+     ],
+     "correta": 1,
+     "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual era o problema do relógio da sala?",
+     "alternativas": [
+      "Estava sem bateria",
+      "Uma rodinha estava torta e não encaixava",
+      "O vidro tinha quebrado",
+      "O pêndulo tinha sumido"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quais eram os três passos do vovô para consertar o relógio?",
+     "resposta": "Limpar, consertar e testar.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantas badaladas o relógio tocou às seis horas?",
+     "resposta": "Seis.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que Heitor quis dizer com a frase “Cada parte importa”?",
+     "resposta": "Resposta pessoal, com a ideia de que até uma peça pequena faz diferença para o todo funcionar.",
+     "linhas": 3
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe o Heitor e o vovô consertando o relógio na oficina.",
+     "altura": 55
+    }
+   ],
+   "grupo": "livros",
+   "turmas": [
+    "3º ano",
+    "4º ano",
+    "5º ano"
+   ]
+  },
+  {
+   "id": "nh13",
+   "colecao": "Nuvi Livros",
+   "faixa": "Leitura · 3º ao 5º ano",
+   "titulo": "A goleira da turma",
+   "resumo": "Ayla quer ser goleira no futebol do recreio, enfrenta a desconfiança dos colegas e mostra o seu valor.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "Na escola da Ayla, o recreio de quinta-feira era dia de futebol no pátio.",
+      "Ayla tinha dez anos e um sonho: ser goleira. Treinava em casa, defendendo as bolas que o irmão mais velho chutava no quintal.",
+      "Naquela quinta, faltou o goleiro do time azul. “Eu posso ir para o gol!”, disse Ayla, levantando a mão.",
+      "O Gustavo, capitão do time, fez uma careta. “Você? Mas você nunca jogou com a gente.”",
+      "“Por isso mesmo. Deixa eu tentar”, respondeu ela, já colocando as luvas velhas do irmão.",
+      "O jogo começou. Logo no primeiro minuto, o Davi chutou forte, e a bola passou por baixo das mãos de Ayla. Gol do time vermelho.",
+      "Ayla sentiu o rosto esquentar. Alguns riram. Ela respirou fundo e lembrou do que o irmão dizia: “Goleiro bom é o que levanta depois do gol.”",
+      "No lance seguinte, ela ficou atenta, com os joelhos dobrados e os olhos na bola.",
+      "O Davi chutou de novo, no cantinho. Ayla pulou e espalmou a bola para fora. O pátio inteiro gritou.",
+      "Depois disso, ela defendeu mais três chutes, um deles com as duas mãos, bem junto ao peito.",
+      "O time azul empatou com um gol do Gustavo, e o jogo terminou um a um.",
+      "No fim do recreio, o Gustavo chegou perto dela, meio sem graça. “Desculpa, Ayla. Eu não devia ter duvidado.”",
+      "“Tudo bem”, disse ela, sorrindo. “Na próxima, você me ajuda a treinar?”",
+      "Na quinta seguinte, ninguém perguntou quem ia para o gol do time azul. A goleira já estava lá, de luvas, esperando a bola.",
+      "E, num cartaz no mural do pátio, a turma escreveu: “Aqui joga quem quer jogar.”"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual era o sonho da Ayla?",
+     "alternativas": [
+      "Ser capitã",
+      "Ser goleira",
+      "Ser juíza",
+      "Ser artilheira"
+     ],
+     "correta": 1,
+     "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Por que a Ayla pôde jogar naquela quinta?",
+     "alternativas": [
+      "Porque o goleiro do time azul faltou",
+      "Porque era o aniversário dela",
+      "Porque a professora mandou",
+      "Porque o jogo era só de meninas"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que o irmão dizia sobre ser goleiro?",
+     "resposta": "Goleiro bom é o que levanta depois do gol.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual foi o placar do jogo?",
+     "alternativas": [
+      "Dois a zero",
+      "Três a um",
+      "Um a um",
+      "Zero a zero"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que você acha da frase do cartaz: “Aqui joga quem quer jogar”? Por quê?",
+     "resposta": "Resposta pessoal.",
+     "linhas": 3
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe a Ayla defendendo o chute no cantinho.",
+     "altura": 55
+    }
+   ],
+   "grupo": "livros",
+   "turmas": [
+    "3º ano",
+    "4º ano",
+    "5º ano"
+   ]
+  },
+  {
+   "id": "nh14",
+   "colecao": "Nuvi Livros",
+   "faixa": "Leitura · 3º ao 5º ano",
+   "titulo": "A banda de sucata da Rua das Flores",
+   "resumo": "Nas férias, as crianças de uma rua transformam latas e garrafas em instrumentos e aprendem a tocar juntas.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "Na Rua das Flores, as férias de julho estavam quietas demais. A chuva tinha cancelado o passeio, e as crianças não sabiam o que fazer.",
+      "Foi o Benício quem teve a ideia, olhando a lixeira de recicláveis: “E se a gente fizer uma banda com sucata?”",
+      "A Manuela riu: “Banda de lixo?” “Não é lixo”, respondeu ele. “É material que ainda não virou outra coisa.”",
+      "No dia seguinte, cada criança apareceu com alguma coisa: latas, garrafas plásticas, tampinhas, caixas de papelão e elásticos.",
+      "A mãe da Manuela, que era costureira, deu retalhos de pano. O seu Odair, da casa da esquina, ofereceu a garagem para os ensaios.",
+      "Com a ajuda dos adultos, a Manuela fez um chocalho com uma garrafa e um punhado de arroz dentro.",
+      "O Benício fez um tambor com uma lata grande e um pedaço de balão bem esticado na boca.",
+      "A pequena Kiara, de seis anos, inventou um violão de caixa de sapato, com elásticos no lugar das cordas.",
+      "No primeiro ensaio, foi uma bagunça. Cada um tocava num ritmo, e o barulho fez o cachorro da vizinha latir sem parar.",
+      "“Assim não dá”, disse a Manuela. “Precisamos combinar. Alguém marca o ritmo e os outros acompanham.”",
+      "O Benício ficou com o tambor, marcando: tum, tum, tum. Aos poucos, o chocalho e o violão de caixa foram entrando juntos.",
+      "Ensaiaram a semana inteira na garagem do seu Odair, e a música foi ficando cada vez mais bonita.",
+      "No sábado, fizeram uma apresentação na calçada. Os vizinhos trouxeram cadeiras e bateram palmas no ritmo.",
+      "A dona Zilda, a moradora mais antiga da rua, cantou uma música do tempo dela, e a banda acompanhou como pôde.",
+      "No fim, o seu Odair disse: “Quem diria! Lata, garrafa e tampinha viraram festa.”",
+      "Naquela noite, as crianças escolheram o nome da banda: Os Reciclados da Rua das Flores."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Por que as crianças estavam sem ter o que fazer no começo?",
+     "alternativas": [
+      "Porque estavam de castigo",
+      "Porque a chuva tinha cancelado o passeio",
+      "Porque estavam doentes",
+      "Porque era dia de escola"
+     ],
+     "correta": 1,
+     "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Com o que a Manuela fez o chocalho?",
+     "alternativas": [
+      "Com uma lata e um balão",
+      "Com uma garrafa e arroz",
+      "Com uma caixa e elásticos",
+      "Com tampinhas e barbante"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Por que o primeiro ensaio foi uma bagunça?",
+     "resposta": "Porque cada um tocava num ritmo diferente.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual foi a solução da Manuela para a banda tocar junto?",
+     "resposta": "Combinar o ritmo: alguém marca o ritmo e os outros acompanham.",
+     "linhas": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Que instrumento você faria com sucata? Com quais materiais?",
+     "resposta": "Resposta pessoal.",
+     "linhas": 3
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe a banda de sucata tocando na calçada.",
+     "altura": 55
+    }
+   ],
+   "grupo": "livros",
+   "turmas": [
+    "3º ano",
+    "4º ano",
+    "5º ano"
+   ]
+  },
+  {
+   "id": "nh15",
+   "colecao": "Nuvi Livros",
+   "faixa": "Leitura · 3º ao 5º ano",
+   "titulo": "A Nuvi e o farol da ilha",
+   "resumo": "Numa tarde de neblina, a luz do farol apaga e a Nuvi, a Marina e o pai dela ajudam os barcos a voltar.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "Numa ilha pequena, no meio do mar, havia um farol branco com listras vermelhas.",
+      "Lá morava a Marina, de dez anos, com o pai, o seu Joel, que cuidava do farol.",
+      "Toda noite, a luz do farol girava e mostrava aos barcos de pesca o caminho de volta para a praia da vila.",
+      "A Nuvi gostava de passar por ali no fim da tarde, para ver a luz acender e as gaivotas voltando para os ninhos.",
+      "Mas, naquela tarde, quando o sol se pôs, o farol continuou apagado.",
+      "Lá dentro, o seu Joel subia a escada em espiral com uma lâmpada nova na mão. “Queimou bem na hora em que os barcos estão voltando!”, disse ele.",
+      "Para piorar, uma neblina grossa começou a cobrir o mar. Os pescadores mal enxergavam a ponta do barco.",
+      "A Nuvi conhecia bem aquela neblina. Era a prima dela, uma nuvem que gostava de ficar bem pertinho da água.",
+      "“Prima, você pode subir um pouquinho?”, pediu a Nuvi. “Os barcos precisam ver o caminho.”",
+      "A Neblina se espreguiçou. “Eu estava tão confortável aqui embaixo... Mas, se é para ajudar, eu subo.”",
+      "Devagar, a Neblina foi se levantando, e o mar foi ficando mais claro.",
+      "Enquanto isso, lá no alto do farol, a Marina segurava a lanterna para o pai enxergar o encaixe da lâmpada.",
+      "“Pronto, filha. Pode ligar!”, disse o seu Joel. A Marina apertou o botão, e a luz do farol acendeu e começou a girar.",
+      "Lá longe, os pescadores viram o clarão e comemoraram. Um a um, os barcos chegaram à praia em segurança.",
+      "Na areia, as famílias acenaram para o farol. A Marina acenou de volta e, lá em cima, viu duas nuvens bem pertinho uma da outra.",
+      "“Obrigada, Nuvi! Obrigada, prima Neblina!”, gritou ela. E as duas nuvens brilharam um pouquinho com a luz que girava."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Para que servia a luz do farol?",
+     "alternativas": [
+      "Para enfeitar a ilha",
+      "Para mostrar aos barcos o caminho de volta",
+      "Para iluminar a casa da Marina",
+      "Para espantar as gaivotas"
+     ],
+     "correta": 1,
+     "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Por que o farol não acendeu naquela tarde?",
+     "resposta": "Porque a lâmpada tinha queimado.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quem era a prima da Nuvi?",
+     "alternativas": [
+      "A Lua",
+      "A Neblina",
+      "A gaivota",
+      "A Chuva"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Como a Marina ajudou o pai?",
+     "alternativas": [
+      "Foi buscar os barcos",
+      "Chamou os pescadores pelo rádio",
+      "Segurou a lanterna para ele enxergar",
+      "Desceu a escada correndo"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Na história, cada um ajudou do seu jeito. Conte uma vez em que você ajudou alguém.",
+     "resposta": "Resposta pessoal.",
+     "linhas": 3
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe o farol aceso e os barcos chegando à praia.",
+     "altura": 55
+    }
+   ],
+   "grupo": "livros",
+   "turmas": [
+    "3º ano",
+    "4º ano",
+    "5º ano"
+   ]
+  },
+  {
+   "id": "nh16",
+   "colecao": "Nuvi Livros",
+   "faixa": "Leitura · 3º ao 5º ano",
+   "titulo": "A raposa e as uvas, contada pela Nuvi",
+   "resumo": "Fábula de Esopo recontada pela Nuvi: uma raposa que não alcança as uvas finge que nem queria.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "A Nuvi vai contar uma fábula curtinha e muito antiga, do grego Esopo.",
+      "Numa tarde quente, uma raposa andava pelo campo com fome e com sede.",
+      "De repente, viu uma parreira carregada de uvas roxas, brilhando ao sol.",
+      "“Que uvas lindas!”, pensou ela, lambendo os beiços. “Parecem docinhas.”",
+      "Só havia um problema: os cachos estavam pendurados bem no alto, presos numa grade de madeira.",
+      "A raposa deu um pulo. Não alcançou.",
+      "Deu outro pulo, mais alto. Encostou o focinho numa folha, mas nada de uva.",
+      "Tentou correr e saltar. Tentou subir num tronco. Tentou ficar na ponta das patas.",
+      "Um sabiá, que olhava tudo do alto da cerca, achava graça daquela ginástica.",
+      "Cansada, a raposa sentou-se no chão e ficou olhando para os cachos.",
+      "Então levantou o nariz, deu de ombros e disse bem alto, para quem quisesse ouvir:",
+      "“Ah, quer saber? Essas uvas estão verdes. Devem ser azedas. Eu nem queria mesmo.”",
+      "E foi embora, fingindo que não se importava.",
+      "O sabiá balançou a cabeça. “Engraçado... Elas estavam tão maduras”, comentou.",
+      "A moral da história: quando não conseguimos alguma coisa, é fácil dizer que ela não presta. O melhor é admitir que não deu desta vez e pensar em outro jeito."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quem criou esta fábula?",
+     "alternativas": [
+      "O sabiá",
+      "Esopo",
+      "Um escritor brasileiro de hoje",
+      "A raposa"
+     ],
+     "correta": 1,
+     "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Por que a raposa não conseguiu pegar as uvas?",
+     "alternativas": [
+      "Porque estavam muito altas",
+      "Porque estavam estragadas",
+      "Porque o sabiá comeu tudo",
+      "Porque ela não gostava de uva"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que a raposa disse quando desistiu?",
+     "resposta": "Que as uvas estavam verdes e azedas e que ela nem queria.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "As uvas estavam mesmo verdes? Como você sabe?",
+     "resposta": "Não. O sabiá disse que elas estavam maduras, e no começo a raposa achou que pareciam docinhas.",
+     "linhas": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Explique a moral da história com as suas palavras.",
+     "resposta": "Resposta pessoal, com a ideia de que não adianta desprezar o que não conseguimos; é melhor admitir e tentar de outro jeito.",
+     "linhas": 3
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe a raposa pulando para pegar as uvas.",
+     "altura": 55
+    }
+   ],
+   "grupo": "livros",
+   "turmas": [
+    "3º ano",
+    "4º ano",
+    "5º ano"
+   ]
+  },
+  {
+   "id": "nh17",
+   "colecao": "Nuvi Livros",
+   "faixa": "Leitura · 3º ao 5º ano",
+   "titulo": "O corvo e o jarro, contada pela Nuvi",
+   "resumo": "Fábula de Esopo recontada pela Nuvi: um corvo com sede usa a inteligência para beber a água do fundo de um jarro.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "A Nuvi trouxe hoje uma fábula de Esopo sobre um pássaro muito esperto.",
+      "Fazia muitos dias que não chovia. Os rios estavam baixos, e as poças tinham secado.",
+      "Um corvo voava de um lado para o outro, com muita sede, procurando água.",
+      "Num quintal, ele viu um jarro de barro esquecido perto do muro.",
+      "Pousou na boca do jarro e olhou para dentro. Havia água, sim, mas só um pouquinho, lá no fundo.",
+      "O corvo esticou o pescoço o máximo que pôde. O bico não alcançava.",
+      "Tentou empurrar o jarro para derramar a água. O jarro era pesado demais e nem se mexeu.",
+      "O corvo pensou em desistir. Mas, em vez disso, ficou quieto e olhou em volta.",
+      "No chão havia muitas pedrinhas. Ele teve uma ideia.",
+      "Pegou uma pedrinha com o bico e soltou dentro do jarro. Plim! Depois outra. E mais outra.",
+      "A cada pedrinha, a água subia um pouquinho.",
+      "Foi um trabalho demorado. O corvo carregou dezenas de pedrinhas, uma de cada vez.",
+      "Até que, finalmente, a água chegou perto da boca do jarro.",
+      "O corvo bebeu até matar a sede e soltou um grasnado feliz.",
+      "A moral da história: quando a força não resolve, a inteligência e a paciência encontram um caminho."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Por que o corvo estava com tanta sede?",
+     "alternativas": [
+      "Porque fazia muitos dias que não chovia",
+      "Porque tinha comido sal",
+      "Porque tinha voado para o deserto",
+      "Porque o rio estava sujo"
+     ],
+     "correta": 0,
+     "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Por que o corvo não conseguia beber a água do jarro?",
+     "alternativas": [
+      "A água estava muito quente",
+      "O jarro estava tampado",
+      "A água estava no fundo e o bico não alcançava",
+      "O jarro estava vazio"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que o corvo colocou dentro do jarro?",
+     "resposta": "Pedrinhas, uma de cada vez.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Por que a água subiu?",
+     "resposta": "Porque as pedrinhas ocuparam o espaço no fundo do jarro e empurraram a água para cima.",
+     "linhas": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Conte um problema que você resolveu pensando com calma.",
+     "resposta": "Resposta pessoal.",
+     "linhas": 3
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe o corvo colocando pedrinhas no jarro.",
+     "altura": 55
+    }
+   ],
+   "grupo": "livros",
+   "turmas": [
+    "3º ano",
+    "4º ano",
+    "5º ano"
+   ]
+  },
+  {
+   "id": "nh18",
+   "colecao": "Nuvi Livros",
+   "faixa": "Leitura · 3º ao 5º ano",
+   "titulo": "O rato do campo e o rato da cidade, contada pela Nuvi",
+   "resumo": "Fábula de Esopo, também recontada por La Fontaine, agora contada pela Nuvi: dois primos descobrem que preferem jeitos diferentes de viver.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "Esta fábula vem de Esopo e, muito tempo depois, foi contada também pelo francês La Fontaine. Agora é a vez da Nuvi.",
+      "No campo, numa toca quentinha debaixo de uma árvore, vivia um rato simples e tranquilo.",
+      "Um dia, ele recebeu a visita do primo, que morava na cidade grande.",
+      "O rato do campo ofereceu o que tinha: grãos de milho, sementes e um pedacinho de queijo branco.",
+      "O rato da cidade torceu o nariz. “Primo, como você aguenta comer sempre a mesma coisa? Venha comigo e veja o que é bom!”",
+      "Curioso, o rato do campo aceitou o convite.",
+      "Na cidade, entraram numa casa enorme. Na mesa da sala de jantar havia bolos, frutas, pães e doces de todo tipo.",
+      "“Sirva-se à vontade!”, disse o rato da cidade, todo orgulhoso.",
+      "Mal tinham começado a comer, a porta se abriu com barulho. Eram pessoas chegando para jantar.",
+      "Os dois ratos correram e se esconderam atrás do armário, com o coração disparado.",
+      "Quando tudo ficou quieto, voltaram para a mesa. Mas logo ouviram um miado. Era o gato da casa!",
+      "Correram de novo e ficaram escondidos até tarde, sem conseguir comer quase nada.",
+      "O rato do campo então disse, com educação: “Obrigado, primo. Sua comida é deliciosa, mas aqui ninguém come em paz.”",
+      "E voltou para a sua toca, onde jantou um grão de milho em silêncio, ouvindo os grilos.",
+      "A moral da história: é melhor ter pouco com tranquilidade do que ter muito com susto e correria."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Onde vivia o rato do campo?",
+     "alternativas": [
+      "Numa casa enorme",
+      "Numa toca debaixo de uma árvore",
+      "Numa padaria",
+      "Num navio"
+     ],
+     "correta": 1,
+     "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que o rato da cidade achou da comida do primo?",
+     "alternativas": [
+      "Deliciosa",
+      "Sempre igual",
+      "Doce demais",
+      "Estragada"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Por que os ratos não conseguiram comer em paz na cidade?",
+     "resposta": "Porque chegaram pessoas para jantar e depois apareceu o gato da casa.",
+     "linhas": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quem contou esta fábula antes da Nuvi?",
+     "resposta": "Esopo e, muito tempo depois, La Fontaine.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Você prefere um lugar calmo ou um lugar agitado? Por quê?",
+     "resposta": "Resposta pessoal.",
+     "linhas": 3
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe os dois ratos: um no campo e outro na cidade.",
+     "altura": 55
+    }
+   ],
+   "grupo": "livros",
+   "turmas": [
+    "3º ano",
+    "4º ano",
+    "5º ano"
+   ]
+  },
+  {
+   "id": "nh19",
+   "colecao": "Nuvi Livros",
+   "faixa": "Leitura · 3º ao 5º ano",
+   "titulo": "O vento e o sol, contada pela Nuvi",
+   "resumo": "Fábula de Esopo recontada pela Nuvi: o vento e o sol disputam quem é o mais forte, e a gentileza vence.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "A Nuvi conhece bem o vento e o sol, que são seus vizinhos de céu. Por isso, ela gosta muito desta fábula de Esopo.",
+      "Um dia, o vento e o sol começaram a discutir sobre quem era o mais forte.",
+      "“Eu derrubo galhos e levanto ondas enormes”, disse o vento, soprando com força.",
+      "“Eu aqueço a terra inteira”, respondeu o sol, com calma.",
+      "Lá embaixo, um viajante caminhava pela estrada, enrolado num casaco comprido.",
+      "“Vamos fazer um teste”, propôs o sol. “Quem fizer o viajante tirar o casaco será o mais forte.”",
+      "O vento aceitou na hora e começou primeiro.",
+      "Soprou forte. O viajante segurou o chapéu e fechou o casaco.",
+      "Soprou mais forte ainda. O viajante abotoou todos os botões e se encolheu.",
+      "Soprou com toda a sua força, levantando poeira e folhas. O viajante apertou o casaco contra o corpo e não o soltou de jeito nenhum.",
+      "Cansado, o vento parou. “Agora é a sua vez”, disse ele, sem fôlego.",
+      "O sol saiu de trás de uma nuvem e brilhou devagar, sem pressa.",
+      "O ar foi ficando morno. O viajante abriu um botão, depois outro.",
+      "O calor aumentou mais um pouco. O viajante enxugou a testa, tirou o casaco e sentou-se à sombra de uma árvore.",
+      "O vento ficou em silêncio. O sol tinha vencido sem fazer força nenhuma.",
+      "A moral da história: com gentileza e paciência conseguimos mais do que com força e gritaria."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Sobre o que o vento e o sol discutiam?",
+     "alternativas": [
+      "Sobre quem era o mais forte",
+      "Sobre quem era o mais bonito",
+      "Sobre a chuva",
+      "Sobre o caminho do viajante"
+     ],
+     "correta": 0,
+     "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual era o teste?",
+     "resposta": "Fazer o viajante tirar o casaco.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que o viajante fazia quando o vento soprava?",
+     "alternativas": [
+      "Tirava o casaco",
+      "Apertava e fechava o casaco",
+      "Corria para casa",
+      "Dormia"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Como o sol venceu a disputa?",
+     "resposta": "Brilhando devagar e esquentando o ar, até o viajante sentir calor e tirar o casaco.",
+     "linhas": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Conte uma situação em que conversar com calma funciona melhor do que brigar.",
+     "resposta": "Resposta pessoal.",
+     "linhas": 3
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe o viajante tirando o casaco debaixo do sol.",
+     "altura": 55
+    }
+   ],
+   "grupo": "livros",
+   "turmas": [
+    "3º ano",
+    "4º ano",
+    "5º ano"
+   ]
+  },
+  {
+   "id": "nh20",
+   "colecao": "Nuvi Livros",
+   "faixa": "Leitura · 3º ao 5º ano",
+   "titulo": "A pomba e a formiga, contada pela Nuvi",
+   "resumo": "Fábula de Esopo recontada pela Nuvi: uma pomba salva uma formiga, e a formiga retribui o favor.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "Esta fábula de Esopo mostra que um favor pode voltar quando menos se espera. Quem conta é a Nuvi.",
+      "Num dia muito quente, uma formiga foi beber água na beira de um riacho.",
+      "Ela se debruçou demais, escorregou e caiu na correnteza.",
+      "A formiga se debatia, sem conseguir voltar para a margem.",
+      "Uma pomba, que estava num galho ali perto, viu tudo.",
+      "Rapidinho, ela arrancou uma folha da árvore e a deixou cair na água, bem ao lado da formiga.",
+      "A formiga subiu na folha, que boiou até a margem. Estava salva!",
+      "“Obrigada, dona pomba!”, gritou a formiga, ainda molhada. “Um dia eu retribuo.”",
+      "A pomba sorriu. “Que bom que você está bem”, respondeu, sem esperar nada em troca.",
+      "Alguns dias depois, um caçador apareceu no bosque com uma rede, querendo pegar passarinhos.",
+      "Ele viu a pomba distraída no galho e foi chegando de mansinho, pronto para jogar a rede.",
+      "A formiga, que passava por ali, percebeu o perigo.",
+      "Sem pensar duas vezes, subiu na bota do caçador e deu uma picada bem no tornozelo dele.",
+      "“Ai!”, gritou o caçador, dando um pulo. Com o grito, a pomba percebeu o perigo e voou para longe, livre.",
+      "Lá do alto, ela viu a formiguinha acenando e entendeu tudo.",
+      "A moral da história: quem ajuda os outros também acaba sendo ajudado, e ninguém é pequeno demais para retribuir um favor."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que aconteceu com a formiga no riacho?",
+     "alternativas": [
+      "Encontrou comida",
+      "Escorregou e caiu na correnteza",
+      "Fez um ninho",
+      "Pegou um peixe"
+     ],
+     "correta": 1,
+     "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Como a pomba salvou a formiga?",
+     "resposta": "Deixou cair uma folha na água para a formiga subir e boiar até a margem.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que o caçador queria fazer?",
+     "alternativas": [
+      "Pescar no riacho",
+      "Cortar a árvore",
+      "Pegar a pomba com uma rede",
+      "Plantar flores"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Como a formiga ajudou a pomba?",
+     "resposta": "Picou o tornozelo do caçador; ele gritou, e a pomba percebeu o perigo e voou para longe.",
+     "linhas": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Você já ajudou alguém que depois ajudou você? Conte.",
+     "resposta": "Resposta pessoal.",
+     "linhas": 3
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe a formiga em cima da folha e a pomba no galho.",
+     "altura": 55
+    }
+   ],
+   "grupo": "livros",
+   "turmas": [
+    "3º ano",
+    "4º ano",
+    "5º ano"
+   ]
+  },
+  {
+   "id": "nh21",
+   "colecao": "Nuvi Livros",
+   "faixa": "Leitura · 3º ao 5º ano",
+   "titulo": "A lenda da Iara",
+   "resumo": "Lenda do folclore da região Norte, recontada de forma leve pela Nuvi: a mãe-d’água que cuida dos rios e dos peixes.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "A Nuvi desce até os rios da Amazônia, na região Norte do Brasil, para contar uma lenda muito antiga: a da Iara.",
+      "Os ribeirinhos contam que, nas águas calmas dos rios, vive a Iara, também chamada de mãe-d’água.",
+      "Dizem que ela tem cabelos compridos e pretos, que boiam como plantas, e uma cauda de peixe que brilha como prata.",
+      "Ao entardecer, a Iara senta numa pedra no meio do rio e canta. O canto é tão bonito que os pássaros ficam em silêncio para ouvir.",
+      "A lenda diz que a Iara cuida dos peixes, das tartarugas e das plantas da água, e não gosta de quem pega mais do que precisa.",
+      "Numa vila na beira do rio, morava um menino chamado Iberê, que estava aprendendo a pescar com o avô.",
+      "Um dia, Iberê viu que o rio estava cheio de peixes e pensou: “Vou pescar todos que eu puder. Assim vendo muitos na feira!”",
+      "Ele encheu um cesto, depois outro, e ainda queria mais.",
+      "Quando o sol começou a se pôr, Iberê ouviu um canto vindo do meio do rio. Era suave, como água correndo nas pedras.",
+      "Ele olhou e viu, sentada numa pedra, uma moça de cabelos compridos e cauda de peixe. Era a Iara.",
+      "“Por que tantos peixes, menino?”, perguntou ela, com voz calma. “Se você levar todos hoje, o que vai sobrar para amanhã?”",
+      "Iberê ficou envergonhado. Olhou para os cestos cheios e lembrou do avô dizendo: “O rio dá, mas a gente precisa deixar o rio continuar dando.”",
+      "Com cuidado, ele devolveu à água os peixes pequenos e ficou só com o que a família precisava para o jantar.",
+      "A Iara sorriu, mergulhou e desapareceu, deixando na água um brilho prateado.",
+      "Desde então, Iberê pesca só o necessário. E dizem que, nas tardes calmas, ainda dá para ouvir o canto da Iara.",
+      "Essa lenda lembra que os rios e os peixes precisam de cuidado para durar por muito tempo."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Em que região do Brasil fica o lugar desta lenda?",
+     "alternativas": [
+      "Na região Norte, na Amazônia",
+      "Na região Sul",
+      "Na região Centro-Oeste",
+      "No litoral do Sudeste"
+     ],
+     "correta": 0,
+     "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Como a Iara é descrita?",
+     "alternativas": [
+      "Com uma perna só e gorro vermelho",
+      "Com cabelos compridos e cauda de peixe",
+      "Com os pés virados para trás",
+      "Como uma cobra de fogo"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que Iberê queria fazer com tantos peixes?",
+     "resposta": "Vender muitos na feira.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que Iberê fez depois de conversar com a Iara?",
+     "resposta": "Devolveu os peixes pequenos ao rio e ficou só com o que a família precisava para o jantar.",
+     "linhas": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Por que é importante não pescar mais do que precisamos?",
+     "resposta": "Resposta pessoal (espera-se: para que os peixes continuem existindo e o rio continue cheio de vida).",
+     "linhas": 3
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe a Iara cantando numa pedra no meio do rio.",
+     "altura": 55
+    }
+   ],
+   "grupo": "livros",
+   "turmas": [
+    "3º ano",
+    "4º ano",
+    "5º ano"
+   ]
+  },
+  {
+   "id": "nh22",
+   "colecao": "Nuvi Livros",
+   "faixa": "Leitura · 3º ao 5º ano",
+   "titulo": "A lenda do Boitatá",
+   "resumo": "Lenda de origem indígena, muito contada no Sul e no Sudeste do Brasil, recontada de forma leve pela Nuvi: a cobra de fogo que protege os campos.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "A Nuvi passa à noite sobre os campos do Sul do Brasil para contar uma lenda que os indígenas contavam há muito tempo: a do Boitatá.",
+      "O nome Boitatá vem da língua tupi e quer dizer algo como “cobra de fogo”.",
+      "Dizem que o Boitatá é uma cobra enorme, de olhos brilhantes, que desliza pelos campos à noite como uma faixa de luz.",
+      "Mas o Boitatá não queima nada. Ele é o guardião das matas e dos campos e protege a natureza de quem faz queimadas.",
+      "Num sítio perto de um morro, os irmãos Lara e Davi passavam as férias com a avó Ondina.",
+      "Uma noite, da varanda, viram uma luz comprida e azulada correndo baixinho pelo campo, lá longe.",
+      "“Vó, o que é aquilo?”, perguntou Davi, curioso, sem tirar os olhos da luz.",
+      "A avó sorriu. “Meu avô dizia que é o Boitatá, cuidando do campo. Ele aparece quando alguém pensa em fazer mal às plantas.”",
+      "Na manhã seguinte, o vizinho, seu Tobias, apareceu com uma caixa de fósforos. “Vou queimar esse mato seco para limpar o terreno”, disse.",
+      "Lara lembrou da conversa da noite. “Seu Tobias, o fogo no mato pode fugir do controle, e tem bicho morando aí!”",
+      "Davi completou: “E a vovó disse que o Boitatá protege este campo.”",
+      "Seu Tobias riu da lenda, mas ficou pensativo. Olhou para o mato seco, para o vento forte e para os ninhos de passarinho nas moitas.",
+      "“Vocês têm razão”, disse ele por fim. “É perigoso. Vou capinar e fazer adubo com esse mato.”",
+      "As crianças ajudaram a juntar o mato num canto, para virar adubo.",
+      "Naquela noite, a luz azulada passou de novo pelo campo, devagar, e sumiu atrás do morro.",
+      "A avó Ondina piscou para os netos: “Acho que alguém ficou contente.”",
+      "A lenda do Boitatá lembra que cuidar dos campos e das matas é tarefa de todos."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que quer dizer o nome Boitatá, na língua tupi?",
+     "alternativas": [
+      "Rio grande",
+      "Cobra de fogo",
+      "Menino da mata",
+      "Luz da lua"
+     ],
+     "correta": 1,
+     "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Segundo a lenda, o Boitatá protege a natureza de quê?",
+     "alternativas": [
+      "Das chuvas",
+      "Do vento",
+      "Das queimadas",
+      "Dos passarinhos"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que seu Tobias queria fazer com o mato seco?",
+     "resposta": "Queimar o mato para limpar o terreno.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Por que seu Tobias mudou de ideia?",
+     "resposta": "Porque o fogo podia fugir do controle com o vento forte e havia bichos e ninhos no mato.",
+     "linhas": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que seu Tobias decidiu fazer com o mato?",
+     "alternativas": [
+      "Capinar e fazer adubo",
+      "Jogar no rio",
+      "Deixar o fogo apagar sozinho",
+      "Jogar na rua"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe o Boitatá como uma faixa de luz azulada passando pelo campo à noite.",
+     "altura": 55
+    }
+   ],
+   "grupo": "livros",
+   "turmas": [
+    "3º ano",
+    "4º ano",
+    "5º ano"
+   ]
+  },
+  {
+   "id": "nh23",
+   "colecao": "Nuvi Livros",
+   "faixa": "Leitura · 3º ao 5º ano",
+   "titulo": "Como a noite apareceu",
+   "resumo": "Lenda indígena da Amazônia, na região Norte, recontada de forma leve pela Nuvi: o tempo em que ainda não existia noite.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "A Nuvi foi até a Amazônia, na região Norte do Brasil, para contar uma lenda indígena muito antiga, que explica como a noite apareceu.",
+      "Dizem que, no começo de tudo, não havia noite. Era dia o tempo inteiro, e ninguém sabia o que era escuro.",
+      "As pessoas trabalhavam, pescavam e brincavam sem parar. Ninguém descansava direito, e todos andavam cansados.",
+      "Numa aldeia na beira do rio vivia uma moça, filha da Cobra Grande, a dona das águas profundas.",
+      "Ela contou que, no fundo do rio, a Cobra Grande guardava a noite, bem escondida.",
+      "Três rapazes da aldeia se ofereceram para buscar a noite. Remaram muito, até chegar à casa da Cobra Grande.",
+      "A Cobra Grande entregou a eles um coco de tucumã, bem fechado com resina. “A noite está aí dentro”, disse. “Não abram antes de chegar à aldeia.”",
+      "Na volta, os rapazes começaram a ouvir barulhinhos vindos do coco: tem, tem, tem... xi, xi, xi...",
+      "“O que será que tem aí dentro?”, perguntou um deles. A curiosidade foi crescendo.",
+      "No meio do rio, eles não aguentaram. Derreteram a resina e abriram o coco.",
+      "Na mesma hora, a escuridão escapou e se espalhou pelo céu. Os barulhinhos eram os sapos, os grilos e os outros bichos da noite, que saíram cantando.",
+      "Os rapazes ficaram envergonhados, porque tinham desobedecido. Remaram no escuro, devagar, guiados pelo coaxar dos sapos, até a aldeia.",
+      "Na aldeia, a filha da Cobra Grande viu a noite chegando antes da hora e decidiu dar um jeito para que o dia e a noite se revezassem.",
+      "Ela pegou um fio e separou o claro do escuro: de um lado ficou o dia, do outro, a noite.",
+      "Também chamou pássaros para avisar a hora de cada um: uns cantam quando a manhã vai chegar, e outros, quando a noite vai começar.",
+      "Desde então, existe a noite para descansar e o dia para trabalhar e brincar.",
+      "E os sapos e os grilos, que saíram do coco de tucumã, cantam até hoje, toda noite, para lembrar essa história."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Como era o mundo no começo, segundo a lenda?",
+     "alternativas": [
+      "Era noite o tempo todo",
+      "Era dia o tempo todo",
+      "Chovia sem parar",
+      "Não havia rios"
+     ],
+     "correta": 1,
+     "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Onde a noite estava guardada?",
+     "resposta": "Dentro de um coco de tucumã, com a Cobra Grande, no fundo do rio.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Por que os rapazes abriram o coco antes da hora?",
+     "alternativas": [
+      "Porque estavam com fome",
+      "Porque a Cobra Grande mandou",
+      "Por curiosidade",
+      "Porque o coco quebrou sozinho"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que eram os barulhinhos que saíam do coco?",
+     "resposta": "Os sapos, os grilos e os outros bichos da noite.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Segundo a lenda, para que serve a noite? E para que serve o dia?",
+     "resposta": "A noite serve para descansar, e o dia, para trabalhar e brincar.",
+     "linhas": 2
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe os rapazes abrindo o coco de tucumã no meio do rio.",
+     "altura": 55
+    }
+   ],
+   "grupo": "livros",
+   "turmas": [
+    "3º ano",
+    "4º ano",
+    "5º ano"
+   ]
+  },
+  {
+   "id": "nh24",
+   "colecao": "Nuvi Livros",
+   "faixa": "Leitura · 3º ao 5º ano",
+   "titulo": "A lenda da gralha-azul",
+   "resumo": "Lenda do Paraná, na região Sul, recontada de forma leve pela Nuvi: a ave que planta os pinheiros.",
+   "blocos": [
+    {
+     "t": "texto",
+     "paragrafos": [
+      "A Nuvi voa até o Paraná, na região Sul do Brasil, onde crescem os pinheiros-do-paraná, também chamados de araucárias.",
+      "Essas árvores são altas, com galhos que parecem braços abertos para o céu. Delas caem as pinhas, cheias de pinhões.",
+      "Lá vive uma ave muito especial, a gralha-azul. E sobre ela existe uma lenda bonita.",
+      "Dizem que, há muito tempo, a gralha era uma ave de penas escuras, sem nada de especial.",
+      "Ela morava na mata de araucárias e adorava comer pinhões.",
+      "Um dia, a gralha percebeu que muitas araucárias velhas tinham caído com o tempo, e quase não havia árvores novas nascendo.",
+      "“Se continuar assim, a mata vai acabar”, pensou ela, triste. “E onde os bichos vão morar? O que vão comer?”",
+      "Então a gralha teve uma ideia. Pegou um pinhão com o bico, voou até uma clareira e o enterrou na terra.",
+      "No dia seguinte, enterrou outro. E outro. Todos os dias, ela comia alguns pinhões e plantava muitos outros.",
+      "Os outros bichos acharam estranho. “Por que você guarda comida debaixo da terra?”, perguntou o quati.",
+      "“Não estou guardando”, respondeu a gralha. “Estou plantando a mata de amanhã.”",
+      "Os anos passaram, e da terra foram nascendo pinheirinhos por toda parte. A mata ficou cheia de árvores novas.",
+      "Dizem que o céu, vendo o trabalho da gralha, quis agradecer. Pintou as penas dela com o mesmo azul bonito dos dias de sol.",
+      "Desde então, ela se chama gralha-azul e continua plantando pinhões por onde passa.",
+      "Os cientistas explicam que a gralha-azul enterra pinhões para comer depois e esquece alguns deles. Os pinhões esquecidos podem virar árvores novas.",
+      "Por isso, a gralha-azul é a ave-símbolo do Paraná. E a lenda lembra que pequenos gestos de cuidado podem fazer uma floresta inteira crescer."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Em que estado e região se passa esta lenda?",
+     "alternativas": [
+      "No Paraná, na região Sul",
+      "Na Bahia, no Nordeste",
+      "No Amazonas, no Norte",
+      "Em Goiás, no Centro-Oeste"
+     ],
+     "correta": 0,
+     "titulo": "Vamos conversar?"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Como eram as penas da gralha antes, segundo a lenda?",
+     "alternativas": [
+      "Azuis",
+      "Vermelhas",
+      "Escuras",
+      "Brancas"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que a gralha respondeu ao quati?",
+     "resposta": "Que não estava guardando comida, e sim plantando a mata de amanhã.",
+     "linha": true
+    },
+    {
+     "t": "questao",
+     "enunciado": "Segundo os cientistas, como a gralha-azul ajuda a espalhar as araucárias?",
+     "resposta": "Ela enterra pinhões para comer depois e esquece alguns, que podem virar árvores novas.",
+     "linhas": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Que pequeno gesto de cuidado com a natureza você pode fazer?",
+     "resposta": "Resposta pessoal.",
+     "linhas": 3
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe a gralha-azul enterrando um pinhão perto de uma araucária.",
+     "altura": 55
+    }
+   ],
+   "grupo": "livros",
+   "turmas": [
+    "3º ano",
+    "4º ano",
+    "5º ano"
+   ]
   },
   {
    "colecao": "Nuvi Interpretação",

@@ -1,0 +1,147 @@
+{
+ "id": "k09-mat-12",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Função: uma relação de dependência",
+ "resumo": "Compreender função como relação em que cada valor de x corresponde a um único valor de y, e representá-la por tabela, fórmula e gráfico.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF09MA06"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma função é uma relação entre duas grandezas em que, para cada valor da primeira, existe um único valor da segunda. Exemplo: na padaria, cada pão custa R$ 0,80. O preço a pagar (y) depende da quantidade de pães (x): y = 0,8x. Para 5 pães, y = 0,8 · 5 = 4, ou seja, R$ 4,00. A quantidade de pães é a variável independente, e o preço é a variável dependente, porque muda conforme a quantidade."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Três formas de representar a mesma função"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Tabela de y = 0,8x",
+   "cab": [
+    "Pães (x)",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "linhas": [
+    [
+     "Preço em R$ (y)",
+     "0,80",
+     "1,60",
+     "2,40",
+     "3,20",
+     "4,00"
+    ]
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Representações",
+   "itens": [
+    "Tabela: mostra alguns pares de valores (x, y).",
+    "Fórmula ou lei da função: mostra a regra, como y = 0,8x ou f(x) = 0,8x.",
+    "Gráfico: cada par (x, y) vira um ponto no plano cartesiano. Em y = 0,8x, os pontos ficam alinhados em uma reta que passa pela origem."
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Quando não é função",
+   "paragrafos": [
+    "Se um mesmo valor de x estiver ligado a dois valores de y, a relação não é função. Por exemplo, associar cada número positivo às suas raízes quadradas não é função, porque o 9 estaria ligado ao 3 e ao -3."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um táxi cobra R$ 5,00 de bandeirada mais R$ 2,50 por quilômetro rodado. Qual lei dá o preço y para x quilômetros?",
+   "alternativas": [
+    "y = 5x + 2,5",
+    "y = 5 + 2,5x",
+    "y = 7,5x",
+    "y = 2,5 + x"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nesse táxi, quanto custa uma corrida de 8 km?",
+   "linha": true,
+   "resposta": "R$ 25,00 (5 + 2,5 · 8)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com R$ 40,00, quantos quilômetros é possível percorrer nesse táxi?",
+   "linha": true,
+   "resposta": "14 km ((40 - 5) : 2,5)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na situação do táxi, qual é a variável dependente?",
+   "alternativas": [
+    "A distância percorrida",
+    "O preço da corrida",
+    "A bandeirada",
+    "O número de passageiros"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dada f(x) = 3x - 2, calcule f(4).",
+   "linha": true,
+   "resposta": "10"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para f(x) = 3x - 2, qual valor de x faz f(x) = 13?",
+   "linha": true,
+   "resposta": "x = 5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe: x = 1, 2, 3, 4 e y = 4, 7, 10, 13. Qual lei relaciona x e y?",
+   "alternativas": [
+    "y = x + 3",
+    "y = 4x",
+    "y = 3x + 1",
+    "y = 2x + 2"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual das relações abaixo NÃO é uma função?",
+   "alternativas": [
+    "Cada aluno associado à sua data de nascimento",
+    "Cada número natural associado ao seu dobro",
+    "Cada número positivo associado às suas raízes quadradas",
+    "Cada quantidade de pães associada ao preço a pagar"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual ponto pertence ao gráfico de y = 2x?",
+   "alternativas": [
+    "(2, 1)",
+    "(0, 2)",
+    "(4, 6)",
+    "(3, 6)"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva a lei da função que dá o perímetro P de um quadrado de lado L. Qual é a variável independente?",
+   "linhas": 2,
+   "resposta": "P = 4L. A variável independente é a medida do lado L, e o perímetro P depende dela."
+  }
+ ]
+}

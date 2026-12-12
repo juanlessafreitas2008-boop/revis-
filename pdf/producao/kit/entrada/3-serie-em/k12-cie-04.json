@@ -1,0 +1,187 @@
+{
+ "id": "k12-cie-04",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Biologia: alelos múltiplos e grupos sanguíneos",
+ "resumo": "Entender os alelos múltiplos e a codominância no sistema ABO, o fator Rh e calcular probabilidades de tipos sanguíneos nos filhos.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT205",
+  "EM13CNT202"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Alguns genes têm mais de dois alelos na população: são os alelos múltiplos. Cada pessoa, porém, tem só dois deles. No sistema ABO, há três alelos: IA, IB e i. IA e IB são codominantes (os dois se manifestam juntos), e ambos dominam o i. Exemplo: um pai IAi (sangue A) e uma mãe IBi (sangue B) podem ter filhos IAIB (AB), IAi (A), IBi (B) e ii (O), cada um com probabilidade de 1/4. No sistema Rh, quem tem o antígeno Rh nas hemácias é Rh positivo; quem não tem é Rh negativo."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Sistema ABO",
+   "cab": [
+    "Grupo",
+    "Genótipos",
+    "Antígeno nas hemácias",
+    "Anticorpos no plasma"
+   ],
+   "linhas": [
+    [
+     "A",
+     "IAIA ou IAi",
+     "A",
+     "anti-B"
+    ],
+    [
+     "B",
+     "IBIB ou IBi",
+     "B",
+     "anti-A"
+    ],
+    [
+     "AB",
+     "IAIB",
+     "A e B",
+     "nenhum"
+    ],
+    [
+     "O",
+     "ii",
+     "nenhum",
+     "anti-A e anti-B"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que são alelos múltiplos?",
+   "linha": true,
+   "resposta": "São três ou mais alelos de um mesmo gene na população; cada indivíduo tem apenas dois deles."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos alelos diferentes existem no sistema ABO?",
+   "alternativas": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais genótipos correspondem ao sangue do grupo A?",
+   "alternativas": [
+    "Só IAIA",
+    "IAIB ou IAi",
+    "IAIA ou IAi",
+    "Só IAi"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o grupo sanguíneo de uma pessoa IAIB? Que tipo de relação existe entre esses alelos?",
+   "linha": true,
+   "resposta": "Grupo AB. Os alelos IA e IB são codominantes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o genótipo de uma pessoa do grupo O?",
+   "alternativas": [
+    "IAIB (heterozigoto)",
+    "IAi (heterozigoto)",
+    "IBIB (homozigoto)",
+    "ii (homozigoto recessivo)"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que anticorpos existem no plasma de uma pessoa do grupo B?",
+   "alternativas": [
+    "Anti-A",
+    "Anti-B",
+    "Anti-A e anti-B",
+    "Nenhum"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em relação às hemácias do sistema ABO, qual grupo é chamado de doador universal?",
+   "linha": true,
+   "resposta": "O grupo O, porque suas hemácias não têm antígenos A nem B."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um pai IAi e uma mãe IBi podem ter filhos de quais grupos?",
+   "alternativas": [
+    "Só A e B",
+    "A, B, AB e O",
+    "Só AB",
+    "Só A, B e AB"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de esse casal (IAi x IBi) ter um filho do grupo O?",
+   "linha": true,
+   "resposta": "1/4 (25%)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um pai do grupo AB e uma mãe do grupo O podem ter filhos de quais grupos?",
+   "alternativas": [
+    "AB e O",
+    "Só O",
+    "Só AB",
+    "A e B"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa O Rh negativo precisa de transfusão de hemácias. Qual sangue é o mais seguro para ela?",
+   "alternativas": [
+    "AB Rh positivo",
+    "O Rh positivo",
+    "O Rh negativo",
+    "A Rh negativo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de o casal IAi x IBi ter uma criança do grupo AB e do sexo masculino?",
+   "alternativas": [
+    "1/8",
+    "1/4",
+    "1/2",
+    "1/16"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na pelagem de coelhos, há 4 alelos de um mesmo gene. Quantos genótipos diferentes são possíveis?",
+   "linha": true,
+   "resposta": "10 genótipos (4 homozigotos e 6 heterozigotos)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique o que é a eritroblastose fetal e em que situação ela pode ocorrer.",
+   "linhas": 3,
+   "resposta": "É a destruição das hemácias do feto por anticorpos da mãe. Pode ocorrer quando a mãe é Rh negativo e já foi sensibilizada (por exemplo, em um parto anterior de filho Rh positivo) e espera outro filho Rh positivo. Os anticorpos anti-Rh atravessam a placenta e atacam as hemácias do feto."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um homem do grupo AB pode ser pai biológico de uma criança do grupo O? Justifique com os genótipos.",
+   "linhas": 3,
+   "resposta": "Não. A criança do grupo O é ii e precisa receber um alelo i de cada genitor. O homem AB é IAIB e não tem alelo i para passar."
+  }
+ ]
+}

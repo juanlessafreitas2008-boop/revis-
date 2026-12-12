@@ -1,0 +1,162 @@
+{
+ "id": "k04-cie-14",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 4º ano",
+ "titulo": "Lua, Terra e os calendários",
+ "resumo": "Associar os movimentos da Terra e as fases da Lua a períodos regulares de tempo e à criação de calendários em diferentes culturas.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF04CI11"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Muitos fenômenos do céu se repetem sempre no mesmo ritmo. A Terra gira em torno de si mesma e completa uma volta em cerca de 24 horas: assim temos o dia e a noite. A Terra também dá uma volta ao redor do Sol em cerca de 365 dias: esse é o ano. A Lua muda de aparência no céu e completa as suas fases em cerca de 29 dias e meio, o que deu origem à ideia de mês. Observando esses ciclos, os povos criaram calendários."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Movimentos e períodos de tempo"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Ciclos usados para contar o tempo",
+   "cab": [
+    "Ciclo",
+    "Quanto dura",
+    "Período que marca"
+   ],
+   "linhas": [
+    [
+     "Rotação da Terra (gira em torno de si)",
+     "Cerca de 24 horas",
+     "O dia"
+    ],
+    [
+     "Translação da Terra (volta ao redor do Sol)",
+     "Cerca de 365 dias e 6 horas",
+     "O ano"
+    ],
+    [
+     "Fases da Lua",
+     "Cerca de 29 dias e meio",
+     "O mês"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "As fases da Lua"
+  },
+  {
+   "t": "lista",
+   "titulo": "As quatro fases principais",
+   "itens": [
+    "Lua nova: quase não a vemos no céu.",
+    "Lua crescente: a parte iluminada vai aumentando.",
+    "Lua cheia: vemos a Lua inteira iluminada.",
+    "Lua minguante: a parte iluminada vai diminuindo."
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Calendários de diferentes culturas",
+   "paragrafos": [
+    "O calendário que usamos no Brasil, chamado gregoriano, é baseado no movimento da Terra ao redor do Sol. Como a volta leva cerca de 365 dias e 6 horas, a cada 4 anos sobra quase um dia inteiro. Por isso existe o ano bissexto, com 366 dias e o dia 29 de fevereiro.",
+    "O calendário islâmico é baseado nas fases da Lua. Muitos povos indígenas observam o céu, a Lua e as mudanças da natureza para marcar o tempo de plantar, colher e fazer suas festas."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O movimento da Terra em torno de si mesma, que dá origem ao dia e à noite, chama-se:",
+   "alternativas": [
+    "translação",
+    "fase",
+    "rotação",
+    "eclipse"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto tempo a Terra leva, aproximadamente, para dar uma volta completa ao redor do Sol?",
+   "alternativas": [
+    "24 horas",
+    "30 dias",
+    "7 dias",
+    "365 dias"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos dias tem um ano bissexto e qual é o dia a mais?",
+   "linha": true,
+   "resposta": "366 dias; o dia a mais é 29 de fevereiro."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ciclo completo das fases da Lua dura cerca de:",
+   "alternativas": [
+    "29 dias e meio",
+    "7 dias",
+    "365 dias",
+    "24 horas"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são as quatro fases principais da Lua?",
+   "linha": true,
+   "resposta": "Nova, crescente, cheia e minguante."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O calendário que usamos no Brasil é baseado:",
+   "alternativas": [
+    "nas fases da Lua",
+    "no movimento da Terra ao redor do Sol",
+    "nas estrelas cadentes",
+    "nas marés"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O calendário islâmico é baseado:",
+   "alternativas": [
+    "nas fases da Lua",
+    "na rotação da Terra",
+    "nas estações do ano",
+    "no movimento das nuvens"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "De quantos em quantos anos acontece um ano bissexto?",
+   "linha": true,
+   "resposta": "De 4 em 4 anos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual ciclo da natureza deu origem à ideia de mês?",
+   "alternativas": [
+    "O dia e a noite",
+    "A volta da Terra ao redor do Sol",
+    "O ciclo das fases da Lua",
+    "As chuvas"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os povos antigos e muitos povos indígenas observam o céu para marcar o tempo?",
+   "linhas": 3,
+   "resposta": "Porque os fenômenos do céu se repetem com regularidade e ajudam a saber a época de plantar, colher, pescar e fazer festas."
+  }
+ ]
+}

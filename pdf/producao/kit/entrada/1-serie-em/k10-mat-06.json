@@ -1,0 +1,141 @@
+{
+ "id": "k10-mat-06",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Função afim em situações do dia a dia",
+ "resumo": "Reconhecer a função afim f(x) = ax + b, interpretar os coeficientes e usá-la para modelar e comparar situações do cotidiano.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT302",
+  "EM13MAT501"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma função afim tem a forma f(x) = ax + b, com a e b números reais. O b é o valor fixo (o valor quando x = 0) e o a é quanto f(x) muda a cada unidade de x. Exemplo: uma academia fictícia cobra R$ 40 de matrícula e R$ 3 por aula. O total, para x aulas, é f(x) = 3x + 40. Para 12 aulas: f(12) = 36 + 40 = R$ 76."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas é uma função afim?",
+   "alternativas": [
+    "f(x) = x² + 1",
+    "f(x) = 3x − 5",
+    "f(x) = 2/x",
+    "f(x) = √x"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na função f(x) = −4x + 9, quais são os valores de a e de b?",
+   "linha": true,
+   "resposta": "a = −4 e b = 9"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um eletricista cobra R$ 60 pela visita mais R$ 45 por hora de trabalho. Escreva a lei da função que dá o custo C para h horas.",
+   "linha": true,
+   "resposta": "C(h) = 45h + 60"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto custa um serviço de 3 horas desse eletricista?",
+   "linha": true,
+   "resposta": "R$ 195,00 (45 × 3 + 60)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um cliente pagou R$ 330 ao eletricista. Quantas horas durou o serviço?",
+   "alternativas": [
+    "5 horas",
+    "6 horas",
+    "7 horas",
+    "7,3 horas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma vela de 20 cm diminui 2 cm por hora acesa. Qual lei dá a altura h depois de t horas?",
+   "alternativas": [
+    "h(t) = 20 + 2t",
+    "h(t) = 2t − 20",
+    "h(t) = 20 − 2t",
+    "h(t) = 20t − 2"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Depois de quantas horas a vela da questão anterior termina?",
+   "linha": true,
+   "resposta": "10 horas (20 − 2t = 0, t = 10)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um vendedor recebe R$ 1 500 fixos mais 4% do valor que vende. Quanto ele recebe em um mês em que vendeu R$ 20 000?",
+   "alternativas": [
+    "R$ 2 300",
+    "R$ 1 580",
+    "R$ 9 500",
+    "R$ 2 100"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto esse vendedor precisa vender para receber R$ 2 700 no mês?",
+   "linha": true,
+   "resposta": "R$ 30 000 (1 200 ÷ 0,04)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na tabela, x vale 0, 1, 2 e 3, e y vale 7, 10, 13 e 16. Qual é a lei que relaciona y e x?",
+   "alternativas": [
+    "y = 7x + 3",
+    "y = x + 7",
+    "y = 10x",
+    "y = 3x + 7"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Encontre a função afim que tem f(1) = 5 e f(3) = 11.",
+   "linha": true,
+   "resposta": "f(x) = 3x + 2 (a = 6 ÷ 2 = 3 e b = 5 − 3 = 2)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A locadora A cobra R$ 100 mais R$ 0,50 por km. A locadora B cobra R$ 60 mais R$ 0,90 por km. Para quantos quilômetros o preço é o mesmo nas duas?",
+   "alternativas": [
+    "40 km",
+    "100 km",
+    "160 km",
+    "200 km"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para uma viagem de 300 km, qual das duas locadoras é mais barata?",
+   "linha": true,
+   "resposta": "A locadora A: R$ 250, contra R$ 330 da B."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A temperatura em graus Fahrenheit pode ser obtida por F = 1,8C + 32, em que C é a temperatura em graus Celsius. Quanto é 25 °C em °F? O que significa o número 1,8 nessa fórmula?",
+   "linhas": 3,
+   "resposta": "25 °C = 1,8 × 25 + 32 = 77 °F. O 1,8 indica que cada aumento de 1 °C corresponde a um aumento de 1,8 °F."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente uma situação do dia a dia que possa ser representada pela função f(x) = 12x + 8 e explique o que são o 12 e o 8 nela.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: uma entrega custa R$ 8 de taxa fixa mais R$ 12 por pizza; 8 é o valor fixo e 12 é o valor de cada pizza."
+  }
+ ]
+}

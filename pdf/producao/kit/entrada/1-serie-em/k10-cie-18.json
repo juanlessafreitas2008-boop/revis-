@@ -1,0 +1,140 @@
+{
+ "id": "k10-cie-18",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 1ª série EM",
+ "titulo": "Física: trabalho, energia e conservação",
+ "resumo": "Calcular trabalho, energia cinética, energia potencial e potência e aplicar a conservação da energia mecânica em situações reais.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT101"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Trabalho é a energia transferida por uma força ao longo de um deslocamento: τ = F × d (força na direção do movimento), em joules (J). A energia cinética é a do movimento, Ec = m × v² ÷ 2. A energia potencial gravitacional depende da altura, Ep = m × g × h. Sem atrito, a energia mecânica (Ec + Ep) se conserva. Exemplo: uma bola de 2 kg a 10 m de altura tem Ep = 2 × 10 × 10 = 200 J. Ao chegar ao chão, essa energia vira cinética: 200 J."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma força de 50 N empurra uma caixa por 4 m, na direção do movimento. Qual é o trabalho realizado?",
+   "linha": true,
+   "resposta": "200 J"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a energia cinética de um carro de 1 000 kg a 20 m/s?",
+   "linha": true,
+   "resposta": "200 000 J"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a energia potencial gravitacional de um objeto de 3 kg a 5 m de altura? (g = 10 m/s²)",
+   "alternativas": [
+    "15 J",
+    "150 J",
+    "1 500 J",
+    "30 J"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a velocidade de um corpo dobra, a sua energia cinética:",
+   "alternativas": [
+    "dobra",
+    "não muda",
+    "cai pela metade",
+    "fica 4 vezes maior"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma bola é solta de 5 m de altura. Desprezando o ar, com que velocidade ela chega ao chão?",
+   "linha": true,
+   "resposta": "10 m/s (m × g × h = m × v² ÷ 2, então v² = 100)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um carrinho de montanha-russa parte do repouso a 20 m de altura. Sem atrito, qual é a sua velocidade no ponto mais baixo (altura zero)?",
+   "alternativas": [
+    "10 m/s",
+    "20 m/s",
+    "40 m/s",
+    "200 m/s"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "E qual é a velocidade desse carrinho quando ele passa por um ponto a 15 m de altura?",
+   "linha": true,
+   "resposta": "10 m/s (ele desceu 5 m: v² = 2 × 10 × 5 = 100)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma usina hidrelétrica, qual é a sequência principal de transformações de energia?",
+   "alternativas": [
+    "Potencial gravitacional da água, cinética, elétrica",
+    "Elétrica, cinética, potencial",
+    "Térmica, química, elétrica",
+    "Química, nuclear, elétrica"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um motor realiza um trabalho de 6 000 J em 20 s. Qual é a sua potência?",
+   "linha": true,
+   "resposta": "300 W"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando há atrito, o que acontece com a energia mecânica de um corpo?",
+   "alternativas": [
+    "Aumenta",
+    "Sempre se conserva",
+    "Diminui, e a parte perdida vira principalmente energia térmica",
+    "Desaparece sem se transformar"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa de 50 kg sobe uma escada de 3 m de altura. Quanta energia potencial gravitacional ela ganha?",
+   "linha": true,
+   "resposta": "1 500 J"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa segura uma mochila e anda em linha reta em um piso horizontal, sem subir nem descer. Qual é o trabalho da força vertical que ela faz para segurar a mochila?",
+   "alternativas": [
+    "Igual ao peso da mochila",
+    "Muito grande",
+    "Negativo",
+    "Zero, porque a força é perpendicular ao deslocamento"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que tipo de energia fica armazenada em um arco esticado, pronto para lançar a flecha?",
+   "linha": true,
+   "resposta": "Energia potencial elástica."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um carro freia até parar. Para onde foi a energia cinética que ele tinha? Use a ideia de conservação da energia.",
+   "linhas": 2,
+   "resposta": "A energia não desaparece: a energia cinética foi transformada, principalmente, em energia térmica nos freios e nos pneus (eles esquentam), e um pouco em som."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma bola de 0,5 kg é lançada verticalmente para cima a 8 m/s. Desprezando o ar, qual é a altura máxima? Use a conservação da energia.",
+   "linhas": 3,
+   "resposta": "Ec = 0,5 × 64 ÷ 2 = 16 J. No ponto mais alto, Ep = 16 J: 0,5 × 10 × h = 16, então h = 3,2 m."
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "id": "k09-geo-10",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Geografia",
+ "faixa": "Geografia · 9º ano",
+ "titulo": "Mapas temáticos, projeções e anamorfoses",
+ "resumo": "Comparar projeções cartográficas, ler e escolher mapas temáticos e anamorfoses para analisar informações sobre o mundo.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09GE14",
+  "EF09GE15"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Representar a superfície curva da Terra em um papel plano sempre causa alguma distorção. Cada projeção cartográfica escolhe o que preservar. A projeção de Mercator conserva as formas e os ângulos, por isso é útil para navegar, mas aumenta muito as áreas perto dos polos: a Groenlândia parece do tamanho da África, que na verdade é cerca de 14 vezes maior. A projeção de Peters conserva a proporção entre as áreas, mas deforma os contornos. Já a anamorfose muda o tamanho de cada país de acordo com um dado, como a população."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Tipos de mapas temáticos",
+   "cab": [
+    "Tipo",
+    "Como mostra a informação",
+    "Bom para"
+   ],
+   "linhas": [
+    [
+     "Coroplético",
+     "Cores ou tons mais fortes para valores maiores",
+     "Porcentagens e taxas por região"
+    ],
+    [
+     "Símbolos proporcionais",
+     "Círculos ou figuras de tamanhos diferentes",
+     "Quantidades, como população de cidades"
+    ],
+    [
+     "Fluxos",
+     "Setas de espessuras diferentes",
+     "Migrações e comércio"
+    ],
+    [
+     "Anamorfose",
+     "Área de cada país proporcional a um dado",
+     "Comparar países por população, riqueza etc."
+    ]
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Dados inventados de quatro regiões",
+   "cab": [
+    "Região",
+    "População urbana (%)",
+    "Migrantes recebidos por ano"
+   ],
+   "linhas": [
+    [
+     "Região A",
+     "85",
+     "12 000"
+    ],
+    [
+     "Região B",
+     "40",
+     "2 500"
+    ],
+    [
+     "Região C",
+     "65",
+     "8 000"
+    ],
+    [
+     "Região D",
+     "20",
+     "900"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que todo mapa-múndi tem algum tipo de distorção?",
+   "alternativas": [
+    "Porque os cartógrafos erram de propósito",
+    "Porque é impossível representar a superfície curva da Terra em um plano sem deformar algo",
+    "Porque a Terra muda de forma todo ano",
+    "Porque os satélites não funcionam"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na projeção de Mercator, quais áreas aparecem mais aumentadas?",
+   "alternativas": [
+    "As próximas da linha do Equador",
+    "Nenhuma área é aumentada",
+    "As do Hemisfério Sul apenas",
+    "As próximas dos polos"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mapa de Mercator, a Groenlândia parece do tamanho da África. Isso é verdade? Explique.",
+   "linha": true,
+   "resposta": "Não. É uma distorção da projeção, que aumenta as áreas perto dos polos. Na realidade, a África é cerca de 14 vezes maior."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A projeção de Peters tem como característica principal:",
+   "alternativas": [
+    "conservar a proporção entre as áreas, deformando as formas",
+    "conservar as formas e os ângulos",
+    "mostrar o relevo em três dimensões",
+    "colocar o Brasil no centro"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é uma anamorfose geográfica?",
+   "linha": true,
+   "resposta": "Um mapa em que o tamanho de cada país ou região é proporcional a um dado, como população ou riqueza, e não à sua área real."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma anamorfose da população mundial, quais países aparecem muito maiores do que no mapa comum?",
+   "alternativas": [
+    "Canadá e Rússia",
+    "Austrália e Groenlândia",
+    "China e Índia",
+    "Islândia e Noruega"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mapa coroplético, as informações são mostradas:",
+   "alternativas": [
+    "por setas",
+    "por cores ou tons, mais fortes para valores maiores",
+    "por fotografias",
+    "por linhas de altitude"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mapa de símbolos proporcionais, o que indica um círculo maior?",
+   "linha": true,
+   "resposta": "Um valor maior (por exemplo, uma cidade com mais habitantes)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual tipo de mapa é o mais indicado para mostrar as rotas de migração entre países?",
+   "alternativas": [
+    "Mapa de fluxos, com setas",
+    "Mapa físico do relevo",
+    "Mapa coroplético",
+    "Planta de uma casa"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é um croqui?",
+   "linha": true,
+   "resposta": "Um esboço simplificado, feito à mão, que destaca só as informações principais de um lugar."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe a tabela de dados inventados. Para mostrar a porcentagem de população urbana das quatro regiões, o mapa mais adequado é:",
+   "alternativas": [
+    "de fluxos",
+    "coroplético",
+    "de símbolos proporcionais em setas",
+    "planta baixa"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela, qual região tem a maior porcentagem de população urbana e qual recebe menos migrantes?",
+   "linha": true,
+   "resposta": "A Região A tem a maior porcentagem urbana (85%); a Região D recebe menos migrantes (900 por ano)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para mostrar como o total de migrantes recebidos se divide entre as quatro regiões, em partes de um todo, qual gráfico é o mais adequado?",
+   "alternativas": [
+    "Gráfico de linhas",
+    "Mapa físico",
+    "Climograma",
+    "Gráfico de setores"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "A projeção de Mercator foi muito usada nas Grandes Navegações porque:",
+   "alternativas": [
+    "conserva os ângulos, permitindo traçar rumos de navegação em linha reta",
+    "mostra as áreas reais dos continentes",
+    "coloca a África no centro",
+    "não tem nenhuma distorção"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Alguns estudiosos criticam o uso de mapas que mostram a Europa no centro e muito grande. Por que essa crítica é feita?",
+   "linhas": 3,
+   "resposta": "Porque esses mapas reforçam uma visão eurocêntrica e passam a ideia errada de que a Europa e o Hemisfério Norte são maiores e mais importantes, diminuindo visualmente a África, a América do Sul e outras regiões."
+  }
+ ]
+}

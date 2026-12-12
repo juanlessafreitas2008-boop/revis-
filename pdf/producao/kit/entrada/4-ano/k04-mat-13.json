@@ -1,0 +1,166 @@
+{
+ "id": "k04-mat-13",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Quantas combinações são possíveis?",
+ "resumo": "Contar as combinações possíveis entre os elementos de dois grupos usando quadros, listas e a multiplicação.",
+ "tipo": "lista",
+ "bncc": [
+  "EF04MA08"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando combinamos cada elemento de um grupo com todos os elementos de outro grupo, podemos contar as possibilidades com um quadro, uma lista ou uma multiplicação. Exemplo: Davi tem 3 camisetas (azul, verde e branca) e 2 bermudas (preta e cinza). Cada camiseta combina com as 2 bermudas. São 3 × 2 = 6 maneiras diferentes de se vestir."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Combinações de camisetas e bermudas",
+   "cab": [
+    "",
+    "Bermuda preta",
+    "Bermuda cinza"
+   ],
+   "linhas": [
+    [
+     "Camiseta azul",
+     "azul e preta",
+     "azul e cinza"
+    ],
+    [
+     "Camiseta verde",
+     "verde e preta",
+     "verde e cinza"
+    ],
+    [
+     "Camiseta branca",
+     "branca e preta",
+     "branca e cinza"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma sorveteria tem 2 sabores de sorvete e 3 coberturas. Escolhendo 1 sabor e 1 cobertura, quantas combinações são possíveis?",
+   "alternativas": [
+    "5",
+    "6",
+    "8",
+    "9"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma lanchonete tem 4 tipos de pão e 3 tipos de recheio. Quantos sanduíches diferentes, com 1 pão e 1 recheio, podem ser feitos?",
+   "linha": true,
+   "resposta": "12 sanduíches"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Clara tem 3 saias e 4 blusas. De quantas maneiras ela pode combinar 1 saia com 1 blusa?",
+   "alternativas": [
+    "7",
+    "10",
+    "12",
+    "14"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um suco pode ser de 5 sabores e de 2 tamanhos. Quantas opções de sabor e tamanho existem?",
+   "linha": true,
+   "resposta": "10 opções"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num restaurante, a pessoa escolhe 1 prato (arroz ou macarrão) e 1 acompanhamento (frango, peixe ou ovo). Escreva todas as combinações possíveis.",
+   "linhas": 3,
+   "resposta": "Arroz com frango, arroz com peixe, arroz com ovo, macarrão com frango, macarrão com peixe, macarrão com ovo. São 6 combinações."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Há 2 caminhos de casa até a praça e 3 caminhos da praça até a escola. Quantos caminhos diferentes há de casa até a escola, passando pela praça?",
+   "alternativas": [
+    "5",
+    "9",
+    "6",
+    "8"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma barraca vende suco de 6 sabores, em 3 tamanhos. Quantas escolhas diferentes de 1 sabor e 1 tamanho existem?",
+   "linha": true,
+   "resposta": "18 escolhas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lia tem 4 camisetas. Combinando cada camiseta com todas as suas bermudas, ela conseguiu 8 combinações. Quantas bermudas ela tem?",
+   "alternativas": [
+    "4",
+    "2",
+    "12",
+    "6"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma loja vende um tênis em 5 cores e em 7 tamanhos. Quantas opções de cor e tamanho existem?",
+   "linha": true,
+   "resposta": "35 opções"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um código é formado por 1 letra (A, B, C ou D) seguida de 1 número (1, 2, 3, 4 ou 5), como A3. Quantos códigos diferentes podem ser formados?",
+   "alternativas": [
+    "9",
+    "16",
+    "25",
+    "20"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma sorveteria tem 8 sabores e 2 tipos de casquinha. Quantas escolhas de 1 sabor e 1 casquinha são possíveis?",
+   "linha": true,
+   "resposta": "16 escolhas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um lanche tem 7 tipos de sanduíche e 3 tipos de suco. Qual conta mostra quantas combinações de 1 sanduíche e 1 suco existem?",
+   "alternativas": [
+    "7 + 3",
+    "7 - 3",
+    "7 ÷ 3",
+    "7 × 3"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para uma fantasia, há 3 chapéus e algumas capas. Ao todo, dá para fazer 15 combinações de 1 chapéu e 1 capa. Quantas capas existem?",
+   "linha": true,
+   "resposta": "5 capas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Faça um quadro ou uma lista com todas as combinações de 1 fruta (maçã ou banana) com 1 iogurte (morango, coco ou natural).",
+   "linhas": 3,
+   "resposta": "Maçã com morango, maçã com coco, maçã com natural, banana com morango, banana com coco, banana com natural. São 6 combinações."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Joana disse que, com 3 calças e 3 camisetas, dá para fazer 6 combinações, porque 3 + 3 = 6. Ela está certa? Explique.",
+   "linhas": 2,
+   "resposta": "Não. Cada calça combina com as 3 camisetas, então são 3 × 3 = 9 combinações."
+  }
+ ]
+}

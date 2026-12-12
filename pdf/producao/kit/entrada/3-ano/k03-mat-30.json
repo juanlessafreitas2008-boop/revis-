@@ -1,0 +1,193 @@
+{
+ "id": "k03-mat-30",
+ "colecao": "Kit de atividades",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Tabelas e gráficos de barras",
+ "resumo": "Ler e comparar dados em tabelas de dupla entrada e gráficos de barras e organizar uma pesquisa.",
+ "tipo": "lista",
+ "bncc": [
+  "EF03MA26",
+  "EF03MA28"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Tabelas e gráficos organizam as informações de uma pesquisa. Numa tabela de dupla entrada, cruzamos uma linha com uma coluna para achar o dado. Num gráfico de barras, cada barra mostra uma quantidade: quanto maior a barra, maior o número. Exemplo: uma turma votou na fruta preferida. Se a barra da banana tem 8 quadradinhos, a banana teve 8 votos. A opção com mais votos é a de maior frequência."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Livros lidos no mês (dados inventados)",
+   "cab": [
+    "Turma",
+    "Meninas",
+    "Meninos"
+   ],
+   "linhas": [
+    [
+     "3º ano A",
+     "14",
+     "11"
+    ],
+    [
+     "3º ano B",
+     "9",
+     "17"
+    ],
+    [
+     "3º ano C",
+     "12",
+     "12"
+    ]
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Gráfico de barras: brincadeira preferida do 3º ano (cada ■ é 1 voto)",
+   "cab": [
+    "Brincadeira",
+    "Votos"
+   ],
+   "linhas": [
+    [
+     "Pega-pega",
+     "■■■■■■■"
+    ],
+    [
+     "Amarelinha",
+     "■■■■"
+    ],
+    [
+     "Futebol",
+     "■■■■■■■■■"
+    ],
+    [
+     "Pular corda",
+     "■■■■■"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na tabela, quantos livros as meninas do 3º ano A leram?",
+   "linha": true,
+   "resposta": "14 livros"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos livros os meninos do 3º ano B leram?",
+   "linha": true,
+   "resposta": "17 livros"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual turma meninas e meninos leram a mesma quantidade de livros?",
+   "alternativas": [
+    "3º ano C",
+    "3º ano A",
+    "3º ano B",
+    "Em nenhuma"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos livros o 3º ano A leu ao todo?",
+   "linha": true,
+   "resposta": "25 livros (14 + 11)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual turma leu mais livros no total?",
+   "alternativas": [
+    "3º ano A",
+    "3º ano C",
+    "3º ano B",
+    "As três leram igual"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos livros todas as meninas, das três turmas, leram juntas?",
+   "linha": true,
+   "resposta": "35 livros (14 + 9 + 12)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No gráfico de barras, quantos votos teve o futebol?",
+   "linha": true,
+   "resposta": "9 votos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual brincadeira teve a maior frequência de votos?",
+   "alternativas": [
+    "Pega-pega",
+    "Futebol",
+    "Amarelinha",
+    "Pular corda"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual brincadeira teve a menor frequência de votos?",
+   "alternativas": [
+    "Pega-pega",
+    "Futebol",
+    "Pular corda",
+    "Amarelinha"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas crianças votaram ao todo?",
+   "linha": true,
+   "resposta": "25 crianças (7 + 4 + 9 + 5)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos votos o pega-pega teve a mais que a amarelinha?",
+   "linha": true,
+   "resposta": "3 votos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais duas brincadeiras, somando os votos, empatam com o futebol?",
+   "alternativas": [
+    "Amarelinha e pular corda",
+    "Pega-pega e amarelinha",
+    "Pega-pega e pular corda",
+    "Futebol e amarelinha"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se 3 crianças que votaram em pega-pega mudassem o voto para pular corda, qual brincadeira seria a mais votada? Explique.",
+   "linhas": 2,
+   "resposta": "O futebol continuaria o mais votado, com 9 votos. Pular corda ficaria com 8 e pega-pega com 4."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa pesquisa sobre o animal de estimação preferido, 6 crianças escolheram cachorro, 5 escolheram gato, 2 escolheram peixe e 3 escolheram passarinho. Organize esses dados numa tabela e diga qual animal teve a maior frequência.",
+   "linhas": 4,
+   "resposta": "Tabela: Cachorro 6, Gato 5, Peixe 2, Passarinho 3. Maior frequência: cachorro."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que servem os gráficos?",
+   "alternativas": [
+    "Para fazer contas de dividir",
+    "Para medir comprimentos",
+    "Para mostrar e comparar dados de um jeito rápido",
+    "Para escrever histórias"
+   ],
+   "correta": 2
+  }
+ ]
+}

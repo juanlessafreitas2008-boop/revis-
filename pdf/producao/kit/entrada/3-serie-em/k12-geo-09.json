@@ -1,0 +1,182 @@
+{
+ "id": "k12-geo-09",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Geografia",
+ "faixa": "Geografia · 3ª série EM",
+ "titulo": "Mudanças climáticas globais",
+ "resumo": "Diferenciar o efeito estufa natural do intensificado, reconhecer as causas e consequências do aquecimento global e conhecer os principais acordos climáticos.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CHS304",
+  "EM13CHS306"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O efeito estufa é um fenômeno natural: alguns gases da atmosfera, como o gás carbônico (CO₂) e o metano (CH₄), retêm parte do calor que a Terra irradia, mantendo o planeta aquecido o suficiente para a vida. O problema é a intensificação desse efeito pelas atividades humanas, que lançam grandes quantidades desses gases. Exemplo: a queima de petróleo, carvão e gás natural e o desmatamento aumentam a concentração de CO₂, e a temperatura média do planeta sobe. Esse aquecimento altera o clima de todo o mundo."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Acordos e marcos do clima",
+   "cab": [
+    "Marco",
+    "Ano",
+    "Ideia principal"
+   ],
+   "linhas": [
+    [
+     "Criação do IPCC",
+     "1988",
+     "painel de cientistas que reúne e avalia as pesquisas sobre o clima"
+    ],
+    [
+     "Conferência Rio-92",
+     "1992",
+     "aprovação da Convenção-Quadro da ONU sobre Mudança do Clima"
+    ],
+    [
+     "Protocolo de Kyoto",
+     "1997",
+     "metas de redução de emissões para países desenvolvidos"
+    ],
+    [
+     "Acordo de Paris",
+     "2015",
+     "manter o aquecimento bem abaixo de 2 °C, buscando limitá-lo a 1,5 °C"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença entre o efeito estufa natural e o intensificado?",
+   "alternativas": [
+    "Não há diferença",
+    "O natural mantém a Terra habitável; o intensificado é o aumento desse efeito pelas emissões humanas",
+    "O natural é causado pelas fábricas",
+    "O intensificado esfria o planeta"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite dois gases de efeito estufa.",
+   "linha": true,
+   "resposta": "Exemplos: gás carbônico (CO₂), metano (CH₄), óxido nitroso (N₂O), vapor de água."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a principal fonte mundial de emissões de gás carbônico por atividades humanas?",
+   "alternativas": [
+    "A respiração das pessoas",
+    "A queima de combustíveis fósseis",
+    "A fotossíntese",
+    "A evaporação dos oceanos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "De que forma o desmatamento contribui para o aquecimento global?",
+   "linha": true,
+   "resposta": "As árvores derrubadas e queimadas liberam o carbono que armazenavam, e a floresta deixa de retirar CO₂ do ar pela fotossíntese."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A criação de gado é uma fonte importante de qual gás de efeito estufa?",
+   "alternativas": [
+    "Oxigênio",
+    "Hélio",
+    "Metano",
+    "Nitrogênio"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas é uma consequência esperada do aquecimento global?",
+   "alternativas": [
+    "Elevação do nível médio do mar",
+    "Aumento da camada de gelo em todas as montanhas",
+    "Fim de todas as chuvas",
+    "Redução da temperatura média do planeta"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o derretimento de geleiras sobre os continentes contribui para a elevação do nível do mar?",
+   "linha": true,
+   "resposta": "Porque a água desse gelo, que estava sobre a terra, escorre para os oceanos e aumenta o seu volume."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O IPCC é:",
+   "alternativas": [
+    "uma empresa de petróleo",
+    "um tratado de comércio",
+    "um tipo de gás",
+    "um painel internacional de cientistas que avalia as pesquisas sobre o clima"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o objetivo central do Acordo de Paris, de 2015?",
+   "alternativas": [
+    "Proibir todos os carros",
+    "Manter o aumento da temperatura média global bem abaixo de 2 °C, buscando 1,5 °C",
+    "Criar uma moeda para o clima",
+    "Acabar com a camada de ozônio"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O buraco na camada de ozônio e o aquecimento global são problemas diferentes. O buraco na camada de ozônio foi causado principalmente por:",
+   "alternativas": [
+    "gases CFC, usados em aerossóis e refrigeração",
+    "vapor de água",
+    "queimadas apenas",
+    "erupções vulcânicas"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença entre mitigação e adaptação às mudanças climáticas?",
+   "linha": true,
+   "resposta": "Mitigação é reduzir as emissões de gases de efeito estufa (atacar as causas). Adaptação é preparar a sociedade para os efeitos que já ocorrem, como obras contra enchentes e culturas resistentes à seca."
+  },
+  {
+   "t": "questao",
+   "enunciado": "As ilhas de calor urbanas, em que o centro das cidades fica mais quente que os arredores, são um fenômeno:",
+   "alternativas": [
+    "global, igual ao aquecimento global",
+    "causado só pelo Sol",
+    "local, ligado ao asfalto, ao concreto e à falta de vegetação",
+    "que só ocorre no inverno"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que se diz que as mudanças climáticas afetam de forma desigual os países e as pessoas?",
+   "linhas": 3,
+   "resposta": "Porque populações mais pobres costumam viver em áreas mais expostas a enchentes, secas e deslizamentos e têm menos recursos para se proteger e se recuperar. Muitos países pobres emitiram pouco historicamente, mas sofrem efeitos graves."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite duas medidas que um país pode adotar para reduzir suas emissões de gases de efeito estufa.",
+   "linhas": 3,
+   "resposta": "Exemplos: ampliar as fontes renováveis de energia (solar, eólica), combater o desmatamento, investir em transporte público e eficiência energética, reduzir o uso de combustíveis fósseis."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que atitudes do dia a dia podem contribuir para reduzir as emissões? Justifique duas delas.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplos: usar transporte público, bicicleta ou caminhar (menos queima de combustível); economizar energia elétrica; reduzir o desperdício de alimentos e o consumo excessivo; reciclar e reaproveitar materiais."
+  }
+ ]
+}

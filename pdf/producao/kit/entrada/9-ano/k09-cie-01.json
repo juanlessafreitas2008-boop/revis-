@@ -1,0 +1,187 @@
+{
+ "id": "k09-cie-01",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 9º ano",
+ "titulo": "Estados físicos e o modelo de partículas",
+ "resumo": "Explicar os estados físicos e as mudanças de estado usando a ideia de que a matéria é formada por partículas em movimento.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09CI01"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Toda matéria é formada por partículas muito pequenas que estão sempre em movimento. No estado sólido, elas ficam bem juntas e só vibram, por isso o sólido tem forma e volume fixos. No líquido, continuam próximas, mas deslizam umas sobre as outras: o volume é fixo e a forma muda conforme o recipiente. No gasoso, ficam afastadas e se movem livremente, ocupando todo o espaço. Exemplo: ao aquecer o gelo, as partículas vibram cada vez mais, até se soltarem e o gelo derreter."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Mudanças de estado",
+   "cab": [
+    "Nome",
+    "De",
+    "Para",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "Fusão",
+     "Sólido",
+     "Líquido",
+     "Gelo derretendo"
+    ],
+    [
+     "Solidificação",
+     "Líquido",
+     "Sólido",
+     "Água virando gelo no congelador"
+    ],
+    [
+     "Vaporização",
+     "Líquido",
+     "Gasoso",
+     "Água fervendo"
+    ],
+    [
+     "Condensação",
+     "Gasoso",
+     "Líquido",
+     "Gotas na tampa da panela"
+    ],
+    [
+     "Sublimação",
+     "Sólido",
+     "Gasoso",
+     "Gelo-seco soltando fumaça"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "A passagem do estado sólido para o líquido chama-se:",
+   "alternativas": [
+    "solidificação",
+    "fusão",
+    "condensação",
+    "sublimação"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se chama a passagem do estado gasoso para o líquido?",
+   "linha": true,
+   "resposta": "Condensação (ou liquefação)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O gelo-seco passa direto do estado sólido para o gasoso. Que mudança de estado é essa?",
+   "linha": true,
+   "resposta": "Sublimação."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual estado físico as partículas ficam mais afastadas umas das outras?",
+   "alternativas": [
+    "Sólido",
+    "Líquido",
+    "Gasoso",
+    "Nos três é igual"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Enquanto a água pura está fervendo, a temperatura dela fica constante. Por quê?",
+   "alternativas": [
+    "Porque a panela para de esquentar",
+    "Porque a energia recebida é usada para afastar as partículas e mudar de estado",
+    "Porque a água perde todas as partículas",
+    "Porque o fogo esfria a água"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um copo com água gelada fica com gotinhas do lado de fora. De onde vem essa água?",
+   "alternativas": [
+    "Ela atravessa o vidro do copo",
+    "É o gelo derretendo por fora",
+    "É o vapor de água do ar que se condensa ao tocar o copo frio",
+    "É o vidro que está derretendo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A roupa molhada seca no varal. Que mudança de estado acontece com a água?",
+   "linha": true,
+   "resposta": "Evaporação (vaporização)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A água colocada no congelador vira gelo. Que mudança de estado é essa?",
+   "linha": true,
+   "resposta": "Solidificação."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um gás ocupa todo o recipiente em que é colocado porque suas partículas:",
+   "alternativas": [
+    "estão presas umas às outras",
+    "são maiores que as dos sólidos",
+    "se movem livremente e ficam afastadas",
+    "não se movem"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nos trilhos de trem, deixam-se pequenos espaços entre as barras de metal. Isso acontece porque, nos dias quentes:",
+   "alternativas": [
+    "as partículas do metal se agitam mais e o metal se dilata",
+    "o metal derrete",
+    "o metal perde massa",
+    "as partículas do metal param de se mover"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao nível do mar, a água pura derrete a 0 °C e ferve a 100 °C. Em que estado ela está a 50 °C?",
+   "linha": true,
+   "resposta": "Líquido."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma substância tem ponto de fusão de -39 °C e ponto de ebulição de 357 °C. Em que estado ela está a 25 °C?",
+   "alternativas": [
+    "Sólido",
+    "Sólido e gasoso ao mesmo tempo",
+    "Gasoso",
+    "Líquido"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma seringa tampada com ar dentro pode ter o êmbolo empurrado um pouco. Com água dentro, quase não se move. Explique usando o modelo de partículas.",
+   "linhas": 3,
+   "resposta": "No ar (gás), as partículas estão afastadas e há muito espaço entre elas, então podem ser aproximadas (o gás é compressível). Na água (líquido), as partículas já estão próximas e quase não há espaço para comprimir."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença entre evaporação e ebulição?",
+   "linhas": 2,
+   "resposta": "A evaporação é lenta, acontece só na superfície do líquido e em qualquer temperatura. A ebulição é rápida, acontece em todo o líquido, com bolhas, em uma temperatura definida (o ponto de ebulição)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique, com o modelo de partículas, o que acontece quando um cubo de gelo derrete.",
+   "linhas": 2,
+   "resposta": "O calor aumenta a agitação das partículas do gelo. Elas vibram cada vez mais até se soltarem das posições fixas e passarem a deslizar umas sobre as outras, formando a água líquida."
+  }
+ ]
+}

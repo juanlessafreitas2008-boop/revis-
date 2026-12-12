@@ -1,0 +1,186 @@
+{
+ "id": "k09-cie-06",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 9º ano",
+ "titulo": "Som e imagem: como nos comunicamos a distância",
+ "resumo": "Entender como o som e a imagem são captados, transformados em sinais e transmitidos nos sistemas de comunicação.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09CI05"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O som é uma onda mecânica: precisa de um meio material, como o ar, a água ou um sólido, para se propagar, e por isso não passa pelo vácuo. Nos aparelhos de comunicação, o microfone transforma o som em sinal elétrico, e a câmera transforma a luz da imagem em sinal elétrico. Esses sinais viajam por fios, por fibras ópticas (como luz) ou pelo ar, como ondas de rádio. No destino, o alto-falante transforma o sinal elétrico de volta em som, e a tela o transforma em imagem."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Quem faz o quê",
+   "cab": [
+    "Aparelho",
+    "Transforma",
+    "Em"
+   ],
+   "linhas": [
+    [
+     "Microfone",
+     "Som",
+     "Sinal elétrico"
+    ],
+    [
+     "Alto-falante",
+     "Sinal elétrico",
+     "Som"
+    ],
+    [
+     "Câmera digital",
+     "Luz (imagem)",
+     "Sinal elétrico"
+    ],
+    [
+     "Tela",
+     "Sinal elétrico",
+     "Luz (imagem)"
+    ],
+    [
+     "Antena",
+     "Sinal elétrico",
+     "Ondas de rádio, e o contrário"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O som pode se propagar no vácuo do espaço?",
+   "alternativas": [
+    "Sim, mais rápido do que no ar",
+    "Sim, mas bem devagar",
+    "Não, porque precisa de um meio material",
+    "Só durante o dia"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a função do microfone?",
+   "alternativas": [
+    "Transformar som em sinal elétrico",
+    "Transformar sinal elétrico em som",
+    "Transformar luz em som",
+    "Aumentar o volume da voz sem eletricidade"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que faz o alto-falante?",
+   "linha": true,
+   "resposta": "Transforma o sinal elétrico em som."
+  },
+  {
+   "t": "questao",
+   "enunciado": "As emissoras de rádio enviam seus sinais até os aparelhos por meio de:",
+   "alternativas": [
+    "ondas sonoras",
+    "ondas de rádio, que são eletromagnéticas",
+    "fios ligados a cada casa",
+    "ondas na água"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nas fibras ópticas, a informação viaja na forma de:",
+   "alternativas": [
+    "som",
+    "eletricidade",
+    "água",
+    "luz"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O som se propaga no ar a cerca de 340 metros por segundo. Se um trovão é ouvido 3 segundos depois do relâmpago, a que distância, aproximadamente, caiu o raio?",
+   "linha": true,
+   "resposta": "Cerca de 1 020 metros (340 · 3)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que vemos o relâmpago antes de ouvir o trovão?",
+   "alternativas": [
+    "Porque a luz é muito mais rápida que o som",
+    "Porque o som é emitido depois",
+    "Porque os olhos são mais rápidos que os ouvidos",
+    "Porque o trovão é mais fraco"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma câmera digital, o que o sensor faz com a luz que chega pela lente?",
+   "linha": true,
+   "resposta": "Transforma a luz em sinal elétrico, que é gravado como imagem."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a função dos satélites de comunicação?",
+   "alternativas": [
+    "Produzir chuva",
+    "Receber e retransmitir sinais entre lugares distantes da Terra",
+    "Iluminar a Terra à noite",
+    "Gravar sons do espaço"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um som agudo, como um apito, tem:",
+   "alternativas": [
+    "frequência alta",
+    "frequência baixa",
+    "volume sempre baixo",
+    "nenhuma frequência"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se chama o fenômeno em que o som bate em uma parede e volta, e o ouvimos repetido?",
+   "linha": true,
+   "resposta": "Eco (reflexão do som)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que tipo de onda o celular usa para enviar e receber chamadas sem fio?",
+   "linha": true,
+   "resposta": "Ondas eletromagnéticas (ondas de rádio, na faixa das micro-ondas)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um sinal digital, a informação é representada:",
+   "alternativas": [
+    "por fumaça",
+    "por ondas no mar",
+    "apenas por cores",
+    "por números, em sequências de 0 e 1"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois astronautas fora da nave, no espaço, não conseguem conversar falando normalmente, mesmo bem perto. Como eles se comunicam? Por quê?",
+   "linhas": 2,
+   "resposta": "Usam rádios no capacete. O som não se propaga no vácuo, mas as ondas de rádio, que são eletromagnéticas, se propagam."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descreva o caminho de uma chamada de vídeo, desde o seu celular até a tela e o alto-falante do celular de um amigo.",
+   "linhas": 4,
+   "resposta": "A câmera e o microfone transformam imagem e som em sinais elétricos, que viram dados digitais. O celular envia esses dados por ondas de rádio até uma antena, e de lá eles seguem por cabos e fibras ópticas até o celular do amigo, onde a tela e o alto-falante transformam os sinais de volta em imagem e som."
+  }
+ ]
+}

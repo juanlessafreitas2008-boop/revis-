@@ -1,0 +1,160 @@
+{
+ "id": "k05-mat-11",
+ "colecao": "Kit de atividades",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Décimos, centésimos e milésimos",
+ "resumo": "Entender os números decimais, ler, escrever e decompor números com vírgula.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF05MA02"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando dividimos um inteiro em 10 partes iguais, cada parte é um décimo (1/10 ou 0,1). Em 100 partes, cada uma é um centésimo (1/100 ou 0,01). Em 1 000 partes, cada uma é um milésimo (1/1 000 ou 0,001). A vírgula separa a parte inteira da parte decimal. Exemplo: 2,35 tem 2 inteiros, 3 décimos e 5 centésimos. Lemos \"dois inteiros e trinta e cinco centésimos\". No dinheiro, R$ 2,35 são 2 reais e 35 centavos."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Quadro de valor de lugar",
+   "cab": [
+    "Número",
+    "Unidade",
+    ",",
+    "Décimo",
+    "Centésimo",
+    "Milésimo"
+   ],
+   "linhas": [
+    [
+     "2,35",
+     "2",
+     ",",
+     "3",
+     "5",
+     ""
+    ],
+    [
+     "0,7",
+     "0",
+     ",",
+     "7",
+     "",
+     ""
+    ],
+    [
+     "4,125",
+     "4",
+     ",",
+     "1",
+     "2",
+     "5"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Frações decimais e números decimais"
+  },
+  {
+   "t": "lista",
+   "titulo": "Cada fração decimal tem um número decimal",
+   "itens": [
+    "7/10 = 0,7 (sete décimos)",
+    "35/100 = 0,35 (trinta e cinco centésimos)",
+    "125/1 000 = 0,125 (cento e vinte e cinco milésimos)",
+    "1/100 de real = R$ 0,01 (um centavo)"
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Zeros à direita",
+   "paragrafos": [
+    "Colocar zeros à direita da parte decimal não muda o número: 0,5 = 0,50 = 0,500. Cinco décimos é o mesmo que cinquenta centésimos.",
+    "Mas um zero logo depois da vírgula muda tudo: 0,5 é diferente de 0,05."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se escreve \"sete décimos\" na forma decimal?",
+   "alternativas": [
+    "7,10",
+    "0,07",
+    "0,7",
+    "7,0"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva a fração 45/100 na forma decimal.",
+   "linha": true,
+   "resposta": "0,45"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se lê o número 0,08?",
+   "alternativas": [
+    "oito décimos",
+    "oito centésimos",
+    "oito milésimos",
+    "oitenta centésimos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No número 3,46, qual algarismo ocupa a ordem dos centésimos?",
+   "linha": true,
+   "resposta": "6"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Decomponha o número 5,28.",
+   "linha": true,
+   "resposta": "5 + 0,2 + 0,08 (5 inteiros, 2 décimos e 8 centésimos)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número tem 2 inteiros e 5 milésimos?",
+   "alternativas": [
+    "2,5",
+    "2,05",
+    "2,005",
+    "2,500"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número é igual a 0,5?",
+   "alternativas": [
+    "0,05",
+    "0,50",
+    "5,0",
+    "0,005"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos centésimos formam 1 inteiro?",
+   "linha": true,
+   "resposta": "100 centésimos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um centavo é que parte de 1 real? Escreva como fração e como número decimal.",
+   "linhas": 2,
+   "resposta": "1/100 do real, ou 0,01."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A altura de um atleta é 1,85 m. Escreva como se lê esse número e quantos centímetros ele tem de altura.",
+   "linhas": 2,
+   "resposta": "Um inteiro e oitenta e cinco centésimos de metro (um metro e oitenta e cinco). São 185 centímetros."
+  }
+ ]
+}

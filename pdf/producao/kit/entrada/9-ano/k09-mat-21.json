@@ -1,0 +1,188 @@
+{
+ "id": "k09-mat-21",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Polígonos regulares e vistas de sólidos",
+ "resumo": "Calcular ângulos de polígonos regulares, descrever a sua construção e reconhecer vistas ortogonais de sólidos.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09MA15",
+  "EF09MA17"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Um polígono é regular quando tem todos os lados iguais e todos os ângulos iguais. Para construí-lo dentro de uma circunferência, dividimos 360° pelo número de lados: esse é o ângulo central. Exemplo: no hexágono regular, o ângulo central é 360° : 6 = 60°, e o lado é igual ao raio. Por isso, basta traçar a circunferência e marcar, com o compasso na mesma abertura, 6 pontos seguidos sobre ela. As vistas ortogonais mostram um sólido visto de frente, de cima e de lado."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Polígonos regulares",
+   "cab": [
+    "Polígono",
+    "Lados",
+    "Ângulo central",
+    "Ângulo interno"
+   ],
+   "linhas": [
+    [
+     "Triângulo equilátero",
+     "3",
+     "120°",
+     "60°"
+    ],
+    [
+     "Quadrado",
+     "4",
+     "90°",
+     "90°"
+    ],
+    [
+     "Pentágono regular",
+     "5",
+     "72°",
+     "108°"
+    ],
+    [
+     "Hexágono regular",
+     "6",
+     "60°",
+     "120°"
+    ],
+    [
+     "Octógono regular",
+     "8",
+     "45°",
+     "135°"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um polígono é regular quando:",
+   "alternativas": [
+    "tem todos os lados iguais e todos os ângulos iguais",
+    "tem só os lados iguais",
+    "tem só os ângulos iguais",
+    "tem quatro lados"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede o ângulo central de um pentágono regular?",
+   "linha": true,
+   "resposta": "72°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede cada ângulo interno de um hexágono regular?",
+   "alternativas": [
+    "60°",
+    "108°",
+    "120°",
+    "135°"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a soma dos ângulos internos de um octógono?",
+   "linha": true,
+   "resposta": "1 080° ((8 - 2) · 180°)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual polígono regular tem ângulo central de 40°?",
+   "alternativas": [
+    "Octógono (8 lados)",
+    "Decágono (10 lados)",
+    "Heptágono (7 lados)",
+    "Eneágono (9 lados)"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para construir um polígono regular de n lados inscrito em uma circunferência, qual cálculo vem primeiro no algoritmo?",
+   "alternativas": [
+    "Multiplicar n por 180°",
+    "Dividir n por 2",
+    "Somar n com 360°",
+    "Dividir 360° por n"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede o perímetro de um pentágono regular de lado 7 cm?",
+   "linha": true,
+   "resposta": "35 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede cada ângulo interno de um polígono regular de 12 lados?",
+   "linha": true,
+   "resposta": "150°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o passo a passo para construir um hexágono regular de lado 4 cm usando régua e compasso.",
+   "linhas": 4,
+   "resposta": "1) Abra o compasso 4 cm e trace uma circunferência. 2) Marque um ponto qualquer sobre ela. 3) Com a mesma abertura, a partir desse ponto, marque mais 5 pontos seguidos sobre a circunferência. 4) Ligue os 6 pontos em sequência com a régua."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um cilindro está em pé sobre uma mesa. Visto de cima, ele aparece como:",
+   "alternativas": [
+    "um retângulo",
+    "um triângulo",
+    "um círculo",
+    "um quadrado"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "E esse mesmo cilindro em pé, visto de frente, aparece como qual figura?",
+   "linha": true,
+   "resposta": "Um retângulo"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um cone em pé, com a base apoiada na mesa, visto de frente aparece como:",
+   "alternativas": [
+    "um triângulo",
+    "um círculo",
+    "um retângulo",
+    "um trapézio"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual sólido tem as vistas frontal, superior e lateral formadas por quadrados iguais?",
+   "alternativas": [
+    "Cilindro",
+    "Cone",
+    "Pirâmide",
+    "Cubo"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como aparece, vista de cima, uma pirâmide de base quadrada apoiada pela base?",
+   "linha": true,
+   "resposta": "Um quadrado com as duas diagonais traçadas (quatro triângulos que se encontram no centro)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que arquitetos e engenheiros usam desenhos com vistas ortogonais (frente, cima, lado)?",
+   "linhas": 2,
+   "resposta": "Porque cada vista mostra medidas e formas reais sem a distorção da perspectiva, o que permite construir o objeto com precisão."
+  }
+ ]
+}

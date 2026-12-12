@@ -1,0 +1,177 @@
+{
+ "id": "k01-por-16",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "Português",
+ "faixa": "Português · 1º ano",
+ "titulo": "Troca uma letra, muda a palavra",
+ "resumo": "Perceber que cada letra representa um som e que trocar uma letra cria outra palavra.",
+ "tipo": "lista",
+ "bncc": [
+  "EF01LP05",
+  "EF01LP03"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Cada letra representa um som da fala. Se trocamos uma letra, o som muda e a palavra também. Exemplo: PATO. Trocando o P por G, temos GATO. Trocando o P por R, temos RATO. E trocando o O do fim de GATO por A, temos GATA."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Uma letra muda tudo",
+   "cab": [
+    "Palavra",
+    "Troca",
+    "Nova palavra"
+   ],
+   "linhas": [
+    [
+     "PATO",
+     "P por G",
+     "GATO"
+    ],
+    [
+     "MALA",
+     "M por B",
+     "BALA"
+    ],
+    [
+     "FACA",
+     "F por V",
+     "VACA"
+    ],
+    [
+     "LUA",
+     "L por R",
+     "RUA"
+    ],
+    [
+     "DEDO",
+     "o primeiro D por M",
+     "MEDO"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Troque o P de PATO por R. Que palavra aparece?",
+   "alternativas": [
+    "RATO",
+    "RITO",
+    "PRATO"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Troque o B de BOLA por C. Que palavra aparece?",
+   "alternativas": [
+    "COPA",
+    "COLA",
+    "CALO"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Troque o M de MALA por S. Que palavra aparece?",
+   "alternativas": [
+    "SOLA",
+    "SELA",
+    "SALA"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Troque o L de LUA por R. Que palavra aparece?",
+   "linha": true,
+   "resposta": "RUA"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Troque o J de JOGO por F. Que palavra aparece?",
+   "linha": true,
+   "resposta": "FOGO"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Troque o último A de GATA por O. Que palavra aparece?",
+   "linha": true,
+   "resposta": "GATO"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Troque o V de VELA por T. Que palavra aparece?",
+   "linha": true,
+   "resposta": "TELA"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Troque o C de CAMA por L. Que palavra aparece?",
+   "linha": true,
+   "resposta": "LAMA"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que mudou de PENA para PERA?",
+   "alternativas": [
+    "A letra N virou R",
+    "A letra P virou R",
+    "A letra A virou E"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que mudou de MOLA para MALA?",
+   "alternativas": [
+    "A letra M virou L",
+    "A letra O virou A",
+    "A letra L virou M"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marque as palavras que aparecem quando trocamos só a primeira letra de MALA:",
+   "itens": [
+    "BALA",
+    "SALA",
+    "MOLA",
+    "FALA",
+    "MALHA"
+   ],
+   "resposta": "BALA, SALA e FALA."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Coloque uma letra no começo de ATO para formar o nome de um animal.",
+   "linha": true,
+   "resposta": "Respostas possíveis: GATO, PATO, RATO."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Coloque uma letra no começo de UVA para formar outra palavra.",
+   "linha": true,
+   "resposta": "LUVA"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra tem as MESMAS letras de AMOR, só que em outra ordem?",
+   "alternativas": [
+    "AMORA",
+    "MAR",
+    "ROMA"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Troque uma letra de SAPO para formar outra palavra. Depois escreva uma frase com ela.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplos: SACO (O SACO ESTÁ CHEIO) ou PAPO (O PAPO FOI BOM)."
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "id": "k08-por-10",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Português",
+ "faixa": "Português · 8º ano",
+ "titulo": "Regência de verbos do dia a dia",
+ "resumo": "Usar, de acordo com a norma-padrão, a regência de verbos frequentes como assistir, preferir, obedecer, chegar e esquecer.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08LP07",
+  "EF08LP04"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Regência verbal é a relação entre o verbo e seu complemento: ela diz se o complemento vem com ou sem preposição, e com qual preposição. Na fala do dia a dia, muitas vezes usamos outra regência, mas em textos formais segue-se a norma-padrão. Exemplo: no sentido de \"ver\", assistir pede a preposição \"a\": \"Assisti ao jogo\" (e não \"Assisti o jogo\"). Já \"preferir\" pede \"a\": \"Prefiro suco a refrigerante\" (e não \"prefiro mais suco do que refrigerante\")."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Regência na norma-padrão",
+   "cab": [
+    "Verbo",
+    "Regência",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "assistir (ver)",
+     "assistir a",
+     "Assistimos ao filme."
+    ],
+    [
+     "obedecer",
+     "obedecer a",
+     "Obedeça aos sinais."
+    ],
+    [
+     "preferir",
+     "preferir algo a algo",
+     "Prefiro praia a montanha."
+    ],
+    [
+     "ir, chegar",
+     "ir a, chegar a",
+     "Cheguei à escola."
+    ],
+    [
+     "simpatizar",
+     "simpatizar com (sem \"se\")",
+     "Simpatizei com ela."
+    ],
+    [
+     "esquecer, lembrar",
+     "esquecer algo / esquecer-se de algo",
+     "Esqueci a senha. Esqueci-me da senha."
+    ],
+    [
+     "namorar",
+     "namorar alguém (sem preposição)",
+     "Ele namora a Clara."
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com o verbo assistir (no sentido de ver), qual frase segue a norma-padrão?",
+   "alternativas": [
+    "Assistimos o espetáculo de dança.",
+    "Assistimos ao espetáculo de dança.",
+    "Assistimos no espetáculo de dança.",
+    "Assistimos com o espetáculo de dança."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: \"Prefiro estudar de manhã ___ estudar à noite.\"",
+   "alternativas": [
+    "a",
+    "do que",
+    "que",
+    "mais do que"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com o verbo obedecer, qual frase segue a norma-padrão?",
+   "alternativas": [
+    "Os motoristas devem obedecer as leis de trânsito.",
+    "Os motoristas devem obedecer às leis de trânsito.",
+    "Os motoristas devem obedecer nas leis de trânsito.",
+    "Os motoristas devem obedecer com as leis de trânsito."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na linguagem formal, qual é a forma adequada?",
+   "alternativas": [
+    "Chegamos no museu às dez horas.",
+    "Chegamos com o museu às dez horas.",
+    "Chegamos pro museu às dez horas.",
+    "Chegamos ao museu às dez horas."
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase usa o verbo simpatizar de acordo com a norma-padrão?",
+   "alternativas": [
+    "Simpatizei-me com a nova vizinha.",
+    "Me simpatizei da nova vizinha.",
+    "Simpatizei a nova vizinha.",
+    "Simpatizei com a nova vizinha."
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com o verbo lembrar-se, qual frase segue a norma-padrão?",
+   "alternativas": [
+    "Lembrei do seu aniversário me.",
+    "Lembrei-me o seu aniversário.",
+    "Lembrei-me do seu aniversário.",
+    "Me lembrei o seu aniversário."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Reescreva na norma-padrão: \"Eu prefiro mais futebol do que vôlei.\"",
+   "linha": true,
+   "resposta": "\"Eu prefiro futebol a vôlei.\""
+  },
+  {
+   "t": "questao",
+   "enunciado": "Reescreva na norma-padrão: \"Ontem eu assisti o jornal da noite.\"",
+   "linha": true,
+   "resposta": "\"Ontem eu assisti ao jornal da noite.\""
+  },
+  {
+   "t": "questao",
+   "enunciado": "Reescreva na norma-padrão: \"Vou no mercado depois da aula.\"",
+   "linha": true,
+   "resposta": "\"Vou ao mercado depois da aula.\""
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em \"O enfermeiro aspirou o ar puro da montanha\", \"aspirar\" significa respirar e é transitivo direto. Em qual frase \"aspirar\" significa desejar e pede a preposição \"a\"?",
+   "alternativas": [
+    "Ela aspira o perfume da flor.",
+    "Ela aspirou a poeira do tapete.",
+    "Ela aspira a uma vaga na universidade.",
+    "Ela aspirou o ar gelado."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em \"Pagamos o eletricista pelo serviço\", a norma-padrão recomenda, para pessoa, a preposição \"a\". Qual é a forma recomendada?",
+   "alternativas": [
+    "Pagamos no eletricista pelo serviço.",
+    "Pagamos com o eletricista pelo serviço.",
+    "Pagamos do eletricista pelo serviço.",
+    "Pagamos ao eletricista pelo serviço."
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que, em uma conversa entre amigos, \"Assisti o filme\" é comum, mas em uma resenha para o jornal da escola o melhor é \"Assisti ao filme\"?",
+   "linhas": 3,
+   "resposta": "Porque na fala informal a regência coloquial é aceita e comum, mas em textos formais e públicos espera-se a norma-padrão, em que \"assistir\" (ver) pede a preposição \"a\"."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase tem a regência INADEQUADA à norma-padrão?",
+   "alternativas": [
+    "Ele namora a Paula há um ano.",
+    "Ele namora com a Paula há um ano.",
+    "Ele gosta da Paula há um ano.",
+    "Ele confia na Paula há um ano."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com a preposição adequada (com ou sem crase): \"O aviso se refere ___ reunião de pais.\"",
+   "linha": true,
+   "resposta": "À (refere-se a + a reunião = à reunião)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva duas frases sobre seu fim de semana usando corretamente os verbos \"assistir\" e \"preferir\".",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: \"Assisti a um jogo de vôlei no sábado.\" / \"Prefiro jogar vôlei a ficar em casa.\""
+  }
+ ]
+}

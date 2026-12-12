@@ -1,0 +1,171 @@
+{
+ "id": "k09-mat-02",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Potências com expoente inteiro e negativo",
+ "resumo": "Calcular potências com expoente zero e negativo e usar as propriedades das potências para simplificar contas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09MA03"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Potência é uma multiplicação de fatores iguais: 2³ = 2 · 2 · 2 = 8. Todo número diferente de zero elevado a zero vale 1. Um expoente negativo indica o inverso da base: a⁻ⁿ = 1/aⁿ. Exemplo: 2⁻³ = 1/2³ = 1/8. Se a base é fração, basta inverter a fração e trocar o sinal do expoente: (2/3)⁻² = (3/2)² = 9/4."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Propriedades das potências (a diferente de 0)",
+   "cab": [
+    "Propriedade",
+    "Regra",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "Produto de mesma base",
+     "aᵐ · aⁿ = aᵐ⁺ⁿ",
+     "5² · 5³ = 5⁵"
+    ],
+    [
+     "Divisão de mesma base",
+     "aᵐ : aⁿ = aᵐ⁻ⁿ",
+     "4⁷ : 4⁵ = 4²"
+    ],
+    [
+     "Potência de potência",
+     "(aᵐ)ⁿ = aᵐ·ⁿ",
+     "(3²)⁴ = 3⁸"
+    ],
+    [
+     "Expoente negativo",
+     "a⁻ⁿ = 1/aⁿ",
+     "10⁻² = 1/100"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 5⁰.",
+   "linha": true,
+   "resposta": "1"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 3⁻².",
+   "linha": true,
+   "resposta": "1/9"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule (1/2)⁻³.",
+   "linha": true,
+   "resposta": "8"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o valor de 10⁻⁴?",
+   "alternativas": [
+    "0,0001",
+    "-10 000",
+    "0,001",
+    "-0,0001"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Simplifique e calcule: 2⁵ · 2⁻³.",
+   "linha": true,
+   "resposta": "2² = 4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Simplifique e calcule: 7⁸ : 7⁶.",
+   "linha": true,
+   "resposta": "7² = 49"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o valor de (3²)³?",
+   "alternativas": [
+    "3⁵ = 243",
+    "3⁶ = 729",
+    "3⁹ = 19 683",
+    "9⁵"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto vale (2/3)⁻²?",
+   "alternativas": [
+    "-4/9",
+    "4/9",
+    "9/4",
+    "-9/4"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o valor de (-2)⁻³?",
+   "alternativas": [
+    "-8",
+    "8",
+    "1/8",
+    "-1/8"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 5⁻¹ + 5⁰.",
+   "linha": true,
+   "resposta": "1/5 + 1 = 6/5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escrevendo 3⁴ · 3⁻⁶ como uma única potência e calculando, obtemos:",
+   "alternativas": [
+    "3⁻² = 1/9",
+    "3¹⁰",
+    "3⁻²⁴",
+    "9⁻²"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Simplifique e calcule: (2³ · 2⁻⁵) : 2⁻⁴.",
+   "linha": true,
+   "resposta": "2⁻² : 2⁻⁴ = 2² = 4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um arquivo de 1 kibibyte tem 2¹⁰ bytes. Quantos bytes são?",
+   "alternativas": [
+    "20",
+    "100",
+    "1 000",
+    "1 024"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Luana disse que 4⁻² é um número negativo. Ela está certa? Explique.",
+   "linhas": 2,
+   "resposta": "Não. 4⁻² = 1/4² = 1/16, que é positivo. O sinal negativo do expoente indica o inverso, não um número negativo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Mostre, usando a propriedade da divisão de mesma base, por que 6⁰ = 1.",
+   "linhas": 3,
+   "resposta": "6³ : 6³ = 6⁰ pela propriedade, e também 6³ : 6³ = 216 : 216 = 1. Então 6⁰ = 1."
+  }
+ ]
+}

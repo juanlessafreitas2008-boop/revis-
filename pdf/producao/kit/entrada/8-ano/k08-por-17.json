@@ -1,0 +1,189 @@
+{
+ "id": "k08-por-17",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Português",
+ "faixa": "Português · 8º ano",
+ "titulo": "Concordância verbal e nominal",
+ "resumo": "Aplicar regras de concordância verbal e nominal da norma-padrão na revisão de frases e textos.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08LP04"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Concordância verbal: o verbo concorda em número e pessoa com o núcleo do sujeito, esteja ele antes ou depois do verbo (\"Os alunos chegaram\"; \"Chegaram os alunos\"). Sujeito composto antes do verbo leva o verbo ao plural (\"Ana e Rui viajaram\"). Concordância nominal: artigos, adjetivos, pronomes e numerais concordam em gênero e número com o substantivo (\"as janelas abertas\"). Atenção: \"meio\" e \"bastante\", quando advérbios, não variam (\"Ela está meio cansada\"; \"Eles correram bastante\"). Exemplo de revisão: \"Chegou as encomendas\" deve ser \"Chegaram as encomendas\"."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Casos que costumam gerar dúvida",
+   "cab": [
+    "Caso",
+    "Forma da norma-padrão"
+   ],
+   "linhas": [
+    [
+     "Sujeito depois do verbo",
+     "Faltam dois dias para a prova."
+    ],
+    [
+     "Núcleo no singular com complemento no plural",
+     "O grupo de alunos saiu."
+    ],
+    [
+     "\"meio\" como advérbio",
+     "A porta estava meio aberta."
+    ],
+    [
+     "\"meio\" como numeral (metade)",
+     "Comi meia pizza."
+    ],
+    [
+     "\"anexo\" e \"obrigado\"",
+     "Seguem anexas as fotos. Ela disse: \"Obrigada\"."
+    ],
+    [
+     "\"é proibido\" com e sem artigo",
+     "É proibido entrada. / É proibida a entrada."
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase faz a concordância do verbo faltar de acordo com a norma-padrão?",
+   "alternativas": [
+    "Falta três semanas para as férias.",
+    "Faltava três semanas para as férias.",
+    "Faltam três semanas para as férias.",
+    "Falta-se três semanas para as férias."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: \"___ muitos torcedores ao estádio no domingo.\"",
+   "alternativas": [
+    "Foi",
+    "Foram",
+    "Vai",
+    "Ia"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase tem a concordância correta?",
+   "alternativas": [
+    "O professor e a diretora participaram da reunião.",
+    "O professor e a diretora participou da reunião.",
+    "O professor e a diretora participando da reunião.",
+    "O professor e a diretora participa da reunião."
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em \"Ela ficou ___ preocupada com a prova\", qual palavra completa corretamente?",
+   "alternativas": [
+    "meia",
+    "meio",
+    "meias",
+    "meios"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: \"Comprei ___ dúzia de ovos.\"",
+   "alternativas": [
+    "meio",
+    "meia",
+    "meios",
+    "meias"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Corrija a frase: \"Seguem anexo os documentos pedidos.\"",
+   "linha": true,
+   "resposta": "\"Seguem anexos os documentos pedidos.\""
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma menina agradece a um colega. Qual forma ela deve usar: \"obrigado\" ou \"obrigada\"?",
+   "linha": true,
+   "resposta": "Obrigada (concorda com quem fala, que é do gênero feminino)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase usa \"bastante\" (advérbio) corretamente?",
+   "alternativas": [
+    "As crianças ficaram bastantes animadas.",
+    "As criança ficaram bastante animadas.",
+    "As crianças ficou bastante animadas.",
+    "As crianças ficaram bastante animadas."
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em \"Havia bastantes cadeiras na sala\", \"bastantes\" varia porque:",
+   "alternativas": [
+    "funciona como advérbio de intensidade",
+    "é um verbo",
+    "funciona como pronome (equivale a \"muitas\") e acompanha o substantivo",
+    "está errado pela norma-padrão"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com a expressão \"é proibido\", qual frase segue a norma-padrão?",
+   "alternativas": [
+    "É proibido a entrada de animais.",
+    "É proibida a entrada de animais.",
+    "É proibidas a entrada de animais.",
+    "São proibido a entrada de animais."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Corrija: \"Os resultado da pesquisa foi divulgado ontem.\"",
+   "linha": true,
+   "resposta": "\"Os resultados da pesquisa foram divulgados ontem.\""
+  },
+  {
+   "t": "questao",
+   "enunciado": "Corrija: \"Aconteceu muitas coisas estranhas naquela noite.\"",
+   "linha": true,
+   "resposta": "\"Aconteceram muitas coisas estranhas naquela noite.\""
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em \"A maior parte dos estudantes aprovou a ideia\", o verbo no singular:",
+   "alternativas": [
+    "está errado, deveria estar sempre no plural",
+    "concorda com o núcleo \"parte\" e está correto (o plural também é aceito)",
+    "concorda com \"estudantes\"",
+    "não concorda com nada"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Revise o bilhete, corrigindo a concordância: \"Mãe, as louça já está lavada e os cachorro já comeu. Fiquei meia cansada, então fui dormir.\"",
+   "linhas": 3,
+   "resposta": "\"Mãe, as louças já estão lavadas e os cachorros já comeram. Fiquei meio cansada, então fui dormir.\" (ou \"a louça já está lavada\")."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que é importante revisar a concordância antes de publicar um texto, como uma carta de leitor?",
+   "linhas": 2,
+   "resposta": "Porque em textos públicos e formais espera-se a norma-padrão; erros de concordância podem prejudicar a clareza e a credibilidade de quem escreve."
+  }
+ ]
+}

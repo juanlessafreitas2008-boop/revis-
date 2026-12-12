@@ -37,6 +37,12 @@ if (palco) {
 document.documentElement.classList.add('armada'); // solta a trava da primeira pintura (estilo crítico no <head>)
 ligarNav(nav);
 
+// nuvens da segunda parte: param quando a seção sai da tela (regra do site: deriva pausa fora da tela)
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver((es) => es.forEach((e) => e.target.classList.toggle('lp-ceu--parado', !e.isIntersecting)), { rootMargin: '120px 0px' });
+  document.querySelectorAll('.lp-ceu').forEach((c) => { c.classList.add('lp-ceu--parado'); io.observe(c); });
+}
+
 // links internos (#como, #planos…) rolam suave
 document.querySelectorAll('a[href^="#"]').forEach((a) =>
   a.addEventListener('click', (e) => {

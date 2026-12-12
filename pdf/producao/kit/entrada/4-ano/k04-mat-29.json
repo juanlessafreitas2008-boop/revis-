@@ -1,0 +1,150 @@
+{
+ "id": "k04-mat-29",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "O que tem mais chance de acontecer?",
+ "resumo": "Classificar acontecimentos como certos, impossíveis, prováveis ou pouco prováveis e comparar chances sem usar frações.",
+ "tipo": "lista",
+ "bncc": [
+  "EF04MA26"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Alguns acontecimentos são certos: vão acontecer com certeza. Outros são impossíveis: nunca vão acontecer. E há os que podem ou não acontecer, uns com mais chance e outros com menos. Num saco com 8 bolas vermelhas e 2 azuis, tirando uma sem olhar, é mais provável sair vermelha, porque há mais bolas vermelhas. Sair azul é possível, mas pouco provável. Sair verde é impossível."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao lançar um dado comum, com números de 1 a 6, sair o número 7 é:",
+   "alternativas": [
+    "certo",
+    "muito provável",
+    "impossível",
+    "pouco provável"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao lançar um dado comum, sair um número menor que 7 é:",
+   "alternativas": [
+    "impossível",
+    "pouco provável",
+    "provável, mas não certo",
+    "certo"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um saco tem 9 bolas verdes e 1 amarela. Tirando uma bola sem olhar, qual cor tem mais chance de sair?",
+   "alternativas": [
+    "Verde",
+    "Amarela",
+    "As duas têm a mesma chance",
+    "Não dá para saber"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um saco tem 5 bolas azuis e 5 vermelhas. Tirando uma sem olhar, qual cor tem mais chance de sair?",
+   "linha": true,
+   "resposta": "As duas cores têm a mesma chance."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao jogar uma moeda para o alto, o que tem mais chance de sair?",
+   "alternativas": [
+    "Cara",
+    "Coroa",
+    "Cara e coroa têm a mesma chance",
+    "Nenhuma das duas pode sair"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O acontecimento \"tirar uma bola preta de um saco que só tem bolas brancas\" é certo, possível ou impossível?",
+   "linha": true,
+   "resposta": "Impossível."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O acontecimento \"tirar uma bola branca de um saco que só tem bolas brancas\" é certo, possível ou impossível?",
+   "linha": true,
+   "resposta": "Certo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma roleta está dividida em 8 partes iguais: 5 azuis, 2 verdes e 1 amarela. Em que cor é mais provável que ela pare?",
+   "alternativas": [
+    "Verde",
+    "Azul",
+    "Amarela",
+    "Todas têm a mesma chance"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na mesma roleta, em que cor é menos provável que ela pare?",
+   "alternativas": [
+    "Azul",
+    "Verde",
+    "Todas têm a mesma chance",
+    "Amarela"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao lançar um dado, o que tem mais chance: sair um número par ou sair o número 6? Por quê?",
+   "linha": true,
+   "resposta": "Sair um número par, porque há 3 números pares (2, 4 e 6) e só um número 6."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa tem 3 balas de morango, 6 de uva e 1 de limão. Pegando uma sem olhar, qual sabor tem menos chance de sair?",
+   "alternativas": [
+    "Morango",
+    "Uva",
+    "Limão",
+    "Todos têm a mesma chance"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um saco tem 4 bolas azuis. Quantas bolas vermelhas devemos colocar para que as duas cores tenham a mesma chance de sair?",
+   "linha": true,
+   "resposta": "4 bolas vermelhas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma turma tem 18 meninas e 12 meninos. O nome de um aluno será sorteado. O que é mais provável?",
+   "alternativas": [
+    "Sair o nome de um menino",
+    "Sair o nome de uma menina",
+    "Os dois têm a mesma chance",
+    "É impossível saber"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao lançar um dado, o que tem mais chance: sair um número maior que 4 ou sair um número menor que 5?",
+   "linha": true,
+   "resposta": "Sair um número menor que 5 (1, 2, 3 ou 4), pois são 4 números contra 2 (5 e 6)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Monte um saco com 10 bolas, azuis e vermelhas, de modo que tirar uma bola azul seja mais provável do que tirar uma vermelha, mas não seja certo. Quantas bolas de cada cor você colocaria?",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Qualquer combinação com mais azuis do que vermelhas e pelo menos 1 vermelha, por exemplo 7 azuis e 3 vermelhas."
+  }
+ ]
+}

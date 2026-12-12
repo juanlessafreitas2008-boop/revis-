@@ -1,0 +1,165 @@
+{
+ "id": "k07-mat-17",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Ângulos em retas paralelas e transversal",
+ "resumo": "Conhecer os ângulos formados por duas retas paralelas cortadas por uma transversal e usar suas relações para calcular medidas.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF07MA23"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando uma reta, chamada transversal, corta duas retas paralelas, formam-se 8 ângulos: 4 em cada cruzamento. Os ângulos de um cruzamento são iguais aos ângulos que ficam na mesma posição no outro cruzamento. Além disso, dois ângulos vizinhos sobre a mesma reta são suplementares, somam 180°. Exemplo: se um ângulo mede 70°, o vizinho dele mede 180° - 70° = 110°."
+  },
+  {
+   "t": "texto",
+   "titulo": "Como nomear os ângulos",
+   "paragrafos": [
+    "Imagine duas retas paralelas horizontais, r em cima e s embaixo, cortadas por uma reta inclinada t.",
+    "No cruzamento com r: a fica acima de r e à direita de t; b, acima e à esquerda; c, abaixo e à esquerda; d, abaixo e à direita. No cruzamento com s, na mesma ordem: e (acima, à direita), f (acima, à esquerda), g (abaixo, à esquerda) e h (abaixo, à direita).",
+    "Os ângulos internos ficam entre as paralelas: c, d, e, f. Os externos ficam fora delas: a, b, g, h."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Relações entre os ângulos",
+   "cab": [
+    "Nome do par",
+    "Exemplos",
+    "Relação"
+   ],
+   "linhas": [
+    [
+     "Opostos pelo vértice",
+     "a e c; e e g",
+     "São iguais"
+    ],
+    [
+     "Correspondentes",
+     "a e e; c e g",
+     "São iguais"
+    ],
+    [
+     "Alternos internos",
+     "c e e; d e f",
+     "São iguais"
+    ],
+    [
+     "Alternos externos",
+     "a e g; b e h",
+     "São iguais"
+    ],
+    [
+     "Colaterais internos",
+     "d e e; c e f",
+     "Somam 180°"
+    ]
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Para lembrar",
+   "itens": [
+    "Nessa figura, só existem duas medidas: a dos ângulos a, c, e, g e a dos ângulos b, d, f, h.",
+    "Essas duas medidas somam 180°.",
+    "As relações de igualdade só valem quando as retas r e s são paralelas."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois ângulos opostos pelo vértice são sempre:",
+   "alternativas": [
+    "iguais",
+    "suplementares",
+    "retos",
+    "complementares"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na figura descrita, o ângulo a mede 65°. Quanto mede o ângulo b?",
+   "linha": true,
+   "resposta": "115°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com a = 65°, quanto mede o ângulo e?",
+   "linha": true,
+   "resposta": "65° (é correspondente de a)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os ângulos c e e são:",
+   "alternativas": [
+    "correspondentes",
+    "alternos internos",
+    "colaterais internos",
+    "opostos pelo vértice"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os ângulos d e e são colaterais internos. Se d mede 115°, quanto mede e?",
+   "alternativas": [
+    "115°",
+    "25°",
+    "65°",
+    "180°"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o ângulo h mede 120°, quanto mede o ângulo a?",
+   "linha": true,
+   "resposta": "60°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais ângulos da figura têm a mesma medida que o ângulo a?",
+   "linhas": 2,
+   "resposta": "Os ângulos c, e e g."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois ângulos correspondentes medem 3x e x + 40°. Qual é o valor de x?",
+   "alternativas": [
+    "x = 10°",
+    "x = 40°",
+    "x = 60°",
+    "x = 20°"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois ângulos colaterais internos medem 2x + 20° e 3x + 10°. Quanto vale x e quanto mede cada ângulo?",
+   "linha": true,
+   "resposta": "x = 30°; os ângulos medem 80° e 100°."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se as retas r e s não fossem paralelas, os ângulos correspondentes:",
+   "alternativas": [
+    "seriam iguais do mesmo jeito",
+    "em geral não seriam iguais",
+    "somariam sempre 90°",
+    "seriam todos retos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dê um exemplo do dia a dia em que aparecem retas paralelas cortadas por uma transversal.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplos: as linhas do caderno cortadas por uma linha inclinada, os trilhos de trem e os dormentes, as faixas de uma rua cortadas por outra rua."
+  }
+ ]
+}

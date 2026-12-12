@@ -1,0 +1,154 @@
+{
+ "id": "k07-mat-11",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Variável e incógnita: a letra na Matemática",
+ "resumo": "Usar letras para representar números, traduzir frases para a linguagem algébrica e diferenciar variável de incógnita.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF07MA13"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Na Álgebra, usamos letras para representar números. Às vezes a letra é uma incógnita: um valor desconhecido que queremos descobrir. Em x + 5 = 12, só existe um valor que serve: x = 7. Outras vezes a letra é uma variável: ela pode assumir vários valores e mostra a relação entre duas grandezas. Se um pão custa 3 reais, o preço p de n pães é p = 3n. Para n = 2, p = 6; para n = 5, p = 15."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Incógnita: o número escondido"
+  },
+  {
+   "t": "texto",
+   "titulo": "Quando a letra tem um valor certo",
+   "paragrafos": [
+    "Em uma equação, a letra esconde um número que torna a igualdade verdadeira. Em 4y = 20, a incógnita y vale 5, porque 4 × 5 = 20. Nenhum outro número funciona."
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Variável: a letra que varia"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Preço de pães a 3 reais cada (p = 3n)",
+   "cab": [
+    "Número de pães (n)",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "linhas": [
+    [
+     "Preço em reais (p)",
+     "3",
+     "6",
+     "9",
+     "12",
+     "15"
+    ]
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Como traduzir frases para a linguagem algébrica",
+   "itens": [
+    "O dobro de um número: 2x",
+    "Um número mais 5: x + 5",
+    "A metade de um número: x/2",
+    "O triplo de um número menos 4: 3x - 4",
+    "O sucessor de um número: x + 1"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na equação x + 8 = 15, a letra x é:",
+   "alternativas": [
+    "uma variável que pode valer qualquer número",
+    "uma incógnita que vale 7",
+    "uma incógnita que vale 23",
+    "uma variável que vale 8"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva na linguagem algébrica: o triplo de um número.",
+   "linha": true,
+   "resposta": "3x"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva na linguagem algébrica: um número diminuído de 6.",
+   "linha": true,
+   "resposta": "x - 6"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual expressão representa \"a metade de um número somada a 10\"?",
+   "alternativas": [
+    "2x + 10",
+    "x/2 + 10",
+    "(x + 10)/2",
+    "10x/2"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cada caderno custa 12 reais. Escreva uma fórmula para o valor V a pagar por c cadernos.",
+   "linha": true,
+   "resposta": "V = 12c"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando a fórmula da questão anterior, quanto custam 7 cadernos?",
+   "linha": true,
+   "resposta": "84 reais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na fórmula P = 4L, que dá o perímetro de um quadrado de lado L, a letra L é:",
+   "alternativas": [
+    "uma variável, pois pode assumir vários valores",
+    "uma incógnita com um único valor possível",
+    "um número fixo igual a 4",
+    "o próprio perímetro"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que valor de n torna verdadeira a igualdade 3n = 27?",
+   "linha": true,
+   "resposta": "n = 9"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule o valor de 2a + 5 para a = 4 e para a = -3.",
+   "linha": true,
+   "resposta": "Para a = 4, dá 13. Para a = -3, dá -1."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um táxi cobra 5 reais fixos mais 3 reais por quilômetro rodado. Qual fórmula dá o preço P de uma corrida de k quilômetros?",
+   "alternativas": [
+    "P = 8k",
+    "P = 5k + 3",
+    "P = 5 + 3k",
+    "P = 3 + k"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique a diferença entre variável e incógnita e dê um exemplo de cada.",
+   "linhas": 3,
+   "resposta": "Incógnita é um valor desconhecido, que tem um valor certo numa equação (em x + 2 = 9, x = 7). Variável pode assumir vários valores e expressa uma relação entre grandezas (em p = 3n, n pode ser 1, 2, 3...)."
+  }
+ ]
+}

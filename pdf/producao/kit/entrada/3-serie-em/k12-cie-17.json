@@ -1,0 +1,180 @@
+{
+ "id": "k12-cie-17",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Química: oxirredução e pilhas",
+ "resumo": "Calcular números de oxidação, identificar oxidação e redução e entender o funcionamento das pilhas e a corrosão dos metais.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT107"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Em uma reação de oxirredução, há transferência de elétrons. Oxidação é a perda de elétrons, e o número de oxidação (NOX) aumenta. Redução é o ganho de elétrons, e o NOX diminui. Quem se oxida é o agente redutor; quem se reduz é o agente oxidante. Uma pilha usa essa reação para gerar corrente elétrica. Exemplo, pilha de Daniell: o zinco perde elétrons (Zn forma Zn²⁺ + 2 elétrons) e os íons cobre os recebem (Cu²⁺ + 2 elétrons formam Cu). Os elétrons passam pelo fio do zinco para o cobre."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Partes da pilha de Daniell",
+   "cab": [
+    "Eletrodo",
+    "O que acontece",
+    "Polo",
+    "Massa da placa"
+   ],
+   "linhas": [
+    [
+     "Zinco (ânodo)",
+     "oxidação",
+     "negativo",
+     "diminui"
+    ],
+    [
+     "Cobre (cátodo)",
+     "redução",
+     "positivo",
+     "aumenta"
+    ],
+    [
+     "Ponte salina",
+     "permite o movimento de íons e mantém as soluções neutras",
+     "não é polo",
+     "não se aplica"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na oxidação, uma espécie química:",
+   "alternativas": [
+    "ganha elétrons e seu NOX diminui",
+    "perde elétrons e seu NOX aumenta",
+    "ganha prótons",
+    "perde nêutrons"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o número de oxidação do enxofre no ácido sulfúrico, H₂SO₄? (H = +1, O = -2)",
+   "linha": true,
+   "resposta": "+6 (2 × 1 + x + 4 × (-2) = 0, então x = +6)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o NOX do manganês no permanganato de potássio, KMnO₄? (K = +1, O = -2)",
+   "alternativas": [
+    "+2",
+    "+4",
+    "+5",
+    "+7"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o NOX do nitrogênio na amônia, NH₃?",
+   "linha": true,
+   "resposta": "-3."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na reação Fe + CuSO₄ forma FeSO₄ + Cu, quem sofre oxidação?",
+   "alternativas": [
+    "O ferro",
+    "O cobre",
+    "O enxofre",
+    "O oxigênio"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nessa mesma reação, qual é o agente oxidante?",
+   "linha": true,
+   "resposta": "O íon Cu²⁺ (o CuSO₄), que recebe elétrons e se reduz."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na pilha de Daniell, os elétrons se movem pelo fio:",
+   "alternativas": [
+    "do cobre para o zinco",
+    "da ponte salina para o cobre",
+    "do zinco para o cobre",
+    "não se movem"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual eletrodo é o ânodo na pilha de Daniell?",
+   "alternativas": [
+    "O cobre, onde ocorre redução",
+    "O zinco, onde ocorre oxidação",
+    "A ponte salina",
+    "Os dois eletrodos ao mesmo tempo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com o funcionamento da pilha de Daniell, o que acontece com a massa da placa de zinco? Por quê?",
+   "linha": true,
+   "resposta": "Diminui, porque o zinco metálico se oxida e passa para a solução como íons Zn²⁺."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os potenciais padrão de redução são: Zn²⁺/Zn = -0,76 V e Cu²⁺/Cu = +0,34 V. Qual é a diferença de potencial da pilha?",
+   "alternativas": [
+    "0,42 V",
+    "-1,10 V",
+    "0,34 V",
+    "1,10 V"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com Ag⁺/Ag = +0,80 V e Zn²⁺/Zn = -0,76 V, qual é a diferença de potencial de uma pilha de zinco e prata? Qual metal se oxida?",
+   "linha": true,
+   "resposta": "1,56 V (0,80 - (-0,76)). O zinco se oxida."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a função da ponte salina em uma pilha?",
+   "alternativas": [
+    "Permitir a passagem de íons e manter o equilíbrio de cargas das soluções",
+    "Fornecer elétrons ao circuito",
+    "Aumentar a massa do cátodo",
+    "Impedir qualquer reação"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "A ferrugem se forma quando o ferro:",
+   "alternativas": [
+    "sofre redução em contato com o ar",
+    "se oxida em contato com o oxigênio e a água",
+    "se dissolve em óleo",
+    "ganha elétrons do zinco"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ferro galvanizado é revestido de zinco. Explique por que esse revestimento protege o ferro da corrosão, mesmo se houver um pequeno risco na camada.",
+   "linhas": 3,
+   "resposta": "O zinco se oxida mais facilmente que o ferro (tem menor potencial de redução). Por isso, ele se oxida no lugar do ferro, funcionando como metal de sacrifício, e o ferro fica protegido."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que pilhas e baterias usadas não devem ser jogadas no lixo comum?",
+   "linhas": 3,
+   "resposta": "Porque muitas contêm metais e substâncias tóxicas que podem contaminar o solo e a água. Elas devem ir para pontos de coleta, que encaminham o material para tratamento ou reciclagem."
+  }
+ ]
+}

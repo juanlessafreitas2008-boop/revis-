@@ -1,0 +1,171 @@
+{
+ "id": "k06-mat-23",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Tabelas e gráficos de pesquisa",
+ "resumo": "Ler e interpretar tabelas e gráficos, identificar variáveis e seus elementos, calcular frequências e escrever conclusões sobre os dados.",
+ "tipo": "lista",
+ "bncc": [
+  "EF06MA31",
+  "EF06MA32"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Tabelas e gráficos organizam os dados de uma pesquisa. Todo gráfico deve ter título, eixos com nomes, legenda (quando há mais de uma cor), fonte (de onde vieram os dados) e data. A variável é o que está sendo pesquisado. Ela é categórica quando as respostas são categorias (cor preferida, meio de transporte) e numérica quando são números (idade, altura). Frequência é quantas vezes cada resposta apareceu. Exemplo: se 35 de 100 alunos vão de ônibus, a frequência é 35, ou 35%."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Como os alunos do 6º ano de uma escola vão para a aula (dados fictícios)",
+   "cab": [
+    "Meio de transporte",
+    "Número de alunos"
+   ],
+   "linhas": [
+    [
+     "A pé",
+     "28"
+    ],
+    [
+     "Ônibus",
+     "35"
+    ],
+    [
+     "Carro",
+     "15"
+    ],
+    [
+     "Bicicleta",
+     "12"
+    ],
+    [
+     "Van escolar",
+     "10"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos alunos participaram da pesquisa?",
+   "linha": true,
+   "resposta": "100 alunos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o meio de transporte mais usado?",
+   "alternativas": [
+    "A pé",
+    "Ônibus",
+    "Carro",
+    "Bicicleta"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos alunos a mais vão de ônibus do que de carro?",
+   "linha": true,
+   "resposta": "20 alunos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que porcentagem dos alunos vai de bicicleta?",
+   "alternativas": [
+    "12%",
+    "1,2%",
+    "88%",
+    "24%"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "A variável \"meio de transporte\" é de que tipo?",
+   "alternativas": [
+    "Numérica, porque a tabela tem números",
+    "Categórica, porque as respostas são categorias",
+    "Numérica, porque fala de distância",
+    "Não é uma variável"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um gráfico de colunas com esses dados, qual seria a coluna mais baixa?",
+   "linha": true,
+   "resposta": "A da van escolar (10 alunos)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual elemento do gráfico informa de onde os dados vieram?",
+   "alternativas": [
+    "Título",
+    "Legenda",
+    "Fonte",
+    "Eixo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dê um exemplo de variável numérica que poderia ser pesquisada na turma.",
+   "linha": true,
+   "resposta": "Exemplos: idade, altura, número de irmãos, horas de sono."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que fração dos alunos vai a pé ou de bicicleta? Simplifique.",
+   "linha": true,
+   "resposta": "40/100 = 2/5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os alunos que vão a pé ou de bicicleta são a maioria da turma? Explique com os números da tabela.",
+   "linhas": 2,
+   "resposta": "Não. São 40 alunos (28 + 12), e os outros 60 vão de ônibus, carro ou van."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na campanha de reciclagem, a turma A juntou 12 kg de papel e 8 kg de plástico, e a turma B juntou 9 kg de papel e 14 kg de plástico. Qual turma juntou mais material ao todo?",
+   "alternativas": [
+    "Turma A, com 20 kg",
+    "Turma B, com 23 kg",
+    "As duas empataram",
+    "Turma A, com 21 kg"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual gráfico é mais adequado para comparar, lado a lado, o papel e o plástico das duas turmas?",
+   "alternativas": [
+    "Gráfico de colunas duplas",
+    "Uma reta numérica",
+    "Um fluxograma",
+    "Uma planta baixa"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se, no gráfico de colunas da tabela, cada quadradinho valer 5 alunos, quantos quadradinhos terá a coluna do ônibus?",
+   "linha": true,
+   "resposta": "7 quadradinhos (35 ÷ 5)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva um pequeno texto com duas conclusões sobre a pesquisa dos meios de transporte.",
+   "linhas": 3,
+   "resposta": "Exemplo: O ônibus é o meio mais usado (35%), seguido de ir a pé (28%). A van escolar é o menos usado (10%). Outras conclusões corretas são aceitas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Você quer descobrir a fruta preferida da sua turma. Escreva a pergunta que faria e diga como organizaria as respostas.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se uma pergunta clara (por exemplo, \"Qual é a sua fruta preferida?\"), uma tabela de frequência e um gráfico de colunas com título e fonte."
+  }
+ ]
+}

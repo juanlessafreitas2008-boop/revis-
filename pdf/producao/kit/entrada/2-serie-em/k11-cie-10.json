@@ -1,0 +1,158 @@
+{
+ "id": "k11-cie-10",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Física: gases e máquinas térmicas",
+ "resumo": "Estudar as transformações gasosas, a primeira e a segunda leis da termodinâmica e o rendimento das máquinas térmicas, pensando em energia e sustentabilidade.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13CNT102",
+  "EM13CNT309"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para uma mesma quantidade de gás ideal, vale P × V / T = constante, com a temperatura sempre em kelvin. Exemplo: um gás está a 2 atm e 300 K em um recipiente rígido (volume constante). Aquecido até 450 K, sua pressão passa a ser P = 2 × 450 / 300 = 3 atm. Se uma das três grandezas fica constante, a relação fica ainda mais simples, como mostra a tabela."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Transformações gasosas"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Transformações com uma grandeza constante",
+   "cab": [
+    "Transformação",
+    "Constante",
+    "Relação"
+   ],
+   "linhas": [
+    [
+     "Isotérmica",
+     "temperatura",
+     "P × V = constante (lei de Boyle)"
+    ],
+    [
+     "Isobárica",
+     "pressão",
+     "V / T = constante"
+    ],
+    [
+     "Isovolumétrica",
+     "volume",
+     "P / T = constante"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Leis da termodinâmica"
+  },
+  {
+   "t": "lista",
+   "titulo": "O que dizem",
+   "itens": [
+    "Primeira lei: o calor recebido por um gás (Q) vira trabalho realizado (τ) e variação de energia interna (ΔU): Q = τ + ΔU. É a conservação da energia.",
+    "Segunda lei: o calor flui espontaneamente do corpo quente para o frio, e nenhuma máquina térmica transforma todo o calor recebido em trabalho.",
+    "Rendimento de uma máquina térmica: η = τ / Q1, em que Q1 é o calor retirado da fonte quente.",
+    "Rendimento máximo possível (ciclo de Carnot): η = 1 - Tfria / Tquente, com temperaturas em kelvin."
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Máquinas térmicas e energia",
+   "paragrafos": [
+    "Uma máquina térmica retira calor de uma fonte quente, transforma parte dele em trabalho e rejeita o restante para uma fonte fria. As máquinas a vapor da Revolução Industrial e os motores de automóveis funcionam assim.",
+    "Grande parte dos motores atuais queima combustíveis fósseis, que não são renováveis e liberam gás carbônico. Por isso se buscam motores mais eficientes, biocombustíveis e motores elétricos abastecidos por fontes renováveis."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um gás ocupa 4 L a 1 atm. Comprimido a temperatura constante até 2 L, sua pressão passa a ser:",
+   "alternativas": [
+    "0,5 atm",
+    "4 atm",
+    "2 atm",
+    "1 atm"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um gás ocupa 10 L a 300 K. Aquecido a pressão constante até 600 K, qual será o seu volume?",
+   "linha": true,
+   "resposta": "20 L"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um pneu é calibrado com 2,0 atm a 300 K. Depois de rodar, o ar dentro dele chega a 330 K. Considerando o volume constante, qual é a nova pressão?",
+   "linha": true,
+   "resposta": "2,2 atm (P = 2,0 × 330 / 300)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que, nas leis dos gases, a temperatura deve estar em kelvin?",
+   "alternativas": [
+    "Porque a escala Kelvin é mais usada no Brasil",
+    "Porque Celsius não mede temperatura",
+    "Porque as relações são proporcionais à temperatura absoluta, que começa no zero absoluto",
+    "Porque em kelvin os números são sempre menores"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um gás recebe 500 J de calor e realiza 200 J de trabalho. A variação da sua energia interna é:",
+   "alternativas": [
+    "700 J",
+    "300 J",
+    "-300 J",
+    "2,5 J"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma máquina térmica recebe 1 000 J da fonte quente e realiza 300 J de trabalho por ciclo. Qual é o rendimento e quanto calor vai para a fonte fria?",
+   "linha": true,
+   "resposta": "Rendimento de 30%; rejeita 700 J para a fonte fria."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma máquina trabalha entre uma fonte quente a 600 K e uma fria a 300 K. Qual é o maior rendimento possível?",
+   "alternativas": [
+    "100%",
+    "30%",
+    "75%",
+    "50%"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um inventor anuncia um motor que transforma todo o calor do combustível em trabalho, sem perdas. Essa máquina:",
+   "alternativas": [
+    "é impossível, porque contraria a segunda lei da termodinâmica",
+    "é possível, porque respeita a primeira lei",
+    "só funciona com combustível renovável",
+    "seria possível se fosse bem pequena"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "A geladeira faz o calor passar de dentro dela, que é frio, para o ambiente, que é mais quente. Isso contraria a segunda lei? Explique.",
+   "linhas": 3,
+   "resposta": "Não. A segunda lei diz que o calor não passa sozinho do frio para o quente. Na geladeira, isso só acontece porque o compressor realiza trabalho, usando energia elétrica."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Compare um carro com motor a combustão movido a gasolina e um carro elétrico abastecido por energia de fonte renovável, pensando em recursos naturais e emissões.",
+   "linhas": 4,
+   "resposta": "O motor a gasolina depende de um combustível fóssil, não renovável, e emite gás carbônico e outros poluentes; além disso, perde boa parte da energia como calor. O carro elétrico com energia renovável quase não emite poluentes ao rodar e não depende do petróleo, mas exige baterias, cuja produção e descarte também precisam de cuidado."
+  }
+ ]
+}

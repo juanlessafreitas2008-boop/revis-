@@ -1,0 +1,169 @@
+{
+ "id": "k06-mat-01",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Valor posicional e o papel do zero",
+ "resumo": "Ler, escrever, compor e decompor números naturais e decimais, entendendo o valor de cada algarismo pela posição e a função do zero.",
+ "tipo": "lista",
+ "bncc": [
+  "EF06MA02"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Nosso sistema de numeração é decimal (agrupa de 10 em 10) e posicional: o valor de um algarismo depende do lugar que ele ocupa. Cada ordem vale 10 vezes a ordem da direita. Exemplo: em 40 307 temos 4 dezenas de milhar (40 000), 0 unidades de milhar, 3 centenas (300), 0 dezenas e 7 unidades. Assim, 40 307 = 40 000 + 300 + 7. O zero marca as ordens vazias: sem ele, o número viraria 437, que é bem diferente."
+  },
+  {
+   "t": "tabela",
+   "titulo": "O número 3 052 917 no quadro de ordens",
+   "cab": [
+    "Milhões",
+    "Centenas de milhar",
+    "Dezenas de milhar",
+    "Unidades de milhar",
+    "Centenas",
+    "Dezenas",
+    "Unidades"
+   ],
+   "linhas": [
+    [
+     "3",
+     "0",
+     "5",
+     "2",
+     "9",
+     "1",
+     "7"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "No número 58 432, qual é o valor posicional do algarismo 8?",
+   "alternativas": [
+    "8",
+    "800",
+    "8 000",
+    "80 000"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva por extenso o número 7 045.",
+   "linha": true,
+   "resposta": "Sete mil e quarenta e cinco."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva com algarismos: duzentos e três mil e sessenta.",
+   "linha": true,
+   "resposta": "203 060"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número corresponde a 60 000 + 4 000 + 70 + 2?",
+   "alternativas": [
+    "64 072",
+    "64 702",
+    "60 472",
+    "604 072"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas ordens tem o número 1 250 300?",
+   "linha": true,
+   "resposta": "7 ordens."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No número 905 610, qual algarismo ocupa a ordem das dezenas de milhar?",
+   "alternativas": [
+    "9",
+    "0",
+    "5",
+    "6"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No número 333, o algarismo 3 da esquerda vale quantas vezes o 3 do meio?",
+   "alternativas": [
+    "3 vezes",
+    "100 vezes",
+    "Vale o mesmo",
+    "10 vezes"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Decomponha o número 4 090 508 usando o valor posicional de cada algarismo.",
+   "linhas": 2,
+   "resposta": "4 000 000 + 90 000 + 500 + 8"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique qual é a função dos zeros no número 2 005.",
+   "linhas": 2,
+   "resposta": "Os zeros mostram que não há centenas nem dezenas, ocupando essas ordens vazias. Sem eles, o número seria 25."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número tem 6 centenas de milhar, 2 unidades de milhar e 9 unidades?",
+   "alternativas": [
+    "600 209",
+    "620 009",
+    "602 009",
+    "602 900"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "No número 3,75, o que representa o algarismo 7?",
+   "alternativas": [
+    "7 unidades",
+    "7 décimos",
+    "7 centésimos",
+    "7 dezenas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Decomponha o número 12,08 em dezenas, unidades e partes decimais.",
+   "linha": true,
+   "resposta": "10 + 2 + 0,08 (1 dezena, 2 unidades e 8 centésimos)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando os algarismos 4, 0, 7 e 1, sem repetir, escreva o maior e o menor número de quatro algarismos possíveis.",
+   "linhas": 2,
+   "resposta": "Maior: 7 410. Menor: 1 047 (o zero não pode ficar na frente)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 10 000 a mais que 95 300?",
+   "alternativas": [
+    "95 310",
+    "96 300",
+    "105 300",
+    "195 300"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um número tem 5 algarismos, todos diferentes. O algarismo das dezenas de milhar é 8, o das unidades é 0, e ele é o menor número possível com essas condições. Que número é esse? Explique.",
+   "linhas": 3,
+   "resposta": "81 230. Depois do 8, colocamos os menores algarismos que ainda não foram usados (1, 2 e 3) e terminamos com 0."
+  }
+ ]
+}

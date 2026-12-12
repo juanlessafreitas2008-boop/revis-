@@ -1,0 +1,145 @@
+{
+ "id": "k10-cie-09",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 1ª série EM",
+ "titulo": "Física: movimento uniformemente variado",
+ "resumo": "Calcular aceleração, velocidade e posição no movimento uniformemente variado e aplicar a equação de Torricelli em situações de partida e de frenagem.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT101"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "No movimento uniformemente variado (MUV), a velocidade muda sempre do mesmo tanto a cada segundo: a aceleração é constante, a = Δv ÷ Δt. As equações principais são v = v₀ + a × t e s = s₀ + v₀ × t + a × t² ÷ 2. Quando o tempo não é dado, use a equação de Torricelli: v² = v₀² + 2 × a × Δs. Exemplo: um carro parte do repouso com a = 2 m/s². Depois de 5 s, v = 0 + 2 × 5 = 10 m/s, e ele andou 2 × 25 ÷ 2 = 25 m."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é aceleração?",
+   "alternativas": [
+    "A distância percorrida a cada segundo",
+    "A variação da velocidade por unidade de tempo",
+    "O tempo gasto em uma viagem",
+    "A força que move o corpo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um carro sai do repouso e chega a 20 m/s em 4 s. Qual é a sua aceleração média?",
+   "linha": true,
+   "resposta": "5 m/s²"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A velocidade de um corpo é v = 3 + 2t (SI). Qual é a velocidade em t = 6 s?",
+   "linha": true,
+   "resposta": "15 m/s"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A posição de um corpo é s = 2 + 4t + 3t² (SI). Quais são a velocidade inicial e a aceleração?",
+   "alternativas": [
+    "v₀ = 4 m/s e a = 3 m/s²",
+    "v₀ = 2 m/s e a = 3 m/s²",
+    "v₀ = 4 m/s e a = 6 m/s²",
+    "v₀ = 3 m/s e a = 4 m/s²"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um carro a 30 m/s freia e para em 6 s. Qual é a sua aceleração?",
+   "alternativas": [
+    "5 m/s²",
+    "180 m/s²",
+    "−180 m/s²",
+    "−5 m/s²"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que distância esse carro percorreu durante a frenagem?",
+   "linha": true,
+   "resposta": "90 m (0 = 30² + 2 × (−5) × Δs)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Partindo do repouso com aceleração de 4 m/s², que distância um corpo percorre em 3 s?",
+   "alternativas": [
+    "18 m",
+    "12 m",
+    "36 m",
+    "6 m"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um corpo a 10 m/s acelera a 3 m/s² ao longo de 50 m. Qual é a sua velocidade no fim desse trecho?",
+   "linha": true,
+   "resposta": "20 m/s (v² = 100 + 300 = 400)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No MUV, como é o gráfico da velocidade em função do tempo?",
+   "alternativas": [
+    "Uma reta horizontal",
+    "Uma parábola",
+    "Uma reta inclinada",
+    "Uma curva que se aproxima de zero"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "No gráfico da velocidade em função do tempo, o que representa a área sob a linha?",
+   "linha": true,
+   "resposta": "O deslocamento do corpo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um corpo tem velocidade de 10 m/s e aceleração de −2 m/s². Nesse instante, o movimento é:",
+   "alternativas": [
+    "acelerado",
+    "uniforme",
+    "retardado",
+    "um repouso"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a velocidade desse corpo é v = 10 − 2t (SI), em que instante ele para?",
+   "linha": true,
+   "resposta": "t = 5 s"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um MUV, a velocidade foi 2, 5, 8 e 11 m/s nos instantes 0, 1, 2 e 3 s. Qual é a aceleração?",
+   "alternativas": [
+    "11 m/s²",
+    "2 m/s²",
+    "5 m/s²",
+    "3 m/s²"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com a mesma desaceleração, um carro a 80 km/h precisa de uma distância de frenagem 4 vezes maior que a 40 km/h. Explique por quê, usando a equação de Torricelli.",
+   "linhas": 3,
+   "resposta": "Na frenagem, 0 = v₀² + 2aΔs, então Δs = v₀² ÷ (2 × desaceleração). A distância depende do quadrado da velocidade: dobrando a velocidade, ela fica 4 vezes maior."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um carro passa por um semáforo a 10 m/s, constante. No mesmo instante, uma moto parte do repouso desse semáforo, no mesmo sentido, com aceleração de 2 m/s². Quando e onde a moto alcança o carro?",
+   "linhas": 3,
+   "resposta": "Carro: s = 10t. Moto: s = t². Igualando: t² = 10t, então t = 10 s. A posição é 100 m depois do semáforo."
+  }
+ ]
+}

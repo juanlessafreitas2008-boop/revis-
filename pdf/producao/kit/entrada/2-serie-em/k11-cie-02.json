@@ -1,0 +1,165 @@
+{
+ "id": "k11-cie-02",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Química: soluções e solubilidade",
+ "resumo": "Identificar soluto e solvente, usar o coeficiente de solubilidade e classificar soluções em insaturadas, saturadas e supersaturadas.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT307"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Solução é uma mistura homogênea. O componente em maior quantidade, que dissolve o outro, é o solvente; o que é dissolvido é o soluto. O coeficiente de solubilidade (CS) diz a massa máxima de soluto que se dissolve em certa quantidade de solvente, numa temperatura. Exemplo: um sal tem CS de 40 g por 100 g de água a 25 °C. Se colocarmos 50 g desse sal em 100 g de água a 25 °C, dissolvem 40 g e sobram 10 g no fundo (corpo de fundo). A solução fica saturada."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Solubilidade do sal A em 100 g de água (dados do exercício)",
+   "cab": [
+    "Temperatura",
+    "20 °C",
+    "40 °C",
+    "60 °C",
+    "80 °C"
+   ],
+   "linhas": [
+    [
+     "Massa máxima dissolvida",
+     "30 g",
+     "45 g",
+     "60 g",
+     "80 g"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na água com açúcar dissolvido, qual é o soluto e qual é o solvente?",
+   "linha": true,
+   "resposta": "Soluto: o açúcar. Solvente: a água."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a água é chamada de solvente universal?",
+   "alternativas": [
+    "Porque existe em todos os planetas",
+    "Porque dissolve um número muito grande de substâncias",
+    "Porque dissolve qualquer substância, sem exceção",
+    "Porque não se mistura com nenhuma substância"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma solução que contém exatamente a quantidade máxima de soluto que o solvente consegue dissolver, naquela temperatura, é chamada de:",
+   "alternativas": [
+    "insaturada",
+    "diluída",
+    "supersaturada",
+    "saturada"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela, quantos gramas do sal A se dissolvem, no máximo, em 100 g de água a 40 °C?",
+   "linha": true,
+   "resposta": "45 g"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos gramas do sal A se dissolvem, no máximo, em 200 g de água a 60 °C?",
+   "linha": true,
+   "resposta": "120 g (o dobro de 60 g)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Colocam-se 50 g do sal A em 100 g de água a 40 °C. Classifique o sistema e diga a massa do corpo de fundo.",
+   "linha": true,
+   "resposta": "Solução saturada com 5 g de corpo de fundo (dissolvem 45 g)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma solução com 30 g do sal A em 100 g de água a 60 °C é:",
+   "alternativas": [
+    "insaturada",
+    "saturada sem corpo de fundo",
+    "saturada com corpo de fundo",
+    "supersaturada"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma solução saturada do sal A, com 100 g de água a 80 °C, é resfriada lentamente até 20 °C. Quantos gramas de sal se depositam no fundo?",
+   "linha": true,
+   "resposta": "50 g (80 g - 30 g)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para o sal A, a solubilidade aumenta com a temperatura. Isso indica que a dissolução desse sal:",
+   "alternativas": [
+    "libera calor (é exotérmica)",
+    "absorve calor (é endotérmica)",
+    "não envolve energia",
+    "só ocorre abaixo de 20 °C"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que acontece, em geral, com a solubilidade de um gás em água quando a temperatura aumenta?",
+   "alternativas": [
+    "Aumenta",
+    "Fica igual",
+    "Diminui",
+    "Dobra a cada grau"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao abrir uma garrafa de refrigerante, aparecem muitas bolhas. Explique por quê.",
+   "linhas": 2,
+   "resposta": "Dentro da garrafa fechada o gás carbônico está sob pressão alta, o que aumenta sua solubilidade. Ao abrir, a pressão cai, a solubilidade do gás diminui e o excesso escapa em forma de bolhas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma solução supersaturada é instável. Se um pequeno cristal do soluto for jogado nela:",
+   "alternativas": [
+    "o excesso de soluto se cristaliza e vai para o fundo",
+    "o cristal desaparece e a solução fica mais concentrada",
+    "a solução evapora imediatamente",
+    "nada acontece"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma indústria despeja água quente em um rio. Por que isso pode prejudicar os peixes, mesmo que a água não tenha substâncias tóxicas?",
+   "linhas": 2,
+   "resposta": "A água mais quente dissolve menos gás oxigênio. Com menos oxigênio dissolvido, os peixes e outros organismos aquáticos têm dificuldade para respirar."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes materiais é uma solução sólida?",
+   "alternativas": [
+    "Granito",
+    "Água com areia",
+    "Bronze, liga de cobre e estanho",
+    "Sangue"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a menor massa de água a 60 °C capaz de dissolver totalmente 90 g do sal A?",
+   "linha": true,
+   "resposta": "150 g de água (60 g estão para 100 g assim como 90 g estão para 150 g)."
+  }
+ ]
+}

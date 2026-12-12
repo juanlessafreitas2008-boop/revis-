@@ -1,0 +1,156 @@
+{
+ "id": "k07-mat-10",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Multiplicar e dividir números racionais",
+ "resumo": "Multiplicar e dividir frações e decimais, usar o inverso de um número e resolver problemas com racionais.",
+ "tipo": "lista",
+ "bncc": [
+  "EF07MA11",
+  "EF07MA12"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para multiplicar frações, multiplicamos numerador por numerador e denominador por denominador: 2/3 × 3/5 = 6/15 = 2/5. Para dividir, multiplicamos a primeira fração pelo inverso da segunda: 3/4 ÷ 1/2 = 3/4 × 2/1 = 6/4 = 3/2. O inverso de um número é aquele que, multiplicado por ele, dá 1. Com decimais, multiplicamos sem a vírgula e depois contamos as casas: 1,2 × 0,5 = 0,60 = 0,6. A regra dos sinais é a mesma dos inteiros."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Números e seus inversos",
+   "cab": [
+    "Número",
+    "2/5",
+    "3",
+    "-1/4",
+    "0,5"
+   ],
+   "linhas": [
+    [
+     "Inverso",
+     "5/2",
+     "1/3",
+     "-4",
+     "2"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 2/3 × 4/5.",
+   "linha": true,
+   "resposta": "8/15"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 3/4 × 8.",
+   "linha": true,
+   "resposta": "6"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 5/6 ÷ 5/3 e simplifique.",
+   "linha": true,
+   "resposta": "1/2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 2 ÷ 1/4?",
+   "alternativas": [
+    "1/2",
+    "8",
+    "2/4",
+    "6"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 1,5 × 0,4?",
+   "alternativas": [
+    "6",
+    "0,06",
+    "0,6",
+    "1,9"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule (-2/3) × (-9/4) e simplifique.",
+   "linha": true,
+   "resposta": "3/2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule (-0,8) ÷ 0,2.",
+   "linha": true,
+   "resposta": "-4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o inverso de -3/7?",
+   "alternativas": [
+    "3/7",
+    "-7/3",
+    "7/3",
+    "-3/7"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma garrafa tem 1,5 litro de suco. Quantos copos de 1/4 de litro dá para encher com ela?",
+   "alternativas": [
+    "4",
+    "5",
+    "6",
+    "8"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um tecido custa 12,80 reais o metro. Quanto custam 2,5 metros?",
+   "linha": true,
+   "resposta": "32 reais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é a metade de 3/5?",
+   "linha": true,
+   "resposta": "3/10"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma receita pede 3/4 de xícara de farinha. Quanto de farinha é preciso para fazer só 2/3 da receita?",
+   "alternativas": [
+    "1/2 xícara",
+    "5/7 xícara",
+    "1 xícara",
+    "9/8 xícara"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um terreno de 3/5 de hectare foi dividido em 3 lotes iguais. Qual é a área de cada lote?",
+   "linha": true,
+   "resposta": "1/5 de hectare."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que dividir um número por 1/2 é o mesmo que multiplicá-lo por 2.",
+   "linhas": 2,
+   "resposta": "Dividir por 1/2 é perguntar quantas metades cabem no número. Em cada inteiro cabem 2 metades, então o resultado é o dobro."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Bruno calculou 0,5 × 0,5 = 0,25 e achou que errou, porque \"multiplicar sempre aumenta\". Explique por que a conta dele está certa.",
+   "linhas": 3,
+   "resposta": "Multiplicar por um número entre 0 e 1 diminui o valor. 0,5 × 0,5 é a metade de 0,5, que é 0,25."
+  }
+ ]
+}

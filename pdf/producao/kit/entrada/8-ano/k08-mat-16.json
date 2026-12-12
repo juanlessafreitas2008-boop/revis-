@@ -1,0 +1,162 @@
+{
+ "id": "k08-mat-16",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Mediatriz e bissetriz como lugares geométricos",
+ "resumo": "Construir mediatriz, bissetriz e ângulos de 90°, 60°, 45° e 30° e usar essas ideias para resolver problemas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08MA15",
+  "EF08MA17"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A mediatriz de um segmento AB é a reta perpendicular a AB que passa pelo seu ponto médio. Todo ponto da mediatriz está à mesma distância de A e de B. A bissetriz de um ângulo é a semirreta que o divide em dois ângulos iguais. Todo ponto da bissetriz está à mesma distância dos dois lados do ângulo. Exemplo: a bissetriz de um ângulo de 90° forma dois ângulos de 45°."
+  },
+  {
+   "t": "passos",
+   "titulo": "Construindo a mediatriz de AB com compasso e régua",
+   "itens": [
+    "Abra o compasso com mais da metade da medida de AB.",
+    "Com a ponta seca em A, trace um arco acima e outro abaixo do segmento.",
+    "Sem mudar a abertura, faça o mesmo com a ponta seca em B.",
+    "Os arcos se cruzam em dois pontos. Ligue esses pontos com a régua: essa reta é a mediatriz.",
+    "A mediatriz forma ângulo de 90° com AB. Para 45°, trace a bissetriz desse ângulo."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é a mediatriz de um segmento?",
+   "alternativas": [
+    "A reta paralela ao segmento",
+    "A reta perpendicular ao segmento que passa pelo seu ponto médio",
+    "A semirreta que divide um ângulo ao meio",
+    "O maior lado de um triângulo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ponto P está na mediatriz do segmento AB, e PA mede 7 cm. Quanto mede PB?",
+   "linha": true,
+   "resposta": "7 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A bissetriz de um ângulo de 80° divide esse ângulo em:",
+   "alternativas": [
+    "dois ângulos de 80°",
+    "quatro ângulos de 20°",
+    "um ângulo de 30° e outro de 50°",
+    "dois ângulos de 40°"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qualquer ponto da bissetriz de um ângulo está à mesma distância:",
+   "alternativas": [
+    "dos dois lados do ângulo",
+    "do vértice e de um lado",
+    "de dois pontos quaisquer",
+    "do centro da folha"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como obter um ângulo de 45° com compasso e régua?",
+   "alternativas": [
+    "Construindo um ângulo de 90° e traçando sua bissetriz",
+    "Construindo um ângulo de 60° e traçando sua bissetriz",
+    "Dividindo um ângulo de 180° em três partes",
+    "Traçando a mediatriz de qualquer segmento"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "A partir de qual ângulo, traçando a bissetriz, obtemos um ângulo de 30°?",
+   "linha": true,
+   "resposta": "De um ângulo de 60°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique como construir um ângulo de 60° usando compasso e régua.",
+   "linhas": 3,
+   "resposta": "Trace um segmento AB. Com a mesma abertura AB, faça arcos com centro em A e em B. Eles se cruzam no ponto C. O triângulo ABC é equilátero, então o ângulo CAB mede 60°."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas casas, A e B, vão dividir um poço que deve ficar à mesma distância das duas. Onde pode ficar o poço?",
+   "alternativas": [
+    "Em qualquer ponto da mediatriz do segmento AB",
+    "Só no ponto A",
+    "Na bissetriz de um ângulo qualquer",
+    "Em qualquer ponto do segmento AB"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Três casas não alinhadas querem uma antena à mesma distância das três. Onde ela deve ficar?",
+   "alternativas": [
+    "No ponto médio de um dos lados",
+    "Em uma das casas",
+    "No encontro das mediatrizes dos lados do triângulo formado pelas casas",
+    "Em qualquer ponto dentro do triângulo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede cada ângulo formado pela bissetriz de um ângulo de 130°?",
+   "linha": true,
+   "resposta": "65°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um segmento AB mede 10 cm e M é o ponto de encontro de AB com sua mediatriz. Quanto mede AM?",
+   "linha": true,
+   "resposta": "5 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma praça fica entre duas ruas retas que se cruzam. Um banco deve ficar à mesma distância das duas ruas. Ele deve ficar:",
+   "alternativas": [
+    "na bissetriz do ângulo formado pelas ruas",
+    "na mediatriz de uma das ruas",
+    "no cruzamento das ruas",
+    "em qualquer lugar da praça"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual instrumento é usado para traçar arcos e circunferências?",
+   "alternativas": [
+    "Transferidor",
+    "Compasso",
+    "Régua",
+    "Esquadro"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como construir um ângulo de 135° usando as construções desta atividade?",
+   "linhas": 3,
+   "resposta": "Construa um ângulo de 90° (com a mediatriz) e, ao lado dele, um de 45° (bissetriz de um ângulo de 90°). Juntos, eles formam 135°."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que um ponto P da mediatriz de AB está à mesma distância de A e de B? (Dica: use congruência de triângulos.)",
+   "linhas": 3,
+   "resposta": "Seja M o ponto médio de AB. Os triângulos PMA e PMB têm AM = MB, o lado PM em comum e ângulos de 90° em M. Pelo caso LAL eles são congruentes, então PA = PB."
+  }
+ ]
+}

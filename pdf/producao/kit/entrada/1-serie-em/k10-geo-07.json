@@ -1,0 +1,178 @@
+{
+ "id": "k10-geo-07",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Geografia",
+ "faixa": "Geografia · 1ª série EM",
+ "titulo": "Clima: elementos e fatores",
+ "resumo": "Diferenciar tempo e clima, conhecer os elementos e os fatores do clima, os tipos de chuva e os principais climas do Brasil.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13CHS106",
+  "EM13CHS206"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Tempo atmosférico é a condição da atmosfera em um momento: \"hoje está chovendo\". Clima é o comportamento do tempo observado ao longo de muitos anos: \"lá os verões são quentes e chuvosos\". Os elementos do clima são o que medimos: temperatura, umidade, pressão atmosférica, ventos e chuvas. Os fatores do clima são o que influencia esses elementos: latitude, altitude, proximidade do mar, massas de ar, correntes marítimas, relevo e vegetação."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Como os fatores agem"
+  },
+  {
+   "t": "lista",
+   "titulo": "Alguns fatores do clima",
+   "itens": [
+    "Latitude: perto do Equador, os raios do Sol chegam mais diretos, e as temperaturas são mais altas o ano todo.",
+    "Altitude: quanto mais alto, mais frio, porque o ar é mais rarefeito e retém menos calor (cai cerca de 0,6 °C a cada 100 m de subida).",
+    "Maritimidade e continentalidade: perto do mar, a diferença entre o dia e a noite e entre verão e inverno é menor; no interior dos continentes, é maior.",
+    "Massas de ar: grandes porções de ar com temperatura e umidade próprias levam essas características para outras regiões."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Tipos de chuva",
+   "cab": [
+    "Tipo",
+    "Como se forma"
+   ],
+   "linhas": [
+    [
+     "Convectiva",
+     "o ar quente e úmido sobe, esfria e forma nuvens, comum em tardes de verão"
+    ],
+    [
+     "Orográfica",
+     "o ar úmido sobe uma serra, esfria e provoca chuva na encosta"
+    ],
+    [
+     "Frontal",
+     "o encontro de uma massa de ar fria com uma quente força o ar quente a subir"
+    ]
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Principais climas do Brasil (classificação simplificada)",
+   "cab": [
+    "Clima",
+    "Características",
+    "Onde predomina"
+   ],
+   "linhas": [
+    [
+     "Equatorial",
+     "quente e úmido o ano todo",
+     "Amazônia"
+    ],
+    [
+     "Tropical",
+     "quente, com verão chuvoso e inverno seco",
+     "Brasil central"
+    ],
+    [
+     "Tropical de altitude",
+     "temperaturas mais amenas",
+     "áreas altas do Sudeste"
+    ],
+    [
+     "Semiárido",
+     "quente, com chuvas escassas e irregulares",
+     "Sertão do Nordeste"
+    ],
+    [
+     "Subtropical",
+     "estações bem definidas, invernos frios, às vezes com geada",
+     "Sul"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase fala de tempo atmosférico, e não de clima?",
+   "alternativas": [
+    "A região tem verões quentes e chuvosos",
+    "No Sul do Brasil, os invernos costumam ser frios",
+    "Hoje à tarde vai chover forte na cidade",
+    "O Sertão nordestino tem chuvas escassas"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a temperatura diminui quando a altitude aumenta?",
+   "linha": true,
+   "resposta": "Porque o ar é mais rarefeito nas áreas altas e retém menos calor."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os lugares perto do Equador costumam ser quentes o ano todo?",
+   "alternativas": [
+    "Porque ficam mais perto do Sol",
+    "Porque recebem os raios solares de forma mais direta",
+    "Porque têm mais montanhas",
+    "Porque ficam longe do mar"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que a proximidade do mar (maritimidade) faz com a diferença de temperatura entre o dia e a noite?",
+   "linha": true,
+   "resposta": "Ela diminui essa diferença (menor amplitude térmica)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A chuva que se forma quando o ar úmido sobe uma serra e esfria é chamada de:",
+   "alternativas": [
+    "convectiva",
+    "frontal",
+    "ácida",
+    "orográfica"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o clima do Sertão nordestino?",
+   "alternativas": [
+    "Semiárido",
+    "Equatorial",
+    "Subtropical",
+    "Tropical de altitude"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual região do Brasil predomina o clima subtropical, com invernos frios e possibilidade de geada?",
+   "linha": true,
+   "resposta": "Na Região Sul."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual massa de ar provoca quedas bruscas de temperatura no Sul e no Sudeste do Brasil, principalmente no inverno?",
+   "alternativas": [
+    "Equatorial continental",
+    "Tropical atlântica",
+    "Polar atlântica",
+    "Equatorial atlântica"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas cidades fictícias estão na mesma latitude. Uma fica no litoral, ao nível do mar, e a outra no alto de uma serra, a 1 000 m de altitude. Como devem ser as temperaturas de cada uma? Explique.",
+   "linhas": 3,
+   "resposta": "A cidade da serra deve ser mais fria, por causa da altitude (cerca de 6 °C a menos, pela regra de 0,6 °C a cada 100 m). A do litoral deve ser mais quente e ter menor diferença de temperatura entre o dia e a noite, por causa do mar."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dê dois exemplos de como o clima influencia a vida das pessoas em uma região.",
+   "linhas": 3,
+   "resposta": "Exemplos: as plantações escolhidas e a época de plantio; o tipo de moradia e de roupa; a necessidade de guardar água em regiões secas; o risco de enchentes em épocas muito chuvosas."
+  }
+ ]
+}

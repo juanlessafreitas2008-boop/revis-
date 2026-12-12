@@ -1,0 +1,176 @@
+{
+ "id": "k03-mat-29",
+ "colecao": "Kit de atividades",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Possível, impossível e mais provável",
+ "resumo": "Listar os resultados possíveis de um sorteio e dizer quais têm mais ou menos chance de acontecer.",
+ "tipo": "lista",
+ "bncc": [
+  "EF03MA25"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Alguns acontecimentos dependem da sorte, ou do acaso. Antes de jogar, podemos listar todos os resultados possíveis. Num dado comum, os resultados possíveis são 1, 2, 3, 4, 5 e 6. Tirar 7 nesse dado é impossível. Tirar um número menor que 7 é certo. Se uma caixa tem 8 bolas azuis e 2 vermelhas, é possível tirar as duas cores, mas é mais provável tirar azul, porque há mais bolas azuis."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Bolinhas dentro de uma sacola",
+   "cab": [
+    "Cor",
+    "Quantidade"
+   ],
+   "linhas": [
+    [
+     "Azul",
+     "6"
+    ],
+    [
+     "Verde",
+     "3"
+    ],
+    [
+     "Amarela",
+     "1"
+    ],
+    [
+     "Vermelha",
+     "0"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são os resultados possíveis ao lançar uma moeda?",
+   "linha": true,
+   "resposta": "Cara ou coroa."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao lançar um dado comum, tirar o número 8 é:",
+   "alternativas": [
+    "certo",
+    "impossível",
+    "muito provável",
+    "pouco provável"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao lançar um dado comum, tirar um número menor que 7 é:",
+   "alternativas": [
+    "impossível",
+    "pouco provável",
+    "muito difícil",
+    "certo"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas bolinhas há na sacola?",
+   "linha": true,
+   "resposta": "10 bolinhas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Tirando uma bolinha da sacola sem olhar, qual cor é a mais provável?",
+   "alternativas": [
+    "Azul",
+    "Verde",
+    "Amarela",
+    "Vermelha"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual cor é possível, mas é a menos provável de sair?",
+   "alternativas": [
+    "Azul",
+    "Verde",
+    "Amarela",
+    "Vermelha"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Tirar uma bolinha vermelha dessa sacola é:",
+   "alternativas": [
+    "impossível",
+    "certo",
+    "muito provável",
+    "pouco provável"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são os resultados possíveis ao tirar uma bolinha dessa sacola?",
+   "linha": true,
+   "resposta": "Azul, verde ou amarela."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma roleta tem 4 partes iguais: 3 azuis e 1 branca. Ao girar, onde é mais provável que ela pare?",
+   "alternativas": [
+    "Na parte branca",
+    "Numa parte azul",
+    "As duas cores têm a mesma chance",
+    "É impossível ela parar"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num dado comum, quais resultados são números pares?",
+   "linha": true,
+   "resposta": "2, 4 e 6"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num dado comum, o que é mais provável: tirar um número par ou tirar o número 6?",
+   "alternativas": [
+    "Tirar o número 6",
+    "Os dois têm a mesma chance",
+    "Nenhum dos dois pode acontecer",
+    "Tirar um número par"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num monte de cartas em que todas têm o número 5, tirar uma carta com o número 5 é:",
+   "alternativas": [
+    "impossível",
+    "pouco provável",
+    "certo",
+    "possível, mas raro"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas bolinhas verdes precisariam ser colocadas na sacola para que tirar verde ficasse com a mesma chance de tirar azul? Explique.",
+   "linhas": 2,
+   "resposta": "3 bolinhas verdes. Assim ficariam 6 verdes e 6 azuis."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lançando duas moedas ao mesmo tempo, quais são todos os resultados possíveis?",
+   "linhas": 2,
+   "resposta": "Cara e cara; cara e coroa; coroa e cara; coroa e coroa."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente uma sacola de bolinhas em que seja impossível tirar azul e seja mais provável tirar verde.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: 5 verdes e 2 amarelas, sem nenhuma azul."
+  }
+ ]
+}

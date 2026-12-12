@@ -539,6 +539,39 @@
         font-weight: 400;
         opacity: 0.6;
       }
+      .ft-resp {
+        margin: 0 0 10px;
+        padding: 6px 10px;
+        border-radius: 10px;
+        background: #e6f4e2;
+        font-size: 0.88rem;
+      }
+      .ft-sub {
+        font-size: 1.05rem;
+        margin: 18px 0 6px;
+      }
+      .ft-tab {
+        overflow-x: auto;
+        margin: 8px 0 12px;
+      }
+      .ft-tab table {
+        border-collapse: collapse;
+        width: 100%;
+        font-size: 0.88rem;
+      }
+      .ft-tab th,
+      .ft-tab td {
+        border: 1px solid #d9cfe6;
+        padding: 6px 8px;
+        text-align: left;
+        vertical-align: top;
+      }
+      .ft-tab th {
+        background: #efe6fa;
+      }
+      .colecao-kit {
+        grid-column: 1 / -1;
+      }
       .ft-dica {
         margin-top: 16px;
         padding: 12px 14px;
@@ -3638,7 +3671,7 @@
           return trilho("");
         }
         function trilhoFamilia() {
-          if (V.tela === "ler") return trilho(NUVI && NUVI.colecoes ? NUVI.colecoes.filter((c) => NUVI.itens.some((i) => i.grupo === c.id)).map((c) => `<button class="av ${V.lerCol === c.id ? "on" : ""}" data-ler-col="${c.id}" title="${esc(c.nome)}" style="font-size:1.2rem">${IC_COL[c.id] || "📘"}</button>`).join("") : "");
+          if (V.tela === "ler") return trilho(NUVI && NUVI.colecoes ? (NUVI.kit ? `<button class="av ${V.lerCol === "kit" ? "on" : ""}" data-ler-col="kit" title="Kit de atividades" style="font-size:1.2rem">📋</button>` : "") + NUVI.colecoes.filter((c) => NUVI.itens.some((i) => i.grupo === c.id)).map((c) => `<button class="av ${V.lerCol === c.id ? "on" : ""}" data-ler-col="${c.id}" title="${esc(c.nome)}" style="font-size:1.2rem">${IC_COL[c.id] || "📘"}</button>`).join("") : "");
           if (V.tela === "biblio") return trilho(atalhosAbas([["minhas", "📓", "Minhas revisões"], ["alunos", "📚", "Por turma"], ["novidades", "🏛️", "Novidades da BNCC"]]));
           if (!["hoje", "gerar", "ferias"].includes(V.tela)) return trilho("");
           return `<aside class="trilho"><button class="av" data-ir="config" title="${esc(S.user.nome)}" style="background:#fff1d6;color:#2b1e33;font-weight:700">${esc(S.user.nome[0] || "?")}</button><div style="width:30px;height:1px;background:rgba(61,52,82,.18)"></div>
@@ -3958,12 +3991,31 @@
    )
    .join("")}<button class="btn2" id="q-mais" ${p.qAj != null ? "disabled" : ""}>${p.qAj === "mais" ? "Criando…" : "+ 1 questão"}</button></div>`;
         }
-        /* ===== Aprenda com a Nuvi: Leituras, Livros e Projetos (nuvi.json só carrega quando a aba abre) ===== */
+        /* ===== Aprenda com a Nuvi: Leituras, Livros e Projetos =====
+           Site leve: a aba abre só com o índice (nuvi-indice.json, cartões e busca curta);
+           as fichas vêm em pacotes pequenos (nuvi/<grupo>-<n>.json) só quando uma é aberta. Fonte completa: nuvi.json. */
         let NUVI = null,
           NUVIc = null;
+        const NUVIF = {},
+          PEGANDO = {};
+        function pegarJSON(arq, guardar) {
+          if (PEGANDO[arq]) return;
+          PEGANDO[arq] = fetch(new URL(arq, location.href))
+            .then((r) => {
+              if (!r.ok) throw new Error(r.status);
+              return r.json();
+            })
+            .then(guardar)
+            .catch(() => {
+              guardar({ erro: true });
+              delete PEGANDO[arq];
+            })
+            .then(() => render());
+        }
+        const erroCarga = (o) => `<div class="vidro vazio"><p>Não deu para abrir ${o} agora. Confira a internet e toque de novo.</p></div>`;
         function carregarNuvi() {
           if (NUVI || NUVIc) return;
-          NUVIc = fetch(new URL("nuvi.json", location.href))
+          NUVIc = fetch(new URL("nuvi-indice.json", location.href))
             .then((r) => r.json())
             .then((j) => {
               NUVI = j;
@@ -3982,6 +4034,7 @@
             .replace(/[\u0300-\u036f]/g, "")
             .toLowerCase();
         const buscaNuvi = (i) =>
+          i.b ||
           nrmB([i.titulo, i.colecao, i.faixa, i.resumo, ...(i.blocos || []).flatMap((b) => [b.titulo, ...(b.itens || []), ...(b.paragrafos || [])])].join(" "));
         function cartaoNuvi(i) {
           return `<button class="vidro item-ler" data-ler="${i.id}" data-busca="${esc(buscaNuvi(i))}"><span class="th" style="background:${COR_COL[i.grupo]}">${IC_COL[i.grupo]}</span><span><small>${esc(i.colecao)} · ${esc((i.turmas || []).join(", ") || i.faixa)}</small><b>${esc(i.titulo)}</b><em>${esc(i.resumo || "")}</em></span><span>›</span></button>`;
@@ -3989,9 +4042,20 @@
         function telaLer() {
           carregarNuvi();
           if (!NUVI) return carregando("Abrindo os materiais da Nuvi…");
-          if (V.lerItem) {
-            const it = NUVI.itens.find((x) => x.id === V.lerItem);
-            if (it) return telaFichaNuvi(it);
+          if (V.lerCol === "kit") return telaKit();
+          const iNuvi = V.lerItem && NUVI.itens.find((x) => x.id === V.lerItem);
+          if (iNuvi) {
+            const id = iNuvi.id;
+            if (!NUVIF[id]) {
+              pegarJSON(`nuvi/${iNuvi.f}.json`, (j) => {
+                if (j.erro) NUVIF[id] = j;
+                else (j.itens || []).forEach((x) => (NUVIF[x.id] = x));
+                if (!NUVIF[id]) NUVIF[id] = { erro: true };
+              });
+              return carregando("Abrindo a ficha…");
+            }
+            if (NUVIF[id].erro) return `<div class="formulario"><button class="chip" id="voltar-ler">← voltar</button>${erroCarga("esta ficha")}</div>`;
+            return telaFichaNuvi(NUVIF[id]);
           }
           if (V.lerCol) return telaColecao(V.lerCol);
           if (V.bAbaBusca !== "ler") {
@@ -3999,7 +4063,7 @@
             V.bBusca = "";
           }
           return `<h2 class="tit">Aprenda com a Nuvi</h2><p class="sub">Fichas para aprender a ler, historinhas para ler junto e projetos para as férias, separados por turma. Leia na tela ou baixe em PDF.</p>
- <div class="colecoes">${NUVI.colecoes
+ <div class="colecoes">${cartaoKit()}${NUVI.colecoes
    .filter((c) => NUVI.itens.some((i) => i.grupo === c.id))
    .map((c) => {
      const its = NUVI.itens.filter((i) => i.grupo === c.id);
@@ -4022,20 +4086,28 @@
  <div class="turmas-chips" role="group" aria-label="Turma"><button class="chip ${sel ? "" : "on"}" data-ler-turma="">Todas (${its.length})</button>${ts.map((s) => `<button class="chip ${s === sel ? "on" : ""}" data-ler-turma="${s}">${s} (${its.filter((i) => (i.turmas || []).includes(s)).length})</button>`).join("")}</div>
  <div class="lista-ler">${lista.map(cartaoNuvi).join("")}</div></div>`;
         }
-        function htmlFichaTela(it) {
+        const LETRAS_T = "abcde";
+        const respTela = (q) => (q.alternativas && q.correta != null && q.alternativas[q.correta] != null ? `(${LETRAS_T[q.correta]}) ${q.alternativas[q.correta]}` : q.resposta || "Resposta pessoal.");
+        function htmlFichaTela(it, gab) {
           let n = 0;
           const tt = (x) => (x ? `<h4 class="ft-h">${esc(x)}</h4>` : "");
           return (it.blocos || [])
             .map((b) => {
               const its = b.itens || [];
-              if (b.t === "texto") return tt(b.titulo) + b.paragrafos.map((x) => `<p class="ft-ler">${esc(x)}</p>`).join("");
+              if (b.t === "texto") return tt(b.titulo) + (b.paragrafos || []).map((x) => `<p class="ft-ler">${esc(x)}</p>`).join("");
               if (b.t === "silabas") return tt(b.titulo) + `<div class="ft-sil">${its.map((x) => `<span>${esc(x)}</span>`).join("")}</div>`;
               if (b.t === "palavras") return tt(b.titulo) + `<div class="ft-pal">${its.map((x) => `<span>${esc(x)}</span>`).join("")}</div>`;
               if (b.t === "frases") return tt(b.titulo) + `<ul class="ft-fra">${its.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
               if (b.t === "questao")
                 return (
                   tt(b.titulo) +
-                  `<p class="ft-q"><b>${++n}.</b> ${esc(b.enunciado)}</p>${b.alternativas ? `<ol class="ft-alt">${b.alternativas.map((a) => `<li>${esc(a)}</li>`).join("")}</ol>` : ""}`
+                  `<p class="ft-q"><b>${++n}.</b> ${esc(b.enunciado)}</p>${(b.itens || []).length ? `<ul class="ft-lst">${b.itens.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}${b.alternativas ? `<ol class="ft-alt">${b.alternativas.map((a) => `<li>${esc(a)}</li>`).join("")}</ol>` : ""}${gab ? `<p class="ft-resp"><b>Resposta:</b> ${esc(respTela(b))}</p>` : ""}`
+                );
+              if (b.t === "subtitulo") return `<h3 class="ft-sub">${esc(b.texto || b.titulo || "")}</h3>`;
+              if (b.t === "tabela")
+                return (
+                  tt(b.titulo) +
+                  `<div class="ft-tab"><table>${(b.cab || []).length ? `<thead><tr>${b.cab.map((x) => `<th>${esc(x)}</th>`).join("")}</tr></thead>` : ""}<tbody>${(b.linhas || []).map((l) => `<tr>${l.map((x) => `<td>${esc(x)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`
                 );
               if (b.t === "desenho") return `<p class="ft-q">✏️ ${esc(b.enunciado)} <small>(espaço para desenhar no PDF)</small></p>`;
               if (b.t === "passos") return tt(b.titulo || "Passo a passo") + `<ol class="ft-pas">${its.map((x) => `<li>${esc(x)}</li>`).join("")}</ol>`;
@@ -4048,6 +4120,93 @@
         function telaFichaNuvi(it) {
           return `<div class="formulario"><button class="chip" id="voltar-ler">← voltar</button><p class="mono" style="font-size:.7rem;margin-top:14px;opacity:.75">${esc(it.colecao)} · ${esc(it.faixa)}</p><h2 class="tit" style="margin-top:4px">${esc(it.titulo)}</h2><p class="sub">${esc(it.resumo || "")}</p>
  ${botoesPDF("ler")}<div class="ficha-tela">${htmlFichaTela(it)}</div></div>`;
+        }
+        /* ===== Kit de atividades: 100 por ano, do 1º ano à 3ª série EM =====
+           Leve: atividades/indice.json só ao abrir o Kit, atividades/<série>.json ao escolher a série,
+           atividades/<série>/<matéria>.json (as atividades daquela matéria) ao abrir uma delas. Gerado por pdf/producao/kit/montar_app.py. */
+        let KIT = null;
+        const KITS = {},
+          KITA = {};
+        const IC_MAT = { Português: "📖", Matemática: "📐", Ciências: "🔬", História: "🗓", Geografia: "📌", Inglês: "📓" };
+        const COR_MAT = { Português: "#ff9ecf", Matemática: "#f5b47c", Ciências: "#94dbe3", História: "#f6c86e", Geografia: "#a8e0a0", Inglês: "#c9a8ff" };
+        function cartaoKit() {
+          const k = NUVI && NUVI.kit;
+          if (!k || !k.total) return "";
+          return `<button class="vidro colecao colecao-kit" data-ler-col="kit" style="--cor:#a8e0a0"><span class="th">📋</span><b>Kit de atividades</b><small>${k.total} atividades · ${esc(k.de)} a ${esc(k.ate)}</small><em>Listas de questões e explicações pela BNCC, separadas por ano e matéria, com gabarito.</em></button>`;
+        }
+        function kitSerieInicial() {
+          const ss = KIT.series.map((x) => x.slug);
+          if (ss.includes(V.kitSerie)) return V.kitSerie;
+          const f = KIT.series.find((x) => x.serie === (filho()?.serie || S.prof?.serie));
+          return (f || KIT.series[0]).slug;
+        }
+        function telaKit() {
+          const topo = `<button class="chip" id="voltar-col">← Aprenda com a Nuvi</button>`;
+          if (!KIT) {
+            pegarJSON("atividades/indice.json", (j) => (KIT = j));
+            return carregando("Abrindo o Kit de atividades…");
+          }
+          if (KIT.erro || !(KIT.series || []).length) {
+            const e = erroCarga("o Kit de atividades");
+            KIT = null;
+            return `<div class="formulario">${topo}${e}</div>`;
+          }
+          const slug = (V.kitSerie = kitSerieInicial());
+          const ser = KIT.series.find((x) => x.slug === slug);
+          const iKit = V.kitItem && KITS[slug] && !KITS[slug].erro && KITS[slug].itens.find((x) => x.id === V.kitItem);
+          if (iKit) {
+            const id = iKit.id;
+            if (!KITA[id]) {
+              pegarJSON(`atividades/${slug}/${iKit.m}.json`, (j) => {
+                if (j.erro) KITA[id] = j;
+                else (j.itens || []).forEach((x) => (KITA[x.id] = x));
+                if (!KITA[id]) KITA[id] = { erro: true };
+              });
+              return carregando("Abrindo a atividade…");
+            }
+            const a = KITA[id];
+            if (a.erro) {
+              delete KITA[id];
+              delete PEGANDO[`atividades/${slug}/${iKit.m}.json`];
+              return `<div class="formulario"><button class="chip" id="voltar-kit">← ${esc(ser.serie)}</button>${erroCarga("esta atividade")}</div>`;
+            }
+            const nq = (a.blocos || []).filter((b) => b.t === "questao").length;
+            return `<div class="formulario"><button class="chip" id="voltar-kit">← ${esc(a.serie)}</button><p class="mono" style="font-size:.7rem;margin-top:14px;opacity:.75">Kit de atividades · ${esc(a.materia)} · ${esc(a.serie)}</p><h2 class="tit" style="margin-top:4px">${esc(a.titulo)}</h2><p class="sub">${esc(a.resumo || "")}</p>
+ <p class="mono" style="font-size:.66rem;opacity:.7;margin:-4px 0 12px">${a.tipo === "explicacao" ? "Explicação + " : "Lista · "}${nq} questões${(a.bncc || []).length ? " · BNCC " + esc(a.bncc.join(", ")) : ""}</p>
+ ${botoesPDF("kit")}<p class="mono" style="font-size:.66rem;opacity:.7;margin-top:4px">O PDF já vem com o gabarito na última página.</p>
+ <button class="btn2" id="kit-gab" aria-pressed="${V.kitGab ? "true" : "false"}" style="margin-top:12px">${V.kitGab ? "Esconder as respostas" : "Ver as respostas na tela"}</button>
+ <div class="ficha-tela">${htmlFichaTela(a, !!V.kitGab)}</div></div>`;
+          }
+          const pills = `<div class="turmas-chips" role="group" aria-label="Ano">${KIT.series.map((x) => `<button class="chip ${x.slug === slug ? "on" : ""}" data-kit-serie="${x.slug}">${esc(x.serie)}</button>`).join("")}</div>`;
+          const cab = `<div class="formulario">${topo}<h2 class="tit" style="margin-top:12px">Kit de atividades</h2><p class="sub">${KIT.total} atividades pela BNCC, ${esc(String(Math.round(KIT.total / KIT.series.length)))} por ano em média: listas de questões e explicações com exercícios. Escolha o ano, abra e baixe em PDF com gabarito.</p>${pills}`;
+          if (!KITS[slug]) {
+            pegarJSON(`atividades/${slug}.json`, (j) => (KITS[slug] = j));
+            return cab + carregando("Abrindo as atividades do " + ser.serie + "…") + "</div>";
+          }
+          if (KITS[slug].erro) {
+            delete KITS[slug];
+            return cab + erroCarga("as atividades deste ano") + "</div>";
+          }
+          const its = KITS[slug].itens;
+          const mats = Object.keys(ser.materias);
+          const m = mats.includes(V.kitMat) ? V.kitMat : "";
+          const lista = m ? its.filter((i) => i.materia === m) : its;
+          if (V.bAbaBusca !== "kit-" + slug) {
+            V.bAbaBusca = "kit-" + slug;
+            V.bBusca = "";
+          }
+          return (
+            cab +
+            `<div class="turmas-chips" role="group" aria-label="Matéria"><button class="chip ${m ? "" : "on"}" data-kit-mat="">Todas (${its.length})</button>${mats.map((x) => `<button class="chip ${x === m ? "on" : ""}" data-kit-mat="${esc(x)}">${esc(x)} (${ser.materias[x]})</button>`).join("")}</div>
+ <label class="lupa"><span aria-hidden="true">🔍</span><input id="b-busca" type="search" placeholder="Pesquisar no ${esc(ser.serie)}: frações, verbos…" value="${esc(V.bBusca || "")}" autocomplete="off"></label>
+ <div class="vidro vazio" id="b-vazio" hidden><p>Nada encontrado sobre “<b id="b-q"></b>”.</p></div>
+ <div class="lista-ler">${lista
+   .map(
+     (i) =>
+       `<button class="vidro item-ler" data-kit="${i.id}" data-busca="${esc(nrmB([i.titulo, i.resumo, i.materia, ...(i.bncc || [])].join(" ")))}"><span class="th" style="background:${COR_MAT[i.materia] || "#e4eefb"}">${IC_MAT[i.materia] || "📋"}</span><span><small>${esc(i.materia)} · ${i.tipo === "explicacao" ? "Explicação" : "Lista"} · ${i.nq} questões</small><b>${esc(i.titulo)}</b><em>${esc(i.resumo || "")}</em></span><span>›</span></button>`,
+   )
+   .join("")}</div><p class="mono" style="font-size:.66rem;opacity:.7;margin-top:12px">${esc(KIT.aviso || "")}</p></div>`
+          );
         }
         /* biblioteca: só carrega quando a aba abre (site leve) */
         let BIB = null,
@@ -4289,7 +4448,7 @@
         }
         /* ===== PDF: modelo único (pdf/modelo.js), o mesmo do gerador em lote ===== */
         function botoesPDF(de) {
-          const fam = de === "familia" || de === "ler" || de === "apostila";
+          const fam = de === "familia" || de === "ler" || de === "apostila" || de === "kit";
           const simples = fam ? "PDF simples" : "PDF simples (ABNT)";
           return `<div class="grade2 pdfs"><button class="btn2" data-pdf="personalizada" data-de="${de}" style="margin:0">PDF personalizado</button><button class="btn2" data-pdf="simples" data-de="${de}" style="margin:0">${simples}</button></div><p class="mono" style="font-size:.68rem;opacity:.7;margin-top:6px">Personalizado: com papel, ondas e a Nuvi. Simples: ${fam ? "papel branco, gasta pouca tinta" : "padrão ABNT"}. Na janela que abrir, escolha "Salvar como PDF".</p>`;
         }
@@ -4316,7 +4475,8 @@
             return ["revisao", { titulo: m.titulo, serie: f?.serie || "", materia: m.materia, bncc, nome: f?.nome || "", questoes: m.questoes, gabarito: !!V.gab }];
           }
           if (de === "apostila") return ["apostila", { ...APOS[V.apostila], nome: S.user.papel === "prof" ? "" : filho()?.nome || "" }];
-          if (de === "ler") return ["ficha", { ...NUVI.itens.find((x) => x.id === V.lerItem), nome: filho()?.nome || "" }];
+          if (de === "ler") return ["ficha", { ...NUVIF[V.lerItem], nome: filho()?.nome || "" }];
+          if (de === "kit") return ["ficha", { ...KITA[V.kitItem], gabarito: true, nome: S.user.papel === "prof" ? "" : filho()?.nome || "" }];
           if (de === "aula") {
             const i = BIB.aulas.findIndex((x) => x.id === V.aula);
             return ["plano", { ...BIB.aulas[i], numero: i + 1, ...prof }];
@@ -5203,6 +5363,8 @@
               (b.onclick = () => {
                 V.lerCol = b.dataset.lerCol;
                 V.lerTurma = "";
+                V.lerItem = null;
+                V.kitItem = null;
                 render();
                 scrollTo(0, 0);
               }),
@@ -5217,6 +5379,42 @@
           );
           on("voltar-col", () => {
             V.lerCol = null;
+            V.kitItem = null;
+            render();
+          });
+          all(
+            "[data-kit-serie]",
+            (b) =>
+              (b.onclick = () => {
+                V.kitSerie = b.dataset.kitSerie;
+                V.kitMat = "";
+                render();
+              }),
+          );
+          all(
+            "[data-kit-mat]",
+            (b) =>
+              (b.onclick = () => {
+                V.kitMat = b.dataset.kitMat;
+                render();
+              }),
+          );
+          all(
+            "[data-kit]",
+            (b) =>
+              (b.onclick = () => {
+                V.kitItem = b.dataset.kit;
+                V.kitGab = false;
+                render();
+                scrollTo(0, 0);
+              }),
+          );
+          on("voltar-kit", () => {
+            V.kitItem = null;
+            render();
+          });
+          on("kit-gab", () => {
+            V.kitGab = !V.kitGab;
             render();
           });
           all(

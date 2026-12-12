@@ -1,0 +1,156 @@
+{
+ "id": "k10-cie-04",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 1ª série EM",
+ "titulo": "Biologia: hipóteses sobre a origem da vida",
+ "resumo": "Conhecer o debate entre geração espontânea e biogênese, os experimentos que o decidiram e as hipóteses científicas sobre o surgimento da vida na Terra.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13CNT201"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Por muito tempo, muitas pessoas acreditaram na geração espontânea (abiogênese): a ideia de que seres vivos surgiriam da matéria sem vida, como larvas nascendo da carne podre. Experimentos cuidadosos mostraram que isso não acontece e fortaleceram a biogênese: todo ser vivo se origina de outro ser vivo. Mas, se é assim, como surgiu o primeiro ser vivo? Para essa pergunta, a ciência hoje trabalha com hipóteses sobre uma longa evolução química na Terra primitiva."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Os experimentos que derrubaram a geração espontânea"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Experimentos clássicos",
+   "cab": [
+    "Cientista",
+    "Época",
+    "O que mostrou"
+   ],
+   "linhas": [
+    [
+     "Francesco Redi",
+     "Século XVII",
+     "Em frascos com carne cobertos por gaze, não surgiram larvas: elas vinham de ovos de moscas."
+    ],
+    [
+     "Needham e Spallanzani",
+     "Século XVIII",
+     "Com caldos nutritivos fervidos, chegaram a resultados opostos; Spallanzani ferveu mais tempo e fechou bem os frascos, e não surgiram micro-organismos."
+    ],
+    [
+     "Louis Pasteur",
+     "Por volta de 1860",
+     "Em frascos com pescoço curvo (pescoço de cisne), o ar entrava, mas os micro-organismos ficavam presos na curva, e o caldo fervido não se contaminava."
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Como teria surgido a primeira vida?"
+  },
+  {
+   "t": "texto",
+   "titulo": "A evolução química",
+   "paragrafos": [
+    "Na década de 1920, Oparin e Haldane propuseram, de forma independente, que na Terra primitiva substâncias simples da atmosfera, recebendo energia de raios, de vulcões e da radiação do Sol, teriam formado moléculas orgânicas. Essas moléculas, acumuladas nos mares, teriam dado origem, ao longo de milhões de anos, a estruturas cada vez mais complexas, até as primeiras células.",
+    "Em 1953, Stanley Miller montou um aparelho com gases como metano, amônia, hidrogênio e vapor de água e aplicou descargas elétricas para simular raios. Depois de alguns dias, apareceram aminoácidos, as moléculas que formam as proteínas."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Outras ideias em discussão",
+   "itens": [
+    "Panspermia: moléculas orgânicas ou formas de vida simples teriam chegado à Terra vindas do espaço, por exemplo em meteoritos.",
+    "Ambientes de origem: cientistas também estudam fontes hidrotermais no fundo do mar como possíveis locais para as primeiras reações.",
+    "Nenhuma dessas hipóteses está totalmente comprovada; a pesquisa continua."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que defendia a hipótese da geração espontânea (abiogênese)?",
+   "alternativas": [
+    "Que todo ser vivo vem de outro ser vivo",
+    "Que seres vivos podem surgir da matéria sem vida",
+    "Que a vida veio de outros planetas",
+    "Que só as plantas surgem do solo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No experimento de Redi, por que não apareceram larvas na carne dos frascos cobertos com gaze?",
+   "alternativas": [
+    "Porque a gaze matou os micro-organismos",
+    "Porque faltou ar para a carne",
+    "Porque as moscas não conseguiram pôr ovos na carne",
+    "Porque a carne não apodreceu"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se chama a ideia de que todo ser vivo se origina de outro ser vivo?",
+   "linha": true,
+   "resposta": "Biogênese"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual era a vantagem do frasco com pescoço de cisne usado por Pasteur?",
+   "alternativas": [
+    "Deixava o ar entrar, mas retinha os micro-organismos na curva do pescoço",
+    "Impedia totalmente a entrada de ar",
+    "Mantinha o caldo sempre fervendo",
+    "Permitia a entrada de moscas"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que acontecia quando o pescoço do frasco de Pasteur era quebrado?",
+   "linha": true,
+   "resposta": "O caldo ficava exposto aos micro-organismos do ar e se contaminava."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que o experimento de Miller produziu?",
+   "alternativas": [
+    "Células completas",
+    "DNA de bactérias",
+    "Vírus",
+    "Aminoácidos"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "No aparelho de Miller, o que simulava a energia dos raios da Terra primitiva?",
+   "linha": true,
+   "resposta": "Descargas elétricas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que propõe a hipótese da panspermia?",
+   "alternativas": [
+    "Que a vida surgiu da carne podre",
+    "Que moléculas orgânicas ou formas de vida simples chegaram à Terra vindas do espaço",
+    "Que a vida surgiu há poucos milhares de anos",
+    "Que os seres vivos não evoluem"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença entre a hipótese de Oparin e Haldane e a antiga ideia de geração espontânea?",
+   "linhas": 3,
+   "resposta": "A geração espontânea dizia que seres vivos surgem a qualquer momento, de forma rápida, da matéria sem vida. Oparin e Haldane propuseram uma evolução química lenta, ao longo de milhões de anos, em condições especiais da Terra primitiva."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O experimento de Miller não criou vida. Por que, mesmo assim, ele foi importante?",
+   "linhas": 3,
+   "resposta": "Porque mostrou que moléculas orgânicas importantes para a vida, como aminoácidos, podem se formar a partir de substâncias simples e de energia, dando apoio à hipótese da evolução química."
+  }
+ ]
+}

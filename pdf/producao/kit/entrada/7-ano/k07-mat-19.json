@@ -1,0 +1,194 @@
+{
+ "id": "k07-mat-19",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Polígonos regulares e mosaicos",
+ "resumo": "Calcular ângulos internos e externos de polígonos regulares sem fórmula pronta e descobrir quais formam mosaicos.",
+ "tipo": "lista",
+ "bncc": [
+  "EF07MA27",
+  "EF07MA21"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Um polígono é regular quando tem todos os lados e todos os ângulos iguais. Para achar a soma dos ângulos internos, traçamos as diagonais que saem de um só vértice: o polígono fica dividido em triângulos, e cada um soma 180°. Um pentágono vira 3 triângulos: 3 × 180° = 540°; cada ângulo do pentágono regular mede 540° ÷ 5 = 108°. O ângulo externo é o que falta para 180°: 180° - 108° = 72°. Polígonos regulares formam mosaicos quando seus ângulos, juntos em volta de um ponto, fecham exatamente 360°."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Polígonos regulares",
+   "cab": [
+    "Polígono",
+    "Lados",
+    "Triângulos",
+    "Soma dos internos",
+    "Cada ângulo interno"
+   ],
+   "linhas": [
+    [
+     "Triângulo",
+     "3",
+     "1",
+     "180°",
+     "60°"
+    ],
+    [
+     "Quadrado",
+     "4",
+     "2",
+     "360°",
+     "90°"
+    ],
+    [
+     "Pentágono",
+     "5",
+     "3",
+     "540°",
+     "108°"
+    ],
+    [
+     "Hexágono",
+     "6",
+     "4",
+     "720°",
+     "120°"
+    ],
+    [
+     "Octógono",
+     "8",
+     "6",
+     "1 080°",
+     "135°"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Traçando as diagonais que saem de um mesmo vértice de um heptágono (7 lados), quantos triângulos se formam?",
+   "linha": true,
+   "resposta": "5 triângulos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a soma dos ângulos internos de um heptágono?",
+   "linha": true,
+   "resposta": "900°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede cada ângulo interno de um pentágono regular?",
+   "alternativas": [
+    "72°",
+    "108°",
+    "120°",
+    "540°"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede cada ângulo externo de um hexágono regular?",
+   "alternativas": [
+    "120°",
+    "30°",
+    "60°",
+    "360°"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede cada ângulo interno de um decágono regular (10 lados)?",
+   "linha": true,
+   "resposta": "144° (8 × 180° = 1 440° e 1 440° ÷ 10 = 144°)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes polígonos regulares, usado sozinho, NÃO forma um mosaico que cobre o chão sem sobras?",
+   "alternativas": [
+    "Triângulo equilátero",
+    "Quadrado",
+    "Pentágono regular",
+    "Hexágono regular"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique, com contas, por que o pentágono regular não forma mosaico sozinho.",
+   "linha": true,
+   "resposta": "Cada ângulo mede 108°. Três pentágonos juntos dão 324° (falta espaço) e quatro dão 432° (passa de 360°)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mosaico feito só de hexágonos regulares, quantos hexágonos se encontram em cada vértice?",
+   "alternativas": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um polígono regular tem ângulo externo de 40°. Quantos lados ele tem?",
+   "linha": true,
+   "resposta": "9 lados (360° ÷ 40° = 9)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mosaico de quadrados e triângulos equiláteros, em cada vértice se encontram 2 quadrados. Quantos triângulos completam a volta?",
+   "alternativas": [
+    "2",
+    "4",
+    "3",
+    "1"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a soma dos ângulos externos de qualquer polígono convexo?",
+   "linha": true,
+   "resposta": "360°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao deslizar uma figura em uma direção, sem girar nem virar, fazemos uma:",
+   "alternativas": [
+    "translação",
+    "reflexão",
+    "rotação",
+    "ampliação"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Girar uma figura em torno de um ponto fixo é fazer uma:",
+   "alternativas": [
+    "reflexão",
+    "rotação",
+    "translação",
+    "redução"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um piso, dois octógonos regulares se encontram em um vértice. Que polígono regular completa o espaço em volta desse ponto?",
+   "linha": true,
+   "resposta": "Um quadrado (360° - 2 × 135° = 90°)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique como calcular o ângulo interno do hexágono regular sem usar fórmula pronta.",
+   "linhas": 3,
+   "resposta": "Divido o hexágono em 4 triângulos a partir de um vértice: 4 × 180° = 720°. Como os 6 ângulos são iguais, cada um mede 720° ÷ 6 = 120°."
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "id": "k05-mat-22",
+ "colecao": "Kit de atividades",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Plano cartesiano: localizar pontos",
+ "resumo": "Usar coordenadas para localizar pontos no plano, em mapas, em malhas e em planilhas.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF05MA14",
+  "EF05MA15"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O plano cartesiano é formado por duas retas numeradas que se cruzam: uma horizontal e uma vertical. O ponto onde elas se cruzam é a origem, de coordenadas (0, 0). Cada ponto é indicado por um par de números entre parênteses. O primeiro número diz quanto andar na horizontal, para a direita. O segundo diz quanto andar na vertical, para cima. Exemplo: para chegar ao ponto (3, 2), saímos da origem, andamos 3 para a direita e 2 para cima."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "A ordem dos números importa"
+  },
+  {
+   "t": "texto",
+   "titulo": "Par ordenado",
+   "paragrafos": [
+    "O ponto (3, 2) e o ponto (2, 3) são diferentes. No primeiro, andamos 3 para a direita e 2 para cima. No segundo, 2 para a direita e 3 para cima. Por isso dizemos que as coordenadas formam um par ordenado.",
+    "Um ponto com o segundo número zero, como (5, 0), fica em cima da reta horizontal. Um ponto com o primeiro número zero, como (0, 4), fica em cima da reta vertical."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Mapa de um bairro desenhado no plano cartesiano",
+   "cab": [
+    "Lugar",
+    "Coordenadas"
+   ],
+   "linhas": [
+    [
+     "Casa de Lia",
+     "(0, 4)"
+    ],
+    [
+     "Escola",
+     "(2, 5)"
+    ],
+    [
+     "Praça",
+     "(4, 1)"
+    ],
+    [
+     "Biblioteca",
+     "(6, 3)"
+    ]
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Outras formas de localizar",
+   "itens": [
+    "Planilhas eletrônicas: cada célula tem o nome da coluna (letra) e da linha (número), como B3.",
+    "Mapas com quadriculado: cada quadrado é indicado por uma letra e um número, como D5.",
+    "Coordenadas geográficas: no globo, usamos latitude e longitude para localizar lugares."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são as coordenadas da origem do plano cartesiano?",
+   "alternativas": [
+    "(1, 1)",
+    "(0, 1)",
+    "(0, 0)",
+    "(1, 0)"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mapa do bairro, que lugar fica no ponto (4, 1)?",
+   "linha": true,
+   "resposta": "A praça"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são as coordenadas da biblioteca?",
+   "linha": true,
+   "resposta": "(6, 3)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os pontos (2, 5) e (5, 2) são o mesmo ponto?",
+   "alternativas": [
+    "Sim, porque têm os mesmos números",
+    "Não, porque a ordem dos números muda o lugar",
+    "Sim, porque os dois somam 7",
+    "Não, porque um deles não existe"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lia sai de casa, no ponto (0, 4), anda 2 unidades para a direita e 1 para cima. Aonde ela chega?",
+   "alternativas": [
+    "À praça",
+    "À biblioteca",
+    "À escola",
+    "À origem"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para ir da praça (4, 1) até a biblioteca (6, 3), quantas unidades é preciso andar para a direita e quantas para cima?",
+   "linha": true,
+   "resposta": "2 para a direita e 2 para cima"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes pontos está em cima da reta horizontal?",
+   "alternativas": [
+    "(0, 5)",
+    "(5, 0)",
+    "(5, 5)",
+    "(1, 5)"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma planilha, como se chama a célula que fica na coluna D e na linha 7?",
+   "linha": true,
+   "resposta": "D7"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual ponto fica mais alto no plano: (1, 6) ou (6, 1)?",
+   "linha": true,
+   "resposta": "(1, 6), porque o segundo número, que indica a altura, é maior."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descreva um caminho para ir da escola (2, 5) até a praça (4, 1), dizendo para que lado andar e quantas unidades.",
+   "linhas": 2,
+   "resposta": "Andar 2 unidades para a direita e 4 unidades para baixo (a ordem pode ser outra)."
+  }
+ ]
+}

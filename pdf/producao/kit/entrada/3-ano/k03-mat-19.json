@@ -1,0 +1,186 @@
+{
+ "id": "k03-mat-19",
+ "colecao": "Kit de atividades",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Caminhos, croquis e pontos de referência",
+ "resumo": "Descrever e representar caminhos usando pontos de referência e palavras de direção.",
+ "tipo": "lista",
+ "bncc": [
+  "EF03MA12"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para explicar um caminho, usamos pontos de referência, que são lugares fáceis de reconhecer, como uma praça, uma padaria ou uma árvore grande, e palavras de direção: siga em frente, vire à direita, vire à esquerda. Exemplo: \"Saia da escola, siga em frente até a padaria, vire à direita e a farmácia é a segunda casa.\" O croqui é um desenho simples, visto de cima, que mostra o caminho e os pontos de referência."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Mapa quadriculado de um bairro inventado",
+   "cab": [
+    "",
+    "Coluna 1",
+    "Coluna 2",
+    "Coluna 3",
+    "Coluna 4"
+   ],
+   "linhas": [
+    [
+     "Linha A",
+     "Escola",
+     "Rua",
+     "Rua",
+     "Mercado"
+    ],
+    [
+     "Linha B",
+     "Rua",
+     "Praça",
+     "Rua",
+     "Rua"
+    ],
+    [
+     "Linha C",
+     "Casa da Bia",
+     "Rua",
+     "Padaria",
+     "Rua"
+    ],
+    [
+     "Linha D",
+     "Rua",
+     "Rua",
+     "Rua",
+     "Posto de saúde"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é um ponto de referência?",
+   "alternativas": [
+    "O nome de uma pessoa",
+    "Um lugar fácil de reconhecer, que ajuda a encontrar outro lugar",
+    "Uma rua sem saída",
+    "Um número de telefone"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mapa quadriculado, o que fica na linha A, coluna 4?",
+   "linha": true,
+   "resposta": "O mercado"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que linha e em que coluna fica a praça?",
+   "linha": true,
+   "resposta": "Linha B, coluna 2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Saindo da escola (linha A, coluna 1) e andando 3 casas para a direita, aonde se chega?",
+   "alternativas": [
+    "Ao mercado",
+    "À praça",
+    "À padaria",
+    "Ao posto de saúde"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Saindo da padaria, ande 1 casa para baixo e depois 1 casa para a direita. Aonde você chegou?",
+   "linha": true,
+   "resposta": "Ao posto de saúde"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva um caminho que leve da casa da Bia até a praça.",
+   "linha": true,
+   "resposta": "1 casa para cima e 1 casa para a direita (ou 1 casa para a direita e 1 para cima)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Contando as casas do mapa, qual lugar fica mais perto da escola?",
+   "alternativas": [
+    "O mercado",
+    "A padaria",
+    "A praça",
+    "O posto de saúde"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é um croqui?",
+   "alternativas": [
+    "Uma foto tirada de lado",
+    "Uma lista com nomes de ruas",
+    "Um tipo de relógio",
+    "Um desenho simples de um lugar ou caminho, visto de cima"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Tiago escreve com a mão direita. Quando a professora diz \"vire à direita\", ele deve virar para o lado de qual mão?",
+   "linha": true,
+   "resposta": "Para o lado da mão direita, a mão com que ele escreve."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Léo está de frente para a escola e a padaria fica à sua direita. Se ele der meia-volta e ficar de costas para a escola, a padaria ficará:",
+   "alternativas": [
+    "à sua esquerda",
+    "à sua direita",
+    "à sua frente",
+    "atrás dele"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mapa quadriculado, descreva o caminho do mercado até o posto de saúde.",
+   "linha": true,
+   "resposta": "3 casas para baixo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas palavras NÃO indica uma direção?",
+   "alternativas": [
+    "Esquerda",
+    "Direita",
+    "Padaria",
+    "Em frente"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas casas, no mínimo, é preciso andar para ir da casa da Bia até o posto de saúde?",
+   "linha": true,
+   "resposta": "4 casas (1 para baixo e 3 para a direita)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descreva um caminho da escola até a padaria no mapa quadriculado.",
+   "linhas": 2,
+   "resposta": "Exemplo: 2 casas para baixo e 2 casas para a direita (ou 2 para a direita e 2 para baixo)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o nome de um ponto de referência perto da sua casa e explique como ele ajuda alguém a chegar lá.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se um lugar fácil de reconhecer (praça, mercado, igreja, árvore) e uma explicação de caminho usando esse lugar."
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe um croqui do caminho da sua casa até a escola, com pelo menos dois pontos de referência.",
+   "altura": 55
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "id": "k05-mat-09",
+ "colecao": "Kit de atividades",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Frações equivalentes",
+ "resumo": "Descobrir frações que representam a mesma quantidade e simplificar frações.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF05MA04"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Frações equivalentes são frações diferentes que representam a mesma parte do inteiro. Se dividirmos uma barra ao meio e pintarmos 1 parte, temos 1/2. Se dividirmos a mesma barra em 4 partes e pintarmos 2, temos 2/4, que ocupa o mesmo espaço. Para achar uma fração equivalente, multiplicamos ou dividimos o numerador e o denominador pelo mesmo número. Exemplo: 1/2 = (1 x 3)/(2 x 3) = 3/6."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Famílias de frações equivalentes",
+   "cab": [
+    "Fração",
+    "x 2",
+    "x 3",
+    "x 4"
+   ],
+   "linhas": [
+    [
+     "1/2",
+     "2/4",
+     "3/6",
+     "4/8"
+    ],
+    [
+     "1/3",
+     "2/6",
+     "3/9",
+     "4/12"
+    ],
+    [
+     "3/4",
+     "6/8",
+     "9/12",
+     "12/16"
+    ],
+    [
+     "2/5",
+     "4/10",
+     "6/15",
+     "8/20"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Simplificar uma fração"
+  },
+  {
+   "t": "passos",
+   "titulo": "Como simplificar 6/8",
+   "itens": [
+    "Procure um número que divida o numerador e o denominador ao mesmo tempo. O 2 divide 6 e 8.",
+    "Divida os dois: 6 ÷ 2 = 3 e 8 ÷ 2 = 4.",
+    "Veja se ainda dá para dividir. 3 e 4 não têm outro divisor comum além do 1.",
+    "A fração simplificada é 3/4. Ela é equivalente a 6/8."
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Atenção",
+   "paragrafos": [
+    "Somar o mesmo número em cima e embaixo NÃO forma fração equivalente. Por exemplo, 1/2 e 2/3 não são equivalentes. A regra vale só para multiplicar ou dividir."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual fração é equivalente a 1/2?",
+   "alternativas": [
+    "5/10",
+    "2/5",
+    "1/4",
+    "3/5"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 2/3 = ?/12",
+   "linha": true,
+   "resposta": "8 (2/3 = 8/12)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 3/5 = 9/?",
+   "linha": true,
+   "resposta": "15 (3/5 = 9/15)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Simplifique a fração 6/8.",
+   "linha": true,
+   "resposta": "3/4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Simplificando 10/15, obtemos:",
+   "alternativas": [
+    "1/5",
+    "5/10",
+    "2/3",
+    "3/2"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas frações NÃO é equivalente a 1/3?",
+   "alternativas": [
+    "2/6",
+    "3/9",
+    "4/12",
+    "3/6"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lucas comeu 2/4 de uma pizza e Bia comeu 4/8 de outra pizza do mesmo tamanho. Quem comeu mais? Explique.",
+   "linhas": 2,
+   "resposta": "Os dois comeram a mesma quantidade, porque 2/4 e 4/8 são equivalentes a 1/2."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva três frações equivalentes a 3/4.",
+   "linha": true,
+   "resposta": "Exemplos: 6/8, 9/12 e 12/16."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A fração 20/100 simplificada ao máximo fica:",
+   "alternativas": [
+    "2/10",
+    "1/5",
+    "10/50",
+    "1/20"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma turma de 12 alunos, 4 usam óculos. Que fração da turma usa óculos? Escreva essa fração da forma mais simples.",
+   "linhas": 2,
+   "resposta": "4/12, que simplificada é 1/3."
+  }
+ ]
+}

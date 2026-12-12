@@ -1,0 +1,168 @@
+{
+ "id": "k10-cie-15",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 1ª série EM",
+ "titulo": "Física: as três leis de Newton",
+ "resumo": "Compreender as três leis de Newton, aplicar a relação entre força, massa e aceleração e explicar situações do dia a dia, como o uso do cinto de segurança.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13CNT101",
+  "EM13CNT306"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Força é uma interação capaz de mudar o estado de movimento de um corpo ou de deformá-lo; a sua unidade é o newton (N). As três leis de Newton explicam como as forças e os movimentos se relacionam. Exemplo: ao empurrar um carrinho de supermercado vazio e depois cheio, com a mesma força, o vazio acelera mais. Isso é a segunda lei: quanto maior a massa, menor a aceleração para a mesma força."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "1ª lei: inércia"
+  },
+  {
+   "t": "texto",
+   "titulo": "Tudo tende a continuar como está",
+   "paragrafos": [
+    "Se a força resultante sobre um corpo é zero, ele continua em repouso ou em movimento retilíneo uniforme. Essa tendência de manter o estado de movimento se chama inércia, e é maior quanto maior a massa.",
+    "Por isso, quando um ônibus freia de repente, os passageiros são jogados para a frente: o corpo deles tende a continuar em movimento. O cinto de segurança aplica a força que os segura."
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "2ª lei: princípio fundamental da dinâmica"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Força resultante = massa × aceleração (F = m × a)",
+   "cab": [
+    "Força resultante",
+    "Massa",
+    "Aceleração"
+   ],
+   "linhas": [
+    [
+     "10 N",
+     "2 kg",
+     "5 m/s²"
+    ],
+    [
+     "10 N",
+     "5 kg",
+     "2 m/s²"
+    ],
+    [
+     "30 N",
+     "5 kg",
+     "6 m/s²"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "3ª lei: ação e reação"
+  },
+  {
+   "t": "lista",
+   "titulo": "Toda ação tem uma reação",
+   "itens": [
+    "As forças de ação e reação têm a mesma intensidade, a mesma direção e sentidos opostos.",
+    "Elas agem em corpos diferentes, por isso não se anulam.",
+    "Exemplos: ao nadar, empurramos a água para trás e a água nos empurra para a frente; um foguete lança gases para baixo e os gases empurram o foguete para cima.",
+    "O peso é a força com que a Terra atrai um corpo: P = m × g."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando um ônibus freia de repente, os passageiros são lançados para a frente. Qual lei explica isso?",
+   "alternativas": [
+    "2ª lei de Newton",
+    "1ª lei de Newton (inércia)",
+    "3ª lei de Newton",
+    "Lei da gravitação"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma força resultante de 20 N age sobre um corpo de 4 kg. Qual é a aceleração?",
+   "linha": true,
+   "resposta": "5 m/s²"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual força resultante é necessária para dar uma aceleração de 3 m/s² a um corpo de 2 kg?",
+   "linha": true,
+   "resposta": "6 N"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sobre as forças de ação e reação, é correto afirmar que:",
+   "alternativas": [
+    "agem no mesmo corpo e se anulam",
+    "têm intensidades diferentes",
+    "têm o mesmo sentido",
+    "agem em corpos diferentes e, por isso, não se anulam"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um corpo se move em linha reta com velocidade constante. A força resultante sobre ele é:",
+   "alternativas": [
+    "zero",
+    "igual ao seu peso",
+    "cada vez maior",
+    "no sentido do movimento"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o peso de uma pessoa de 60 kg? (g = 10 m/s²)",
+   "linha": true,
+   "resposta": "600 N"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao remar, o barco anda para a frente porque o remo empurra a água para trás e a água empurra o remo para a frente. Isso é um exemplo de qual lei?",
+   "alternativas": [
+    "1ª lei",
+    "2ª lei",
+    "3ª lei",
+    "Nenhuma lei de Newton"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa de 5 kg é puxada por uma força de 30 N para a direita e por outra de 10 N para a esquerda. Qual é a aceleração da caixa?",
+   "linha": true,
+   "resposta": "4 m/s², para a direita (força resultante de 20 N)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A mesma força é aplicada a um carrinho vazio e a outro com o dobro da massa. A aceleração do carrinho mais pesado é:",
+   "alternativas": [
+    "o dobro",
+    "a metade",
+    "igual",
+    "quatro vezes maior"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique, usando a lei da inércia, por que o cinto de segurança é tão importante em uma batida.",
+   "linhas": 3,
+   "resposta": "Em uma batida, o carro para de repente, mas o corpo das pessoas tende a continuar em movimento, por inércia. Sem cinto, elas seriam lançadas contra o painel ou para fora. O cinto aplica a força que as segura junto com o carro."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um astronauta tem massa de 70 kg. Na Lua, onde g ≈ 1,6 m/s², a massa e o peso dele mudam? Calcule o peso na Lua.",
+   "linhas": 3,
+   "resposta": "A massa continua 70 kg, porque é a quantidade de matéria. O peso diminui, porque depende da gravidade: P = 70 × 1,6 = 112 N na Lua."
+  }
+ ]
+}

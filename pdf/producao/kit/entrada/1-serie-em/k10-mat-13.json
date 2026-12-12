@@ -1,0 +1,140 @@
+{
+ "id": "k10-mat-13",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Máximos e mínimos em problemas",
+ "resumo": "Usar o vértice da parábola para encontrar o maior lucro, a maior área, a altura máxima e o menor custo em situações reais.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT503"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Em muitos problemas, a melhor resposta está no vértice da parábola. Exemplo: com 40 m de cerca, queremos cercar um terreno retangular com a maior área possível. Se um lado mede x, o outro mede 20 − x, e a área é A(x) = x(20 − x) = −x² + 20x. Como a < 0, há um máximo em x = −20 ÷ (−2) = 10. O terreno ideal é um quadrado de 10 m por 10 m, com área de 100 m²."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma bola é chutada para cima, e a sua altura, em metros, é h(t) = −5t² + 30t, com t em segundos. Em que instante a altura é máxima?",
+   "linha": true,
+   "resposta": "t = 3 s (tv = −30 ÷ (−10))"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a altura máxima atingida pela bola?",
+   "linha": true,
+   "resposta": "45 m (h(3) = −45 + 90)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Depois de quanto tempo a bola volta ao chão?",
+   "alternativas": [
+    "3 s",
+    "30 s",
+    "6 s",
+    "45 s"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O lucro de uma oficina fictícia, em reais, é L(x) = −x² + 80x − 1 200, em que x é o número de peças vendidas. Quantas peças dão o lucro máximo?",
+   "alternativas": [
+    "20",
+    "80",
+    "1 200",
+    "40"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é esse lucro máximo?",
+   "linha": true,
+   "resposta": "R$ 400 (L(40) = −1 600 + 3 200 − 1 200)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para quais quantidades de peças a oficina tem lucro positivo?",
+   "linha": true,
+   "resposta": "Entre 20 e 60 peças (as raízes de L são 20 e 60)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 60 m de tela, um agricultor vai cercar três lados de um canteiro retangular; o quarto lado é um muro. Qual é a maior área possível?",
+   "alternativas": [
+    "225 m²",
+    "450 m²",
+    "900 m²",
+    "600 m²"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são as medidas desse canteiro de área máxima?",
+   "linha": true,
+   "resposta": "15 m nos dois lados perpendiculares ao muro e 30 m no lado paralelo ao muro."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois números somam 16. Qual é o maior produto possível entre eles?",
+   "alternativas": [
+    "64",
+    "63",
+    "60",
+    "256"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O custo de produção de uma fábrica fictícia, em milhares de reais, é C(x) = x² − 10x + 40, com x em toneladas. Para qual produção o custo é mínimo e qual é esse custo?",
+   "linha": true,
+   "resposta": "x = 5 toneladas, com custo de 15 mil reais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um passeio fictício tem 40 passageiros pagando R$ 50 cada. Para cada R$ 1 de desconto no preço, entram mais 2 passageiros. Qual desconto dá a maior arrecadação?",
+   "alternativas": [
+    "R$ 10",
+    "R$ 20",
+    "R$ 15",
+    "R$ 30"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é essa arrecadação máxima?",
+   "linha": true,
+   "resposta": "R$ 2 450 (70 passageiros pagando R$ 35 cada)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sobre a função f(x) = 3x² − 12x + 20, é correto afirmar que ela tem:",
+   "alternativas": [
+    "valor máximo 8",
+    "valor mínimo 2",
+    "valor máximo 20",
+    "valor mínimo 8"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que a função h(t) = −5t² + 30t tem ponto de máximo e não de mínimo.",
+   "linhas": 2,
+   "resposta": "Porque o coeficiente a = −5 é negativo: a parábola tem concavidade para baixo, e o vértice é o seu ponto mais alto."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pedro diz que, para cercar a maior área retangular com uma quantidade fixa de cerca, o melhor é fazer um retângulo bem comprido e estreito. Ele está certo? Use o exemplo do quadro \"Vamos entender\".",
+   "linhas": 3,
+   "resposta": "Não. Com 40 m de cerca, um retângulo de 18 m por 2 m tem só 36 m², enquanto o quadrado de 10 m por 10 m tem 100 m², a maior área possível."
+  }
+ ]
+}

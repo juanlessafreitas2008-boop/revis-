@@ -1,0 +1,140 @@
+{
+ "id": "k04-mat-11",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Divisão com o algoritmo e o resto",
+ "resumo": "Fazer divisões com a conta armada, entender divisão exata e não exata e tirar a prova com o resto.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF04MA07"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Na divisão armada, dividimos começando pela ordem maior. Exemplo: 87 ÷ 4. Primeiro as dezenas: 8 dezenas divididas por 4 dão 2 dezenas. Depois as unidades: 7 ÷ 4 dá 1 e sobram 3. Resultado: 21, com resto 3. Para conferir: 21 × 4 + 3 = 84 + 3 = 87. O resto é sempre menor que o número pelo qual dividimos."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Os nomes dos termos da divisão"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Na divisão 87 ÷ 4",
+   "cab": [
+    "Dividendo",
+    "Divisor",
+    "Quociente",
+    "Resto"
+   ],
+   "linhas": [
+    [
+     "87",
+     "4",
+     "21",
+     "3"
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Divisão exata e não exata",
+   "paragrafos": [
+    "Quando o resto é zero, a divisão é exata: 84 ÷ 4 = 21, resto 0. Quando sobra alguma coisa, a divisão é não exata: 87 ÷ 4 = 21, resto 3.",
+    "A prova da divisão é: quociente × divisor + resto = dividendo. Se der o dividendo, a conta está certa."
+   ]
+  },
+  {
+   "t": "passos",
+   "titulo": "Passo a passo de 156 ÷ 6",
+   "itens": [
+    "Não dá para dividir 1 centena por 6 e ter centenas inteiras, então olhamos 15 dezenas.",
+    "15 dezenas ÷ 6 = 2 dezenas, porque 2 × 6 = 12. Sobram 3 dezenas.",
+    "3 dezenas são 30 unidades. Juntamos com as 6 unidades: 36.",
+    "36 ÷ 6 = 6. O resultado é 26, com resto 0."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 96 ÷ 3 =",
+   "linha": true,
+   "resposta": "32"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 75 ÷ 5?",
+   "alternativas": [
+    "25",
+    "15",
+    "13",
+    "17"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 156 ÷ 6 =",
+   "linha": true,
+   "resposta": "26"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o resultado de 49 ÷ 4?",
+   "alternativas": [
+    "12, com resto 2",
+    "11, com resto 5",
+    "12, com resto 1",
+    "13, com resto 0"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa divisão por 5, qual destes restos é impossível?",
+   "alternativas": [
+    "0",
+    "2",
+    "4",
+    "5"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 845 ÷ 5 =",
+   "linha": true,
+   "resposta": "169"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Divida 100 por 7. Qual é o quociente e qual é o resto?",
+   "linha": true,
+   "resposta": "Quociente 14 e resto 2."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual conta serve para tirar a prova de 59 ÷ 6 = 9, com resto 5?",
+   "alternativas": [
+    "9 + 6 + 5 = 20",
+    "9 × 6 + 5 = 59",
+    "9 × 5 + 6 = 51",
+    "59 - 6 = 53"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma escola vai levar 125 alunos a um museu em vans. Cada van leva 8 alunos. Quantas vans são necessárias para levar todos? Explique.",
+   "linhas": 3,
+   "resposta": "125 ÷ 8 = 15, com resto 5. Quinze vans levam 120 alunos e sobram 5, então são necessárias 16 vans."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana tem 50 bombons e vai montar caixas com 6 bombons cada. Quantas caixas completas ela monta e quantos bombons sobram?",
+   "linhas": 2,
+   "resposta": "8 caixas completas e sobram 2 bombons (8 × 6 = 48 e 50 - 48 = 2)."
+  }
+ ]
+}

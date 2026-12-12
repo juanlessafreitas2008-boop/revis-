@@ -1,0 +1,199 @@
+{
+ "id": "k12-ing-07",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Inglês",
+ "faixa": "Inglês · 3ª série EM",
+ "titulo": "Reporting verbs nas notícias: claim, deny, warn",
+ "resumo": "Reconhecer verbos que introduzem falas nas notícias em inglês e perceber como eles mostram o ponto de vista de quem escreve.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13LGG104",
+  "EM13LGG102"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Nas notícias, os jornalistas raramente usam só said. Eles escolhem reporting verbs que mostram como a fala foi feita e, às vezes, o que o jornalista pensa dela. Claim (afirmar, alegar) indica que a pessoa afirma algo ainda não comprovado. Deny (negar) mostra que alguém recusa uma acusação. Warn (alertar) anuncia um perigo. Admit (admitir) indica que alguém reconhece algo negativo. Exemplo: “The company claimed its product was safe” sugere mais dúvida do que “The company said its product was safe”. Ler esses verbos com atenção ajuda a perceber a posição do texto."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Reporting verbs e suas estruturas",
+   "cab": [
+    "Verbo",
+    "Sentido",
+    "Estrutura e exemplo"
+   ],
+   "linhas": [
+    [
+     "claim",
+     "alegar, afirmar sem prova",
+     "claim (that) / claim to: He claimed to be an expert."
+    ],
+    [
+     "deny",
+     "negar",
+     "deny + -ing / deny that: She denied breaking the window."
+    ],
+    [
+     "warn",
+     "alertar",
+     "warn sb (not) to / warn that: Experts warned people not to swim there."
+    ],
+    [
+     "admit",
+     "admitir",
+     "admit + -ing / admit that: He admitted making a mistake."
+    ],
+    [
+     "promise",
+     "prometer",
+     "promise to: The mayor promised to fix the roads."
+    ],
+    [
+     "refuse",
+     "recusar-se",
+     "refuse to: The workers refused to sign the contract."
+    ],
+    [
+     "suggest",
+     "sugerir",
+     "suggest + -ing / suggest that: She suggested taking a break."
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Text: News report (fictional)",
+   "paragrafos": [
+    "Residents of Green Valley say the local river has changed color. A factory near the river denied dumping chemicals into the water. Its director claimed that the change was caused by heavy rains. However, environmental scientists warned residents not to fish in the river until tests are completed. The city council promised to publish the results next week."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Segundo a notícia, o que a fábrica negou?",
+   "alternativas": [
+    "Ter feito testes na água",
+    "Ter jogado produtos químicos no rio",
+    "Ter recebido chuvas fortes",
+    "Ter publicado resultados"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que explicação o diretor da fábrica deu para a mudança de cor do rio?",
+   "linha": true,
+   "resposta": "Disse que a mudança foi causada pelas chuvas fortes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O uso do verbo “claimed” para a fala do diretor sugere que:",
+   "alternativas": [
+    "a explicação dele já foi comprovada pelos cientistas",
+    "a explicação dele ainda não foi comprovada",
+    "ele concordou com os moradores",
+    "ele pediu desculpas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que os cientistas recomendaram aos moradores?",
+   "alternativas": [
+    "Nadar no rio",
+    "Não pescar no rio até o fim dos testes",
+    "Beber a água do rio",
+    "Fechar a fábrica imediatamente"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que a câmara municipal prometeu?",
+   "linha": true,
+   "resposta": "Publicar os resultados dos testes na semana seguinte."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: “The player denied ____ the referee.”",
+   "alternativas": [
+    "insult",
+    "to insult",
+    "insulted to",
+    "insulting"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: “The teacher warned us ____ late for the exam.”",
+   "alternativas": [
+    "not being",
+    "don't be",
+    "not to be",
+    "to not being"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: “He admitted ____ the last piece of cake.”",
+   "alternativas": [
+    "eating",
+    "to eating",
+    "eat",
+    "ate to"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Reescreva usando promise: The mayor said, “I will build a new hospital.”",
+   "linhas": 2,
+   "resposta": "The mayor promised to build a new hospital."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Reescreva usando refuse: The students said, “We won't wear the new uniform.”",
+   "linhas": 2,
+   "resposta": "The students refused to wear the new uniform."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Reescreva usando suggest: My friend said, “Let's go to the museum.”",
+   "linha": true,
+   "resposta": "My friend suggested going to the museum."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença de efeito entre “The minister said the plan worked” e “The minister claimed the plan worked”?",
+   "linhas": 3,
+   "resposta": "Com said, o jornalista apenas relata a fala de forma neutra; com claimed, indica que a afirmação é do ministro e ainda pode ser questionada, mostrando certa distância ou dúvida."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual verbo um jornal escolheria para mostrar que alguém reconheceu um erro?",
+   "alternativas": [
+    "warned",
+    "admitted",
+    "promised",
+    "claimed"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que é importante prestar atenção aos reporting verbs ao ler notícias em inglês?",
+   "linhas": 2,
+   "resposta": "Porque eles revelam como o jornalista apresenta cada fala (como fato, alegação, negação ou alerta) e podem influenciar a opinião do leitor; percebê-los ajuda a ler de forma crítica."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva, em inglês, uma manchete inventada sobre a sua escola usando warn, promise ou deny.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: Principal promises to open the library on Saturdays."
+  }
+ ]
+}

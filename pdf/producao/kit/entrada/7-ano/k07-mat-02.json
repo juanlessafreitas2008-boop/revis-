@@ -1,0 +1,162 @@
+{
+ "id": "k07-mat-02",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "MMC e MDC para resolver problemas",
+ "resumo": "Encontrar o mínimo múltiplo comum e o máximo divisor comum e usar cada um em problemas do cotidiano.",
+ "tipo": "lista",
+ "bncc": [
+  "EF07MA01"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O MMC (mínimo múltiplo comum) é o menor múltiplo, diferente de zero, que dois ou mais números têm em comum. O MDC (máximo divisor comum) é o maior divisor que eles têm em comum. Exemplo com 12 e 18. Múltiplos de 12: 12, 24, 36, 48... Múltiplos de 18: 18, 36, 54... O MMC é 36. Divisores de 12: 1, 2, 3, 4, 6, 12. Divisores de 18: 1, 2, 3, 6, 9, 18. O MDC é 6. Dica: quando o problema pergunta quando algo vai coincidir de novo, use o MMC. Quando pede dividir em partes iguais do maior tamanho possível, use o MDC."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Múltiplos de 4 e de 6",
+   "cab": [
+    "Número",
+    "Múltiplos"
+   ],
+   "linhas": [
+    [
+     "4",
+     "4, 8, 12, 16, 20, 24, 28..."
+    ],
+    [
+     "6",
+     "6, 12, 18, 24, 30, 36..."
+    ],
+    [
+     "Em comum",
+     "12, 24, 36... (o menor é 12)"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o MMC de 4 e 6?",
+   "linha": true,
+   "resposta": "12"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o MDC de 20 e 30?",
+   "linha": true,
+   "resposta": "10"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O MMC de 8 e 12 é:",
+   "alternativas": [
+    "4",
+    "24",
+    "48",
+    "96"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O MDC de 36 e 48 é:",
+   "alternativas": [
+    "4",
+    "6",
+    "24",
+    "12"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o MMC de 3, 5 e 10?",
+   "linha": true,
+   "resposta": "30"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o MDC de 15 e 28?",
+   "linha": true,
+   "resposta": "1 (os dois números são primos entre si)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois faróis piscam juntos agora. Um pisca a cada 6 segundos e o outro a cada 8 segundos. Daqui a quanto tempo vão piscar juntos de novo?",
+   "alternativas": [
+    "48 segundos",
+    "14 segundos",
+    "2 segundos",
+    "24 segundos"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma costureira tem uma fita de 24 cm e outra de 40 cm. Ela quer cortar as duas em pedaços do mesmo tamanho, o maior possível, sem sobrar nada. Qual deve ser o tamanho de cada pedaço?",
+   "alternativas": [
+    "4 cm",
+    "8 cm",
+    "16 cm",
+    "120 cm"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na questão anterior, quantos pedaços a costureira vai obter ao todo?",
+   "linha": true,
+   "resposta": "8 pedaços (3 da fita de 24 cm e 5 da fita de 40 cm)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marina vai à academia a cada 3 dias e Júlio, a cada 4 dias. Hoje, uma segunda-feira, os dois se encontraram lá. Daqui a quantos dias vão se encontrar de novo? Em que dia da semana?",
+   "linhas": 2,
+   "resposta": "Daqui a 12 dias (MMC de 3 e 4), em um sábado."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma escola tem 84 meninas e 72 meninos no torneio. Serão formadas equipes, só de meninas ou só de meninos, todas com o mesmo número de pessoas, o maior possível. Quantas pessoas terá cada equipe?",
+   "alternativas": [
+    "6",
+    "14",
+    "12",
+    "24"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na questão anterior, quantas equipes serão formadas ao todo?",
+   "linha": true,
+   "resposta": "13 equipes (7 de meninas e 6 de meninos)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual par os números são primos entre si, ou seja, têm MDC igual a 1?",
+   "alternativas": [
+    "6 e 9",
+    "9 e 16",
+    "10 e 15",
+    "12 e 18"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Três ônibus saem juntos do terminal às 6h. Um sai a cada 10 minutos, outro a cada 15 e outro a cada 20. A que horas vão sair juntos de novo?",
+   "linha": true,
+   "resposta": "Às 7h (o MMC de 10, 15 e 20 é 60 minutos)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique como você decide se um problema pede o MMC ou o MDC.",
+   "linhas": 3,
+   "resposta": "Usa o MMC quando procura quando fatos que se repetem vão coincidir de novo (múltiplos). Usa o MDC quando precisa dividir quantidades em partes iguais do maior tamanho possível (divisores)."
+  }
+ ]
+}

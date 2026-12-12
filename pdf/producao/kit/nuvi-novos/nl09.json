@@ -1,0 +1,81 @@
+{
+ "id": "nl09",
+ "colecao": "Nuvi Leituras",
+ "faixa": "Alfabetização · 1º ano",
+ "titulo": "Começa igual: a primeira sílaba",
+ "resumo": "Perceber palavras que começam com a mesma sílaba e encontrar novas palavras a partir dela.",
+ "blocos": [
+  {
+   "t": "silabas",
+   "titulo": "Leia em voz alta",
+   "itens": [
+    "BO",
+    "CA",
+    "MA",
+    "PA",
+    "SA"
+   ]
+  },
+  {
+   "t": "palavras",
+   "titulo": "Palavras que começam igual",
+   "itens": [
+    "BOLA · BOTA · BONÉ",
+    "CAMA · CASA · CAJU",
+    "MALA · MACACO · MAPA"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra começa com a mesma sílaba de BOLA?",
+   "alternativas": [
+    "BOTA",
+    "CASA",
+    "MAPA",
+    "SAPO"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra começa com a mesma sílaba de CAMA?",
+   "alternativas": [
+    "MALA",
+    "CAJU",
+    "BOTA",
+    "PATO"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra NÃO começa com SA?",
+   "alternativas": [
+    "SAPO",
+    "SAPATO",
+    "SALADA",
+    "PIPOCA"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma palavra que começa com PA, como PATO:",
+   "resposta": "Resposta pessoal (exemplos: PANELA, PAPEL, PAÇOCA).",
+   "linha": true
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe duas coisas que começam com a sílaba MA.",
+   "altura": 45
+  },
+  {
+   "t": "dica",
+   "texto": "Fale duas palavras em voz alta e pergunte: elas começam com o mesmo pedacinho? Brinquem de corrente: um fala BOLA, o outro precisa achar uma palavra com BO, como BOCA, e assim por diante."
+  }
+ ],
+ "grupo": "leituras",
+ "turmas": [
+  "1º ano"
+ ]
+}

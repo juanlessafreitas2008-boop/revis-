@@ -1,0 +1,141 @@
+{
+ "id": "k03-mat-08",
+ "colecao": "Kit de atividades",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Arredondar e estimar resultados",
+ "resumo": "Arredondar números para a dezena ou centena mais próxima e estimar resultados de contas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF03MA05",
+  "EF03MA06"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Estimar é descobrir um resultado aproximado, sem fazer a conta exata. Para isso, arredondamos os números para a dezena ou para a centena mais próxima. O 48 está mais perto de 50 do que de 40, então arredondamos para 50. O 213 está mais perto de 200 do que de 300. Quando o número termina em 5, como 65, costumamos arredondar para cima: 70. Exemplo: 48 + 31 dá mais ou menos 50 + 30 = 80. A conta exata dá 79, bem perto!"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Arredonde para a dezena mais próxima: 37",
+   "linha": true,
+   "resposta": "40"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Arredonde para a dezena mais próxima: 84",
+   "linha": true,
+   "resposta": "80"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Arredonde para a dezena mais próxima: 65",
+   "linha": true,
+   "resposta": "70"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a centena mais próxima de 380?",
+   "alternativas": [
+    "400",
+    "300",
+    "390",
+    "500"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a centena mais próxima de 729?",
+   "alternativas": [
+    "800",
+    "730",
+    "700",
+    "720"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Arredonde para as dezenas e estime: 52 + 29",
+   "linha": true,
+   "resposta": "50 + 30 = 80"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Agora faça a conta exata: 52 + 29 =",
+   "linha": true,
+   "resposta": "81"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a melhor estimativa para 198 + 403?",
+   "alternativas": [
+    "500",
+    "600",
+    "700",
+    "6 000"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Arredondando para as dezenas, qual é a melhor estimativa para 91 - 38?",
+   "alternativas": [
+    "30",
+    "130",
+    "70",
+    "50"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dona Célia tem 100 reais. Ela quer comprar arroz por 28 reais, feijão por 9 reais e carne por 47 reais. Faça uma estimativa: o dinheiro dá? Depois confira com a conta exata.",
+   "linhas": 3,
+   "resposta": "Sim. Estimativa: 30 + 10 + 50 = 90, menos que 100. Conta exata: 28 + 9 + 47 = 84 reais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma excursão levou 289 pessoas e outra levou 312. Mais ou menos quantas pessoas foram ao todo?",
+   "alternativas": [
+    "600",
+    "500",
+    "700",
+    "900"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Arredonde 1 480 para a centena mais próxima.",
+   "linha": true,
+   "resposta": "1 500"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes números, arredondado para a dezena mais próxima, vira 60?",
+   "alternativas": [
+    "53",
+    "57",
+    "66",
+    "49"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Arredonde para as centenas e estime: 610 - 295",
+   "linha": true,
+   "resposta": "600 - 300 = 300 (a conta exata dá 315)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Paulo estimou que 49 + 49 dá mais ou menos 100. A conta exata dá mais ou menos que 100? Explique.",
+   "linhas": 2,
+   "resposta": "Dá menos: 98. Paulo arredondou cada 49 para 50, ou seja, colocou 1 a mais em cada número."
+  }
+ ]
+}

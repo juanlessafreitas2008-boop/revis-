@@ -1,0 +1,159 @@
+{
+ "id": "k07-mat-07",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Os vários significados da fração",
+ "resumo": "Entender a fração como parte de um inteiro, como resultado de uma divisão, como razão e como operador.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF07MA08",
+  "EF07MA09"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma mesma fração pode ter significados diferentes. A fração 3/4 pode ser: 3 de 4 pedaços iguais de uma pizza (parte de um inteiro); o resultado de dividir 3 chocolates entre 4 pessoas, 3 ÷ 4 = 0,75 (quociente); 3 meninos para cada 4 meninas (razão); ou uma ordem para calcular, como 3/4 de 20 = 15 (operador). Saber reconhecer cada uso ajuda a escolher a conta certa."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Os quatro significados de 3/4",
+   "cab": [
+    "Significado",
+    "Exemplo",
+    "Como pensar"
+   ],
+   "linhas": [
+    [
+     "Parte de um inteiro",
+     "Comi 3 de 4 fatias iguais",
+     "O inteiro foi dividido em 4 partes e tomamos 3"
+    ],
+    [
+     "Quociente",
+     "3 chocolates para 4 crianças",
+     "3 ÷ 4 = 0,75 de chocolate para cada uma"
+    ],
+    [
+     "Razão",
+     "3 meninos para cada 4 meninas",
+     "Compara duas quantidades"
+    ],
+    [
+     "Operador",
+     "3/4 de 20 figurinhas",
+     "20 ÷ 4 = 5 e 5 × 3 = 15"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Fração como razão"
+  },
+  {
+   "t": "texto",
+   "titulo": "Comparando quantidades",
+   "paragrafos": [
+    "Na razão, a fração compara duas quantidades. Se em uma receita usamos 2 copos de farinha para 3 copos de leite, a razão é 2/3, ou seja, 2 partes de farinha para 3 partes de leite.",
+    "A razão pode comparar partes do mesmo todo, como meninos e meninas de uma turma, ou grandezas diferentes, como quilômetros percorridos e litros de combustível."
+   ]
+  },
+  {
+   "t": "passos",
+   "titulo": "Fração como operador: calcular 2/5 de 40",
+   "itens": [
+    "Divida 40 pelo denominador: 40 ÷ 5 = 8. Isso é 1/5 de 40.",
+    "Multiplique pelo numerador: 8 × 2 = 16.",
+    "Então 2/5 de 40 = 16."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Três chocolates iguais foram divididos igualmente entre 4 crianças. Que parte de um chocolate cada criança recebeu?",
+   "alternativas": [
+    "4/3",
+    "3/4",
+    "1/3",
+    "1/4"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 2/5 de 30.",
+   "linha": true,
+   "resposta": "12"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 3/4 de 60.",
+   "linha": true,
+   "resposta": "45"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma turma há 12 meninas e 18 meninos. Qual é a razão entre o número de meninas e o de meninos, na forma mais simples?",
+   "alternativas": [
+    "2/3",
+    "3/2",
+    "2/5",
+    "12/30"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na mesma turma, que fração do total de alunos é formada por meninas? Simplifique.",
+   "linha": true,
+   "resposta": "12/30 = 2/5."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A fração 5/8 é o resultado da divisão 5 ÷ 8. Qual é esse resultado na forma decimal?",
+   "alternativas": [
+    "0,58",
+    "0,625",
+    "1,6",
+    "8,5"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um refresco é feito na razão de 1 copo de suco concentrado para 3 copos de água. Para 2 copos de concentrado, quantos copos de água são necessários?",
+   "linha": true,
+   "resposta": "6 copos de água."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual situação a fração 3/5 está sendo usada como operador?",
+   "alternativas": [
+    "Uma pizza foi cortada em 5 pedaços e foram comidos 3",
+    "O time venceu 3 jogos para cada 5 disputados",
+    "Três litros de suco foram divididos em 5 garrafas",
+    "Calcular 3/5 de uma conta de 200 reais"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma receita de bolo usa 2/3 de xícara de açúcar. Quantas xícaras de açúcar são necessárias para 6 bolos?",
+   "linha": true,
+   "resposta": "4 xícaras (6 × 2/3 = 12/3 = 4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lia já leu 3/8 de um livro de 240 páginas. Quantas páginas ela leu e quantas ainda faltam?",
+   "linhas": 2,
+   "resposta": "Leu 90 páginas (240 ÷ 8 = 30 e 30 × 3 = 90). Faltam 150 páginas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique, com um exemplo seu, a diferença entre usar uma fração como parte de um inteiro e como razão.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: parte de um inteiro: comi 2 de 8 fatias de um bolo (2/8). Razão: há 2 gatos para cada 3 cachorros em um abrigo (2/3), comparando duas quantidades."
+  }
+ ]
+}

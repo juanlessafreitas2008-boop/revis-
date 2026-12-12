@@ -1,0 +1,166 @@
+{
+ "id": "k07-mat-06",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Multiplicação e divisão com números inteiros",
+ "resumo": "Usar a regra dos sinais para multiplicar e dividir inteiros e resolver expressões e problemas com ganhos e perdas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF07MA04"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para multiplicar ou dividir números inteiros, fazemos a conta com os números sem sinal e depois decidimos o sinal: sinais iguais dão resultado positivo; sinais diferentes dão resultado negativo. Exemplos: (-3) × (-4) = +12 e (-20) ÷ (+5) = -4. Em uma expressão, fazemos primeiro as multiplicações e divisões, na ordem em que aparecem, e depois as adições e subtrações."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Regra dos sinais",
+   "cab": [
+    "Sinais",
+    "Resultado",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "+ e +",
+     "positivo",
+     "(+6) × (+2) = +12"
+    ],
+    [
+     "- e -",
+     "positivo",
+     "(-6) × (-2) = +12"
+    ],
+    [
+     "+ e -",
+     "negativo",
+     "(+6) ÷ (-2) = -3"
+    ],
+    [
+     "- e +",
+     "negativo",
+     "(-6) ÷ (+2) = -3"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule (-6) × (+7).",
+   "linha": true,
+   "resposta": "-42"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule (-8) × (-5).",
+   "linha": true,
+   "resposta": "40"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule (+36) ÷ (-9).",
+   "linha": true,
+   "resposta": "-4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule (-48) ÷ (-6).",
+   "linha": true,
+   "resposta": "8"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é (-2) × (-3) × (-5)?",
+   "alternativas": [
+    "30",
+    "-30",
+    "-10",
+    "10"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é (-2) × (-2) × (-2) × (-2)?",
+   "alternativas": [
+    "16",
+    "-16",
+    "8",
+    "-8"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva a expressão (-3) × 4 + (-10) ÷ 2.",
+   "linha": true,
+   "resposta": "-17 (primeiro -12 e -5; depois -12 + (-5) = -17)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um mergulhador parte da superfície e desce 3 metros por minuto. Usando números negativos para as profundidades, onde ele estará depois de 6 minutos?",
+   "alternativas": [
+    "18 m",
+    "-9 m",
+    "-18 m",
+    "-2 m"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A temperatura de uma câmara fria caiu 2 graus por hora durante 5 horas. Qual foi a variação total da temperatura?",
+   "linha": true,
+   "resposta": "-10 graus (5 × (-2) = -10)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual multiplicação tem resultado positivo?",
+   "alternativas": [
+    "(-4) × (+7)",
+    "(+4) × (-7)",
+    "(-1) × (+28)",
+    "(-4) × (-7)"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que número inteiro multiplicado por -6 dá 54?",
+   "linha": true,
+   "resposta": "-9"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um jogo, cada acerto vale +5 pontos e cada erro vale -3 pontos. Lia acertou 4 e errou 6. Com quantos pontos ela ficou?",
+   "alternativas": [
+    "2",
+    "-2",
+    "38",
+    "10"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mesmo jogo, Téo acertou 3 e errou 7. Com quantos pontos ele ficou?",
+   "linha": true,
+   "resposta": "-6 pontos (15 + (-21) = -6)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule (-60) ÷ (-4) ÷ (+3).",
+   "linha": true,
+   "resposta": "5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma loja teve prejuízo de 1 200 reais em cada um dos 3 primeiros meses do ano e lucro de 900 reais em cada um dos 4 meses seguintes. Escreva uma expressão com números inteiros e diga qual foi o resultado nesses 7 meses.",
+   "linhas": 3,
+   "resposta": "3 × (-1 200) + 4 × (+900) = -3 600 + 3 600 = 0. A loja não teve lucro nem prejuízo."
+  }
+ ]
+}

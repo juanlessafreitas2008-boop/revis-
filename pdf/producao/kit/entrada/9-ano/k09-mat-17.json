@@ -1,0 +1,166 @@
+{
+ "id": "k09-mat-17",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Ângulos centrais e inscritos na circunferência",
+ "resumo": "Relacionar arcos, ângulos centrais e ângulos inscritos e resolver problemas com essas relações.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09MA11"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Ângulo central é aquele que tem o vértice no centro da circunferência; a sua medida é igual à do arco que ele determina. Ângulo inscrito tem o vértice sobre a circunferência e os lados cortando a circunferência; ele mede a metade do arco correspondente. Exemplo: um arco de 80° determina um ângulo central de 80° e um ângulo inscrito de 40°. Consequência importante: todo ângulo inscrito que \"enxerga\" um diâmetro, isto é, um arco de 180°, mede 90°."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Resumo",
+   "cab": [
+    "Ângulo",
+    "Onde fica o vértice",
+    "Medida"
+   ],
+   "linhas": [
+    [
+     "Central",
+     "No centro",
+     "Igual ao arco"
+    ],
+    [
+     "Inscrito",
+     "Sobre a circunferência",
+     "Metade do arco"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ângulo central determina um arco de 100°. Quanto mede o ângulo central?",
+   "linha": true,
+   "resposta": "100°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ângulo inscrito determina um arco de 100°. Quanto ele mede?",
+   "alternativas": [
+    "200°",
+    "100°",
+    "50°",
+    "25°"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ângulo inscrito mede 35°. Quanto mede o arco correspondente?",
+   "linha": true,
+   "resposta": "70°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo está inscrito em uma circunferência e um dos seus lados é um diâmetro. O ângulo oposto a esse lado mede:",
+   "alternativas": [
+    "45°",
+    "60°",
+    "90°",
+    "180°"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois ângulos inscritos na mesma circunferência determinam o mesmo arco. Então eles:",
+   "alternativas": [
+    "têm a mesma medida",
+    "somam 180°",
+    "somam 90°",
+    "um é o dobro do outro"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma circunferência foi dividida em 8 arcos iguais. Quanto mede o ângulo central de cada arco?",
+   "linha": true,
+   "resposta": "45°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Às 4 horas em ponto, qual é o menor ângulo entre os ponteiros de um relógio?",
+   "alternativas": [
+    "90°",
+    "100°",
+    "120°",
+    "150°"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ângulo central mede 2x + 10 e o seu arco mede 70°. Qual é o valor de x?",
+   "linha": true,
+   "resposta": "x = 30"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ângulo inscrito mede x + 15 e o arco correspondente mede 80°. Qual é o valor de x?",
+   "linha": true,
+   "resposta": "x = 25"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um quadrilátero inscrito em uma circunferência, os ângulos opostos são suplementares. Se um ângulo mede 110°, o seu oposto mede:",
+   "alternativas": [
+    "110°",
+    "250°",
+    "90°",
+    "70°"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um hexágono regular está inscrito em uma circunferência. Quanto mede o ângulo central correspondente a cada lado?",
+   "linha": true,
+   "resposta": "60°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pizza redonda foi cortada em 12 fatias iguais a partir do centro. Qual é o ângulo de cada fatia?",
+   "alternativas": [
+    "12°",
+    "24°",
+    "36°",
+    "30°"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo inscrito tem um lado sobre o diâmetro e um dos ângulos agudos mede 35°. Quanto mede o outro ângulo agudo?",
+   "linha": true,
+   "resposta": "55° (o terceiro ângulo é reto: 180° - 90° - 35°)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ângulo inscrito mede 3x e o ângulo central que determina o mesmo arco mede 4x + 20. Quais são as medidas?",
+   "alternativas": [
+    "Inscrito 30° e central 60°",
+    "Inscrito 60° e central 30°",
+    "Inscrito 20° e central 40°",
+    "Inscrito 45° e central 90°"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que todo ângulo inscrito em uma semicircunferência é reto.",
+   "linhas": 2,
+   "resposta": "Porque ele determina um arco de 180° (meia circunferência). Como o ângulo inscrito mede a metade do arco, ele mede 90°."
+  }
+ ]
+}

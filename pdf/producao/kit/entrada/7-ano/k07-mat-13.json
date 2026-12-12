@@ -1,0 +1,171 @@
+{
+ "id": "k07-mat-13",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Equações do 1º grau passo a passo",
+ "resumo": "Resolver equações do 1º grau usando as propriedades da igualdade e verificar se a solução está certa.",
+ "tipo": "lista",
+ "bncc": [
+  "EF07MA18"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma equação é uma igualdade com um valor desconhecido. Ela funciona como uma balança em equilíbrio: se fizermos a mesma operação dos dois lados (somar, subtrair, multiplicar ou dividir pelo mesmo número, diferente de zero), a igualdade continua verdadeira. Exemplo: 3x + 5 = 20. Tiramos 5 dos dois lados: 3x = 15. Dividimos os dois lados por 3: x = 5. Verificação: 3 × 5 + 5 = 20. Certo!"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Resolvendo 3x + 5 = 20",
+   "cab": [
+    "Passo",
+    "Equação",
+    "O que fizemos"
+   ],
+   "linhas": [
+    [
+     "1",
+     "3x + 5 = 20",
+     "Equação inicial"
+    ],
+    [
+     "2",
+     "3x + 5 - 5 = 20 - 5",
+     "Subtraímos 5 dos dois lados"
+    ],
+    [
+     "3",
+     "3x = 15",
+     "Simplificamos"
+    ],
+    [
+     "4",
+     "3x ÷ 3 = 15 ÷ 3",
+     "Dividimos os dois lados por 3"
+    ],
+    [
+     "5",
+     "x = 5",
+     "Solução"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: x + 9 = 23",
+   "linha": true,
+   "resposta": "x = 14"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: x - 7 = 12",
+   "linha": true,
+   "resposta": "x = 19"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 5x = 45",
+   "linha": true,
+   "resposta": "x = 9"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: x/4 = 6",
+   "linha": true,
+   "resposta": "x = 24"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a solução de 2x + 3 = 17?",
+   "alternativas": [
+    "10",
+    "7",
+    "8",
+    "5"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a solução de 4x - 5 = 31?",
+   "alternativas": [
+    "9",
+    "6,5",
+    "26",
+    "8"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 3x + 8 = -10",
+   "linha": true,
+   "resposta": "x = -6"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 7x = 2x + 35",
+   "linha": true,
+   "resposta": "x = 7"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a solução de 5x - 4 = 3x + 12?",
+   "alternativas": [
+    "4",
+    "8",
+    "-8",
+    "16"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 2(x + 4) = 26",
+   "linha": true,
+   "resposta": "x = 9"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a solução de x/3 + 2 = 7?",
+   "alternativas": [
+    "27",
+    "3",
+    "15",
+    "5"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 6 - x = 10",
+   "linha": true,
+   "resposta": "x = -4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual valor de x torna verdadeira a igualdade 4x + 1 = 2x + 9?",
+   "alternativas": [
+    "2",
+    "5",
+    "4",
+    "8"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 3(2x - 1) = 2x + 13",
+   "linha": true,
+   "resposta": "x = 4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana resolveu 2x + 6 = 20 assim: \"2x = 20 + 6, então 2x = 26 e x = 13\". Onde ela errou? Qual é a resposta certa?",
+   "linhas": 3,
+   "resposta": "Ela somou 6 do lado direito, mas devia subtrair 6 dos dois lados: 2x = 20 - 6 = 14, então x = 7."
+  }
+ ]
+}

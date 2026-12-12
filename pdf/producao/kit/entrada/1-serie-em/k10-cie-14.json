@@ -1,0 +1,181 @@
+{
+ "id": "k10-cie-14",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 1ª série EM",
+ "titulo": "Química: distribuição eletrônica e tabela periódica",
+ "resumo": "Fazer a distribuição eletrônica em camadas e subníveis e usá-la para localizar e entender os elementos na tabela periódica.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT302"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Os elétrons ficam em camadas (K, L, M, N...) e, dentro delas, em subníveis (s, p, d, f), que comportam no máximo 2, 6, 10 e 14 elétrons. A ordem de preenchimento por energia é 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p... Exemplo: o sódio (Z = 11) fica 1s² 2s² 2p⁶ 3s¹, ou K = 2, L = 8, M = 1. Na tabela periódica, o número de camadas indica o período (linha), e os elementos de um mesmo grupo (coluna) costumam ter o mesmo número de elétrons na última camada, por isso têm propriedades parecidas."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Alguns grupos da tabela periódica",
+   "cab": [
+    "Grupo",
+    "Nome",
+    "Elétrons na última camada",
+    "Exemplos"
+   ],
+   "linhas": [
+    [
+     "1",
+     "Metais alcalinos",
+     "1",
+     "lítio, sódio, potássio"
+    ],
+    [
+     "2",
+     "Metais alcalinoterrosos",
+     "2",
+     "magnésio, cálcio"
+    ],
+    [
+     "17",
+     "Halogênios",
+     "7",
+     "flúor, cloro"
+    ],
+    [
+     "18",
+     "Gases nobres",
+     "8 (o hélio tem 2)",
+     "hélio, neônio, argônio"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Faça a distribuição em camadas do magnésio (Z = 12).",
+   "linha": true,
+   "resposta": "K = 2, L = 8, M = 2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Faça a distribuição em subníveis do oxigênio (Z = 8).",
+   "linha": true,
+   "resposta": "1s² 2s² 2p⁴"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos elétrons o cloro (Z = 17) tem na última camada?",
+   "alternativas": [
+    "1",
+    "5",
+    "7",
+    "17"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que período da tabela periódica está o cloro (Z = 17)?",
+   "alternativas": [
+    "2º",
+    "3º",
+    "7º",
+    "17º"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se chamam as linhas horizontais e as colunas verticais da tabela periódica?",
+   "linha": true,
+   "resposta": "As linhas são os períodos, e as colunas são os grupos (ou famílias)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os elementos do grupo 18 são chamados de:",
+   "alternativas": [
+    "metais alcalinos",
+    "halogênios",
+    "alcalinoterrosos",
+    "gases nobres"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os elementos de um mesmo grupo têm propriedades químicas parecidas?",
+   "alternativas": [
+    "Porque têm o mesmo número de elétrons na última camada",
+    "Porque têm a mesma massa",
+    "Porque têm o mesmo número de nêutrons",
+    "Porque foram descobertos na mesma época"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Faça a distribuição em camadas do potássio (Z = 19).",
+   "linha": true,
+   "resposta": "K = 2, L = 8, M = 8, N = 1 (1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um elemento tem a distribuição 1s² 2s² 2p⁶ 3s² 3p⁵. A que grupo ele pertence?",
+   "alternativas": [
+    "Metais alcalinos",
+    "Halogênios",
+    "Gases nobres",
+    "Alcalinoterrosos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na ordem de energia dos subníveis, qual vem logo depois do 3p?",
+   "linha": true,
+   "resposta": "O 4s."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o subnível mais energético do cálcio (Z = 20)?",
+   "alternativas": [
+    "4s²",
+    "3d²",
+    "3p⁶",
+    "4p²"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite duas propriedades comuns aos metais.",
+   "linha": true,
+   "resposta": "Duas entre: brilho, boa condução de calor e de eletricidade, maleabilidade (formam lâminas) e ductilidade (formam fios)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes elementos é um metal alcalino?",
+   "alternativas": [
+    "Cloro (Cl)",
+    "Neônio (Ne)",
+    "Sódio (Na)",
+    "Oxigênio (O)"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os gases nobres quase não participam de reações químicas?",
+   "linhas": 2,
+   "resposta": "Porque já têm a última camada completa (8 elétrons, ou 2 no caso do hélio), uma configuração estável. Eles não tendem a ganhar, perder ou compartilhar elétrons."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O sódio (Z = 11) e o potássio (Z = 19) reagem de maneira parecida com a água. Use a distribuição eletrônica para explicar.",
+   "linhas": 3,
+   "resposta": "Sódio: K = 2, L = 8, M = 1. Potássio: K = 2, L = 8, M = 8, N = 1. Os dois têm 1 elétron na última camada, estão no grupo 1 e tendem a perder esse elétron, por isso reagem de forma parecida."
+  }
+ ]
+}

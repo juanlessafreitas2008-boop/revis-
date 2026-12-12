@@ -1,0 +1,177 @@
+{
+ "id": "k07-mat-03",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Porcentagem: o que é e como calcular",
+ "resumo": "Entender a porcentagem como parte de 100 e calcular porcentagens de um valor com estratégias de cálculo mental.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF07MA02"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Porcentagem é uma razão com denominador 100. O símbolo % quer dizer \"por cento\", ou seja, \"em cada 100\". Assim, 25% = 25/100 = 0,25. Para calcular uma porcentagem de um valor, multiplicamos o valor pela porcentagem e dividimos por 100. Exemplo: 25% de 80 = 80 × 25 ÷ 100 = 2 000 ÷ 100 = 20."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Porcentagens que valem a pena saber de cabeça"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Atalhos de cálculo mental",
+   "cab": [
+    "Porcentagem",
+    "Fração",
+    "Como calcular"
+   ],
+   "linhas": [
+    [
+     "50%",
+     "1/2",
+     "Divide por 2"
+    ],
+    [
+     "25%",
+     "1/4",
+     "Divide por 4"
+    ],
+    [
+     "20%",
+     "1/5",
+     "Divide por 5"
+    ],
+    [
+     "10%",
+     "1/10",
+     "Divide por 10"
+    ],
+    [
+     "1%",
+     "1/100",
+     "Divide por 100"
+    ],
+    [
+     "75%",
+     "3/4",
+     "Divide por 4 e multiplica por 3"
+    ]
+   ]
+  },
+  {
+   "t": "passos",
+   "titulo": "Como calcular 15% de 240",
+   "itens": [
+    "Calcule 10% de 240: 240 ÷ 10 = 24.",
+    "Calcule 5% de 240: é a metade de 10%, ou seja, 12.",
+    "Some: 15% = 10% + 5% = 24 + 12 = 36."
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Que porcentagem um valor representa?"
+  },
+  {
+   "t": "texto",
+   "titulo": "Da fração para a porcentagem",
+   "paragrafos": [
+    "Para saber que porcentagem uma parte representa do todo, escrevemos a fração parte/todo e procuramos uma fração equivalente com denominador 100.",
+    "Exemplo: Caio acertou 12 de 20 questões. A fração é 12/20. Multiplicando em cima e embaixo por 5, temos 60/100. Então ele acertou 60% das questões."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se escreve 30% na forma decimal?",
+   "alternativas": [
+    "3,0",
+    "0,03",
+    "0,3",
+    "30,0"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 50% de 64?",
+   "linha": true,
+   "resposta": "32"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 10% de 350?",
+   "linha": true,
+   "resposta": "35"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 25% de 120?",
+   "alternativas": [
+    "25",
+    "30",
+    "40",
+    "60"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Use os atalhos para calcular 15% de 300.",
+   "linha": true,
+   "resposta": "45 (10% = 30 e 5% = 15; 30 + 15 = 45)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma turma de 40 alunos, 10 usam óculos. Que porcentagem da turma usa óculos?",
+   "alternativas": [
+    "25%",
+    "10%",
+    "40%",
+    "4%"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 1% de 2 500?",
+   "linha": true,
+   "resposta": "25"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um teste de 25 questões, Bia acertou 20. Qual foi a porcentagem de acertos?",
+   "alternativas": [
+    "20%",
+    "75%",
+    "80%",
+    "85%"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual valor é maior: 20% de 150 ou 30% de 90?",
+   "alternativas": [
+    "30% de 90",
+    "20% de 150",
+    "Os dois são iguais",
+    "Não dá para comparar"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique como calcular 5% de um valor usando os 10% desse valor.",
+   "linhas": 2,
+   "resposta": "Primeiro calculo 10%, dividindo o valor por 10. Depois pego a metade desse resultado, que é 5%."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma loja anunciou: \"Metade das camisetas está em promoção.\" Escreva essa informação usando porcentagem e usando fração.",
+   "linhas": 2,
+   "resposta": "50% das camisetas estão em promoção; em fração, 1/2 das camisetas."
+  }
+ ]
+}

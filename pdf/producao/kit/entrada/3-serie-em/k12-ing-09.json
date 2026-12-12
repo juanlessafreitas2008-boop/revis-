@@ -1,0 +1,207 @@
+{
+ "id": "k12-ing-09",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Inglês",
+ "faixa": "Inglês · 3ª série EM",
+ "titulo": "Charts and infographics in English",
+ "resumo": "Ler gráficos e infográficos em inglês e usar o vocabulário de aumento, queda, estabilidade e proporção.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13LGG103",
+  "EM13LGG701"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Gráficos e infográficos aparecem muito em notícias, relatórios e provas. Para descrevê-los em inglês, usamos verbos de tendência: increase, rise, grow (aumentar), decrease, fall, drop, decline (diminuir), remain stable ou stay the same (ficar estável), peak (atingir o ponto máximo), double (dobrar). Advérbios mostram a intensidade: sharply ou dramatically (muito), slightly (pouco), gradually (aos poucos). Exemplo: “The number of visitors rose sharply from February to April” significa que o número de visitantes subiu muito nesse período."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Library visitors per month (invented data)",
+   "cab": [
+    "Month",
+    "Visitors"
+   ],
+   "linhas": [
+    [
+     "February",
+     "120"
+    ],
+    [
+     "March",
+     "180"
+    ],
+    [
+     "April",
+     "240"
+    ],
+    [
+     "May",
+     "240"
+    ],
+    [
+     "June",
+     "150"
+    ]
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "How students get to school (invented data)",
+   "cab": [
+    "Transport",
+    "Percentage"
+   ],
+   "linhas": [
+    [
+     "Walk",
+     "40%"
+    ],
+    [
+     "Bus",
+     "35%"
+    ],
+    [
+     "Bike",
+     "15%"
+    ],
+    [
+     "Car",
+     "10%"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "No primeiro quadro, em que meses o número de visitantes atingiu o pico?",
+   "alternativas": [
+    "April e May",
+    "February e March",
+    "June",
+    "March e June"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase descreve corretamente o período de fevereiro a abril?",
+   "alternativas": [
+    "The number of visitors decreased by half.",
+    "The number of visitors fell slightly.",
+    "The number of visitors remained stable.",
+    "The number of visitors doubled."
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que expressão em inglês descreve o que aconteceu entre abril e maio?",
+   "linha": true,
+   "resposta": "The number of visitors remained stable (stayed the same)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "De maio para junho, o número de visitantes:",
+   "alternativas": [
+    "rose sharply",
+    "fell sharply",
+    "doubled",
+    "peaked"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva, em inglês, uma frase sobre o que aconteceu de fevereiro para março.",
+   "linhas": 2,
+   "resposta": "Exemplo: The number of visitors increased (rose) from 120 in February to 180 in March."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No segundo quadro, qual é o meio de transporte da maioria relativa dos estudantes?",
+   "alternativas": [
+    "Walk",
+    "Bus",
+    "Bike",
+    "Car"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "A frase “One in ten students goes to school by car” está:",
+   "alternativas": [
+    "errada, pois ninguém vai de carro",
+    "errada, pois metade vai de carro",
+    "correta, pois 10% vão de carro",
+    "correta, pois 40% vão de carro"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que porcentagem de estudantes usa ônibus ou bicicleta?",
+   "linha": true,
+   "resposta": "50% (35% + 15%)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A frase “Half of the students walk to school” está errada porque:",
+   "alternativas": [
+    "a pesquisa não fala de caminhada",
+    "ninguém caminha",
+    "todos caminham",
+    "40% caminham, e não 50%"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Traduza: “The number of cyclists increased slightly.”",
+   "linha": true,
+   "resposta": "O número de ciclistas aumentou um pouco (ligeiramente)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o oposto de “increase”?",
+   "alternativas": [
+    "rise",
+    "grow",
+    "peak",
+    "decrease"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que é importante, ao ler um gráfico em uma notícia, verificar a fonte e o período dos dados?",
+   "linhas": 2,
+   "resposta": "Porque os dados podem estar desatualizados, vir de uma fonte pouco confiável ou de um período escolhido para favorecer uma conclusão; verificar ajuda a não ser enganado."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um infográfico usa ícones, cores e números junto com textos curtos. Isso acontece porque:",
+   "alternativas": [
+    "a linguagem visual ajuda a entender rapidamente as informações",
+    "infográficos não podem ter texto",
+    "os números são sempre inventados",
+    "as cores não têm função"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descreva, em inglês, o primeiro quadro (visitantes da biblioteca) em duas ou três frases.",
+   "linhas": 3,
+   "resposta": "Exemplo: The number of visitors rose from 120 in February to 240 in April. It remained stable in May and then fell sharply to 150 in June."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Imagine que você vai fazer um infográfico em inglês sobre os hábitos de leitura da sua turma. Que pergunta faria aos colegas e que tipo de gráfico usaria? Responda em português.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: perguntaria “How many books do you read per month?” e usaria um gráfico de barras para comparar as respostas."
+  }
+ ]
+}

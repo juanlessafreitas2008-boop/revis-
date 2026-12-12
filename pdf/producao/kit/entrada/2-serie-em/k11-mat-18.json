@@ -1,0 +1,151 @@
+{
+ "id": "k11-mat-18",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Probabilidade geométrica e escolhas com risco",
+ "resumo": "Calcular probabilidades com comprimentos, áreas e ângulos, lidar com eventos não equiprováveis e usar probabilidades para analisar decisões.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT511",
+  "EM13MAT106"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando o resultado pode ser qualquer ponto de uma linha, de uma região ou de um intervalo de tempo, o espaço amostral é contínuo, e a probabilidade é a razão entre medidas: P = medida da parte favorável ÷ medida total. Exemplo: um dardo atinge ao acaso um quadrado de 40 cm de lado com um círculo de raio 10 cm desenhado dentro. P(acertar o círculo) = (3,14 x 10 x 10) ÷ (40 x 40) = 314 ÷ 1 600, cerca de 19,6%. Em uma roleta com setores de tamanhos diferentes, os resultados não são equiprováveis."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ponto é escolhido ao acaso em um segmento graduado de 0 a 10. Qual é a probabilidade de ele cair entre 2 e 5?",
+   "alternativas": [
+    "1/2",
+    "5/10",
+    "3/10",
+    "2/10"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ônibus passa a cada 15 minutos. Uma pessoa chega ao ponto em um momento qualquer. Qual é a probabilidade de esperar menos de 5 minutos?",
+   "linha": true,
+   "resposta": "5/15 = 1/3"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um alvo quadrado tem 1 m de lado, e no centro há um quadrado de 0,5 m de lado. Um dardo atinge o alvo ao acaso. Qual é a probabilidade de acertar o quadrado central?",
+   "alternativas": [
+    "1/2",
+    "1/8",
+    "1/3",
+    "1/4"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Mostre a conta da probabilidade do dardo no círculo de raio 10 cm dentro do quadrado de 40 cm (use pi = 3,14).",
+   "linha": true,
+   "resposta": "Área do círculo: 314 cm². Área do quadrado: 1 600 cm². P = 314/1 600 = 0,19625, cerca de 19,6%."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma roleta tem um setor azul de 180°, um verde de 120° e um amarelo de 60°. Qual é a probabilidade de o ponteiro parar no verde?",
+   "alternativas": [
+    "1/3",
+    "1/2",
+    "1/6",
+    "2/3"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na mesma roleta, qual é a probabilidade de parar no amarelo?",
+   "linha": true,
+   "resposta": "60/360 = 1/6"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que, nessa roleta, não é certo dizer que cada cor tem probabilidade 1/3?",
+   "alternativas": [
+    "Porque a roleta tem só três cores",
+    "Porque o ponteiro sempre para no azul",
+    "Porque a soma das probabilidades passa de 1",
+    "Porque os setores têm tamanhos diferentes, e os resultados não são equiprováveis"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um dado viciado tem probabilidade 0,5 de dar 6, e as outras cinco faces têm probabilidades iguais entre si. Qual é a probabilidade de cada uma dessas faces?",
+   "linha": true,
+   "resposta": "(1 - 0,5) ÷ 5 = 0,1"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com esse dado viciado, qual é a probabilidade de sair um número par?",
+   "alternativas": [
+    "0,7",
+    "0,5",
+    "0,3",
+    "0,6"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um semáforo, o sinal fica 40 s verde, 5 s amarelo e 35 s vermelho, sempre nessa ordem. Chegando em um momento qualquer, qual é a probabilidade de encontrar o sinal vermelho?",
+   "alternativas": [
+    "1/3",
+    "35/45",
+    "7/16",
+    "7/8"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois tratamentos fictícios para uma doença: o A cura 70% dos pacientes e causa efeito colateral em 10%; o B cura 85% e causa efeito colateral em 30%. Supondo que cura e efeito colateral são independentes, qual tratamento tem maior probabilidade de curar SEM efeito colateral?",
+   "alternativas": [
+    "O A: 0,7 x 0,9 = 0,63, contra 0,85 x 0,7 = 0,595 do B",
+    "O B, porque cura mais pacientes",
+    "Os dois têm a mesma probabilidade",
+    "O B: 0,85 x 0,9 = 0,765"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ponto é escolhido ao acaso dentro de um círculo de raio 2 cm. Qual é a probabilidade de ele estar a menos de 1 cm do centro?",
+   "linha": true,
+   "resposta": "Área do círculo menor ÷ área do maior = (pi x 1) ÷ (pi x 4) = 1/4."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A previsão do tempo diz \"70% de chance de chuva\" para amanhã. Qual é a melhor interpretação?",
+   "alternativas": [
+    "Vai chover em 70% da cidade com certeza",
+    "Em dias com condições como essas, costuma chover em cerca de 7 em cada 10",
+    "Vai chover durante 70% do dia",
+    "Com certeza vai chover amanhã"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma cidade fictícia de 10 000 habitantes, 1% tem uma doença. Um exame dá positivo em 90% dos doentes e também em 5% das pessoas saudáveis (falso positivo). Quantas pessoas teriam exame positivo? Entre elas, qual a fração das que estão realmente doentes?",
+   "linhas": 4,
+   "resposta": "Doentes: 100, positivos entre eles: 90. Saudáveis: 9 900, falsos positivos: 495. Total de positivos: 585. Fração de doentes entre os positivos: 90/585, cerca de 15%. Por isso um exame positivo costuma ser confirmado com outro exame."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um colega diz: \"Essa roleta tem duas cores, então a chance de cada cor é 50%\". Em que situação esse raciocínio está errado?",
+   "linhas": 2,
+   "resposta": "Quando os setores das cores têm tamanhos diferentes. A probabilidade depende do tamanho (do ângulo) de cada setor, não só do número de cores."
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "id": "k06-mat-19",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Prismas e pirâmides: faces, vértices e arestas",
+ "resumo": "Contar e relacionar faces, vértices e arestas de prismas e pirâmides a partir do polígono da base e reconhecer suas planificações.",
+ "tipo": "lista",
+ "bncc": [
+  "EF06MA17",
+  "EF06MA18"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O prisma tem duas bases iguais e paralelas, e as faces laterais são retângulos (ou paralelogramos). A pirâmide tem uma só base, e as faces laterais são triângulos que se encontram em um ponto, o vértice da pirâmide. Se a base tem n lados: o prisma tem n + 2 faces, 2 × n vértices e 3 × n arestas; a pirâmide tem n + 1 faces, n + 1 vértices e 2 × n arestas. Exemplo: um prisma de base pentagonal (5 lados) tem 7 faces, 10 vértices e 15 arestas."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Alguns sólidos",
+   "cab": [
+    "Sólido",
+    "Base",
+    "Faces",
+    "Vértices",
+    "Arestas"
+   ],
+   "linhas": [
+    [
+     "Prisma triangular",
+     "Triângulo",
+     "5",
+     "6",
+     "9"
+    ],
+    [
+     "Cubo",
+     "Quadrado",
+     "6",
+     "8",
+     "12"
+    ],
+    [
+     "Pirâmide quadrangular",
+     "Quadrado",
+     "5",
+     "5",
+     "8"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas faces tem um prisma de base hexagonal?",
+   "linha": true,
+   "resposta": "8 faces (6 laterais e 2 bases)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos vértices tem uma pirâmide de base pentagonal?",
+   "alternativas": [
+    "5",
+    "6",
+    "10",
+    "11"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas arestas tem um prisma de base triangular?",
+   "alternativas": [
+    "6",
+    "5",
+    "9",
+    "12"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a forma das faces laterais de uma pirâmide?",
+   "linha": true,
+   "resposta": "Triângulos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas arestas tem uma pirâmide de base octogonal (8 lados)?",
+   "linha": true,
+   "resposta": "16 arestas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um sólido tem 6 faces, todas quadradas, 8 vértices e 12 arestas. Que sólido é esse?",
+   "alternativas": [
+    "Pirâmide quadrangular",
+    "Cubo",
+    "Prisma triangular",
+    "Pirâmide hexagonal"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um prisma tem 18 arestas. Qual é o polígono da base?",
+   "linha": true,
+   "resposta": "Hexágono (18 ÷ 3 = 6 lados)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pirâmide tem 7 faces. Qual é o polígono da sua base?",
+   "alternativas": [
+    "Pentágono",
+    "Heptágono",
+    "Octógono",
+    "Hexágono"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule V + F - A (vértices mais faces menos arestas) para o prisma triangular e para a pirâmide quadrangular da tabela. O que você observa?",
+   "linhas": 2,
+   "resposta": "Prisma triangular: 6 + 5 - 9 = 2. Pirâmide quadrangular: 5 + 5 - 8 = 2. Nos dois casos o resultado é 2."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos quadrados formam a planificação de um cubo?",
+   "alternativas": [
+    "8",
+    "12",
+    "6",
+    "4"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais figuras formam a planificação de uma pirâmide de base quadrada?",
+   "linha": true,
+   "resposta": "1 quadrado e 4 triângulos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "As bases de um prisma pentagonal regular são pentágonos regulares. O que isso quer dizer?",
+   "linhas": 2,
+   "resposta": "Que os pentágonos das bases têm os cinco lados com a mesma medida e os cinco ângulos iguais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa de sapatos lembra qual sólido geométrico?",
+   "alternativas": [
+    "Pirâmide",
+    "Prisma de base retangular (paralelepípedo)",
+    "Cilindro",
+    "Cone"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique uma diferença entre um prisma e uma pirâmide.",
+   "linhas": 2,
+   "resposta": "O prisma tem duas bases iguais e faces laterais retangulares; a pirâmide tem uma só base e faces laterais triangulares que se encontram em um vértice."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pedro disse que existe um prisma com 10 vértices e 12 arestas. Isso é possível? Justifique.",
+   "linhas": 3,
+   "resposta": "Não. Um prisma com 10 vértices tem base de 5 lados (10 ÷ 2), e então teria 3 × 5 = 15 arestas, não 12."
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "id": "k11-mat-12",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Fatorial, permutações e anagramas",
+ "resumo": "Usar o fatorial para contar filas, anagramas e arrumações, inclusive com letras repetidas, restrições e mesas redondas.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT310"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O fatorial de um número natural n, escrito n!, é o produto n x (n - 1) x ... x 2 x 1. Exemplo: 4! = 4 x 3 x 2 x 1 = 24. O número de maneiras de colocar n objetos diferentes em fila é n! (permutação). Um anagrama é qualquer reordenação das letras de uma palavra: AMOR tem 4! = 24 anagramas. Se houver letras repetidas, dividimos pelos fatoriais das repetições: OVO tem 3! ÷ 2! = 3 anagramas (OVO, OOV, VOO)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 5!.",
+   "linha": true,
+   "resposta": "120"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto vale 7! ÷ 5!?",
+   "alternativas": [
+    "42",
+    "2",
+    "35",
+    "5 040"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos anagramas tem a palavra LIVRO?",
+   "alternativas": [
+    "24",
+    "60",
+    "120",
+    "720"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos anagramas da palavra BRASIL começam com a letra B?",
+   "linha": true,
+   "resposta": "5! = 120"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos anagramas da palavra BRASIL começam e terminam com vogal?",
+   "alternativas": [
+    "24",
+    "48",
+    "120",
+    "240"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos anagramas tem a palavra BANANA?",
+   "linha": true,
+   "resposta": "6! ÷ (3! x 2!) = 60"
+  },
+  {
+   "t": "questao",
+   "enunciado": "De quantas maneiras 6 pessoas podem formar uma fila?",
+   "alternativas": [
+    "36",
+    "120",
+    "6",
+    "720"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "De quantas maneiras 6 pessoas podem formar uma fila se duas amigas querem ficar sempre juntas?",
+   "linha": true,
+   "resposta": "Trate as duas como um bloco: 5! = 120 filas, vezes 2 (ordem das amigas no bloco) = 240."
+  },
+  {
+   "t": "questao",
+   "enunciado": "De quantas maneiras 5 pessoas podem se sentar ao redor de uma mesa redonda, considerando iguais as arrumações que só diferem por um giro?",
+   "alternativas": [
+    "24",
+    "120",
+    "5",
+    "60"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos anagramas tem a palavra ARARA?",
+   "linha": true,
+   "resposta": "5! ÷ (3! x 2!) = 10"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para n natural, a expressão (n + 1)! ÷ n! é igual a:",
+   "alternativas": [
+    "n",
+    "1",
+    "n!",
+    "n + 1"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o número natural n tal que n! = 720?",
+   "linha": true,
+   "resposta": "n = 6"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quatro livros diferentes de Matemática e três diferentes de Física vão ficar lado a lado em uma estante, com os livros da mesma matéria sempre juntos. De quantas maneiras isso pode ser feito?",
+   "linha": true,
+   "resposta": "2! x 4! x 3! = 2 x 24 x 6 = 288"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em quantos anagramas da palavra PROVA a letra P aparece antes da letra R (não necessariamente juntas)?",
+   "alternativas": [
+    "24",
+    "60",
+    "120",
+    "48"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A palavra OVO tem 3 letras, mas só 3 anagramas, e não 3! = 6. Explique por quê.",
+   "linhas": 2,
+   "resposta": "Porque as duas letras O são iguais. Trocar uma O pela outra não cria um anagrama novo, então cada anagrama foi contado 2! = 2 vezes, e 6 ÷ 2 = 3."
+  }
+ ]
+}

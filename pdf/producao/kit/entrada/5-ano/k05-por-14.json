@@ -1,0 +1,167 @@
+{
+ "id": "k05-por-14",
+ "colecao": "Kit de atividades",
+ "serie": "5º ano",
+ "materia": "Português",
+ "faixa": "Português · 5º ano",
+ "titulo": "Notícia: manchete, lide e corpo",
+ "resumo": "Conhecer as partes da notícia e localizar as informações principais de um fato noticiado.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF05LP15",
+  "EF35LP16"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A notícia é um texto que informa um fato recente que interessa a muitas pessoas. Ela tem partes: a manchete, que é o título curto e chamativo; o lide, que é o primeiro parágrafo e traz as informações principais; e o corpo, com os detalhes e as falas de pessoas entrevistadas. A linguagem é clara e objetiva, sem a opinião do jornalista. Exemplo de manchete: \"Alunos plantam 200 mudas em praça do bairro\". Repare que o verbo está no presente, o que deixa o fato mais atual."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "As partes da notícia"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Como a notícia se organiza",
+   "cab": [
+    "Parte",
+    "O que é",
+    "Para que serve"
+   ],
+   "linhas": [
+    [
+     "Manchete",
+     "Título curto, geralmente com verbo no presente",
+     "Chamar a atenção e resumir o fato"
+    ],
+    [
+     "Lide",
+     "Primeiro parágrafo",
+     "Responder: o quê, quem, quando, onde, como e por quê"
+    ],
+    [
+     "Corpo",
+     "Parágrafos seguintes",
+     "Dar detalhes e trazer falas de pessoas envolvidas"
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Alunos transformam terreno abandonado em horta comunitária",
+   "paragrafos": [
+    "Cerca de 60 alunos do 5º ano da Escola Municipal Aurora transformaram, no último sábado, um terreno abandonado ao lado da escola, no bairro Jardim das Flores, em uma horta comunitária. A ação fez parte de um projeto de Ciências sobre alimentação saudável.",
+    "Os estudantes, com a ajuda de pais e professores, retiraram o lixo do local, prepararam a terra e plantaram mudas de alface, couve, cebolinha e tomate. Segundo a professora Márcia Lopes, responsável pelo projeto, a ideia surgiu depois que a turma estudou de onde vêm os alimentos. \"Eles queriam ver uma planta crescer de perto\", contou.",
+    "Os moradores do bairro também poderão cuidar da horta e levar verduras para casa. A primeira colheita está prevista para daqui a dois meses."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Perguntas que o lide responde",
+   "itens": [
+    "O quê? O fato que aconteceu.",
+    "Quem? As pessoas envolvidas.",
+    "Quando? O dia ou o momento.",
+    "Onde? O lugar.",
+    "Como e por quê? O modo e o motivo."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a manchete da notícia?",
+   "alternativas": [
+    "Horta: colheita em dois meses",
+    "Alunos transformam terreno abandonado em horta comunitária",
+    "Professora fala sobre alimentação",
+    "Moradores levam verduras para casa"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem realizou a ação?",
+   "linha": true,
+   "resposta": "Cerca de 60 alunos do 5º ano da Escola Municipal Aurora, com a ajuda de pais e professores."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando a horta foi feita?",
+   "linha": true,
+   "resposta": "No último sábado."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Onde ficava o terreno?",
+   "alternativas": [
+    "Ao lado da escola, no bairro Jardim das Flores",
+    "No centro da cidade",
+    "Dentro da sala de aula",
+    "Em uma fazenda"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a horta foi feita?",
+   "alternativas": [
+    "Para vender verduras",
+    "Como parte de um projeto de Ciências sobre alimentação saudável",
+    "Para um concurso de televisão",
+    "Porque o terreno ia ser vendido"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O trecho entre aspas \"Eles queriam ver uma planta crescer de perto\" é:",
+   "alternativas": [
+    "a opinião do jornalista",
+    "o título da notícia",
+    "a fala da professora entrevistada",
+    "uma propaganda"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que parte da notícia estão as informações principais?",
+   "alternativas": [
+    "No último parágrafo",
+    "Só na manchete",
+    "Na fala da professora",
+    "No lide, o primeiro parágrafo"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que os moradores do bairro poderão fazer?",
+   "linha": true,
+   "resposta": "Cuidar da horta e levar verduras para casa."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que as manchetes costumam ter o verbo no presente?",
+   "alternativas": [
+    "Para deixar o fato mais atual e chamativo",
+    "Para mostrar que o fato não aconteceu",
+    "Para indicar o futuro",
+    "Para confundir o leitor"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a notícia usa linguagem objetiva, sem a opinião do jornalista?",
+   "linhas": 2,
+   "resposta": "Porque a função da notícia é informar o fato com clareza. Assim, o leitor pode formar a própria opinião."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma manchete para um fato que aconteceu na sua escola ou no seu bairro.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Espera-se uma frase curta, com verbo no presente, que resuma o fato."
+  }
+ ]
+}

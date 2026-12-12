@@ -1,0 +1,73 @@
+{
+ "id": "nl08",
+ "colecao": "Nuvi Leituras",
+ "faixa": "Alfabetização · 1º ano",
+ "titulo": "Monte a frase",
+ "resumo": "Colocar palavras em ordem para formar frases com sentido e ler as frases prontas.",
+ "blocos": [
+  {
+   "t": "palavras",
+   "titulo": "Palavras soltas",
+   "itens": [
+    "O",
+    "GATO",
+    "BEBE",
+    "LEITE"
+   ]
+  },
+  {
+   "t": "frases",
+   "titulo": "Leia as frases prontas",
+   "itens": [
+    "O GATO BEBE LEITE.",
+    "A MENINA PULA CORDA.",
+    "O SOL É AMARELO."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase está na ordem certa?",
+   "alternativas": [
+    "GATO O LEITE BEBE.",
+    "O GATO BEBE LEITE.",
+    "LEITE BEBE GATO O."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Coloque as palavras em ordem e escreva a frase: PULA, O, SAPO",
+   "resposta": "O SAPO PULA.",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Coloque as palavras em ordem e escreva a frase: É, A, BOLA, AZUL",
+   "resposta": "A BOLA É AZUL.",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra completa a frase? A VACA COME ___.",
+   "alternativas": [
+    "PEDRA",
+    "SAPATO",
+    "CAPIM"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe a frase: O GATO BEBE LEITE.",
+   "altura": 45
+  },
+  {
+   "t": "dica",
+   "texto": "Escreva cada palavra num pedacinho de papel e misture. A criança monta a frase como um quebra-cabeça e depois lê em voz alta. Lembre que a frase começa com letra maiúscula e termina com ponto."
+  }
+ ],
+ "grupo": "leituras",
+ "turmas": [
+  "1º ano"
+ ]
+}

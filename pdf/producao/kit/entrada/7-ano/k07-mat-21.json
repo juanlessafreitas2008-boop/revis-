@@ -1,0 +1,166 @@
+{
+ "id": "k07-mat-21",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Área de triângulos e quadriláteros",
+ "resumo": "Calcular a área de retângulos, paralelogramos, triângulos, trapézios e losangos e de figuras que podem ser decompostas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF07MA31",
+  "EF07MA32"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A área mede a superfície de uma figura. No retângulo, A = base × altura. O paralelogramo pode ser recortado e virar um retângulo, então também A = base × altura. Dois triângulos iguais formam um paralelogramo, por isso a área do triângulo é base × altura ÷ 2. Exemplo: triângulo com base 8 cm e altura 5 cm: A = 8 × 5 ÷ 2 = 20 cm². Figuras mais complicadas podem ser divididas em partes mais simples."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Fórmulas de área",
+   "cab": [
+    "Figura",
+    "Área"
+   ],
+   "linhas": [
+    [
+     "Retângulo",
+     "base × altura"
+    ],
+    [
+     "Paralelogramo",
+     "base × altura"
+    ],
+    [
+     "Triângulo",
+     "base × altura ÷ 2"
+    ],
+    [
+     "Trapézio",
+     "(base maior + base menor) × altura ÷ 2"
+    ],
+    [
+     "Losango",
+     "diagonal maior × diagonal menor ÷ 2"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a área de um retângulo de 12 cm por 7 cm.",
+   "linha": true,
+   "resposta": "84 cm²"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a área de um triângulo de base 10 cm e altura 6 cm.",
+   "linha": true,
+   "resposta": "30 cm²"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área de um paralelogramo de base 9 cm e altura 4 cm?",
+   "alternativas": [
+    "13 cm²",
+    "36 cm²",
+    "18 cm²",
+    "26 cm²"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área de um trapézio com bases de 10 cm e 6 cm e altura de 5 cm?",
+   "alternativas": [
+    "80 cm²",
+    "30 cm²",
+    "40 cm²",
+    "21 cm²"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a área de um losango com diagonais de 8 cm e 6 cm.",
+   "linha": true,
+   "resposta": "24 cm²"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um quadrado tem perímetro de 36 cm. Qual é a sua área?",
+   "linha": true,
+   "resposta": "81 cm² (o lado mede 9 cm)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um terreno retangular mede 20 m por 15 m. Qual é a sua área?",
+   "alternativas": [
+    "70 m²",
+    "300 m²",
+    "35 m²",
+    "150 m²"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma sala em forma de L pode ser dividida em dois retângulos: um de 6 m por 4 m e outro de 3 m por 2 m. Qual é a área total da sala?",
+   "linha": true,
+   "resposta": "30 m² (24 + 6)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos pisos quadrados de 0,5 m de lado são necessários para cobrir a sala da questão anterior, sem sobras?",
+   "alternativas": [
+    "120",
+    "60",
+    "30",
+    "240"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo retângulo tem catetos de 9 cm e 12 cm. Qual é a sua área?",
+   "linha": true,
+   "resposta": "54 cm²"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se dobrarmos a base de um triângulo e mantivermos a mesma altura, a área:",
+   "alternativas": [
+    "fica igual",
+    "dobra",
+    "quadruplica",
+    "cai pela metade"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um retângulo tem área de 48 cm² e base de 8 cm. Quanto mede a altura?",
+   "linha": true,
+   "resposta": "6 cm."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo tem área de 35 cm² e base de 10 cm. Quanto mede a altura?",
+   "linha": true,
+   "resposta": "7 cm."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma placa retangular de 4 m por 3 m tem um losango pintado, com os vértices nos pontos médios dos lados da placa. Qual é a área do losango? E a área da placa fora do losango?",
+   "linhas": 3,
+   "resposta": "O losango tem diagonais de 4 m e 3 m, então sua área é 6 m². Fora dele sobram 12 - 6 = 6 m²."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que a área do triângulo é a metade de base × altura.",
+   "linhas": 2,
+   "resposta": "Porque dois triângulos iguais, encaixados, formam um paralelogramo de mesma base e mesma altura, cuja área é base × altura. Cada triângulo é a metade."
+  }
+ ]
+}

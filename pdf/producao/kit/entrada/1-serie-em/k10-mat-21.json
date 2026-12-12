@@ -1,0 +1,140 @@
+{
+ "id": "k10-mat-21",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Semelhança de triângulos e Pitágoras",
+ "resumo": "Usar a semelhança de triângulos e o teorema de Pitágoras para calcular distâncias e alturas em situações reais.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT308"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Dois triângulos são semelhantes quando têm os ângulos correspondentes iguais; então os lados correspondentes são proporcionais. Em um triângulo retângulo, vale o teorema de Pitágoras: o quadrado da hipotenusa (lado oposto ao ângulo reto) é igual à soma dos quadrados dos catetos, a² = b² + c². Exemplo: com catetos 6 cm e 8 cm, a² = 36 + 64 = 100, e a hipotenusa mede 10 cm."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo retângulo tem catetos de 5 cm e 12 cm. Quanto mede a hipotenusa?",
+   "linha": true,
+   "resposta": "13 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo retângulo tem hipotenusa de 17 cm e um cateto de 8 cm. Quanto mede o outro cateto?",
+   "linha": true,
+   "resposta": "15 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais medidas podem ser os lados de um triângulo retângulo?",
+   "alternativas": [
+    "4, 5 e 6",
+    "7, 24 e 25",
+    "5, 6 e 8",
+    "2, 3 e 4"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma escada de 5 m está apoiada em uma parede, com o pé a 3 m da parede. A que altura ela toca a parede?",
+   "alternativas": [
+    "4 m",
+    "2 m",
+    "8 m",
+    "√34 m"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede a diagonal de um retângulo de 9 cm por 12 cm?",
+   "linha": true,
+   "resposta": "15 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois triângulos são semelhantes, e os lados do maior são o triplo dos lados do menor. Um lado de 4 cm do menor corresponde, no maior, a um lado de:",
+   "alternativas": [
+    "7 cm",
+    "12 cm",
+    "4/3 cm",
+    "16 cm"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um poste projeta uma sombra de 6 m. No mesmo instante, uma pessoa de 1,60 m projeta uma sombra de 1,20 m. Qual é a altura do poste?",
+   "linha": true,
+   "resposta": "8 m (h ÷ 6 = 1,6 ÷ 1,2)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O triângulo ABC tem lados 3, 4 e 5. O triângulo DEF é semelhante a ele e tem o maior lado medindo 15. Qual é o perímetro de DEF?",
+   "alternativas": [
+    "12",
+    "24",
+    "36",
+    "45"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois triângulos semelhantes têm razão de semelhança 2 (os lados de um são o dobro dos lados do outro). Qual é a razão entre as suas áreas?",
+   "linha": true,
+   "resposta": "4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede a diagonal de um quadrado de lado 5 cm?",
+   "alternativas": [
+    "10 cm",
+    "25 cm",
+    "√5 cm",
+    "5√2 cm"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede a altura de um triângulo equilátero de lado 6 cm?",
+   "linha": true,
+   "resposta": "3√3 cm (cerca de 5,2 cm)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois triângulos que têm dois ângulos respectivamente iguais são sempre:",
+   "alternativas": [
+    "congruentes",
+    "retângulos",
+    "semelhantes",
+    "isósceles"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a distância entre os pontos (1, 2) e (4, 6) do plano cartesiano?",
+   "linha": true,
+   "resposta": "5 (os catetos medem 3 e 4)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um terreno retangular mede 30 m por 40 m. Quantos metros uma pessoa economiza se atravessar pela diagonal em vez de andar por dois lados?",
+   "linhas": 2,
+   "resposta": "A diagonal mede 50 m (30² + 40² = 2 500). Pelos lados seriam 70 m. A economia é de 20 m."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique como medir a altura de um prédio usando a sombra dele e a sombra de um bastão de altura conhecida.",
+   "linhas": 3,
+   "resposta": "No mesmo horário, mede-se a sombra do prédio, a altura do bastão e a sombra do bastão. Os triângulos formados são semelhantes, então altura do prédio ÷ sombra do prédio = altura do bastão ÷ sombra do bastão."
+  }
+ ]
+}

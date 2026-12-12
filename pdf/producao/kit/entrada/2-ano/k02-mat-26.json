@@ -1,0 +1,198 @@
+{
+ "id": "k02-mat-26",
+ "colecao": "Kit de atividades",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2º ano",
+ "titulo": "Calendário: dias, semanas e meses",
+ "resumo": "Usar o calendário para achar dias da semana, contar intervalos entre datas e organizar a agenda.",
+ "tipo": "lista",
+ "bncc": [
+  "EF02MA18"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O CALENDÁRIO organiza o tempo em dias, semanas e meses. A semana tem 7 dias: domingo, segunda-feira, terça-feira, quarta-feira, quinta-feira, sexta-feira e sábado. O ano tem 12 meses. Exemplo: se hoje é dia 10, daqui a 1 semana será dia 17, porque 10 + 7 = 17."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Calendário de um mês de 30 dias. Aniversário de Léo: dia 12. Passeio da escola: dia 16. Feira de ciências: dia 25.",
+   "cab": [
+    "Dom",
+    "Seg",
+    "Ter",
+    "Qua",
+    "Qui",
+    "Sex",
+    "Sáb"
+   ],
+   "linhas": [
+    [
+     "",
+     "",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    [
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12"
+    ],
+    [
+     "13",
+     "14",
+     "15",
+     "16",
+     "17",
+     "18",
+     "19"
+    ],
+    [
+     "20",
+     "21",
+     "22",
+     "23",
+     "24",
+     "25",
+     "26"
+    ],
+    [
+     "27",
+     "28",
+     "29",
+     "30",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos dias tem uma semana?",
+   "linha": true,
+   "resposta": "7 dias"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos meses tem um ano?",
+   "linha": true,
+   "resposta": "12 meses"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual dia da semana vem depois da quinta-feira?",
+   "alternativas": [
+    "quarta-feira",
+    "sexta-feira",
+    "sábado"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No calendário, o dia 1 caiu em qual dia da semana?",
+   "alternativas": [
+    "domingo",
+    "sexta-feira",
+    "terça-feira"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O aniversário de Léo, dia 12, cai em qual dia da semana?",
+   "alternativas": [
+    "sábado",
+    "domingo",
+    "segunda-feira"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual dia da semana será o passeio da escola, no dia 16?",
+   "linha": true,
+   "resposta": "quarta-feira"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos dias há do passeio, dia 16, até a feira de ciências, dia 25?",
+   "linha": true,
+   "resposta": "9 dias"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos sábados tem esse mês?",
+   "alternativas": [
+    "3",
+    "4",
+    "5"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se hoje é dia 8, que dia será daqui a 1 semana?",
+   "linha": true,
+   "resposta": "Dia 15"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual mês vem depois de abril?",
+   "alternativas": [
+    "maio",
+    "março",
+    "junho"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o primeiro mês do ano?",
+   "alternativas": [
+    "dezembro",
+    "janeiro",
+    "março"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas semanas cabem em 21 dias?",
+   "linha": true,
+   "resposta": "3 semanas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ontem foi segunda-feira. Que dia será amanhã?",
+   "alternativas": [
+    "domingo",
+    "terça-feira",
+    "quarta-feira"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva os 12 meses do ano em ordem.",
+   "linhas": 3,
+   "resposta": "Janeiro, fevereiro, março, abril, maio, junho, julho, agosto, setembro, outubro, novembro e dezembro."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A feira de ciências será na sexta-feira, dia 25. Escolha no calendário um dia para ensaiar a apresentação e diga quantos dias antes da feira ele fica.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: dia 22, que fica 3 dias antes da feira."
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "nl19",
+ "colecao": "Nuvi Leituras",
+ "faixa": "Leitura · 3º ano",
+ "titulo": "Convite de aniversário",
+ "resumo": "Ler um convite, achar as informações principais (o quê, quando, onde e quem convida) e escrever um convite.",
+ "blocos": [
+  {
+   "t": "texto",
+   "paragrafos": [
+    "Querida turma do 3º ano,",
+    "Vocês estão convidados para a festa de 8 anos da Helena!",
+    "Dia: sábado, 14 de março.",
+    "Horário: das 15h às 18h.",
+    "Local: salão do prédio, Rua das Acácias, 120.",
+    "Vai ter bolo de cenoura, brincadeiras e muita música.",
+    "Confirmem a presença com a mãe da Helena até quinta-feira.",
+    "Esperamos vocês!",
+    "Helena"
+   ],
+   "titulo": "Convite"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem está fazendo aniversário?",
+   "alternativas": [
+    "A turma do 3º ano",
+    "A mãe da Helena",
+    "Helena",
+    "A professora"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Onde vai ser a festa?",
+   "alternativas": [
+    "Na escola",
+    "No salão do prédio, na Rua das Acácias, 120",
+    "No parque",
+    "Na casa da avó"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto tempo vai durar a festa?",
+   "alternativas": [
+    "1 hora",
+    "2 horas",
+    "3 horas",
+    "4 horas"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Até quando é preciso confirmar a presença?",
+   "resposta": "Até quinta-feira.",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva um convite para uma festa ou um passeio. Diga o que é, o dia, o horário, o local e quem convida.",
+   "resposta": "Resposta pessoal: o convite deve ter destinatário, evento, data, horário, local e quem convida.",
+   "linhas": 4
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe o bolo de cenoura da festa da Helena.",
+   "altura": 45
+  },
+  {
+   "t": "dica",
+   "texto": "Todo convite responde a perguntas importantes: o quê, quando, onde e quem convida. Peça para a criança sublinhar cada informação com uma cor diferente. Depois, façam juntos um convite de verdade para um lanche em família."
+  }
+ ],
+ "grupo": "leituras",
+ "turmas": [
+  "3º ano"
+ ]
+}

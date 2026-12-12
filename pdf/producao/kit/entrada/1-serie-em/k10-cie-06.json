@@ -1,0 +1,145 @@
+{
+ "id": "k10-cie-06",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 1ª série EM",
+ "titulo": "Física: movimento uniforme",
+ "resumo": "Descrever o movimento uniforme com a função horária da posição, resolver problemas de encontro e travessia e interpretar referenciais.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT101"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "No movimento uniforme (MU), a velocidade é constante: o corpo percorre distâncias iguais em tempos iguais. A posição em cada instante é dada pela função horária s = s₀ + v × t, em que s₀ é a posição inicial e v é a velocidade. Exemplo: um carro passa pelo km 20 de uma estrada a 60 km/h, sempre igual. Depois de 2 h, ele estará em s = 20 + 60 × 2 = 140, ou seja, no km 140. Se v é positiva, o movimento é progressivo; se é negativa, é retrógrado."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que caracteriza o movimento uniforme?",
+   "alternativas": [
+    "A aceleração constante e diferente de zero",
+    "A trajetória sempre curva",
+    "A velocidade constante",
+    "A posição constante"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um corpo se move segundo s = 10 + 5t, com s em metros e t em segundos. Quais são a posição inicial e a velocidade?",
+   "linha": true,
+   "resposta": "Posição inicial 10 m e velocidade 5 m/s."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para esse mesmo corpo, qual é a posição em t = 8 s?",
+   "linha": true,
+   "resposta": "50 m"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que instante esse corpo passa pela posição 85 m?",
+   "alternativas": [
+    "17 s",
+    "75 s",
+    "8,5 s",
+    "15 s"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um corpo se move segundo s = 100 − 4t (SI). Esse movimento é:",
+   "alternativas": [
+    "progressivo",
+    "retrógrado",
+    "um repouso",
+    "acelerado"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que instante o corpo da questão anterior passa pela origem (s = 0)?",
+   "linha": true,
+   "resposta": "t = 25 s"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um trem de 200 m de comprimento, a 20 m/s, atravessa uma ponte de 400 m. Quanto tempo dura a travessia completa?",
+   "alternativas": [
+    "10 s",
+    "20 s",
+    "30 s",
+    "40 s"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O carro A parte da posição 0 a 20 m/s. No mesmo instante, o carro B está na posição 300 m, a 10 m/s, no mesmo sentido. Quando e onde A alcança B?",
+   "linha": true,
+   "resposta": "Em t = 30 s, na posição 600 m (20t = 300 + 10t)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um passageiro está sentado dentro de um ônibus em movimento. Em relação a que referencial ele está em repouso?",
+   "alternativas": [
+    "À estrada",
+    "Ao próprio ônibus",
+    "Às árvores da calçada",
+    "Ao ponto de ônibus"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Converta 90 km/h para m/s.",
+   "linha": true,
+   "resposta": "25 m/s"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No movimento uniforme, como é o gráfico da velocidade em função do tempo?",
+   "alternativas": [
+    "Uma reta inclinada",
+    "Uma parábola",
+    "Uma reta horizontal",
+    "Uma curva que sobe cada vez mais"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O som se propaga no ar a cerca de 340 m/s. Uma pessoa ouviu um trovão 3 s depois de ver o relâmpago. A que distância, aproximadamente, caiu o raio?",
+   "linha": true,
+   "resposta": "Cerca de 1 020 m (a luz chega quase instantaneamente)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um MU, um corpo está em s = 4 m em t = 0, em 10 m em t = 1 s, em 16 m em t = 2 s e em 22 m em t = 3 s. Qual é a função horária?",
+   "alternativas": [
+    "s = 6 + 4t",
+    "s = 10t",
+    "s = 4 + 6t",
+    "s = 4t + 2"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um atleta corre 100 m em 10 s com velocidade praticamente constante. Mantendo essa velocidade, em quanto tempo ele correria 1,5 km?",
+   "linha": true,
+   "resposta": "150 s, ou seja, 2 min 30 s"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ônibus percorreu 240 km em 4 h, com algumas paradas no caminho. A sua velocidade média foi de 60 km/h. Isso significa que ele andou sempre a 60 km/h? Explique.",
+   "linhas": 2,
+   "resposta": "Não. A velocidade média é a distância total dividida pelo tempo total. Durante a viagem, o ônibus pode ter andado mais rápido, mais devagar e até ficado parado."
+  }
+ ]
+}

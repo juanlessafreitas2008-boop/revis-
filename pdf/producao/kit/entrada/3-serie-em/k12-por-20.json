@@ -1,0 +1,187 @@
+{
+ "id": "k12-por-20",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Português",
+ "faixa": "Português · 3ª série EM",
+ "titulo": "Concordância nominal: anexo, meio, bastante e é proibido",
+ "resumo": "Aplicar os casos especiais de concordância nominal (anexo, obrigado, meio, bastante, mesmo, menos, é proibido) na leitura e na revisão de textos.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13LP08",
+  "EM13LP15"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Na concordância nominal, artigos, adjetivos, numerais e pronomes concordam em gênero e número com o substantivo. Alguns casos exigem atenção, porque a mesma palavra pode ser adjetivo (varia) ou advérbio (não varia). Exemplo: “bastante” é adjetivo quando acompanha substantivo e significa “muitos”: “Há bastantes livros na estante.” É advérbio quando modifica adjetivo ou verbo e significa “muito”: “Os alunos estavam bastante cansados.” Como advérbio, não varia."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Casos especiais",
+   "cab": [
+    "Palavra ou expressão",
+    "Regra",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "anexo, incluso, obrigado, quite",
+     "Concordam com o substantivo ou com quem fala",
+     "Seguem anexas as fotos. Ela disse: “Muito obrigada.”"
+    ],
+    [
+     "meio",
+     "Numeral (metade) varia; advérbio (um pouco) não varia",
+     "Comi meia pizza. A porta estava meio aberta."
+    ],
+    [
+     "bastante",
+     "Adjetivo (muitos) varia; advérbio (muito) não varia",
+     "Bastantes pessoas vieram. Elas são bastante dedicadas."
+    ],
+    [
+     "mesmo, próprio",
+     "Concordam com o termo a que se referem",
+     "Elas mesmas resolveram."
+    ],
+    [
+     "menos",
+     "Sempre invariável",
+     "Havia menos pessoas."
+    ],
+    [
+     "é proibido, é necessário, é bom",
+     "Sem artigo: invariável. Com artigo: concorda",
+     "É proibido entrada. É proibida a entrada."
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase está correta?",
+   "alternativas": [
+    "Seguem anexo as notas fiscais.",
+    "Segue anexas as notas fiscais.",
+    "Seguem anexas as notas fiscais.",
+    "Seguem anexos as notas fiscais."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma professora agradece aos alunos. O que ela deve dizer: “obrigado” ou “obrigada”?",
+   "linha": true,
+   "resposta": "“Obrigada”, porque concorda com quem fala (ela)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em “A janela estava meio aberta”, a palavra “meio”:",
+   "alternativas": [
+    "é advérbio, significa “um pouco”, e não varia",
+    "é numeral e deveria ser “meia”",
+    "é substantivo",
+    "é adjetivo e deveria ir para o plural"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: “Já é meio-dia e ____.” (meio ou meia?)",
+   "linha": true,
+   "resposta": "Meia (meia hora)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase usa “bastante” corretamente?",
+   "alternativas": [
+    "As meninas ficaram bastantes felizes.",
+    "Havia bastante pessoas na praça.",
+    "Eles estavam bastantes cansados.",
+    "Bastantes candidatos se inscreveram."
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase está correta?",
+   "alternativas": [
+    "É proibido a entrada de animais.",
+    "É proibida entrada de animais.",
+    "É proibida a entrada de animais.",
+    "São proibido animais."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que “É proibido entrada” e “É proibida a entrada” estão ambas corretas.",
+   "linhas": 2,
+   "resposta": "Sem artigo, a expressão fica invariável (“É proibido entrada”); com o artigo “a”, o substantivo fica determinado e o adjetivo concorda com ele (“É proibida a entrada”)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: “Ana e Júlia ____ organizaram o evento.”",
+   "alternativas": [
+    "mesmo",
+    "mesmas",
+    "mesma",
+    "mesmos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Corrija, se necessário: “Hoje havia menas pessoas no ônibus.”",
+   "linha": true,
+   "resposta": "“Hoje havia menos pessoas no ônibus.” (“menos” é invariável)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em “Estudo língua e literatura portuguesa”, o adjetivo concorda com o substantivo mais próximo. Qual outra forma também é correta?",
+   "alternativas": [
+    "línguas e literatura portuguesa",
+    "língua e literatura portuguêsas",
+    "língua e literatura portuguesas",
+    "língua e literaturas português"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: “Os documentos vão ____ ao processo.” (anexo ou anexos?)",
+   "linha": true,
+   "resposta": "Anexos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Revise o aviso: “Seguem anexo as fichas. É necessário a assinatura dos responsáveis. Os alunos devem estar quite com a biblioteca.”",
+   "linhas": 3,
+   "resposta": "“Seguem anexas as fichas. É necessária a assinatura dos responsáveis (ou: É necessário assinatura…). Os alunos devem estar quites com a biblioteca.”"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em “Ela ficou meio preocupada com as notas”, por que não se escreve “meia preocupada”?",
+   "alternativas": [
+    "Porque “preocupada” é masculino",
+    "Porque “meio” é advérbio e modifica o adjetivo, sendo invariável",
+    "Porque “meio” é verbo",
+    "Porque “meia” é sempre errado"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva duas frases com a palavra “meio”: uma em que ela varie e outra em que não varie.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Ex.: “Comprei meia dúzia de ovos.” (numeral, varia) / “A sala estava meio escura.” (advérbio, não varia)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma frase com “bastante” como adjetivo e outra com “bastante” como advérbio.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Ex.: “Li bastantes livros nas férias.” / “Os livros eram bastante interessantes.”"
+  }
+ ]
+}

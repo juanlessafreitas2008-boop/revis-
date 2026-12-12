@@ -1,0 +1,181 @@
+{
+ "id": "k12-cie-10",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Biologia: herança ligada ao sexo e heredogramas",
+ "resumo": "Entender a herança de genes do cromossomo X, como no daltonismo e na hemofilia, e interpretar heredogramas.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT205",
+  "EM13CNT202"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Na espécie humana, as mulheres têm dois cromossomos X (XX) e os homens têm um X e um Y (XY). Genes que ficam na parte do X sem correspondente no Y têm herança ligada ao sexo. O daltonismo e a hemofilia são exemplos recessivos. Usamos XD para o alelo normal e Xd para o do daltonismo. A mulher só é daltônica com dois alelos Xd; o homem, com um só. Exemplo: mulher portadora (XDXd) e homem normal (XDY) podem ter filhos homens daltônicos (XdY) com probabilidade de 1/2 entre os meninos."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Símbolos de um heredograma",
+   "cab": [
+    "Símbolo",
+    "Significado"
+   ],
+   "linhas": [
+    [
+     "Quadrado",
+     "homem"
+    ],
+    [
+     "Círculo",
+     "mulher"
+    ],
+    [
+     "Símbolo pintado",
+     "pessoa com a característica estudada"
+    ],
+    [
+     "Linha horizontal entre um quadrado e um círculo",
+     "casal"
+    ],
+    [
+     "Linha vertical que desce do casal",
+     "filhos, em ordem de nascimento da esquerda para a direita"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o daltonismo é mais comum em homens do que em mulheres?",
+   "alternativas": [
+    "Porque o gene fica no cromossomo Y",
+    "Porque os homens têm só um cromossomo X, e basta um alelo recessivo para a característica aparecer",
+    "Porque as mulheres têm mais genes que os homens",
+    "Porque o daltonismo é dominante"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o genótipo de um homem daltônico?",
+   "linha": true,
+   "resposta": "XdY."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma mulher de visão normal, mas portadora do alelo do daltonismo, tem qual genótipo?",
+   "alternativas": [
+    "XDXD (homozigota normal)",
+    "XdXd (homozigota recessiva)",
+    "XDY",
+    "XDXd (heterozigota)"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um homem daltônico (XdY) tem filhos com uma mulher homozigota normal (XDXD). O que se espera?",
+   "alternativas": [
+    "Todos os filhos homens daltônicos",
+    "Metade das filhas daltônicas",
+    "Todas as filhas portadoras e todos os filhos homens normais",
+    "Todos os filhos normais e não portadores"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O filho homem recebe o cromossomo X do pai ou da mãe?",
+   "linha": true,
+   "resposta": "Da mãe. Do pai ele recebe o cromossomo Y."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma mulher portadora (XDXd) e um homem normal (XDY) vão ter uma criança. Qual é a probabilidade de ela ser daltônica?",
+   "alternativas": [
+    "1/4",
+    "1/2",
+    "3/4",
+    "zero"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Desse mesmo casal, qual é a probabilidade de uma filha (sexo já conhecido) ser daltônica?",
+   "linha": true,
+   "resposta": "Zero. Toda filha recebe o XD do pai."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que uma mulher seja daltônica, o seu pai precisa ser:",
+   "alternativas": [
+    "portador",
+    "daltônico",
+    "de visão normal",
+    "hemofílico"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um heredograma, o que representa um quadrado pintado?",
+   "linha": true,
+   "resposta": "Um homem que tem a característica estudada."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A hemofilia, também ligada ao X e recessiva, afeta principalmente:",
+   "alternativas": [
+    "a visão das cores",
+    "a audição",
+    "a coagulação do sangue",
+    "a pigmentação da pele"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um casal em que os dois não têm certa doença tem um filho com a doença. O que se pode concluir?",
+   "alternativas": [
+    "A doença é dominante",
+    "A doença é recessiva, e os pais carregam o alelo",
+    "A doença não é genética",
+    "O filho recebeu o alelo só do pai"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se chama a herança de genes que ficam só no cromossomo Y, passados de pai para todos os filhos homens?",
+   "linha": true,
+   "resposta": "Herança restrita ao sexo (holândrica)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um heredograma, um homem com hemofilia é casado com uma mulher sem a doença e não portadora. Os filhos homens desse casal:",
+   "alternativas": [
+    "serão todos hemofílicos",
+    "terão 1/2 de chance de ser hemofílicos",
+    "serão todos portadores",
+    "não terão hemofilia, porque recebem o X da mãe"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descreva um heredograma (com palavras) de três gerações que mostre um avô daltônico, sua filha portadora e um neto daltônico, indicando o genótipo de cada um.",
+   "linhas": 4,
+   "resposta": "Primeira geração: o avô daltônico (XdY, quadrado pintado) e a avó de visão normal (XDXD, círculo vazio). Segunda geração: a filha portadora (XDXd, círculo vazio) casada com um homem normal (XDY). Terceira geração: o neto daltônico (XdY, quadrado pintado), que recebeu o Xd da mãe."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um homem diz que herdou o daltonismo do pai. Essa afirmação está correta? Explique.",
+   "linhas": 3,
+   "resposta": "Não. O daltonismo está no cromossomo X, e o filho homem recebe do pai o cromossomo Y. O alelo do daltonismo veio da mãe."
+  }
+ ]
+}

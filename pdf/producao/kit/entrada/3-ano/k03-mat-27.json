@@ -1,0 +1,171 @@
+{
+ "id": "k03-mat-27",
+ "colecao": "Kit de atividades",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Horas, minutos e duração",
+ "resumo": "Ler horas em relógios digitais e de ponteiros e calcular quanto tempo dura uma atividade.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF03MA22",
+  "EF03MA23"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O relógio marca as horas e os minutos. 1 hora tem 60 minutos e 1 minuto tem 60 segundos. No relógio de ponteiros, o ponteiro pequeno mostra a hora e o ponteiro grande mostra os minutos. Quando o ponteiro grande está no 12, é hora exata. No relógio digital, os números aparecem prontos: 09:30 quer dizer 9 horas e 30 minutos. Exemplo: se uma aula começa às 8:00 e termina às 8:50, ela dura 50 minutos."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Lendo o relógio de ponteiros"
+  },
+  {
+   "t": "lista",
+   "titulo": "Onde está o ponteiro grande",
+   "itens": [
+    "No 12: hora exata.",
+    "No 3: 15 minutos (um quarto de hora).",
+    "No 6: 30 minutos (meia hora).",
+    "No 9: 45 minutos.",
+    "De um número ao seguinte passam 5 minutos."
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Calculando a duração"
+  },
+  {
+   "t": "passos",
+   "titulo": "Como descobrir quanto tempo durou",
+   "itens": [
+    "Veja o horário de início.",
+    "Veja o horário de término.",
+    "Conte primeiro as horas inteiras e depois os minutos que sobram.",
+    "Exemplo: das 14:20 às 15:00 passam 40 minutos; das 15:00 às 16:10 passam 1 hora e 10 minutos. Total: 1 hora e 50 minutos."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Horas do dia",
+   "cab": [
+    "Relógio digital",
+    "Como costumamos dizer"
+   ],
+   "linhas": [
+    [
+     "07:00",
+     "sete horas da manhã"
+    ],
+    [
+     "12:00",
+     "meio-dia"
+    ],
+    [
+     "13:30",
+     "uma e meia da tarde"
+    ],
+    [
+     "19:45",
+     "quinze para as oito da noite"
+    ],
+    [
+     "00:00",
+     "meia-noite"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos minutos tem 1 hora?",
+   "alternativas": [
+    "100",
+    "30",
+    "60",
+    "24"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos segundos tem 1 minuto?",
+   "alternativas": [
+    "60",
+    "10",
+    "100",
+    "30"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ponteiro pequeno está no 3 e o ponteiro grande está no 12. Que horas são?",
+   "alternativas": [
+    "12 horas e 15 minutos",
+    "3 horas",
+    "3 horas e 12 minutos",
+    "3 horas e meia"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ponteiro grande está no 6 e o ponteiro pequeno está entre o 4 e o 5. Que horas são?",
+   "linha": true,
+   "resposta": "4 horas e meia (4:30)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva como aparece no relógio digital: 9 horas e 15 minutos da manhã.",
+   "linha": true,
+   "resposta": "09:15"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O relógio digital mostra 15:00. Como dizemos essa hora no dia a dia?",
+   "linha": true,
+   "resposta": "Três horas da tarde."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um filme começou às 14:00 e terminou às 15:40. Quanto tempo durou o filme?",
+   "linha": true,
+   "resposta": "1 hora e 40 minutos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O recreio começa às 10:00 e dura 20 minutos. A que horas ele termina?",
+   "alternativas": [
+    "10:02",
+    "10:40",
+    "12:00",
+    "10:20"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos minutos tem meia hora?",
+   "linha": true,
+   "resposta": "30 minutos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a unidade de tempo mais adequada para marcar uma corrida de 50 metros?",
+   "alternativas": [
+    "Segundos",
+    "Horas",
+    "Dias",
+    "Meses"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Joana vai dormir às 21:00 e acorda às 7:00 do dia seguinte. Quantas horas ela dorme? Explique como calculou.",
+   "linhas": 3,
+   "resposta": "10 horas. Das 21:00 até a meia-noite são 3 horas, e da meia-noite até as 7:00 são mais 7 horas: 3 + 7 = 10."
+  }
+ ]
+}

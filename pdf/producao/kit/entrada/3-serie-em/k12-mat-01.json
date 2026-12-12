@@ -1,0 +1,175 @@
+{
+ "id": "k12-mat-01",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Estatística: média, moda e mediana",
+ "resumo": "Calcular e interpretar média aritmética, média ponderada, moda e mediana, e escolher a medida que melhor representa um conjunto de dados.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT316"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "As medidas de tendência central resumem um conjunto de dados em um só número. A média é a soma dos valores dividida pela quantidade de valores. A mediana é o valor do meio depois de colocar os dados em ordem (se a quantidade for par, é a média dos dois valores centrais). A moda é o valor que mais se repete. Exemplo: notas 6, 8, 5, 8 e 9. Em ordem: 5, 6, 8, 8, 9. Média = 36 ÷ 5 = 7,2. Mediana = 8. Moda = 8."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Gols por partida em um campeonato escolar (15 jogos)",
+   "cab": [
+    "Gols na partida",
+    "Número de jogos"
+   ],
+   "linhas": [
+    [
+     "0",
+     "3"
+    ],
+    [
+     "1",
+     "5"
+    ],
+    [
+     "2",
+     "4"
+    ],
+    [
+     "3",
+     "2"
+    ],
+    [
+     "4",
+     "1"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a média de 4, 7, 7, 10 e 12.",
+   "linha": true,
+   "resposta": "8 (40 ÷ 5)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a mediana de 3, 9, 1, 7 e 5?",
+   "alternativas": [
+    "7",
+    "5",
+    "3",
+    "9"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a moda do conjunto 2, 3, 3, 5, 5, 5, 8?",
+   "alternativas": [
+    "3",
+    "4,4",
+    "5",
+    "8"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a mediana de 12, 15, 18 e 20.",
+   "linha": true,
+   "resposta": "16,5 (média de 15 e 18)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O conjunto 1, 2, 2, 4, 4, 6 tem:",
+   "alternativas": [
+    "uma única moda, igual a 2",
+    "duas modas, 2 e 4 (é bimodal)",
+    "moda igual a 6",
+    "nenhuma moda"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela, qual é a média de gols por partida? Arredonde para duas casas decimais.",
+   "linha": true,
+   "resposta": "Cerca de 1,53 gol por partida (23 gols ÷ 15 jogos)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela, qual é a mediana do número de gols por partida?",
+   "alternativas": [
+    "1 gol",
+    "2 gols",
+    "1,5 gol",
+    "3 gols"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela, em quantos jogos o número de gols ficou acima da média?",
+   "linha": true,
+   "resposta": "Em 7 jogos (4 jogos com 2 gols, 2 com 3 gols e 1 com 4 gols)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma pequena empresa, 5 funcionários ganham R$ 2 000 por mês e o dono ganha R$ 20 000. A média e a mediana desses 6 salários são, respectivamente:",
+   "alternativas": [
+    "R$ 2 000 e R$ 5 000",
+    "R$ 3 667 e R$ 2 000",
+    "R$ 5 000 e R$ 2 000",
+    "R$ 5 000 e R$ 11 000"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma disciplina, a prova vale peso 5, o trabalho peso 3 e a lista de exercícios peso 2. Uma aluna tirou 7 na prova, 8 no trabalho e 6 na lista. Qual é a média ponderada dela?",
+   "linha": true,
+   "resposta": "7,1 ((7 × 5 + 8 × 3 + 6 × 2) ÷ 10 = 71 ÷ 10)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Caio tem média 7,5 em 4 provas. Quanto ele precisa tirar na 5ª prova para ficar com média 8 nas cinco?",
+   "linha": true,
+   "resposta": "10 (precisa somar 5 × 8 = 40 pontos e já tem 4 × 7,5 = 30)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A média de 10 números é 12. Retirando o número 30 do conjunto, a média dos 9 números restantes passa a ser:",
+   "alternativas": [
+    "9",
+    "11",
+    "12",
+    "10"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os tempos de espera, em minutos, em uma fila foram 5, 8, 12, 8, 7, 20 e 9. Qual afirmação é verdadeira?",
+   "alternativas": [
+    "A média é menor que a mediana.",
+    "A média é maior que a mediana, puxada pelo valor 20.",
+    "A moda é 20.",
+    "Média, moda e mediana são iguais."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que, em dados com valores muito diferentes dos demais (como o salário do dono da empresa), a mediana costuma representar melhor o grupo do que a média.",
+   "linhas": 2,
+   "resposta": "Porque a média usa o valor de todos os dados e é puxada pelos valores extremos. A mediana depende só da posição central dos dados ordenados, então um valor muito alto ou muito baixo quase não a altera."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva um conjunto de 5 números inteiros que tenha média 6 e mediana 5. Mostre que ele funciona.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: 2, 4, 5, 9, 10. A soma é 30, então a média é 30 ÷ 5 = 6, e o valor do meio é 5."
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "id": "nh06",
+ "colecao": "Nuvi Livros",
+ "faixa": "Leitura · 1º e 2º ano",
+ "titulo": "A joaninha que contava pintinhas",
+ "resumo": "A joaninha Dedé descobre que cada joaninha tem o seu jeito e aprende a somar com a amiga.",
+ "blocos": [
+  {
+   "t": "texto",
+   "paragrafos": [
+    "A joaninha Dedé tinha sete pintinhas pretas.",
+    "Ela contava todo dia: um, dois, três, quatro, cinco, seis, sete.",
+    "Um dia, Dedé encontrou outra joaninha, a Lulu.",
+    "“Quantas pintinhas você tem?”, perguntou Dedé.",
+    "Lulu contou: “Eu tenho duas.”",
+    "Dedé ficou preocupada: “Só duas? Está faltando pintinha!”",
+    "Lulu riu: “Não está faltando nada. Cada joaninha tem o seu jeito.”",
+    "Dedé pensou e sorriu. Juntas, as duas tinham nove pintinhas para contar."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas pintinhas a Dedé tinha?",
+   "alternativas": [
+    "Duas",
+    "Cinco",
+    "Sete",
+    "Nove"
+   ],
+   "correta": 2,
+   "titulo": "Vamos conversar?"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas pintinhas as duas joaninhas tinham juntas?",
+   "resposta": "Nove (7 + 2 = 9).",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que a Lulu ensinou para a Dedé?",
+   "alternativas": [
+    "Que é preciso ter sete pintinhas",
+    "Que cada joaninha tem o seu jeito",
+    "Que contar é chato",
+    "Que pintinha cai"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe a Dedé com sete pintinhas e a Lulu com duas.",
+   "altura": 55
+  }
+ ],
+ "grupo": "livros",
+ "turmas": [
+  "1º ano",
+  "2º ano"
+ ]
+}

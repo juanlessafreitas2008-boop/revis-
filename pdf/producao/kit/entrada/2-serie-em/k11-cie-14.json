@@ -1,0 +1,171 @@
+{
+ "id": "k11-cie-14",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Química: cinética e velocidade das reações",
+ "resumo": "Calcular a velocidade média de uma reação, explicar a teoria das colisões e analisar os fatores que tornam as reações mais rápidas ou mais lentas.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT101",
+  "EM13CNT301"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A cinética química estuda a rapidez das reações. A velocidade média é a variação da quantidade de um reagente ou produto dividida pelo tempo. Exemplo: em 10 s, a concentração de um reagente cai de 0,8 mol/L para 0,3 mol/L. A velocidade média é (0,8 - 0,3) / 10 = 0,05 mol/(L·s). Pela teoria das colisões, uma reação só acontece quando as partículas colidem com energia suficiente (a energia de ativação) e na orientação adequada. Temperatura, concentração, superfície de contato e catalisadores alteram essa rapidez."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Consumo do reagente A em um experimento (dados do exercício)",
+   "cab": [
+    "Tempo (min)",
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "linhas": [
+    [
+     "Concentração de A (mol/L)",
+     "1,0",
+     "0,6",
+     "0,4",
+     "0,3"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela, qual é a velocidade média de consumo de A entre 0 e 2 minutos?",
+   "linha": true,
+   "resposta": "0,2 mol/(L·min)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a velocidade média de consumo de A entre 2 e 4 minutos?",
+   "alternativas": [
+    "0,2 mol/(L·min)",
+    "0,4 mol/(L·min)",
+    "0,05 mol/(L·min)",
+    "0,1 mol/(L·min)"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a velocidade de consumo de A diminui com o tempo?",
+   "alternativas": [
+    "Porque a concentração de A diminui, e há menos colisões",
+    "Porque a temperatura sempre cai",
+    "Porque o produto vira reagente",
+    "Porque o relógio atrasa"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um comprimido efervescente inteiro e outro triturado são colocados em copos iguais de água. Qual reage mais rápido, e por quê?",
+   "alternativas": [
+    "O inteiro, porque tem mais massa",
+    "Os dois, no mesmo tempo",
+    "O triturado, porque tem maior superfície de contato",
+    "O inteiro, porque afunda mais depressa"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os alimentos duram mais dentro da geladeira?",
+   "linhas": 2,
+   "resposta": "Na temperatura mais baixa, as partículas se movem menos, há menos colisões efetivas, e as reações que estragam os alimentos (inclusive as dos micro-organismos) ficam mais lentas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que um catalisador faz em uma reação?",
+   "alternativas": [
+    "Aumenta a energia de ativação e é consumido",
+    "Diminui a energia de ativação e não é consumido",
+    "Muda os produtos da reação",
+    "Aumenta a quantidade de produto no final"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se chamam os catalisadores biológicos, que aceleram reações nos seres vivos?",
+   "linha": true,
+   "resposta": "Enzimas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é energia de ativação?",
+   "linha": true,
+   "resposta": "É a energia mínima que as partículas precisam ter, ao colidir, para que a reação aconteça."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para uma colisão entre partículas ser efetiva, ela precisa ter:",
+   "alternativas": [
+    "energia suficiente e orientação adequada",
+    "apenas muita velocidade",
+    "apenas a presença de luz",
+    "partículas do mesmo tamanho"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que é mais fácil acender uma fogueira com lascas de madeira do que com uma tora inteira?",
+   "linhas": 2,
+   "resposta": "As lascas têm muito mais superfície em contato com o oxigênio do ar, então há mais colisões e a combustão começa e se espalha mais rápido."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma palha de aço queima com muito mais intensidade em gás oxigênio puro do que no ar. O fator que explica isso é:",
+   "alternativas": [
+    "a superfície de contato",
+    "a maior concentração de oxigênio",
+    "a presença de um catalisador",
+    "a menor temperatura"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um gráfico de energia ao longo da reação, como aparece o caminho com catalisador em comparação ao caminho sem ele?",
+   "alternativas": [
+    "Com um pico de energia mais alto",
+    "Com reagentes em nível mais alto",
+    "Igual, sem nenhuma diferença",
+    "Com um pico de energia mais baixo"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma reação, foram produzidos 120 mL de gás em 30 s. Qual é a velocidade média de produção do gás?",
+   "linha": true,
+   "resposta": "4 mL/s"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a função do catalisador instalado no escapamento dos carros?",
+   "alternativas": [
+    "Aumentar a potência do motor",
+    "Acelerar reações que transformam gases muito tóxicos, como o monóxido de carbono, em gases menos nocivos",
+    "Diminuir o consumo de combustível pela metade",
+    "Produzir gás oxigênio para o motor"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Planeje um experimento para testar como a temperatura da água influencia a velocidade de dissolução e reação de um comprimido efervescente. Diga o que vai mudar, o que vai manter igual e o que vai medir.",
+   "linhas": 3,
+   "resposta": "Mudar: a temperatura da água (por exemplo, gelada, ambiente e morna). Manter igual: o volume de água, o tipo de copo e comprimidos iguais e inteiros. Medir: o tempo, com cronômetro, até o fim da efervescência em cada copo. Repetir cada teste e comparar as médias."
+  }
+ ]
+}

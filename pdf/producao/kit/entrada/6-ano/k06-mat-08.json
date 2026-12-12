@@ -1,0 +1,141 @@
+{
+ "id": "k06-mat-08",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Números primos e problemas com múltiplos",
+ "resumo": "Classificar números em primos e compostos, decompor em fatores primos e resolver problemas de encontros e partilhas usando múltiplos e divisores.",
+ "tipo": "lista",
+ "bncc": [
+  "EF06MA05",
+  "EF06MA06"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Número primo é o que tem exatamente dois divisores: o 1 e ele mesmo, como 2, 3, 5, 7 e 11. Número composto tem mais de dois divisores, como 12. O 1 não é primo nem composto. Todo número composto pode ser escrito como multiplicação de primos: 60 = 2 × 2 × 3 × 5 = 2² × 3 × 5. Em problemas de \"quando vão se encontrar de novo\", procuramos o menor múltiplo comum. Em problemas de \"dividir em partes iguais do maior tamanho\", procuramos o maior divisor comum."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva todos os números primos menores que 30.",
+   "linha": true,
+   "resposta": "2, 3, 5, 7, 11, 13, 17, 19, 23 e 29"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes números é primo?",
+   "alternativas": [
+    "21",
+    "27",
+    "29",
+    "39"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o número 1 não é primo?",
+   "linha": true,
+   "resposta": "Porque tem apenas um divisor, ele mesmo, e um primo precisa ter exatamente dois."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o único número primo que é par?",
+   "alternativas": [
+    "0",
+    "2",
+    "4",
+    "Não existe"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O número 51 é primo? Justifique.",
+   "linha": true,
+   "resposta": "Não. 51 = 3 × 17, então tem mais de dois divisores."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Decomponha 72 em fatores primos.",
+   "linha": true,
+   "resposta": "72 = 2 × 2 × 2 × 3 × 3 = 2³ × 3²"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número tem a decomposição 2 × 3² × 5?",
+   "alternativas": [
+    "30",
+    "45",
+    "90",
+    "180"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois ônibus saem juntos do terminal às 7h. Um volta a passar lá a cada 12 minutos e o outro a cada 18 minutos. A que horas eles estarão juntos no terminal de novo?",
+   "alternativas": [
+    "7h30",
+    "7h36",
+    "7h54",
+    "8h12"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma costureira tem duas fitas, uma de 48 cm e outra de 60 cm. Ela quer cortá-las em pedaços iguais, do maior tamanho possível, sem sobrar nada. Qual será o tamanho de cada pedaço? Quantos pedaços ela terá?",
+   "linhas": 2,
+   "resposta": "Pedaços de 12 cm (maior divisor comum de 48 e 60). Serão 4 + 5 = 9 pedaços."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana visita a avó a cada 4 dias e o primo a cada 6 dias. Hoje ela fez as duas visitas. Daqui a quantos dias as duas visitas cairão no mesmo dia de novo?",
+   "linha": true,
+   "resposta": "Daqui a 12 dias."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva os múltiplos comuns de 4 e 6 que são maiores que 0 e menores que 40.",
+   "linha": true,
+   "resposta": "12, 24 e 36"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma professora tem 24 lápis e 36 borrachas e quer montar kits iguais, usando todo o material. Qual é o maior número de kits possível?",
+   "alternativas": [
+    "12 kits",
+    "6 kits",
+    "8 kits",
+    "24 kits"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos divisores tem o número 36?",
+   "alternativas": [
+    "6",
+    "8",
+    "12",
+    "9"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são os números primos entre 80 e 90?",
+   "linha": true,
+   "resposta": "83 e 89"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Clara disse: \"Todo número ímpar é primo.\" Mostre, com um exemplo, que ela está enganada.",
+   "linhas": 2,
+   "resposta": "Exemplo: 9 é ímpar, mas é divisível por 3, então é composto (também servem 15, 21, 25 etc.)."
+  }
+ ]
+}

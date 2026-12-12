@@ -1,0 +1,166 @@
+{
+ "id": "k03-mat-16",
+ "colecao": "Kit de atividades",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Metade, terça, quarta, quinta e décima parte",
+ "resumo": "Relacionar a divisão por 2, 3, 4, 5 e 10 com metade, terça, quarta, quinta e décima parte.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF03MA09"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando dividimos uma quantidade em partes iguais, cada parte recebe um nome. Dividindo por 2, cada parte é a metade. Por 3, a terça parte. Por 4, a quarta parte. Por 5, a quinta parte. Por 10, a décima parte. Exemplo: a metade de 10 laranjas é 10 ÷ 2 = 5 laranjas. A quarta parte de 12 lápis é 12 ÷ 4 = 3 lápis."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Os nomes das partes",
+   "cab": [
+    "Dividimos por",
+    "Cada parte é a",
+    "Exemplo com 60"
+   ],
+   "linhas": [
+    [
+     "2",
+     "metade",
+     "60 ÷ 2 = 30"
+    ],
+    [
+     "3",
+     "terça parte",
+     "60 ÷ 3 = 20"
+    ],
+    [
+     "4",
+     "quarta parte",
+     "60 ÷ 4 = 15"
+    ],
+    [
+     "5",
+     "quinta parte",
+     "60 ÷ 5 = 12"
+    ],
+    [
+     "10",
+     "décima parte",
+     "60 ÷ 10 = 6"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Partes de um inteiro"
+  },
+  {
+   "t": "texto",
+   "titulo": "Pedaços iguais",
+   "paragrafos": [
+    "Uma pizza cortada em 4 pedaços iguais tem quatro quartos. Cada pedaço é a quarta parte da pizza.",
+    "Uma barra de chocolate com 10 quadradinhos iguais: cada quadradinho é a décima parte da barra.",
+    "Atenção: as partes precisam ser iguais. Se um bolo for cortado em 3 pedaços de tamanhos diferentes, nenhum deles é a terça parte do bolo."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Para lembrar",
+   "itens": [
+    "Metade: dividir por 2.",
+    "Terça parte: dividir por 3.",
+    "Quarta parte: dividir por 4. É a metade da metade.",
+    "Quinta parte: dividir por 5.",
+    "Décima parte: dividir por 10."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a metade de 18?",
+   "linha": true,
+   "resposta": "9"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a terça parte de 15?",
+   "linha": true,
+   "resposta": "5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a quarta parte de 20?",
+   "linha": true,
+   "resposta": "5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a quinta parte de 35?",
+   "linha": true,
+   "resposta": "7"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a décima parte de 70?",
+   "linha": true,
+   "resposta": "7"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Mamãe tinha 24 ovos e usou a metade para fazer um bolo. Quantos ovos ela usou?",
+   "alternativas": [
+    "6",
+    "8",
+    "12",
+    "48"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é a terça parte de 27 figurinhas?",
+   "alternativas": [
+    "3",
+    "9",
+    "7",
+    "24"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pizza foi cortada em 4 pedaços iguais. Cada pedaço é:",
+   "alternativas": [
+    "a quarta parte da pizza",
+    "a metade da pizza",
+    "a terça parte da pizza",
+    "a décima parte da pizza"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma corda de 50 metros foi cortada em 5 partes iguais. Quanto mede cada parte?",
+   "linha": true,
+   "resposta": "10 metros"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A quarta parte de 16 é igual a:",
+   "alternativas": [
+    "a metade de 4",
+    "o dobro de 8",
+    "a metade de 16",
+    "a metade de 8"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa turma de 30 alunos, a décima parte faltou à aula. Quantos alunos faltaram e quantos vieram?",
+   "linhas": 2,
+   "resposta": "Faltaram 3 alunos (30 ÷ 10 = 3) e vieram 27 (30 - 3 = 27)."
+  }
+ ]
+}

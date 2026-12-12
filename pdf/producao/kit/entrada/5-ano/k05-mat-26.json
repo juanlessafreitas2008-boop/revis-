@@ -1,0 +1,166 @@
+{
+ "id": "k05-mat-26",
+ "colecao": "Kit de atividades",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Ampliar e reduzir figuras na malha",
+ "resumo": "Ampliar e reduzir figuras em malhas quadriculadas, percebendo que os ângulos se mantêm e os lados mudam na mesma proporção.",
+ "tipo": "lista",
+ "bncc": [
+  "EF05MA18"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Ampliar uma figura de forma proporcional é aumentar todos os lados pelo mesmo número de vezes. Reduzir é diminuir todos os lados na mesma proporção. Os ângulos continuam iguais, por isso a figura não fica deformada. Exemplo: um retângulo de 3 por 2 quadradinhos, ampliado 2 vezes, vira um retângulo de 6 por 4 quadradinhos. Se esticarmos só um dos lados, a figura fica deformada e não é uma ampliação."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Retângulo ampliado e reduzido",
+   "cab": [
+    "Figura",
+    "Comprimento",
+    "Largura"
+   ],
+   "linhas": [
+    [
+     "Original",
+     "4 quadradinhos",
+     "2 quadradinhos"
+    ],
+    [
+     "Ampliada 2 vezes",
+     "8 quadradinhos",
+     "4 quadradinhos"
+    ],
+    [
+     "Reduzida à metade",
+     "2 quadradinhos",
+     "1 quadradinho"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um retângulo de 4 por 2 quadradinhos foi ampliado 3 vezes. Quais são as novas medidas?",
+   "alternativas": [
+    "7 por 5",
+    "12 por 6",
+    "12 por 2",
+    "8 por 4"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um quadrado com lado de 3 quadradinhos foi ampliado 2 vezes. Quanto mede o lado do novo quadrado?",
+   "linha": true,
+   "resposta": "6 quadradinhos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo tem dois lados de 2 cm e 4 cm. Ele foi reduzido à metade. Quanto medem esses lados agora?",
+   "linha": true,
+   "resposta": "1 cm e 2 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando ampliamos uma figura de forma proporcional, os ângulos:",
+   "alternativas": [
+    "dobram de tamanho",
+    "ficam menores",
+    "continuam iguais",
+    "desaparecem"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um retângulo de 5 cm por 3 cm foi ampliado 2 vezes. Qual era o perímetro antes? E depois?",
+   "linhas": 2,
+   "resposta": "Antes: 16 cm (5 + 3 + 5 + 3). Depois, com lados de 10 cm e 6 cm: 32 cm."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma figura tinha lados de 2, 3 e 4 cm. Depois de transformada, ficou com lados de 4, 6 e 8 cm. O que aconteceu?",
+   "alternativas": [
+    "Foi ampliada 2 vezes",
+    "Foi reduzida à metade",
+    "Foi ampliada 4 vezes",
+    "Foi deformada"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma figura tinha lados de 6, 9 e 12 cm e passou a ter lados de 2, 3 e 4 cm. Ela foi ampliada ou reduzida? Quantas vezes?",
+   "linha": true,
+   "resposta": "Reduzida 3 vezes (ficou com a terça parte de cada lado)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes retângulos NÃO é uma ampliação de um retângulo de 2 por 1?",
+   "alternativas": [
+    "4 por 2",
+    "6 por 3",
+    "4 por 3",
+    "8 por 4"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um quadrado de 2 por 2 quadradinhos foi ampliado 2 vezes. Quantos quadradinhos ele ocupava antes e quantos ocupa depois? A área aumentou quantas vezes?",
+   "linhas": 3,
+   "resposta": "Antes 4 quadradinhos, depois 16 (4 por 4). A área aumentou 4 vezes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma foto de 10 cm por 15 cm foi ampliada para 20 cm por 30 cm. Quantas vezes ela foi ampliada?",
+   "alternativas": [
+    "2 vezes",
+    "3 vezes",
+    "10 vezes",
+    "15 vezes"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a foto de 10 cm por 15 cm virasse uma foto de 20 cm por 25 cm, seria uma ampliação proporcional? Explique.",
+   "linhas": 2,
+   "resposta": "Não. A largura dobrou (10 para 20), mas o comprimento não dobrou (15 para 25). A imagem ficaria deformada."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um desenho de 4 cm de altura foi reduzido à metade e depois ampliado 3 vezes. Qual é a altura final?",
+   "linha": true,
+   "resposta": "6 cm (4 ÷ 2 = 2 e 2 x 3 = 6)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma figura foi ampliada 4 vezes. Um lado que media 1,5 cm passa a medir:",
+   "alternativas": [
+    "5,5 cm",
+    "6 cm",
+    "4,5 cm",
+    "1,9 cm"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo tem um ângulo de 90°. Ele foi reduzido à metade. Quanto mede esse ângulo na figura reduzida?",
+   "linha": true,
+   "resposta": "90°, porque os ângulos não mudam."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Bia esticou uma foto no computador só na largura. Ela disse que a foto ficou igual, só maior. Ela está certa? Explique.",
+   "linhas": 2,
+   "resposta": "Não. Como só a largura aumentou, a foto ficou deformada. Para ampliar sem deformar, é preciso aumentar a largura e a altura na mesma proporção."
+  }
+ ]
+}

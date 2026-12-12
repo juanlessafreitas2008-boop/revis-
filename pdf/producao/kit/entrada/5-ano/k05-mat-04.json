@@ -1,0 +1,161 @@
+{
+ "id": "k05-mat-04",
+ "colecao": "Kit de atividades",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Multiplicação por números de dois algarismos",
+ "resumo": "Multiplicar números naturais pelo algoritmo, por decomposição e de cabeça, resolvendo problemas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF05MA08"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para multiplicar por um número de dois algarismos, podemos separar o multiplicador em dezenas e unidades. Exemplo: 34 x 26. Primeiro 34 x 6 = 204. Depois 34 x 20 = 680. Por fim somamos: 204 + 680 = 884. No algoritmo, a segunda linha começa uma casa para a esquerda, porque estamos multiplicando por dezenas."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Como armar 34 x 26",
+   "cab": [
+    "",
+    "Conta",
+    "Resultado"
+   ],
+   "linhas": [
+    [
+     "1º passo",
+     "34 x 6",
+     "204"
+    ],
+    [
+     "2º passo",
+     "34 x 20",
+     "680"
+    ],
+    [
+     "Soma",
+     "204 + 680",
+     "884"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 12 x 15 =",
+   "linha": true,
+   "resposta": "180"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 25 x 14 =",
+   "linha": true,
+   "resposta": "350"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 46 x 23 =",
+   "linha": true,
+   "resposta": "1 058"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 125 x 32 =",
+   "linha": true,
+   "resposta": "4 000"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 38 x 47?",
+   "alternativas": [
+    "1 786",
+    "1 686",
+    "1 776",
+    "418"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 209 x 18?",
+   "alternativas": [
+    "3 672",
+    "3 762",
+    "2 090",
+    "3 862"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule de cabeça: 45 x 10 e 45 x 100.",
+   "linha": true,
+   "resposta": "450 e 4 500"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um auditório tem 24 fileiras com 36 cadeiras cada uma. Quantas cadeiras há ao todo?",
+   "linha": true,
+   "resposta": "864 cadeiras"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa tem 48 lápis. Quantos lápis há em 35 caixas?",
+   "linha": true,
+   "resposta": "1 680 lápis"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o dobro de 1 250?",
+   "alternativas": [
+    "625",
+    "1 252",
+    "2 500",
+    "3 750"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma escola vai levar 600 alunos a uma excursão em 15 ônibus de 42 lugares. Todos os alunos cabem? Sobram lugares?",
+   "linhas": 2,
+   "resposta": "Sim. 15 x 42 = 630 lugares, então todos cabem e sobram 30 lugares."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete usando a decomposição: 7 x 23 = 7 x 20 + 7 x 3 = ____",
+   "linha": true,
+   "resposta": "140 + 21 = 161"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma boa estimativa para 49 x 21 é:",
+   "alternativas": [
+    "100",
+    "1 000",
+    "10 000",
+    "700"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual multiplicação tem o mesmo resultado que 16 x 50?",
+   "alternativas": [
+    "16 x 5",
+    "8 x 50",
+    "32 x 25",
+    "16 x 500"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana calculou 32 x 25 de cabeça e achou 800. Explique um jeito rápido de chegar a esse resultado.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: 25 x 4 = 100, e 32 tem 8 grupos de 4, então 8 x 100 = 800."
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "id": "k12-mat-02",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Dispersão: amplitude, variância e desvio padrão",
+ "resumo": "Entender por que a média sozinha não descreve um conjunto de dados e calcular amplitude, variância e desvio padrão para comparar a regularidade de grupos.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13MAT316",
+  "EM13MAT202"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Dois grupos podem ter a mesma média e ser muito diferentes. As medidas de dispersão dizem o quanto os dados se espalham em torno da média. A amplitude é o maior valor menos o menor. O desvio padrão mede a distância típica dos dados até a média. Exemplo: as notas 6, 7 e 8 e as notas 2, 7 e 12 têm média 7, mas a amplitude do primeiro grupo é 2 e a do segundo é 10. O segundo grupo é bem menos homogêneo."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Calculando a variância e o desvio padrão"
+  },
+  {
+   "t": "passos",
+   "titulo": "Passo a passo (variância populacional, dividindo pelo número de dados)",
+   "itens": [
+    "Calcule a média do conjunto.",
+    "Para cada valor, calcule o desvio: valor menos a média.",
+    "Eleve cada desvio ao quadrado (assim os negativos não cancelam os positivos).",
+    "Some os quadrados e divida pelo número de dados: esse resultado é a variância.",
+    "Tire a raiz quadrada da variância: esse é o desvio padrão."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Exemplo com os dados 2, 4, 4, 4, 5, 5, 7, 9 (média 5)",
+   "cab": [
+    "Valor",
+    "Desvio (valor menos 5)",
+    "Desvio ao quadrado"
+   ],
+   "linhas": [
+    [
+     "2",
+     "-3",
+     "9"
+    ],
+    [
+     "4",
+     "-1",
+     "1"
+    ],
+    [
+     "4",
+     "-1",
+     "1"
+    ],
+    [
+     "4",
+     "-1",
+     "1"
+    ],
+    [
+     "5",
+     "0",
+     "0"
+    ],
+    [
+     "5",
+     "0",
+     "0"
+    ],
+    [
+     "7",
+     "2",
+     "4"
+    ],
+    [
+     "9",
+     "4",
+     "16"
+    ],
+    [
+     "Soma",
+     "0",
+     "32"
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Como interpretar",
+   "paragrafos": [
+    "No exemplo, a variância é 32 ÷ 8 = 4 e o desvio padrão é a raiz de 4, ou seja, 2. Os dados ficam, em geral, a cerca de 2 unidades da média.",
+    "O desvio padrão tem a mesma unidade dos dados (notas, metros, reais). A variância fica na unidade ao quadrado, por isso o desvio padrão é mais fácil de interpretar. Quanto menor o desvio padrão, mais regular ou homogêneo é o grupo. Em algumas pesquisas por amostragem, divide-se por n menos 1 em vez de n; nesta atividade, dividimos sempre pelo número de dados."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a amplitude do conjunto 12, 18, 7, 25 e 14?",
+   "linha": true,
+   "resposta": "18 (25 - 7)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na turma A, as notas foram 6, 6, 7, 7, 8 e 8. Na turma B, foram 2, 4, 7, 7, 10 e 12. As duas têm média 7. Qual turma é mais homogênea?",
+   "alternativas": [
+    "A turma B, porque tem notas maiores",
+    "As duas são igualmente homogêneas, pois têm a mesma média",
+    "A turma A, porque as notas estão mais próximas da média",
+    "Não é possível comparar sem saber a moda"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a variância e o desvio padrão do conjunto 4, 4, 10 e 10.",
+   "linha": true,
+   "resposta": "Média 7; desvios -3, -3, 3, 3; variância = 36 ÷ 4 = 9; desvio padrão = 3"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a variância do conjunto 2, 4, 6, 8 e 10.",
+   "linha": true,
+   "resposta": "8 (média 6; quadrados dos desvios 16, 4, 0, 4, 16; soma 40; 40 ÷ 5 = 8)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o desvio padrão de um conjunto de dados é zero, então:",
+   "alternativas": [
+    "todos os valores são iguais",
+    "a média é zero",
+    "há valores negativos",
+    "a amplitude é muito grande"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "As alturas de um grupo foram medidas em centímetros. Em que unidade fica o desvio padrão?",
+   "alternativas": [
+    "Centímetros ao quadrado",
+    "Centímetros",
+    "Não tem unidade",
+    "Metros"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Somando 5 pontos à nota de todos os alunos de uma turma, o que acontece com a média e com o desvio padrão?",
+   "alternativas": [
+    "Os dois aumentam 5",
+    "A média não muda e o desvio padrão aumenta 5",
+    "A média aumenta 5 e o desvio padrão não muda",
+    "Os dois dobram"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se todos os valores de um conjunto forem multiplicados por 2, o desvio padrão:",
+   "alternativas": [
+    "não muda",
+    "aumenta 2 unidades",
+    "fica dividido por 2",
+    "também fica multiplicado por 2"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas máquinas enchem garrafas de 500 mL. A máquina A tem média 500 mL e desvio padrão 2 mL; a máquina B tem média 500 mL e desvio padrão 8 mL. Qual é mais regular?",
+   "linha": true,
+   "resposta": "A máquina A, porque tem o menor desvio padrão."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois atletas de salto em distância têm a mesma média, 7,5 m. Os saltos de X têm desvio padrão de 0,1 m e os de Y, de 0,4 m. Para uma competição em que basta passar de 7,3 m em um único salto, qual você escolheria? Justifique.",
+   "linhas": 3,
+   "resposta": "X, porque o desvio padrão menor mostra que os saltos dele ficam quase sempre perto de 7,5 m, com menos risco de um salto ruim. Y é mais irregular."
+  }
+ ]
+}

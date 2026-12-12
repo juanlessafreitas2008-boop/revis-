@@ -1,0 +1,183 @@
+{
+ "id": "k04-mat-30",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Tabelas e gráficos: ler e organizar dados",
+ "resumo": "Ler tabelas de dupla entrada e gráficos de colunas, diferenciar tipos de dados e planejar uma pesquisa.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF04MA27",
+  "EF04MA28"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Tabelas e gráficos organizam informações para que possamos comparar e tirar conclusões. Uma tabela de dupla entrada cruza duas informações: na tabela abaixo, cada número mostra quantas meninas ou quantos meninos preferem cada esporte. Por exemplo, 9 meninos preferem futebol. Todo gráfico e toda tabela precisam de título, para sabermos do que tratam."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Tabela de dupla entrada"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Esporte preferido dos alunos do 4º ano (pesquisa inventada)",
+   "cab": [
+    "Esporte",
+    "Meninas",
+    "Meninos",
+    "Total"
+   ],
+   "linhas": [
+    [
+     "Futebol",
+     "6",
+     "9",
+     "15"
+    ],
+    [
+     "Vôlei",
+     "8",
+     "4",
+     "12"
+    ],
+    [
+     "Natação",
+     "5",
+     "3",
+     "8"
+    ],
+    [
+     "Basquete",
+     "2",
+     "5",
+     "7"
+    ],
+    [
+     "Total",
+     "21",
+     "21",
+     "42"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Gráfico de colunas"
+  },
+  {
+   "t": "texto",
+   "titulo": "Como ler um gráfico de colunas",
+   "paragrafos": [
+    "No gráfico de colunas, cada coluna representa uma categoria, como um esporte, e a altura da coluna mostra a quantidade. Quanto mais alta a coluna, maior a quantidade.",
+    "No gráfico de colunas agrupadas, colocamos duas colunas lado a lado para cada categoria, uma para as meninas e outra para os meninos, com cores diferentes explicadas na legenda."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Tipos de dados de uma pesquisa",
+   "itens": [
+    "Dados categóricos: respostas com palavras, como cor preferida, esporte preferido ou sabor de sorvete.",
+    "Dados numéricos: respostas com números, como idade, altura ou número de irmãos."
+   ]
+  },
+  {
+   "t": "passos",
+   "titulo": "Como fazer uma pesquisa",
+   "itens": [
+    "Escolha uma pergunta.",
+    "Pergunte às pessoas e anote as respostas.",
+    "Organize os dados em uma tabela.",
+    "Faça um gráfico.",
+    "Escreva uma conclusão."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas meninas preferem vôlei?",
+   "linha": true,
+   "resposta": "8 meninas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o esporte preferido pelo maior número de alunos?",
+   "alternativas": [
+    "Vôlei",
+    "Futebol",
+    "Natação",
+    "Basquete"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Entre os meninos, qual foi o esporte menos escolhido?",
+   "alternativas": [
+    "Futebol",
+    "Vôlei",
+    "Basquete",
+    "Natação"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos alunos responderam à pesquisa ao todo?",
+   "linha": true,
+   "resposta": "42 alunos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual esporte as meninas superam os meninos pela maior diferença?",
+   "alternativas": [
+    "Natação",
+    "Futebol",
+    "Vôlei",
+    "Basquete"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos alunos a mais preferem futebol do que basquete?",
+   "linha": true,
+   "resposta": "8 alunos (15 - 7)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas perguntas de pesquisa tem resposta numérica?",
+   "alternativas": [
+    "Qual é a sua cor preferida?",
+    "Quantos irmãos você tem?",
+    "Qual é o seu esporte preferido?",
+    "Qual sabor de sorvete você prefere?"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num gráfico de colunas com os totais de cada esporte, qual seria a coluna mais baixa?",
+   "alternativas": [
+    "Basquete",
+    "Vôlei",
+    "Natação",
+    "Futebol"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma conclusão sobre essa pesquisa, usando os dados da tabela.",
+   "linhas": 3,
+   "resposta": "Exemplo: o futebol é o esporte preferido da turma, com 15 alunos; entre as meninas, o vôlei é o mais escolhido, e o basquete teve menos votos no total."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se você fosse fazer uma pesquisa com a sua turma, que pergunta faria? Como organizaria as respostas?",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se uma pergunta clara e a ideia de organizar as respostas em tabela e gráfico."
+  }
+ ]
+}

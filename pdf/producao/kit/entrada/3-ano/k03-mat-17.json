@@ -1,0 +1,135 @@
+{
+ "id": "k03-mat-17",
+ "colecao": "Kit de atividades",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Descubra a regra da sequência",
+ "resumo": "Descobrir a regra de sequências que somam ou tiram sempre o mesmo número e achar os termos que faltam.",
+ "tipo": "lista",
+ "bncc": [
+  "EF03MA10"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma sequência numérica segue uma regra. Para descobrir a regra, compare cada número com o anterior. Exemplo: 7, 11, 15, 19... De 7 para 11 aumentou 4. De 11 para 15 aumentou 4 de novo. A regra é \"começa no 7 e soma 4\". O próximo número é 19 + 4 = 23. Há também sequências que diminuem: 50, 45, 40, 35... Nesse caso, a regra é \"tira 5\"."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Continue a sequência: 2, 4, 6, 8, ___, ___",
+   "linha": true,
+   "resposta": "10, 12"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Continue a sequência: 5, 15, 25, 35, ___, ___",
+   "linha": true,
+   "resposta": "45, 55"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Continue a sequência: 90, 80, 70, ___, ___",
+   "linha": true,
+   "resposta": "60, 50"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a regra da sequência 3, 6, 9, 12?",
+   "alternativas": [
+    "Soma 3",
+    "Soma 2",
+    "Tira 3",
+    "Soma 6"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a regra da sequência 100, 95, 90, 85?",
+   "alternativas": [
+    "Soma 5",
+    "Tira 10",
+    "Tira 5",
+    "Tira 15"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número falta? 12, 17, ___, 27, 32",
+   "linha": true,
+   "resposta": "22"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número falta? 64, 60, 56, ___, 48",
+   "linha": true,
+   "resposta": "52"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o próximo número da sequência 4, 10, 16, 22?",
+   "alternativas": [
+    "26",
+    "28",
+    "24",
+    "30"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva os cinco primeiros números de uma sequência que começa no 20 e soma 7.",
+   "linha": true,
+   "resposta": "20, 27, 34, 41, 48"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas sequências segue a regra \"soma 100\"?",
+   "alternativas": [
+    "150, 160, 170, 180",
+    "100, 200, 400, 800",
+    "450, 350, 250, 150",
+    "150, 250, 350, 450"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 200, 225, ___, 275, ___",
+   "linha": true,
+   "resposta": "250, 300"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete a sequência que começa no 81 e tira 9: 81, 72, 63, ___, ___",
+   "linha": true,
+   "resposta": "54, 45"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Júlia tinha 10 reais no cofrinho e passou a guardar 3 reais por semana. Quanto ela terá depois de 4 semanas?",
+   "alternativas": [
+    "22 reais",
+    "13 reais",
+    "19 reais",
+    "25 reais"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe a sequência 1, 3, 5, 7, 9... Os números dela são pares ou ímpares? Qual é o 8º número da sequência?",
+   "linhas": 2,
+   "resposta": "São ímpares (a regra é somar 2 a partir do 1). O 8º número é 15."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie uma sequência de cinco números com uma regra de diminuir. Escreva a regra.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: 60, 54, 48, 42, 36. Regra: começa no 60 e tira 6."
+  }
+ ]
+}

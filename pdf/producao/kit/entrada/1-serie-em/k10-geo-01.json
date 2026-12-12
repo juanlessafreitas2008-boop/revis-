@@ -1,0 +1,176 @@
+{
+ "id": "k10-geo-01",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Geografia",
+ "faixa": "Geografia · 1ª série EM",
+ "titulo": "Orientação e coordenadas geográficas",
+ "resumo": "Usar pontos cardeais e colaterais, paralelos e meridianos para localizar qualquer lugar da Terra por latitude e longitude.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CHS106"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para se orientar, usamos os pontos cardeais (norte, sul, leste e oeste) e os colaterais (nordeste, sudeste, sudoeste e noroeste). Para localizar um ponto com precisão, usamos as coordenadas geográficas. A latitude é a distância, em graus, até a linha do Equador (0°): vai de 0° a 90° norte ou sul. A longitude é a distância, em graus, até o meridiano de Greenwich (0°): vai de 0° a 180° leste ou oeste. Exemplo: um ponto a 10° S e 50° O fica no hemisfério sul e no hemisfério ocidental."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Linhas imaginárias importantes",
+   "cab": [
+    "Linha",
+    "Latitude aproximada",
+    "O que marca"
+   ],
+   "linhas": [
+    [
+     "Equador",
+     "0°",
+     "divide os hemisférios norte e sul"
+    ],
+    [
+     "Trópico de Câncer",
+     "cerca de 23,5° N",
+     "limite norte da zona tropical"
+    ],
+    [
+     "Trópico de Capricórnio",
+     "cerca de 23,5° S",
+     "limite sul da zona tropical"
+    ],
+    [
+     "Círculos Polares Ártico e Antártico",
+     "cerca de 66,5° N e S",
+     "início das zonas polares"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o ponto colateral que fica entre o sul e o leste?",
+   "alternativas": [
+    "Nordeste",
+    "Sudeste",
+    "Sudoeste",
+    "Noroeste"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "De que lado do horizonte o Sol aparece, aproximadamente, ao amanhecer?",
+   "linha": true,
+   "resposta": "Do lado leste (nascente)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual linha imaginária tem latitude 0°?",
+   "alternativas": [
+    "Trópico de Câncer",
+    "Meridiano de Greenwich",
+    "Linha do Equador",
+    "Círculo Polar Ártico"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o meridiano de longitude 0°?",
+   "alternativas": [
+    "Meridiano de Greenwich",
+    "Linha do Equador",
+    "Trópico de Capricórnio",
+    "Linha Internacional de Data"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Entre quais valores varia a latitude?",
+   "linha": true,
+   "resposta": "De 0° a 90°, para o norte ou para o sul."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Entre quais valores varia a longitude?",
+   "linha": true,
+   "resposta": "De 0° a 180°, para o leste ou para o oeste."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ponto P tem coordenadas 15° S e 47° O. Em quais hemisférios ele está?",
+   "alternativas": [
+    "Norte e oriental",
+    "Norte e ocidental",
+    "Sul e oriental",
+    "Sul e ocidental"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais linhas imaginárias atravessam o território brasileiro?",
+   "alternativas": [
+    "Equador e Trópico de Câncer",
+    "Equador e Trópico de Capricórnio",
+    "Somente o Trópico de Capricórnio",
+    "Círculo Polar Antártico e Equador"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em relação ao meridiano de Greenwich, em qual hemisfério está todo o território brasileiro?",
+   "linha": true,
+   "resposta": "No hemisfério ocidental (a oeste de Greenwich)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que um aparelho de navegação por satélite (GPS) informa para localizar um ponto?",
+   "alternativas": [
+    "Latitude e longitude",
+    "Somente o nome da rua",
+    "Somente a altitude",
+    "A distância até o Equador em quilômetros"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para onde aponta a agulha de uma bússola?",
+   "linha": true,
+   "resposta": "Para o norte magnético da Terra."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ponto A está a 10° N e 20° L, e o ponto B está a 10° S e 20° L. O que eles têm em comum?",
+   "alternativas": [
+    "Estão no mesmo paralelo",
+    "Estão no mesmo hemisfério norte-sul",
+    "Estão no mesmo meridiano",
+    "Estão na linha do Equador"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa sai de um ponto na linha do Equador e caminha em direção ao norte. A latitude dela aumenta, diminui ou continua 0°?",
+   "linha": true,
+   "resposta": "Aumenta: ela passa a ter latitude norte cada vez maior."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença entre latitude e longitude?",
+   "linhas": 2,
+   "resposta": "A latitude mede a distância em graus até a linha do Equador, para o norte ou para o sul. A longitude mede a distância em graus até o meridiano de Greenwich, para o leste ou para o oeste."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que as coordenadas geográficas são mais úteis que referências como \"perto da padaria\" para localizar um lugar?",
+   "linhas": 3,
+   "resposta": "Porque são um sistema único, usado no mundo todo, que dá a posição exata de qualquer ponto. Referências locais só funcionam para quem conhece o lugar e podem mudar com o tempo."
+  }
+ ]
+}

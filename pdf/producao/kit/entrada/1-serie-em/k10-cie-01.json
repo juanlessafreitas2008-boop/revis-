@@ -1,0 +1,181 @@
+{
+ "id": "k10-cie-01",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 1ª série EM",
+ "titulo": "Biologia: características dos seres vivos",
+ "resumo": "Reconhecer o que os seres vivos têm em comum e organizar a vida em níveis, da célula à biosfera.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT202"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Apesar de tão diferentes, os seres vivos têm características em comum: são formados por células (uma ou muitas), têm material genético (DNA), realizam metabolismo (o conjunto de reações químicas que transformam matéria e energia), reagem a estímulos, mantêm o equilíbrio interno (homeostase), reproduzem-se e, ao longo das gerações, evoluem. Exemplo: uma planta que cresce em direção à luz está reagindo a um estímulo do ambiente."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Níveis de organização da vida",
+   "cab": [
+    "Nível",
+    "O que é"
+   ],
+   "linhas": [
+    [
+     "Célula",
+     "Unidade básica dos seres vivos"
+    ],
+    [
+     "Tecido",
+     "Grupo de células parecidas com a mesma função"
+    ],
+    [
+     "Órgão",
+     "Conjunto de tecidos que trabalham juntos"
+    ],
+    [
+     "Sistema",
+     "Conjunto de órgãos com uma função comum"
+    ],
+    [
+     "Organismo",
+     "O ser vivo completo"
+    ],
+    [
+     "População",
+     "Indivíduos da mesma espécie, no mesmo lugar e tempo"
+    ],
+    [
+     "Comunidade",
+     "Populações de espécies diferentes que convivem"
+    ],
+    [
+     "Ecossistema",
+     "Comunidade mais os fatores não vivos (água, solo, luz)"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual característica é comum a todos os seres vivos?",
+   "alternativas": [
+    "Ser formado por muitas células",
+    "Ter material genético",
+    "Fazer fotossíntese",
+    "Locomover-se"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual sequência está em ordem crescente de organização?",
+   "alternativas": [
+    "Tecido, célula, órgão, sistema",
+    "Órgão, tecido, célula, sistema",
+    "Célula, tecido, órgão, sistema",
+    "Célula, órgão, tecido, sistema"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se chama o conjunto de indivíduos da mesma espécie que vivem na mesma área ao mesmo tempo?",
+   "linha": true,
+   "resposta": "População"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se chama o conjunto de populações de espécies diferentes que convivem em uma área?",
+   "linha": true,
+   "resposta": "Comunidade"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é metabolismo?",
+   "alternativas": [
+    "A capacidade de se reproduzir",
+    "A passagem de características de pais para filhos",
+    "A capacidade de se mover",
+    "O conjunto de reações químicas que ocorrem no organismo"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O suor, que ajuda a manter estável a temperatura do corpo humano, é um exemplo de:",
+   "alternativas": [
+    "reprodução",
+    "homeostase",
+    "evolução",
+    "hereditariedade"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dê um exemplo de ser vivo unicelular.",
+   "linha": true,
+   "resposta": "Exemplos: bactéria, ameba, levedura, paramécio."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os vírus são considerados um caso especial quando se discute o que é ser vivo?",
+   "alternativas": [
+    "Porque não têm células e só se reproduzem dentro de células vivas",
+    "Porque são formados por muitas células",
+    "Porque fazem fotossíntese",
+    "Porque não têm material genético"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que tipo de reprodução produz descendentes mais variados: a sexuada ou a assexuada?",
+   "linha": true,
+   "resposta": "A sexuada, pois mistura o material genético de dois indivíduos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual nível de organização inclui também componentes não vivos, como água, solo e luz?",
+   "alternativas": [
+    "População",
+    "Comunidade",
+    "Ecossistema",
+    "Organismo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais elementos químicos são os mais abundantes na matéria viva?",
+   "alternativas": [
+    "Ferro, cálcio, sódio e potássio",
+    "Carbono, hidrogênio, oxigênio e nitrogênio",
+    "Ouro, prata e cobre",
+    "Hélio, neônio e argônio"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é hereditariedade e qual molécula está ligada a ela?",
+   "linhas": 2,
+   "resposta": "É a transmissão de características dos pais para os descendentes. Ela está ligada ao material genético, o DNA."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que se diz que as populações de seres vivos evoluem?",
+   "linhas": 2,
+   "resposta": "Porque, ao longo de muitas gerações, as características de uma população mudam. Indivíduos com características mais favoráveis ao ambiente tendem a sobreviver e a se reproduzir mais (seleção natural)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um cristal de sal pode aumentar de tamanho dentro de uma solução. Isso faz dele um ser vivo? Justifique.",
+   "linhas": 3,
+   "resposta": "Não. O cristal não tem células, não tem material genético, não realiza metabolismo nem se reproduz. Ele só cresce porque mais partículas se juntam a ele."
+  }
+ ]
+}

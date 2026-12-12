@@ -1,0 +1,185 @@
+{
+ "id": "k04-geo-11",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Geografia",
+ "faixa": "Geografia · 4º ano",
+ "titulo": "Direções cardeais na paisagem",
+ "resumo": "Usar os pontos cardeais e colaterais para localizar elementos naturais e construídos em paisagens rurais e urbanas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF04GE09"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para dizer onde fica alguma coisa em uma paisagem ou em um mapa, usamos os pontos cardeais (Norte, Sul, Leste e Oeste) e os colaterais, que ficam entre eles: Nordeste (NE), Noroeste (NO), Sudeste (SE) e Sudoeste (SO). Direita e esquerda mudam conforme a posição de quem olha, mas os pontos cardeais não. No mapa do sítio abaixo, o morro fica ao norte da casa e a vila fica a sudeste da casa."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Mapa de um sítio (a casa está no centro)",
+   "cab": [
+    "",
+    "Oeste",
+    "Centro",
+    "Leste"
+   ],
+   "linhas": [
+    [
+     "Norte",
+     "Mata",
+     "Morro",
+     "Pasto"
+    ],
+    [
+     "Centro",
+     "Horta",
+     "Casa",
+     "Estrada"
+    ],
+    [
+     "Sul",
+     "Rio",
+     "Plantação de milho",
+     "Vila"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que fica ao norte da casa?",
+   "alternativas": [
+    "O rio",
+    "A estrada",
+    "O morro",
+    "A horta"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que fica a leste da casa?",
+   "alternativas": [
+    "A estrada",
+    "A horta",
+    "A mata",
+    "O rio"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que direção fica o rio em relação à casa?",
+   "linha": true,
+   "resposta": "A sudoeste."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que direção fica a vila em relação à casa?",
+   "alternativas": [
+    "Noroeste",
+    "Nordeste",
+    "Sudoeste",
+    "Sudeste"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que direção fica a mata em relação à casa?",
+   "linha": true,
+   "resposta": "A noroeste."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem está na horta e caminha para o leste chega:",
+   "alternativas": [
+    "ao rio",
+    "à casa",
+    "à mata",
+    "ao pasto"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite um elemento natural e um elemento construído ou plantado pelas pessoas que aparecem no mapa do sítio.",
+   "linha": true,
+   "resposta": "Natural: mata, morro ou rio. Feito pelas pessoas: casa, horta, estrada, vila, plantação de milho ou pasto."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o ponto cardeal oposto ao norte?",
+   "alternativas": [
+    "Sul",
+    "Leste",
+    "Oeste",
+    "Nordeste"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual ponto colateral fica entre o norte e o oeste?",
+   "alternativas": [
+    "Nordeste",
+    "Noroeste",
+    "Sudoeste",
+    "Sudeste"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a abreviação de sudeste?",
+   "linha": true,
+   "resposta": "SE"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na maioria dos mapas, o norte fica:",
+   "alternativas": [
+    "embaixo",
+    "à esquerda",
+    "em cima",
+    "no centro"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem vai da plantação de milho até o morro, em linha reta, anda em qual direção?",
+   "alternativas": [
+    "Sul",
+    "Leste",
+    "Oeste",
+    "Norte"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem sai da vila e vai até a mata, em linha reta, anda em qual direção?",
+   "linha": true,
+   "resposta": "Noroeste."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que nos mapas usamos os pontos cardeais, e não direita e esquerda?",
+   "alternativas": [
+    "Porque é mais bonito",
+    "Porque direita e esquerda mudam conforme a posição de quem olha, e os pontos cardeais não",
+    "Porque os mapas não têm lados",
+    "Porque direita e esquerda só servem dentro de casa"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pense no caminho da sua casa até a escola. Descreva em que direção, aproximadamente, a escola fica em relação à sua casa e cite um elemento da paisagem que você vê no caminho.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal."
+  }
+ ]
+}

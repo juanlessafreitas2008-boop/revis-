@@ -1,0 +1,173 @@
+{
+ "id": "k10-cie-13",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 1ª série EM",
+ "titulo": "Biologia: a célula procariótica e a eucariótica",
+ "resumo": "Comparar células procarióticas e eucarióticas, conhecer as principais organelas e as diferenças entre células animais e vegetais.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13CNT202"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A célula é a unidade básica da vida. Existem dois grandes tipos. A célula procariótica não tem núcleo organizado: o material genético fica solto no citoplasma, e não há organelas envolvidas por membrana. É o caso das bactérias. A célula eucariótica tem núcleo, separado do citoplasma por uma membrana (a carioteca), e várias organelas membranosas. É o caso de protozoários, fungos, plantas e animais. Ribossomos e membrana plasmática existem nos dois tipos."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "As organelas e suas funções"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Principais estruturas da célula eucariótica",
+   "cab": [
+    "Estrutura",
+    "Função"
+   ],
+   "linhas": [
+    [
+     "Núcleo",
+     "Guarda o material genético (DNA) e controla a célula"
+    ],
+    [
+     "Mitocôndria",
+     "Respiração celular: libera energia dos alimentos"
+    ],
+    [
+     "Cloroplasto",
+     "Fotossíntese (em plantas e algas)"
+    ],
+    [
+     "Ribossomo",
+     "Produção (síntese) de proteínas"
+    ],
+    [
+     "Retículo endoplasmático",
+     "Transporte; o rugoso produz proteínas e o liso produz lipídios"
+    ],
+    [
+     "Complexo golgiense",
+     "Modifica, armazena e envia substâncias para fora da célula"
+    ],
+    [
+     "Lisossomo",
+     "Digestão de substâncias dentro da célula"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Célula animal e célula vegetal"
+  },
+  {
+   "t": "lista",
+   "titulo": "A célula vegetal tem, e a animal não tem",
+   "itens": [
+    "parede celular de celulose, que dá sustentação;",
+    "cloroplastos, onde ocorre a fotossíntese;",
+    "geralmente, um grande vacúolo central, que armazena água e outras substâncias."
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Um pouco de história",
+   "paragrafos": [
+    "No século XVII, Robert Hooke observou ao microscópio um pedaço de cortiça e viu pequenas cavidades, que chamou de células. No século XIX, cientistas reuniram as observações na teoria celular: todos os seres vivos são formados por células, a célula é a unidade básica da vida, e toda célula surge de outra célula."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que a célula procariótica não tem?",
+   "alternativas": [
+    "Membrana plasmática",
+    "Núcleo organizado, envolvido por membrana",
+    "Ribossomos",
+    "Material genético"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes seres vivos tem célula procariótica?",
+   "alternativas": [
+    "Ameba",
+    "Levedura",
+    "Alga verde",
+    "Bactéria"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual organela ocorre a respiração celular?",
+   "linha": true,
+   "resposta": "Na mitocôndria."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual organela ocorre a fotossíntese?",
+   "linha": true,
+   "resposta": "No cloroplasto."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual estrutura existe tanto nas células procarióticas quanto nas eucarióticas?",
+   "alternativas": [
+    "Núcleo",
+    "Mitocôndria",
+    "Ribossomo",
+    "Cloroplasto"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual organela é responsável pela digestão dentro da célula?",
+   "alternativas": [
+    "Lisossomo",
+    "Complexo golgiense",
+    "Ribossomo",
+    "Cloroplasto"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite duas estruturas da célula vegetal que não existem na célula animal.",
+   "linha": true,
+   "resposta": "Duas entre: parede celular de celulose, cloroplastos e grande vacúolo central."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a função do complexo golgiense?",
+   "alternativas": [
+    "Produzir energia",
+    "Modificar, armazenar e enviar substâncias para fora da célula",
+    "Guardar o DNA",
+    "Fazer fotossíntese"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem usou pela primeira vez a palavra célula, ao observar cortiça no microscópio?",
+   "linha": true,
+   "resposta": "Robert Hooke, no século XVII."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que afirma a teoria celular?",
+   "linhas": 2,
+   "resposta": "Que todos os seres vivos são formados por células, que a célula é a unidade básica da vida e que toda célula surge de outra célula preexistente."
+  },
+  {
+   "t": "questao",
+   "enunciado": "As células dos músculos têm muitas mitocôndrias. Por que isso faz sentido?",
+   "linhas": 3,
+   "resposta": "Porque os músculos gastam muita energia para se contrair, e as mitocôndrias são as organelas que liberam energia dos alimentos na respiração celular."
+  }
+ ]
+}

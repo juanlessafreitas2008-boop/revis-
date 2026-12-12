@@ -1,0 +1,160 @@
+{
+ "id": "k12-por-09",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Português",
+ "faixa": "Português · 3ª série EM",
+ "titulo": "Redação do ENEM: as cinco competências",
+ "resumo": "Entender como a redação do ENEM é avaliada, o que cada uma das cinco competências cobra e o que faz uma redação receber nota zero.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13LP15",
+  "EM13LP02"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A redação do ENEM é um texto dissertativo-argumentativo, em prosa, sobre um tema de ordem social, científica, cultural ou política. O candidato deve defender um ponto de vista (tese) com argumentos e terminar com uma proposta de intervenção para o problema. A nota vai de 0 a 1000: são cinco competências, cada uma valendo de 0 a 200 pontos. Exemplo: um texto bem argumentado, mas sem proposta de intervenção, perde pontos na competência 5, mesmo que as outras estejam ótimas."
+  },
+  {
+   "t": "tabela",
+   "titulo": "As cinco competências",
+   "cab": [
+    "Competência",
+    "O que avalia"
+   ],
+   "linhas": [
+    [
+     "1",
+     "Domínio da modalidade escrita formal da língua portuguesa (gramática, ortografia, pontuação)"
+    ],
+    [
+     "2",
+     "Compreensão da proposta e do tema, uso de repertório de várias áreas e respeito ao tipo dissertativo-argumentativo"
+    ],
+    [
+     "3",
+     "Seleção, organização e interpretação de informações, fatos e argumentos em defesa de um ponto de vista"
+    ],
+    [
+     "4",
+     "Mecanismos linguísticos de coesão: conectivos, retomadas, ligação entre parágrafos"
+    ],
+    [
+     "5",
+     "Proposta de intervenção detalhada para o problema, que respeite os direitos humanos"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Estrutura mais usada"
+  },
+  {
+   "t": "passos",
+   "titulo": "Os quatro parágrafos",
+   "itens": [
+    "Introdução: apresenta o tema, contextualiza e anuncia a tese.",
+    "Desenvolvimento 1: primeiro argumento, com repertório e explicação.",
+    "Desenvolvimento 2: segundo argumento, com repertório e explicação.",
+    "Conclusão: retoma a tese e apresenta a proposta de intervenção completa."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Situações que levam à nota zero (exemplos)",
+   "itens": [
+    "Fuga total ao tema.",
+    "Não obedecer ao tipo dissertativo-argumentativo (por exemplo, escrever um poema ou uma narrativa).",
+    "Texto com até 7 linhas.",
+    "Folha de redação em branco."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a nota máxima da redação do ENEM e quantos pontos vale cada competência?",
+   "alternativas": [
+    "100; 20 pontos cada",
+    "1000; 200 pontos cada",
+    "500; 100 pontos cada",
+    "1000; 250 pontos cada"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um texto com muitos erros de concordância, acentuação e pontuação perde pontos principalmente na:",
+   "alternativas": [
+    "competência 1",
+    "competência 3",
+    "competência 4",
+    "competência 5"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual competência avalia o uso de conectivos e a ligação entre as partes do texto?",
+   "linha": true,
+   "resposta": "A competência 4."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o candidato escrever uma narrativa em vez de um texto dissertativo-argumentativo, o que acontece?",
+   "alternativas": [
+    "Recebe nota zero",
+    "Perde só 40 pontos",
+    "Ganha bônus pela criatividade",
+    "Perde pontos apenas na competência 1"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual parágrafo, na estrutura mais usada, aparece a proposta de intervenção?",
+   "linha": true,
+   "resposta": "Na conclusão."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença entre tema e tese?",
+   "linhas": 2,
+   "resposta": "Tema é o assunto proposto pela prova; tese é o ponto de vista que o candidato defende sobre esse assunto."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usar um conceito de Sociologia ou um dado de História para sustentar um argumento ajuda principalmente na:",
+   "alternativas": [
+    "competência 1",
+    "competência 2",
+    "competência 4",
+    "competência 5"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um texto que apresenta informações soltas, sem defender um ponto de vista, tem problema principalmente na:",
+   "alternativas": [
+    "competência 1",
+    "competência 3",
+    "competência 4",
+    "competência 5"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a proposta de intervenção precisa respeitar os direitos humanos?",
+   "linhas": 3,
+   "resposta": "Porque a redação deve propor soluções éticas e democráticas; propostas que violem direitos (como violência, discriminação ou punições cruéis) contrariam os princípios que a prova exige e são penalizadas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Leia a introdução e diga o que falta nela: “A internet mudou o mundo. Hoje todo mundo usa celular. Isso tem coisas boas e ruins.”",
+   "linhas": 3,
+   "resposta": "Falta uma tese clara (um posicionamento definido sobre um problema), contextualização com repertório e linguagem mais formal; o texto é vago e genérico (“coisas boas e ruins”, “todo mundo”)."
+  }
+ ]
+}

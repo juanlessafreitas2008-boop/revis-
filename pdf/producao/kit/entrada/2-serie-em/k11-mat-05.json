@@ -1,0 +1,168 @@
+{
+ "id": "k11-mat-05",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Fenômenos periódicos e funções trigonométricas",
+ "resumo": "Interpretar modelos com seno e cosseno para marés, rodas-gigantes e temperaturas, encontrando máximos, mínimos e períodos.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT306",
+  "EM13MAT101"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Fenômenos que se repetem em intervalos iguais, como marés, o giro de uma roda-gigante e a temperatura ao longo dos dias, podem ser descritos por funções seno e cosseno. Em h(t) = a + b cos(ct), o valor médio é a, o máximo é a + |b|, o mínimo é a - |b| e o período é 2pi/|c|. Exemplo: h(t) = 3 + 2 cos(pi t/6) tem máximo 5, mínimo 1 e período 2pi ÷ (pi/6) = 12."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Situações fictícias usadas nas questões (t em horas ou minutos)",
+   "cab": [
+    "Situação",
+    "Modelo"
+   ],
+   "linhas": [
+    [
+     "Maré em um porto (t em horas, h em metros)",
+     "h(t) = 3 + 2 cos(pi t/6)"
+    ],
+    [
+     "Roda-gigante (t em minutos, altura em metros)",
+     "A(t) = 12 - 10 cos(pi t/5)"
+    ],
+    [
+     "Temperatura em uma cidade (t em horas a partir da 0 h, em °C)",
+     "T(t) = 22 - 5 cos(pi t/12)"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a altura máxima da maré e em que horários, entre 0 h e 24 h, ela acontece?",
+   "linha": true,
+   "resposta": "5 m, às 0 h, às 12 h e às 24 h."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a altura mínima da maré?",
+   "alternativas": [
+    "0 m",
+    "2 m",
+    "1 m",
+    "3 m"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "De quanto em quanto tempo o movimento da maré se repete?",
+   "alternativas": [
+    "6 horas",
+    "12 horas",
+    "24 horas",
+    "2 horas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a altura da maré às 2 h?",
+   "linha": true,
+   "resposta": "4 m (cos(pi/3) = 1/2, então h = 3 + 1 = 4)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a altura da maré às 4 h?",
+   "alternativas": [
+    "4 m",
+    "3 m",
+    "1 m",
+    "2 m"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em quais horários, entre 0 h e 12 h, a maré está com 3 m de altura?",
+   "linha": true,
+   "resposta": "Às 3 h e às 9 h."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na roda-gigante, qual é a altura de uma cadeira no instante t = 0, quando a pessoa embarca?",
+   "alternativas": [
+    "2 m",
+    "12 m",
+    "10 m",
+    "22 m"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a altura máxima atingida por uma cadeira da roda-gigante, e em que instante isso acontece pela primeira vez?",
+   "linha": true,
+   "resposta": "22 m, em t = 5 min."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto tempo a roda-gigante leva para dar uma volta completa?",
+   "alternativas": [
+    "5 minutos",
+    "20 minutos",
+    "12 minutos",
+    "10 minutos"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o diâmetro da roda-gigante?",
+   "linha": true,
+   "resposta": "20 m (de 2 m até 22 m)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na cidade do modelo T(t), qual é a amplitude térmica do dia (máxima menos mínima)?",
+   "alternativas": [
+    "5 °C",
+    "10 °C",
+    "22 °C",
+    "27 °C"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Segundo o modelo, a que horas a temperatura é máxima e qual é o seu valor?",
+   "linha": true,
+   "resposta": "Às 12 h, com 27 °C."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a temperatura às 6 h, segundo o modelo?",
+   "alternativas": [
+    "17 °C",
+    "27 °C",
+    "22 °C",
+    "24,5 °C"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na roda-gigante, a função começa com o sinal de menos: A(t) = 12 - 10 cos(pi t/5). O que esse sinal indica sobre o começo do passeio?",
+   "linhas": 2,
+   "resposta": "Em t = 0, cos 0 = 1, e a altura é 12 - 10 = 2 m, o ponto mais baixo. O sinal de menos faz o passeio começar embaixo, no embarque, e subir depois."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que funções seno e cosseno são boas para descrever fenômenos como marés e rodas-gigantes, e funções afins não são?",
+   "linhas": 3,
+   "resposta": "Porque esses fenômenos se repetem em ciclos, subindo e descendo entre um máximo e um mínimo, como o seno e o cosseno. Uma função afim só cresce ou só decresce e não se repete."
+  }
+ ]
+}

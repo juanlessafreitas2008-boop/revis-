@@ -1,0 +1,145 @@
+{
+ "id": "k09-mat-09",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Fatoração de expressões algébricas",
+ "resumo": "Fatorar expressões colocando fator comum em evidência, por agrupamento, por diferença de quadrados e por trinômio quadrado perfeito.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09MA09"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Fatorar é escrever uma expressão como multiplicação. É o caminho inverso dos produtos notáveis. Principais casos: fator comum em evidência, 4x + 12 = 4(x + 3); agrupamento, ax + ay + bx + by = a(x + y) + b(x + y) = (x + y)(a + b); diferença de quadrados, x² - 9 = (x + 3)(x - 3); trinômio quadrado perfeito, x² + 10x + 25 = (x + 5)². Exemplo: 3x² - 12 = 3(x² - 4) = 3(x + 2)(x - 2). Primeiro tire o fator comum, depois veja se sobra um caso conhecido."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Fatore: 5x + 15.",
+   "linha": true,
+   "resposta": "5(x + 3)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A forma fatorada de 6a² + 9a é:",
+   "alternativas": [
+    "3(2a² + 3a)",
+    "3a(2a + 3)",
+    "6a(a + 9)",
+    "a(6a + 9a)"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A forma fatorada de x² - 25 é:",
+   "alternativas": [
+    "(x - 5)²",
+    "(x + 5)²",
+    "(x + 5)(x - 5)",
+    "x(x - 25)"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Fatore: 4y² - 1.",
+   "linha": true,
+   "resposta": "(2y + 1)(2y - 1)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O trinômio x² + 6x + 9 fatorado fica:",
+   "alternativas": [
+    "(x + 3)²",
+    "(x + 9)(x + 1)",
+    "(x - 3)²",
+    "(x + 6)(x + 3)"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Fatore: a² - 10a + 25.",
+   "linha": true,
+   "resposta": "(a - 5)²"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Fatorando por agrupamento ax + ay + bx + by, obtemos:",
+   "alternativas": [
+    "(a + x)(b + y)",
+    "(x + y)(a + b)",
+    "ab(x + y)",
+    "(a + b)²"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Fatore: 9m² - 16n².",
+   "linha": true,
+   "resposta": "(3m + 4n)(3m - 4n)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Fatore completamente: 2x² - 8.",
+   "linha": true,
+   "resposta": "2(x + 2)(x - 2)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual das expressões é um trinômio quadrado perfeito?",
+   "alternativas": [
+    "x² + 8x + 15",
+    "x² + 4x + 16",
+    "x² + 16",
+    "x² + 8x + 16"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Use a diferença de quadrados para calcular 37² - 33².",
+   "linha": true,
+   "resposta": "(37 + 33)(37 - 33) = 70 · 4 = 280"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Fatore completamente: x³ - x.",
+   "linha": true,
+   "resposta": "x(x + 1)(x - 1)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A forma fatorada de 4x² + 12x + 9 é:",
+   "alternativas": [
+    "(4x + 3)²",
+    "(2x + 9)²",
+    "(2x + 3)²",
+    "(2x + 3)(2x - 3)"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Fatorando o numerador, a fração (x² - 16)/(x + 4), com x diferente de -4, fica igual a:",
+   "alternativas": [
+    "x + 4",
+    "x - 4",
+    "x - 16",
+    "x² - 4"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 51² - 49² de cabeça usando fatoração e explique o que você fez.",
+   "linhas": 2,
+   "resposta": "Pela diferença de quadrados: 51² - 49² = (51 + 49)(51 - 49) = 100 · 2 = 200."
+  }
+ ]
+}

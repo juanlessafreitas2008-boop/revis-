@@ -1,0 +1,162 @@
+{
+ "id": "k08-mat-24",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Média, moda, mediana, amplitude e amostras",
+ "resumo": "Calcular e interpretar média, moda, mediana e amplitude e reconhecer quando e como fazer uma pesquisa por amostra.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08MA25",
+  "EF08MA26"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Média: some todos os valores e divida pela quantidade. Moda: o valor que mais aparece. Mediana: o valor do meio, com os dados em ordem; se houver dois no meio, faça a média deles. Amplitude: maior valor menos o menor; mostra se os dados estão espalhados. Exemplo: notas 6, 8, 7, 9 e 5. Média 35 : 5 = 7. Em ordem, 5, 6, 7, 8, 9: mediana 7. Amplitude 9 - 5 = 4."
+  },
+  {
+   "t": "lista",
+   "titulo": "Censo e amostra",
+   "itens": [
+    "Pesquisa censitária (censo): consulta todos os elementos do grupo.",
+    "Pesquisa amostral: consulta só uma parte, a amostra, e é usada quando o censo seria caro, demorado ou destruiria o que está sendo testado.",
+    "Amostra casual simples: sorteio entre todos.",
+    "Amostra sistemática: escolhe em intervalos fixos, como 1 a cada 10 nomes de uma lista.",
+    "Amostra estratificada: divide o grupo em partes (estratos) e sorteia em cada parte, de forma proporcional."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a média de 4, 7, 9, 10 e 5.",
+   "linha": true,
+   "resposta": "7"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a moda dos dados 3, 5, 5, 6, 8, 5, 3?",
+   "alternativas": [
+    "3",
+    "6",
+    "35",
+    "5"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a mediana dos dados 12, 7, 9, 15, 10?",
+   "alternativas": [
+    "9",
+    "10",
+    "12",
+    "10,6"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a mediana dos dados 4, 8, 6, 10?",
+   "linha": true,
+   "resposta": "7 (em ordem: 4, 6, 8, 10; média de 6 e 8)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a amplitude dos dados 18, 25, 12, 30, 21?",
+   "alternativas": [
+    "12",
+    "30",
+    "21",
+    "18"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um time fez 2, 0, 1, 3, 1, 1 e 6 gols em 7 jogos. Calcule a média, a mediana e a moda.",
+   "linha": true,
+   "resposta": "Média 2, mediana 1 e moda 1."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual medida muda mais quando aparece um valor muito diferente dos outros?",
+   "alternativas": [
+    "A mediana",
+    "A moda",
+    "Nenhuma muda",
+    "A média"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em 5 partidas, o jogador A fez 7, 8, 7, 8 e 7 pontos, e o jogador B fez 4, 10, 6, 9 e 8. Os dois têm a mesma média. Qual é o mais regular?",
+   "alternativas": [
+    "O jogador B, porque fez o maior número de pontos",
+    "O jogador A, porque a amplitude dos pontos é menor",
+    "Os dois são igualmente regulares",
+    "Não é possível comparar"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A média de 5 números é 8. Quatro deles são 6, 9, 7 e 10. Qual é o quinto número?",
+   "linha": true,
+   "resposta": "8"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pesquisa que entrevista todos os moradores de uma cidade é chamada de:",
+   "alternativas": [
+    "censitária",
+    "amostral",
+    "sistemática",
+    "estratificada"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma fábrica testa quanto tempo suas lâmpadas duram até queimar. Por que ela testa só uma amostra?",
+   "alternativas": [
+    "Porque é proibido testar todas",
+    "Porque o teste destrói as lâmpadas testadas",
+    "Porque as lâmpadas são todas diferentes",
+    "Porque a amostra sempre dá resultado melhor"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para escolher alunos para uma pesquisa, a escola pegou a lista de chamada e escolheu 1 aluno a cada 10. Que tipo de amostra é essa?",
+   "alternativas": [
+    "Casual simples",
+    "Estratificada",
+    "Censo",
+    "Sistemática"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma escola tem turmas do 6º ao 9º ano e quer ouvir alunos de todos os anos, na proporção do tamanho de cada ano. Que tipo de amostra deve usar? Como faria?",
+   "linhas": 3,
+   "resposta": "Amostra estratificada. Separa os alunos por ano (estratos) e sorteia em cada ano uma quantidade proporcional ao número de alunos daquele ano."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa quer saber a opinião dos alunos sobre o lanche da escola e entrevista só os seus amigos. Por que essa amostra pode dar um resultado ruim?",
+   "linhas": 2,
+   "resposta": "Porque os amigos podem pensar de forma parecida e não representar todos os alunos. A amostra deve ser escolhida de modo que todos tenham chance de participar."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma pequena empresa, os salários são R$ 2 000,00, R$ 2 000,00, R$ 2 500,00, R$ 3 000,00 e R$ 15 500,00. Calcule a média e a mediana. Qual delas representa melhor o salário da maioria?",
+   "linhas": 3,
+   "resposta": "Média: R$ 5 000,00. Mediana: R$ 2 500,00. A mediana representa melhor, porque o salário muito alto puxa a média para cima."
+  }
+ ]
+}

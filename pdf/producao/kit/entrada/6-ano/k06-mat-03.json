@@ -1,0 +1,166 @@
+{
+ "id": "k06-mat-03",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Comparar, ordenar e arredondar números",
+ "resumo": "Comparar e ordenar números naturais e decimais, localizar números na reta e fazer arredondamentos e estimativas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF06MA01",
+  "EF06MA12"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para comparar números naturais, primeiro vemos quem tem mais algarismos. Se tiverem a mesma quantidade, comparamos da esquerda para a direita. Nos decimais, comparamos a parte inteira e depois os décimos, centésimos e assim por diante: 2,5 é maior que 2,45, porque 2,50 tem 50 centésimos e 2,45 tem 45. Para arredondar, olhamos o algarismo logo à direita da ordem escolhida: se for 5 ou mais, aumentamos 1; se for menor que 5, mantemos. Exemplo: 4 768 arredondado para a centena é 4 800."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Tempos na corrida de 100 metros",
+   "cab": [
+    "Atleta",
+    "Bia",
+    "Caio",
+    "Duda",
+    "Enzo"
+   ],
+   "linhas": [
+    [
+     "Tempo (segundos)",
+     "12,45",
+     "12,4",
+     "12,09",
+     "12,5"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número é maior?",
+   "alternativas": [
+    "45 098",
+    "45 980",
+    "São iguais",
+    "Não dá para comparar"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva em ordem crescente: 3,4; 3,04; 3,44; 3,14.",
+   "linha": true,
+   "resposta": "3,04 < 3,14 < 3,4 < 3,44"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com >, < ou =: 0,7 ___ 0,65",
+   "linha": true,
+   "resposta": "0,7 > 0,65"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número está entre 2,3 e 2,4?",
+   "alternativas": [
+    "2,25",
+    "2,35",
+    "2,45",
+    "2,5"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma reta numérica de 0 a 1 foi dividida em 10 partes iguais. Que número fica na 7ª marca depois do zero?",
+   "linha": true,
+   "resposta": "0,7"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Arredonde 3 482 para a dezena mais próxima.",
+   "alternativas": [
+    "3 400",
+    "3 480",
+    "3 490",
+    "3 500"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Arredonde 3 482 para a centena mais próxima.",
+   "linha": true,
+   "resposta": "3 500"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Arredonde 67 512 para o milhar mais próximo.",
+   "alternativas": [
+    "67 000",
+    "67 500",
+    "68 000",
+    "70 000"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Arredonde 12,68 para o número inteiro mais próximo.",
+   "linha": true,
+   "resposta": "13"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana comprou produtos de R$ 19,90, R$ 30,10 e R$ 49,80. Arredondando cada preço para a dezena mais próxima, quanto ela gastou aproximadamente?",
+   "alternativas": [
+    "Cerca de R$ 80",
+    "Cerca de R$ 90",
+    "Cerca de R$ 100",
+    "Cerca de R$ 120"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe a tabela da corrida. Quem chegou primeiro, ou seja, fez o menor tempo?",
+   "alternativas": [
+    "Bia",
+    "Caio",
+    "Duda",
+    "Enzo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ainda na tabela, escreva os atletas do mais rápido para o mais lento.",
+   "linha": true,
+   "resposta": "Duda (12,09), Caio (12,4), Bia (12,45) e Enzo (12,5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um estádio recebeu 48 763 torcedores e um jornal noticiou \"quase 50 mil pessoas\". Para qual ordem o número foi arredondado?",
+   "alternativas": [
+    "Para a dezena",
+    "Para a centena",
+    "Para o milhar",
+    "Para a dezena de milhar"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o maior número natural que, arredondado para a centena mais próxima, dá 700?",
+   "linha": true,
+   "resposta": "749"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva três números decimais que estejam entre 5,1 e 5,2 e explique como você pensou.",
+   "linhas": 2,
+   "resposta": "Exemplos: 5,12; 5,15 e 5,18. Escrevendo 5,1 como 5,10 e 5,2 como 5,20, fica fácil achar centésimos entre eles."
+  }
+ ]
+}

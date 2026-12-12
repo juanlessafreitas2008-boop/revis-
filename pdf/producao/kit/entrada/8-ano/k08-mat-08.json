@@ -1,0 +1,172 @@
+{
+ "id": "k08-mat-08",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Equação com duas incógnitas e a reta no plano",
+ "resumo": "Encontrar soluções de equações do 1º grau com duas incógnitas e relacioná-las a pontos de uma reta no plano cartesiano.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08MA07"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma equação como x + y = 5 tem duas incógnitas e infinitas soluções. Cada solução é um par ordenado (x, y): (0, 5), (1, 4), (2, 3) e muitos outros, inclusive com decimais e negativos. Quando marcamos todos esses pares no plano cartesiano, os pontos ficam alinhados e formam uma reta. Exemplo: em y = 2x + 1, para x = 0 temos y = 1; para x = 1, y = 3; para x = 2, y = 5."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Alguns pontos da reta y = 2x + 1",
+   "cab": [
+    "x",
+    "-1",
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "linhas": [
+    [
+     "y",
+     "-1",
+     "1",
+     "3",
+     "5",
+     "7"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O par (2, 3) é solução da equação x + y = 5? Justifique.",
+   "linha": true,
+   "resposta": "Sim, porque 2 + 3 = 5."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual par ordenado é solução da equação 2x + y = 10?",
+   "alternativas": [
+    "(3, 4)",
+    "(4, 3)",
+    "(5, 5)",
+    "(2, 4)"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na equação y = 3x - 2, qual é o valor de y quando x = 4?",
+   "linha": true,
+   "resposta": "y = 10"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na equação x - y = 6, qual é o valor de x quando y = -2?",
+   "alternativas": [
+    "8",
+    "-8",
+    "3",
+    "4"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas soluções tem a equação x + y = 8?",
+   "alternativas": [
+    "Infinitas",
+    "Nenhuma",
+    "Uma só",
+    "Exatamente oito"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que ponto a reta y = 2x - 6 corta o eixo x (onde y = 0)?",
+   "linha": true,
+   "resposta": "No ponto (3, 0)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que ponto a reta y = 2x - 6 corta o eixo y (onde x = 0)?",
+   "alternativas": [
+    "(0, 6)",
+    "(-6, 0)",
+    "(0, -6)",
+    "(3, 0)"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete os valores de y na equação y = -x + 4 para x = -1, x = 0, x = 2 e x = 5.",
+   "linha": true,
+   "resposta": "5, 4, 2 e -1"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes pontos pertence à reta y = 2x + 1?",
+   "alternativas": [
+    "(3, 7)",
+    "(7, 3)",
+    "(2, 4)",
+    "(0, 2)"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual quadrante do plano cartesiano fica o ponto (-2, 5)?",
+   "alternativas": [
+    "1º quadrante",
+    "3º quadrante",
+    "2º quadrante",
+    "4º quadrante"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual equação representa a frase \"a soma de dois números é 12\"?",
+   "alternativas": [
+    "x · y = 12",
+    "x - y = 12",
+    "x + y = 12",
+    "x = y + 12"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual deve ser o valor de k para que o ponto (2, k) pertença à reta 3x + 2y = 14?",
+   "linha": true,
+   "resposta": "k = 4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na reta y = 2x + 1, quando x aumenta 1 unidade, o que acontece com y?",
+   "alternativas": [
+    "Aumenta 2 unidades",
+    "Aumenta 1 unidade",
+    "Diminui 2 unidades",
+    "Fica igual"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma festa da escola, o ingresso inteiro custa R$ 20,00 e a meia-entrada custa R$ 10,00. Foram arrecadados R$ 200,00. Escreva uma equação para a situação e dê duas soluções possíveis.",
+   "linhas": 3,
+   "resposta": "20x + 10y = 200, em que x é o número de inteiras e y o de meias. Exemplos de soluções: (5, 10), (8, 4), (10, 0), (0, 20)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que o gráfico da equação x + y = 5 é uma reta.",
+   "linhas": 3,
+   "resposta": "Ao marcar no plano os pares que são soluções, como (0, 5), (1, 4), (2, 3) e (5, 0), todos ficam alinhados. Todas as soluções juntas formam uma reta."
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "id": "k03-mat-03",
+ "colecao": "Kit de atividades",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Quem é maior? Comparar e ordenar números",
+ "resumo": "Comparar números de até quatro algarismos com os sinais >, < e = e colocá-los em ordem.",
+ "tipo": "lista",
+ "bncc": [
+  "EF03MA01"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para comparar dois números, veja primeiro quantos algarismos cada um tem: o que tem mais algarismos é o maior. Se tiverem a mesma quantidade, compare da esquerda para a direita: milhares, depois centenas, dezenas e unidades. Exemplo: 4 382 e 4 328. Os milhares são iguais (4) e as centenas também (3). Nas dezenas, 8 é maior que 2. Então 4 382 > 4 328. Usamos > para \"maior que\", < para \"menor que\" e = para \"igual a\"."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com > ou <:  845 ___ 1 020",
+   "linha": true,
+   "resposta": "<"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com > ou <:  3 506 ___ 3 560",
+   "linha": true,
+   "resposta": "<"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com > ou <:  7 091 ___ 7 019",
+   "linha": true,
+   "resposta": ">"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com > ou <:  2 999 ___ 3 000",
+   "linha": true,
+   "resposta": "<"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o maior número?",
+   "alternativas": [
+    "6 210",
+    "6 120",
+    "6 201",
+    "6 102"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o menor número?",
+   "alternativas": [
+    "1 098",
+    "1 809",
+    "1 089",
+    "1 890"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva em ordem crescente (do menor para o maior): 2 450, 2 045, 2 504, 2 405",
+   "linha": true,
+   "resposta": "2 045, 2 405, 2 450, 2 504"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva em ordem decrescente (do maior para o menor): 5 300, 3 500, 5 030, 3 050",
+   "linha": true,
+   "resposta": "5 300, 5 030, 3 500, 3 050"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Três vilas inventadas: Vila Azul tem 4 870 moradores, Vila Verde tem 4 780 e Vila Rosa tem 4 807. Qual tem mais moradores?",
+   "alternativas": [
+    "Vila Verde",
+    "Vila Rosa",
+    "Vila Azul",
+    "As três têm o mesmo número"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "E qual dessas três vilas tem menos moradores?",
+   "alternativas": [
+    "Vila Azul",
+    "Vila Rosa",
+    "Não dá para saber",
+    "Vila Verde"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número está entre 3 990 e 4 010?",
+   "alternativas": [
+    "3 980",
+    "4 005",
+    "4 100",
+    "4 020"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com os algarismos 5, 2, 8 e 1, sem repetir, qual é o maior número que podemos formar?",
+   "alternativas": [
+    "1 258",
+    "8 512",
+    "5 821",
+    "8 521"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "E qual é o menor número que podemos formar com 5, 2, 8 e 1, sem repetir?",
+   "linha": true,
+   "resposta": "1 258"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descubra o número: ele tem quatro algarismos, está entre 2 000 e 2 100, tem 4 dezenas e termina em 5.",
+   "linha": true,
+   "resposta": "2 045"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lucas disse: \"999 é maior que 5 000, porque 9 é maior que 5\". Ele está certo? Explique.",
+   "linhas": 3,
+   "resposta": "Não. 5 000 é maior, porque tem quatro algarismos (chega aos milhares) e 999 tem só três. Só comparamos o primeiro algarismo quando os números têm a mesma quantidade de algarismos."
+  }
+ ]
+}

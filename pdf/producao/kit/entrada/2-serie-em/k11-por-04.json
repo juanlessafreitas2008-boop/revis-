@@ -1,0 +1,182 @@
+{
+ "id": "k11-por-04",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Português",
+ "faixa": "Português · 2ª série EM",
+ "titulo": "Período composto por coordenação",
+ "resumo": "Reconhecer orações coordenadas assindéticas e sindéticas e o sentido de cada conjunção coordenativa.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13LP08",
+  "EM13LP02"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Período composto é a frase com mais de uma oração, isto é, mais de um verbo. Na coordenação, as orações são independentes sintaticamente: uma não exerce função na outra. Quando estão ligadas só por vírgula, são assindéticas; quando ligadas por conjunção, são sindéticas. Exemplo: “Estudei bastante, mas fiquei nervoso.” São duas orações; a segunda começa com “mas” e é coordenada sindética adversativa, pois expressa oposição."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Orações coordenadas sindéticas",
+   "cab": [
+    "Tipo",
+    "Sentido",
+    "Conjunções"
+   ],
+   "linhas": [
+    [
+     "Aditiva",
+     "Soma",
+     "e, nem, não só... mas também"
+    ],
+    [
+     "Adversativa",
+     "Oposição",
+     "mas, porém, contudo, todavia, entretanto, no entanto"
+    ],
+    [
+     "Alternativa",
+     "Alternância ou exclusão",
+     "ou... ou, ora... ora, quer... quer"
+    ],
+    [
+     "Conclusiva",
+     "Conclusão",
+     "logo, portanto, por isso, pois (depois do verbo)"
+    ],
+    [
+     "Explicativa",
+     "Explicação",
+     "pois (antes do verbo), porque, que"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas orações há em “Abri a janela, olhei a rua e voltei a dormir”?",
+   "linha": true,
+   "resposta": "Três orações."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em “Cheguei, vi, venci”, as orações são:",
+   "alternativas": [
+    "coordenadas sindéticas aditivas",
+    "coordenadas assindéticas",
+    "subordinadas",
+    "absolutas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "“O time jogou bem, porém perdeu.” A segunda oração é coordenada sindética:",
+   "alternativas": [
+    "aditiva",
+    "conclusiva",
+    "adversativa",
+    "explicativa"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "“Choveu a noite toda, por isso o rio subiu.” A segunda oração indica:",
+   "alternativas": [
+    "oposição",
+    "conclusão",
+    "alternância",
+    "adição"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "“Ora ria, ora chorava.” As orações são coordenadas:",
+   "alternativas": [
+    "alternativas",
+    "explicativas",
+    "adversativas",
+    "conclusivas"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "“Leve o guarda-chuva, que vai chover.” A segunda oração é:",
+   "alternativas": [
+    "aditiva",
+    "adversativa",
+    "explicativa",
+    "alternativa"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Classifique a oração “nem saiu de casa” em “Ele não telefonou nem saiu de casa”.",
+   "linha": true,
+   "resposta": "Coordenada sindética aditiva."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual frase “pois” introduz uma conclusão?",
+   "alternativas": [
+    "Volte cedo, pois amanhã há prova.",
+    "Estudou muito; passou, pois, no exame.",
+    "Não grite, pois o bebê dorme.",
+    "Fique, pois está chovendo."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Reescreva “Ela é talentosa, mas é insegura” trocando “mas” por outra conjunção de mesmo sentido.",
+   "linha": true,
+   "resposta": "Exemplos: “Ela é talentosa, porém (contudo, todavia, entretanto, no entanto) é insegura.”"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual conjunção completa com sentido de conclusão: “O ônibus atrasou; ___, perdemos a primeira aula.”",
+   "alternativas": [
+    "porém",
+    "ou",
+    "nem",
+    "portanto"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Compare: “Ele é pobre, mas é honesto” e “Ele é honesto, mas é pobre”. Que diferença de sentido a ordem das orações provoca?",
+   "linhas": 2,
+   "resposta": "A oração depois do “mas” recebe mais peso. Na primeira, destaca-se a honestidade (visão positiva); na segunda, destaca-se a pobreza (visão negativa)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Una as orações com a conjunção adequada e classifique a coordenada: “Treinei a semana inteira.” / “Não consegui o primeiro lugar.”",
+   "linhas": 2,
+   "resposta": "Exemplo: “Treinei a semana inteira, mas não consegui o primeiro lugar.” Coordenada sindética adversativa."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em “Não só estuda, mas também trabalha”, que sentido tem a correlação “não só... mas também”?",
+   "linha": true,
+   "resposta": "Sentido de adição (coordenação aditiva), com ênfase."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que dizemos que as orações coordenadas são sintaticamente independentes?",
+   "linhas": 2,
+   "resposta": "Porque nenhuma delas exerce função sintática (sujeito, objeto, adjunto etc.) na outra; cada uma tem estrutura completa, ainda que se relacionem pelo sentido."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva um período com uma coordenada explicativa sobre o uso do celular na escola.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: “Guarde o celular durante a aula, pois ele tira a atenção.”"
+  }
+ ]
+}

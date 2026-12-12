@@ -1,0 +1,153 @@
+{
+ "id": "k09-mat-10",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Equações do 2º grau: fatoração e fórmula resolutiva",
+ "resumo": "Resolver equações do 2º grau completas e incompletas por fatoração e pela fórmula resolutiva.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF09MA09"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma equação do 2º grau tem a forma ax² + bx + c = 0, com a diferente de zero. Muitas delas podem ser resolvidas por fatoração, usando uma ideia simples: se um produto é zero, pelo menos um dos fatores é zero. Exemplo: x² - 5x = 0. Colocando x em evidência, x(x - 5) = 0. Então x = 0 ou x - 5 = 0, ou seja, x = 5. As raízes são 0 e 5. Confira: 5² - 5 · 5 = 25 - 25 = 0."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Equações incompletas"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Como resolver cada tipo",
+   "cab": [
+    "Tipo",
+    "Exemplo",
+    "Solução"
+   ],
+   "linhas": [
+    [
+     "Sem o termo em x (b = 0)",
+     "x² - 49 = 0",
+     "x² = 49, então x = 7 ou x = -7"
+    ],
+    [
+     "Sem o termo independente (c = 0)",
+     "x² + 3x = 0",
+     "x(x + 3) = 0, então x = 0 ou x = -3"
+    ],
+    [
+     "Trinômio quadrado perfeito",
+     "x² - 8x + 16 = 0",
+     "(x - 4)² = 0, então x = 4"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Equações completas: a fórmula resolutiva"
+  },
+  {
+   "t": "passos",
+   "titulo": "Resolvendo x² - 7x + 10 = 0",
+   "itens": [
+    "Identifique os coeficientes: a = 1, b = -7 e c = 10.",
+    "Calcule o discriminante: Δ = b² - 4ac = 49 - 40 = 9.",
+    "Use a fórmula x = (-b ± √Δ) / 2a: x = (7 ± 3) / 2.",
+    "As raízes são x = 10/2 = 5 e x = 4/2 = 2."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "O que o Δ (delta) indica",
+   "itens": [
+    "Δ > 0: a equação tem duas raízes reais diferentes.",
+    "Δ = 0: a equação tem uma única raiz real (duas raízes iguais).",
+    "Δ < 0: a equação não tem raiz real."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: x² - 36 = 0.",
+   "linha": true,
+   "resposta": "x = 6 ou x = -6"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são as raízes de x² - 7x = 0?",
+   "alternativas": [
+    "0 e -7",
+    "0 e 7",
+    "7 e -7",
+    "Só 7"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 3x² - 12 = 0.",
+   "linha": true,
+   "resposta": "x = 2 ou x = -2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são as raízes de (x - 2)(x + 5) = 0?",
+   "alternativas": [
+    "-2 e 5",
+    "2 e 5",
+    "-2 e -5",
+    "2 e -5"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva por fatoração: x² + 6x + 9 = 0.",
+   "linha": true,
+   "resposta": "(x + 3)² = 0, então x = -3"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o valor do discriminante Δ da equação x² - 5x + 6 = 0?",
+   "alternativas": [
+    "1",
+    "11",
+    "49",
+    "-1"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: x² - 5x + 6 = 0.",
+   "linha": true,
+   "resposta": "x = 2 ou x = 3"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva pela fórmula resolutiva: 2x² + 3x - 2 = 0.",
+   "linha": true,
+   "resposta": "Δ = 9 + 16 = 25; x = (-3 ± 5)/4; x = 1/2 ou x = -2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sobre a equação x² + 2x + 5 = 0, é correto afirmar que:",
+   "alternativas": [
+    "tem duas raízes reais diferentes",
+    "tem uma única raiz real",
+    "não tem raiz real, pois Δ = -16",
+    "tem raízes 1 e 5"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma equação do 2º grau cujas raízes sejam 1 e 4. Explique como você pensou.",
+   "linhas": 3,
+   "resposta": "Por exemplo, (x - 1)(x - 4) = 0, que desenvolvida dá x² - 5x + 4 = 0. Se um dos fatores for zero, x vale 1 ou 4."
+  }
+ ]
+}

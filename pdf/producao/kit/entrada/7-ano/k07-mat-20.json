@@ -1,0 +1,171 @@
+{
+ "id": "k07-mat-20",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Circunferência, compasso e o número pi",
+ "resumo": "Reconhecer a circunferência como lugar geométrico, usar raio e diâmetro e calcular o comprimento da circunferência com o número pi.",
+ "tipo": "lista",
+ "bncc": [
+  "EF07MA22",
+  "EF07MA33"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Circunferência é o conjunto de todos os pontos de um plano que estão à mesma distância de um ponto, o centro. Essa distância é o raio. O diâmetro passa pelo centro e mede dois raios. Ao dividir o comprimento de qualquer circunferência pelo seu diâmetro, obtemos sempre o mesmo número, chamado pi (π), que vale aproximadamente 3,14. Assim, o comprimento é C = π × diâmetro. Exemplo: raio 5 cm, diâmetro 10 cm, C ≈ 3,14 × 10 = 31,4 cm."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Medindo objetos redondos (dados de um exercício)",
+   "cab": [
+    "Objeto",
+    "Contorno (cm)",
+    "Diâmetro (cm)",
+    "Contorno ÷ diâmetro"
+   ],
+   "linhas": [
+    [
+     "Tampa",
+     "31,4",
+     "10",
+     "3,14"
+    ],
+    [
+     "Prato",
+     "75,4",
+     "24",
+     "cerca de 3,14"
+    ],
+    [
+     "Roda de bicicleta",
+     "188,4",
+     "60",
+     "3,14"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma circunferência tem raio de 7 cm. Quanto mede o diâmetro?",
+   "linha": true,
+   "resposta": "14 cm."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é uma circunferência?",
+   "alternativas": [
+    "O conjunto dos pontos de um plano que estão à mesma distância de um ponto, o centro",
+    "A região inteira dentro de um círculo",
+    "O segmento que passa pelo centro",
+    "A metade de um círculo"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando π ≈ 3,14, calcule o comprimento de uma circunferência de diâmetro 20 cm.",
+   "linha": true,
+   "resposta": "62,8 cm."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando π ≈ 3,14, calcule o comprimento de uma circunferência de raio 3 m.",
+   "linha": true,
+   "resposta": "18,84 m."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma roda com 50 cm de diâmetro dá uma volta completa. Quanto ela anda? (Use π ≈ 3,14.)",
+   "alternativas": [
+    "50 cm",
+    "100 cm",
+    "157 cm",
+    "78,5 cm"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas voltas a roda da questão anterior dá para andar 314 m?",
+   "linha": true,
+   "resposta": "200 voltas (314 m = 31 400 cm e 31 400 ÷ 157 = 200)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao dividir o comprimento de qualquer circunferência pelo seu diâmetro, obtemos sempre aproximadamente:",
+   "alternativas": [
+    "2",
+    "3,14",
+    "6,28",
+    "um valor que depende do tamanho"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma circunferência tem 12,56 cm de comprimento. Quanto medem o diâmetro e o raio? (Use π ≈ 3,14.)",
+   "linha": true,
+   "resposta": "Diâmetro de 4 cm e raio de 2 cm."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma cabra está presa a uma estaca por uma corda de 4 m. Os pontos mais distantes que ela alcança formam:",
+   "alternativas": [
+    "um quadrado de lado 4 m",
+    "uma circunferência de raio 4 m",
+    "uma circunferência de raio 8 m",
+    "uma reta de 4 m"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A prefeitura quer construir um posto de saúde a exatamente 2 km de uma praça. Onde estão todos os lugares possíveis?",
+   "linhas": 2,
+   "resposta": "Em qualquer ponto da circunferência com centro na praça e raio de 2 km."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pista circular tem 50 m de raio. Quanto mede, aproximadamente, uma volta? (Use π ≈ 3,14.)",
+   "alternativas": [
+    "100 m",
+    "157 m",
+    "314 m",
+    "628 m"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na pista da questão anterior, quantas voltas completas é preciso dar para correr pelo menos 1 km?",
+   "linha": true,
+   "resposta": "4 voltas (3 voltas dão 942 m, que não chegam a 1 000 m)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O matemático grego Arquimedes mostrou que π é um pouco menor que 22/7. Na forma decimal, 22/7 é aproximadamente:",
+   "alternativas": [
+    "3,14",
+    "2,2",
+    "3,7",
+    "7,22"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique como usar um barbante e uma régua para encontrar um valor aproximado de π com uma lata.",
+   "linhas": 3,
+   "resposta": "Contorno a lata com o barbante e meço o comprimento dele na régua. Depois meço o diâmetro da lata. Divido o comprimento do contorno pelo diâmetro: o resultado fica perto de 3,14."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Paulo mediu uma tampa: contorno de 25 cm e diâmetro de 8 cm. Dividindo, achou 3,125. Por que não deu 3,14?",
+   "linhas": 2,
+   "resposta": "Porque toda medida feita com régua e barbante é aproximada. Pequenos erros ao medir mudam um pouco o resultado."
+  }
+ ]
+}

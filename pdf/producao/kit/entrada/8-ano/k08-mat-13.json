@@ -1,0 +1,170 @@
+{
+ "id": "k08-mat-13",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Grandezas diretamente e inversamente proporcionais",
+ "resumo": "Reconhecer se duas grandezas variam de forma direta, inversa ou não proporcional e representar essa relação por fórmula e gráfico.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF08MA12"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Duas grandezas são diretamente proporcionais quando, ao dobrar uma, a outra também dobra; a razão entre elas é constante e vale y = k · x. São inversamente proporcionais quando, ao dobrar uma, a outra cai pela metade; o produto é constante e vale x · y = k. Exemplo: se 1 kg de arroz custa R$ 6,00, 3 kg custam R$ 18,00. O preço é diretamente proporcional ao peso: y = 6x."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Diretamente proporcionais: litros e preço (R$ 6,00 o litro)",
+   "cab": [
+    "Litros",
+    "1",
+    "2",
+    "5",
+    "10"
+   ],
+   "linhas": [
+    [
+     "Preço (R$)",
+     "6",
+     "12",
+     "30",
+     "60"
+    ]
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Inversamente proporcionais: viagem de 120 km",
+   "cab": [
+    "Velocidade (km/h)",
+    "40",
+    "60",
+    "120"
+   ],
+   "linhas": [
+    [
+     "Tempo (h)",
+     "3",
+     "2",
+     "1"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Como reconhecer"
+  },
+  {
+   "t": "lista",
+   "titulo": "Perguntas que ajudam",
+   "itens": [
+    "Se uma grandeza dobra, a outra dobra? Então pode ser direta. Confira se a divisão y : x dá sempre o mesmo número.",
+    "Se uma grandeza dobra, a outra cai pela metade? Então pode ser inversa. Confira se a multiplicação x · y dá sempre o mesmo número.",
+    "Se nenhuma das duas contas dá um valor constante, as grandezas não são proporcionais."
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "No plano cartesiano",
+   "paragrafos": [
+    "Grandezas diretamente proporcionais formam pontos sobre uma reta que passa pela origem (0, 0).",
+    "Grandezas inversamente proporcionais formam uma curva que vai se aproximando dos eixos sem tocá-los."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como variam a quantidade de pães comprados e o valor pago (todos com o mesmo preço)?",
+   "alternativas": [
+    "Inversamente proporcionais",
+    "Não são proporcionais",
+    "Sempre iguais",
+    "Diretamente proporcionais"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pedreiros com o mesmo ritmo vão construir um muro. Como variam o número de pedreiros e o tempo da obra?",
+   "alternativas": [
+    "Diretamente proporcionais",
+    "Não são proporcionais",
+    "Sempre iguais",
+    "Inversamente proporcionais"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como variam a idade e a altura de uma pessoa?",
+   "alternativas": [
+    "Diretamente proporcionais",
+    "Inversamente proporcionais",
+    "A altura dobra quando a idade dobra",
+    "Não são proporcionais"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na tabela, x vale 2, 4 e 6, e y vale 5, 10 e 15. Escreva a fórmula que relaciona y e x.",
+   "linha": true,
+   "resposta": "y = 2,5x"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando a tabela da viagem de 120 km, quanto tempo leva a viagem a 80 km/h?",
+   "linha": true,
+   "resposta": "1,5 hora (1 hora e 30 minutos)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o gráfico de duas grandezas diretamente proporcionais?",
+   "alternativas": [
+    "Uma curva que se aproxima dos eixos",
+    "Uma reta que não passa pela origem",
+    "Uma reta que passa pela origem",
+    "Pontos sem nenhuma ordem"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na tabela, x vale 1, 2, 3 e 4, e y vale 3, 6, 10 e 12. As grandezas são diretamente proporcionais? Justifique.",
+   "linhas": 3,
+   "resposta": "Não. As divisões y : x dão 3, 3, 3,33... e 3. Como não são todas iguais (10 : 3 não dá 3), as grandezas não são proporcionais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Seis torneiras iguais enchem um tanque em 4 horas. Em quanto tempo 8 dessas torneiras encheriam o mesmo tanque?",
+   "linha": true,
+   "resposta": "3 horas (6 · 4 = 8 · 3)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em y = k · x, temos y = 21 quando x = 3. Qual é o valor de k?",
+   "alternativas": [
+    "18",
+    "7",
+    "24",
+    "63"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma conta de luz tem taxa fixa de R$ 20,00 mais R$ 0,80 por kWh. O valor da conta é diretamente proporcional ao consumo? Explique.",
+   "linhas": 3,
+   "resposta": "Não. Por causa da taxa fixa, se o consumo dobrar, a conta não dobra. Exemplo: 100 kWh dá R$ 100,00 e 200 kWh dá R$ 180,00."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dê um exemplo do dia a dia de duas grandezas inversamente proporcionais.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: número de pessoas que dividem uma conta e o valor que cada uma paga."
+  }
+ ]
+}

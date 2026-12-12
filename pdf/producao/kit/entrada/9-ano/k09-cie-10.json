@@ -1,0 +1,171 @@
+{
+ "id": "k09-cie-10",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 9º ano",
+ "titulo": "As leis de Mendel em cruzamentos",
+ "resumo": "Usar as ideias de Mendel sobre fatores hereditários e o quadro de cruzamentos para prever descendentes.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09CI09"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Gregor Mendel, um monge que viveu no século XIX, estudou ervilhas e percebeu que cada característica é determinada por um par de fatores (hoje chamados genes), um vindo de cada pai. Esses fatores se separam na formação dos gametas: cada gameta leva só um deles. Um fator pode ser dominante (A) e se manifestar mesmo com um só, ou recessivo (a), que só aparece em dupla (aa). Exemplo nas ervilhas: semente amarela (V) domina a verde (v). Cruzando Vv com Vv, temos 1 VV, 2 Vv e 1 vv: 3 amarelas para 1 verde."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Quadro do cruzamento Vv x Vv",
+   "cab": [
+    "Gametas",
+    "V",
+    "v"
+   ],
+   "linhas": [
+    [
+     "V",
+     "VV (amarela)",
+     "Vv (amarela)"
+    ],
+    [
+     "v",
+     "Vv (amarela)",
+     "vv (verde)"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com qual planta Mendel fez seus experimentos mais famosos?",
+   "alternativas": [
+    "Feijão",
+    "Milho",
+    "Ervilha",
+    "Rosa"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se escreve o genótipo de um indivíduo homozigoto dominante para o gene A?",
+   "linha": true,
+   "resposta": "AA"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um indivíduo heterozigoto tem o genótipo:",
+   "alternativas": [
+    "AA, com dois fatores dominantes",
+    "aa, com dois fatores recessivos",
+    "Aa, com um fator de cada tipo",
+    "A, com um só fator"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "No cruzamento Aa x Aa, qual é a probabilidade de nascer um descendente aa?",
+   "linha": true,
+   "resposta": "1/4 (25%)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No cruzamento Vv x Vv, qual é a proporção esperada de sementes amarelas para verdes?",
+   "alternativas": [
+    "1 : 1",
+    "3 : 1",
+    "1 : 3",
+    "2 : 2"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cruzando uma planta VV com uma vv, como serão os descendentes?",
+   "alternativas": [
+    "Todos Vv, com sementes amarelas",
+    "Metade amarela e metade verde",
+    "Todos vv, com sementes verdes",
+    "3 amarelas para 1 verde"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais genótipos aparecem no cruzamento Aa x aa e em que proporção?",
+   "linha": true,
+   "resposta": "1/2 Aa e 1/2 aa (50% de cada)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma ervilha de semente verde tem qual genótipo?",
+   "linha": true,
+   "resposta": "vv (homozigoto recessivo)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais gametas uma planta Aa pode formar?",
+   "alternativas": [
+    "Apenas gametas com o fator A",
+    "Apenas gametas com o fator recessivo",
+    "Gametas com os dois fatores juntos, Aa",
+    "Gametas com A ou com a, um fator em cada"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença entre genótipo e fenótipo?",
+   "alternativas": [
+    "São a mesma coisa",
+    "Genótipo é a característica que se vê; fenótipo são os genes",
+    "Genótipo são os genes do indivíduo; fenótipo é a característica que se manifesta",
+    "Genótipo é só dos animais e fenótipo só das plantas"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um cruzamento Vv x Vv gerou 400 sementes. Quantas devem ser amarelas, aproximadamente?",
+   "linha": true,
+   "resposta": "Cerca de 300."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para saber se uma ervilha amarela é VV ou Vv, o melhor é cruzá-la com uma planta:",
+   "alternativas": [
+    "vv, de semente verde",
+    "VV, homozigota amarela",
+    "Vv, heterozigota amarela",
+    "de outra espécie"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "A primeira lei de Mendel diz que:",
+   "alternativas": [
+    "os fatores de um par se separam na formação dos gametas",
+    "todas as características são dominantes",
+    "os filhos são sempre iguais aos pais",
+    "os gametas têm os dois fatores do par"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas plantas de semente amarela foram cruzadas e nasceram algumas plantas de semente verde. O que se pode concluir sobre o genótipo das duas plantas? Explique.",
+   "linhas": 3,
+   "resposta": "As duas são heterozigotas (Vv). Para nascer uma planta vv, cada pai precisa ter passado um fator v; como os pais são amarelos, cada um tem também um V."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O albinismo é uma característica recessiva. Um casal sem albinismo teve um filho albino. Qual é o genótipo dos pais e qual era a chance de isso acontecer?",
+   "linhas": 3,
+   "resposta": "Os dois pais são heterozigotos (Aa). No cruzamento Aa x Aa, a chance de um filho aa (albino) é de 1/4, ou 25%."
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "k08-mat-04",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Princípio multiplicativo: contando possibilidades",
+ "resumo": "Contar combinações, senhas, trajetos e arrumações usando o princípio multiplicativo e a árvore de possibilidades.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08MA03"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando uma escolha é feita em etapas, multiplicamos o número de opções de cada etapa. Esse é o princípio multiplicativo. Exemplo: Carla tem 3 camisetas e 4 bermudas. Para montar uma roupa, ela escolhe 1 camiseta (3 opções) e depois 1 bermuda (4 opções). São 3 · 4 = 12 roupas diferentes. Atenção: se um item não pode se repetir, o número de opções diminui a cada etapa."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma sorveteria tem 4 sabores de sorvete e 3 tipos de cobertura. Quantas combinações de 1 sabor e 1 cobertura são possíveis?",
+   "linha": true,
+   "resposta": "12 combinações (4 · 3)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para o lanche, Bruno pode escolher entre 3 tipos de pão, 2 recheios e 2 sucos. Quantos lanches diferentes ele pode montar?",
+   "alternativas": [
+    "7",
+    "6",
+    "12",
+    "24"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas senhas de 3 algarismos (de 0 a 9) podem ser formadas se os algarismos puderem se repetir?",
+   "alternativas": [
+    "720",
+    "30",
+    "999",
+    "1 000"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "E se os 3 algarismos da senha tiverem que ser diferentes, quantas senhas são possíveis?",
+   "linha": true,
+   "resposta": "720 senhas (10 · 9 · 8)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um código é formado por 2 letras (entre 26) seguidas de 1 algarismo (entre 10). Quantos códigos diferentes existem?",
+   "alternativas": [
+    "6 760",
+    "520",
+    "676",
+    "62"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Da cidade A para a cidade B há 3 estradas, e da cidade B para a cidade C há 4 estradas. De quantas maneiras é possível ir de A até C passando por B?",
+   "linha": true,
+   "resposta": "12 maneiras (3 · 4)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na situação anterior, uma pessoa vai de A até C e volta para A, sem usar na volta nenhuma estrada que usou na ida. Quantos trajetos de ida e volta são possíveis?",
+   "linhas": 3,
+   "resposta": "Ida: 3 · 4 = 12. Volta: 3 · 2 = 6 (sobra 1 estrada a menos em cada trecho). Total: 12 · 6 = 72 trajetos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Anagramas são palavras formadas trocando a ordem das letras. Quantos anagramas tem a palavra AMOR?",
+   "alternativas": [
+    "4",
+    "16",
+    "12",
+    "24"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos anagramas da palavra LIVRO começam com a letra L?",
+   "linha": true,
+   "resposta": "24 (4 · 3 · 2 · 1)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos números de 3 algarismos diferentes podem ser formados com os algarismos 1, 2, 3, 4 e 5?",
+   "alternativas": [
+    "125",
+    "60",
+    "15",
+    "20"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Desses números de 3 algarismos diferentes formados com 1, 2, 3, 4 e 5, quantos são pares?",
+   "linha": true,
+   "resposta": "24 (o último algarismo é 2 ou 4: 2 · 4 · 3 = 24)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma turma com 8 candidatos vai escolher um presidente e um vice, que devem ser pessoas diferentes. Quantos resultados são possíveis?",
+   "alternativas": [
+    "64",
+    "16",
+    "56",
+    "15"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma corrida com 6 atletas, de quantas maneiras pode ser formado o pódio com 1º, 2º e 3º lugares?",
+   "linha": true,
+   "resposta": "120 maneiras (6 · 5 · 4)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma moeda é lançada 3 vezes seguidas. Quantas sequências de resultados (cara ou coroa) são possíveis?",
+   "alternativas": [
+    "6",
+    "3",
+    "8",
+    "9"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Maria tem 2 camisetas (azul e branca) e 3 calçados (tênis, sandália e chinelo). Escreva todas as combinações possíveis.",
+   "linhas": 3,
+   "resposta": "Azul e tênis; azul e sandália; azul e chinelo; branca e tênis; branca e sandália; branca e chinelo. São 6 combinações."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente um problema de contagem que seja resolvido com a conta 5 · 3 · 2 e dê a resposta.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: 5 sabores de pizza, 3 bordas e 2 tamanhos. O resultado é 30."
+  }
+ ]
+}

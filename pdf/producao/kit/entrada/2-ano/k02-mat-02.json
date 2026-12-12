@@ -1,0 +1,163 @@
+{
+ "id": "k02-mat-02",
+ "colecao": "Kit de atividades",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2º ano",
+ "titulo": "Dezenas e unidades: o valor de cada algarismo",
+ "resumo": "Entender que 10 unidades formam 1 dezena e que o valor do algarismo depende da posição em que ele está.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF02MA01",
+  "EF02MA04"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando contamos muitas coisas, juntamos de 10 em 10. Um grupo de 10 unidades forma 1 DEZENA. Exemplo: o número 34 tem 3 dezenas e 4 unidades. 3 dezenas são 30. Então 34 = 30 + 4. A POSIÇÃO do algarismo muda o seu valor: em 34, o 3 vale 30. Em 43, o 3 vale só 3."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Juntando de 10 em 10"
+  },
+  {
+   "t": "texto",
+   "titulo": "Palitos amarrados",
+   "paragrafos": [
+    "Imagine 10 palitos de sorvete presos com um elástico. Esse montinho é 1 dezena.",
+    "Se você tem 2 montinhos e mais 5 palitos soltos, você tem 2 dezenas e 5 unidades. Isso é 20 + 5, ou seja, 25 palitos.",
+    "O algarismo da ESQUERDA mostra as dezenas. O algarismo da DIREITA mostra as unidades."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Quadro de valor",
+   "cab": [
+    "Número",
+    "Dezenas",
+    "Unidades",
+    "Decomposição"
+   ],
+   "linhas": [
+    [
+     "25",
+     "2",
+     "5",
+     "20 + 5"
+    ],
+    [
+     "48",
+     "4",
+     "8",
+     "40 + 8"
+    ],
+    [
+     "60",
+     "6",
+     "0",
+     "60 + 0"
+    ],
+    [
+     "97",
+     "9",
+     "7",
+     "90 + 7"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "O papel do ZERO"
+  },
+  {
+   "t": "lista",
+   "titulo": "Lembre",
+   "itens": [
+    "O zero mostra que não há unidades soltas: 60 são 6 dezenas e nenhuma unidade.",
+    "60 é diferente de 6: o zero empurra o 6 para a casa das dezenas.",
+    "10 dezenas formam 100, que é 1 CENTENA."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas unidades formam 1 dezena?",
+   "alternativas": [
+    "5",
+    "10",
+    "100"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "3 dezenas e 5 unidades formam o número:",
+   "linha": true,
+   "resposta": "35"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Decomponha: 82 = ___ + ___",
+   "linha": true,
+   "resposta": "80 + 2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No número 57, quanto vale o algarismo 5?",
+   "alternativas": [
+    "5",
+    "50",
+    "57"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número tem 6 dezenas e NENHUMA unidade?",
+   "alternativas": [
+    "60",
+    "6",
+    "66"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas dezenas há no número 90?",
+   "linha": true,
+   "resposta": "9 dezenas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual número o algarismo 4 vale 40?",
+   "alternativas": [
+    "14",
+    "74",
+    "48"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que 6 e 60 são números diferentes.",
+   "linhas": 2,
+   "resposta": "No 60, o 6 está na casa das dezenas e vale 60. O zero mostra que não há unidades. O 6 sozinho vale só 6 unidades."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lucas tem 4 pacotes com 10 balas e mais 3 balas soltas. Quantas balas ele tem?",
+   "alternativas": [
+    "7",
+    "43",
+    "34"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o número que tem 2 dezenas e 9 unidades. Depois, escreva o número que tem 9 dezenas e 2 unidades.",
+   "linha": true,
+   "resposta": "29 e 92"
+  }
+ ]
+}

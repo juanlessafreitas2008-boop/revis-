@@ -1,0 +1,186 @@
+{
+ "id": "k02-mat-20",
+ "colecao": "Kit de atividades",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2º ano",
+ "titulo": "Direita, esquerda, frente e atrás",
+ "resumo": "Localizar pessoas e objetos usando pontos de referência e indicar mudanças de direção.",
+ "tipo": "lista",
+ "bncc": [
+  "EF02MA12"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para dizer onde algo está, usamos um PONTO DE REFERÊNCIA. Exemplo: a mochila está EMBAIXO da mesa. A mesa é a referência. Também usamos DIREITA e ESQUERDA, FRENTE e ATRÁS, EM CIMA e EMBAIXO, PERTO e LONGE. Quando viramos para a direita ou para a esquerda, mudamos de DIREÇÃO."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Fila do lanche: Ana é a primeira, lá na frente",
+   "cab": [
+    "1º",
+    "2º",
+    "3º",
+    "4º",
+    "5º"
+   ],
+   "linhas": [
+    [
+     "Ana",
+     "Beto",
+     "Cris",
+     "Duda",
+     "Enzo"
+    ]
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Estante da sala, vista de frente",
+   "cab": [
+    "Prateleira",
+    "Esquerda",
+    "Meio",
+    "Direita"
+   ],
+   "linhas": [
+    [
+     "De cima",
+     "livros",
+     "bola",
+     "boneca"
+    ],
+    [
+     "De baixo",
+     "caixa de lápis",
+     "jogo",
+     "carrinho"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na fila, quem está NA FRENTE de Beto?",
+   "alternativas": [
+    "Ana",
+    "Cris",
+    "Enzo"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem está ATRÁS de Duda?",
+   "alternativas": [
+    "Cris",
+    "Enzo",
+    "Ana"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem está ENTRE Beto e Duda?",
+   "linha": true,
+   "resposta": "Cris"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem é o último da fila?",
+   "alternativas": [
+    "Ana",
+    "Duda",
+    "Enzo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas crianças estão atrás de Cris?",
+   "linha": true,
+   "resposta": "2 crianças: Duda e Enzo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na estante, o que está EM CIMA do jogo?",
+   "alternativas": [
+    "carrinho",
+    "bola",
+    "livros"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que está à DIREITA da bola?",
+   "linha": true,
+   "resposta": "A boneca."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que está EMBAIXO dos livros?",
+   "alternativas": [
+    "jogo",
+    "boneca",
+    "caixa de lápis"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que está à ESQUERDA do carrinho?",
+   "linha": true,
+   "resposta": "O jogo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lia está de frente para o quadro e vira para a direita. O que mudou?",
+   "alternativas": [
+    "A direção para onde ela olha",
+    "A cor da roupa dela",
+    "O tamanho dela"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase usa um ponto de referência?",
+   "alternativas": [
+    "O gato é bonito.",
+    "O gato está embaixo da cama.",
+    "O gato tem 3 anos."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pedro está de frente para Sara e levanta a mão DIREITA. Para Sara, essa mão aparece de que lado?",
+   "alternativas": [
+    "Do lado direito dela",
+    "Do lado esquerdo dela",
+    "Em cima da cabeça dela"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na fila do lanche, Enzo passou para a frente de Ana. Quem é o primeiro agora?",
+   "linha": true,
+   "resposta": "Enzo"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Diga onde você senta na sala de aula usando duas referências, como perto da janela ou atrás de um colega.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Espera-se o uso de duas referências, como perto, longe, na frente, atrás, à direita ou à esquerda."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva um caminho da sua sala até o banheiro da escola usando: siga em frente, vire à direita, vire à esquerda.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se que a criança use as palavras de direção na ordem certa do caminho."
+  }
+ ]
+}

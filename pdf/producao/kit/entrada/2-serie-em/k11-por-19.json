@@ -1,0 +1,189 @@
+{
+ "id": "k11-por-19",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Português",
+ "faixa": "Português · 2ª série EM",
+ "titulo": "Concordância verbal e nominal",
+ "resumo": "Aplicar as regras de concordância verbal e nominal, com atenção aos casos que mais geram dúvida.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13LP08",
+  "EM13LP15"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Concordância verbal: o verbo concorda em número e pessoa com o sujeito. Concordância nominal: artigos, adjetivos, pronomes e numerais concordam em gênero e número com o substantivo. Alguns casos exigem atenção. O verbo “haver” no sentido de existir e o verbo “fazer” indicando tempo são impessoais: ficam no singular. Exemplo: “Houve muitos problemas” (e não “houveram”). Já “existir” concorda normalmente: “Existem muitos problemas”."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Casos que geram dúvida",
+   "cab": [
+    "Caso",
+    "Forma de acordo com a norma-padrão"
+   ],
+   "linhas": [
+    [
+     "Haver = existir",
+     "Havia vários alunos na sala."
+    ],
+    [
+     "Fazer indicando tempo",
+     "Faz dois anos que me mudei."
+    ],
+    [
+     "Voz passiva sintética",
+     "Vendem-se casas."
+    ],
+    [
+     "Sujeito indeterminado com “se”",
+     "Precisa-se de vendedores."
+    ],
+    [
+     "Meio (advérbio = um pouco)",
+     "Ela está meio cansada."
+    ],
+    [
+     "Anexo, obrigado (adjetivos)",
+     "Seguem anexas as fotos. Muito obrigada, disse Lúcia."
+    ],
+    [
+     "Menos",
+     "Invariável: menos pessoas (nunca “menas”)."
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase está de acordo com a norma-padrão?",
+   "alternativas": [
+    "Houveram muitas reclamações.",
+    "Haviam muitas reclamações.",
+    "Hão muitas reclamações ontem.",
+    "Houve muitas reclamações."
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: “___ três semanas que não chove.”",
+   "alternativas": [
+    "Faz",
+    "Fazem",
+    "Fazemos",
+    "Fizeram"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase segue a norma-padrão?",
+   "alternativas": [
+    "Alugam-se apartamentos.",
+    "Aluga-se apartamentos.",
+    "Alugam-se de apartamentos.",
+    "Aluga-se os apartamentos."
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Corrija, se necessário: “Precisam-se de professores.”",
+   "linha": true,
+   "resposta": "“Precisa-se de professores.” (sujeito indeterminado; o verbo fica no singular)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: “Já ___ dez horas quando ela chegou.”",
+   "alternativas": [
+    "era",
+    "foi",
+    "eram",
+    "é"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Corrija: “Faltou dois alunos na apresentação.”",
+   "linha": true,
+   "resposta": "“Faltaram dois alunos na apresentação.” (o sujeito “dois alunos” está no plural)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "“Ela ficou ___ preocupada com a notícia.” Complete com a forma adequada:",
+   "alternativas": [
+    "meia",
+    "meio",
+    "meios",
+    "meias"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase está correta?",
+   "alternativas": [
+    "Os documentos segue anexo.",
+    "Os documentos seguem anexa.",
+    "Os documentos seguem anexos.",
+    "Os documentos seguem anexas."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma moça agradece a um favor. Ela deve dizer “Muito obrigado” ou “Muito obrigada”? Por quê?",
+   "linha": true,
+   "resposta": "“Muito obrigada”, porque “obrigado” é adjetivo e concorda com quem fala (feminino)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: “Havia ___ pessoas do que no ano passado.”",
+   "alternativas": [
+    "menos",
+    "menas",
+    "meno",
+    "menores de"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Corrija: “É proibida entrada de animais.”",
+   "linha": true,
+   "resposta": "“É proibido entrada de animais” ou “É proibida a entrada de animais” (com artigo, o adjetivo concorda)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "“Comprei ___ livros para a pesquisa.” Qual forma está adequada quando a palavra significa “muitos”?",
+   "alternativas": [
+    "bastante",
+    "bastanta",
+    "bastantes",
+    "bastantas"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que “Existem soluções” está correto e “Existe soluções” não está.",
+   "linhas": 2,
+   "resposta": "Porque “existir” é verbo pessoal: “soluções” é o sujeito, está no plural, e o verbo deve concordar com ele."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na frase “A maioria dos estudantes votou” e “A maioria dos estudantes votaram”, as duas formas são aceitas. Explique o motivo.",
+   "linhas": 2,
+   "resposta": "Com expressões partitivas como “a maioria de”, o verbo pode concordar com o núcleo “maioria” (singular) ou com o termo “estudantes” (plural)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Reescreva corretamente o aviso: “Aluga-se salas comerciais. Haviam três disponíveis, mas sobrou só uma.”",
+   "linhas": 2,
+   "resposta": "“Alugam-se salas comerciais. Havia três disponíveis, mas sobrou só uma.”"
+  }
+ ]
+}

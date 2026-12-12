@@ -1,0 +1,175 @@
+{
+ "id": "k12-cie-19",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Química: eletrólise e suas aplicações",
+ "resumo": "Entender a eletrólise ígnea e aquosa, prever os produtos nos eletrodos, calcular massas pela lei de Faraday e conhecer usos industriais.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT107",
+  "EM13CNT307"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Na pilha, uma reação espontânea produz corrente. Na eletrólise acontece o contrário: uma corrente elétrica externa força uma reação que não ocorreria sozinha. No cátodo (polo negativo) ocorre redução; no ânodo (polo positivo), oxidação. A carga é Q = i × t, e 1 mol de elétrons carrega cerca de 96 500 C. Exemplo: uma corrente de 9,65 A durante 1 000 s leva Q = 9 650 C, ou 0,1 mol de elétrons. Como Cu²⁺ precisa de 2 elétrons, depositam-se 0,05 mol de cobre: 0,05 × 63,5 = 3,175 g."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Eletrólise do cloreto de sódio",
+   "cab": [
+    "Tipo",
+    "No cátodo (-)",
+    "No ânodo (+)",
+    "Também se forma"
+   ],
+   "linhas": [
+    [
+     "Ígnea (NaCl fundido)",
+     "sódio metálico (Na)",
+     "gás cloro (Cl₂)",
+     "nada mais"
+    ],
+    [
+     "Aquosa (NaCl em água)",
+     "gás hidrogênio (H₂)",
+     "gás cloro (Cl₂)",
+     "hidróxido de sódio (NaOH) na solução"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a principal diferença entre pilha e eletrólise?",
+   "alternativas": [
+    "Na pilha não há transferência de elétrons",
+    "A pilha gera corrente com uma reação espontânea; a eletrólise usa corrente para provocar uma reação não espontânea",
+    "Na eletrólise não há eletrodos",
+    "As duas são exatamente o mesmo processo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na eletrólise, o cátodo é o polo:",
+   "alternativas": [
+    "positivo, onde ocorre oxidação",
+    "positivo, onde ocorre redução",
+    "negativo, onde ocorre redução",
+    "negativo, onde ocorre oxidação"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é eletrólise ígnea?",
+   "linha": true,
+   "resposta": "É a eletrólise de uma substância iônica fundida (no estado líquido, sem água)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na eletrólise ígnea do NaCl, o que se forma no cátodo?",
+   "alternativas": [
+    "Sódio metálico",
+    "Gás cloro",
+    "Gás hidrogênio",
+    "Hidróxido de sódio"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na eletrólise aquosa do NaCl, que gás se forma no cátodo?",
+   "linha": true,
+   "resposta": "Gás hidrogênio (H₂)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na eletrólise aquosa do NaCl, que substância fica na solução no final?",
+   "alternativas": [
+    "Ácido clorídrico",
+    "Sódio metálico",
+    "Gás oxigênio",
+    "Hidróxido de sódio (NaOH)"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma corrente de 5 A passa durante 1 930 s. Qual é a carga elétrica envolvida e quantos mols de elétrons ela representa?",
+   "linha": true,
+   "resposta": "Q = 5 × 1 930 = 9 650 C, que equivalem a 0,1 mol de elétrons."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Essa carga (0,1 mol de elétrons) passa por uma solução de íons prata (Ag⁺ + 1 elétron forma Ag; massa molar 108 g/mol). Que massa de prata se deposita?",
+   "alternativas": [
+    "5,4 g",
+    "10,8 g",
+    "21,6 g",
+    "1,08 g"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na eletrólise ígnea do NaCl, uma carga de 9 650 C foi usada. Que massa de sódio se forma? (Na⁺ + 1 elétron forma Na; massa molar 23 g/mol)",
+   "linha": true,
+   "resposta": "0,1 mol de elétrons forma 0,1 mol de Na: 2,3 g."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao dobrar o tempo de uma eletrólise, mantendo a corrente, a massa de metal depositada:",
+   "alternativas": [
+    "cai pela metade",
+    "não muda",
+    "fica 4 vezes maior",
+    "dobra"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O processo de revestir um objeto com uma fina camada de metal por eletrólise, como na cromação, chama-se:",
+   "alternativas": [
+    "galvanoplastia",
+    "destilação",
+    "vulcanização",
+    "saponificação"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na galvanoplastia, o objeto a ser revestido deve ser ligado ao cátodo ou ao ânodo? Por quê?",
+   "linha": true,
+   "resposta": "Ao cátodo, porque é lá que os íons do metal recebem elétrons (se reduzem) e se depositam como metal."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O alumínio metálico é obtido industrialmente por:",
+   "alternativas": [
+    "destilação da bauxita",
+    "eletrólise ígnea do óxido de alumínio (alumina)",
+    "filtração da água do mar",
+    "combustão do alumínio"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A obtenção do alumínio por eletrólise gasta muita energia elétrica. Explique por que reciclar latas de alumínio é importante para o ambiente.",
+   "linhas": 3,
+   "resposta": "Porque reciclar o alumínio gasta muito menos energia do que produzi-lo a partir do minério, evita novas extrações de bauxita, diminui o lixo e os impactos da mineração e da geração de energia."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na eletrólise da água (com um pouco de sal ou ácido para conduzir), forma-se gás hidrogênio em um eletrodo e gás oxigênio no outro. Por que o volume de hidrogênio é o dobro do de oxigênio?",
+   "linhas": 3,
+   "resposta": "Porque a água é H₂O: para cada molécula de O₂ formada, formam-se duas de H₂ (2 H₂O formam 2 H₂ + O₂). Gases nas mesmas condições têm volumes proporcionais ao número de mols."
+  }
+ ]
+}

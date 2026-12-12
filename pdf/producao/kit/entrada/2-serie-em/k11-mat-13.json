@@ -1,0 +1,166 @@
+{
+ "id": "k11-mat-13",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Arranjos e combinações",
+ "resumo": "Diferenciar arranjos (a ordem importa) de combinações (a ordem não importa) e resolver problemas de escolha de grupos.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT310"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando escolhemos p elementos de um grupo de n e a ordem importa, temos um arranjo: A(n, p) = n! ÷ (n - p)!. Quando a ordem não importa, temos uma combinação: C(n, p) = n! ÷ [p! x (n - p)!]. Exemplo: entre 5 candidatos, escolher presidente e vice dá A(5, 2) = 5 x 4 = 20 maneiras (a ordem importa). Escolher uma comissão de 2 pessoas dá C(5, 2) = 20 ÷ 2 = 10 maneiras (a ordem não importa)."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Para decidir",
+   "cab": [
+    "Pergunta",
+    "Se a resposta for sim",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "Trocar a ordem dos escolhidos muda o resultado?",
+     "arranjo",
+     "pódio, senha, cargos diferentes"
+    ],
+    [
+     "Trocar a ordem dá o mesmo grupo?",
+     "combinação",
+     "comissão, time, sabores de pizza"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule C(6, 2).",
+   "linha": true,
+   "resposta": "15"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto vale A(6, 2)?",
+   "alternativas": [
+    "15",
+    "12",
+    "30",
+    "36"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma corrida tem 8 atletas. De quantas maneiras pode ser formado o pódio (1º, 2º e 3º lugares)?",
+   "alternativas": [
+    "56",
+    "24",
+    "512",
+    "336"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "De quantas maneiras é possível formar uma comissão de 3 alunos em uma turma de 10?",
+   "linha": true,
+   "resposta": "C(10, 3) = 120"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma reunião com 12 pessoas, cada uma aperta a mão de todas as outras uma vez. Quantos apertos de mão acontecem?",
+   "alternativas": [
+    "66",
+    "132",
+    "144",
+    "24"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma loteria fictícia, o apostador escolhe 6 números entre 60, e a ordem não importa. Quantas apostas diferentes de 6 números existem?",
+   "linha": true,
+   "resposta": "C(60, 6) = 50 063 860"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas diagonais tem um decágono (polígono de 10 lados)?",
+   "alternativas": [
+    "45",
+    "20",
+    "90",
+    "35"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um grupo tem 5 homens e 4 mulheres. Quantas comissões de 2 homens e 2 mulheres podem ser formadas?",
+   "linha": true,
+   "resposta": "C(5, 2) x C(4, 2) = 10 x 6 = 60"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sete pontos diferentes estão marcados em uma circunferência. Quantos triângulos podem ser formados com vértices nesses pontos?",
+   "alternativas": [
+    "35",
+    "21",
+    "210",
+    "7"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pizzaria tem 8 sabores. Quantas pizzas de 3 sabores diferentes podem ser montadas?",
+   "linha": true,
+   "resposta": "C(8, 3) = 56"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual situação a ordem dos elementos escolhidos NÃO importa?",
+   "alternativas": [
+    "Formar uma senha de 4 letras",
+    "Escolher presidente, vice e tesoureiro",
+    "Escolher 4 frutas para uma salada",
+    "Definir a ordem de apresentação de 4 grupos"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas senhas de 4 letras distintas podem ser formadas com as letras A, B, C, D e E?",
+   "linha": true,
+   "resposta": "A(5, 4) = 120"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um campeonato, cada time joga uma vez contra cada um dos outros, e houve 28 jogos. Quantos times participaram?",
+   "linha": true,
+   "resposta": "C(n, 2) = 28, então n(n - 1) = 56 e n = 8 times."
+  },
+  {
+   "t": "questao",
+   "enunciado": "De um grupo de 6 homens e 3 mulheres, quantas comissões de 4 pessoas têm pelo menos uma mulher?",
+   "alternativas": [
+    "111",
+    "126",
+    "15",
+    "84"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique a diferença entre arranjo e combinação e dê um exemplo de cada, diferente dos da atividade.",
+   "linhas": 3,
+   "resposta": "No arranjo, a ordem dos escolhidos importa; na combinação, não importa. Exemplo de arranjo: escolher quem será goleiro e quem será capitão. Exemplo de combinação: escolher 3 colegas para um trabalho em grupo."
+  }
+ ]
+}

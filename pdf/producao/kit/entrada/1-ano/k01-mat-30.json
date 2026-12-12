@@ -1,0 +1,240 @@
+{
+ "id": "k01-mat-30",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1º ano",
+ "titulo": "Tabelas e gráficos de colunas",
+ "resumo": "Ler tabelas e gráficos de colunas simples e organizar dados de uma pequena pesquisa.",
+ "tipo": "lista",
+ "bncc": [
+  "EF01MA21",
+  "EF01MA22"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma TABELA organiza informações em linhas e colunas. Um GRÁFICO DE COLUNAS mostra as mesmas informações com colunas: a coluna mais ALTA é a que tem MAIS. Exemplo: a turma votou na fruta preferida. A banana teve 6 votos e a coluna dela é a mais alta."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Fruta preferida da turma (tabela)",
+   "cab": [
+    "Fruta",
+    "Votos"
+   ],
+   "linhas": [
+    [
+     "BANANA",
+     "6"
+    ],
+    [
+     "MAÇÃ",
+     "4"
+    ],
+    [
+     "UVA",
+     "3"
+    ],
+    [
+     "MANGA",
+     "5"
+    ]
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Fruta preferida da turma (gráfico de colunas)",
+   "cab": [
+    "Votos",
+    "BANANA",
+    "MAÇÃ",
+    "UVA",
+    "MANGA"
+   ],
+   "linhas": [
+    [
+     "6",
+     "■",
+     "",
+     "",
+     ""
+    ],
+    [
+     "5",
+     "■",
+     "",
+     "",
+     "■"
+    ],
+    [
+     "4",
+     "■",
+     "■",
+     "",
+     "■"
+    ],
+    [
+     "3",
+     "■",
+     "■",
+     "■",
+     "■"
+    ],
+    [
+     "2",
+     "■",
+     "■",
+     "■",
+     "■"
+    ],
+    [
+     "1",
+     "■",
+     "■",
+     "■",
+     "■"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual fruta teve MAIS votos?",
+   "alternativas": [
+    "Maçã",
+    "Banana",
+    "Manga"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual fruta teve MENOS votos?",
+   "alternativas": [
+    "Uva",
+    "Maçã",
+    "Manga"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos votos teve a MANGA?",
+   "linha": true,
+   "resposta": "5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos votos teve a MAÇÃ?",
+   "linha": true,
+   "resposta": "4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No gráfico, qual coluna é a mais BAIXA?",
+   "alternativas": [
+    "A da banana",
+    "A da manga",
+    "A da uva"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos votos a banana teve a mais que a uva?",
+   "linha": true,
+   "resposta": "3"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas crianças votaram ao todo?",
+   "alternativas": [
+    "16",
+    "18",
+    "20"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "tabela",
+   "titulo": "Cor preferida da turma",
+   "cab": [
+    "Cor",
+    "Votos"
+   ],
+   "linhas": [
+    [
+     "AZUL",
+     "7"
+    ],
+    [
+     "VERDE",
+     "5"
+    ],
+    [
+     "ROSA",
+     "7"
+    ],
+    [
+     "AMARELO",
+     "2"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais cores EMPATARAM, com o mesmo número de votos?",
+   "alternativas": [
+    "Verde e amarelo",
+    "Rosa e verde",
+    "Azul e rosa"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos votos teve a cor VERDE?",
+   "linha": true,
+   "resposta": "5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual cor teve MENOS votos?",
+   "alternativas": [
+    "Verde",
+    "Amarelo",
+    "Azul"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Somando os votos do AZUL e do AMARELO, quantos são?",
+   "linha": true,
+   "resposta": "9"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para saber o brinquedo preferido da turma, o melhor é:",
+   "alternativas": [
+    "perguntar a cada colega e anotar numa tabela",
+    "escolher sozinho",
+    "adivinhar"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pergunte a 5 pessoas qual é o animal preferido delas. Anote as respostas.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. A criança registra as 5 respostas, por exemplo com risquinhos ou numa tabela."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Olhe a tabela das frutas. Escreva uma frase contando o que você descobriu.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: A banana foi a fruta mais votada pela turma."
+  }
+ ]
+}

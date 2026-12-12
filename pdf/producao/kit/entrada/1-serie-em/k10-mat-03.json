@@ -1,0 +1,145 @@
+{
+ "id": "k10-mat-03",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Grandezas formadas por razão ou produto",
+ "resumo": "Resolver problemas com velocidade média, densidade demográfica, densidade, vazão e consumo de energia elétrica.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT314"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Algumas grandezas nascem da divisão de outras: velocidade média = distância ÷ tempo, densidade demográfica = habitantes ÷ área, densidade = massa ÷ volume. Outras nascem da multiplicação: energia elétrica = potência × tempo. Exemplo: um chuveiro de 5 000 W (5 kW) ligado 30 minutos por dia durante 30 dias funciona 15 horas no mês. Ele consome 5 kW × 15 h = 75 kWh. A unidade sempre mostra a conta: km/h é divisão, kWh é multiplicação."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um carro percorre 240 km em 3 horas. Qual é a sua velocidade média?",
+   "alternativas": [
+    "60 km/h",
+    "80 km/h",
+    "90 km/h",
+    "720 km/h"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ciclista mantém velocidade média de 18 km/h durante 2,5 h. Que distância ele percorre?",
+   "linha": true,
+   "resposta": "45 km"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto tempo leva uma viagem de 150 km a uma velocidade média de 60 km/h?",
+   "linha": true,
+   "resposta": "2,5 h, ou seja, 2 h 30 min"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um município fictício tem 84 000 habitantes e área de 420 km². Qual é a sua densidade demográfica?",
+   "alternativas": [
+    "20 hab/km²",
+    "2 000 hab/km²",
+    "200 hab/km²",
+    "0,005 hab/km²"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A cidade fictícia A tem 30 000 habitantes em 600 km². A cidade B tem 45 000 habitantes em 1 500 km². Qual é a mais povoada (maior densidade demográfica)?",
+   "linha": true,
+   "resposta": "A cidade A: 50 hab/km², contra 30 hab/km² da cidade B."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um bloco de metal tem massa de 200 g e volume de 25 cm³. Qual é a sua densidade?",
+   "alternativas": [
+    "8 g/cm³",
+    "0,125 g/cm³",
+    "5 000 g/cm³",
+    "225 g/cm³"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um líquido tem densidade 0,8 g/cm³. Qual é a massa de 500 cm³ desse líquido?",
+   "linha": true,
+   "resposta": "400 g"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma lâmpada de 10 W fica ligada 6 horas por dia durante 30 dias. Quanto ela consome no mês?",
+   "alternativas": [
+    "18 kWh",
+    "1,8 kWh",
+    "180 kWh",
+    "1 800 kWh"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um chuveiro de 4 500 W é usado 20 minutos por dia durante 30 dias. Qual é o consumo mensal em kWh?",
+   "linha": true,
+   "resposta": "45 kWh (4,5 kW × 10 h)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma cidade fictícia, o kWh custa R$ 0,80. Quanto custam os 45 kWh do chuveiro da questão anterior?",
+   "alternativas": [
+    "R$ 3,60",
+    "R$ 45,80",
+    "R$ 56,25",
+    "R$ 36,00"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma torneira enche um balde de 18 L em 3 minutos. Qual é a sua vazão?",
+   "alternativas": [
+    "54 L/min",
+    "6 L/min",
+    "15 L/min",
+    "21 L/min"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um carro faz 12 km com 1 litro de combustível. Quantos litros ele gasta para rodar 360 km?",
+   "linha": true,
+   "resposta": "30 litros"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas grandezas é obtida pela multiplicação de outras duas?",
+   "alternativas": [
+    "Velocidade média",
+    "Densidade demográfica",
+    "Densidade de um material",
+    "Energia elétrica consumida"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma família viaja 120 km a 60 km/h e depois mais 120 km a 40 km/h. Qual foi a velocidade média da viagem toda? Por que ela não é 50 km/h?",
+   "linhas": 3,
+   "resposta": "Tempo total: 2 h + 3 h = 5 h. Velocidade média: 240 ÷ 5 = 48 km/h. Não é 50 km/h porque a família passou mais tempo no trecho mais lento."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O aparelho A, de 100 W, fica ligado 10 horas por dia. O aparelho B, de 1 000 W, fica ligado 30 minutos por dia. Qual consome mais energia por dia? Mostre a conta.",
+   "linhas": 3,
+   "resposta": "A consome 100 × 10 = 1 000 Wh = 1 kWh. B consome 1 000 × 0,5 = 500 Wh = 0,5 kWh. O aparelho A consome mais."
+  }
+ ]
+}

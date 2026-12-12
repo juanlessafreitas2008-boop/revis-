@@ -1,0 +1,182 @@
+{
+ "id": "k12-mat-10",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Logaritmos para descobrir o tempo de aplicação",
+ "resumo": "Usar logaritmos para resolver equações exponenciais e descobrir em quanto tempo um capital dobra, uma dívida cresce ou um bem perde valor.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT305"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando a incógnita está no expoente, como em 1,1^n = 2, usamos logaritmos. A propriedade principal é log(a^n) = n × log a. Aplicando log dos dois lados: n × log 1,1 = log 2, então n = log 2 ÷ log 1,1. Exemplo: com log 2 = 0,301 e log 1,1 = 0,041, temos n = 0,301 ÷ 0,041, cerca de 7,3. Um capital a 10% ao mês leva pouco mais de 7 meses para dobrar; em meses inteiros, dobra no 8º mês."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Valores aproximados de logaritmos na base 10 (use nesta atividade)",
+   "cab": [
+    "Número",
+    "Logaritmo"
+   ],
+   "linhas": [
+    [
+     "2",
+     "0,301"
+    ],
+    [
+     "3",
+     "0,477"
+    ],
+    [
+     "1,02",
+     "0,0086"
+    ],
+    [
+     "1,05",
+     "0,021"
+    ],
+    [
+     "1,08",
+     "0,033"
+    ],
+    [
+     "1,1",
+     "0,041"
+    ],
+    [
+     "1,2",
+     "0,079"
+    ],
+    [
+     "0,8",
+     "-0,097"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva a equação 2^x = 32.",
+   "linha": true,
+   "resposta": "x = 5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a solução de 10^x = 1 000?",
+   "alternativas": [
+    "x = 100",
+    "x = 30",
+    "x = 3",
+    "x = 0,3"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual propriedade permite \"baixar\" o expoente na equação 1,1^n = 2?",
+   "alternativas": [
+    "log(a × b) = log a × log b",
+    "log(a^n) = n × log a",
+    "log(a + b) = log a + log b",
+    "log(a ÷ b) = log a × log b"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva sem logaritmos: 1 000 × 1,1^n = 1 331.",
+   "linha": true,
+   "resposta": "n = 3, pois 1,1^3 = 1,331"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando a tabela, calcule log 6.",
+   "linha": true,
+   "resposta": "0,778 (log 6 = log 2 + log 3 = 0,301 + 0,477)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando a tabela, quanto vale log 0,5?",
+   "alternativas": [
+    "0,5",
+    "-0,301",
+    "0,150",
+    "-0,5"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A juros compostos de 20% ao ano, em quantos anos inteiros um capital passa a valer pelo menos o dobro?",
+   "alternativas": [
+    "2 anos",
+    "3 anos",
+    "4 anos",
+    "5 anos"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A juros compostos de 5% ao ano, quantos anos inteiros são necessários para um capital triplicar?",
+   "linha": true,
+   "resposta": "23 anos (n = 0,477 ÷ 0,021, cerca de 22,7)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma dívida cresce a 2% ao mês, em juros compostos. Em aproximadamente quantos meses ela dobra?",
+   "linha": true,
+   "resposta": "Cerca de 35 meses (0,301 ÷ 0,0086)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A 10% ao mês, em quantos meses inteiros um capital passa a valer pelo menos 4 vezes o inicial?",
+   "linha": true,
+   "resposta": "15 meses (n = 2 × 0,301 ÷ 0,041, cerca de 14,7)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um carro perde 20% do valor a cada ano, ou seja, a cada ano vale 0,8 do ano anterior. Em que ano ele passa a valer menos da metade do preço inicial?",
+   "alternativas": [
+    "No 2º ano",
+    "No 3º ano",
+    "No 5º ano",
+    "No 4º ano"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma cultura de bactérias triplica a cada hora. Começando com 100 bactérias, em quantas horas haverá 8 100?",
+   "linha": true,
+   "resposta": "4 horas (3^n = 81)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma regra prática diz que o tempo para dobrar um capital é cerca de 72 ÷ taxa (em %). A 8% ao ano, a regra dá 9 anos. Usando logaritmos (0,301 ÷ 0,033), o resultado é:",
+   "alternativas": [
+    "muito diferente, cerca de 4 anos",
+    "muito diferente, cerca de 18 anos",
+    "próximo, cerca de 9 anos",
+    "exatamente 8 anos"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que não dá para descobrir o tempo de uma aplicação a juros compostos apenas dividindo, como se faz nos juros simples?",
+   "linhas": 2,
+   "resposta": "Porque nos juros compostos o tempo aparece no expoente: M = C × (1 + i)^n. Para isolar n é preciso uma operação que \"desfaça\" a potência, que é o logaritmo. Nos juros simples o tempo multiplica, e basta dividir."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa diz: \"Se a 10% ao mês o dinheiro dobra em uns 7 meses, então a 20% ao mês ele dobra em 3,5 meses.\" Ela está certa? Use a tabela para conferir.",
+   "linhas": 3,
+   "resposta": "Não exatamente. A 20% ao mês, n = 0,301 ÷ 0,079, cerca de 3,8 meses, um pouco mais que 3,5. Dobrar a taxa não divide o tempo exatamente por 2, porque a relação é logarítmica."
+  }
+ ]
+}

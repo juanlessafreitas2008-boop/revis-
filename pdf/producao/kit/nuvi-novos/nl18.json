@@ -1,0 +1,73 @@
+{
+ "id": "nl18",
+ "colecao": "Nuvi Leituras",
+ "faixa": "Alfabetização · 1º e 2º ano",
+ "titulo": "Cantigas: Meu limão, meu limoeiro e Peixe vivo",
+ "resumo": "Ler e cantar duas cantigas populares do Brasil, achar palavras repetidas e localizar informações.",
+ "blocos": [
+  {
+   "t": "texto",
+   "paragrafos": [
+    "Meu limão, meu limoeiro, / meu pé de jacarandá, / uma vez, tindolelê, / outra vez, tindolalá."
+   ],
+   "titulo": "Meu limão, meu limoeiro (cantiga popular)"
+  },
+  {
+   "t": "texto",
+   "paragrafos": [
+    "Como pode o peixe vivo / viver fora da água fria? / Como pode o peixe vivo / viver fora da água fria?",
+    "Como poderei viver, / como poderei viver / sem a tua, sem a tua, / sem a tua companhia?"
+   ],
+   "titulo": "Peixe vivo (cantiga popular)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na cantiga do limoeiro, que outra árvore aparece?",
+   "alternativas": [
+    "Mangueira",
+    "Jacarandá",
+    "Bananeira",
+    "Coqueiro"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra inventada aparece na cantiga do limoeiro?",
+   "alternativas": [
+    "PIRULITO",
+    "TINDOLELÊ",
+    "BORBOLETA",
+    "CIRANDA"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Segundo a cantiga, o peixe vivo não consegue viver fora de quê?",
+   "resposta": "Da água fria.",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva a pergunta que se repete na cantiga Peixe vivo:",
+   "resposta": "Como pode o peixe vivo viver fora da água fria?",
+   "linhas": 1
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe um peixe nadando na água fria e um limoeiro na beira do rio.",
+   "altura": 45
+  },
+  {
+   "t": "dica",
+   "texto": "Cantigas populares passam de geração em geração. Cante as duas com a criança e conte qual você cantava na infância. Mostre que nas cantigas alguns versos se repetem, e isso ajuda a ler e a decorar."
+  }
+ ],
+ "grupo": "leituras",
+ "turmas": [
+  "Alfabetização",
+  "1º ano",
+  "2º ano"
+ ]
+}

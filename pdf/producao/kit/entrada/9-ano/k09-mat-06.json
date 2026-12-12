@@ -1,0 +1,153 @@
+{
+ "id": "k09-mat-06",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Porcentagens sucessivas: aumentos e descontos",
+ "resumo": "Calcular aumentos e descontos aplicados um depois do outro usando fatores multiplicativos.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF09MA05"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Aumentar um valor em 10% é o mesmo que multiplicá-lo por 1,10, porque ficamos com 100% + 10% = 110%. Dar um desconto de 20% é multiplicar por 0,80, porque sobram 80%. Quando há porcentagens sucessivas, multiplicamos os fatores. Exemplo: um preço de R$ 100,00 sobe 10% e depois sobe mais 10%. Fica 100 · 1,10 · 1,10 = 121. O aumento total foi de 21%, e não de 20%, porque o segundo aumento é calculado sobre um valor que já tinha crescido."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Fatores multiplicativos",
+   "cab": [
+    "Situação",
+    "Conta",
+    "Fator"
+   ],
+   "linhas": [
+    [
+     "Aumento de 5%",
+     "100% + 5% = 105%",
+     "1,05"
+    ],
+    [
+     "Aumento de 30%",
+     "100% + 30% = 130%",
+     "1,30"
+    ],
+    [
+     "Desconto de 15%",
+     "100% - 15% = 85%",
+     "0,85"
+    ],
+    [
+     "Desconto de 40%",
+     "100% - 40% = 60%",
+     "0,60"
+    ]
+   ]
+  },
+  {
+   "t": "passos",
+   "titulo": "Como resolver porcentagens sucessivas",
+   "itens": [
+    "Transforme cada aumento ou desconto em fator multiplicativo.",
+    "Multiplique o valor inicial por todos os fatores, na ordem em que acontecem.",
+    "Para achar a porcentagem total, multiplique só os fatores e compare com 1. Exemplo: 0,80 · 0,90 = 0,72, ou seja, sobram 72%: desconto total de 28%."
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Cuidado com uma armadilha comum",
+   "paragrafos": [
+    "Um produto de R$ 100,00 sobe 20% e passa a custar R$ 120,00. Depois, recebe um desconto de 20% e cai para R$ 96,00, e não de volta para R$ 100,00. Isso acontece porque o desconto de 20% foi calculado sobre R$ 120,00, um valor maior.",
+    "Por isso, porcentagens sucessivas não podem simplesmente ser somadas ou subtraídas."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o fator multiplicativo de um aumento de 15%?",
+   "alternativas": [
+    "0,15",
+    "0,85",
+    "1,15",
+    "1,50"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o fator multiplicativo de um desconto de 30%?",
+   "linha": true,
+   "resposta": "0,70"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um produto de R$ 200,00 teve dois aumentos seguidos de 10%. Qual é o novo preço?",
+   "linha": true,
+   "resposta": "R$ 242,00 (200 · 1,10 · 1,10)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma televisão de R$ 500,00 teve desconto de 20% e, no caixa, mais 10% de desconto sobre o novo valor. Qual foi o preço final?",
+   "alternativas": [
+    "R$ 350,00",
+    "R$ 360,00",
+    "R$ 400,00",
+    "R$ 450,00"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual desconto único equivale a um desconto de 20% seguido de outro de 10%?",
+   "linha": true,
+   "resposta": "28% (0,80 · 0,90 = 0,72)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O preço de um caderno passou de R$ 80,00 para R$ 100,00. De quantos por cento foi o aumento?",
+   "alternativas": [
+    "20%",
+    "25%",
+    "80%",
+    "125%"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um tênis de R$ 300,00 subiu 20% e depois baixou 20%. Qual é o preço final?",
+   "alternativas": [
+    "R$ 300,00",
+    "R$ 312,00",
+    "R$ 288,00",
+    "R$ 240,00"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um salário de R$ 2 000,00 recebeu dois aumentos seguidos de 5%. Qual é o novo salário?",
+   "linha": true,
+   "resposta": "R$ 2 205,00 (2 000 · 1,05 · 1,05)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma loja aumentou um preço em 25% e depois anunciou 20% de desconto sobre o novo preço. O que aconteceu com o preço?",
+   "alternativas": [
+    "Ficou 5% maior",
+    "Ficou 5% menor",
+    "Voltou a ser igual ao inicial",
+    "Ficou 45% maior"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para um cliente, o que é melhor: um desconto único de 30% ou dois descontos seguidos de 15%? Mostre a conta.",
+   "linhas": 3,
+   "resposta": "O desconto único de 30% é melhor. Com ele o cliente paga 70% do preço (0,70). Com dois descontos de 15%, paga 0,85 · 0,85 = 0,7225, ou seja, 72,25% do preço."
+  }
+ ]
+}

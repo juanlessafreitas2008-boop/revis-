@@ -1,0 +1,160 @@
+{
+ "id": "k09-mat-04",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Notação científica em problemas",
+ "resumo": "Escrever números muito grandes e muito pequenos em notação científica e fazer contas com eles.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09MA04"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Na notação científica, escrevemos um número na forma a · 10ⁿ, em que a fica entre 1 e 10 (podendo ser 1, mas não 10) e n é um número inteiro. Para números grandes, n é positivo: 45 000 = 4,5 · 10⁴, pois a vírgula andou 4 casas para a esquerda. Para números pequenos, n é negativo: 0,0032 = 3,2 · 10⁻³, pois a vírgula andou 3 casas para a direita. Para multiplicar, multiplique os números e some os expoentes."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Exemplos",
+   "cab": [
+    "Número",
+    "Notação científica"
+   ],
+   "linhas": [
+    [
+     "300 000",
+     "3 · 10⁵"
+    ],
+    [
+     "7 200 000",
+     "7,2 · 10⁶"
+    ],
+    [
+     "0,05",
+     "5 · 10⁻²"
+    ],
+    [
+     "0,000 81",
+     "8,1 · 10⁻⁴"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a notação científica de 52 000?",
+   "alternativas": [
+    "52 · 10³",
+    "5,2 · 10⁴",
+    "0,52 · 10⁵",
+    "5,2 · 10³"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva em notação científica: 0,00056.",
+   "linha": true,
+   "resposta": "5,6 · 10⁻⁴"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva na forma decimal: 7,2 · 10⁷.",
+   "linha": true,
+   "resposta": "72 000 000"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número está escrito corretamente em notação científica?",
+   "alternativas": [
+    "12 · 10⁵",
+    "0,8 · 10³",
+    "3,7 · 10⁻²",
+    "10 · 10⁴"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva na forma decimal: 4 · 10⁻³.",
+   "linha": true,
+   "resposta": "0,004"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A distância média da Terra à Lua é de cerca de 384 000 km. Em notação científica, isso é:",
+   "alternativas": [
+    "3,84 · 10⁵ km",
+    "38,4 · 10⁴ km",
+    "3,84 · 10⁶ km",
+    "384 · 10³ km"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule e dê a resposta em notação científica: (6 · 10⁵) · (3 · 10³).",
+   "linha": true,
+   "resposta": "18 · 10⁸ = 1,8 · 10⁹"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule e dê a resposta em notação científica: (8 · 10⁹) : (2 · 10³).",
+   "linha": true,
+   "resposta": "4 · 10⁶"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é (2,5 · 10⁻³) · (4 · 10⁻²)?",
+   "alternativas": [
+    "10 · 10⁻⁶",
+    "1 · 10⁻⁵",
+    "1 · 10⁻⁴",
+    "6,5 · 10⁻⁵"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Some e dê a resposta em notação científica: 9,1 · 10³ + 2 · 10².",
+   "linha": true,
+   "resposta": "9 100 + 200 = 9 300 = 9,3 · 10³"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A luz percorre cerca de 3 · 10⁵ km por segundo. Quantos segundos ela leva, aproximadamente, para percorrer 1,5 · 10⁸ km?",
+   "alternativas": [
+    "50 segundos",
+    "5 segundos",
+    "5 000 segundos",
+    "500 segundos"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um país inventado tem 4,5 · 10⁶ habitantes. Se a população dobrar, ela será de:",
+   "alternativas": [
+    "9 · 10¹²",
+    "4,5 · 10¹²",
+    "9 · 10⁶",
+    "9 · 10³"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um grão de pólen inventado mede 3 · 10⁻⁶ m. Quanto medem 1 000 desses grãos enfileirados? Dê a resposta em notação científica.",
+   "linha": true,
+   "resposta": "3 · 10⁻³ m (3 mm)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que 25 · 10⁴ não está em notação científica e escreva o número da forma correta.",
+   "linhas": 2,
+   "resposta": "Porque o número que multiplica a potência de 10 deve ficar entre 1 e 10, e 25 é maior que 10. A forma correta é 2,5 · 10⁵."
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "id": "k11-cie-06",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Biologia: vírus e bactérias",
+ "resumo": "Comparar a organização de vírus e bactérias, conhecer doenças que causam e formas de prevenção, e entender o papel de vacinas, antibióticos e saneamento.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT202",
+  "EM13CNT310"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Os vírus não têm célula: são formados por material genético (DNA ou RNA) envolvido por uma cápsula de proteína, o capsídeo. Só se reproduzem dentro de células vivas, por isso são parasitas intracelulares obrigatórios. As bactérias são células procariontes: não têm núcleo organizado, e o DNA fica solto no citoplasma. Elas têm membrana, parede celular e ribossomos. Exemplo: a gripe é causada por vírus, e a tuberculose, por bactéria. Antibióticos combatem bactérias, mas não fazem efeito contra vírus."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Algumas doenças",
+   "cab": [
+    "Causada por vírus",
+    "Causada por bactéria"
+   ],
+   "linhas": [
+    [
+     "Gripe",
+     "Tuberculose"
+    ],
+    [
+     "Sarampo",
+     "Tétano"
+    ],
+    [
+     "Dengue",
+     "Cólera"
+    ],
+    [
+     "Raiva",
+     "Leptospirose"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os vírus são chamados de seres acelulares?",
+   "alternativas": [
+    "Porque são formados por muitas células",
+    "Porque não têm estrutura celular",
+    "Porque vivem fora das células",
+    "Porque têm uma célula sem membrana"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se chamam os seres que só conseguem se reproduzir dentro de células de outro organismo, como os vírus?",
+   "linha": true,
+   "resposta": "Parasitas intracelulares obrigatórios."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são os dois componentes básicos de um vírus?",
+   "linha": true,
+   "resposta": "Material genético (DNA ou RNA) e a cápsula de proteína (capsídeo)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual característica é típica das bactérias?",
+   "alternativas": [
+    "Têm núcleo envolvido por membrana",
+    "Não têm ribossomos",
+    "São formadas só por proteína",
+    "Não têm núcleo organizado, e o DNA fica no citoplasma"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa com gripe toma antibiótico por conta própria. Esse remédio:",
+   "alternativas": [
+    "cura a gripe em um dia",
+    "não age contra o vírus da gripe",
+    "impede a gripe de voltar para sempre",
+    "transforma o vírus em bactéria"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o uso de antibióticos sem orientação médica pode tornar as bactérias resistentes?",
+   "linhas": 3,
+   "resposta": "O antibiótico mata as bactérias sensíveis, mas algumas podem ser naturalmente resistentes. Elas sobrevivem, se reproduzem e passam a resistência adiante. Com o uso errado e frequente, as resistentes se tornam cada vez mais comuns."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas doenças é causada por bactéria?",
+   "alternativas": [
+    "Tuberculose",
+    "Sarampo",
+    "Dengue",
+    "Gripe"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual mosquito transmite o vírus da dengue?",
+   "linha": true,
+   "resposta": "O Aedes aegypti."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A leptospirose se espalha por água e lama contaminadas pela urina de ratos, principalmente em enchentes. Qual medida coletiva ajuda mais a preveni-la?",
+   "alternativas": [
+    "Tomar antibiótico todo mês",
+    "Usar protetor solar",
+    "Investir em saneamento básico, drenagem e coleta de lixo",
+    "Evitar comer carne"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como uma vacina protege o organismo?",
+   "alternativas": [
+    "Mata todos os micro-organismos do corpo",
+    "Substitui as células de defesa",
+    "Apresenta ao corpo o agente enfraquecido, inativado ou partes dele, estimulando a produção de anticorpos e de células de memória",
+    "Age como um antibiótico contra vírus"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite dois exemplos de bactérias úteis para o ser humano ou para o ambiente.",
+   "linha": true,
+   "resposta": "Exemplos: bactérias que fazem o iogurte (fermentação), bactérias decompositoras que reciclam a matéria, bactérias que fixam o nitrogênio do ar no solo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como são chamadas as bactérias com forma de bastão?",
+   "alternativas": [
+    "Cocos",
+    "Espirilos",
+    "Vibriões",
+    "Bacilos"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma bactéria se divide em duas a cada 20 minutos. Começando com uma bactéria, quantas haverá depois de 2 horas, se todas sobreviverem?",
+   "linha": true,
+   "resposta": "64 bactérias (6 divisões: 2 elevado a 6)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A cólera (bacteriana) e a hepatite A (viral) podem ser transmitidas por água e alimentos contaminados. Proponha duas ações, uma individual e uma coletiva, para reduzir esses casos em um bairro.",
+   "linhas": 3,
+   "resposta": "Individual: beber água tratada, filtrada ou fervida, lavar as mãos e os alimentos. Coletiva: cobrar e ampliar a rede de esgoto e o tratamento de água; para a hepatite A, ampliar a vacinação."
+  }
+ ]
+}

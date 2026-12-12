@@ -1,0 +1,166 @@
+{
+ "id": "k04-cie-06",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 4º ano",
+ "titulo": "Cadeias alimentares: quem come quem",
+ "resumo": "Analisar e montar cadeias alimentares simples, reconhecendo produtores, consumidores e a posição de cada ser vivo.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF04CI04"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma cadeia alimentar mostra quem serve de alimento para quem em um ambiente. Ela é representada com setas, e cada seta quer dizer \"serve de alimento para\". Exemplo: capim → gafanhoto → sapo → cobra. O capim serve de alimento para o gafanhoto, o gafanhoto para o sapo e o sapo para a cobra. Toda cadeia alimentar começa com um ser vivo que produz o próprio alimento."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Produtores"
+  },
+  {
+   "t": "texto",
+   "titulo": "Quem fabrica o próprio alimento",
+   "paragrafos": [
+    "As plantas e as algas são produtoras. Elas usam a luz do sol, a água e o gás carbônico do ar para produzir o seu alimento. Por isso ficam sempre no começo da cadeia alimentar."
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Consumidores"
+  },
+  {
+   "t": "texto",
+   "titulo": "Quem se alimenta de outros seres vivos",
+   "paragrafos": [
+    "Os animais são consumidores, pois precisam comer outros seres vivos. O consumidor primário come o produtor. O consumidor secundário come o consumidor primário. O consumidor terciário come o consumidor secundário, e assim por diante."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Posições na cadeia: capim → gafanhoto → sapo → cobra",
+   "cab": [
+    "Ser vivo",
+    "Posição"
+   ],
+   "linhas": [
+    [
+     "Capim",
+     "Produtor"
+    ],
+    [
+     "Gafanhoto",
+     "Consumidor primário"
+    ],
+    [
+     "Sapo",
+     "Consumidor secundário"
+    ],
+    [
+     "Cobra",
+     "Consumidor terciário"
+    ]
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Não se esqueça dos decompositores",
+   "itens": [
+    "Fungos e bactérias decompõem os restos e os corpos de seres vivos mortos.",
+    "Eles agem em todas as posições da cadeia e devolvem nutrientes ao solo."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na cadeia capim → gafanhoto → sapo → cobra, quem é o produtor?",
+   "alternativas": [
+    "O gafanhoto",
+    "O capim",
+    "O sapo",
+    "A cobra"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nessa mesma cadeia, quem é o consumidor primário?",
+   "alternativas": [
+    "O capim",
+    "O sapo",
+    "O gafanhoto",
+    "A cobra"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nessa mesma cadeia, qual é a posição do sapo?",
+   "linha": true,
+   "resposta": "Consumidor secundário."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa cadeia alimentar, a seta significa:",
+   "alternativas": [
+    "\"é maior que\"",
+    "\"mora junto com\"",
+    "\"é filhote de\"",
+    "\"serve de alimento para\""
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Monte uma cadeia alimentar com estes seres vivos: onça, capim, capivara.",
+   "linha": true,
+   "resposta": "Capim → capivara → onça."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que as plantas são chamadas de produtoras?",
+   "alternativas": [
+    "Porque produzem o próprio alimento usando a luz do sol",
+    "Porque comem outros seres vivos",
+    "Porque decompõem restos de animais",
+    "Porque vivem muito tempo"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na cadeia capim → gafanhoto → sapo → cobra, o que poderia acontecer com os sapos se os gafanhotos desaparecessem?",
+   "alternativas": [
+    "Os sapos teriam mais alimento",
+    "Nada mudaria para os sapos",
+    "Os sapos ficariam com menos alimento",
+    "Os sapos passariam a comer capim"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um animal que se alimenta só de plantas ocupa, na cadeia alimentar, a posição de:",
+   "alternativas": [
+    "consumidor primário",
+    "produtor",
+    "consumidor terciário",
+    "decompositor"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que toda cadeia alimentar começa com um produtor?",
+   "linhas": 3,
+   "resposta": "Porque os produtores fabricam o próprio alimento com a luz do sol, e todos os outros seres vivos da cadeia dependem, direta ou indiretamente, desse alimento."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Monte uma cadeia alimentar com 4 seres vivos e indique o produtor e os consumidores.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: capim → gafanhoto → passarinho → gavião (capim produtor; gafanhoto consumidor primário; passarinho secundário; gavião terciário)."
+  }
+ ]
+}

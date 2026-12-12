@@ -1,0 +1,156 @@
+{
+ "id": "k08-mat-07",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Valor numérico de expressões algébricas",
+ "resumo": "Substituir letras por números em expressões e fórmulas e calcular o resultado com atenção aos sinais.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08MA06"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma expressão algébrica tem números e letras (variáveis). Para achar o valor numérico, trocamos cada letra pelo número dado e fazemos as contas na ordem certa: potências, depois multiplicações e divisões, depois adições e subtrações. Use parênteses ao substituir números negativos. Exemplo: 3x² - 2y para x = -2 e y = 5. Fica 3 · (-2)² - 2 · 5 = 3 · 4 - 10 = 12 - 10 = 2."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule o valor de 5a + 3 para a = 4.",
+   "linha": true,
+   "resposta": "23"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o valor de 2x - 7 para x = -3?",
+   "alternativas": [
+    "-1",
+    "13",
+    "-13",
+    "1"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o valor de x² + 1 para x = -5?",
+   "alternativas": [
+    "-24",
+    "-9",
+    "11",
+    "26"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 3a + 2b para a = 2 e b = -1.",
+   "linha": true,
+   "resposta": "4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o valor de (a + b)² para a = 3 e b = -7?",
+   "alternativas": [
+    "16",
+    "-16",
+    "58",
+    "100"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a² + b² para a = 3 e b = -7.",
+   "linha": true,
+   "resposta": "58"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o valor de (x - y) : 2 para x = 10 e y = 4?",
+   "alternativas": [
+    "7",
+    "8",
+    "3",
+    "12"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O perímetro de um retângulo é dado por 2c + 2l. Calcule o perímetro quando c = 8,5 cm e l = 3 cm.",
+   "linha": true,
+   "resposta": "23 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A área de um trapézio é dada por (B + b) · h : 2. Qual é a área quando B = 10 cm, b = 6 cm e h = 4 cm?",
+   "alternativas": [
+    "32 cm²",
+    "64 cm²",
+    "20 cm²",
+    "40 cm²"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma cidade, o preço de uma corrida de táxi é P = 5 + 2,5k, em reais, em que k é o número de quilômetros. Quanto custa uma corrida de 12 km?",
+   "linha": true,
+   "resposta": "R$ 35,00"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A fórmula F = 1,8C + 32 transforma graus Celsius em graus Fahrenheit. Quanto são 25 °C em Fahrenheit?",
+   "alternativas": [
+    "77 °F",
+    "45 °F",
+    "57 °F",
+    "82 °F"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o valor de -x² para x = 3?",
+   "alternativas": [
+    "9",
+    "-9",
+    "-6",
+    "6"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 2x² - 3x + 1 para x = 1/2.",
+   "linha": true,
+   "resposta": "0 (2 · 1/4 - 3/2 + 1 = 1/2 - 3/2 + 1 = 0)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o valor de a · b - c para a = -2, b = -3 e c = -4?",
+   "alternativas": [
+    "2",
+    "-10",
+    "-2",
+    "10"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que valor de x a expressão 4x - 12 vale zero?",
+   "linha": true,
+   "resposta": "x = 3"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um plano de celular custa R$ 30,00 por mês mais R$ 0,50 por minuto extra. Escreva a expressão do valor da conta para m minutos extras e calcule para 40 minutos.",
+   "linhas": 3,
+   "resposta": "Expressão: 30 + 0,5m. Para m = 40: 30 + 0,5 · 40 = 30 + 20 = R$ 50,00."
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "id": "k10-geo-02",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Geografia",
+ "faixa": "Geografia · 1ª série EM",
+ "titulo": "Escala cartográfica: do mapa ao terreno",
+ "resumo": "Usar escalas numéricas e gráficas para calcular distâncias reais e escolher a escala adequada para cada tipo de mapa.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CHS106"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A escala mostra quantas vezes o terreno foi reduzido para caber no mapa. Na escala numérica 1:100 000, cada 1 cm do mapa vale 100 000 cm no terreno, isto é, 1 km. Exemplo: em um mapa 1:100 000, duas cidades a 6 cm uma da outra estão a 6 km de distância em linha reta. A escala gráfica é uma régua desenhada no mapa. Quanto menor o denominador, maior é a escala e mais detalhes o mapa mostra."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Lembrete de conversão",
+   "cab": [
+    "Unidade",
+    "Em centímetros"
+   ],
+   "linhas": [
+    [
+     "1 m",
+     "100 cm"
+    ],
+    [
+     "1 km",
+     "100 000 cm"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mapa de escala 1:50 000, quanto vale 1 cm no terreno, em metros?",
+   "linha": true,
+   "resposta": "500 m"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mapa de escala 1:200 000, duas cidades estão a 3 cm uma da outra. Qual é a distância real, em km?",
+   "linha": true,
+   "resposta": "6 km"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mapa de escala 1:1 000 000, uma estrada reta mede 4,5 cm. Qual é o seu comprimento real?",
+   "alternativas": [
+    "4,5 km",
+    "45 km",
+    "450 km",
+    "4 500 km"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma distância real de 12 km, em um mapa de escala 1:300 000, mede:",
+   "alternativas": [
+    "40 cm",
+    "0,4 cm",
+    "4 cm",
+    "36 cm"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mapa, 5 cm representam 25 km. Qual é a escala numérica desse mapa?",
+   "linha": true,
+   "resposta": "1:500 000"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas escalas é a maior, isto é, mostra mais detalhes?",
+   "alternativas": [
+    "1:100 000",
+    "1:1 000 000",
+    "1:50 000 000",
+    "1:10 000"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para desenhar a planta de uma casa, usa-se uma escala grande ou pequena?",
+   "linha": true,
+   "resposta": "Uma escala grande (por exemplo, 1:100), que mostra muitos detalhes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um mapa-múndi, que mostra o planeta inteiro, usa normalmente uma escala:",
+   "alternativas": [
+    "grande",
+    "pequena",
+    "igual a 1:1",
+    "sem redução"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma escala gráfica, um segmento de 2 cm representa 10 km. Quanto representam 7 cm no mapa?",
+   "linha": true,
+   "resposta": "35 km"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mapa de escala 1:25 000, uma trilha mede 8 cm. Qual é o comprimento real da trilha?",
+   "alternativas": [
+    "2 km",
+    "200 m",
+    "20 km",
+    "25 km"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na planta de uma casa, na escala 1:100, uma sala mede 4 cm por 5 cm. Quais são as medidas reais e a área da sala?",
+   "linha": true,
+   "resposta": "4 m por 5 m, com área de 20 m²."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao ampliar um mapa em uma copiadora, qual tipo de escala continua correto?",
+   "alternativas": [
+    "A numérica",
+    "As duas",
+    "A gráfica",
+    "Nenhuma"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mapa de escala 1:2 000 000, duas cidades estão a 9 cm uma da outra. Qual é a distância real em linha reta?",
+   "linha": true,
+   "resposta": "180 km"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que um mapa em escala pequena mostra menos detalhes que um mapa em escala grande?",
+   "linhas": 2,
+   "resposta": "Porque ele representa uma área muito grande em pouco espaço de papel. Para caber, é preciso simplificar e deixar de fora ruas, pequenos rios e outros detalhes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mapa de escala 1:20 000, uma trilha tem 15 cm. Quantos quilômetros ela tem? Andando a 4 km/h, quanto tempo uma pessoa leva para percorrê-la?",
+   "linhas": 3,
+   "resposta": "15 × 20 000 = 300 000 cm = 3 km. A 4 km/h, leva 3 ÷ 4 = 0,75 h, ou seja, 45 minutos."
+  }
+ ]
+}

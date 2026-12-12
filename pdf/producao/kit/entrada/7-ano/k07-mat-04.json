@@ -1,0 +1,171 @@
+{
+ "id": "k07-mat-04",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Acréscimos e descontos nas compras",
+ "resumo": "Calcular preços com desconto e com acréscimo, descobrir a porcentagem de uma variação e comparar ofertas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF07MA02"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "No desconto, o preço diminui; no acréscimo, o preço aumenta. Exemplo: um tênis custa 200 reais e tem 15% de desconto. 15% de 200 = 30. O novo preço é 200 - 30 = 170 reais. Outro jeito: se o desconto é de 15%, você paga 85% do preço, e 0,85 × 200 = 170. Para descobrir a porcentagem de uma variação, divida a diferença pelo valor inicial."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Multiplicar por um só número",
+   "cab": [
+    "Situação",
+    "Você paga",
+    "Multiplique o preço por"
+   ],
+   "linhas": [
+    [
+     "Desconto de 10%",
+     "90%",
+     "0,9"
+    ],
+    [
+     "Desconto de 25%",
+     "75%",
+     "0,75"
+    ],
+    [
+     "Acréscimo de 5%",
+     "105%",
+     "1,05"
+    ],
+    [
+     "Acréscimo de 10%",
+     "110%",
+     "1,1"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma camiseta custa 60 reais e está com 10% de desconto. Qual é o preço final?",
+   "linha": true,
+   "resposta": "54 reais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma conta de 80 reais foi paga com atraso e teve acréscimo de 5%. Quanto foi pago?",
+   "linha": true,
+   "resposta": "84 reais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma bicicleta de 500 reais está com 20% de desconto. Qual é o novo preço?",
+   "alternativas": [
+    "480 reais",
+    "400 reais",
+    "420 reais",
+    "100 reais"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um salário de 2 000 reais teve aumento de 8%. Qual é o novo salário?",
+   "alternativas": [
+    "2 008 reais",
+    "2 080 reais",
+    "2 160 reais",
+    "2 800 reais"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O preço de um livro passou de 40 reais para 50 reais. De quantos por cento foi o aumento?",
+   "linha": true,
+   "resposta": "25% (aumento de 10 reais; 10 ÷ 40 = 0,25)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um celular de 1 200 reais passou a custar 1 020 reais. De quantos por cento foi o desconto?",
+   "linha": true,
+   "resposta": "15% (desconto de 180 reais; 180 ÷ 1 200 = 0,15)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Multiplicar um preço por 0,7 é o mesmo que dar:",
+   "alternativas": [
+    "acréscimo de 70%",
+    "desconto de 70%",
+    "acréscimo de 30%",
+    "desconto de 30%"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na loja A, um fone custa 300 reais com 10% de desconto. Na loja B, o mesmo fone custa 280 reais com 5% de desconto. Onde ele sai mais barato?",
+   "alternativas": [
+    "Na loja A, por 270 reais",
+    "Na loja B, por 266 reais",
+    "Na loja A, por 290 reais",
+    "As duas cobram o mesmo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A passagem de ônibus de uma cidade custava 4,50 reais e aumentou 10%. Qual é o novo preço?",
+   "linha": true,
+   "resposta": "4,95 reais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma mercadoria custa 350 reais. Pagando à vista, há 6% de desconto. Qual é o preço à vista?",
+   "alternativas": [
+    "329 reais",
+    "344 reais",
+    "371 reais",
+    "21 reais"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um produto de 100 reais teve aumento de 10% e, depois, desconto de 10%. Ele voltou a custar 100 reais? Explique.",
+   "linhas": 3,
+   "resposta": "Não. Com o aumento, foi para 110 reais. O desconto de 10% é calculado sobre 110, ou seja, 11 reais, e o preço final fica 99 reais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma TV custa 1 500 reais à vista ou 12 parcelas de 140 reais. Quanto se paga a mais no parcelado? Quanto isso representa em porcentagem do preço à vista?",
+   "linha": true,
+   "resposta": "180 reais a mais (12 × 140 = 1 680), o que é 12% de 1 500."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Depois de economizar energia, uma família teve redução de 12% na conta de luz, que era de 150 reais. Qual é o novo valor?",
+   "alternativas": [
+    "138 reais",
+    "132 reais",
+    "162 reais",
+    "120 reais"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Davi recebeu 50 reais de mesada, guardou 30% e gastou o resto. Quanto ele gastou?",
+   "linha": true,
+   "resposta": "35 reais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie um problema de desconto em que o preço final seja 72 reais e resolva.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: um jogo de 80 reais com 10% de desconto; 10% de 80 = 8 e 80 - 8 = 72."
+  }
+ ]
+}

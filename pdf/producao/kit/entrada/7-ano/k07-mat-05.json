@@ -1,0 +1,167 @@
+{
+ "id": "k07-mat-05",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Números inteiros: reta, adição e subtração",
+ "resumo": "Comparar e ordenar números inteiros na reta numérica e somar e subtrair inteiros em situações do cotidiano.",
+ "tipo": "lista",
+ "bncc": [
+  "EF07MA03",
+  "EF07MA04"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Os números inteiros são os positivos, os negativos e o zero: ..., -3, -2, -1, 0, 1, 2, 3, ... Na reta numérica, quanto mais à direita, maior o número. Por isso, -3 é menor que -1. Para somar: com sinais iguais, somamos e mantemos o sinal; com sinais diferentes, subtraímos e fica o sinal do número de maior valor absoluto. Exemplo: (-7) + (+4) = -3. Subtrair é somar o oposto: 5 - (-2) = 5 + 2 = 7."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Onde aparecem os números negativos",
+   "cab": [
+    "Situação",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "Temperatura",
+     "-5 °C, cinco graus abaixo de zero"
+    ],
+    [
+     "Saldo bancário",
+     "-200 reais, uma dívida de 200 reais"
+    ],
+    [
+     "Altitude",
+     "-30 m, trinta metros abaixo do nível do mar"
+    ],
+    [
+     "Elevador",
+     "-2, o segundo subsolo"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes números é o maior?",
+   "alternativas": [
+    "-8",
+    "-5",
+    "-2",
+    "-10"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva em ordem, do menor para o maior: 3, -7, 0, -1, 5.",
+   "linha": true,
+   "resposta": "-7, -1, 0, 3, 5."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o oposto de -12?",
+   "linha": true,
+   "resposta": "12"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o módulo (valor absoluto) de -9?",
+   "linha": true,
+   "resposta": "9"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é (-6) + (-4)?",
+   "alternativas": [
+    "10",
+    "-2",
+    "2",
+    "-10"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule (+9) + (-13).",
+   "linha": true,
+   "resposta": "-4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule (-5) - (+3).",
+   "linha": true,
+   "resposta": "-8"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule (-2) - (-7).",
+   "linha": true,
+   "resposta": "5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "De manhã, a temperatura era de -4 °C. Até a tarde, subiu 9 graus. Qual era a temperatura à tarde?",
+   "alternativas": [
+    "-13 °C",
+    "13 °C",
+    "5 °C",
+    "-5 °C"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um elevador está no 3º subsolo (andar -3) e sobe 8 andares. Em que andar ele para?",
+   "alternativas": [
+    "11º andar",
+    "5º andar",
+    "2º subsolo",
+    "5º subsolo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O saldo da conta de Rita estava em -150 reais. Ela depositou 400 reais. Qual é o novo saldo?",
+   "linha": true,
+   "resposta": "250 reais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um dia de inverno, a temperatura máxima foi 12 °C e a mínima foi -3 °C. Qual foi a diferença entre elas?",
+   "alternativas": [
+    "9 graus",
+    "15 graus",
+    "-15 graus",
+    "12 graus"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número inteiro fica exatamente entre -3 e -1 na reta numérica?",
+   "alternativas": [
+    "-4",
+    "0",
+    "-2",
+    "2"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule (-8) + (+5) + (-6) + (+10).",
+   "linha": true,
+   "resposta": "1"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que -10 é menor que -2. Use a reta numérica ou um exemplo de temperatura.",
+   "linhas": 3,
+   "resposta": "Na reta, -10 fica à esquerda de -2, então é menor. Em temperatura, -10 °C é mais frio que -2 °C."
+  }
+ ]
+}

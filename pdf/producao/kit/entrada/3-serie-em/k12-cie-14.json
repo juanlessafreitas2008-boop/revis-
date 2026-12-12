@@ -1,0 +1,193 @@
+{
+ "id": "k12-cie-14",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Química: reações orgânicas e polímeros",
+ "resumo": "Reconhecer reações de combustão, adição, substituição e esterificação, entender como se formam os polímeros e avaliar o impacto dos plásticos.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT309",
+  "EM13CNT104"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Os compostos orgânicos participam de vários tipos de reação. Na combustão completa, o combustível reage com oxigênio e forma gás carbônico e água. Na adição, uma ligação dupla ou tripla se abre e recebe novos átomos: eteno + H₂ forma etano. Na substituição, um átomo de hidrogênio é trocado por outro átomo. Polímeros são moléculas gigantes formadas pela união de muitas moléculas pequenas, os monômeros. Exemplo: muitas moléculas de eteno (CH₂=CH₂) se unem por adição e formam o polietileno, usado em sacolas."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Alguns polímeros",
+   "cab": [
+    "Polímero",
+    "Monômero",
+    "Tipo",
+    "Usos"
+   ],
+   "linhas": [
+    [
+     "Polietileno",
+     "eteno",
+     "adição",
+     "sacolas e embalagens"
+    ],
+    [
+     "Polipropileno",
+     "propeno",
+     "adição",
+     "potes e tampas"
+    ],
+    [
+     "PVC",
+     "cloreto de vinila",
+     "adição",
+     "canos e tubos"
+    ],
+    [
+     "PET",
+     "ácido e álcool (poliéster)",
+     "condensação",
+     "garrafas"
+    ],
+    [
+     "Náilon",
+     "monômeros que formam ligações amida",
+     "condensação",
+     "fios e tecidos"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são os produtos da combustão completa de um hidrocarboneto?",
+   "alternativas": [
+    "CO e H₂",
+    "Gás carbônico (CO₂) e água (H₂O)",
+    "Carbono e hidrogênio",
+    "Metano e oxigênio"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete e acerte os coeficientes da combustão completa do propano: C₃H₈ + ___ O₂ forma ___ CO₂ + ___ H₂O.",
+   "linha": true,
+   "resposta": "C₃H₈ + 5 O₂ forma 3 CO₂ + 4 H₂O."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A reação eteno + H₂ forma etano é uma reação de:",
+   "alternativas": [
+    "substituição",
+    "eliminação",
+    "adição",
+    "combustão"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na reação do metano com cloro, um hidrogênio é trocado por um átomo de cloro, formando clorometano. Que tipo de reação é essa?",
+   "alternativas": [
+    "Substituição",
+    "Adição",
+    "Esterificação",
+    "Polimerização por condensação"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que produto se forma na adição de água ao eteno, em presença de catalisador?",
+   "linha": true,
+   "resposta": "Etanol."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a reação entre um ácido carboxílico e um álcool?",
+   "alternativas": [
+    "Combustão",
+    "Hidrogenação",
+    "Saponificação",
+    "Esterificação, formando éster e água"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se chama a reação de um óleo ou gordura com uma base forte, que produz sabão?",
+   "linha": true,
+   "resposta": "Saponificação."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que são monômeros?",
+   "linha": true,
+   "resposta": "São as moléculas pequenas que se unem em grande número para formar um polímero."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o monômero do polietileno?",
+   "alternativas": [
+    "Etano",
+    "Eteno",
+    "Etanol",
+    "Benzeno"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os canos de PVC são feitos de um polímero cujo monômero é o:",
+   "alternativas": [
+    "propeno",
+    "estireno",
+    "eteno",
+    "cloreto de vinila"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes é um polímero natural?",
+   "alternativas": [
+    "Celulose",
+    "Polietileno",
+    "PVC",
+    "Polipropileno"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na polimerização por condensação, além do polímero, costuma se formar:",
+   "alternativas": [
+    "apenas o polímero, sem outro produto",
+    "uma molécula pequena, como a água",
+    "gás oxigênio",
+    "metano"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os plásticos comuns, como o polietileno, causam problemas quando descartados no ambiente?",
+   "linhas": 3,
+   "resposta": "Porque se degradam muito lentamente e se acumulam por muito tempo em rios, mares e solos. Animais podem ingeri-los ou ficar presos neles, e os pedaços se quebram em fragmentos minúsculos (microplásticos) que se espalham pelo ambiente."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Muitos plásticos são feitos de derivados do petróleo. Cite duas alternativas para reduzir essa dependência e o impacto ambiental.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplos: reciclar e reutilizar os plásticos; reduzir o uso de descartáveis; usar polímeros de fontes renováveis, como plásticos feitos a partir da cana-de-açúcar ou do amido, e materiais biodegradáveis."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O etanol é usado como combustível de carros no Brasil. Escreva a equação balanceada da sua combustão completa (fórmula do etanol: C₂H₅OH).",
+   "linhas": 2,
+   "resposta": "C₂H₅OH + 3 O₂ forma 2 CO₂ + 3 H₂O."
+  }
+ ]
+}

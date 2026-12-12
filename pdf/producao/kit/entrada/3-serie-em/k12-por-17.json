@@ -1,0 +1,177 @@
+{
+ "id": "k12-por-17",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Português",
+ "faixa": "Português · 3ª série EM",
+ "titulo": "Divulgação científica e infográficos",
+ "resumo": "Ler textos de divulgação científica e infográficos, identificando informações principais, dados, fontes e possíveis generalizações.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13LP31",
+  "EM13LP32"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Textos de divulgação científica explicam pesquisas para o público em geral. Eles traduzem termos técnicos, usam comparações e citam fontes (instituições, pesquisadores, revistas científicas). Infográficos combinam texto, números e imagens para mostrar dados de forma rápida. Para ler bem, pergunte: qual é a informação principal? De onde vêm os dados? A conclusão é apoiada pelos dados ou é exagerada? Exemplo: se uma pesquisa com 30 pessoas mostra um resultado, não se pode dizer que “todo mundo” age assim; isso é generalização."
+  },
+  {
+   "t": "texto",
+   "titulo": "Por que adolescentes sentem sono mais tarde (texto criado para esta atividade)",
+   "paragrafos": [
+    "Muitos pais reclamam que os filhos adolescentes não querem dormir cedo. A ciência tem uma explicação: na adolescência, o relógio biológico muda. A melatonina, hormônio que sinaliza ao corpo que é hora de dormir, passa a ser liberada mais tarde à noite. Por isso, o adolescente tende a sentir sono mais tarde e a ter dificuldade para acordar cedo.",
+    "A luz das telas pode piorar a situação, porque a claridade, especialmente a luz azulada, atrasa ainda mais a liberação da melatonina. Pesquisadores do sono recomendam desligar os aparelhos um tempo antes de deitar e manter horários regulares, inclusive nos fins de semana."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Infográfico simplificado: horas de sono de uma turma (dados fictícios)",
+   "cab": [
+    "Grupo",
+    "Média de sono nos dias de aula"
+   ],
+   "linhas": [
+    [
+     "Estudantes que desligam o celular 1 hora antes de dormir",
+     "7 horas e 30 minutos"
+    ],
+    [
+     "Estudantes que usam o celular até a hora de dormir",
+     "6 horas"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a informação principal do texto?",
+   "alternativas": [
+    "Adolescentes são preguiçosos",
+    "A melatonina é um tipo de vitamina",
+    "Na adolescência, o relógio biológico muda e o sono chega mais tarde",
+    "Celulares não interferem no sono"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é a melatonina, segundo o texto?",
+   "linha": true,
+   "resposta": "Um hormônio que sinaliza ao corpo que é hora de dormir."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Segundo o texto, por que as telas podem piorar o sono?",
+   "alternativas": [
+    "Porque fazem barulho",
+    "Porque esquentam o quarto",
+    "Porque a luz delas atrasa a liberação da melatonina",
+    "Porque cansam os braços"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O primeiro parágrafo começa com uma situação do dia a dia (pais reclamando). Essa estratégia serve para:",
+   "alternativas": [
+    "criticar os pais",
+    "provar a pesquisa com números",
+    "mudar de assunto",
+    "aproximar o leitor do tema"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "No infográfico, qual é a diferença de horas de sono entre os dois grupos?",
+   "linha": true,
+   "resposta": "Uma hora e meia (7 h 30 min menos 6 h)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual conclusão é ADEQUADA a partir do infográfico fictício?",
+   "alternativas": [
+    "Todos os adolescentes do Brasil dormem 6 horas",
+    "O celular é a única causa da falta de sono",
+    "Na turma, quem desligou o celular antes dormiu, em média, mais tempo",
+    "Quem dorme 7 horas tira notas maiores"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que seria um exagero afirmar, com base apenas nesse infográfico, que “o celular destrói o sono de todos os jovens”?",
+   "linhas": 3,
+   "resposta": "Porque os dados são de uma única turma (amostra pequena), mostram médias e não provam que o celular é a única causa; generalizar para todos os jovens extrapola os dados."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um texto de divulgação científica, citar a instituição ou revista onde a pesquisa foi publicada serve para:",
+   "alternativas": [
+    "dar credibilidade e permitir conferir a informação",
+    "enfeitar o texto",
+    "esconder a fonte",
+    "fazer propaganda"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite uma recomendação dos pesquisadores apresentada no texto.",
+   "linha": true,
+   "resposta": "Desligar os aparelhos um tempo antes de deitar (ou manter horários regulares de sono, inclusive nos fins de semana)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A linguagem de um texto de divulgação científica, comparada à de um artigo científico, costuma ser:",
+   "alternativas": [
+    "mais técnica e cheia de fórmulas",
+    "escrita em versos",
+    "mais acessível, com explicações e exemplos",
+    "sem nenhuma informação científica"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma manchete diz: “Cientistas provam que chocolate faz emagrecer”. A pesquisa original foi feita com poucas pessoas e por pouco tempo. O problema da manchete é:",
+   "alternativas": [
+    "usar palavras difíceis",
+    "citar cientistas",
+    "exagerar e generalizar o resultado da pesquisa",
+    "ser curta demais"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que perguntas você faria antes de compartilhar uma notícia sobre uma descoberta científica?",
+   "linhas": 3,
+   "resposta": "Ex.: Quem fez a pesquisa? Onde foi publicada? Com quantas pessoas? A manchete corresponde ao que a pesquisa diz? Outras fontes confiáveis confirmam?"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O infográfico usa uma tabela. Qual outro recurso visual poderia representar bem a comparação entre os dois grupos?",
+   "alternativas": [
+    "Um poema",
+    "Um mapa-múndi",
+    "Uma linha do tempo de séculos",
+    "Um gráfico de barras"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Produza uma frase de divulgação científica, simples e correta, para explicar a um colega o que é melatonina.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Ex.: “A melatonina é um hormônio que o corpo produz à noite para avisar que está na hora de dormir.”"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Proponha uma ação na sua escola baseada no texto lido, para melhorar o sono dos estudantes.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Ex.: campanha sobre desligar telas antes de dormir; debate sobre horários de estudo; cartazes com dicas de higiene do sono."
+  }
+ ]
+}

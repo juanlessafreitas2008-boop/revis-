@@ -1,0 +1,84 @@
+{
+ "id": "nl23",
+ "colecao": "Nuvi Leituras",
+ "faixa": "Leitura · 3º ano",
+ "titulo": "Notícia do jornal da escola",
+ "resumo": "Ler uma notícia, reconhecer a manchete e responder o quê, quem, quando e onde.",
+ "blocos": [
+  {
+   "t": "texto",
+   "paragrafos": [
+    "Alunos plantam 30 árvores na praça do bairro",
+    "Na manhã da última sexta-feira, os alunos do 3º ano da Escola Municipal Jardim das Flores plantaram 30 mudas de árvores na praça do bairro.",
+    "A atividade fez parte do projeto Bairro Mais Verde, criado pela professora Débora.",
+    "As crianças cavaram os buracos com a ajuda de funcionários da prefeitura e de familiares. Cada aluno ficou responsável por regar uma muda durante o mês.",
+    "“Agora a praça vai ter mais sombra e mais passarinhos”, disse a aluna Lívia, de 8 anos.",
+    "O próximo passo do projeto será colocar placas com o nome de cada árvore."
+   ],
+   "titulo": "Jornal da escola"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a manchete, isto é, o título da notícia?",
+   "resposta": "Alunos plantam 30 árvores na praça do bairro.",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas mudas foram plantadas?",
+   "alternativas": [
+    "13",
+    "20",
+    "30",
+    "300"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem criou o projeto Bairro Mais Verde?",
+   "alternativas": [
+    "A aluna Lívia",
+    "A professora Débora",
+    "A prefeitura",
+    "Os familiares"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando as árvores foram plantadas?",
+   "alternativas": [
+    "No domingo à tarde",
+    "Na manhã da última sexta-feira",
+    "Nas férias",
+    "À noite"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que serve uma notícia?",
+   "alternativas": [
+    "Para contar um fato que aconteceu de verdade",
+    "Para ensinar uma receita",
+    "Para convidar para uma festa",
+    "Para contar uma história inventada"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe a praça do bairro com as árvores novas.",
+   "altura": 45
+  },
+  {
+   "t": "dica",
+   "texto": "A notícia conta um fato e responde a perguntas: o quê, quem, quando, onde e como. Releia o texto procurando cada resposta. Se tiverem um jornal em casa, leiam juntos uma manchete e conversem sobre ela."
+  }
+ ],
+ "grupo": "leituras",
+ "turmas": [
+  "3º ano"
+ ]
+}

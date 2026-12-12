@@ -1,0 +1,186 @@
+{
+ "id": "k08-cie-11",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 8º ano",
+ "titulo": "Fases da Lua e eclipses",
+ "resumo": "Explicar as fases da Lua e os eclipses solares e lunares pelas posições relativas entre Sol, Terra e Lua.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08CI12"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A Lua não tem luz própria: ela reflete a luz do Sol. Metade dela está sempre iluminada, mas, conforme a Lua gira ao redor da Terra, vemos daqui partes diferentes dessa metade. Isso forma as fases: nova, quarto crescente, cheia e quarto minguante. O ciclo completo leva cerca de 29,5 dias. Nos eclipses, um astro faz sombra no outro. Exemplo: no eclipse solar, a Lua fica entre o Sol e a Terra e sua sombra cai sobre uma parte da Terra."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Fases e posições",
+   "cab": [
+    "Fase",
+    "Posição",
+    "O que vemos"
+   ],
+   "linhas": [
+    [
+     "Lua nova",
+     "A Lua está entre a Terra e o Sol",
+     "A face iluminada está virada para o Sol; quase não vemos a Lua"
+    ],
+    [
+     "Quarto crescente",
+     "A Lua forma um ângulo reto com a linha Terra-Sol",
+     "Metade do disco iluminado, aumentando"
+    ],
+    [
+     "Lua cheia",
+     "A Terra está entre o Sol e a Lua (sem alinhar exatamente)",
+     "O disco inteiro iluminado"
+    ],
+    [
+     "Quarto minguante",
+     "Ângulo reto, do outro lado",
+     "Metade do disco iluminado, diminuindo"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que vemos a Lua brilhar no céu?",
+   "alternativas": [
+    "Porque ela tem luz própria",
+    "Porque ela reflete a luz do Sol",
+    "Porque ela pega fogo",
+    "Porque reflete a luz das cidades"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a ordem correta das fases da Lua?",
+   "alternativas": [
+    "Nova, cheia, quarto crescente, quarto minguante",
+    "Nova, quarto crescente, cheia, quarto minguante",
+    "Cheia, quarto crescente, nova, quarto minguante",
+    "Quarto minguante, cheia, nova, quarto crescente"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto tempo dura, aproximadamente, um ciclo completo das fases da Lua?",
+   "alternativas": [
+    "7 dias",
+    "365 dias",
+    "24 horas",
+    "29,5 dias"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na lua cheia, onde a Terra fica em relação ao Sol e à Lua?",
+   "linha": true,
+   "resposta": "Entre o Sol e a Lua."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que quase não vemos a Lua na fase de lua nova?",
+   "linha": true,
+   "resposta": "Porque a face iluminada pelo Sol está virada para o lado oposto ao da Terra."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual fase da Lua pode acontecer um eclipse solar?",
+   "alternativas": [
+    "Lua cheia",
+    "Quarto crescente",
+    "Lua nova",
+    "Quarto minguante"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual fase da Lua pode acontecer um eclipse lunar?",
+   "alternativas": [
+    "Lua cheia",
+    "Lua nova",
+    "Quarto crescente",
+    "Quarto minguante"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a Lua passa entre o Sol e a Terra todo mês, por que não há eclipse solar todo mês?",
+   "linhas": 3,
+   "resposta": "Porque a órbita da Lua é um pouco inclinada em relação à órbita da Terra. Na maioria dos meses, a Lua passa um pouco acima ou abaixo da linha Sol-Terra, e sua sombra não atinge a Terra."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No eclipse lunar total, a Lua fica coberta pela sombra:",
+   "alternativas": [
+    "do Sol",
+    "da Terra",
+    "de outro planeta",
+    "das nuvens"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que um eclipse solar total só pode ser visto de uma faixa pequena da Terra?",
+   "linha": true,
+   "resposta": "Porque a sombra da Lua que chega à Terra cobre só uma pequena região."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que cuidado é preciso ter ao observar um eclipse solar?",
+   "linha": true,
+   "resposta": "Nunca olhar diretamente para o Sol, nem com binóculo ou óculos comuns; usar filtros próprios ou métodos de projeção."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que vemos sempre a mesma face da Lua?",
+   "alternativas": [
+    "Porque a Lua não gira",
+    "Porque a Terra não gira",
+    "Porque ela leva o mesmo tempo para girar em torno de si e para dar uma volta ao redor da Terra",
+    "Porque a outra face não existe"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Hoje é lua cheia. Daqui a cerca de quantos dias será lua nova?",
+   "alternativas": [
+    "Cerca de 2 dias",
+    "Cerca de 29 dias",
+    "Cerca de 15 dias",
+    "Cerca de 60 dias"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Durante as fases, o que muda na Lua?",
+   "alternativas": [
+    "A parte iluminada que conseguimos ver da Terra",
+    "O tamanho da Lua",
+    "A forma da Lua",
+    "A distância até o Sol, que fica muito maior"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descreva como você poderia usar uma lâmpada, uma bola e a sua própria cabeça para representar as fases da Lua em uma sala escura.",
+   "linhas": 4,
+   "resposta": "A lâmpada faz o papel do Sol, a bola é a Lua e a cabeça é a Terra. Girando a bola em volta da cabeça, observa-se a parte iluminada mudar: lua nova (bola entre a cabeça e a lâmpada), quartos e lua cheia (bola do lado oposto à lâmpada)."
+  }
+ ]
+}

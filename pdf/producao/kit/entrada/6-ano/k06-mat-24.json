@@ -1,0 +1,163 @@
+{
+ "id": "k06-mat-24",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Probabilidade: chance em fração e porcentagem",
+ "resumo": "Calcular a probabilidade de eventos com dados, moedas, roletas e sorteios, em fração, decimal e porcentagem, e comparar com resultados de experimentos.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF06MA30"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Probabilidade é a medida da chance de algo acontecer. Quando todos os resultados têm a mesma chance, calculamos: probabilidade = resultados favoráveis ÷ resultados possíveis. Exemplo: num dado comum, a chance de sair o número 5 é 1/6, porque há 1 resultado favorável entre 6 possíveis. A probabilidade pode ser escrita como fração, decimal ou porcentagem: 1/2 = 0,5 = 50%."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Espaço amostral"
+  },
+  {
+   "t": "texto",
+   "titulo": "Todos os resultados possíveis",
+   "paragrafos": [
+    "O espaço amostral é o conjunto de todos os resultados possíveis de um experimento. No lançamento de uma moeda, ele é: cara e coroa. No lançamento de um dado, é: 1, 2, 3, 4, 5 e 6.",
+    "Um evento impossível tem probabilidade 0 (0%). Um evento certo tem probabilidade 1 (100%). Todas as outras probabilidades ficam entre 0 e 1."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Exemplos com um dado comum",
+   "cab": [
+    "Evento",
+    "Favoráveis",
+    "Fração",
+    "Decimal",
+    "Porcentagem"
+   ],
+   "linhas": [
+    [
+     "Sair número par",
+     "3 (2, 4, 6)",
+     "3/6 = 1/2",
+     "0,5",
+     "50%"
+    ],
+    [
+     "Sair o número 7",
+     "0",
+     "0",
+     "0",
+     "0% (impossível)"
+    ],
+    [
+     "Sair número menor que 7",
+     "6",
+     "6/6 = 1",
+     "1",
+     "100% (certo)"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Experimentos repetidos"
+  },
+  {
+   "t": "texto",
+   "titulo": "O que acontece na prática",
+   "paragrafos": [
+    "Se lançarmos uma moeda 10 vezes, pode sair cara 7 vezes, por exemplo. Mas, se repetirmos o lançamento muitas e muitas vezes, a frequência de caras tende a ficar perto de 50%, que é a probabilidade calculada."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao lançar uma moeda, qual é a probabilidade de sair cara? Escreva em fração, decimal e porcentagem.",
+   "linha": true,
+   "resposta": "1/2 = 0,5 = 50%"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao lançar um dado comum, qual é a probabilidade de sair um número maior que 4?",
+   "alternativas": [
+    "1/6",
+    "1/3",
+    "1/2",
+    "4/6"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um saquinho tem 3 bolas vermelhas, 5 azuis e 2 verdes, todas do mesmo tamanho. Sorteando uma bola sem olhar, qual é a probabilidade de sair azul?",
+   "linha": true,
+   "resposta": "5/10 = 1/2 = 50%"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mesmo saquinho, qual é a probabilidade, em porcentagem, de sair uma bola verde?",
+   "alternativas": [
+    "2%",
+    "25%",
+    "20%",
+    "10%"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mesmo saquinho, qual evento é impossível?",
+   "alternativas": [
+    "Tirar bola vermelha",
+    "Tirar bola amarela",
+    "Tirar bola azul",
+    "Tirar bola verde"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma roleta tem 8 partes iguais, numeradas de 1 a 8. Qual é a probabilidade de o ponteiro parar em um múltiplo de 3?",
+   "linha": true,
+   "resposta": "2/8 = 1/4 = 25% (números 3 e 6)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma turma tem 25 alunos, e 10 são meninos. Sorteando um nome, qual é a probabilidade de sair uma menina? Dê a resposta em porcentagem.",
+   "linha": true,
+   "resposta": "15/25 = 3/5 = 60%"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lara lançou uma moeda 20 vezes e saiu cara 13 vezes (65%). Isso prova que a moeda é viciada? Explique.",
+   "linhas": 3,
+   "resposta": "Não. Com poucas repetições, o resultado pode se afastar de 50%. Repetindo muitas vezes, a frequência de caras tende a ficar perto de 50%."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é mais provável: sair número par num dado ou sair cara numa moeda?",
+   "alternativas": [
+    "Sair número par no dado",
+    "Sair cara na moeda",
+    "Os dois são igualmente prováveis",
+    "Não é possível comparar"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao lançar um dado, escreva em ordem, do menos provável para o mais provável: sair número ímpar; sair 6; sair número menor que 7.",
+   "linha": true,
+   "resposta": "Sair 6 (1/6), sair número ímpar (1/2), sair número menor que 7 (1)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Monte um saquinho com 10 bolas em que a chance de tirar uma bola vermelha seja de 30%.",
+   "linha": true,
+   "resposta": "3 bolas vermelhas e 7 bolas de outras cores."
+  }
+ ]
+}

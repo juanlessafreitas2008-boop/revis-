@@ -1,0 +1,196 @@
+{
+ "id": "k12-mat-03",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Tabelas de frequência e histogramas",
+ "resumo": "Organizar dados em classes, calcular frequências absoluta, relativa e acumulada e interpretar histogramas.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT406"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando há muitos dados, eles são agrupados em uma tabela de frequências. A frequência absoluta é quantas vezes um valor ou uma classe aparece; a relativa é essa quantidade dividida pelo total (em geral em porcentagem); a acumulada soma as frequências até aquela classe. Uma classe como 160 |- 170 inclui 160 e não inclui 170. O histograma é o gráfico de barras encostadas que representa essas classes. Exemplo: se 16 de 40 alunos estão em uma classe, a frequência relativa é 16 ÷ 40 = 40%."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Altura dos 40 alunos de uma turma",
+   "cab": [
+    "Altura (cm)",
+    "Número de alunos"
+   ],
+   "linhas": [
+    [
+     "150 |- 160",
+     "6"
+    ],
+    [
+     "160 |- 170",
+     "16"
+    ],
+    [
+     "170 |- 180",
+     "10"
+    ],
+    [
+     "180 |- 190",
+     "8"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos alunos têm altura de pelo menos 160 cm e menos de 170 cm?",
+   "linha": true,
+   "resposta": "16 alunos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a frequência relativa da classe 170 |- 180?",
+   "alternativas": [
+    "10%",
+    "25%",
+    "40%",
+    "30%"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a frequência acumulada até a classe 160 |- 170?",
+   "linha": true,
+   "resposta": "22 alunos (6 + 16)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que porcentagem dos alunos tem 180 cm ou mais?",
+   "alternativas": [
+    "8%",
+    "18%",
+    "20%",
+    "80%"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a classe modal, ou seja, a de maior frequência?",
+   "alternativas": [
+    "160 |- 170",
+    "150 |- 160",
+    "170 |- 180",
+    "180 |- 190"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o ponto médio da classe 150 |- 160?",
+   "linha": true,
+   "resposta": "155 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando os pontos médios das classes (155, 165, 175 e 185), estime a altura média da turma.",
+   "linha": true,
+   "resposta": "170 cm ((155 × 6 + 165 × 16 + 175 × 10 + 185 × 8) ÷ 40 = 6 800 ÷ 40)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual classe está a mediana das alturas?",
+   "alternativas": [
+    "150 |- 160",
+    "160 |- 170",
+    "170 |- 180",
+    "180 |- 190"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que, no histograma, as barras ficam encostadas umas nas outras?",
+   "alternativas": [
+    "Para economizar espaço no papel",
+    "Porque as classes são intervalos seguidos de uma variável contínua",
+    "Porque todas as classes têm a mesma frequência",
+    "Porque o histograma só mostra porcentagens"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "tabela",
+   "titulo": "Tempo de deslocamento até a escola (50 alunos)",
+   "cab": [
+    "Tempo (min)",
+    "Número de alunos"
+   ],
+   "linhas": [
+    [
+     "0 |- 10",
+     "12"
+    ],
+    [
+     "10 |- 20",
+     "18"
+    ],
+    [
+     "20 |- 30",
+     "11"
+    ],
+    [
+     "30 |- 40",
+     "6"
+    ],
+    [
+     "40 |- 50",
+     "3"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que porcentagem dos alunos gasta menos de 20 minutos para chegar à escola?",
+   "alternativas": [
+    "30%",
+    "36%",
+    "60%",
+    "40%"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a frequência relativa da classe 30 |- 40?",
+   "linha": true,
+   "resposta": "12% (6 ÷ 50)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos alunos gastam 30 minutos ou mais?",
+   "linha": true,
+   "resposta": "9 alunos (6 + 3)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "As idades de 12 jovens de um projeto são: 15, 16, 16, 17, 15, 18, 17, 16, 15, 16, 17, 18. Qual é a frequência relativa da idade de 16 anos?",
+   "linha": true,
+   "resposta": "Cerca de 33,3% (4 ÷ 12)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Entre esses 12 jovens, quantos têm 17 anos ou mais?",
+   "linha": true,
+   "resposta": "5 jovens (3 com 17 anos e 2 com 18 anos)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que, em uma pesquisa com centenas de dados, é útil agrupar os valores em classes? Cite uma vantagem e uma desvantagem.",
+   "linhas": 2,
+   "resposta": "Vantagem: a tabela e o gráfico ficam menores e mais fáceis de ler, mostrando como os dados se distribuem. Desvantagem: perde-se o valor exato de cada dado, e as medidas calculadas pela tabela, como a média, passam a ser estimativas."
+  }
+ ]
+}

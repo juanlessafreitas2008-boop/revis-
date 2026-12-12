@@ -1,0 +1,145 @@
+{
+ "id": "k11-mat-19",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Áreas de figuras planas e do círculo",
+ "resumo": "Calcular áreas de polígonos, círculos, setores e figuras compostas, usando decomposição e reconfiguração em situações práticas.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT307"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Muitas fórmulas de área vêm da área do retângulo (base x altura) por reconfiguração: cortamos a figura e rearrumamos as partes. O paralelogramo vira um retângulo, então A = b x h. O triângulo é metade de um paralelogramo: A = b x h ÷ 2. O trapézio vale (B + b) x h ÷ 2. O círculo de raio r tem A = pi x r². Exemplo: um trapézio com bases 10 m e 6 m e altura 4 m tem área (10 + 6) x 4 ÷ 2 = 32 m². Use pi = 3,14 e √3 = 1,73."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a área de um trapézio com bases de 12 cm e 8 cm e altura de 5 cm.",
+   "linha": true,
+   "resposta": "(12 + 8) x 5 ÷ 2 = 50 cm²"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área de um losango com diagonais de 8 cm e 6 cm?",
+   "alternativas": [
+    "48 cm²",
+    "24 cm²",
+    "14 cm²",
+    "28 cm²"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área de um paralelogramo com base de 12 m e altura de 5 m?",
+   "linha": true,
+   "resposta": "60 m²"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área de um círculo de raio 5 cm?",
+   "alternativas": [
+    "31,4 cm²",
+    "15,7 cm²",
+    "157 cm²",
+    "78,5 cm²"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área de um setor circular de 90° em um círculo de raio 4 cm?",
+   "linha": true,
+   "resposta": "Um quarto do círculo: 3,14 x 16 ÷ 4 = 12,56 cm²"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área de uma coroa circular entre circunferências de raios 5 cm e 3 cm?",
+   "alternativas": [
+    "50,24 cm²",
+    "6,28 cm²",
+    "12,56 cm²",
+    "78,5 cm²"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Use a fórmula de Heron, A = √[p(p - a)(p - b)(p - c)], em que p é o semiperímetro, para calcular a área do triângulo de lados 13, 14 e 15.",
+   "linha": true,
+   "resposta": "p = 21; A = √(21 x 8 x 7 x 6) = √7 056 = 84"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é, aproximadamente, a área de um triângulo equilátero de lado 6 cm? (Use A = lado² x √3 ÷ 4.)",
+   "alternativas": [
+    "18 cm²",
+    "31,14 cm²",
+    "15,57 cm²",
+    "10,38 cm²"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um hexágono regular de lado 4 cm pode ser dividido em 6 triângulos equiláteros. Qual é a sua área aproximada?",
+   "linha": true,
+   "resposta": "6 x (16 x 1,73 ÷ 4) = 41,52 cm²"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um terreno em forma de L é um retângulo de 20 m por 10 m do qual foi retirado um canto retangular de 8 m por 4 m. Qual é a área do terreno?",
+   "alternativas": [
+    "168 m²",
+    "200 m²",
+    "232 m²",
+    "160 m²"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois lados de um triângulo medem 8 cm e 10 cm e formam um ângulo de 30°. Use A = a x b x sen(ângulo) ÷ 2 para calcular a área.",
+   "linha": true,
+   "resposta": "8 x 10 x 0,5 ÷ 2 = 20 cm²"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o lado de um quadrado dobra, o que acontece com a sua área?",
+   "alternativas": [
+    "Dobra",
+    "Fica 8 vezes maior",
+    "Fica 4 vezes maior",
+    "Não muda"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um terreno retangular de 40 m por 25 m será usado para uma horta comunitária, e cada muda precisa de 2 m². Quantas mudas cabem no terreno?",
+   "linha": true,
+   "resposta": "Área: 1 000 m². Mudas: 1 000 ÷ 2 = 500."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma sala de 5 m por 4 m será coberta com lajotas quadradas de 50 cm de lado. Quantas lajotas são necessárias, sem contar perdas?",
+   "alternativas": [
+    "40",
+    "80",
+    "20",
+    "160"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique, com um desenho ou com palavras, como transformar um paralelogramo em um retângulo de mesma área, e por que isso mostra que A = base x altura.",
+   "linhas": 3,
+   "resposta": "Corta-se um triângulo de um lado do paralelogramo, com um corte reto na direção da altura, e ele é encaixado do outro lado. Forma-se um retângulo com a mesma base e a mesma altura, e nada de área foi perdido ou ganho. Então a área do paralelogramo é base x altura."
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "id": "k11-mat-22",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Esfera e sólidos compostos",
+ "resumo": "Calcular área e volume da esfera e resolver problemas com sólidos formados por partes de cilindros, cones e esferas.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT309"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma esfera de raio r tem área da superfície A = 4 x pi x r² e volume V = 4 x pi x r³ ÷ 3. Uma semiesfera é metade da esfera. Muitos objetos reais são sólidos compostos, como um silo (cilindro com uma semiesfera em cima) ou uma casquinha de sorvete (cone com meia bola). Para calcular, separe as partes, calcule cada uma e some ou subtraia. Exemplo: esfera de raio 3 cm: A = 4 x 3,14 x 9 = 113,04 cm² e V = 4 x 3,14 x 27 ÷ 3 = 113,04 cm³. Use pi = 3,14."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área da superfície de uma esfera de raio 3 m?",
+   "linha": true,
+   "resposta": "113,04 m²"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o volume de uma esfera de raio 6 cm?",
+   "alternativas": [
+    "452,16 cm³",
+    "113,04 cm³",
+    "904,32 cm³",
+    "2 712,96 cm³"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma bola tem raio de 10 cm. Qual é a área da sua superfície?",
+   "alternativas": [
+    "314 cm²",
+    "4 186,67 cm²",
+    "628 cm²",
+    "1 256 cm²"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o volume de uma semiesfera de raio 3 cm?",
+   "linha": true,
+   "resposta": "113,04 ÷ 2 = 56,52 cm³"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o raio de uma esfera dobra, o seu volume fica:",
+   "alternativas": [
+    "8 vezes maior",
+    "2 vezes maior",
+    "4 vezes maior",
+    "6 vezes maior"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um silo é um cilindro de raio 2 m e altura 6 m com uma semiesfera de raio 2 m em cima. Qual é o seu volume aproximado?",
+   "linha": true,
+   "resposta": "Cilindro: 3,14 x 4 x 6 = 75,36 m³. Semiesfera: 2 x 3,14 x 8 ÷ 3, cerca de 16,75 m³. Total: cerca de 92,11 m³."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma casquinha cônica de raio 3 cm e altura 10 cm está cheia de sorvete, com uma meia bola de raio 3 cm por cima. Qual é o volume total de sorvete?",
+   "alternativas": [
+    "94,2 cm³",
+    "207,24 cm³",
+    "113,04 cm³",
+    "150,72 cm³"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um cubo de madeira de aresta 10 cm tem um furo cilíndrico de raio 2 cm que o atravessa de uma face à oposta. Qual é o volume de madeira que sobrou?",
+   "linha": true,
+   "resposta": "1 000 - 3,14 x 4 x 10 = 874,4 cm³"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma bola de raio 3 cm está dentro de uma caixa cúbica de aresta 6 cm, encostando em todas as faces. Qual é o volume do espaço vazio da caixa?",
+   "alternativas": [
+    "102,96 cm³",
+    "113,04 cm³",
+    "216 cm³",
+    "56,52 cm³"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma esfera de massa de modelar de raio 3 cm é desfeita para fazer bolinhas de raio 1 cm. Quantas bolinhas é possível fazer, sem perdas?",
+   "linha": true,
+   "resposta": "27 (o volume é proporcional ao cubo do raio: 3³ = 27)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma esfera está dentro de um cilindro que a envolve exatamente (o raio do cilindro é igual ao da esfera, e a altura é igual ao diâmetro). Qual é a razão entre o volume da esfera e o do cilindro?",
+   "alternativas": [
+    "1/2",
+    "3/4",
+    "2/3",
+    "1/3"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um tanque tem forma de cápsula: um cilindro de raio 1 m e comprimento 4 m com uma semiesfera de raio 1 m em cada ponta. Qual é o seu volume aproximado?",
+   "linha": true,
+   "resposta": "Cilindro: 3,14 x 1 x 4 = 12,56 m³. As duas semiesferas formam uma esfera: 4 x 3,14 ÷ 3, cerca de 4,19 m³. Total: cerca de 16,75 m³."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A superfície de uma esfera tem área de 314 cm². Qual é o seu raio?",
+   "linha": true,
+   "resposta": "4 x 3,14 x r² = 314, então r² = 25 e r = 5 cm."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O raio de uma laranja aumenta 10%. Mantida a forma de esfera, o volume aumenta cerca de:",
+   "alternativas": [
+    "33%",
+    "10%",
+    "21%",
+    "30%"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "A cúpula de um coreto tem forma de semiesfera de raio 5 m e vai ser pintada por fora. Cada lata de tinta pinta 40 m². Quantas latas são necessárias? Mostre a conta.",
+   "linhas": 3,
+   "resposta": "Área da semiesfera: 2 x 3,14 x 25 = 157 m². Latas: 157 ÷ 40 = 3,925, então são necessárias 4 latas."
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "id": "k06-cie-02",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 6º ano",
+ "titulo": "Como separar misturas",
+ "resumo": "Conhecer os principais métodos de separação de misturas e escolher o mais adequado para cada caso, como nas salinas e na refinaria de petróleo.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF06CI03"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para separar os componentes de uma mistura, escolhemos o método de acordo com o tipo de mistura e as características dos materiais: tamanho dos grãos, densidade, se é atraído por ímã, temperatura em que ferve. Exemplo: ao coar o café, o pó fica preso no filtro e o líquido passa. Esse método se chama filtração e serve para separar um sólido que não se dissolveu de um líquido."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Principais métodos"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Métodos de separação",
+   "cab": [
+    "Método",
+    "Como funciona",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "Catação",
+     "Retirar com a mão ou pinça",
+     "Pedrinhas do feijão"
+    ],
+    [
+     "Peneiração",
+     "Grãos menores passam pela peneira",
+     "Areia fina e pedras"
+    ],
+    [
+     "Filtração",
+     "O sólido fica retido no filtro",
+     "Café e pó; água e areia"
+    ],
+    [
+     "Decantação",
+     "O mais denso vai para o fundo e o resto é retirado",
+     "Água e óleo; água e terra"
+    ],
+    [
+     "Separação magnética",
+     "O ímã atrai o ferro",
+     "Limalha de ferro e areia"
+    ],
+    [
+     "Evaporação",
+     "O líquido evapora e o sólido fica",
+     "Sal nas salinas"
+    ],
+    [
+     "Destilação",
+     "O líquido ferve, vira vapor e é resfriado de volta a líquido",
+     "Água e sal, recuperando a água"
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Duas separações importantes",
+   "paragrafos": [
+    "Nas salinas, a água do mar é colocada em tanques rasos. O calor do Sol e o vento fazem a água evaporar, e o sal fica depositado no fundo.",
+    "O petróleo é uma mistura de muitas substâncias. Nas refinarias, ele passa pela destilação fracionada: é aquecido, e cada parte se separa em uma temperatura diferente. Assim se obtêm gás de cozinha, gasolina, querosene e óleo diesel, entre outros produtos."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual método separa limalha de ferro misturada com areia?",
+   "alternativas": [
+    "Filtração",
+    "Separação magnética",
+    "Destilação",
+    "Peneiração"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o nome do método usado para coar o café?",
+   "linha": true,
+   "resposta": "Filtração"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que método é usado nas salinas para obter o sal da água do mar?",
+   "alternativas": [
+    "Catação",
+    "Filtração",
+    "Evaporação",
+    "Separação magnética"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para separar água e óleo, deixamos a mistura em repouso e retiramos uma das camadas. Esse método é a:",
+   "alternativas": [
+    "peneiração",
+    "decantação",
+    "catação",
+    "separação magnética"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na evaporação da água do mar, conseguimos guardar a água? Qual método permitiria recuperar a água?",
+   "linhas": 2,
+   "resposta": "Não, a água vai para o ar como vapor. Para recuperá-la, usamos a destilação, que resfria o vapor e o transforma em água líquida de novo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite dois produtos obtidos na destilação fracionada do petróleo.",
+   "linha": true,
+   "resposta": "Dois entre: gás de cozinha, gasolina, querosene e óleo diesel."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual método usamos para tirar pedrinhas do feijão antes de cozinhar?",
+   "linha": true,
+   "resposta": "Catação"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma obra, os pedreiros separam a areia fina das pedras maiores. Qual método usam?",
+   "alternativas": [
+    "Peneiração",
+    "Destilação",
+    "Evaporação",
+    "Separação magnética"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a filtração não consegue separar o sal da água salgada?",
+   "linhas": 2,
+   "resposta": "Porque o sal está dissolvido na água (mistura homogênea) e passa junto com a água pelos furinhos do filtro."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma mistura tem areia, sal e água. Descreva, em ordem, como separar a areia e depois obter o sal.",
+   "linhas": 3,
+   "resposta": "Primeiro, filtrar: a areia fica no filtro e a água com sal passa. Depois, deixar a água com sal evaporar (ou destilar): o sal fica no recipiente."
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "id": "k10-cie-11",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 1ª série EM",
+ "titulo": "Química: número atômico, massa e isótopos",
+ "resumo": "Calcular prótons, nêutrons e elétrons de átomos e íons e reconhecer isótopos, isóbaros e isótonos.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT301"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O número atômico (Z) é o número de prótons do núcleo e identifica o elemento. O número de massa (A) é a soma de prótons e nêutrons: A = Z + N. Em um átomo neutro, o número de elétrons é igual ao de prótons. Exemplo: o sódio tem Z = 11 e A = 23. Então ele tem 11 prótons, 23 − 11 = 12 nêutrons e 11 elétrons. Se o átomo perde elétrons, vira um cátion (positivo); se ganha, vira um ânion (negativo)."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Partículas do átomo",
+   "cab": [
+    "Partícula",
+    "Carga",
+    "Onde fica",
+    "Massa relativa"
+   ],
+   "linhas": [
+    [
+     "Próton",
+     "positiva",
+     "núcleo",
+     "1"
+    ],
+    [
+     "Nêutron",
+     "nenhuma",
+     "núcleo",
+     "1"
+    ],
+    [
+     "Elétron",
+     "negativa",
+     "eletrosfera",
+     "cerca de 1/1 836"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O cloro tem Z = 17 e A = 35. Quantos nêutrons tem esse átomo?",
+   "linha": true,
+   "resposta": "18 nêutrons"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos elétrons tem um átomo neutro de cloro?",
+   "linha": true,
+   "resposta": "17 elétrons"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um átomo tem 26 prótons e 30 nêutrons. Qual é o seu número de massa?",
+   "alternativas": [
+    "26",
+    "30",
+    "56",
+    "4"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O cálcio tem Z = 20. Quantos elétrons tem o íon Ca²⁺?",
+   "alternativas": [
+    "18",
+    "20",
+    "22",
+    "40"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O oxigênio tem Z = 8. Quantos elétrons tem o íon O²⁻?",
+   "linha": true,
+   "resposta": "10 elétrons"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Isótopos são átomos que têm o mesmo número de:",
+   "alternativas": [
+    "nêutrons",
+    "massa",
+    "elétrons em qualquer situação",
+    "prótons"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O carbono tem Z = 6. Quantos nêutrons têm o carbono-12 e o carbono-14?",
+   "linha": true,
+   "resposta": "6 e 8 nêutrons"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O trítio é um isótopo do hidrogênio (Z = 1) com número de massa 3. Quantos nêutrons ele tem?",
+   "alternativas": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais partículas ficam no núcleo do átomo?",
+   "linha": true,
+   "resposta": "Prótons e nêutrons."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Onde está concentrada quase toda a massa do átomo?",
+   "alternativas": [
+    "Na eletrosfera",
+    "No núcleo",
+    "Nos elétrons",
+    "Distribuída igualmente"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O cálcio-40 (Z = 20) e o argônio-40 (Z = 18) são:",
+   "alternativas": [
+    "isótopos",
+    "isótonos",
+    "isóbaros",
+    "o mesmo elemento"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um cátion se forma quando o átomo ganha ou perde elétrons?",
+   "linha": true,
+   "resposta": "Quando perde elétrons."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O potássio tem Z = 19 e A = 39. O íon K⁺ tem:",
+   "alternativas": [
+    "19 prótons, 20 nêutrons e 18 elétrons",
+    "19 prótons, 20 nêutrons e 19 elétrons",
+    "20 prótons, 19 nêutrons e 18 elétrons",
+    "19 prótons, 39 nêutrons e 20 elétrons"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O carbono-12 e o carbono-14 participam das mesmas reações químicas. Por que isótopos têm comportamento químico tão parecido?",
+   "linhas": 3,
+   "resposta": "Porque têm o mesmo número de prótons e, no átomo neutro, o mesmo número de elétrons, que são os que participam das reações. Eles diferem só no número de nêutrons, isto é, na massa."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os átomos X e Y são isótopos. X tem número atômico 2a + 1 e Y tem número atômico a + 6. Qual é o número atômico dos dois?",
+   "linhas": 2,
+   "resposta": "Como são isótopos, têm o mesmo Z: 2a + 1 = a + 6, então a = 5. O número atômico é 11."
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "id": "k11-cie-05",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Química: concentração das soluções",
+ "resumo": "Calcular a concentração comum, a concentração em mol por litro, a porcentagem em massa e partes por milhão, relacionando esses valores à segurança de produtos.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT307",
+  "EM13CNT104"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A concentração diz quanto soluto há numa quantidade de solução. Concentração comum: C = massa do soluto (g) / volume da solução (L), em g/L. Concentração em quantidade de matéria: M = n / V, em mol/L, sendo n = massa / massa molar. Exemplo: 11,7 g de NaCl (massa molar 58,5 g/mol) em 0,5 L de solução. C = 11,7 / 0,5 = 23,4 g/L. n = 11,7 / 58,5 = 0,2 mol, então M = 0,2 / 0,5 = 0,4 mol/L."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Massas molares (aproximadas)",
+   "cab": [
+    "Substância",
+    "Fórmula",
+    "Massa molar"
+   ],
+   "linhas": [
+    [
+     "Cloreto de sódio",
+     "NaCl",
+     "58,5 g/mol"
+    ],
+    [
+     "Hidróxido de sódio",
+     "NaOH",
+     "40 g/mol"
+    ],
+    [
+     "Glicose",
+     "C₆H₁₂O₆",
+     "180 g/mol"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a unidade mais usada para a concentração comum?",
+   "alternativas": [
+    "mol",
+    "g/L",
+    "g/mol",
+    "L/g"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dissolvem-se 30 g de açúcar em água até completar 2 L de solução. Qual é a concentração comum?",
+   "linha": true,
+   "resposta": "15 g/L"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma solução tem 9 g/L de NaCl. Quantos gramas de sal há em 500 mL dela?",
+   "alternativas": [
+    "9 g",
+    "18 g",
+    "4,5 g",
+    "0,45 g"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando H = 1, O = 16 e Na = 23, confirme a massa molar do NaOH.",
+   "linha": true,
+   "resposta": "23 + 16 + 1 = 40 g/mol"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dissolvem-se 8 g de NaOH em água até formar 500 mL de solução. A concentração em mol/L é:",
+   "alternativas": [
+    "0,4 mol/L",
+    "0,2 mol/L",
+    "16 mol/L",
+    "0,8 mol/L"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a concentração, em mol/L, de uma solução com 90 g de glicose em 1 L?",
+   "linha": true,
+   "resposta": "0,5 mol/L (90 / 180 = 0,5 mol)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos gramas de glicose são necessários para preparar 250 mL de solução 0,2 mol/L?",
+   "linha": true,
+   "resposta": "9 g (n = 0,2 × 0,25 = 0,05 mol; 0,05 × 180 = 9 g)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dissolvem-se 20 g de sal em 180 g de água. Qual é a porcentagem em massa do soluto?",
+   "alternativas": [
+    "20%",
+    "11%",
+    "10%",
+    "18%"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma amostra de 2 kg de água contém 3 mg de um metal. Qual é a concentração em ppm (mg por kg)?",
+   "linha": true,
+   "resposta": "1,5 ppm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um produto tem 5% em massa de soluto. Quantos gramas de soluto há em 300 g desse produto?",
+   "alternativas": [
+    "5 g",
+    "60 g",
+    "1,5 g",
+    "15 g"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os órgãos de saúde definem limites máximos de concentração para certas substâncias na água potável. Por que a concentração importa, e não só a presença da substância?",
+   "linhas": 2,
+   "resposta": "Porque o efeito de uma substância depende da dose. Em concentração muito baixa, ela pode não causar dano, mas acima de certo limite pode ser tóxica. Por isso se controla quanto dela há em cada litro."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença entre concentração comum e densidade de uma solução?",
+   "alternativas": [
+    "São a mesma coisa com nomes diferentes",
+    "A concentração divide a massa do soluto pelo volume da solução; a densidade divide a massa da solução inteira pelo volume da solução",
+    "A densidade só vale para sólidos",
+    "A concentração usa a massa do solvente, e a densidade a do soluto"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o volume de uma solução dobrar, com a mesma massa de soluto, a concentração:",
+   "alternativas": [
+    "dobra",
+    "fica igual",
+    "cai pela metade",
+    "vai a zero"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos gramas de NaCl há em 2 L de solução 0,1 mol/L?",
+   "linha": true,
+   "resposta": "11,7 g (0,2 mol × 58,5 g/mol)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descreva como preparar 1 L de solução 0,5 mol/L de NaOH no laboratório, incluindo um cuidado de segurança.",
+   "linhas": 3,
+   "resposta": "Calcular a massa: 0,5 mol × 40 g/mol = 20 g. Pesar 20 g de NaOH, dissolver em parte da água e completar até 1 L em um balão volumétrico. Usar luvas e óculos de proteção, porque o NaOH é corrosivo."
+  }
+ ]
+}

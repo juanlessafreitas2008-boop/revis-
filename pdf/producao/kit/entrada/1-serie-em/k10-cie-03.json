@@ -1,0 +1,181 @@
+{
+ "id": "k10-cie-03",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 1ª série EM",
+ "titulo": "Física: grandezas, unidades e medidas",
+ "resumo": "Conhecer as grandezas físicas e as unidades do Sistema Internacional, diferenciar grandezas escalares e vetoriais e entender que toda medida tem incerteza.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT301"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Grandeza física é tudo o que pode ser medido, e o resultado é sempre um número com uma unidade: 3 m, 20 s, 5 kg. No Sistema Internacional (SI), as unidades de base incluem o metro (comprimento), o quilograma (massa), o segundo (tempo), o kelvin (temperatura) e o ampere (corrente elétrica). Grandezas escalares ficam definidas só pelo valor e pela unidade, como a massa. Grandezas vetoriais precisam também de direção e sentido, como a força. Exemplo: \"empurrei a caixa com 10 N para a direita\"."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Algumas grandezas",
+   "cab": [
+    "Grandeza",
+    "Unidade no SI",
+    "Tipo"
+   ],
+   "linhas": [
+    [
+     "Comprimento",
+     "metro (m)",
+     "escalar"
+    ],
+    [
+     "Massa",
+     "quilograma (kg)",
+     "escalar"
+    ],
+    [
+     "Tempo",
+     "segundo (s)",
+     "escalar"
+    ],
+    [
+     "Velocidade",
+     "metro por segundo (m/s)",
+     "vetorial"
+    ],
+    [
+     "Força",
+     "newton (N)",
+     "vetorial"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a unidade de massa no Sistema Internacional?",
+   "alternativas": [
+    "Grama",
+    "Quilograma",
+    "Libra",
+    "Tonelada"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a unidade de tempo no Sistema Internacional?",
+   "alternativas": [
+    "Hora",
+    "Minuto",
+    "Segundo",
+    "Dia"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite uma grandeza vetorial.",
+   "linha": true,
+   "resposta": "Exemplos: força, velocidade, aceleração, deslocamento."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas grandezas é vetorial?",
+   "alternativas": [
+    "Massa",
+    "Temperatura",
+    "Tempo",
+    "Força"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos segundos há em 2,5 horas?",
+   "linha": true,
+   "resposta": "9 000 s"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva 0,75 km em centímetros.",
+   "linha": true,
+   "resposta": "75 000 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos algarismos significativos tem a medida 0,00450 m?",
+   "alternativas": [
+    "2",
+    "3",
+    "5",
+    "6"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com uma régua milimetrada, um aluno mediu 12,35 cm. Qual é o algarismo duvidoso dessa medida?",
+   "linha": true,
+   "resposta": "O 5, o último algarismo, que foi estimado."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se escreve 0,0002 s em notação científica?",
+   "alternativas": [
+    "2 × 10⁴ s",
+    "0,2 × 10⁻³ s",
+    "2 × 10⁻⁴ s",
+    "20 × 10⁻⁵ s"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas forças de 3 N e 4 N atuam na mesma direção e no mesmo sentido. Qual é a força resultante?",
+   "linha": true,
+   "resposta": "7 N"
+  },
+  {
+   "t": "questao",
+   "enunciado": "E se essas duas forças atuarem na mesma direção, mas em sentidos opostos?",
+   "linha": true,
+   "resposta": "1 N, no sentido da força de 4 N"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se as forças de 3 N e 4 N forem perpendiculares entre si, qual será o valor da resultante?",
+   "alternativas": [
+    "5 N",
+    "1 N",
+    "7 N",
+    "12 N"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que é comum repetir uma medida várias vezes e calcular a média?",
+   "alternativas": [
+    "Para eliminar todos os erros",
+    "Para diminuir o efeito dos erros aleatórios",
+    "Porque a primeira medida está sempre errada",
+    "Para mudar a unidade de medida"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um experimento, o tempo de queda de uma bolinha foi medido quatro vezes: 2,1 s; 2,3 s; 2,2 s e 2,2 s. Qual é a média?",
+   "linha": true,
+   "resposta": "2,2 s"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um colega diz: \"Uma força de 10 N foi aplicada na caixa\". Por que essa informação não basta para saber como a caixa vai se mover?",
+   "linhas": 2,
+   "resposta": "Porque a força é uma grandeza vetorial: além do valor (10 N), é preciso saber a direção e o sentido em que ela foi aplicada."
+  }
+ ]
+}

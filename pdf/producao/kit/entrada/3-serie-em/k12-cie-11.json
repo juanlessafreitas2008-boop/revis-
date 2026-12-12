@@ -1,0 +1,186 @@
+{
+ "id": "k12-cie-11",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Química: isomeria plana e espacial",
+ "resumo": "Identificar isômeros, distinguir os tipos de isomeria plana e reconhecer isomeria geométrica (cis-trans) e óptica.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT302"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Isômeros são compostos diferentes com a mesma fórmula molecular. Na isomeria plana, a diferença aparece na fórmula estrutural: na cadeia, na posição de um grupo ou ligação, na função ou na posição de um heteroátomo. Exemplo: butano (CH₃-CH₂-CH₂-CH₃) e metilpropano (CH₃-CH(CH₃)-CH₃) são C₄H₁₀ e diferem na cadeia. Na isomeria espacial, a diferença está na posição dos átomos no espaço: a geométrica (cis-trans) aparece em algumas ligações duplas, e a óptica, em moléculas com carbono quiral (ligado a quatro grupos diferentes)."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Tipos de isomeria plana",
+   "cab": [
+    "Tipo",
+    "O que muda",
+    "Exemplo (mesma fórmula)"
+   ],
+   "linhas": [
+    [
+     "Cadeia",
+     "o tipo de cadeia",
+     "butano e metilpropano"
+    ],
+    [
+     "Posição",
+     "a posição de um grupo ou ligação",
+     "propan-1-ol e propan-2-ol"
+    ],
+    [
+     "Função",
+     "a função orgânica",
+     "etanol e metoximetano"
+    ],
+    [
+     "Metameria (compensação)",
+     "a posição do heteroátomo",
+     "etoxietano e metoxipropano"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Isômeros são compostos que têm:",
+   "alternativas": [
+    "a mesma fórmula estrutural",
+    "a mesma fórmula molecular e estruturas diferentes",
+    "o mesmo nome",
+    "propriedades sempre iguais"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Butano e metilpropano apresentam isomeria de:",
+   "alternativas": [
+    "posição",
+    "função",
+    "cadeia",
+    "metameria"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a fórmula molecular comum ao butano e ao metilpropano?",
+   "linha": true,
+   "resposta": "C₄H₁₀."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O propan-1-ol (CH₃-CH₂-CH₂-OH) e o propan-2-ol (CH₃-CH(OH)-CH₃) são isômeros de:",
+   "alternativas": [
+    "posição",
+    "cadeia",
+    "função",
+    "compensação"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O etanol (CH₃-CH₂-OH) e o metoximetano (CH₃-O-CH₃) têm a fórmula C₂H₆O. Que tipo de isomeria há entre eles?",
+   "linha": true,
+   "resposta": "Isomeria de função (um é álcool e o outro é éter)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O propanal (CH₃-CH₂-CHO) e a propanona (CH₃-CO-CH₃) são isômeros de função. Qual é a fórmula molecular dos dois?",
+   "alternativas": [
+    "C₃H₈O",
+    "C₃H₆O₂",
+    "C₂H₆O",
+    "C₃H₆O"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O etoxietano (CH₃-CH₂-O-CH₂-CH₃) e o metoxipropano (CH₃-O-CH₂-CH₂-CH₃) apresentam isomeria de:",
+   "alternativas": [
+    "função",
+    "metameria (compensação)",
+    "cadeia",
+    "isomeria óptica"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes compostos apresenta isomeria geométrica (cis-trans)?",
+   "alternativas": [
+    "But-1-eno, CH₂=CH-CH₂-CH₃",
+    "Propeno, CH₂=CH-CH₃",
+    "But-2-eno, CH₃-CH=CH-CH₃",
+    "Eteno, CH₂=CH₂"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a condição para um alceno apresentar isomeria cis-trans?",
+   "linhas": 2,
+   "resposta": "Cada um dos dois carbonos da ligação dupla precisa estar ligado a dois grupos diferentes entre si."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é um carbono quiral (assimétrico)?",
+   "linha": true,
+   "resposta": "É um carbono ligado a quatro grupos diferentes entre si."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes compostos tem carbono quiral?",
+   "alternativas": [
+    "Propan-2-ol, CH₃-CH(OH)-CH₃",
+    "Butan-2-ol, CH₃-CH(OH)-CH₂-CH₃",
+    "Etanol, CH₃-CH₂-OH",
+    "Propanona, CH₃-CO-CH₃"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ácido lático, CH₃-CH(OH)-COOH, tem quantos carbonos quirais e quantos isômeros ópticos ativos?",
+   "linha": true,
+   "resposta": "1 carbono quiral e 2 isômeros ópticos ativos (um dextrogiro e um levogiro)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma molécula tem 2 carbonos quirais diferentes. Pela regra 2 elevado ao número de carbonos quirais, quantos isômeros opticamente ativos ela pode ter?",
+   "alternativas": [
+    "2",
+    "8",
+    "1",
+    "4"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma mistura com quantidades iguais de dois isômeros ópticos (dextrogiro e levogiro) é chamada de:",
+   "alternativas": [
+    "mistura racêmica, opticamente inativa",
+    "isômero cis",
+    "mistura que desvia a luz para a direita",
+    "solução saturada"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na indústria de medicamentos, é importante saber qual isômero óptico está presente em um remédio. Por quê?",
+   "linhas": 3,
+   "resposta": "Porque os isômeros ópticos podem interagir de modo diferente com as moléculas do corpo, que também são quirais. Um isômero pode ter o efeito desejado, e o outro pode ser menos eficaz ou causar efeitos indesejados."
+  }
+ ]
+}

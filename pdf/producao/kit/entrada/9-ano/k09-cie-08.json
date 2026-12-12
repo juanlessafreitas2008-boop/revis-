@@ -1,0 +1,191 @@
+{
+ "id": "k09-cie-08",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 9º ano",
+ "titulo": "Radiações a serviço da medicina",
+ "resumo": "Conhecer como raios X, ultrassom, ressonância magnética, laser e outras radiações são usados no diagnóstico e no tratamento de doenças.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09CI07"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Os raios X foram descobertos por Wilhelm Röntgen em 1895. Eles atravessam com facilidade os tecidos moles, mas são mais barrados pelos ossos; por isso, na radiografia, os ossos aparecem claros. Desde então, a medicina passou a usar várias tecnologias: o ultrassom (ondas sonoras de frequência muito alta, que não são radiação ionizante), a ressonância magnética (campo magnético forte e ondas de rádio), a radioterapia (radiação para destruir células doentes) e o laser em cirurgias."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Tecnologias e usos",
+   "cab": [
+    "Tecnologia",
+    "O que usa",
+    "Exemplo de uso"
+   ],
+   "linhas": [
+    [
+     "Radiografia e tomografia",
+     "Raios X",
+     "Ver fraturas e órgãos"
+    ],
+    [
+     "Ultrassonografia",
+     "Ondas sonoras de alta frequência",
+     "Acompanhar a gravidez"
+    ],
+    [
+     "Ressonância magnética",
+     "Campo magnético e ondas de rádio",
+     "Imagens detalhadas do cérebro e das articulações"
+    ],
+    [
+     "Radioterapia",
+     "Radiação ionizante",
+     "Tratamento de câncer"
+    ],
+    [
+     "Laser",
+     "Luz concentrada",
+     "Cirurgias nos olhos"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem descobriu os raios X, em 1895?",
+   "alternativas": [
+    "Isaac Newton",
+    "Charles Darwin",
+    "Gregor Mendel",
+    "Wilhelm Röntgen"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os ossos aparecem claros em uma radiografia?",
+   "alternativas": [
+    "Porque são brancos por dentro",
+    "Porque emitem luz",
+    "Porque absorvem mais raios X que os tecidos moles",
+    "Porque são feitos de água"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O exame de ultrassom usa:",
+   "alternativas": [
+    "ondas sonoras de frequência muito alta",
+    "raios X",
+    "raios gama",
+    "luz ultravioleta"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual exame de imagem é muito usado para acompanhar o bebê durante a gravidez?",
+   "linha": true,
+   "resposta": "A ultrassonografia (ultrassom)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A ressonância magnética produz imagens usando:",
+   "alternativas": [
+    "raios X",
+    "luz visível comum",
+    "raios gama",
+    "um campo magnético forte e ondas de rádio"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que serve a radioterapia?",
+   "linha": true,
+   "resposta": "Para tratar o câncer, destruindo ou reduzindo células doentes com radiação."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que tecnologia é usada em cirurgias para corrigir alguns problemas de visão?",
+   "alternativas": [
+    "Raio X",
+    "Ultrassom",
+    "Laser",
+    "Micro-ondas"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que a radiação ultravioleta é usada em hospitais e laboratórios?",
+   "alternativas": [
+    "Para esterilizar materiais e ambientes",
+    "Para aquecer comida",
+    "Para fazer radiografias",
+    "Para transmitir rádio"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na fisioterapia, para que se usa o infravermelho?",
+   "linha": true,
+   "resposta": "Para aquecer os tecidos e aliviar dores musculares."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A tomografia computadorizada produz imagens em \"fatias\" do corpo usando:",
+   "alternativas": [
+    "ultrassom",
+    "ressonância",
+    "raios X",
+    "laser"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite dois exames de imagem que NÃO usam radiação ionizante.",
+   "linha": true,
+   "resposta": "Ultrassonografia e ressonância magnética."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Antes de uma ressonância magnética, o paciente precisa avisar se tem objetos de metal no corpo. Por quê?",
+   "alternativas": [
+    "Porque o metal fica radioativo",
+    "Porque o aparelho usa um campo magnético muito forte, que atrai alguns metais",
+    "Porque o metal apaga as imagens de raio X",
+    "Porque o exame é feito na água"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que tipo de radiação é usada na radioterapia?",
+   "alternativas": [
+    "Radiação ionizante, como raios X de alta energia ou raios gama",
+    "Ondas de rádio de baixa energia",
+    "Luz visível comum",
+    "Ondas sonoras"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a quantidade de radiografias feitas por uma pessoa deve ser controlada pelos médicos?",
+   "linhas": 2,
+   "resposta": "Porque os raios X são radiação ionizante e, em excesso, podem danificar células. O exame só deve ser feito quando o benefício for maior que o risco."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como a descoberta dos raios X mudou a forma de cuidar da saúde?",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se que o aluno diga que passou a ser possível ver o interior do corpo sem cortar, diagnosticar fraturas e doenças mais cedo e planejar melhor os tratamentos."
+  }
+ ]
+}

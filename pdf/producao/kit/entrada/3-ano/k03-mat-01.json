@@ -1,0 +1,30 @@
+{
+ "id": "k03-mat-01",
+ "colecao": "Kit de atividades",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Adição e subtração no dia a dia",
+ "resumo": "Somar e subtrair números até 999 com e sem reagrupamento, e resolver problemas de juntar, tirar e comparar.",
+ "tipo": "lista",
+ "bncc": ["EF03MA05", "EF03MA06"],
+ "blocos": [
+  {"t": "dica", "titulo": "Vamos entender", "texto": "Para somar ou subtrair números grandes, armamos a conta com unidade embaixo de unidade, dezena embaixo de dezena e centena embaixo de centena. Começamos sempre pelas unidades. Exemplo: 245 + 138. Unidades: 5 + 8 = 13, escrevemos 3 e o 1 dezena vai para a coluna das dezenas. Dezenas: 4 + 3 + 1 = 8. Centenas: 2 + 1 = 3. Resultado: 383."},
+  {"t": "tabela", "titulo": "Como armar 245 + 138", "cab": ["", "Centena", "Dezena", "Unidade"], "linhas": [["", "2", "4", "5"], ["+", "1", "3", "8"], ["=", "3", "8", "3"]]},
+  {"t": "questao", "enunciado": "Resolva: 32 + 45 =", "linha": true, "resposta": "77"},
+  {"t": "questao", "enunciado": "Resolva: 58 - 23 =", "linha": true, "resposta": "35"},
+  {"t": "questao", "enunciado": "Resolva: 126 + 253 =", "linha": true, "resposta": "379"},
+  {"t": "questao", "enunciado": "Resolva: 487 - 152 =", "linha": true, "resposta": "335"},
+  {"t": "questao", "enunciado": "Quanto é 47 + 36?", "alternativas": ["73", "83", "713", "81"], "correta": 1},
+  {"t": "questao", "enunciado": "Quanto é 72 - 38?", "alternativas": ["46", "44", "34", "36"], "correta": 2},
+  {"t": "questao", "enunciado": "Resolva: 365 + 247 =", "linha": true, "resposta": "612"},
+  {"t": "questao", "enunciado": "Resolva: 500 - 175 =", "linha": true, "resposta": "325"},
+  {"t": "questao", "enunciado": "Na biblioteca da escola há 238 livros de histórias e 145 livros de ciências. Quantos livros há ao todo?", "alternativas": ["373", "383", "393", "283"], "correta": 1},
+  {"t": "questao", "enunciado": "Lia tinha 120 figurinhas e deu 45 para o irmão. Com quantas figurinhas ela ficou?", "alternativas": ["85", "65", "75", "165"], "correta": 2},
+  {"t": "questao", "enunciado": "Um ônibus saiu com 46 passageiros. No primeiro ponto, desceram 12 e subiram 9. Quantos passageiros ficaram no ônibus?", "linha": true, "resposta": "43 passageiros (46 - 12 = 34 e 34 + 9 = 43)"},
+  {"t": "questao", "enunciado": "Pedro tem 315 reais e quer comprar uma bicicleta de 450 reais. Quanto falta para ele conseguir comprar?", "alternativas": ["135 reais", "145 reais", "235 reais", "765 reais"], "correta": 0},
+  {"t": "questao", "enunciado": "Na festa junina da escola, foram vendidos 274 pastéis no sábado e 198 no domingo. Em qual dia vendeu mais e quantos a mais?", "linha": true, "resposta": "No sábado, 76 pastéis a mais (274 - 198 = 76)."},
+  {"t": "questao", "enunciado": "Qual conta tem resultado igual a 100?", "alternativas": ["45 + 65", "160 - 70", "38 + 62", "120 - 30"], "correta": 2},
+  {"t": "questao", "enunciado": "Invente um problema de juntar quantidades que tenha a conta 150 + 230 e resolva.", "linhas": 3, "resposta": "Resposta pessoal. A conta 150 + 230 dá 380."}
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "id": "k01-mat-01",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1º ano",
+ "titulo": "Contando de 1 a 10",
+ "resumo": "Contar objetos um a um, sem pular e sem repetir, e ler e escrever os números de 1 a 10.",
+ "tipo": "lista",
+ "bncc": [
+  "EF01MA01",
+  "EF01MA02"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "CONTAR é dizer um número para cada objeto, sem pular nenhum e sem contar duas vezes. O ÚLTIMO número que falamos mostra QUANTOS objetos há. Exemplo: ● ● ● ●. Contamos 1, 2, 3, 4. São 4 bolinhas."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Números de 1 a 10",
+   "cab": [
+    "Número",
+    "Escrita",
+    "Quantidade"
+   ],
+   "linhas": [
+    [
+     "1",
+     "UM",
+     "●"
+    ],
+    [
+     "2",
+     "DOIS",
+     "● ●"
+    ],
+    [
+     "3",
+     "TRÊS",
+     "● ● ●"
+    ],
+    [
+     "4",
+     "QUATRO",
+     "● ● ● ●"
+    ],
+    [
+     "5",
+     "CINCO",
+     "● ● ● ● ●"
+    ],
+    [
+     "6",
+     "SEIS",
+     "● ● ● ● ● ●"
+    ],
+    [
+     "7",
+     "SETE",
+     "● ● ● ● ● ● ●"
+    ],
+    [
+     "8",
+     "OITO",
+     "● ● ● ● ● ● ● ●"
+    ],
+    [
+     "9",
+     "NOVE",
+     "● ● ● ● ● ● ● ● ●"
+    ],
+    [
+     "10",
+     "DEZ",
+     "● ● ● ● ● ● ● ● ● ●"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Conte as bolinhas: ● ● ●. Quantas são?",
+   "linha": true,
+   "resposta": "3"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Conte as bolinhas: ● ● ● ● ● ●. Quantas são?",
+   "linha": true,
+   "resposta": "6"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas bolinhas há aqui? ● ● ● ● ●",
+   "alternativas": [
+    "4",
+    "5",
+    "6"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Conte os quadradinhos: ■ ■ ■ ■ ■ ■ ■ ■. Quantos são?",
+   "alternativas": [
+    "7",
+    "9",
+    "8"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número vem logo depois do 6?",
+   "alternativas": [
+    "7",
+    "5",
+    "8"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o número que se lê SETE.",
+   "linha": true,
+   "resposta": "7"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva com letras o número 4.",
+   "linha": true,
+   "resposta": "QUATRO"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana tem 2 mãos. Quantos DEDOS há nas duas mãos?",
+   "alternativas": [
+    "10",
+    "5",
+    "8"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual grupo tem 9 bolinhas?",
+   "alternativas": [
+    "● ● ● ● ● ● ●",
+    "● ● ● ● ● ● ● ●",
+    "● ● ● ● ● ● ● ● ●"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete a contagem: 1, 2, 3, ___, 5.",
+   "linha": true,
+   "resposta": "4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete a contagem: 6, 7, ___, 9, 10.",
+   "linha": true,
+   "resposta": "8"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lucas contou os lápis assim: 1, 2, 3, 3, 4. O que ele fez de ERRADO?",
+   "alternativas": [
+    "Pulou um número",
+    "Falou o 3 duas vezes",
+    "Contou certo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas rodas tem uma bicicleta?",
+   "linha": true,
+   "resposta": "2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Conte quantas letras tem a palavra BOLA.",
+   "linha": true,
+   "resposta": "4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Conte quantas pessoas moram na sua casa. Escreva o número.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. A criança escreve o número de pessoas que moram com ela."
+  }
+ ]
+}

@@ -1,0 +1,205 @@
+{
+ "id": "k11-cie-19",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Física: ondas, som e espectro eletromagnético",
+ "resumo": "Calcular velocidade, frequência e comprimento de onda, conhecer as qualidades do som e avaliar usos e riscos das radiações do espectro eletromagnético.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13CNT301",
+  "EM13CNT103"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma onda é uma perturbação que transporta energia sem transportar matéria. A velocidade da onda é v = λ × f, em que λ é o comprimento de onda e f é a frequência (em hertz, oscilações por segundo). Exemplo: o som se propaga no ar a cerca de 340 m/s. Um som de 680 Hz tem comprimento de onda λ = 340 / 680 = 0,5 m."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Tipos de onda"
+  },
+  {
+   "t": "lista",
+   "titulo": "Como classificar",
+   "itens": [
+    "Mecânicas: precisam de um meio material para se propagar, como o som e as ondas na água. Não se propagam no vácuo.",
+    "Eletromagnéticas: propagam-se também no vácuo, à velocidade de cerca de 3 × 10^8 m/s, como a luz e as ondas de rádio.",
+    "Transversais: a vibração é perpendicular à direção de propagação (ondas em uma corda, luz).",
+    "Longitudinais: a vibração é na mesma direção da propagação (o som no ar)."
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "As qualidades do som"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Altura, intensidade e timbre",
+   "cab": [
+    "Qualidade",
+    "Depende de",
+    "Permite distinguir"
+   ],
+   "linhas": [
+    [
+     "Altura",
+     "frequência",
+     "som agudo (frequência alta) de som grave (frequência baixa)"
+    ],
+    [
+     "Intensidade",
+     "amplitude (energia)",
+     "som forte de som fraco; medida em decibéis"
+    ],
+    [
+     "Timbre",
+     "forma da onda",
+     "a mesma nota tocada por instrumentos diferentes"
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "O ouvido humano",
+   "paragrafos": [
+    "O ser humano ouve, em geral, sons entre cerca de 20 Hz e 20 000 Hz. Abaixo disso estão os infrassons, e acima, os ultrassons, usados em exames de ultrassonografia e em sonares."
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "O espectro eletromagnético"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Da menor para a maior frequência",
+   "cab": [
+    "Radiação",
+    "Exemplos de uso ou fonte"
+   ],
+   "linhas": [
+    [
+     "Ondas de rádio",
+     "rádio e televisão"
+    ],
+    [
+     "Micro-ondas",
+     "forno de micro-ondas, telefonia celular"
+    ],
+    [
+     "Infravermelho",
+     "controle remoto, sensação de calor"
+    ],
+    [
+     "Luz visível",
+     "visão, do vermelho ao violeta"
+    ],
+    [
+     "Ultravioleta",
+     "vem do Sol; causa bronzeamento e queimaduras; esterilização"
+    ],
+    [
+     "Raios X",
+     "radiografias"
+    ],
+    [
+     "Raios gama",
+     "radioterapia; emitidos por núcleos radioativos"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que uma onda transporta?",
+   "alternativas": [
+    "Matéria e energia",
+    "Somente matéria",
+    "Energia, sem transportar matéria",
+    "Somente partículas de ar"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um som de 170 Hz se propaga no ar a 340 m/s. Qual é o seu comprimento de onda?",
+   "linha": true,
+   "resposta": "2 m"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que, no espaço, um astronauta não ouve uma explosão distante, mas consegue vê-la?",
+   "alternativas": [
+    "Porque o som é onda mecânica e não se propaga no vácuo; a luz é eletromagnética e se propaga",
+    "Porque o som é mais rápido que a luz",
+    "Porque o capacete bloqueia a luz",
+    "Porque explosões não produzem som"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma rádio FM transmite em 100 MHz (100 milhões de hertz). Sabendo que as ondas de rádio viajam a 3 × 10^8 m/s, qual é o comprimento de onda?",
+   "linha": true,
+   "resposta": "3 m"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A qualidade do som que nos faz distinguir um som agudo de um grave é:",
+   "alternativas": [
+    "o timbre",
+    "a intensidade",
+    "a altura, que depende da frequência",
+    "a velocidade"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é ultrassom? Cite um uso.",
+   "linha": true,
+   "resposta": "Som com frequência acima de cerca de 20 000 Hz, que o ser humano não ouve. Usos: exames de ultrassonografia, sonar de navios."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual sequência está em ordem crescente de frequência?",
+   "alternativas": [
+    "Raios X, luz visível, rádio",
+    "Ultravioleta, infravermelho, micro-ondas",
+    "Raios gama, raios X, ultravioleta",
+    "Rádio, infravermelho, ultravioleta"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma tempestade, o trovão é ouvido 3 s depois de se ver o relâmpago. Considerando o som a 340 m/s e a chegada da luz praticamente instantânea, a que distância caiu o raio?",
+   "linha": true,
+   "resposta": "Cerca de 1 020 m"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas radiações é ionizante, isto é, tem energia para arrancar elétrons dos átomos e danificar células?",
+   "alternativas": [
+    "Ondas de rádio",
+    "Raios X",
+    "Micro-ondas",
+    "Infravermelho"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que se recomenda usar protetor solar e evitar o sol forte do meio do dia?",
+   "linhas": 2,
+   "resposta": "Porque a radiação ultravioleta do Sol causa queimaduras, envelhecimento da pele e aumenta o risco de câncer de pele. O protetor e a menor exposição diminuem a quantidade de ultravioleta que atinge a pele."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A radiografia é muito útil na medicina, mas os raios X também trazem riscos. Avalie benefícios e riscos e cite um cuidado tomado nos exames.",
+   "linhas": 3,
+   "resposta": "Benefício: mostra ossos e outras estruturas internas sem cirurgia, ajudando no diagnóstico. Risco: é radiação ionizante, que em excesso pode danificar células. Cuidados: fazer o exame só quando necessário, usar avental de chumbo para proteger outras partes do corpo e os profissionais ficarem protegidos durante o disparo."
+  }
+ ]
+}

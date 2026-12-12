@@ -1,0 +1,157 @@
+{
+ "id": "k02-mat-28",
+ "colecao": "Kit de atividades",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2º ano",
+ "titulo": "Moedas e cédulas do real",
+ "resumo": "Conhecer as cédulas e moedas do real, trocar valores iguais e calcular compras e trocos.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF02MA20"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O dinheiro do Brasil se chama REAL. O símbolo é R$. Existem CÉDULAS, que são as notas de papel, e MOEDAS. Um real é igual a 100 centavos. O mesmo valor pode ser formado de jeitos diferentes. Exemplo: uma cédula de 10 reais vale o mesmo que duas cédulas de 5 reais, ou que cinco cédulas de 2 reais."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Cédulas e moedas do real",
+   "cab": [
+    "Tipo",
+    "Valores"
+   ],
+   "linhas": [
+    [
+     "Cédulas",
+     "2, 5, 10, 20, 50, 100 e 200 reais"
+    ],
+    [
+     "Moedas",
+     "5, 10, 25 e 50 centavos, e 1 real"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Trocando valores"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Trocas que valem o mesmo",
+   "cab": [
+    "Valor",
+    "Pode ser trocado por"
+   ],
+   "linhas": [
+    [
+     "R$ 1,00",
+     "2 moedas de 50 centavos"
+    ],
+    [
+     "R$ 1,00",
+     "4 moedas de 25 centavos"
+    ],
+    [
+     "R$ 20,00",
+     "2 cédulas de 10 reais"
+    ],
+    [
+     "R$ 100,00",
+     "2 cédulas de 50 reais"
+    ]
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Dicas para fazer compras",
+   "itens": [
+    "Some o preço das coisas antes de pagar.",
+    "TROCO é o dinheiro que volta quando pagamos com mais do que o preço.",
+    "Confira sempre o troco."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o nome do dinheiro do Brasil?",
+   "alternativas": [
+    "real",
+    "dólar",
+    "peso"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos centavos tem 1 real?",
+   "linha": true,
+   "resposta": "100 centavos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma cédula de 20 reais vale o mesmo que:",
+   "alternativas": [
+    "2 cédulas de 5 reais",
+    "2 cédulas de 10 reais",
+    "20 moedas de 50 centavos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas moedas de 50 centavos formam 1 real?",
+   "linha": true,
+   "resposta": "2 moedas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lia tem 1 cédula de 10 reais, 1 cédula de 5 reais e 1 cédula de 2 reais. Quanto ela tem?",
+   "alternativas": [
+    "15 reais",
+    "12 reais",
+    "17 reais"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um lápis custa 3 reais e uma borracha custa 2 reais. Quanto pago pelos dois?",
+   "linha": true,
+   "resposta": "5 reais"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Paguei um suco de 4 reais com uma cédula de 5 reais. Quanto recebi de troco?",
+   "alternativas": [
+    "1 real",
+    "9 reais",
+    "4 reais"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas cédulas de 2 reais são precisas para formar 10 reais?",
+   "linha": true,
+   "resposta": "5 cédulas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas cédulas NÃO existe no real?",
+   "alternativas": [
+    "Cédula de 50 reais",
+    "Cédula de 3 reais",
+    "Cédula de 2 reais"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Mostre dois jeitos diferentes de formar 50 reais usando cédulas.",
+   "linhas": 2,
+   "resposta": "Exemplos: 5 cédulas de 10 reais; 2 cédulas de 20 reais e 1 de 10 reais; 10 cédulas de 5 reais. Outras combinações que somem 50 reais também valem."
+  }
+ ]
+}

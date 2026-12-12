@@ -1,0 +1,196 @@
+{
+ "id": "k08-por-05",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Português",
+ "faixa": "Português · 8º ano",
+ "titulo": "Tipos de argumento e força argumentativa",
+ "resumo": "Reconhecer tipos de argumento (exemplo, dados, autoridade, causa e consequência) e avaliar quais são mais fortes.",
+ "tipo": "lista",
+ "bncc": [
+  "EF89LP14",
+  "EF89LP23"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Nem todo argumento tem a mesma força. Alguns tipos comuns: argumento por exemplo (um caso concreto), por dados (números de uma pesquisa), de autoridade (opinião de um especialista ou instituição), de causa e consequência (mostra o que leva a quê) e por comparação. Um argumento é forte quando é verdadeiro, relacionado à tese e verificável. Exemplo: para defender mais ciclovias, \"segundo um engenheiro de trânsito, ciclovias reduzem acidentes\" é argumento de autoridade; \"meu primo gosta de bicicleta\" é fraco, porque é um gosto pessoal."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Tipos de argumento",
+   "cab": [
+    "Tipo",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "Por exemplo",
+     "Na cidade X, a horta escolar diminuiu o desperdício de comida."
+    ],
+    [
+     "Por dados",
+     "Uma pesquisa com 400 alunos mostrou que 7 em cada 10 leem mais com biblioteca aberta."
+    ],
+    [
+     "De autoridade",
+     "Segundo uma nutricionista, frutas no lanche melhoram a disposição."
+    ],
+    [
+     "Causa e consequência",
+     "Sem árvores, a rua esquenta mais e as pessoas evitam caminhar."
+    ],
+    [
+     "Por comparação",
+     "Assim como cuidamos da casa, devemos cuidar da escola."
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "\"De acordo com a médica pediatra entrevistada, dormir bem ajuda na memória.\" Que tipo de argumento é esse?",
+   "alternativas": [
+    "De autoridade",
+    "Por comparação",
+    "Por exemplo",
+    "Por dados"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "\"Uma enquete com 250 estudantes da escola mostrou que 180 querem mais aulas ao ar livre.\" Que tipo de argumento é esse?",
+   "alternativas": [
+    "De autoridade",
+    "De causa e consequência",
+    "Por dados",
+    "Por comparação"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "\"Quando a quadra ficou sem cobertura, as aulas de Educação Física foram canceladas nos dias de chuva.\" Que tipo de argumento é esse?",
+   "alternativas": [
+    "Por dados",
+    "De causa e consequência",
+    "De autoridade",
+    "Por comparação"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "\"A escola é como um jardim: precisa de cuidado diário para florescer.\" Esse argumento é:",
+   "alternativas": [
+    "por dados",
+    "por comparação",
+    "de autoridade",
+    "por exemplo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual tipo de argumento usa um caso concreto que aconteceu para comprovar a tese?",
+   "linha": true,
+   "resposta": "Argumento por exemplo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Tese: \"A escola deveria ter bebedouros novos.\" Qual é o argumento MAIS forte?",
+   "alternativas": [
+    "Bebedouro novo é mais bonito",
+    "Dois dos três bebedouros estão quebrados e há fila no intervalo",
+    "Meu irmão acha que deveria",
+    "Todo mundo quer"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que \"todo mundo acha isso\" é considerado um argumento fraco?",
+   "linhas": 2,
+   "resposta": "Porque é uma generalização sem prova: não se sabe quem é \"todo mundo\" e a opinião da maioria, sozinha, não comprova que algo é verdadeiro."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um texto argumentativo, \"sustentação\" é o movimento em que o autor:",
+   "alternativas": [
+    "concorda totalmente com o adversário",
+    "muda de assunto",
+    "faz uma pergunta sem resposta",
+    "apresenta razões para apoiar a sua tese"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "\"Refutação\" é o movimento em que o autor:",
+   "alternativas": [
+    "repete a tese com outras palavras",
+    "apresenta apenas dados numéricos",
+    "contesta um argumento contrário, mostrando por que ele não se sustenta",
+    "encerra o texto sem conclusão"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "\"Negociação\" é o movimento em que o autor:",
+   "alternativas": [
+    "ignora a opinião contrária",
+    "desiste da tese",
+    "ataca a pessoa que discorda",
+    "aceita parte da ideia contrária, mas mantém sua posição com uma ressalva"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase mostra uma negociação?",
+   "alternativas": [
+    "O uniforme é obrigatório e pronto.",
+    "É verdade que o uniforme custa caro, mas a escola pode oferecer doações para quem precisa.",
+    "Quem não gosta do uniforme não entende nada.",
+    "Uniforme é uniforme."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "\"Ele não pode opinar sobre a merenda porque é muito jovem.\" Por que esse argumento é falho?",
+   "alternativas": [
+    "Porque ataca a pessoa em vez de discutir a ideia",
+    "Porque usa dados de pesquisa",
+    "Porque cita uma autoridade",
+    "Porque faz uma comparação correta"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Transforme o argumento fraco \"Ler é legal\" em um argumento mais forte para defender a tese \"A escola deve ampliar o horário da biblioteca\".",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: \"Com a biblioteca aberta no contraturno, os alunos que não têm livros em casa poderiam pegar empréstimos e estudar com mais tranquilidade.\""
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva um argumento de causa e consequência para defender a tese \"O bairro precisa de mais lixeiras\".",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: \"Sem lixeiras suficientes, o lixo é jogado na rua, entope bueiros e provoca alagamentos.\""
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas atitudes deixa um argumento por dados mais confiável?",
+   "alternativas": [
+    "Escrever os números em letras grandes",
+    "Informar a fonte da pesquisa e quantas pessoas participaram",
+    "Usar números arredondados inventados",
+    "Não dizer de onde vieram os dados"
+   ],
+   "correta": 1
+  }
+ ]
+}

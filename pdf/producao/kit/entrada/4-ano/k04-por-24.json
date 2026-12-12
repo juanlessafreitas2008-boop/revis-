@@ -1,0 +1,176 @@
+{
+ "id": "k04-por-24",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Português",
+ "faixa": "Português · 4º ano",
+ "titulo": "Gráficos e tabelas que contam informações",
+ "resumo": "Ler dados em tabelas e gráficos, entender para que servem e organizar informações de uma pesquisa.",
+ "tipo": "lista",
+ "bncc": [
+  "EF04LP20",
+  "EF04LP24"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Tabelas e gráficos mostram informações de forma rápida de ler. A tabela organiza os dados em linhas e colunas, com um título que diz do que se trata. No gráfico de barras, cada barra representa um item: quanto mais alta a barra, maior a quantidade. Relatórios de pesquisa usam tabelas e gráficos para apresentar os resultados. Exemplo: se 8 alunos preferem banana e 4 preferem uva, a barra da banana fica com o dobro da altura da barra da uva."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Fruta preferida dos alunos do 4º ano A",
+   "cab": [
+    "Fruta",
+    "Número de alunos"
+   ],
+   "linhas": [
+    [
+     "Banana",
+     "8"
+    ],
+    [
+     "Maçã",
+     "5"
+    ],
+    [
+     "Manga",
+     "7"
+    ],
+    [
+     "Uva",
+     "4"
+    ],
+    [
+     "Melancia",
+     "6"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o título da tabela?",
+   "linha": true,
+   "resposta": "Fruta preferida dos alunos do 4º ano A."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual fruta foi a mais escolhida?",
+   "alternativas": [
+    "Manga",
+    "Banana",
+    "Melancia",
+    "Maçã"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual fruta foi a menos escolhida?",
+   "alternativas": [
+    "Uva",
+    "Maçã",
+    "Melancia",
+    "Banana"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos alunos preferem manga?",
+   "linha": true,
+   "resposta": "7 alunos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos alunos participaram da pesquisa?",
+   "alternativas": [
+    "25",
+    "28",
+    "30",
+    "32"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um gráfico de barras com esses dados, qual barra seria a mais alta?",
+   "alternativas": [
+    "A da uva",
+    "A da maçã",
+    "A da banana",
+    "A da melancia"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos alunos a mais preferem banana do que uva?",
+   "linha": true,
+   "resposta": "4 alunos (8 - 4 = 4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a função de uma tabela num relatório de pesquisa?",
+   "alternativas": [
+    "Enfeitar o texto",
+    "Organizar os dados para facilitar a leitura",
+    "Contar uma história",
+    "Dar uma ordem"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma frase que explique o resultado da pesquisa, como num relatório.",
+   "linhas": 2,
+   "resposta": "Exemplo: A fruta preferida da turma é a banana, escolhida por 8 dos 30 alunos; a menos escolhida é a uva."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase está de acordo com a tabela?",
+   "alternativas": [
+    "Mais alunos preferem maçã do que manga.",
+    "Melancia e maçã tiveram o mesmo número de votos.",
+    "Manga teve 2 votos a mais que maçã.",
+    "Uva foi a preferida."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que fruta ficou em segundo lugar?",
+   "linha": true,
+   "resposta": "Manga, com 7 alunos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que uma tabela é mais fácil de ler do que um parágrafo com todos esses números?",
+   "linhas": 2,
+   "resposta": "Porque os dados ficam organizados lado a lado, e dá para comparar rapidamente."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma revista quer mostrar quantos livros cada turma leu no mês. Você usaria tabela, gráfico ou os dois? Explique.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Espera-se que justifique: o gráfico mostra a comparação de forma visual e a tabela dá os números exatos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Faça uma tabela com o título 'Brincadeira preferida da minha família', com três brincadeiras e o número de votos (pode inventar).",
+   "linhas": 4,
+   "resposta": "Resposta pessoal. A tabela deve ter título, duas colunas (brincadeira e votos) e três linhas de dados."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num gráfico de barras, se a barra da melancia vai até 6 e a da uva até 4, isso quer dizer que:",
+   "alternativas": [
+    "a uva teve mais votos",
+    "a melancia teve 2 votos a mais",
+    "as duas tiveram 10 votos cada",
+    "a melancia teve 4 votos"
+   ],
+   "correta": 1
+  }
+ ]
+}

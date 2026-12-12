@@ -1,0 +1,204 @@
+{
+ "id": "k04-mat-21",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Localização na malha, paralelas e perpendiculares",
+ "resumo": "Localizar lugares em uma malha quadriculada, descrever caminhos e reconhecer retas paralelas e perpendiculares.",
+ "tipo": "lista",
+ "bncc": [
+  "EF04MA16"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Numa malha quadriculada, cada quadrinho tem um endereço formado por uma letra (a coluna) e um número (a linha). No mapa abaixo, a Padaria está em C3. Para descrever um caminho, dizemos quantos quadrinhos andamos e para qual lado: direita, esquerda, para cima (em direção à linha 5) ou para baixo (em direção à linha 1). Retas paralelas nunca se cruzam, como os trilhos do trem. Retas perpendiculares se cruzam formando quatro cantos retos, como duas ruas em cruz."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Mapa do bairro",
+   "cab": [
+    "",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "linhas": [
+    [
+     "5",
+     "",
+     "Escola",
+     "",
+     "",
+     "Praça"
+    ],
+    [
+     "4",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3",
+     "Casa da Ana",
+     "",
+     "Padaria",
+     "",
+     ""
+    ],
+    [
+     "2",
+     "",
+     "",
+     "",
+     "Biblioteca",
+     ""
+    ],
+    [
+     "1",
+     "Parque",
+     "",
+     "",
+     "",
+     "Mercado"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que quadrinho está a Padaria?",
+   "alternativas": [
+    "B3",
+    "D3",
+    "C3",
+    "C2"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que está no quadrinho D2?",
+   "linha": true,
+   "resposta": "A Biblioteca."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o endereço da Escola no mapa?",
+   "linha": true,
+   "resposta": "B5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana sai de casa (A3) e anda 2 quadrinhos para a direita. Aonde ela chega?",
+   "alternativas": [
+    "À Escola",
+    "À Padaria",
+    "Ao Parque",
+    "À Biblioteca"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Saindo do Mercado (E1) e andando 4 quadrinhos para cima, aonde se chega?",
+   "alternativas": [
+    "À Praça",
+    "À Escola",
+    "À Biblioteca",
+    "À Padaria"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descreva um caminho da Padaria (C3) até a Biblioteca (D2).",
+   "linha": true,
+   "resposta": "1 quadrinho para a direita e 1 para baixo (ou 1 para baixo e 1 para a direita)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes é um bom exemplo de linhas paralelas?",
+   "alternativas": [
+    "As duas linhas da letra X",
+    "Duas ruas que se cruzam em cruz",
+    "Os trilhos de um trem",
+    "Os ponteiros do relógio às 3 horas"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes é um bom exemplo de linhas perpendiculares?",
+   "alternativas": [
+    "As linhas de um caderno",
+    "Os trilhos de um trem",
+    "Duas faixas de uma estrada, lado a lado",
+    "Os dois lados de uma folha que se encontram no canto"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "As linhas de um caderno são paralelas ou perpendiculares entre si?",
+   "linha": true,
+   "resposta": "Paralelas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas ruas que se cruzam formando quatro cantos retos são:",
+   "alternativas": [
+    "paralelas",
+    "perpendiculares",
+    "curvas",
+    "iguais"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na letra H, as duas linhas em pé são paralelas ou perpendiculares entre si?",
+   "linha": true,
+   "resposta": "Paralelas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na letra T, as duas linhas são:",
+   "alternativas": [
+    "paralelas",
+    "curvas",
+    "perpendiculares",
+    "separadas, sem se tocar"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pedro está de frente para a escola. Ele vira à direita e depois vira à direita de novo. Para onde ele fica virado em relação à escola?",
+   "linha": true,
+   "resposta": "Fica de costas para a escola (virado para o lado oposto)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ponto de intersecção de duas ruas é:",
+   "alternativas": [
+    "o começo de uma das ruas",
+    "o lugar onde as ruas se cruzam",
+    "uma rua sem saída",
+    "a calçada da rua"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descreva um caminho para ir do Parque (A1) até a Escola (B5).",
+   "linhas": 2,
+   "resposta": "Exemplo: 1 quadrinho para a direita e 4 para cima (ou 4 para cima e 1 para a direita)."
+  }
+ ]
+}

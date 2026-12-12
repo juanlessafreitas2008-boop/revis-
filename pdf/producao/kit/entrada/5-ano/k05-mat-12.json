@@ -1,0 +1,173 @@
+{
+ "id": "k05-mat-12",
+ "colecao": "Kit de atividades",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Números decimais na reta numérica",
+ "resumo": "Localizar números decimais na reta, comparar, ordenar e arredondar.",
+ "tipo": "lista",
+ "bncc": [
+  "EF05MA02",
+  "EF05MA05"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Na reta numérica, se dividirmos o espaço entre 0 e 1 em 10 partes iguais, cada marca avança 0,1. Assim aparecem 0,1, 0,2, 0,3 e assim por diante até 1. Para comparar decimais, olhamos primeiro a parte inteira. Se for igual, comparamos os décimos, depois os centésimos. Uma dica é deixar os números com a mesma quantidade de casas: para comparar 2,5 e 2,45, pensamos em 2,50 e 2,45. Então 2,5 é maior."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Reta de 0 a 1 em décimos",
+   "cab": [
+    "0",
+    "0,1",
+    "0,2",
+    "0,3",
+    "0,4",
+    "0,5",
+    "0,6",
+    "0,7",
+    "0,8",
+    "0,9",
+    "1"
+   ],
+   "linhas": [
+    [
+     "início",
+     "",
+     "",
+     "",
+     "",
+     "metade",
+     "",
+     "",
+     "",
+     "",
+     "inteiro"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o maior número?",
+   "alternativas": [
+    "0,75",
+    "0,09",
+    "0,8",
+    "0,6"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com >, < ou =: 2,5 ___ 2,45",
+   "linha": true,
+   "resposta": "2,5 > 2,45"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva em ordem crescente: 1,2; 1,02; 1,22; 1,12.",
+   "linha": true,
+   "resposta": "1,02; 1,12; 1,2; 1,22"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A reta entre 3 e 4 foi dividida em décimos. Que número fica na 7ª marca depois do 3?",
+   "linha": true,
+   "resposta": "3,7"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número fica entre 0,4 e 0,5?",
+   "alternativas": [
+    "0,54",
+    "0,45",
+    "0,04",
+    "0,39"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Arredonde 6,8 para o número inteiro mais próximo.",
+   "linha": true,
+   "resposta": "7"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes números fica mais perto de 1 na reta?",
+   "alternativas": [
+    "1,3",
+    "0,5",
+    "1,2",
+    "0,9"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa corrida, Bruno fez 12,4 segundos, Duda fez 12,08 segundos e Enzo fez 12,35 segundos. Quem chegou primeiro?",
+   "alternativas": [
+    "Bruno",
+    "Duda",
+    "Enzo",
+    "Chegaram juntos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva as alturas em ordem decrescente: 1,45 m; 1,5 m; 1,39 m; 1,54 m.",
+   "linha": true,
+   "resposta": "1,54 m; 1,5 m; 1,45 m; 1,39 m"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Continue a sequência: 0,2; 0,4; 0,6; ____; ____.",
+   "linha": true,
+   "resposta": "0,8 e 1 (ou 1,0)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Continue a sequência: 2,25; 2,5; 2,75; ____.",
+   "linha": true,
+   "resposta": "3 (ou 3,00)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número decimal é igual a 3/4?",
+   "alternativas": [
+    "0,34",
+    "3,4",
+    "0,75",
+    "0,43"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Três cadernos custam R$ 12,90, R$ 12,09 e R$ 12,99. Qual é o preço do mais barato?",
+   "alternativas": [
+    "R$ 12,09",
+    "R$ 12,90",
+    "R$ 12,99",
+    "Todos custam igual"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva 1/2 e 1/4 como números decimais.",
+   "linha": true,
+   "resposta": "1/2 = 0,5 e 1/4 = 0,25"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Luna disse que 0,12 é maior que 0,9 porque 12 é maior que 9. Explique o erro dela.",
+   "linhas": 2,
+   "resposta": "Ela errou. 0,9 = 0,90 (noventa centésimos), que é maior que 0,12 (doze centésimos)."
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "id": "k08-mat-22",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Probabilidade e espaço amostral",
+ "resumo": "Montar o espaço amostral de experimentos, calcular probabilidades e verificar que a soma de todas elas é 1.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08MA22"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Espaço amostral é o conjunto de todos os resultados possíveis de um experimento. Se todos os resultados têm a mesma chance, a probabilidade de um evento é: número de resultados favoráveis dividido pelo número de resultados possíveis. Exemplo: ao lançar um dado, o espaço amostral é {1, 2, 3, 4, 5, 6}. A probabilidade de sair número par é 3/6 = 1/2. A soma das probabilidades de todos os resultados possíveis é sempre 1."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o espaço amostral do lançamento de uma moeda.",
+   "linha": true,
+   "resposta": "{cara, coroa}"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao lançar um dado comum, qual é a probabilidade de sair o número 5?",
+   "alternativas": [
+    "1/5",
+    "5/6",
+    "1/6",
+    "1/2"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao lançar um dado comum, qual é a probabilidade de sair um número maior que 4?",
+   "alternativas": [
+    "1/6",
+    "4/6",
+    "1/3",
+    "1/2"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma urna tem 3 bolas azuis, 5 vermelhas e 2 verdes. Sorteando uma bola, qual é a probabilidade de ser vermelha?",
+   "linha": true,
+   "resposta": "5/10 = 1/2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na mesma urna, qual é a probabilidade de a bola sorteada NÃO ser azul?",
+   "alternativas": [
+    "3/10",
+    "1/3",
+    "5/10",
+    "7/10"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Some as probabilidades de sair azul, vermelha e verde nessa urna. Que resultado você obtém?",
+   "linha": true,
+   "resposta": "3/10 + 5/10 + 2/10 = 1"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lançando duas moedas, qual é a probabilidade de saírem duas caras?",
+   "alternativas": [
+    "1/2",
+    "1/4",
+    "1/3",
+    "2/4"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lançando duas moedas, qual é a probabilidade de sair uma cara e uma coroa (em qualquer ordem)?",
+   "linha": true,
+   "resposta": "2/4 = 1/2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lançando dois dados, quantos resultados (pares ordenados) existem no espaço amostral?",
+   "alternativas": [
+    "36",
+    "12",
+    "6",
+    "21"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lançando dois dados, qual é a probabilidade de a soma dos pontos ser 7?",
+   "linha": true,
+   "resposta": "6/36 = 1/6"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lançando dois dados, qual é a probabilidade de a soma ser 12?",
+   "alternativas": [
+    "1/12",
+    "2/36",
+    "1/6",
+    "1/36"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de um evento impossível, como sair o número 7 em um dado comum?",
+   "alternativas": [
+    "0",
+    "1",
+    "1/7",
+    "1/2"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma roleta tem 8 partes iguais, e 3 delas são amarelas. Qual é a probabilidade de parar no amarelo? Dê a resposta em fração e em porcentagem.",
+   "linha": true,
+   "resposta": "3/8 = 37,5%"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A previsão diz que a probabilidade de chover amanhã é 0,35. Qual é a probabilidade de não chover?",
+   "alternativas": [
+    "0,35",
+    "0,5",
+    "1,35",
+    "0,65"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma moeda é lançada 3 vezes. Escreva o espaço amostral e calcule a probabilidade de saírem 3 caras.",
+   "linhas": 3,
+   "resposta": "Usando C para cara e K para coroa: CCC, CCK, CKC, CKK, KCC, KCK, KKC, KKK (8 resultados). P(3 caras) = 1/8."
+  }
+ ]
+}

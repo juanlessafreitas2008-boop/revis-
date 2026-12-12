@@ -1,0 +1,185 @@
+{
+ "id": "k08-cie-14",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 8º ano",
+ "titulo": "Previsão do tempo e mudanças climáticas",
+ "resumo": "Identificar as variáveis medidas na previsão do tempo e discutir alterações climáticas causadas pela ação humana e formas de reduzi-las.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08CI15",
+  "EF08CI16"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para prever o tempo, os meteorologistas medem várias variáveis da atmosfera em estações meteorológicas, com satélites e radares, e usam computadores para calcular o que deve acontecer. As principais são temperatura, pressão do ar, umidade, vento e quantidade de chuva. Exemplo: quando a pressão cai e a umidade aumenta, a chance de chuva costuma crescer. Já as mudanças climáticas são alterações no clima ao longo de muitos anos, que a ação humana tem intensificado."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Instrumentos meteorológicos",
+   "cab": [
+    "Variável",
+    "Instrumento"
+   ],
+   "linhas": [
+    [
+     "Temperatura",
+     "Termômetro"
+    ],
+    [
+     "Pressão do ar",
+     "Barômetro"
+    ],
+    [
+     "Umidade do ar",
+     "Higrômetro"
+    ],
+    [
+     "Velocidade do vento",
+     "Anemômetro"
+    ],
+    [
+     "Direção do vento",
+     "Biruta ou cata-vento"
+    ],
+    [
+     "Quantidade de chuva",
+     "Pluviômetro"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual instrumento mede a quantidade de chuva?",
+   "alternativas": [
+    "Barômetro",
+    "Termômetro",
+    "Anemômetro",
+    "Pluviômetro"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual instrumento mede a pressão do ar?",
+   "alternativas": [
+    "Barômetro",
+    "Higrômetro",
+    "Biruta",
+    "Pluviômetro"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual instrumento mede a umidade do ar?",
+   "linha": true,
+   "resposta": "Higrômetro."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando a previsão diz que choveu 1 mm, isso significa que caiu:",
+   "alternativas": [
+    "1 litro de água na cidade inteira",
+    "1 litro de água em cada metro quadrado",
+    "1 metro de água",
+    "1 gota por hora"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Choveu 25 mm. Quantos litros de água caíram em um quintal de 10 m²?",
+   "linha": true,
+   "resposta": "250 litros"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pressão do ar caindo e umidade aumentando costumam indicar:",
+   "alternativas": [
+    "tempo seco garantido",
+    "maior chance de chuva",
+    "terremoto",
+    "eclipse"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sobre o efeito estufa natural, é correto dizer que:",
+   "alternativas": [
+    "ele mantém a Terra aquecida e permite a vida como conhecemos",
+    "ele só existe por causa da poluição",
+    "ele deixa a Terra gelada",
+    "ele não tem relação com gases da atmosfera"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual gás é liberado em grande quantidade na queima de combustíveis fósseis e intensifica o efeito estufa?",
+   "alternativas": [
+    "Oxigênio (O₂)",
+    "Gás hélio (He)",
+    "Nitrogênio (N₂)",
+    "Gás carbônico (CO₂)"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite duas atividades humanas que intensificam o efeito estufa.",
+   "linha": true,
+   "resposta": "Queima de combustíveis fósseis (carros, indústrias, termelétricas) e desmatamento ou queimadas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é uma consequência esperada do aquecimento global?",
+   "alternativas": [
+    "Fim das estações do ano",
+    "Fim do efeito estufa",
+    "Diminuição de todos os eventos extremos",
+    "Derretimento de geleiras e aumento do nível do mar"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual era o principal objetivo do Acordo de Paris, assinado em 2015 por muitos países?",
+   "alternativas": [
+    "Construir mais usinas a carvão",
+    "Acabar com a previsão do tempo",
+    "Limitar o aumento da temperatura média do planeta",
+    "Proibir viagens de avião"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o centro das grandes cidades costuma ser mais quente que as áreas ao redor?",
+   "linha": true,
+   "resposta": "Porque há muito asfalto e concreto, que acumulam calor, pouca vegetação, e calor liberado por carros e prédios (ilha de calor)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite três iniciativas que ajudam a reduzir as alterações climáticas causadas pela ação humana.",
+   "linhas": 3,
+   "resposta": "Exemplos: reflorestar e combater o desmatamento; trocar combustíveis fósseis por fontes renováveis; usar transporte coletivo, bicicleta ou caminhada; economizar energia."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa disse: \"Hoje está muito frio, então o aquecimento global não existe.\" Explique o erro dessa frase.",
+   "linhas": 3,
+   "resposta": "Ela confunde tempo com clima. Um dia frio é uma condição do tempo. O aquecimento global é o aumento da temperatura média do planeta ao longo de muitos anos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como a sua turma poderia montar uma pequena estação meteorológica na escola? Cite duas medições e como fazê-las.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplos: medir a temperatura com termômetro no mesmo horário todo dia; medir a chuva com um pluviômetro feito de garrafa; observar a direção do vento com uma biruta de tecido."
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "id": "k02-mat-15",
+ "colecao": "Kit de atividades",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2º ano",
+ "titulo": "Vezes 2, 3, 4 e 5 em problemas",
+ "resumo": "Resolver problemas de multiplicação por 2, 3, 4 e 5 contando de pulo em pulo.",
+ "tipo": "lista",
+ "bncc": [
+  "EF02MA07"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para multiplicar, podemos contar pulando. De 2 em 2: 2, 4, 6, 8, 10. De 3 em 3: 3, 6, 9, 12, 15. De 4 em 4: 4, 8, 12, 16, 20. De 5 em 5: 5, 10, 15, 20, 25. Exemplo: 4 x 5 é contar de 5 em 5 quatro vezes: 5, 10, 15, 20. Então 4 x 5 = 20."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Tabuadas do 2 ao 5",
+   "cab": [
+    "x",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "linhas": [
+    [
+     "2",
+     "2",
+     "4",
+     "6",
+     "8",
+     "10"
+    ],
+    [
+     "3",
+     "3",
+     "6",
+     "9",
+     "12",
+     "15"
+    ],
+    [
+     "4",
+     "4",
+     "8",
+     "12",
+     "16",
+     "20"
+    ],
+    [
+     "5",
+     "5",
+     "10",
+     "15",
+     "20",
+     "25"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "2 x 3 =",
+   "linha": true,
+   "resposta": "6"
+  },
+  {
+   "t": "questao",
+   "enunciado": "3 x 3 =",
+   "linha": true,
+   "resposta": "9"
+  },
+  {
+   "t": "questao",
+   "enunciado": "4 x 2 =",
+   "linha": true,
+   "resposta": "8"
+  },
+  {
+   "t": "questao",
+   "enunciado": "5 x 5 =",
+   "linha": true,
+   "resposta": "25"
+  },
+  {
+   "t": "questao",
+   "enunciado": "3 x 4 =",
+   "alternativas": [
+    "7",
+    "12",
+    "34"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "5 x 2 =",
+   "alternativas": [
+    "10",
+    "7",
+    "25"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "4 x 4 =",
+   "alternativas": [
+    "44",
+    "8",
+    "16"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um gato tem 4 patas. Quantas patas têm 3 gatos?",
+   "linha": true,
+   "resposta": "12 patas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cada pacote tem 5 figurinhas. Ana comprou 4 pacotes. Quantas figurinhas ela comprou?",
+   "alternativas": [
+    "9",
+    "20",
+    "45"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triciclo tem 3 rodas. Quantas rodas há em 5 triciclos?",
+   "linha": true,
+   "resposta": "15 rodas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em cada mesa sentam 4 crianças. Quantas crianças sentam em 5 mesas?",
+   "alternativas": [
+    "20",
+    "9",
+    "25"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um par de chinelos tem 2 pés. Quantos pés de chinelo há em 7 pares?",
+   "linha": true,
+   "resposta": "14 pés"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Contando 3, 6, 9, 12, 15, estamos contando de quanto em quanto?",
+   "alternativas": [
+    "De 5 em 5",
+    "De 2 em 2",
+    "De 3 em 3"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa tem 2 fileiras com 5 bombons em cada uma. Quantos bombons há na caixa?",
+   "linha": true,
+   "resposta": "10 bombons"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Juliana tem 3 saquinhos com 5 bolinhas em cada um. Mauro tem 4 saquinhos com 4 bolinhas em cada um. Quem tem mais bolinhas? Quantas a mais?",
+   "linhas": 3,
+   "resposta": "Juliana tem 3 x 5 = 15. Mauro tem 4 x 4 = 16. Mauro tem 1 bolinha a mais."
+  }
+ ]
+}

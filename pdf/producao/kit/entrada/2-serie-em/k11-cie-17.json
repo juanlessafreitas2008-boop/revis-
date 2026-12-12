@@ -1,0 +1,170 @@
+{
+ "id": "k11-cie-17",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Física: refração da luz e lentes",
+ "resumo": "Calcular índices de refração e aplicar a lei de Snell, entender a reflexão total, formar imagens em lentes e relacionar lentes à correção da visão.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT301"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Refração é a mudança de velocidade da luz quando ela passa de um meio para outro; se a luz chega inclinada, muda também de direção. O índice de refração de um meio é n = c / v, em que c = 3 × 10^8 m/s é a velocidade da luz no vácuo. A lei de Snell diz que n1 × sen i = n2 × sen r. Exemplo: no vidro com n = 1,5, a luz anda a v = 3 × 10^8 / 1,5 = 2 × 10^8 m/s. Nas lentes, usa-se 1/f = 1/p + 1/p', como nos espelhos."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Senos de alguns ângulos",
+   "cab": [
+    "Ângulo",
+    "30°",
+    "45°",
+    "60°",
+    "90°"
+   ],
+   "linhas": [
+    [
+     "Seno (aproximado)",
+     "0,50",
+     "0,71",
+     "0,87",
+     "1,00"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é a refração da luz?",
+   "alternativas": [
+    "A volta da luz para o mesmo meio ao bater em uma superfície",
+    "A mudança de velocidade da luz ao passar de um meio para outro",
+    "A separação da luz em sombras",
+    "A absorção total da luz por um corpo escuro"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O índice de refração da água é cerca de 4/3. Qual é a velocidade da luz na água?",
+   "linha": true,
+   "resposta": "2,25 × 10^8 m/s (v = 3 × 10^8 / (4/3))"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um raio vindo do ar (n = 1) incide em um material com ângulo de 60° com a normal e se refrata com 30°. O índice de refração do material é aproximadamente:",
+   "alternativas": [
+    "0,58",
+    "2,00",
+    "1,73",
+    "1,50"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao passar do ar para o vidro, inclinado, um raio de luz:",
+   "alternativas": [
+    "se afasta da normal",
+    "não muda de direção",
+    "volta para o ar",
+    "se aproxima da normal"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um lápis dentro de um copo com água parece quebrado. Qual fenômeno explica isso?",
+   "linha": true,
+   "resposta": "A refração da luz ao passar da água para o ar."
+  },
+  {
+   "t": "questao",
+   "enunciado": "As fibras ópticas conduzem a luz por longas distâncias porque, dentro delas, ocorre:",
+   "alternativas": [
+    "reflexão total",
+    "difração",
+    "absorção total",
+    "dispersão"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "A luz vai de um meio com n = 2 para o ar (n = 1). Qual é o ângulo limite para a reflexão total?",
+   "linha": true,
+   "resposta": "30° (sen L = 1/2)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No ar, uma lente de vidro de bordas finas é:",
+   "alternativas": [
+    "sempre divergente",
+    "convergente",
+    "um espelho",
+    "incapaz de formar imagens"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma lente convergente tem distância focal de 0,5 m. Qual é a sua vergência (grau), em dioptrias?",
+   "linha": true,
+   "resposta": "2 di (V = 1 / 0,5)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um objeto está a 30 cm de uma lente convergente de foco 10 cm. A imagem se forma a:",
+   "alternativas": [
+    "15 cm da lente, real, invertida e menor",
+    "30 cm da lente, real e do mesmo tamanho",
+    "5 cm da lente, virtual e maior",
+    "20 cm da lente, virtual e direita"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na miopia, a imagem de objetos distantes se forma antes da retina. A correção é feita com lente:",
+   "alternativas": [
+    "convergente",
+    "cilíndrica apenas",
+    "de aumento",
+    "divergente"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que tipo de lente corrige a hipermetropia?",
+   "linha": true,
+   "resposta": "Lente convergente."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para usar uma lupa (lente convergente), onde deve ficar o objeto, e como é a imagem?",
+   "linha": true,
+   "resposta": "Entre a lente e o foco; a imagem é virtual, direita e maior."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um prisma separa a luz branca em várias cores porque:",
+   "alternativas": [
+    "o vidro pinta a luz",
+    "o índice de refração do vidro é diferente para cada cor",
+    "a luz branca reflete totalmente",
+    "cada cor anda mais rápido no vidro que no ar"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que uma piscina parece mais rasa do que realmente é?",
+   "linhas": 3,
+   "resposta": "A luz que vem do fundo passa da água para o ar e se afasta da normal ao sair. Nosso cérebro interpreta que a luz veio em linha reta, então vemos uma imagem do fundo mais acima do que ele está de verdade."
+  }
+ ]
+}

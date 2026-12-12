@@ -1,0 +1,176 @@
+{
+ "id": "k05-mat-23",
+ "colecao": "Kit de atividades",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Caminhos, giros e deslocamentos",
+ "resumo": "Descrever deslocamentos no plano cartesiano e mudanças de direção com giros de um quarto de volta, meia volta e volta inteira.",
+ "tipo": "lista",
+ "bncc": [
+  "EF05MA15"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para descrever um caminho, dizemos para que lado andar e quantas unidades. No plano cartesiano, andar para a direita aumenta o primeiro número; andar para cima aumenta o segundo. Exemplo: do ponto (1, 2), andando 3 para a direita, chegamos a (4, 2). Para mudar de direção, giramos: 1/4 de volta é um giro de 90 graus, meia volta é 180 graus e uma volta inteira é 360 graus."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Giros",
+   "cab": [
+    "Giro",
+    "Graus",
+    "Exemplo no relógio"
+   ],
+   "linhas": [
+    [
+     "1/4 de volta",
+     "90°",
+     "ponteiro do 12 ao 3"
+    ],
+    [
+     "Meia volta",
+     "180°",
+     "ponteiro do 12 ao 6"
+    ],
+    [
+     "3/4 de volta",
+     "270°",
+     "ponteiro do 12 ao 9"
+    ],
+    [
+     "Volta inteira",
+     "360°",
+     "ponteiro do 12 ao 12"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Meia volta corresponde a um giro de:",
+   "alternativas": [
+    "90°",
+    "360°",
+    "180°",
+    "270°"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos graus tem um giro de 1/4 de volta?",
+   "linha": true,
+   "resposta": "90°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Você está de frente para o norte e gira 1/4 de volta para a direita. Para onde fica de frente?",
+   "alternativas": [
+    "Sul",
+    "Oeste",
+    "Leste",
+    "Norte"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Você está de frente para o leste e dá meia volta. Para onde fica de frente?",
+   "linha": true,
+   "resposta": "Oeste"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ponto está em (1, 2) e anda 3 unidades para a direita. Quais são as novas coordenadas?",
+   "linha": true,
+   "resposta": "(4, 2)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ponto está em (5, 5), anda 2 unidades para baixo e 1 para a esquerda. Onde ele chega?",
+   "alternativas": [
+    "(4, 3)",
+    "(3, 4)",
+    "(6, 3)",
+    "(7, 4)"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um robô sai de (0, 0), anda 4 para a direita, 3 para cima e 2 para a esquerda. Onde ele para?",
+   "linha": true,
+   "resposta": "(2, 3)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos giros de 1/4 de volta formam uma volta inteira?",
+   "alternativas": [
+    "2",
+    "3",
+    "4",
+    "8"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ponteiro grande do relógio saiu do 12 e foi até o 3. Que giro ele fez?",
+   "alternativas": [
+    "1/4 de volta",
+    "Meia volta",
+    "Volta inteira",
+    "3/4 de volta"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "E se o ponteiro sair do 12 e for até o 6, que giro ele faz?",
+   "linha": true,
+   "resposta": "Meia volta (180°)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um skatista deu uma volta inteira no ar. Quantos graus ele girou?",
+   "linha": true,
+   "resposta": "360°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana está de frente para a escola e gira 1/4 de volta para a esquerda duas vezes. Como ela fica?",
+   "alternativas": [
+    "De frente para a escola",
+    "De costas para a escola",
+    "De lado para a escola",
+    "Deitada"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para ir do ponto (1, 1) até o ponto (5, 4) andando só para a direita e para cima, quantas unidades é preciso andar em cada direção?",
+   "linha": true,
+   "resposta": "4 para a direita e 3 para cima"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ponto saiu de (3, 6) e chegou a (3, 2). O que aconteceu?",
+   "alternativas": [
+    "Andou 4 para a direita",
+    "Andou 4 para baixo",
+    "Andou 4 para cima",
+    "Andou 3 para a esquerda"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva instruções para um robô sair de (0, 0) e chegar a (3, 5). Use as palavras \"ande\" e \"gire\" pelo menos uma vez.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: ande 3 para a direita, gire 1/4 de volta para a esquerda e ande 5 para cima."
+  }
+ ]
+}

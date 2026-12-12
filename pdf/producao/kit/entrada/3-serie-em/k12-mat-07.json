@@ -1,0 +1,172 @@
+{
+ "id": "k12-mat-07",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Taxas equivalentes, inflação e juro real",
+ "resumo": "Converter taxas de juros compostos entre períodos, acumular taxas de inflação e calcular o ganho real de uma aplicação.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT303",
+  "EM13MAT104"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Nos juros compostos, taxas de períodos diferentes são equivalentes quando levam ao mesmo montante. Uma taxa mensal i equivale a uma taxa anual dada por (1 + i)^12 - 1, e não a 12 × i. O mesmo vale para a inflação: taxas sucessivas se multiplicam. Exemplo: 1% ao mês equivale a 1,01^12 - 1, cerca de 12,68% ao ano. Para o juro real, use (1 + aparente) = (1 + real) × (1 + inflação)."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Fatores úteis",
+   "cab": [
+    "Conta",
+    "Resultado aproximado"
+   ],
+   "linhas": [
+    [
+     "1,01^12",
+     "1,1268"
+    ],
+    [
+     "1,02^2",
+     "1,0404"
+    ],
+    [
+     "1,03^3",
+     "1,0927"
+    ],
+    [
+     "1,005^12",
+     "1,0617"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a taxa composta equivalente, em dois meses, a 2% ao mês?",
+   "linha": true,
+   "resposta": "4,04% (1,02^2 = 1,0404)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma taxa de 1% ao mês, em juros compostos, equivale a aproximadamente quanto ao ano?",
+   "alternativas": [
+    "12%",
+    "12,68%",
+    "11,36%",
+    "13,5%"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma taxa de 3% ao mês, em juros compostos, equivale a aproximadamente quanto por trimestre?",
+   "alternativas": [
+    "9%",
+    "9,27%",
+    "10,3%",
+    "6,09%"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma aplicação rendeu 21% em dois meses, a juros compostos. Qual foi a taxa mensal equivalente?",
+   "linha": true,
+   "resposta": "10% ao mês (1,1 × 1,1 = 1,21)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um investimento rendeu 44% em 2 anos, a juros compostos. A taxa anual equivalente é:",
+   "alternativas": [
+    "22%",
+    "20%",
+    "24%",
+    "21%"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que 1% ao mês não equivale a 12% ao ano nos juros compostos?",
+   "alternativas": [
+    "Porque os juros de cada mês também rendem juros nos meses seguintes",
+    "Porque o ano tem 365 dias",
+    "Porque a taxa anual é sempre menor",
+    "Porque os bancos arredondam as taxas"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "A inflação foi de 2% em um mês e de 3% no mês seguinte. Qual foi a inflação acumulada nos dois meses?",
+   "linha": true,
+   "resposta": "5,06% (1,02 × 1,03 = 1,0506)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os preços subiram 25% em um período, e o salário de uma pessoa não mudou. O que aconteceu com o poder de compra dela?",
+   "alternativas": [
+    "Caiu 25%",
+    "Não mudou",
+    "Caiu 20%",
+    "Subiu 25%"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma aplicação rendeu 12% em um ano, e a inflação no mesmo ano foi de 5%. Qual foi o ganho real?",
+   "linha": true,
+   "resposta": "Cerca de 6,67% (1,12 ÷ 1,05 = 1,0667)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se uma aplicação rendeu 8% no ano e a inflação também foi de 8%, o ganho real foi:",
+   "alternativas": [
+    "8%",
+    "16%",
+    "0%",
+    "negativo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma aplicação rendeu 6% em um ano em que a inflação foi de 10%. Houve ganho ou perda real? De quanto, aproximadamente?",
+   "linha": true,
+   "resposta": "Perda real de cerca de 3,6% (1,06 ÷ 1,10 = 0,9636)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma aplicação rende 0,5% ao mês. Quanto ela rende, aproximadamente, em 12 meses?",
+   "linha": true,
+   "resposta": "Cerca de 6,17% (1,005^12 = 1,0617)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um banco divulga uma taxa de 24% ao ano. Para saber a taxa mensal equivalente em juros compostos, a conta certa é:",
+   "alternativas": [
+    "24 ÷ 12 = 2%",
+    "1,24 elevado a 12, menos 1",
+    "24 × 12 = 288%",
+    "a raiz décima segunda de 1,24, menos 1"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique a diferença entre juro aparente (nominal) e juro real.",
+   "linhas": 2,
+   "resposta": "O juro aparente é o rendimento informado, sem descontar a inflação. O juro real mostra quanto o poder de compra do dinheiro aumentou de fato, depois de descontar a inflação do período."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa recebeu reajuste salarial de 4% em um ano em que a inflação foi de 6%. Ela ficou mais rica ou mais pobre? Justifique com uma conta.",
+   "linhas": 3,
+   "resposta": "Mais pobre. O salário real mudou para 1,04 ÷ 1,06 = 0,981, ou seja, ela perdeu cerca de 1,9% de poder de compra."
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "id": "k08-cie-04",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 8º ano",
+ "titulo": "Calculando o consumo de energia elétrica",
+ "resumo": "Calcular o consumo de eletrodomésticos em kWh a partir da potência e do tempo de uso e avaliar o impacto na conta de luz.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08CI04"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A potência de um aparelho, em watts (W), vem escrita nele. O consumo de energia depende da potência e do tempo de uso: energia = potência × tempo. Na conta de luz, a energia é medida em quilowatt-hora (kWh). Para calcular: multiplique a potência em W pelas horas de uso e divida por 1 000. Exemplo: um chuveiro de 5 000 W usado 30 minutos (0,5 h) por dia gasta 5 000 × 0,5 : 1 000 = 2,5 kWh por dia, ou 75 kWh em 30 dias."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Fórmula",
+   "cab": [
+    "Grandeza",
+    "Unidade"
+   ],
+   "linhas": [
+    [
+     "Potência (P)",
+     "watt (W) ou quilowatt (kW); 1 kW = 1 000 W"
+    ],
+    [
+     "Tempo (t)",
+     "hora (h)"
+    ],
+    [
+     "Energia (E = P × t)",
+     "quilowatt-hora (kWh)"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que unidade é medida a potência de um aparelho elétrico?",
+   "alternativas": [
+    "Quilowatt-hora (kWh)",
+    "Litro (L)",
+    "Watt (W)",
+    "Metro (m)"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual unidade aparece na conta de luz para indicar a energia consumida?",
+   "alternativas": [
+    "Quilowatt-hora (kWh)",
+    "Watt (W)",
+    "Volt (V)",
+    "Grau Celsius (°C)"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma lâmpada de LED de 9 W fica acesa 5 horas por dia. Quanto ela consome em 30 dias, em kWh?",
+   "linha": true,
+   "resposta": "1,35 kWh (9 × 5 × 30 = 1 350 Wh)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma TV de 100 W fica ligada 4 horas por dia. Qual é o consumo em 30 dias?",
+   "alternativas": [
+    "400 kWh",
+    "1,2 kWh",
+    "12 kWh",
+    "120 kWh"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um computador de 200 W é usado 3 horas por dia. Quanto consome em 30 dias?",
+   "linha": true,
+   "resposta": "18 kWh"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ferro de passar de 1 000 W é usado meia hora por dia, em 12 dias do mês. Quanto ele consome no mês?",
+   "alternativas": [
+    "12 kWh",
+    "6 kWh",
+    "60 kWh",
+    "0,5 kWh"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma casa, o chuveiro de 5 500 W é usado em 4 banhos de 15 minutos por dia. Quanto ele consome em 30 dias?",
+   "linha": true,
+   "resposta": "165 kWh (1 hora por dia: 5,5 kWh por dia)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o kWh custa R$ 0,80 (valor inventado), quanto custam os 165 kWh do chuveiro?",
+   "alternativas": [
+    "R$ 132,00",
+    "R$ 206,25",
+    "R$ 13,20",
+    "R$ 165,00"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se cada banho passar de 15 para 10 minutos, quantos reais por mês a família economiza com o chuveiro, a R$ 0,80 o kWh?",
+   "linha": true,
+   "resposta": "R$ 44,00 (o consumo cai de 165 para 110 kWh)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que consome mais energia: um aparelho de 2 000 W ligado por 1 hora ou um de 100 W ligado por 10 horas?",
+   "alternativas": [
+    "O de 100 W por 10 horas",
+    "O de 2 000 W por 1 hora (2 kWh contra 1 kWh)",
+    "Os dois consomem igual",
+    "Não dá para saber"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma lâmpada incandescente de 60 W e uma de LED de 9 W iluminam parecido. Usando cada uma 6 horas por dia durante 30 dias, quantos kWh a de LED economiza?",
+   "linha": true,
+   "resposta": "9,18 kWh (10,8 kWh contra 1,62 kWh)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um aparelho em modo de espera (standby) consome 5 W o dia todo. Quanto ele gasta em 30 dias?",
+   "alternativas": [
+    "0,15 kWh",
+    "3,6 kWh",
+    "150 kWh",
+    "36 kWh"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais informações escritas no aparelho ajudam a calcular o consumo?",
+   "alternativas": [
+    "A cor e o tamanho",
+    "Só o preço",
+    "A potência, junto com o tempo de uso",
+    "O nome da loja"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o chuveiro elétrico costuma ser um dos aparelhos que mais pesam na conta de luz?",
+   "linhas": 2,
+   "resposta": "Porque tem potência muito alta. Mesmo sendo usado pouco tempo por dia, consome muita energia."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escolha um aparelho da sua casa, veja a potência e estime quantas horas ele é usado por dia. Calcule o consumo em 30 dias.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. O cálculo deve seguir: potência (W) × horas por dia × 30 : 1 000 = consumo em kWh."
+  }
+ ]
+}

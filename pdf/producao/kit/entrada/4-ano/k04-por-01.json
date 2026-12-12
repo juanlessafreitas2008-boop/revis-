@@ -1,0 +1,191 @@
+{
+ "id": "k04-por-01",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Português",
+ "faixa": "Português · 4º ano",
+ "titulo": "R ou RR, S ou SS, M antes de P e B",
+ "resumo": "Escrever palavras com R, RR, S, SS e com M antes de P e B, usando as regras de posição das letras.",
+ "tipo": "lista",
+ "bncc": [
+  "EF04LP01"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Algumas letras mudam de som conforme o lugar em que aparecem. O R no começo da palavra ou depois de consoante tem som forte (rato, honra). Entre duas vogais, o R tem som fraco (caro); para o som forte entre vogais usamos RR (carro). O S entre vogais tem som de Z (casa); para o som de S entre vogais usamos SS (massa). Antes de P e B, escrevemos M, e não N: campo, tambor. Exemplo: em CAR_O, o som é forte e está entre vogais, então escrevemos CARRO."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Resumo das regras",
+   "cab": [
+    "Situação",
+    "Como escrever",
+    "Exemplos"
+   ],
+   "linhas": [
+    [
+     "Som forte no começo da palavra",
+     "R",
+     "rua, roda, rio"
+    ],
+    [
+     "Som forte depois de consoante",
+     "R",
+     "honra, genro, Israel"
+    ],
+    [
+     "Som forte entre vogais",
+     "RR",
+     "terra, barro, serra"
+    ],
+    [
+     "Som de Z entre vogais",
+     "S",
+     "mesa, casa, rosa"
+    ],
+    [
+     "Som de S entre vogais",
+     "SS",
+     "pássaro, osso, assado"
+    ],
+    [
+     "Antes de P e B",
+     "M",
+     "pombo, sempre, bambu"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra está escrita corretamente?",
+   "alternativas": [
+    "caroça",
+    "carroça",
+    "carosa",
+    "carrosa"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: O ca__o de bombeiros chegou depressa.",
+   "alternativas": [
+    "r",
+    "rr",
+    "s",
+    "ss"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual palavra o R tem som forte mesmo sendo uma letra só?",
+   "alternativas": [
+    "barata",
+    "pera",
+    "honra",
+    "arara"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra tem o S com som de Z?",
+   "alternativas": [
+    "sapo",
+    "pássaro",
+    "camisa",
+    "sol"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra está escrita de forma correta?",
+   "alternativas": [
+    "canpo",
+    "tanbor",
+    "lânpada",
+    "pombo"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com S ou SS: pa__eio, a__ado, va__o (de flor), gira__ol.",
+   "linha": true,
+   "resposta": "passeio, assado, vaso, girassol"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com R ou RR: ma__ido, ga__afa, en__olado, ba__ulho.",
+   "linha": true,
+   "resposta": "marido, garrafa, enrolado, barulho"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com M ou N: ta__bém, ca__eta, li__peza, se__tado.",
+   "linha": true,
+   "resposta": "também, caneta, limpeza, sentado"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se tirarmos um R de CARRO, a palavra muda para:",
+   "alternativas": [
+    "CARO, que quer dizer que custa muito",
+    "CARO, que é um tipo de veículo",
+    "CORO, grupo que canta",
+    "CARRO, sem mudança"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Troque SS por S e escreva a nova palavra: ASSA.",
+   "linha": true,
+   "resposta": "ASA"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual grupo tem SOMENTE palavras escritas corretamente?",
+   "alternativas": [
+    "sorriso, terra, compra",
+    "sorizo, tera, conpra",
+    "sorriso, tera, compra",
+    "soriso, terra, conpra"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a palavra GIRASSOL é escrita com SS?",
+   "alternativas": [
+    "Porque começa com S",
+    "Porque o S está entre vogais e tem som de S",
+    "Porque o S está depois de consoante",
+    "Porque toda palavra com sol leva SS"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva duas palavras com M antes de B.",
+   "linha": true,
+   "resposta": "Exemplos: bombom, tambor, sombra, lembrar, umbigo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Corrija as palavras erradas da frase: O cachoro coreu atrás da pessa vermelha no canpo.",
+   "linhas": 2,
+   "resposta": "O cachorro correu atrás da peça vermelha no campo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique a diferença de sentido entre CASA e CAÇA, ou entre MURO e MURRO. Escolha um dos pares.",
+   "linhas": 2,
+   "resposta": "Casa é lugar onde se mora; caça é o ato de caçar. Muro é parede que cerca um terreno; murro é soco."
+  }
+ ]
+}

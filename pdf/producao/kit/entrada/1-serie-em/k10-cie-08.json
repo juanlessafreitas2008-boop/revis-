@@ -1,0 +1,159 @@
+{
+ "id": "k10-cie-08",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 1ª série EM",
+ "titulo": "Química: modelos atômicos de Dalton a Bohr",
+ "resumo": "Conhecer a evolução dos modelos atômicos e os experimentos que fizeram os cientistas mudarem a sua ideia sobre o átomo.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13CNT301",
+  "EM13CNT201"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Ninguém consegue ver um átomo a olho nu. Por isso, os cientistas criam modelos: representações que explicam os resultados dos experimentos. Quando um experimento novo mostra algo que o modelo não explica, ele é melhorado ou substituído. Assim, a ideia de átomo mudou muito, desde uma esfera maciça e indivisível até um núcleo pequeno cercado por elétrons em níveis de energia."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Os principais modelos",
+   "cab": [
+    "Modelo",
+    "Época",
+    "Ideia central"
+   ],
+   "linhas": [
+    [
+     "Dalton",
+     "Início do século XIX",
+     "Esfera maciça e indivisível, como uma bola de bilhar; átomos de um mesmo elemento são iguais."
+    ],
+    [
+     "Thomson",
+     "Fim do século XIX",
+     "Esfera de carga positiva com elétrons (negativos) espalhados, como passas em um pudim."
+    ],
+    [
+     "Rutherford",
+     "1911",
+     "Núcleo muito pequeno, denso e positivo; elétrons girando ao redor, na eletrosfera; o átomo é quase todo espaço vazio."
+    ],
+    [
+     "Bohr",
+     "1913",
+     "Elétrons em órbitas com energia definida (níveis de energia); ao mudar de nível, absorvem ou emitem energia."
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "O experimento de Rutherford"
+  },
+  {
+   "t": "texto",
+   "titulo": "Partículas contra uma lâmina de ouro",
+   "paragrafos": [
+    "Rutherford e sua equipe lançaram partículas alfa, que são positivas, contra uma lâmina de ouro muito fina. A maioria atravessou a lâmina sem desviar. Algumas desviaram, e poucas voltaram para trás.",
+    "Para explicar isso, Rutherford propôs que o átomo tem um núcleo muito pequeno, onde fica a carga positiva e quase toda a massa, e que o resto é praticamente vazio. As poucas partículas que voltavam tinham batido de frente no núcleo."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Bohr e a luz",
+   "itens": [
+    "No modelo de Bohr, o elétron só pode estar em certos níveis de energia.",
+    "Ao receber energia (calor, eletricidade), ele salta para um nível mais externo.",
+    "Ao voltar para um nível mais interno, ele libera energia na forma de luz, com uma cor que depende do elemento.",
+    "Isso explica, por exemplo, as cores diferentes dos fogos de artifício."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual cientista propôs o átomo como uma esfera maciça e indivisível, como uma bola de bilhar?",
+   "alternativas": [
+    "Thomson",
+    "Dalton",
+    "Rutherford",
+    "Bohr"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual partícula, descoberta no fim do século XIX, levou Thomson a propor um novo modelo?",
+   "alternativas": [
+    "Próton",
+    "Nêutron",
+    "Elétron",
+    "Núcleo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "No experimento de Rutherford, a maioria das partículas alfa atravessou a lâmina sem desviar. O que isso indicou?",
+   "linha": true,
+   "resposta": "Que o átomo é formado, em sua maior parte, por espaço vazio."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Algumas partículas alfa voltaram para trás. Qual conclusão Rutherford tirou disso?",
+   "alternativas": [
+    "Os elétrons são muito pesados",
+    "A lâmina de ouro era grossa demais",
+    "O átomo é uma esfera maciça",
+    "O átomo tem um núcleo pequeno, denso e positivo"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com o que o modelo de Rutherford costuma ser comparado?",
+   "linha": true,
+   "resposta": "Com o Sistema Solar (um sistema planetário), com o núcleo no centro e os elétrons girando ao redor."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi a principal contribuição de Bohr?",
+   "alternativas": [
+    "Os elétrons ocupam níveis de energia definidos",
+    "O átomo é indivisível",
+    "A carga positiva está espalhada pelo átomo",
+    "O átomo não tem elétrons"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Segundo Bohr, o que acontece quando um elétron passa de um nível mais externo para um mais interno?",
+   "linha": true,
+   "resposta": "Ele libera energia, que pode aparecer na forma de luz."
+  },
+  {
+   "t": "questao",
+   "enunciado": "As cores diferentes dos fogos de artifício são explicadas melhor por qual modelo?",
+   "alternativas": [
+    "Dalton",
+    "Bohr",
+    "Thomson",
+    "Nenhum modelo atômico"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os modelos atômicos mudaram ao longo do tempo?",
+   "linhas": 2,
+   "resposta": "Porque novos experimentos produziram resultados que os modelos antigos não conseguiam explicar. Então, os cientistas os modificaram ou criaram novos modelos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Compare os modelos de Thomson e de Rutherford quanto ao lugar onde fica a carga positiva do átomo.",
+   "linhas": 3,
+   "resposta": "No modelo de Thomson, a carga positiva está espalhada por toda a esfera do átomo. No de Rutherford, ela está concentrada em um núcleo muito pequeno, no centro."
+  }
+ ]
+}

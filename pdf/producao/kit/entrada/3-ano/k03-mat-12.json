@@ -1,0 +1,183 @@
+{
+ "id": "k03-mat-12",
+ "colecao": "Kit de atividades",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Multiplicação em linhas e colunas",
+ "resumo": "Contar objetos organizados em linhas e colunas usando a multiplicação.",
+ "tipo": "lista",
+ "bncc": [
+  "EF03MA07"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando objetos estão arrumados em linhas e colunas, como cadeiras num auditório ou ovos numa caixa, podemos contar usando a multiplicação: o número de linhas vezes a quantidade de objetos em cada linha. Exemplo: uma caixa tem 2 linhas com 5 ovos em cada uma. São 2 × 5 = 10 ovos. Se virarmos a caixa, veremos 5 linhas de 2 ovos: 5 × 2 = 10. O total continua o mesmo."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Canteiro de alface (cada X é um pé de alface)",
+   "cab": [
+    "",
+    "Col. 1",
+    "Col. 2",
+    "Col. 3",
+    "Col. 4",
+    "Col. 5"
+   ],
+   "linhas": [
+    [
+     "Linha 1",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ],
+    [
+     "Linha 2",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ],
+    [
+     "Linha 3",
+     "X",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas linhas tem o canteiro do quadro?",
+   "linha": true,
+   "resposta": "3 linhas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos pés de alface há em cada linha?",
+   "linha": true,
+   "resposta": "5 pés"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual multiplicação mostra o total de pés de alface do canteiro?",
+   "alternativas": [
+    "3 × 5 = 15",
+    "3 + 5 = 8",
+    "3 × 3 = 9",
+    "5 × 5 = 25"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um auditório tem 4 fileiras com 10 cadeiras em cada uma. Quantas cadeiras há?",
+   "alternativas": [
+    "14",
+    "44",
+    "40",
+    "400"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa de bombons tem 3 linhas com 4 bombons em cada uma. Quantos bombons há?",
+   "linha": true,
+   "resposta": "12 bombons"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num jardim há 5 fileiras com 5 flores em cada uma. Quantas flores há?",
+   "linha": true,
+   "resposta": "25 flores"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma janela tem vidros arrumados em 2 linhas e 3 colunas. Quantos vidros ela tem?",
+   "alternativas": [
+    "5",
+    "23",
+    "9",
+    "6"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma cartela de adesivos tem 4 linhas e 3 colunas. Quantos adesivos há na cartela?",
+   "linha": true,
+   "resposta": "12 adesivos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um estojo tem 10 potes de tinta arrumados em 2 linhas iguais. Quantos potes há em cada linha?",
+   "alternativas": [
+    "8",
+    "5",
+    "12",
+    "20"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A professora arrumou 20 carteiras em 4 fileiras iguais. Quantas carteiras ficaram em cada fileira?",
+   "linha": true,
+   "resposta": "5 carteiras"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas arrumações NÃO tem 12 objetos?",
+   "alternativas": [
+    "3 linhas de 5",
+    "3 linhas de 4",
+    "2 linhas de 6",
+    "4 linhas de 3"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma horta tem 10 linhas com 4 mudas em cada uma. Quantas mudas há na horta?",
+   "linha": true,
+   "resposta": "40 mudas"
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe 3 linhas com 4 bolinhas em cada uma.",
+   "altura": 40
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva a multiplicação que mostra quantas bolinhas você desenhou.",
+   "linha": true,
+   "resposta": "3 × 4 = 12"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Luísa colou azulejos em 5 linhas de 3. Paulo colou em 3 linhas de 5. Quem usou mais azulejos?",
+   "alternativas": [
+    "Luísa",
+    "Paulo",
+    "Os dois usaram 15 azulejos",
+    "Não dá para saber"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma escola quer arrumar 30 cadeiras em fileiras iguais. Escreva duas formas diferentes de fazer isso.",
+   "linhas": 2,
+   "resposta": "Exemplos: 3 fileiras de 10; 10 fileiras de 3; 5 fileiras de 6; 6 fileiras de 5; 2 fileiras de 15."
+  }
+ ]
+}

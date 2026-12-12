@@ -1,0 +1,171 @@
+{
+ "id": "k11-mat-01",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Arcos e ângulos: graus e radianos",
+ "resumo": "Converter medidas de ângulos entre graus e radianos, calcular comprimentos de arcos e localizar arcos nos quadrantes do ciclo.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT306"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Um radiano (rad) é o ângulo central que \"enxerga\" um arco de comprimento igual ao raio. Uma volta inteira mede 360°, ou 2pi rad, então 180° = pi rad. Para converter, use uma regra de três. Exemplo: 60° = 60 x pi/180 = pi/3 rad. No caminho contrário, 3pi/4 rad = 3 x 180°/4 = 135°. O comprimento de um arco é L = ângulo (em rad) x raio."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Ângulos que aparecem muito",
+   "cab": [
+    "Graus",
+    "30°",
+    "45°",
+    "60°",
+    "90°",
+    "180°",
+    "270°",
+    "360°"
+   ],
+   "linhas": [
+    [
+     "Radianos",
+     "pi/6",
+     "pi/4",
+     "pi/3",
+     "pi/2",
+     "pi",
+     "3pi/2",
+     "2pi"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Converta 90° para radianos.",
+   "linha": true,
+   "resposta": "pi/2 rad"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede 45° em radianos?",
+   "alternativas": [
+    "pi/2 rad",
+    "pi/4 rad",
+    "pi/3 rad",
+    "pi/6 rad"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Converta 2pi/3 rad para graus.",
+   "linha": true,
+   "resposta": "120° (2 x 180° ÷ 3)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede 5pi/6 rad em graus?",
+   "alternativas": [
+    "300°",
+    "120°",
+    "165°",
+    "150°"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Converta 270° para radianos.",
+   "linha": true,
+   "resposta": "3pi/2 rad"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando pi = 3,14, quantos graus mede, aproximadamente, 1 radiano?",
+   "alternativas": [
+    "Cerca de 57°",
+    "Cerca de 30°",
+    "Cerca de 90°",
+    "Cerca de 180°"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma circunferência de raio 10 cm, qual é o comprimento de um arco de 2 rad?",
+   "linha": true,
+   "resposta": "20 cm (L = 2 x 10)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma circunferência de raio 6 cm, qual é o comprimento do arco de um ângulo central de 60°? Use pi = 3,14.",
+   "linha": true,
+   "resposta": "60° = pi/3 rad; L = 6 x pi/3 = 2pi, cerca de 6,28 cm."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual quadrante fica a extremidade do arco de 200°?",
+   "alternativas": [
+    "1º quadrante",
+    "2º quadrante",
+    "3º quadrante",
+    "4º quadrante"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual quadrante fica a extremidade do arco de 5pi/3 rad?",
+   "alternativas": [
+    "4º quadrante",
+    "2º quadrante",
+    "3º quadrante",
+    "1º quadrante"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual arco, entre 0° e 360°, tem a mesma extremidade que o arco de 400°?",
+   "alternativas": [
+    "400°",
+    "140°",
+    "40°",
+    "4°"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Encontre a primeira determinação positiva (entre 0° e 360°) do arco de 1 110°.",
+   "linha": true,
+   "resposta": "30°, pois 1 110 = 3 x 360 + 30."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O arco de 17pi/4 rad tem a mesma extremidade que qual arco da primeira volta?",
+   "alternativas": [
+    "pi/2 rad (90°)",
+    "pi/4 rad (45°)",
+    "3pi/4 rad (135°)",
+    "pi/3 rad (60°)"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em 20 minutos, o ponteiro dos minutos de um relógio gira quantos graus? E quantos radianos?",
+   "linha": true,
+   "resposta": "120°, que é 2pi/3 rad (a volta toda, 360°, leva 60 minutos)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A roda de uma bicicleta tem raio de 0,3 m. Quantas voltas completas ela dá para percorrer 942 m? Use pi = 3,14 e mostre a conta.",
+   "linhas": 3,
+   "resposta": "Uma volta: 2 x 3,14 x 0,3 = 1,884 m. Número de voltas: 942 ÷ 1,884 = 500 voltas."
+  }
+ ]
+}

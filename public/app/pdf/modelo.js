@@ -321,8 +321,17 @@
         case "subtitulo":
           bl.push(tit(b.texto));
           break;
+        case "tabela":
+          bl.push(blocoApostila({ t: "tabela", titulo: b.titulo, cab: b.cab, linhas: b.linhas }));
+          break;
       }
     });
+    /* Kit de atividades: gabarito no fim (as fichas da Nuvi não têm) */
+    var qs = (d.blocos || []).filter(function (b) { return b.t === "questao"; });
+    if (d.gabarito === true && qs.length) {
+      bl.push({ quebra: "gab", html: cabecalho("Para quem corrige") + "<h1>Gabarito</h1>" + '<p class="sub">' + esc([d.titulo, d.serie, d.materia].filter(Boolean).join(" · ")) + (bnccTxt(d.bncc) ? ' · <span class="bncc">' + esc(bnccTxt(d.bncc)) + "</span>" : "") + "</p>" });
+      bl = bl.concat(qs.map(function (q, i) { return '<div class="gab"><b>' + (i + 1) + "</b><span>" + esc(respostaDe(q)) + "</span></div>"; }));
+    }
     return bl;
   }
 
@@ -626,5 +635,5 @@
       paginador(!!o.imprimir) + "</body></html>";
   }
 
-  raiz.ReviPDF = { documento: documento, versao: "2026-12-04" };
+  raiz.ReviPDF = { documento: documento, versao: "2026-12-12" };
 })(typeof window !== "undefined" ? window : this);

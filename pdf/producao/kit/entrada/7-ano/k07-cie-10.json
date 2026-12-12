@@ -1,0 +1,171 @@
+{
+ "id": "k07-cie-10",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 7º ano",
+ "titulo": "Saneamento e indicadores de saúde",
+ "resumo": "Interpretar indicadores de saúde, como mortalidade infantil e cobertura de saneamento, e relacioná-los a doenças e políticas públicas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF07CI09"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Indicadores de saúde são números que mostram as condições de saúde de uma população. Exemplos: a taxa de mortalidade infantil (quantas crianças morrem antes de completar 1 ano, a cada 1 000 nascidas vivas), a expectativa de vida, a parte das casas com água tratada e esgoto e o número de casos de doenças. O saneamento básico (água tratada, coleta e tratamento de esgoto, coleta de lixo e drenagem da chuva) evita muitas doenças transmitidas pela água, como diarreias, cólera, hepatite A e leptospirose."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Duas cidades (dados de um exercício)",
+   "cab": [
+    "Indicador",
+    "Cidade X",
+    "Cidade Y"
+   ],
+   "linhas": [
+    [
+     "Casas com esgoto coletado",
+     "40%",
+     "90%"
+    ],
+    [
+     "Casos de diarreia a cada 1 000 moradores, por ano",
+     "30",
+     "8"
+    ],
+    [
+     "Mortalidade infantil (a cada 1 000 nascidos vivos)",
+     "20",
+     "9"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "A taxa de mortalidade infantil indica:",
+   "alternativas": [
+    "quantas crianças nascem por ano",
+    "quantas crianças morrem antes de completar 1 ano, a cada 1 000 nascidas vivas",
+    "quantos idosos vivem em uma cidade",
+    "quantas pessoas estão vacinadas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes itens faz parte do saneamento básico?",
+   "alternativas": [
+    "Coleta e tratamento de esgoto",
+    "Construção de shoppings",
+    "Asfalto colorido",
+    "Iluminação de vitrines"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela, qual cidade tem melhores condições de saúde? Justifique com um indicador.",
+   "linha": true,
+   "resposta": "A cidade Y, que tem mais casas com esgoto coletado, menos casos de diarreia e menor mortalidade infantil."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que relação a tabela sugere entre esgoto coletado e casos de diarreia?",
+   "linha": true,
+   "resposta": "Onde há mais esgoto coletado, há menos casos de diarreia."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas doenças pode ser transmitida por água contaminada?",
+   "alternativas": [
+    "Cólera",
+    "Gripe",
+    "Sarampo",
+    "Catapora"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como a leptospirose pode ser transmitida durante as enchentes?",
+   "linha": true,
+   "resposta": "Pelo contato com a água ou a lama contaminadas pela urina de ratos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas doenças é transmitida principalmente pelo ar?",
+   "alternativas": [
+    "Esquistossomose",
+    "Hepatite A",
+    "Gripe",
+    "Leptospirose"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em lugares sem água tratada, por que é recomendado ferver ou filtrar a água antes de beber?",
+   "linha": true,
+   "resposta": "Para eliminar ou reter microrganismos e impurezas que causam doenças."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual política pública tende a diminuir os casos de diarreia em uma cidade?",
+   "alternativas": [
+    "Ampliar a rede de coleta e tratamento de esgoto",
+    "Fechar postos de saúde",
+    "Diminuir a coleta de lixo",
+    "Construir casas nas margens dos rios"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma cidade (dados de um exercício), nasceram 2 000 bebês em um ano, e 30 morreram antes de completar 1 ano. Qual é a taxa de mortalidade infantil?",
+   "linha": true,
+   "resposta": "15 a cada 1 000 nascidos vivos (30 ÷ 2 000 × 1 000 = 15)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A expectativa de vida indica:",
+   "alternativas": [
+    "a idade da pessoa mais velha da cidade",
+    "quantos anos, em média, se espera que as pessoas vivam",
+    "a idade mínima para trabalhar",
+    "quantas crianças há em cada família"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite duas atitudes do dia a dia que ajudam a evitar doenças ligadas à água e ao lixo.",
+   "linha": true,
+   "resposta": "Resposta possível: lavar as mãos, manter a caixa-d'água tampada, não deixar água parada, não jogar lixo na rua."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a falta de coleta de lixo pode aumentar os casos de dengue?",
+   "alternativas": [
+    "O lixo esfria o ambiente",
+    "O lixo acumula água parada, onde o mosquito põe ovos",
+    "O lixo espanta os mosquitos",
+    "O lixo deixa o ar mais seco"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Olhando a tabela, que política pública você proporia para a cidade X? Explique.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se a ampliação da coleta e do tratamento de esgoto e da água tratada, o que deve diminuir as doenças e a mortalidade infantil."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os indicadores de saúde são importantes para os governos?",
+   "linhas": 2,
+   "resposta": "Porque mostram onde estão os problemas de saúde, ajudam a decidir onde investir e permitem acompanhar se as ações estão dando resultado."
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "id": "k08-mat-10",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Problemas do dia a dia com sistemas",
+ "resumo": "Traduzir situações do cotidiano em sistemas de equações do 1º grau, resolvê-los e interpretar a resposta.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08MA08"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para resolver um problema com sistema, escolha uma letra para cada valor desconhecido, escreva duas equações com as informações do texto e resolva. Exemplo: em um estacionamento há 20 veículos, entre carros e motos, e 56 rodas. Chame de c os carros e de m as motos: c + m = 20 e 4c + 2m = 56. Multiplicando a primeira por 2 e subtraindo, 2c = 16, então c = 8 e m = 12."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A soma de dois números é 30 e a diferença entre eles é 8. Quais são esses números?",
+   "linha": true,
+   "resposta": "19 e 11"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana e Bia têm juntas 40 figurinhas. Ana tem 6 figurinhas a mais que Bia. Quantas figurinhas tem cada uma?",
+   "alternativas": [
+    "Ana 26 e Bia 14",
+    "Ana 23 e Bia 17",
+    "Ana 20 e Bia 20",
+    "Ana 22 e Bia 18"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um sítio há galinhas e coelhos, num total de 15 animais e 40 patas. Quantos são os coelhos?",
+   "alternativas": [
+    "10",
+    "8",
+    "5",
+    "7"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma lanchonete, 2 sanduíches e 1 suco custam R$ 19,00, e 1 sanduíche e 1 suco custam R$ 11,00. Qual é o preço de cada item?",
+   "linha": true,
+   "resposta": "Sanduíche R$ 8,00 e suco R$ 3,00."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma turma há 32 alunos, e o número de meninas (y) é 4 a mais que o de meninos (x). Qual sistema representa a situação?",
+   "alternativas": [
+    "x + y = 32 e x = y + 4",
+    "x - y = 32 e y = x + 4",
+    "x + y = 4 e y = x + 32",
+    "x + y = 32 e y = x + 4"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva o sistema da questão anterior. Quantos meninos e quantas meninas há na turma?",
+   "linha": true,
+   "resposta": "14 meninos e 18 meninas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um teatro vendeu 50 ingressos, uns de R$ 30,00 (inteira) e outros de R$ 15,00 (meia), e arrecadou R$ 1 200,00. Quantas inteiras foram vendidas?",
+   "alternativas": [
+    "20",
+    "25",
+    "40",
+    "30"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um retângulo tem perímetro de 36 cm, e o comprimento é o dobro da largura. Quais são as medidas dos lados?",
+   "linha": true,
+   "resposta": "Largura 6 cm e comprimento 12 cm."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A soma das idades de um pai e de seu filho é 50 anos. O pai tem 26 anos a mais que o filho. Qual é a idade do filho?",
+   "alternativas": [
+    "24 anos",
+    "12 anos",
+    "14 anos",
+    "38 anos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um cofrinho tem 25 moedas, algumas de R$ 0,50 e outras de R$ 1,00, que somam R$ 18,00. Quantas são as moedas de R$ 0,50?",
+   "alternativas": [
+    "11",
+    "7",
+    "18",
+    "14"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma prova tem 20 questões. Cada acerto vale 5 pontos e cada erro tira 2 pontos. Paulo respondeu todas e fez 72 pontos. Quantas questões ele acertou?",
+   "linha": true,
+   "resposta": "16 questões"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A academia A cobra R$ 50,00 de matrícula e R$ 80,00 por mês. A academia B cobra R$ 110,00 de matrícula e R$ 70,00 por mês. Depois de quantos meses o gasto total nas duas é igual?",
+   "linha": true,
+   "resposta": "6 meses (50 + 80 · 6 = 110 + 70 · 6 = 530)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na situação anterior, para quem vai ficar mais de 6 meses, qual academia sai mais barata?",
+   "alternativas": [
+    "A academia B, porque a mensalidade é menor",
+    "A academia A, porque a matrícula é menor",
+    "As duas custam sempre o mesmo",
+    "Não é possível saber"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Três mesas e quatro cadeiras custam R$ 560,00. Uma mesa e duas cadeiras custam R$ 220,00. Qual é o preço de uma mesa e o de uma cadeira? Mostre como resolveu.",
+   "linhas": 4,
+   "resposta": "Sistema: 3m + 4c = 560 e m + 2c = 220. Da segunda, m = 220 - 2c. Substituindo: 660 - 6c + 4c = 560, então c = 50 e m = 120. Mesa R$ 120,00 e cadeira R$ 50,00."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente um problema que possa ser resolvido pelo sistema x + y = 10 e x - y = 2, e dê a resposta.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. A solução do sistema é x = 6 e y = 4."
+  }
+ ]
+}

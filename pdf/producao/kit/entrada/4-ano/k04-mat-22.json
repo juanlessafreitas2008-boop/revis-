@@ -1,0 +1,173 @@
+{
+ "id": "k04-mat-22",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Prismas e pirâmides",
+ "resumo": "Reconhecer prismas e pirâmides, contar faces, vértices e arestas e relacionar cada figura à sua planificação.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF04MA17"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Prismas e pirâmides são figuras geométricas espaciais formadas só por partes planas, chamadas faces. O encontro de duas faces é uma aresta, e o ponto onde as arestas se encontram é um vértice. Uma caixa de sapatos tem forma de prisma: tem 6 faces, 12 arestas e 8 vértices. Quando abrimos a caixa e a deixamos totalmente plana, obtemos a sua planificação."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Prismas"
+  },
+  {
+   "t": "texto",
+   "titulo": "Duas bases iguais",
+   "paragrafos": [
+    "O prisma tem duas bases iguais, uma de frente para a outra, e faces laterais com forma de retângulo. O nome do prisma vem da forma da base: prisma de base triangular, de base quadrada, de base pentagonal.",
+    "O cubo é um prisma especial: todas as suas 6 faces são quadrados iguais."
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Pirâmides"
+  },
+  {
+   "t": "texto",
+   "titulo": "Uma base e um ponto no alto",
+   "paragrafos": [
+    "A pirâmide tem uma só base. As faces laterais são triângulos que se encontram em um mesmo ponto, o vértice do alto. O nome também vem da base: pirâmide de base triangular, de base quadrada e assim por diante."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Comparando algumas figuras",
+   "cab": [
+    "Figura",
+    "Faces",
+    "Vértices",
+    "Arestas"
+   ],
+   "linhas": [
+    [
+     "Cubo",
+     "6",
+     "8",
+     "12"
+    ],
+    [
+     "Prisma de base triangular",
+     "5",
+     "6",
+     "9"
+    ],
+    [
+     "Pirâmide de base quadrada",
+     "5",
+     "5",
+     "8"
+    ],
+    [
+     "Pirâmide de base triangular",
+     "4",
+     "4",
+     "6"
+    ]
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Planificações",
+   "itens": [
+    "Cubo: 6 quadrados iguais.",
+    "Prisma de base triangular: 2 triângulos e 3 retângulos.",
+    "Pirâmide de base quadrada: 1 quadrado e 4 triângulos."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas faces tem um cubo?",
+   "alternativas": [
+    "4",
+    "8",
+    "6",
+    "12"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "As faces laterais de uma pirâmide têm forma de:",
+   "alternativas": [
+    "quadrado",
+    "círculo",
+    "retângulo",
+    "triângulo"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas bases tem um prisma? E uma pirâmide?",
+   "linha": true,
+   "resposta": "O prisma tem 2 bases e a pirâmide tem 1."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma planificação formada por 1 quadrado e 4 triângulos, depois de montada, vira:",
+   "alternativas": [
+    "um cubo",
+    "uma pirâmide de base quadrada",
+    "um prisma de base triangular",
+    "um cilindro"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas faces, vértices e arestas tem uma pirâmide de base triangular?",
+   "linha": true,
+   "resposta": "4 faces, 4 vértices e 6 arestas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes objetos tem forma de prisma?",
+   "alternativas": [
+    "Uma bola de futebol",
+    "Uma caixa de sapatos",
+    "Uma lata de molho",
+    "Uma casquinha de sorvete"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais figuras planas formam a planificação de um prisma de base triangular?",
+   "linha": true,
+   "resposta": "2 triângulos e 3 retângulos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos vértices tem uma pirâmide de base quadrada?",
+   "alternativas": [
+    "4",
+    "8",
+    "6",
+    "5"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique uma diferença entre um prisma e uma pirâmide.",
+   "linhas": 3,
+   "resposta": "O prisma tem duas bases iguais e faces laterais retangulares. A pirâmide tem uma só base e faces laterais triangulares que se encontram em um vértice."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um prisma tem as bases com forma de pentágono (5 lados). Quantas faces ele tem ao todo? Explique.",
+   "linhas": 2,
+   "resposta": "7 faces: 5 faces laterais (uma para cada lado do pentágono) e mais 2 bases."
+  }
+ ]
+}

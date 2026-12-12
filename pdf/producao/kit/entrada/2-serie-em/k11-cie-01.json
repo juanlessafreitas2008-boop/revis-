@@ -1,0 +1,170 @@
+{
+ "id": "k11-cie-01",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Física: temperatura e escalas termométricas",
+ "resumo": "Entender o que a temperatura mede, diferenciar calor de temperatura e converter valores entre as escalas Celsius, Fahrenheit e Kelvin.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT102"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A temperatura indica o grau de agitação das partículas de um corpo: quanto mais agitadas, maior a temperatura. Calor é outra coisa: é a energia térmica que passa de um corpo mais quente para um mais frio. As escalas mais usadas são Celsius (°C), Fahrenheit (°F) e Kelvin (K). Para converter, use C/5 = (F - 32)/9 = (K - 273)/5. Exemplo: 25 °C. Em Fahrenheit, F = 9 × 25/5 + 32 = 77 °F. Em kelvin, K = 25 + 273 = 298 K."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Pontos fixos (pressão de 1 atm)",
+   "cab": [
+    "Situação",
+    "Celsius",
+    "Fahrenheit",
+    "Kelvin"
+   ],
+   "linhas": [
+    [
+     "Fusão do gelo",
+     "0 °C",
+     "32 °F",
+     "273 K"
+    ],
+    [
+     "Ebulição da água",
+     "100 °C",
+     "212 °F",
+     "373 K"
+    ],
+    [
+     "Zero absoluto (aproximado)",
+     "-273 °C",
+     "-459 °F",
+     "0 K"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que a temperatura de um corpo mede?",
+   "alternativas": [
+    "A quantidade de calor guardada no corpo",
+    "A massa das partículas do corpo",
+    "O grau de agitação das partículas do corpo",
+    "O volume ocupado pelo corpo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a temperatura de fusão do gelo na escala Fahrenheit, ao nível do mar?",
+   "linha": true,
+   "resposta": "32 °F"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Converta 30 °C para kelvin.",
+   "linha": true,
+   "resposta": "303 K (30 + 273)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Converta 350 K para graus Celsius.",
+   "linha": true,
+   "resposta": "77 °C (350 - 273)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto vale 40 °C na escala Fahrenheit?",
+   "alternativas": [
+    "72 °F",
+    "104 °F",
+    "108 °F",
+    "40 °F"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Converta 50 °F para graus Celsius.",
+   "linha": true,
+   "resposta": "10 °C, porque C/5 = (50 - 32)/9 = 2, então C = 10."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual temperatura as escalas Celsius e Fahrenheit marcam o mesmo número?",
+   "linha": true,
+   "resposta": "-40 (-40 °C = -40 °F)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A temperatura de um forno subiu 10 °C. Essa variação, em kelvin, é de:",
+   "alternativas": [
+    "283 K",
+    "18 K",
+    "263 K",
+    "10 K"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "E essa mesma variação de 10 °C, quanto vale na escala Fahrenheit?",
+   "linha": true,
+   "resposta": "18 °F (uma variação de 5 °C equivale a 9 °F)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O zero absoluto, 0 K, corresponde a aproximadamente:",
+   "alternativas": [
+    "-273 °C",
+    "0 °C",
+    "-100 °C",
+    "-32 °C"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que não existem temperaturas negativas na escala Kelvin?",
+   "linhas": 2,
+   "resposta": "Porque o zero da escala Kelvin é o zero absoluto, a menor temperatura possível, em que a agitação das partículas seria mínima. Não há temperatura abaixo dela."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase usa a palavra calor no sentido da Física?",
+   "alternativas": [
+    "Hoje o calor está em 35 graus.",
+    "O calor passou da panela quente para a mão do cozinheiro.",
+    "Este casaco tem muito calor guardado.",
+    "O calor de um corpo é medido em kelvin."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um copo de água a 80 °C fica em contato com outro a 20 °C, isolados do ambiente. O que acontece?",
+   "alternativas": [
+    "O frio passa da água fria para a quente até tudo ficar a 20 °C.",
+    "As duas águas ficam sempre com as temperaturas iniciais.",
+    "O calor passa da água quente para a fria até as temperaturas se igualarem.",
+    "A água fria esquenta até 80 °C e a quente não muda."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa está com febre de 39 °C. Quanto isso vale em graus Fahrenheit?",
+   "linha": true,
+   "resposta": "102,2 °F (F = 9 × 39/5 + 32)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um estudante criou a escala X, em que a fusão do gelo marca -20 °X e a ebulição da água marca 180 °X. Quanto marca essa escala quando um termômetro Celsius indica 40 °C?",
+   "linhas": 3,
+   "resposta": "60 °X. Entre os pontos fixos há 100 divisões em Celsius e 200 em X, então cada 1 °C vale 2 °X: X = -20 + 2 × 40 = 60."
+  }
+ ]
+}

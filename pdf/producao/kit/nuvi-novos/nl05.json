@@ -1,0 +1,87 @@
+{
+ "id": "nl05",
+ "colecao": "Nuvi Leituras",
+ "faixa": "Alfabetização · 2º ano",
+ "titulo": "Acento agudo e circunflexo: vovó e vovô",
+ "resumo": "Perceber que o acento muda o som e o sentido da palavra, comparando VOVÓ e VOVÔ, e ler palavras acentuadas.",
+ "blocos": [
+  {
+   "t": "palavras",
+   "titulo": "Acento agudo ( ´ ): som aberto",
+   "itens": [
+    "CAFÉ",
+    "PÉ",
+    "SOFÁ",
+    "VOVÓ",
+    "PICOLÉ"
+   ]
+  },
+  {
+   "t": "palavras",
+   "titulo": "Acento circunflexo ( ^ ): som fechado",
+   "itens": [
+    "VOVÔ",
+    "BEBÊ",
+    "VOCÊ",
+    "ÔNIBUS",
+    "PÊSSEGO"
+   ]
+  },
+  {
+   "t": "frases",
+   "titulo": "Leia e marque quando conseguir",
+   "itens": [
+    "O VOVÔ E A VOVÓ TOMAM CAFÉ.",
+    "O BEBÊ ESTÁ NO SOFÁ.",
+    "VOCÊ GOSTA DE PICOLÉ?"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra tem acento circunflexo?",
+   "alternativas": [
+    "CAFÉ",
+    "SOFÁ",
+    "BEBÊ",
+    "PÉ"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra tem acento agudo?",
+   "alternativas": [
+    "VOCÊ",
+    "PICOLÉ",
+    "ÔNIBUS",
+    "VOVÔ"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Coloque o acento certo e escreva a palavra: CAFE",
+   "resposta": "CAFÉ",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença entre VOVÓ e VOVÔ?",
+   "resposta": "VOVÓ, com acento agudo e som aberto, é a avó. VOVÔ, com acento circunflexo e som fechado, é o avô.",
+   "linhas": 2
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe o VOVÔ e a VOVÓ tomando CAFÉ.",
+   "altura": 45
+  },
+  {
+   "t": "dica",
+   "texto": "O acento agudo deixa o som da vogal aberto, como em CAFÉ. O circunflexo deixa o som fechado, como em VOCÊ. Leia VOVÓ e VOVÔ exagerando o movimento da boca: bem aberta no Ó, mais fechada no Ô."
+  }
+ ],
+ "grupo": "leituras",
+ "turmas": [
+  "2º ano"
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "id": "k04-mat-16",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Décimos, centésimos e o nosso dinheiro",
+ "resumo": "Ler e escrever valores em reais e centavos, relacionando décimos e centésimos com as moedas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF04MA10"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Um real vale 100 centavos. Por isso, 1 centavo é 1/100 (um centésimo) do real e se escreve R$ 0,01. Dez centavos são 1/10 (um décimo) do real: R$ 0,10. Na escrita do dinheiro, a vírgula separa os reais dos centavos. Exemplo: R$ 3,45 são 3 reais e 45 centavos. Os dois algarismos depois da vírgula mostram os centavos."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Moedas e frações do real",
+   "cab": [
+    "Moeda",
+    "Fração do real",
+    "Como se escreve"
+   ],
+   "linhas": [
+    [
+     "1 centavo",
+     "1/100",
+     "R$ 0,01"
+    ],
+    [
+     "10 centavos",
+     "1/10",
+     "R$ 0,10"
+    ],
+    [
+     "25 centavos",
+     "1/4",
+     "R$ 0,25"
+    ],
+    [
+     "50 centavos",
+     "1/2",
+     "R$ 0,50"
+    ],
+    [
+     "1 real",
+     "1 inteiro",
+     "R$ 1,00"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva com algarismos: sete reais e vinte e cinco centavos.",
+   "linha": true,
+   "resposta": "R$ 7,25"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva por extenso: R$ 12,05.",
+   "linha": true,
+   "resposta": "doze reais e cinco centavos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos centavos há em 1 real?",
+   "alternativas": [
+    "10",
+    "1 000",
+    "100",
+    "50"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dez centavos (R$ 0,10) correspondem a que fração do real?",
+   "alternativas": [
+    "1/2",
+    "1/10",
+    "1/100",
+    "1/4"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas moedas de 10 centavos são necessárias para formar 1 real?",
+   "alternativas": [
+    "5",
+    "100",
+    "20",
+    "10"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas moedas de 25 centavos são necessárias para formar R$ 2,00?",
+   "linha": true,
+   "resposta": "8 moedas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes valores é o maior?",
+   "alternativas": [
+    "R$ 4,05",
+    "R$ 4,50",
+    "R$ 4,15",
+    "R$ 0,45"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva em ordem crescente: R$ 3,90, R$ 3,09, R$ 9,30.",
+   "linha": true,
+   "resposta": "R$ 3,09, R$ 3,90, R$ 9,30"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Juntei 3 notas de 2 reais, 1 moeda de 1 real e 3 moedas de 10 centavos. Quanto dinheiro eu tenho?",
+   "linha": true,
+   "resposta": "R$ 7,30"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O valor R$ 1,75 é o mesmo que:",
+   "alternativas": [
+    "17 reais e 5 centavos",
+    "175 reais",
+    "1 real e 75 centavos",
+    "1 real e 7 centavos"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto falta para R$ 0,65 chegar a R$ 1,00?",
+   "linha": true,
+   "resposta": "R$ 0,35 (35 centavos)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Gabi tem 2 moedas de 50 centavos e 4 moedas de 25 centavos. Quanto ela tem?",
+   "alternativas": [
+    "R$ 1,50",
+    "R$ 1,75",
+    "R$ 6,00",
+    "R$ 2,00"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule: R$ 2,40 + R$ 1,35 =",
+   "linha": true,
+   "resposta": "R$ 3,75"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um centavo é que fração do real?",
+   "alternativas": [
+    "1/10",
+    "1/100",
+    "1/1",
+    "1/50"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Mostre duas maneiras diferentes de formar exatamente R$ 1,50 usando moedas.",
+   "linhas": 2,
+   "resposta": "Exemplos: 1 moeda de 1 real e 1 de 50 centavos; 3 moedas de 50 centavos; 6 moedas de 25 centavos; 15 moedas de 10 centavos."
+  }
+ ]
+}

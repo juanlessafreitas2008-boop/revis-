@@ -1,0 +1,94 @@
+{
+ "id": "l06",
+ "colecao": "Nuvi Leituras",
+ "faixa": "Alfabetização · 1º e 2º ano",
+ "titulo": "A família do T e do D",
+ "resumo": "Ler e juntar as sílabas com T e com D, formar palavras e ler frases curtas.",
+ "blocos": [
+  {
+   "t": "silabas",
+   "titulo": "Leia em voz alta",
+   "itens": [
+    "TA",
+    "TE",
+    "TI",
+    "TO",
+    "TU",
+    "DA",
+    "DE",
+    "DI",
+    "DO",
+    "DU"
+   ]
+  },
+  {
+   "t": "palavras",
+   "titulo": "Palavras para ler",
+   "itens": [
+    "TATU",
+    "TOMATE",
+    "DADO",
+    "DEDO",
+    "DOCE"
+   ]
+  },
+  {
+   "t": "frases",
+   "titulo": "Leia e marque quando conseguir",
+   "itens": [
+    "O TATU TEM UM DADO.",
+    "O TOMATE É VERMELHO.",
+    "O DOCE É DA DUDA."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Junte as sílabas e escreva a palavra: DA + DO",
+   "resposta": "DADO",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Separe as sílabas da palavra TOMATE:",
+   "resposta": "TO-MA-TE",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra começa com DE?",
+   "alternativas": [
+    "DEDO",
+    "TATU",
+    "DADO",
+    "TOMATE"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra começa com TO?",
+   "alternativas": [
+    "DADO",
+    "TOMATE",
+    "DEDO",
+    "TATU"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe um TATU jogando DADO.",
+   "altura": 45
+  },
+  {
+   "t": "dica",
+   "texto": "T e D têm sons parecidos. Coloque a mão da criança na garganta: no D a garganta vibra, no T não. Façam o teste com TATU e DADO."
+  }
+ ],
+ "grupo": "leituras",
+ "turmas": [
+  "Alfabetização",
+  "1º ano",
+  "2º ano"
+ ]
+}

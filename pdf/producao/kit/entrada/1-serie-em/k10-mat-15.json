@@ -1,0 +1,140 @@
+{
+ "id": "k10-mat-15",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Progressão aritmética",
+ "resumo": "Reconhecer progressões aritméticas, calcular a razão, o termo geral e a soma dos termos, relacionando a PA à função afim.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT507"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma progressão aritmética (PA) é uma sequência em que cada termo é o anterior mais um número fixo, a razão r. O termo geral é aₙ = a₁ + (n − 1)r, e a soma dos n primeiros termos é Sₙ = (a₁ + aₙ) × n ÷ 2. Exemplo: na PA 3, 7, 11, 15, ..., a razão é 4 e o 10º termo é a₁₀ = 3 + 9 × 4 = 39. A soma dos 10 primeiros termos é (3 + 39) × 10 ÷ 2 = 210."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas sequências é uma PA?",
+   "alternativas": [
+    "2, 4, 8, 16",
+    "5, 8, 11, 14",
+    "1, 4, 9, 16",
+    "3, 6, 12, 24"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a razão da PA 20, 17, 14, 11, ...?",
+   "linha": true,
+   "resposta": "r = −3"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o 15º termo da PA 2, 7, 12, ...?",
+   "linha": true,
+   "resposta": "a₁₅ = 2 + 14 × 5 = 72"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma PA, a₁ = 10 e r = −2. Quanto vale a₈?",
+   "alternativas": [
+    "−4",
+    "24",
+    "−6",
+    "4"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o termo geral da PA 5, 9, 13, 17, ...",
+   "linha": true,
+   "resposta": "aₙ = 5 + (n − 1) × 4, ou seja, aₙ = 4n + 1"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos termos tem a PA 4, 7, 10, ..., 61?",
+   "alternativas": [
+    "19",
+    "20",
+    "21",
+    "57"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a soma de todos os termos da PA 4, 7, 10, ..., 61?",
+   "linha": true,
+   "resposta": "(4 + 61) × 20 ÷ 2 = 650"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a soma 1 + 2 + 3 + ... + 100?",
+   "alternativas": [
+    "5 000",
+    "10 100",
+    "4 950",
+    "5 050"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Insira três números entre 2 e 18 de modo que os cinco formem uma PA.",
+   "linha": true,
+   "resposta": "6, 10 e 14 (razão 4)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana guardou R$ 50 em janeiro e, a cada mês seguinte, guardou R$ 20 a mais que no mês anterior. Quanto ela guardou em dezembro?",
+   "alternativas": [
+    "R$ 290",
+    "R$ 240",
+    "R$ 270",
+    "R$ 250"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto Ana guardou no ano inteiro?",
+   "linha": true,
+   "resposta": "R$ 1 920 ((50 + 270) × 12 ÷ 2)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que valor de x a sequência x − 1, 2x, 4x − 3 é uma PA?",
+   "alternativas": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pilha de latas tem 15 latas na fileira de baixo, 14 na seguinte, e assim por diante, até 1 lata no topo. Quantas latas há na pilha?",
+   "linha": true,
+   "resposta": "120 latas ((15 + 1) × 15 ÷ 2)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Mostre que a PA 5, 8, 11, 14, ... pode ser descrita por uma função afim. Como fica o gráfico dos pontos (n, aₙ)?",
+   "linhas": 3,
+   "resposta": "aₙ = 5 + (n − 1) × 3 = 3n + 2, que é a função f(x) = 3x + 2 com x natural. O gráfico são pontos isolados, todos alinhados em uma reta."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um teatro fictício tem 20 fileiras. A primeira tem 18 poltronas, e cada fileira seguinte tem 2 poltronas a mais que a anterior. Quantas poltronas há no teatro?",
+   "linhas": 3,
+   "resposta": "A última fileira tem 18 + 19 × 2 = 56 poltronas. Total: (18 + 56) × 20 ÷ 2 = 740 poltronas."
+  }
+ ]
+}

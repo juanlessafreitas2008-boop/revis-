@@ -1,0 +1,187 @@
+{
+ "id": "k11-geo-01",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Geografia",
+ "faixa": "Geografia · 2ª série EM",
+ "titulo": "Crescimento da população e transição demográfica",
+ "resumo": "Calcular o crescimento vegetativo, entender as fases da transição demográfica e discutir teorias sobre população e recursos.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CHS201",
+  "EM13CHS106"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O crescimento vegetativo (ou natural) é a diferença entre a taxa de natalidade e a de mortalidade, em geral expressas por mil habitantes (‰). O crescimento total soma também o saldo migratório. Exemplo: se em um país nascem 20 pessoas e morrem 8 para cada mil habitantes por ano, o crescimento vegetativo é de 12‰, ou 1,2% ao ano. A transição demográfica descreve como muitos países passaram de natalidade e mortalidade altas para natalidade e mortalidade baixas."
+  },
+  {
+   "t": "tabela",
+   "titulo": "País Z (fictício): taxas por mil habitantes",
+   "cab": [
+    "Ano",
+    "Natalidade",
+    "Mortalidade"
+   ],
+   "linhas": [
+    [
+     "1950",
+     "45",
+     "25"
+    ],
+    [
+     "1970",
+     "42",
+     "12"
+    ],
+    [
+     "1990",
+     "28",
+     "8"
+    ],
+    [
+     "2010",
+     "15",
+     "7"
+    ],
+    [
+     "2020",
+     "11",
+     "8"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O crescimento vegetativo de uma população é:",
+   "alternativas": [
+    "o número de imigrantes que chegam ao país",
+    "a diferença entre a taxa de natalidade e a de mortalidade",
+    "a soma de nascimentos e mortes",
+    "o aumento da área urbana"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma cidade fictícia tem natalidade de 18‰ e mortalidade de 7‰. Qual é o crescimento vegetativo?",
+   "linha": true,
+   "resposta": "11‰ (ou 1,1% ao ano)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um país fictício tem 1 000 000 de habitantes, natalidade de 15‰ e mortalidade de 10‰. Sem migrações, quantas pessoas a população ganha em um ano?",
+   "linha": true,
+   "resposta": "5 000 pessoas (5‰ de 1 000 000)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na segunda fase da transição demográfica, a mortalidade cai rapidamente. Que fatores explicam essa queda?",
+   "alternativas": [
+    "Aumento das guerras e das epidemias",
+    "Diminuição da produção de alimentos",
+    "Vacinas, antibióticos, saneamento básico e melhor alimentação",
+    "Proibição dos casamentos"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual fator contribui para a queda da natalidade?",
+   "alternativas": [
+    "A urbanização e a maior participação das mulheres no mercado de trabalho e na educação",
+    "O aumento das famílias que vivem no campo",
+    "A falta de acesso a métodos contraceptivos",
+    "A redução da escolaridade"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual era a ideia central de Thomas Malthus, no fim do século XVIII?",
+   "alternativas": [
+    "A população cresceria mais devagar que a produção de alimentos",
+    "A população e os alimentos cresceriam no mesmo ritmo",
+    "A tecnologia acabaria com a fome em poucos anos",
+    "A população cresceria em progressão geométrica e os alimentos em progressão aritmética, levando à fome"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a previsão de Malthus não se confirmou da forma como ele imaginou? E por que ainda existe fome no mundo?",
+   "linhas": 3,
+   "resposta": "Os avanços técnicos na agricultura aumentaram muito a produção de alimentos, e a natalidade caiu em muitos países. A fome atual está ligada principalmente à desigualdade, à pobreza e à má distribuição dos alimentos e da renda, e não à falta absoluta de produção."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é a taxa de fecundidade? Qual é, aproximadamente, a taxa necessária para repor a população?",
+   "linha": true,
+   "resposta": "É o número médio de filhos por mulher. A taxa de reposição é de cerca de 2,1 filhos por mulher."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um país fictício tem natalidade de 8‰ e mortalidade de 11‰, sem migrações. Sua população está:",
+   "alternativas": [
+    "diminuindo",
+    "crescendo rapidamente",
+    "estável",
+    "dobrando"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela do País Z, em que ano o crescimento vegetativo foi maior, e qual era o seu valor?",
+   "linha": true,
+   "resposta": "Em 1970, com 30‰ (42 - 12)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em 1970, em que fase da transição demográfica o País Z estava?",
+   "alternativas": [
+    "Na primeira: natalidade e mortalidade altas",
+    "Na segunda: mortalidade em queda e natalidade ainda alta",
+    "Na última: natalidade e mortalidade baixas",
+    "Em nenhuma fase"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual situação descreve melhor a dinâmica da população brasileira atual?",
+   "alternativas": [
+    "Natalidade e mortalidade muito altas",
+    "Crescimento vegetativo cada vez maior",
+    "Natalidade e mortalidade baixas, crescimento menor e população envelhecendo",
+    "População diminuindo há mais de um século"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um país pode ser muito populoso e, ao mesmo tempo, pouco povoado. Isso acontece quando ele tem:",
+   "alternativas": [
+    "poucos habitantes e área pequena",
+    "muitos habitantes e área muito grande, com baixa densidade demográfica",
+    "muitos habitantes em área pequena",
+    "apenas população rural"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um município fictício tem 200 000 habitantes e 400 km². Qual é a sua densidade demográfica?",
+   "linha": true,
+   "resposta": "500 habitantes por km²"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que desafios o envelhecimento da população traz para um país? Cite dois e uma medida para enfrentá-los.",
+   "linhas": 3,
+   "resposta": "Desafios: mais gastos com aposentadorias e com saúde, menos pessoas em idade de trabalhar para sustentar o sistema, necessidade de cuidadores. Medidas: preparar o sistema de saúde para doenças da velhice, adaptar as cidades (acessibilidade), rever regras da previdência, valorizar o trabalho e a participação dos idosos."
+  }
+ ]
+}

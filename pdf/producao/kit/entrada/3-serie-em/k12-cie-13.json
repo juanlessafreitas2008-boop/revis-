@@ -1,0 +1,140 @@
+{
+ "id": "k12-cie-13",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Biologia: teorias da evolução",
+ "resumo": "Estudar e comparar o fixismo, as ideias de Lamarck, a seleção natural de Darwin e Wallace e a teoria sintética da evolução.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13CNT201",
+  "EM13CNT208"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Evolução é a mudança das características das populações de seres vivos ao longo de muitas gerações. Por muito tempo predominou o fixismo, a ideia de que as espécies nunca mudam. No século XIX surgiram explicações para a mudança. Exemplo clássico, o pescoço das girafas. Para Lamarck, o esforço de esticar o pescoço o alongaria, e isso passaria aos filhos. Para Darwin, já havia girafas de pescoço mais longo e mais curto; as de pescoço longo alcançavam mais alimento, sobreviviam mais e deixavam mais descendentes."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Lamarck: uso e desuso"
+  },
+  {
+   "t": "texto",
+   "titulo": "As ideias de Lamarck",
+   "paragrafos": [
+    "Em 1809, o naturalista francês Jean-Baptiste de Lamarck propôs que os seres vivos mudam ao longo do tempo. Ele defendia duas ideias: a lei do uso e desuso (órgãos muito usados se desenvolvem e os pouco usados se atrofiam) e a herança dos caracteres adquiridos (as mudanças sofridas em vida passariam aos descendentes).",
+    "Hoje sabemos que a segunda ideia não se sustenta: um músculo desenvolvido na academia, por exemplo, não é herdado pelos filhos. Mesmo assim, Lamarck teve o mérito de defender que as espécies se transformam."
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Darwin, Wallace e a seleção natural"
+  },
+  {
+   "t": "texto",
+   "titulo": "A seleção natural",
+   "paragrafos": [
+    "Charles Darwin reuniu observações durante a viagem do navio Beagle (1831 a 1836), incluindo as ilhas Galápagos. Alfred Russel Wallace chegou a conclusões parecidas, e os dois apresentaram juntos suas ideias em 1858. Em 1859, Darwin publicou A Origem das Espécies.",
+    "A ideia central é a seleção natural: os indivíduos de uma população variam; nascem mais indivíduos do que o ambiente consegue sustentar; os que têm variações mais vantajosas naquele ambiente sobrevivem e se reproduzem mais, e assim essas características ficam mais comuns nas gerações seguintes. Darwin, porém, não sabia explicar a origem das variações nem como elas eram herdadas."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "A teoria sintética (neodarwinismo)",
+   "itens": [
+    "No século XX, a seleção natural foi unida à genética de Mendel e aos estudos de populações.",
+    "Fontes de variação: mutações (mudanças no DNA) e recombinação gênica (reprodução sexuada, crossing-over).",
+    "Fatores que mudam as populações: seleção natural, migração e deriva genética (mudanças ao acaso, mais fortes em populações pequenas).",
+    "A evolução acontece nas populações, e não em um indivíduo isolado."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que defendia o fixismo?",
+   "alternativas": [
+    "Que as espécies mudam por seleção natural",
+    "Que as espécies não se modificam ao longo do tempo",
+    "Que as características adquiridas são herdadas",
+    "Que a vida surgiu no espaço"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são as duas ideias principais da teoria de Lamarck?",
+   "linha": true,
+   "resposta": "A lei do uso e desuso e a herança dos caracteres adquiridos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual ideia de Lamarck foi rejeitada pela ciência atual?",
+   "alternativas": [
+    "As espécies se transformam",
+    "Os seres vivos se relacionam com o ambiente",
+    "As mudanças adquiridas durante a vida passam aos filhos",
+    "Existem muitas espécies diferentes"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem chegou, de forma independente, a uma teoria de seleção natural parecida com a de Darwin?",
+   "alternativas": [
+    "Alfred Russel Wallace",
+    "Gregor Mendel",
+    "Louis Pasteur",
+    "Jean-Baptiste de Lamarck"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que ano foi publicado o livro A Origem das Espécies?",
+   "linha": true,
+   "resposta": "1859."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Segundo a seleção natural, quais indivíduos tendem a deixar mais descendentes?",
+   "alternativas": [
+    "Os maiores",
+    "Os que se esforçam mais",
+    "Os mais velhos",
+    "Os que têm características mais vantajosas naquele ambiente"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual ponto a teoria de Darwin não conseguia explicar, e que foi esclarecido depois pela genética?",
+   "alternativas": [
+    "Por que há competição",
+    "A origem das variações e como elas são herdadas",
+    "Por que os indivíduos morrem",
+    "Por que existem fósseis"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite duas fontes de variação genética consideradas pela teoria sintética.",
+   "linha": true,
+   "resposta": "Mutação e recombinação gênica."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O uso exagerado de antibióticos favorece o aumento de bactérias resistentes. Explique esse fato com a seleção natural.",
+   "linhas": 3,
+   "resposta": "Em uma população de bactérias já existem, por mutação, algumas resistentes ao antibiótico. Quando o remédio é usado, as sensíveis morrem e as resistentes sobrevivem e se multiplicam. Com o tempo, a população passa a ter muitas bactérias resistentes. O antibiótico não cria a resistência: ele seleciona as que já eram resistentes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique, como Lamarck e como Darwin explicariam, o fato de as toupeiras, que vivem debaixo da terra, terem olhos muito pequenos.",
+   "linhas": 4,
+   "resposta": "Lamarck: por não usarem os olhos no escuro, eles teriam atrofiado ao longo da vida, e essa mudança passaria aos filhos. Darwin: na população havia variação no tamanho dos olhos; no ambiente subterrâneo, olhos grandes não traziam vantagem (e podiam trazer desvantagens), então indivíduos de olhos pequenos sobreviveram e se reproduziram tão bem ou melhor, e essa característica se tornou comum ao longo das gerações."
+  }
+ ]
+}

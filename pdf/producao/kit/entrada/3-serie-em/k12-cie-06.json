@@ -1,0 +1,166 @@
+{
+ "id": "k12-cie-06",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Física: corrente, tensão e resistência elétrica",
+ "resumo": "Estudar o que são corrente, tensão e resistência elétrica, aplicar as leis de Ohm e prever o comportamento de fios e aparelhos simples.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13CNT107"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A corrente elétrica é o movimento ordenado de cargas, em geral elétrons em um fio. Sua intensidade é i = Q ÷ t, medida em ampères (A). A tensão elétrica (U), em volts (V), é a diferença de potencial que \"empurra\" as cargas. A resistência (R), em ohms (Ω), mede a dificuldade que o material oferece à passagem da corrente. A primeira lei de Ohm liga as três: U = R × i. Exemplo: um resistor de 10 Ω percorrido por 2 A está sob uma tensão de 10 × 2 = 20 V."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "As grandezas do circuito"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Grandezas elétricas básicas",
+   "cab": [
+    "Grandeza",
+    "Símbolo",
+    "Unidade",
+    "Instrumento de medida"
+   ],
+   "linhas": [
+    [
+     "Corrente",
+     "i",
+     "ampère (A)",
+     "amperímetro, ligado em série"
+    ],
+    [
+     "Tensão",
+     "U",
+     "volt (V)",
+     "voltímetro, ligado em paralelo"
+    ],
+    [
+     "Resistência",
+     "R",
+     "ohm (Ω)",
+     "ohmímetro"
+    ],
+    [
+     "Carga",
+     "Q",
+     "coulomb (C)",
+     "não é medida direto no circuito"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "As duas leis de Ohm"
+  },
+  {
+   "t": "texto",
+   "titulo": "Do que depende a resistência",
+   "paragrafos": [
+    "Para muitos condutores, chamados de ôhmicos, a razão entre a tensão e a corrente é constante: se a tensão dobra, a corrente também dobra. Essa é a primeira lei de Ohm, U = R × i.",
+    "A segunda lei de Ohm diz que a resistência de um fio depende do material, do comprimento e da espessura: R = ρ × L ÷ A, em que ρ (rô) é a resistividade do material, L é o comprimento e A é a área da seção do fio. Fios mais longos têm mais resistência; fios mais grossos têm menos. Por isso, aparelhos de alta potência, como chuveiros, pedem fios mais grossos."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Lembretes importantes",
+   "itens": [
+    "Por convenção, o sentido da corrente é o do movimento das cargas positivas, oposto ao movimento real dos elétrons no fio.",
+    "Metais, como o cobre, são bons condutores; borracha e plástico são isolantes.",
+    "Corrente contínua mantém sempre o mesmo sentido (pilhas); corrente alternada muda de sentido muitas vezes por segundo (tomadas)."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por um fio passam 120 C de carga em 60 s. Qual é a intensidade da corrente?",
+   "linha": true,
+   "resposta": "i = 120 ÷ 60 = 2 A."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A unidade de resistência elétrica no Sistema Internacional é o:",
+   "alternativas": [
+    "volt",
+    "ampère",
+    "ohm",
+    "watt"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para medir a tensão em uma lâmpada, o voltímetro deve ser ligado:",
+   "alternativas": [
+    "em paralelo com a lâmpada",
+    "em série com a lâmpada",
+    "no lugar da lâmpada",
+    "apenas na tomada"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um chuveiro de resistência 11 Ω está ligado em 220 V. Qual é a corrente que passa por ele?",
+   "linha": true,
+   "resposta": "i = 220 ÷ 11 = 20 A."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma lâmpada de lanterna funciona com 12 V e é percorrida por 0,5 A. Qual é a sua resistência?",
+   "alternativas": [
+    "6 Ω",
+    "12,5 Ω",
+    "60 Ω",
+    "24 Ω"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um resistor foi testado e deu estes valores: 2 V e 0,1 A; 4 V e 0,2 A; 6 V e 0,3 A. O que se conclui?",
+   "alternativas": [
+    "Ele não é ôhmico",
+    "Ele é ôhmico, com resistência de 20 Ω",
+    "Ele é ôhmico, com resistência de 0,05 Ω",
+    "Sua resistência aumenta com a tensão"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o comprimento de um fio for dobrado, mantendo o material e a espessura, sua resistência:",
+   "alternativas": [
+    "cai pela metade",
+    "fica igual",
+    "fica 4 vezes maior",
+    "dobra"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma corrente de 3,2 A passa por um fio durante 1 s. Quantos elétrons atravessam uma seção do fio nesse tempo? (e = 1,6 × 10^-19 C)",
+   "linha": true,
+   "resposta": "n = 3,2 ÷ (1,6 × 10^-19) = 2 × 10^19 elétrons."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a instalação de um chuveiro elétrico exige fios mais grossos do que a de uma lâmpada?",
+   "linhas": 3,
+   "resposta": "Porque o chuveiro é percorrido por uma corrente muito maior. Fios mais grossos têm menor resistência, aquecem menos e suportam essa corrente com segurança, reduzindo o risco de superaquecimento e incêndio."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença entre o sentido convencional da corrente e o sentido real do movimento dos elétrons em um fio?",
+   "linhas": 3,
+   "resposta": "O sentido convencional é o do movimento de cargas positivas, do polo positivo para o negativo pelo circuito externo. Em um fio metálico, quem se move são os elétrons, que têm carga negativa e vão no sentido oposto."
+  }
+ ]
+}

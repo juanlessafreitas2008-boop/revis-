@@ -1,0 +1,169 @@
+{
+ "id": "k01-mat-05",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1º ano",
+ "titulo": "Tem mais, tem menos ou tem igual?",
+ "resumo": "Comparar quantidades por correspondência um a um e por estimativa, dizendo qual grupo tem mais, menos ou igual.",
+ "tipo": "lista",
+ "bncc": [
+  "EF01MA03",
+  "EF01MA02"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para saber qual grupo TEM MAIS, podemos ligar cada objeto de um grupo com um objeto do outro grupo. Quem SOBRA é o grupo que tem mais. Se ninguém sobra, os grupos têm a MESMA QUANTIDADE. Exemplo: 4 pratos e 3 colheres. Ligando um a um, sobra 1 prato. Há MAIS pratos do que colheres."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Ligando um a um",
+   "cab": [
+    "Pratos",
+    "Colheres"
+   ],
+   "linhas": [
+    [
+     "●",
+     "○"
+    ],
+    [
+     "●",
+     "○"
+    ],
+    [
+     "●",
+     "○"
+    ],
+    [
+     "●",
+     "sobrou"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Grupo A: ● ● ● ●. Grupo B: ● ●. Qual grupo TEM MAIS?",
+   "alternativas": [
+    "Grupo A",
+    "Grupo B",
+    "Têm igual"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Grupo A: ● ● ●. Grupo B: ● ● ●. O que podemos dizer?",
+   "alternativas": [
+    "A tem mais",
+    "B tem mais",
+    "Têm a mesma quantidade"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Grupo A: ● ●. Grupo B: ● ● ● ● ●. Qual grupo TEM MENOS?",
+   "alternativas": [
+    "Grupo A",
+    "Grupo B",
+    "Têm igual"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Há 5 crianças e 3 cadeiras. Quantas crianças ficam SEM cadeira?",
+   "linha": true,
+   "resposta": "2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Há 6 copos e 6 pratos. Sobra algum copo?",
+   "linha": true,
+   "resposta": "Não. Têm a mesma quantidade."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na mesa há 7 garfos e 9 facas. Há mais:",
+   "alternativas": [
+    "garfos",
+    "facas",
+    "nenhum, é igual"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Gil tem 4 carrinhos. Téo tem 4 carrinhos. Quem tem mais?",
+   "linha": true,
+   "resposta": "Ninguém. Os dois têm a mesma quantidade."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sem contar uma a uma, qual vasilha parece ter MAIS bolinhas? A: ● ●   B: ● ● ● ● ● ● ● ● ● ●",
+   "alternativas": [
+    "A",
+    "B",
+    "Igual"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa tem 20 lápis. Outra tem 5 lápis. Qual tem MENOS?",
+   "alternativas": [
+    "A de 20",
+    "A de 5",
+    "Têm igual"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dudu tem 8 figurinhas e Iara tem 10. Quantas figurinhas Dudu precisa ganhar para ter o mesmo tanto que Iara?",
+   "linha": true,
+   "resposta": "2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para cada criança há 1 suco. São 9 crianças. Quantos sucos precisamos?",
+   "alternativas": [
+    "8",
+    "10",
+    "9"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Olhe para a sua sala. Há mais PORTAS ou mais JANELAS? Escreva sua resposta.",
+   "linha": true,
+   "resposta": "Resposta pessoal, de acordo com a sala."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana estimou que há uns 10 feijões na mão. Contou e eram 11. A estimativa foi:",
+   "alternativas": [
+    "bem perto",
+    "muito longe",
+    "igual"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Há 3 meninas e 5 meninos no time. Há quantos meninos a mais do que meninas?",
+   "linha": true,
+   "resposta": "2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Desenhe ou escreva dois grupos com a mesma quantidade de objetos.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Os dois grupos devem ter o mesmo número de objetos."
+  }
+ ]
+}

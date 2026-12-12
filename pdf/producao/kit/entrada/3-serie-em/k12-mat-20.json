@@ -1,0 +1,164 @@
+{
+ "id": "k12-mat-20",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Números complexos: forma algébrica e operações",
+ "resumo": "Compreender a unidade imaginária, escrever números complexos na forma a + bi e fazer adição, multiplicação, divisão e potências de i.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13MAT301"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Nenhum número real elevado ao quadrado dá negativo. Para resolver equações como x^2 = -1, criou-se a unidade imaginária i, com i^2 = -1. Um número complexo tem a forma z = a + bi, em que a é a parte real e b é a parte imaginária. Exemplo: x^2 + 4 = 0 dá x^2 = -4, e as soluções são x = 2i e x = -2i, pois (2i)^2 = 4 × i^2 = -4."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Operações na forma algébrica"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Como operar (z1 = 2 + 3i e z2 = 1 - i)",
+   "cab": [
+    "Operação",
+    "Como fazer",
+    "Resultado"
+   ],
+   "linhas": [
+    [
+     "Adição",
+     "Some as partes reais e as imaginárias",
+     "3 + 2i"
+    ],
+    [
+     "Subtração",
+     "Subtraia parte a parte",
+     "1 + 4i"
+    ],
+    [
+     "Multiplicação",
+     "Aplique a distributiva e troque i^2 por -1",
+     "2 - 2i + 3i - 3i^2 = 5 + i"
+    ],
+    [
+     "Conjugado de z1",
+     "Troque o sinal da parte imaginária",
+     "2 - 3i"
+    ],
+    [
+     "Divisão z1 ÷ z2",
+     "Multiplique em cima e embaixo pelo conjugado de z2",
+     "(2 + 3i)(1 + i) ÷ 2 = (-1 + 5i) ÷ 2"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Potências de i"
+  },
+  {
+   "t": "lista",
+   "titulo": "As potências de i se repetem de 4 em 4",
+   "itens": [
+    "i^0 = 1, i^1 = i, i^2 = -1, i^3 = -i, i^4 = 1, e o ciclo recomeça.",
+    "Para calcular i^n, divida n por 4 e use o resto: i^n = i^resto.",
+    "Exemplo: 23 dividido por 4 dá resto 3, então i^23 = i^3 = -i."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva, no conjunto dos complexos, a equação x^2 + 9 = 0.",
+   "linha": true,
+   "resposta": "x = 3i ou x = -3i"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No número z = -4 + 7i, a parte real e a parte imaginária são, respectivamente:",
+   "alternativas": [
+    "7 e -4",
+    "-4 e 7",
+    "-4 e 7i",
+    "4 e 7"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule (3 + 2i) + (1 - 5i).",
+   "linha": true,
+   "resposta": "4 - 3i"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O produto (2 + i)(3 - i) é igual a:",
+   "alternativas": [
+    "6 - i",
+    "5 + i",
+    "7 + i",
+    "7 - i"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto vale i^23?",
+   "alternativas": [
+    "-i",
+    "i",
+    "1",
+    "-1"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o conjugado de 5 - 2i?",
+   "linha": true,
+   "resposta": "5 + 2i"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O resultado de (1 + i)^2 é:",
+   "alternativas": [
+    "2",
+    "1 + i^2",
+    "0",
+    "2i"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a divisão (4 + 2i) ÷ (1 + i).",
+   "linha": true,
+   "resposta": "3 - i (multiplicando por 1 - i: (6 - 2i) ÷ 2)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O número z = (m - 3) + 4i é imaginário puro (parte real nula) quando m vale:",
+   "alternativas": [
+    "4",
+    "3",
+    "-3",
+    "0"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva x^2 - 4x + 13 = 0.",
+   "linha": true,
+   "resposta": "x = 2 + 3i ou x = 2 - 3i (delta = -36)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Mostre que o produto de um número complexo z = a + bi pelo seu conjugado é sempre um número real.",
+   "linhas": 3,
+   "resposta": "(a + bi)(a - bi) = a^2 - abi + abi - b^2 i^2 = a^2 + b^2, que é real, porque a parte imaginária se cancela."
+  }
+ ]
+}

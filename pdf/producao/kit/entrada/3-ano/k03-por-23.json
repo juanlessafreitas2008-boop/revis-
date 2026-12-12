@@ -1,0 +1,168 @@
+{
+ "id": "k03-por-23",
+ "colecao": "Kit de atividades",
+ "serie": "3º ano",
+ "materia": "Português",
+ "faixa": "Português · 3º ano",
+ "titulo": "Relato de observação: o que eu pesquisei",
+ "resumo": "Conhecer as partes de um relatório de observação, ler tabelas de resultados e tirar conclusões.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF03LP24",
+  "EF03LP26"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O relatório de observação conta o que um grupo observou ou pesquisou e o que descobriu. Ele é organizado em partes: título, objetivo (o que queríamos descobrir), materiais, procedimento (como fizemos), resultados (o que observamos, muitas vezes em uma tabela) e conclusão (o que aprendemos). Exemplo de objetivo: \"Descobrir se a planta cresce no escuro.\""
+  },
+  {
+   "t": "lista",
+   "titulo": "As partes de um relatório",
+   "itens": [
+    "Título: diz qual foi a pesquisa.",
+    "Objetivo: o que o grupo queria descobrir.",
+    "Materiais: o que foi usado.",
+    "Procedimento: os passos, contados no passado.",
+    "Resultados: o que foi observado, em texto ou tabela.",
+    "Conclusão: o que o grupo aprendeu."
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Relatório do grupo de Ana e Tomás: Como o feijão germina",
+   "paragrafos": [
+    "Objetivo: observar o que acontece com grãos de feijão colocados no algodão molhado.",
+    "Materiais: um copo plástico transparente, algodão, 3 grãos de feijão e água.",
+    "Procedimento: colocamos o algodão no fundo do copo, molhamos o algodão, pusemos os grãos de feijão por cima e deixamos o copo perto da janela. Todos os dias, molhamos um pouco o algodão e anotamos o que vimos."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Resultados",
+   "cab": [
+    "Dia",
+    "O que observamos"
+   ],
+   "linhas": [
+    [
+     "1º dia",
+     "Os grãos estavam secos e duros."
+    ],
+    [
+     "3º dia",
+     "Os grãos ficaram inchados e a casca começou a rachar."
+    ],
+    [
+     "5º dia",
+     "Apareceu uma raiz branca em dois grãos."
+    ],
+    [
+     "8º dia",
+     "Surgiu um caule fininho com duas folhinhas verdes."
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Conclusão",
+   "paragrafos": [
+    "Com água, os grãos de feijão germinaram. Primeiro apareceu a raiz e depois o caule e as folhas. Um dos três grãos não germinou."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual era o objetivo da pesquisa?",
+   "alternativas": [
+    "Cozinhar feijão",
+    "Observar o que acontece com o feijão no algodão molhado",
+    "Contar quantos feijões cabem no copo",
+    "Pintar o copo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que materiais foram usados?",
+   "linha": true,
+   "resposta": "Um copo plástico transparente, algodão, 3 grãos de feijão e água."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que foi usado um copo transparente?",
+   "alternativas": [
+    "Para conseguir ver o feijão e a raiz crescendo",
+    "Porque é mais barato",
+    "Para o feijão não precisar de água",
+    "Para o copo não quebrar"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que dia apareceu a raiz?",
+   "linha": true,
+   "resposta": "No 5º dia."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que apareceu primeiro no feijão?",
+   "alternativas": [
+    "As folhas",
+    "O caule",
+    "A raiz",
+    "A flor"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos dias se passaram entre o aparecimento da raiz e o das folhinhas?",
+   "linha": true,
+   "resposta": "3 dias (do 5º ao 8º dia)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o grupo usou uma tabela para mostrar os resultados?",
+   "linhas": 2,
+   "resposta": "Para organizar o que foi observado em cada dia e facilitar a leitura e a comparação."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marque as partes que um relatório de observação costuma ter.",
+   "itens": [
+    "objetivo",
+    "materiais",
+    "era uma vez",
+    "resultados",
+    "conclusão",
+    "rimas"
+   ],
+   "resposta": "objetivo, materiais, resultados, conclusão"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No procedimento, os verbos colocamos e molhamos estão no passado porque:",
+   "alternativas": [
+    "são ordens",
+    "falam do futuro",
+    "é uma receita",
+    "contam o que o grupo já fez"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi a conclusão do grupo?",
+   "linhas": 2,
+   "resposta": "Que, com água, os grãos germinaram, e que primeiro apareceu a raiz, depois o caule e as folhas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o grupo quisesse saber se o feijão germina sem água, o que poderia fazer?",
+   "linhas": 2,
+   "resposta": "Montar outro copo igual, mas com o algodão seco, e comparar os dois copos."
+  }
+ ]
+}

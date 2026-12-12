@@ -1,0 +1,176 @@
+{
+ "id": "k09-mat-07",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Juros simples e compostos na educação financeira",
+ "resumo": "Calcular juros simples e compostos e comparar formas de pagamento no dia a dia.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09MA05"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Juro é o valor pago pelo uso de um dinheiro emprestado, ou recebido por um dinheiro aplicado. Nos juros simples, a taxa incide sempre sobre o capital inicial: J = C · i · t. Nos juros compostos, cada período rende sobre o montante anterior, como \"juros sobre juros\": M = C · (1 + i)ᵗ. Exemplo: R$ 1 000,00 a 10% ao mês por 2 meses. Simples: J = 1 000 · 0,10 · 2 = 200, montante R$ 1 200,00. Compostos: M = 1 000 · 1,10 · 1,10 = R$ 1 210,00."
+  },
+  {
+   "t": "tabela",
+   "titulo": "R$ 1 000,00 a 10% ao mês",
+   "cab": [
+    "Mês",
+    "Juros simples",
+    "Juros compostos"
+   ],
+   "linhas": [
+    [
+     "0",
+     "R$ 1 000,00",
+     "R$ 1 000,00"
+    ],
+    [
+     "1",
+     "R$ 1 100,00",
+     "R$ 1 100,00"
+    ],
+    [
+     "2",
+     "R$ 1 200,00",
+     "R$ 1 210,00"
+    ],
+    [
+     "3",
+     "R$ 1 300,00",
+     "R$ 1 331,00"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto rendem R$ 500,00 aplicados a juros simples de 2% ao mês durante 3 meses?",
+   "linha": true,
+   "resposta": "R$ 30,00 (500 · 0,02 · 3)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No caso da questão anterior, qual é o montante ao fim dos 3 meses?",
+   "alternativas": [
+    "R$ 503,00",
+    "R$ 506,00",
+    "R$ 530,00",
+    "R$ 800,00"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o montante de R$ 1 000,00 aplicados a juros compostos de 5% ao mês durante 2 meses?",
+   "alternativas": [
+    "R$ 1 100,00",
+    "R$ 1 102,50",
+    "R$ 1 105,00",
+    "R$ 1 050,00"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule o montante de R$ 2 000,00 a juros compostos de 10% ao ano durante 3 anos.",
+   "linha": true,
+   "resposta": "R$ 2 662,00 (2 000 · 1,1³)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nos juros compostos, os juros de cada mês são calculados sobre:",
+   "alternativas": [
+    "o capital inicial, sempre",
+    "a metade do capital",
+    "apenas os juros do primeiro mês",
+    "o montante do mês anterior"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um capital de R$ 800,00 rendeu R$ 96,00 em 6 meses, a juros simples. Qual foi a taxa mensal?",
+   "linha": true,
+   "resposta": "2% ao mês (96 : 6 = 16; 16 : 800 = 0,02)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em quantos meses R$ 1 200,00 rendem R$ 180,00 de juros simples a 3% ao mês?",
+   "linha": true,
+   "resposta": "5 meses (1 200 · 0,03 = 36 por mês; 180 : 36 = 5)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma bicicleta custa R$ 1 000,00 à vista ou 4 parcelas de R$ 275,00. Quantos por cento a mais se paga no parcelado?",
+   "alternativas": [
+    "10%",
+    "4%",
+    "25%",
+    "27,5%"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma dívida de R$ 400,00 no cartão de crédito cresce a juros compostos de 10% ao mês. Sem nenhum pagamento, quanto ela valerá depois de 2 meses?",
+   "alternativas": [
+    "R$ 480,00",
+    "R$ 440,00",
+    "R$ 800,00",
+    "R$ 484,00"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma aplicação imaginária rende 1% ao mês, a juros compostos. Quanto terá quem aplicar R$ 1 000,00 por 2 meses?",
+   "linha": true,
+   "resposta": "R$ 1 020,10 (1 000 · 1,01 · 1,01)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com o passar de muitos meses, com a mesma taxa e o mesmo capital, qual regime faz o dinheiro crescer mais?",
+   "alternativas": [
+    "Juros simples",
+    "Os dois crescem igual",
+    "Nenhum dos dois faz o dinheiro crescer",
+    "Juros compostos"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma loja dá 5% de desconto para pagamento à vista em uma geladeira de R$ 1 200,00. Qual é o preço à vista?",
+   "linha": true,
+   "resposta": "R$ 1 140,00"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o juro simples de R$ 1 500,00 a 4% ao mês durante 10 meses?",
+   "alternativas": [
+    "R$ 60,00",
+    "R$ 150,00",
+    "R$ 600,00",
+    "R$ 6 000,00"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "R$ 5 000,00 ficam aplicados 2 anos a 10% ao ano. Qual é a diferença entre o montante a juros compostos e o montante a juros simples?",
+   "linha": true,
+   "resposta": "R$ 50,00 (R$ 6 050,00 - R$ 6 000,00)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que pagar só o valor mínimo da fatura do cartão de crédito costuma ser um mau negócio?",
+   "linhas": 3,
+   "resposta": "Porque o restante da dívida passa a crescer a juros compostos, geralmente com taxas altas. A cada mês os juros incidem sobre um valor maior e a dívida pode crescer muito rápido."
+  }
+ ]
+}

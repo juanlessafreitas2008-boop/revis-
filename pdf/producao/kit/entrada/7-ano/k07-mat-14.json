@@ -1,0 +1,157 @@
+{
+ "id": "k07-mat-14",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Problemas que viram equações",
+ "resumo": "Transformar situações em equações do 1º grau, resolver, conferir e perceber que problemas de mesma estrutura se resolvem do mesmo jeito.",
+ "tipo": "lista",
+ "bncc": [
+  "EF07MA18",
+  "EF07MA06"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para resolver um problema com equação: leia com atenção, chame o valor desconhecido de x, escreva a equação, resolva, confira e responda com uma frase. Exemplo: \"O dobro de um número mais 7 é igual a 31.\" Equação: 2x + 7 = 31. Então 2x = 24 e x = 12. Conferindo: 2 × 12 + 7 = 31. Resposta: o número é 12. Problemas diferentes podem ter a mesma estrutura e, por isso, a mesma equação."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Mesma estrutura, mesma equação: 3x + 5 = 41",
+   "cab": [
+    "Problema",
+    "O que é x",
+    "Resposta"
+   ],
+   "linhas": [
+    [
+     "Comprei 3 cadernos iguais e paguei 5 reais de entrega. Gastei 41 reais.",
+     "Preço de um caderno",
+     "12 reais"
+    ],
+    [
+     "O triplo da idade de Bia mais 5 é 41.",
+     "Idade de Bia",
+     "12 anos"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pensei em um número, somei 15 e deu 42. Em que número pensei?",
+   "linha": true,
+   "resposta": "27"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O triplo de um número menos 8 é igual a 25. Qual é o número?",
+   "linha": true,
+   "resposta": "11"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual equação representa a frase \"a soma de um número com o seu dobro é 36\"?",
+   "alternativas": [
+    "x + 2 = 36",
+    "x + 2x = 36",
+    "2x = 36",
+    "x · 2x = 36"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva a equação da questão anterior.",
+   "linha": true,
+   "resposta": "x = 12"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Júlia tem 3 anos a mais que o irmão. A soma das idades dos dois é 25. Qual é a idade do irmão?",
+   "alternativas": [
+    "11 anos",
+    "14 anos",
+    "12 anos",
+    "22 anos"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma camiseta e uma bermuda custam juntas 90 reais. A bermuda custa o dobro da camiseta. Qual é o preço de cada uma?",
+   "linha": true,
+   "resposta": "Camiseta: 30 reais. Bermuda: 60 reais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um retângulo tem perímetro de 50 cm, e seu comprimento mede 5 cm a mais que a largura. Quanto mede a largura?",
+   "alternativas": [
+    "15 cm",
+    "12,5 cm",
+    "20 cm",
+    "10 cm"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "A soma de três números naturais consecutivos é 72. Quais são esses números?",
+   "linha": true,
+   "resposta": "23, 24 e 25."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um plano de celular cobra 30 reais fixos mais 2 reais por gigabyte extra usado. A conta veio de 46 reais. Quantos gigabytes extras foram usados?",
+   "linha": true,
+   "resposta": "8 gigabytes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Laura pagou 41 reais por 3 ingressos iguais, mais uma taxa de 5 reais. Quanto custou cada ingresso?",
+   "alternativas": [
+    "15 reais",
+    "13 reais",
+    "12 reais",
+    "9 reais"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Veja os problemas. A: \"Comprei 4 lápis iguais e uma borracha de 3 reais e gastei 19 reais. Quanto custou cada lápis?\" B: \"Quatro vezes a idade de Caio mais 3 é igual a 19. Qual é a idade de Caio?\" Que equação resolve os dois? Qual é a resposta de cada um?",
+   "linhas": 3,
+   "resposta": "A equação é 4x + 3 = 19, e x = 4. Cada lápis custou 4 reais, e Caio tem 4 anos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marcos gastou 1/3 do dinheiro que tinha e ficou com 60 reais. Quanto ele tinha?",
+   "linha": true,
+   "resposta": "90 reais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um pai tem 40 anos e o filho tem 10. Daqui a quantos anos o pai terá o triplo da idade do filho?",
+   "alternativas": [
+    "10",
+    "5",
+    "15",
+    "20"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um jogo, Rui fez o dobro dos pontos de Ana, e Lia fez 10 pontos a mais que Ana. Juntos, os três fizeram 90 pontos. Quantos pontos fez cada um?",
+   "linha": true,
+   "resposta": "Ana 20, Rui 40 e Lia 30 (x + 2x + x + 10 = 90, x = 20)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente um problema que possa ser resolvido pela equação 2x + 10 = 50 e resolva.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. A solução da equação é x = 20. Exemplo: comprei 2 livros iguais e paguei 10 reais de frete, gastando 50 reais; cada livro custou 20 reais."
+  }
+ ]
+}

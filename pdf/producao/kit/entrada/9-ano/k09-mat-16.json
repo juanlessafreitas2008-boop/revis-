@@ -1,0 +1,176 @@
+{
+ "id": "k09-mat-16",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Retas paralelas cortadas por uma transversal",
+ "resumo": "Reconhecer os pares de ângulos formados por paralelas e uma transversal e usar suas relações para calcular medidas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09MA10"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando duas retas paralelas são cortadas por uma reta transversal, formam-se 8 ângulos. Os ângulos correspondentes (na mesma posição em cada cruzamento) têm medidas iguais. Os alternos internos (entre as paralelas, em lados opostos da transversal) também são iguais, assim como os alternos externos. Já os colaterais internos (entre as paralelas, do mesmo lado da transversal) somam 180°. Exemplo: se um ângulo mede 65°, seu alterno interno mede 65° e seu colateral interno mede 180° - 65° = 115°."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Relações entre os ângulos (retas paralelas)",
+   "cab": [
+    "Par de ângulos",
+    "Posição",
+    "Relação"
+   ],
+   "linhas": [
+    [
+     "Correspondentes",
+     "Mesma posição nos dois cruzamentos",
+     "Iguais"
+    ],
+    [
+     "Alternos internos",
+     "Entre as paralelas, lados opostos da transversal",
+     "Iguais"
+    ],
+    [
+     "Alternos externos",
+     "Fora das paralelas, lados opostos da transversal",
+     "Iguais"
+    ],
+    [
+     "Colaterais internos",
+     "Entre as paralelas, mesmo lado da transversal",
+     "Somam 180°"
+    ],
+    [
+     "Opostos pelo vértice",
+     "No mesmo cruzamento, frente a frente",
+     "Iguais"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ângulo mede 70°. Quanto mede o seu correspondente, se as retas cortadas são paralelas?",
+   "linha": true,
+   "resposta": "70°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois ângulos colaterais internos são formados por retas paralelas. Se um mede 110°, o outro mede:",
+   "alternativas": [
+    "110°",
+    "70°",
+    "90°",
+    "250°"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os ângulos alternos internos formados por duas paralelas e uma transversal são:",
+   "alternativas": [
+    "suplementares",
+    "complementares",
+    "sempre retos",
+    "congruentes (de mesma medida)"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois ângulos opostos pelo vértice: um mede 38°. Quanto mede o outro?",
+   "linha": true,
+   "resposta": "38°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os ângulos alternos internos medem 3x + 10 e 2x + 40. Encontre x e a medida dos ângulos.",
+   "linha": true,
+   "resposta": "x = 30; cada ângulo mede 100°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois ângulos colaterais internos medem 2x e x + 30. Quais são as suas medidas?",
+   "alternativas": [
+    "60° e 120°",
+    "100° e 80°",
+    "90° e 90°",
+    "50° e 80°"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois ângulos correspondentes medem 5x - 20 e 3x + 20. Quanto mede cada um?",
+   "linha": true,
+   "resposta": "80° (x = 20)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual par de ângulos, formados por paralelas e uma transversal, sempre soma 180°?",
+   "alternativas": [
+    "Correspondentes",
+    "Alternos externos",
+    "Colaterais internos",
+    "Opostos pelo vértice"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois ângulos adjacentes formam um ângulo raso. Se um deles mede 125°, quanto mede o outro?",
+   "linha": true,
+   "resposta": "55°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois ângulos alternos externos medem 4x e 120°. Qual é o valor de x?",
+   "linha": true,
+   "resposta": "x = 30"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Retas paralelas r e s são cortadas por uma transversal, e um dos ângulos formados mede 48°. Quantos dos 8 ângulos medem 48°?",
+   "alternativas": [
+    "2",
+    "4",
+    "6",
+    "8"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na situação da questão anterior, quanto medem os demais ângulos?",
+   "linha": true,
+   "resposta": "132°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para mostrar que a soma dos ângulos internos de um triângulo é 180°, traçamos por um vértice uma reta paralela ao lado oposto. Que relação entre ângulos é usada nessa demonstração?",
+   "alternativas": [
+    "Ângulos alternos internos são iguais",
+    "Ângulos colaterais externos somam 90°",
+    "Ângulos centrais valem o arco",
+    "Ângulos correspondentes somam 180°"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Mostre por que dois ângulos alternos internos são iguais, sabendo que ângulos correspondentes são iguais e que ângulos opostos pelo vértice são iguais.",
+   "linhas": 3,
+   "resposta": "Um ângulo alterno interno é oposto pelo vértice ao correspondente do outro ângulo. Como opostos pelo vértice são iguais e correspondentes são iguais, os dois alternos internos têm a mesma medida."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas retas são cortadas por uma transversal e formam ângulos alternos internos de 70° e 75°. As retas são paralelas? Justifique.",
+   "linhas": 2,
+   "resposta": "Não. Se fossem paralelas, os alternos internos teriam a mesma medida. Como 70° é diferente de 75°, as retas não são paralelas."
+  }
+ ]
+}

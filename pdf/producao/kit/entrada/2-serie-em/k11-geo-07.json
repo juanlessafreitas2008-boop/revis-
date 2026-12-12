@@ -1,0 +1,181 @@
+{
+ "id": "k11-geo-07",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Geografia",
+ "faixa": "Geografia · 2ª série EM",
+ "titulo": "Espaço agrário e estrutura fundiária",
+ "resumo": "Interpretar dados de estrutura fundiária, entender a origem da concentração de terras no Brasil e discutir reforma agrária e direito à terra.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CHS302"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Estrutura fundiária é a forma como as terras estão distribuídas entre os estabelecimentos rurais: quantos são e quanta área cada grupo ocupa. No Brasil, ela é muito concentrada: poucos estabelecimentos muito grandes ocupam grande parte da área, enquanto muitos pequenos ficam com uma parte pequena. Essa concentração vem da colonização, com a doação de grandes lotes (sesmarias), e foi reforçada pela Lei de Terras de 1850. Exemplo: veja a tabela de um município fictício."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Município W (fictício): estabelecimentos rurais",
+   "cab": [
+    "Tamanho",
+    "Número de estabelecimentos",
+    "Área total (hectares)"
+   ],
+   "linhas": [
+    [
+     "Pequenos (menos de 50 ha)",
+     "800",
+     "12 000"
+    ],
+    [
+     "Médios (50 a 500 ha)",
+     "150",
+     "30 000"
+    ],
+    [
+     "Grandes (mais de 500 ha)",
+     "50",
+     "78 000"
+    ],
+    [
+     "Total",
+     "1 000",
+     "120 000"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é estrutura fundiária?",
+   "alternativas": [
+    "A forma como as terras rurais estão distribuídas entre os estabelecimentos",
+    "O tipo de solo de uma região",
+    "A quantidade de chuva no campo",
+    "A rede de estradas rurais"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "No Município W, que porcentagem dos estabelecimentos é de grandes propriedades?",
+   "linha": true,
+   "resposta": "5% (50 de 1 000)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que porcentagem da área total do Município W é ocupada pelos grandes estabelecimentos?",
+   "alternativas": [
+    "5%",
+    "25%",
+    "50%",
+    "65%"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "E os pequenos estabelecimentos, que são 80% do total, ocupam que porcentagem da área?",
+   "linha": true,
+   "resposta": "10% (12 000 de 120 000 ha)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A situação do Município W é um exemplo de:",
+   "alternativas": [
+    "distribuição igualitária de terras",
+    "concentração fundiária",
+    "reforma agrária concluída",
+    "ausência de propriedades rurais"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A Lei de Terras de 1850 contribuiu para a concentração fundiária porque:",
+   "alternativas": [
+    "dividiu as grandes fazendas entre os trabalhadores",
+    "proibiu a venda de terras",
+    "determinou que as terras só poderiam ser obtidas por compra, dificultando o acesso dos pobres e, depois, dos libertos",
+    "entregou as terras aos povos indígenas"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se chamavam os grandes lotes de terra doados pela Coroa portuguesa no período colonial?",
+   "linha": true,
+   "resposta": "Sesmarias."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Reforma agrária é:",
+   "alternativas": [
+    "a redistribuição de terras, com apoio técnico e crédito, para quem não tem terra ou tem pouca",
+    "a compra de terras por grandes empresas",
+    "a troca de culturas em uma lavoura",
+    "a mecanização de todas as fazendas"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Grilagem é:",
+   "alternativas": [
+    "a criação de grilos para alimentação",
+    "a falsificação de documentos para se apropriar ilegalmente de terras, muitas vezes públicas",
+    "a técnica de plantio em curvas de nível",
+    "a venda legal de terras"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A Constituição de 1988 diz que a terra deve cumprir sua função social. O que isso significa, e o que pode acontecer com um grande imóvel rural que não a cumpre?",
+   "linhas": 3,
+   "resposta": "Significa que a terra deve ser produtiva, respeitar o meio ambiente e as leis trabalhistas e favorecer o bem-estar de proprietários e trabalhadores. O imóvel que não cumpre essa função pode ser desapropriado, com indenização, para a reforma agrária."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que movimento social brasileiro, fundado em 1984, luta pela reforma agrária?",
+   "linha": true,
+   "resposta": "O Movimento dos Trabalhadores Rurais Sem Terra (MST)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O trabalhador rural temporário, contratado por dia ou por safra, muitas vezes sem direitos garantidos, é conhecido em várias regiões como:",
+   "alternativas": [
+    "latifundiário",
+    "grileiro",
+    "boia-fria",
+    "posseiro"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a principal diferença entre agricultura de subsistência e agricultura comercial?",
+   "alternativas": [
+    "A de subsistência produz principalmente para o consumo da família; a comercial produz para vender no mercado",
+    "A de subsistência usa só máquinas",
+    "A comercial nunca exporta",
+    "Não há diferença"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a garantia de terras para povos indígenas e comunidades quilombolas é importante?",
+   "linhas": 3,
+   "resposta": "Porque a terra é a base do modo de vida, da cultura, da alimentação e da história desses povos. A demarcação das terras indígenas e a titulação dos territórios quilombolas protegem esses direitos, reduzem conflitos e costumam ajudar a conservar a vegetação."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique como a concentração de terras pode gerar conflitos no campo e contribuir para o êxodo rural.",
+   "linhas": 3,
+   "resposta": "Com pouca terra disponível, muitas famílias ficam sem meios de produzir e sem trabalho, e acabam migrando para as cidades. A disputa entre grandes proprietários, grileiros, posseiros, sem-terra e povos tradicionais pode gerar conflitos, inclusive violentos."
+  }
+ ]
+}

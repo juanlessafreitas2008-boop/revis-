@@ -1,0 +1,151 @@
+{
+ "id": "k01-mat-15",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1º ano",
+ "titulo": "Em cima, embaixo, dentro e fora",
+ "resumo": "Localizar objetos usando em cima, embaixo, dentro, fora, perto e longe.",
+ "tipo": "lista",
+ "bncc": [
+  "EF01MA12"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Também dizemos onde as coisas estão com as palavras EM CIMA, EMBAIXO, DENTRO, FORA, PERTO e LONGE. Exemplo: o gato está EMBAIXO da mesa. O livro está EM CIMA da mesa. O lápis está DENTRO do estojo."
+  },
+  {
+   "t": "frases",
+   "titulo": "Leia",
+   "itens": [
+    "O GATO ESTÁ EMBAIXO DA MESA.",
+    "O LIVRO ESTÁ EM CIMA DA MESA.",
+    "O LÁPIS ESTÁ DENTRO DO ESTOJO.",
+    "A BOLA ESTÁ FORA DA CAIXA."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Onde está o gato?",
+   "alternativas": [
+    "Em cima da mesa",
+    "Embaixo da mesa",
+    "Dentro do estojo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Onde está o livro?",
+   "alternativas": [
+    "Em cima da mesa",
+    "Embaixo da mesa",
+    "Fora da caixa"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Onde está o lápis?",
+   "linha": true,
+   "resposta": "Dentro do estojo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A bola está dentro ou fora da caixa?",
+   "linha": true,
+   "resposta": "Fora da caixa."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O sapato fica no pé. O chapéu fica:",
+   "alternativas": [
+    "embaixo do pé",
+    "em cima da cabeça",
+    "dentro do bolso"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O peixe vive:",
+   "alternativas": [
+    "dentro da água",
+    "fora da água",
+    "em cima da árvore"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que fica LONGE de nós?",
+   "alternativas": [
+    "A nossa mão",
+    "O nosso nariz",
+    "A Lua"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O tapete fica:",
+   "alternativas": [
+    "no teto",
+    "dentro da gaveta",
+    "no chão, embaixo dos nossos pés"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: as nuvens ficam EM ___ das casas.",
+   "linha": true,
+   "resposta": "CIMA"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: as raízes da árvore ficam EMBAIXO da ___.",
+   "linha": true,
+   "resposta": "TERRA"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na estante, o livro azul está na prateleira de cima e o livro verde na de baixo. Qual está MAIS ALTO?",
+   "alternativas": [
+    "O azul",
+    "O verde",
+    "Estão iguais"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando chove, é melhor ficar:",
+   "alternativas": [
+    "fora de casa",
+    "dentro de casa ou embaixo de um guarda-chuva",
+    "em cima do telhado"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma coisa que fica DENTRO da sua mochila.",
+   "linha": true,
+   "resposta": "Resposta pessoal. Exemplos: caderno, estojo, lanche."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma frase dizendo onde está a sua cama, usando PERTO ou LONGE.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: Minha cama fica perto da janela."
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe uma caixa. Coloque uma BOLA dentro da caixa e um GATO em cima da caixa.",
+   "altura": 45
+  }
+ ]
+}

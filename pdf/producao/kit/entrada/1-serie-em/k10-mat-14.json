@@ -1,0 +1,176 @@
+{
+ "id": "k10-mat-14",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Quando y é proporcional ao quadrado de x",
+ "resumo": "Reconhecer relações do tipo y = ax², comparar o crescimento do perímetro e da área de figuras e resolver problemas com essa ideia.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT502",
+  "EM13MAT506"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando y = ax², dizemos que y é diretamente proporcional ao quadrado de x. Assim, se x dobra, y fica 4 vezes maior; se x triplica, y fica 9 vezes maior. Exemplo: a área de um quadrado de lado l é A = l². Com l = 3 cm, A = 9 cm²; com l = 6 cm, A = 36 cm², que é 4 vezes 9. Já o perímetro P = 4l é proporcional ao lado: ele só dobra."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Quadrado: lado, perímetro e área",
+   "cab": [
+    "Lado (cm)",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "linhas": [
+    [
+     "Perímetro (cm)",
+     "4",
+     "8",
+     "12",
+     "16",
+     "20"
+    ],
+    [
+     "Área (cm²)",
+     "1",
+     "4",
+     "9",
+     "16",
+     "25"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando o lado de um quadrado dobra, a sua área:",
+   "alternativas": [
+    "dobra",
+    "triplica",
+    "fica 4 vezes maior",
+    "não muda"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando o lado de um quadrado dobra, o seu perímetro:",
+   "alternativas": [
+    "dobra",
+    "fica 4 vezes maior",
+    "fica 8 vezes maior",
+    "não muda"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma tabela, x vale 1, 2 e 3, e y vale 5, 20 e 45. Sabendo que y = ax², qual é o valor de a?",
+   "linha": true,
+   "resposta": "a = 5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com essa mesma lei, qual é o valor de y quando x = 6?",
+   "linha": true,
+   "resposta": "y = 5 × 36 = 180"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Desprezando a resistência do ar, a distância que um objeto percorre ao cair a partir do repouso é, aproximadamente, d = 5t², com d em metros e t em segundos. Quanto ele cai em 3 segundos?",
+   "alternativas": [
+    "15 m",
+    "30 m",
+    "90 m",
+    "45 m"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando a mesma fórmula, em quantos segundos o objeto cai 80 m?",
+   "linha": true,
+   "resposta": "4 segundos (5t² = 80, t² = 16)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A área de um círculo é A = πr². Se o raio triplicar, a área fica multiplicada por:",
+   "alternativas": [
+    "3",
+    "9",
+    "6",
+    "27"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um quadrado tem área de 49 cm². Quanto mede o seu lado e qual é o seu perímetro?",
+   "linha": true,
+   "resposta": "Lado 7 cm e perímetro 28 cm."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual tabela mostra y proporcional ao quadrado de x?",
+   "alternativas": [
+    "x: 1, 2, 3 e y: 3, 6, 9",
+    "x: 1, 2, 3 e y: 1, 3, 5",
+    "x: 1, 2, 3 e y: 2, 8, 18",
+    "x: 1, 2, 3 e y: 2, 4, 8"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A energia de movimento (energia cinética) de um carro é proporcional ao quadrado da sua velocidade. Se a velocidade triplicar, por quanto fica multiplicada essa energia?",
+   "linha": true,
+   "resposta": "Por 9."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na função y = 2x², quanto y aumenta quando x passa de 3 para 4?",
+   "alternativas": [
+    "14",
+    "2",
+    "8",
+    "32"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas vezes a área de uma pizza de 30 cm de diâmetro é maior que a área de uma pizza de 15 cm de diâmetro?",
+   "linha": true,
+   "resposta": "4 vezes (o diâmetro dobra, então a área quadruplica)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como é o gráfico de y = ax², com a > 0, para x ≥ 0?",
+   "alternativas": [
+    "Uma reta que passa pela origem",
+    "Um ramo de parábola que começa na origem e sobe cada vez mais rápido",
+    "Uma reta horizontal",
+    "Uma curva que sempre desce"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo mesmo preço, é melhor comprar uma pizza de 30 cm de diâmetro ou duas de 15 cm, do mesmo sabor? Justifique.",
+   "linhas": 3,
+   "resposta": "Uma de 30 cm. A área dela é 4 vezes a de uma pizza de 15 cm, enquanto as duas pequenas juntas dão só 2 vezes essa área."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um hexágono regular tem perímetro P = 6l, em que l é o lado. Se o lado passar de 2 cm para 6 cm, o que acontece com o perímetro e com a área do hexágono?",
+   "linhas": 3,
+   "resposta": "O lado triplica. O perímetro também triplica (de 12 cm para 36 cm), e a área fica 9 vezes maior, porque cresce com o quadrado do lado."
+  }
+ ]
+}

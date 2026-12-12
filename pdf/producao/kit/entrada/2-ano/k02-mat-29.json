@@ -1,0 +1,168 @@
+{
+ "id": "k02-mat-29",
+ "colecao": "Kit de atividades",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2º ano",
+ "titulo": "Vai acontecer? Provável e impossível",
+ "resumo": "Classificar acontecimentos como muito prováveis, pouco prováveis ou impossíveis.",
+ "tipo": "lista",
+ "bncc": [
+  "EF02MA21"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Alguns acontecimentos dependem da SORTE: não sabemos ao certo se vão acontecer. Um acontecimento pode ser MUITO PROVÁVEL, quando tem grande chance. Pode ser POUCO PROVÁVEL, ou IMPROVÁVEL, quando tem pequena chance. E pode ser IMPOSSÍVEL, quando não pode acontecer. Exemplo: num saco com 9 bolas azuis e 1 vermelha, tirar uma bola azul é muito provável. Tirar uma bola verde é impossível."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Saquinho de bolinhas de Caio",
+   "cab": [
+    "Cor",
+    "Quantidade"
+   ],
+   "linhas": [
+    [
+     "Azul",
+     "8"
+    ],
+    [
+     "Amarela",
+     "1"
+    ],
+    [
+     "Verde",
+     "1"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "De olhos fechados, Caio vai tirar uma bolinha. Tirar uma bolinha AZUL é:",
+   "alternativas": [
+    "muito provável",
+    "pouco provável",
+    "impossível"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Tirar uma bolinha AMARELA é:",
+   "alternativas": [
+    "muito provável",
+    "pouco provável",
+    "impossível"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Tirar uma bolinha VERMELHA é:",
+   "alternativas": [
+    "muito provável",
+    "pouco provável",
+    "impossível"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas bolinhas há no saquinho?",
+   "linha": true,
+   "resposta": "10 bolinhas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual cor tem mais chance de sair?",
+   "linha": true,
+   "resposta": "Azul"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Jogando um dado comum, com números de 1 a 6, sair o número 7 é:",
+   "alternativas": [
+    "muito provável",
+    "pouco provável",
+    "impossível"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Chover em um dia de céu cheio de nuvens escuras é:",
+   "alternativas": [
+    "muito provável",
+    "pouco provável",
+    "impossível"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa crescer até tocar a Lua com a mão é:",
+   "alternativas": [
+    "muito provável",
+    "pouco provável",
+    "impossível"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma caixa há cartões com os números de 1 a 10. Tirar um número MENOR que 10 é:",
+   "alternativas": [
+    "muito provável",
+    "pouco provável",
+    "impossível"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma caixa há 5 lápis vermelhos e 5 lápis azuis. Tirar um lápis azul:",
+   "alternativas": [
+    "é mais provável que tirar um vermelho",
+    "é menos provável que tirar um vermelho",
+    "tem a mesma chance que tirar um vermelho"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um pote há 20 balas de morango e 1 bala de limão. O que é POUCO PROVÁVEL?",
+   "alternativas": [
+    "Tirar uma bala de morango",
+    "Tirar uma bala de limão",
+    "Tirar uma bala de uva"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é preciso colocar no saquinho de Caio para que tirar uma bolinha vermelha deixe de ser impossível?",
+   "linha": true,
+   "resposta": "Pelo menos uma bolinha vermelha."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dê um exemplo de algo IMPOSSÍVEL de acontecer na sua escola.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: a sala de aula sair voando."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dê um exemplo de algo MUITO PROVÁVEL de acontecer amanhã.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: ter aula, se for dia de semana."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Monte um saquinho com 6 bolinhas em que tirar uma VERDE seja muito provável e tirar uma ROXA seja pouco provável. Quantas bolinhas de cada cor você colocaria?",
+   "linhas": 2,
+   "resposta": "Exemplo: 5 verdes e 1 roxa. Precisa ter muitas verdes e poucas roxas."
+  }
+ ]
+}

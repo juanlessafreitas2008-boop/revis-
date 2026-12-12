@@ -1,0 +1,152 @@
+{
+ "id": "k01-mat-04",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1º ano",
+ "titulo": "Contar para frente e para trás",
+ "resumo": "Fazer contagens crescentes e decrescentes e completar números que faltam.",
+ "tipo": "lista",
+ "bncc": [
+  "EF01MA01"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Podemos contar PARA FRENTE (os números aumentam) e PARA TRÁS (os números diminuem). Exemplo para frente: 3, 4, 5, 6. Exemplo para trás: 6, 5, 4, 3. Na contagem regressiva do foguete, contamos para trás: 5, 4, 3, 2, 1, 0!"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Para frente e para trás",
+   "cab": [
+    "Para frente",
+    "Para trás"
+   ],
+   "linhas": [
+    [
+     "1, 2, 3, 4, 5",
+     "5, 4, 3, 2, 1"
+    ],
+    [
+     "10, 11, 12, 13",
+     "13, 12, 11, 10"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Continue PARA FRENTE: 2, 3, 4, ___.",
+   "linha": true,
+   "resposta": "5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Continue PARA TRÁS: 9, 8, 7, ___.",
+   "linha": true,
+   "resposta": "6"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual sequência está contando PARA TRÁS?",
+   "alternativas": [
+    "1, 2, 3, 4",
+    "8, 7, 6, 5",
+    "5, 6, 7, 8"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual sequência está contando PARA FRENTE?",
+   "alternativas": [
+    "12, 13, 14, 15",
+    "15, 14, 13, 12",
+    "20, 19, 18, 17"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete PARA FRENTE: 14, 15, ___, 17.",
+   "linha": true,
+   "resposta": "16"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete PARA TRÁS: 20, 19, ___, 17.",
+   "linha": true,
+   "resposta": "18"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na contagem do foguete: 5, 4, 3, 2, ___. Qual número falta?",
+   "alternativas": [
+    "3",
+    "0",
+    "1"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Contando PARA TRÁS a partir do 10, qual número vem depois do 10?",
+   "alternativas": [
+    "11",
+    "8",
+    "9"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na brincadeira de esconde-esconde, Leo contou de 1 até 10. Qual foi o último número que ele falou?",
+   "linha": true,
+   "resposta": "10"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 7, 8, ___, ___, 11.",
+   "linha": true,
+   "resposta": "9 e 10"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 12, 11, ___, ___, 8.",
+   "linha": true,
+   "resposta": "10 e 9"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número está FALTANDO? 3, 4, 5, ___, 7, 8",
+   "alternativas": [
+    "6",
+    "9",
+    "2"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Maria contou: 10, 9, 8, 6, 5. Qual número ela PULOU?",
+   "alternativas": [
+    "4",
+    "7",
+    "11"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva os números de 15 até 10, contando para trás.",
+   "linhas": 2,
+   "resposta": "15, 14, 13, 12, 11, 10"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva os números de 11 até 16, contando para frente.",
+   "linhas": 2,
+   "resposta": "11, 12, 13, 14, 15, 16"
+  }
+ ]
+}

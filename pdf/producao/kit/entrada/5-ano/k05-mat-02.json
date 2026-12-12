@@ -1,0 +1,165 @@
+{
+ "id": "k05-mat-02",
+ "colecao": "Kit de atividades",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Classes, ordens e valor posicional",
+ "resumo": "Entender as ordens e classes do sistema decimal, o valor de cada algarismo e como compor e decompor números.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF05MA01"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "No nosso sistema de numeração, cada algarismo vale de acordo com a posição que ocupa. Cada posição é uma ordem, e cada grupo de três ordens forma uma classe. Dez unidades de uma ordem formam uma unidade da ordem seguinte. Exemplo: no número 362 145, o 3 vale 300 000, o 6 vale 60 000 e o 2 vale 2 000. Por isso 362 145 = 300 000 + 60 000 + 2 000 + 100 + 40 + 5."
+  },
+  {
+   "t": "tabela",
+   "titulo": "O quadro de ordens e classes",
+   "cab": [
+    "",
+    "Centena de milhar",
+    "Dezena de milhar",
+    "Unidade de milhar",
+    "Centena",
+    "Dezena",
+    "Unidade"
+   ],
+   "linhas": [
+    [
+     "Ordem",
+     "6ª",
+     "5ª",
+     "4ª",
+     "3ª",
+     "2ª",
+     "1ª"
+    ],
+    [
+     "Classe",
+     "Milhares",
+     "Milhares",
+     "Milhares",
+     "Unidades simples",
+     "Unidades simples",
+     "Unidades simples"
+    ],
+    [
+     "362 145",
+     "3",
+     "6",
+     "2",
+     "1",
+     "4",
+     "5"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Valor absoluto e valor posicional"
+  },
+  {
+   "t": "texto",
+   "titulo": "O mesmo algarismo, valores diferentes",
+   "paragrafos": [
+    "O valor absoluto é o valor do algarismo sozinho: o 6 vale 6. O valor posicional depende do lugar: em 362 145, o 6 está na ordem das dezenas de milhar e vale 60 000.",
+    "O zero também é importante. Ele marca uma ordem vazia. Em 40 506 não há unidades de milhar nem dezenas, e sem os zeros o número viraria outro."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Trocas que sempre valem",
+   "itens": [
+    "10 unidades = 1 dezena",
+    "10 dezenas = 1 centena",
+    "10 centenas = 1 unidade de milhar",
+    "10 unidades de milhar = 1 dezena de milhar",
+    "10 dezenas de milhar = 1 centena de milhar"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "No número 362 145, qual algarismo ocupa a ordem das centenas de milhar?",
+   "alternativas": [
+    "6",
+    "3",
+    "1",
+    "5"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o valor posicional do algarismo 6 no número 362 145?",
+   "linha": true,
+   "resposta": "60 000"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Decomponha o número 408 251 em suas ordens.",
+   "linha": true,
+   "resposta": "400 000 + 8 000 + 200 + 50 + 1"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Componha o número: 300 000 + 20 000 + 5 000 + 70 + 4.",
+   "linha": true,
+   "resposta": "325 074"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas ordens tem o número 52 930?",
+   "alternativas": [
+    "5",
+    "4",
+    "6",
+    "3"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "No número 777 777, quanto vale o primeiro 7 da esquerda?",
+   "alternativas": [
+    "7",
+    "700",
+    "70 000",
+    "700 000"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas unidades de milhar são necessárias para formar 1 centena de milhar?",
+   "alternativas": [
+    "10",
+    "1 000",
+    "100",
+    "10 000"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o número que tem 5 centenas de milhar, 0 dezena de milhar, 3 unidades de milhar, 8 centenas, 0 dezena e 6 unidades.",
+   "linha": true,
+   "resposta": "503 806"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se trocarmos de lugar os algarismos 1 e 9 no número 190 450, que número formamos? Ele fica maior ou menor? Quanto?",
+   "linhas": 2,
+   "resposta": "Formamos 910 450. Ele fica maior, 720 000 a mais (910 450 - 190 450 = 720 000)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que o zero é importante no número 40 506.",
+   "linhas": 2,
+   "resposta": "Porque ele marca as ordens vazias (unidades de milhar e dezenas). Sem os zeros, o número seria 456, que é bem diferente."
+  }
+ ]
+}

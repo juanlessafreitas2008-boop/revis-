@@ -1,0 +1,141 @@
+{
+ "id": "k06-mat-20",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Ângulos: abertura, medida e transferidor",
+ "resumo": "Reconhecer ângulos como abertura, classificá-los, medi-los com transferidor e resolver problemas com relógios, giros e ângulos de visão.",
+ "tipo": "lista",
+ "bncc": [
+  "EF06MA25",
+  "EF06MA27"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Ângulo é a abertura entre duas semirretas que saem do mesmo ponto, o vértice. Medimos ângulos em graus (°) com o transferidor: colocamos o centro do transferidor no vértice, alinhamos a linha do zero com um dos lados e lemos o número onde o outro lado cruza a escala. Uma volta completa tem 360°. O ângulo reto mede 90°, o agudo é menor que 90°, o obtuso fica entre 90° e 180° e o raso mede 180°. Exemplo: às 3h, os ponteiros do relógio formam um ângulo reto."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se classifica um ângulo de 45°?",
+   "alternativas": [
+    "Agudo",
+    "Reto",
+    "Obtuso",
+    "Raso"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se classifica um ângulo de 120°?",
+   "alternativas": [
+    "Agudo",
+    "Reto",
+    "Raso",
+    "Obtuso"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o ângulo formado pelos ponteiros de um relógio às 3h?",
+   "linha": true,
+   "resposta": "90° (ângulo reto)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o ângulo formado pelos ponteiros às 6h? Como ele se chama?",
+   "linha": true,
+   "resposta": "180°, ângulo raso"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos graus tem 1/4 de volta?",
+   "alternativas": [
+    "45°",
+    "90°",
+    "180°",
+    "360°"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No relógio, cada intervalo entre dois números corresponde a 30°. Qual é o ângulo entre os ponteiros às 2h?",
+   "linha": true,
+   "resposta": "60°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ângulo reto foi dividido em dois ângulos. Um deles mede 35°. Quanto mede o outro?",
+   "linha": true,
+   "resposta": "55°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Retas perpendiculares formam ângulos de:",
+   "alternativas": [
+    "45°",
+    "60°",
+    "90°",
+    "180°"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique, em passos, como medir um ângulo com o transferidor.",
+   "linhas": 3,
+   "resposta": "Colocar o centro do transferidor no vértice do ângulo; alinhar a linha do zero com um dos lados; ler na escala o número por onde passa o outro lado."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa está de frente para o norte e gira no sentido horário até ficar de frente para o leste. De quantos graus foi o giro? E se ela continuar até ficar de frente para o sul, qual será o giro total?",
+   "linha": true,
+   "resposta": "90° até o leste; 180° até o sul."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um skatista fez um giro de 540°. Quantas voltas ele deu?",
+   "alternativas": [
+    "Meia volta",
+    "Uma volta",
+    "Uma volta e meia",
+    "Duas voltas"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ângulo raso foi dividido em 3 ângulos iguais. Quanto mede cada um?",
+   "linha": true,
+   "resposta": "60°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual destes horários os ponteiros do relógio formam um ângulo obtuso?",
+   "alternativas": [
+    "3h",
+    "1h",
+    "5h",
+    "12h"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma câmera de segurança enxerga um ângulo de 120°. Quantas câmeras iguais são necessárias para cobrir uma volta completa sem sobrar espaço nem sobrepor?",
+   "linha": true,
+   "resposta": "3 câmeras (360 ÷ 120)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A soma de dois ângulos agudos pode ser um ângulo obtuso? Dê um exemplo.",
+   "linhas": 2,
+   "resposta": "Sim. Por exemplo, 60° + 50° = 110°, que é obtuso."
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "id": "k12-por-15",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Português",
+ "faixa": "Português · 3ª série EM",
+ "titulo": "Pressupostos, subentendidos e inferências",
+ "resumo": "Ler nas entrelinhas: identificar informações pressupostas pelas palavras, sentidos subentendidos pelo contexto e inferências pedidas em questões de prova.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13LP06",
+  "EM13LP05"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Nem tudo o que um texto comunica está dito diretamente. O pressuposto é uma informação implícita marcada por palavras da frase: em “Paulo parou de fumar”, a expressão “parou de” pressupõe que Paulo fumava antes. O subentendido depende do contexto e é uma insinuação: alguém que diz “Nossa, que calor aqui dentro!” pode estar pedindo, sem dizer, que se abra a janela. Inferir é tirar uma conclusão a partir das pistas do texto. Questões de prova costumam cobrar o que o texto deixa implícito, mas nunca o que não tem apoio nele."
+  },
+  {
+   "t": "lista",
+   "titulo": "Palavras que costumam criar pressupostos",
+   "itens": [
+    "Verbos como parar de, deixar de, continuar, voltar a, começar a.",
+    "Advérbios como ainda, já, também, de novo, até.",
+    "Adjetivos e expressões como “o atual presidente do clube” (houve outros antes).",
+    "Orações como “Depois que o filho se formou…” (o filho se formou)."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em “O time voltou a vencer”, pressupõe-se que:",
+   "alternativas": [
+    "o time já tinha vencido antes e, depois, deixou de vencer",
+    "o time sempre venceu",
+    "o time nunca venceu",
+    "o time vai perder"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra cria o pressuposto em “Ana ainda mora em Salvador”? O que ela pressupõe?",
+   "linha": true,
+   "resposta": "“Ainda”: pressupõe que Ana já morava em Salvador antes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na frase “Até o professor errou a questão”, a palavra “até” sugere que:",
+   "alternativas": [
+    "o professor sempre erra",
+    "era improvável que o professor errasse, por isso a questão era difícil",
+    "o professor não fez a prova",
+    "todos acertaram"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um cliente diz ao garçom: “Já faz quarenta minutos que pedi meu prato.” O subentendido é:",
+   "alternativas": [
+    "um elogio ao restaurante",
+    "uma reclamação pela demora",
+    "um pedido de cardápio",
+    "uma informação sem intenção"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença entre pressuposto e subentendido?",
+   "linhas": 3,
+   "resposta": "O pressuposto está marcado por palavras da própria frase e não pode ser negado sem contradição. O subentendido é uma insinuação que depende do contexto; quem fala pode negar que quis dizer aquilo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "“Desta vez, o candidato cumpriu a promessa.” O que se pode inferir?",
+   "alternativas": [
+    "Que em outras vezes ele não cumpriu",
+    "Que o candidato sempre cumpre promessas",
+    "Que ele não fez promessas",
+    "Que ele perdeu a eleição"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que pressuposto existe em “Ele deixou de estudar à noite”?",
+   "linha": true,
+   "resposta": "Que antes ele estudava à noite."
+  },
+  {
+   "t": "texto",
+   "titulo": "Texto para as questões seguintes",
+   "paragrafos": [
+    "Aviso no mural de um condomínio: “Lembramos aos moradores que o elevador de serviço continua sendo o único permitido para mudanças. Agradecemos a compreensão de todos, inclusive daqueles que usaram o elevador social no último sábado.”"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "A palavra “continua”, no aviso, pressupõe que:",
+   "alternativas": [
+    "a regra é nova",
+    "a regra já existia antes",
+    "não há elevador de serviço",
+    "as mudanças são proibidas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o subentendido da expressão “inclusive daqueles que usaram o elevador social no último sábado”?",
+   "linhas": 2,
+   "resposta": "Uma crítica indireta aos moradores que fizeram mudança pelo elevador social no sábado, desrespeitando a regra."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o aviso usa “Agradecemos a compreensão” em vez de uma ordem direta?",
+   "alternativas": [
+    "Para fazer uma cobrança de forma educada e indireta",
+    "Para ser grosseiro",
+    "Porque não há regra",
+    "Para pedir dinheiro"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual inferência NÃO é autorizada pelo aviso: (a) houve mudança no sábado; (b) alguém usou o elevador social; (c) o síndico vai multar os moradores?",
+   "linha": true,
+   "resposta": "A inferência (c): o aviso não fala em multa."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma propaganda: “Agora com mais sabor!” pressupõe-se que:",
+   "alternativas": [
+    "o produto antes não tinha sabor nenhum",
+    "o produto é novo e nunca foi vendido",
+    "o produto antes tinha menos sabor",
+    "o produto é sem sabor"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie uma frase com um subentendido e explique o que ela insinua.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Ex.: “Que bom que você chegou… finalmente.” Insinua que a pessoa se atrasou."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que, em questões de interpretação, é perigoso escolher uma alternativa que “faz sentido”, mas não tem apoio no texto?",
+   "linhas": 2,
+   "resposta": "Porque a inferência precisa de pistas do próprio texto; uma conclusão baseada só na opinião ou no conhecimento do leitor extrapola o texto e costuma ser a alternativa errada."
+  }
+ ]
+}

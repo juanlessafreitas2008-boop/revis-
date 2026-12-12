@@ -1,0 +1,200 @@
+{
+ "id": "k01-mat-21",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1º ano",
+ "titulo": "Contar de 2 em 2, de 5 em 5 e de 10 em 10",
+ "resumo": "Fazer contagens em saltos de 2, de 5 e de 10 para contar coleções mais depressa.",
+ "tipo": "lista",
+ "bncc": [
+  "EF01MA10",
+  "EF01MA02"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Contar de 2 em 2, de 5 em 5 ou de 10 em 10 é mais rápido do que contar de 1 em 1. Exemplo: para contar meias em pares, falamos 2, 4, 6, 8. Para contar dedos das mãos de várias pessoas, falamos 10, 20, 30."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Contagens",
+   "cab": [
+    "De 2 em 2",
+    "De 5 em 5",
+    "De 10 em 10"
+   ],
+   "linhas": [
+    [
+     "2",
+     "5",
+     "10"
+    ],
+    [
+     "4",
+     "10",
+     "20"
+    ],
+    [
+     "6",
+     "15",
+     "30"
+    ],
+    [
+     "8",
+     "20",
+     "40"
+    ],
+    [
+     "10",
+     "25",
+     "50"
+    ],
+    [
+     "12",
+     "30",
+     "60"
+    ],
+    [
+     "14",
+     "35",
+     "70"
+    ],
+    [
+     "16",
+     "40",
+     "80"
+    ],
+    [
+     "18",
+     "45",
+     "90"
+    ],
+    [
+     "20",
+     "50",
+     "100"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Continue de 2 em 2: 2, 4, 6, ___.",
+   "linha": true,
+   "resposta": "8"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Continue de 5 em 5: 5, 10, 15, ___.",
+   "linha": true,
+   "resposta": "20"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Continue de 10 em 10: 10, 20, 30, ___.",
+   "linha": true,
+   "resposta": "40"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Contando de 10 em 10, qual número vem depois do 60?",
+   "alternativas": [
+    "61",
+    "70",
+    "80"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Contando de 5 em 5, qual número vem depois do 25?",
+   "alternativas": [
+    "26",
+    "35",
+    "30"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Contando de 2 em 2, qual número vem depois do 12?",
+   "alternativas": [
+    "14",
+    "13",
+    "22"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Há 4 pares de sapatos. Quantos sapatos são? Conte de 2 em 2.",
+   "linha": true,
+   "resposta": "8"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em cada mão há 5 dedos. Quantos dedos há em 3 mãos? Conte de 5 em 5.",
+   "linha": true,
+   "resposta": "15"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Seis crianças levantam as duas mãos. Contando os dedos de 10 em 10, quantos dedos são?",
+   "alternativas": [
+    "16",
+    "60",
+    "50"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos olhos têm 7 crianças? Conte de 2 em 2.",
+   "alternativas": [
+    "9",
+    "12",
+    "14"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 10, 20, ___, 40, ___.",
+   "linha": true,
+   "resposta": "30 e 50"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 35, 40, ___, 50.",
+   "linha": true,
+   "resposta": "45"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual sequência é de 5 em 5?",
+   "alternativas": [
+    "5, 10, 15, 20",
+    "2, 4, 6, 8",
+    "10, 20, 30, 40"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para contar 50 moedas mais depressa, é melhor contar:",
+   "alternativas": [
+    "de 1 em 1",
+    "de 10 em 10",
+    "pulando ao acaso"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva os números de 2 em 2, do 2 até o 20.",
+   "linhas": 2,
+   "resposta": "2, 4, 6, 8, 10, 12, 14, 16, 18, 20"
+  }
+ ]
+}

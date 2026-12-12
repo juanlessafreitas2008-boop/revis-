@@ -1,0 +1,140 @@
+{
+ "id": "k10-mat-19",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Porcentagem, aumentos sucessivos e índices",
+ "resumo": "Calcular porcentagens, aumentos e descontos, inclusive sucessivos, e interpretar índices como a inflação acumulada e a variação em pontos percentuais.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT104"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para aumentar um valor em p%, multiplique por (1 + p/100); para dar desconto de p%, multiplique por (1 − p/100). Esses números são os fatores. Em aumentos ou descontos sucessivos, multiplique os fatores. Exemplo: dois aumentos de 10% dão 1,1 × 1,1 = 1,21, ou seja, um aumento total de 21%, e não de 20%. É assim que se calcula a inflação acumulada de vários meses."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 15% de 240?",
+   "linha": true,
+   "resposta": "36"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o fator que corresponde a um aumento de 8%?",
+   "linha": true,
+   "resposta": "1,08"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um produto de R$ 80 teve aumento de 25%. Qual é o novo preço?",
+   "alternativas": [
+    "R$ 105",
+    "R$ 100",
+    "R$ 125",
+    "R$ 85"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um produto de R$ 150 está com 20% de desconto. Quanto ele custa agora?",
+   "alternativas": [
+    "R$ 130",
+    "R$ 30",
+    "R$ 120",
+    "R$ 125"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O preço de um caderno passou de R$ 50 para R$ 65. De quantos por cento foi o aumento?",
+   "linha": true,
+   "resposta": "30%"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um preço sobe 10% e, depois, o novo preço cai 10%. Em relação ao preço inicial, o preço final:",
+   "alternativas": [
+    "volta a ser igual",
+    "fica 1% maior",
+    "fica 20% menor",
+    "fica 1% menor"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um preço teve dois aumentos seguidos de 20%. De quanto foi o aumento total?",
+   "linha": true,
+   "resposta": "44% (1,2 × 1,2 = 1,44)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um país fictício, a inflação foi de 2% em janeiro e de 3% em fevereiro. Qual foi a inflação acumulada nos dois meses?",
+   "alternativas": [
+    "5,06%",
+    "5%",
+    "6%",
+    "6,06%"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um ano fictício, um salário foi reajustado em 5%, mas a inflação foi de 8%. O trabalhador ganhou ou perdeu poder de compra?",
+   "linha": true,
+   "resposta": "Perdeu, porque os preços subiram mais que o salário."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma cesta de produtos custava R$ 400 e passou a custar R$ 460. Qual foi a variação do preço da cesta?",
+   "alternativas": [
+    "60%",
+    "46%",
+    "15%",
+    "13%"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Depois de um desconto de 30%, um produto custa R$ 84. Qual era o preço original?",
+   "linha": true,
+   "resposta": "R$ 120 (84 ÷ 0,7)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma cidade fictícia, a taxa de desemprego passou de 10% para 12%. Como descrever corretamente esse aumento?",
+   "alternativas": [
+    "Aumentou 2%",
+    "Aumentou 2 pontos percentuais, o que é um aumento de 20% na taxa",
+    "Aumentou 12 pontos percentuais",
+    "Aumentou 20 pontos percentuais"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma escola fictícia de 800 alunos, 35% usam ônibus para chegar. Quantos alunos são?",
+   "linha": true,
+   "resposta": "280 alunos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma loja anuncia \"50% de desconto + 20% de desconto extra no caixa\". O desconto total é de 70%? Mostre a conta.",
+   "linhas": 3,
+   "resposta": "Não. O preço é multiplicado por 0,5 e depois por 0,8: 0,5 × 0,8 = 0,4. Paga-se 40% do preço, então o desconto total é de 60%."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma notícia fictícia diz: \"As vendas da loja cresceram 100%\". Por que é importante saber o valor de partida para entender essa informação?",
+   "linhas": 3,
+   "resposta": "Porque 100% de crescimento pode ser de 2 para 4 unidades ou de 2 000 para 4 000. Sem o valor inicial, a porcentagem sozinha não mostra o tamanho real da mudança."
+  }
+ ]
+}

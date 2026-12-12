@@ -1,0 +1,175 @@
+{
+ "id": "k11-mat-04",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Gráficos das funções seno e cosseno",
+ "resumo": "Reconhecer período, imagem e valores máximo e mínimo das funções seno e cosseno e de funções do tipo f(x) = a + b sen(cx).",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT306"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "As funções f(x) = sen x e g(x) = cos x são periódicas: o gráfico se repete a cada 2pi. As duas têm imagem [-1, 1]. Em uma função do tipo f(x) = a + b sen(cx) ou a + b cos(cx), o número a desloca o gráfico para cima ou para baixo, |b| é a amplitude e o período é 2pi/|c|. Exemplo: f(x) = 3 + 2 sen x tem amplitude 2, imagem [1, 5] e período 2pi."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Alguns valores de sen x e cos x",
+   "cab": [
+    "x",
+    "0",
+    "pi/2",
+    "pi",
+    "3pi/2",
+    "2pi"
+   ],
+   "linhas": [
+    [
+     "sen x",
+     "0",
+     "1",
+     "0",
+     "-1",
+     "0"
+    ],
+    [
+     "cos x",
+     "1",
+     "0",
+     "-1",
+     "0",
+     "1"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o período da função f(x) = sen x?",
+   "alternativas": [
+    "pi",
+    "pi/2",
+    "2pi",
+    "4pi"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a imagem da função f(x) = cos x?",
+   "linha": true,
+   "resposta": "[-1, 1]"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o valor máximo de f(x) = 5 sen x?",
+   "alternativas": [
+    "1",
+    "10",
+    "-5",
+    "5"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a imagem de f(x) = 2 + 3 cos x?",
+   "linha": true,
+   "resposta": "[-1, 5]"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o período de f(x) = sen(2x)?",
+   "alternativas": [
+    "2pi",
+    "pi",
+    "4pi",
+    "pi/4"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o período de f(x) = cos(x/2)?",
+   "linha": true,
+   "resposta": "4pi (2pi ÷ 1/2)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o período de f(x) = 4 sen(3x)?",
+   "alternativas": [
+    "2pi/3",
+    "3pi",
+    "4pi/3",
+    "6pi"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em quais valores de x, no intervalo de 0 a 2pi, a função sen x vale zero?",
+   "linha": true,
+   "resposta": "x = 0, x = pi e x = 2pi"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No intervalo de 0 a 2pi, em quais valores de x a função cos x atinge o valor máximo?",
+   "alternativas": [
+    "Só em x = pi",
+    "Em x = 0 e x = 2pi",
+    "Em x = pi/2 e x = 3pi/2",
+    "Em x = pi e x = 2pi"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o valor mínimo de f(x) = 1 + sen x e em que valor de x, entre 0 e 2pi, ele acontece?",
+   "linha": true,
+   "resposta": "O mínimo é 0, em x = 3pi/2."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas funções tem imagem [2, 8]?",
+   "alternativas": [
+    "f(x) = 2 + 8 sen x",
+    "f(x) = 3 + 5 sen x",
+    "f(x) = 5 + 3 sen x",
+    "f(x) = 8 sen x"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o período de f(x) = 3 sen(pi x/2)?",
+   "linha": true,
+   "resposta": "4 (2pi ÷ pi/2)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete os valores de f(x) = 2 sen x para x = 0, pi/2, pi, 3pi/2 e 2pi.",
+   "linha": true,
+   "resposta": "0, 2, 0, -2 e 0"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O gráfico de cos x é igual ao gráfico de sen x deslocado na horizontal. De quanto é esse deslocamento?",
+   "alternativas": [
+    "pi/2",
+    "pi",
+    "2pi",
+    "pi/4"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma função do tipo f(x) = a + b sen(cx) que tenha período pi e imagem [0, 4]. Explique como escolheu os números.",
+   "linhas": 3,
+   "resposta": "f(x) = 2 + 2 sen(2x). O centro da imagem é 2 (a = 2), a amplitude é 2 (b = 2) e, para o período ser pi, c = 2, pois 2pi ÷ 2 = pi."
+  }
+ ]
+}

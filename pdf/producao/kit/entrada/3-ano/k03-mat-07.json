@@ -1,0 +1,162 @@
+{
+ "id": "k03-mat-07",
+ "colecao": "Kit de atividades",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Problemas de comparar e completar",
+ "resumo": "Resolver problemas que perguntam quantos a mais, quantos a menos e quanto falta.",
+ "tipo": "lista",
+ "bncc": [
+  "EF03MA06"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Alguns problemas pedem para comparar: \"quantos a mais?\" ou \"quantos a menos?\". Outros pedem para completar: \"quanto falta?\". Nos dois casos podemos usar a subtração: o número maior menos o menor. Exemplo: Caio tem 86 figurinhas e Duda tem 59. Caio tem 86 - 59 = 27 a mais. Para Duda chegar a 100, faltam 100 - 59 = 41. Também dá para completar contando: de 59 até 60 é 1, e de 60 até 100 são 40. Total: 41."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Latinhas recolhidas para reciclagem (dados inventados)",
+   "cab": [
+    "Turma",
+    "Latinhas"
+   ],
+   "linhas": [
+    [
+     "3º ano A",
+     "254"
+    ],
+    [
+     "3º ano B",
+     "318"
+    ],
+    [
+     "3º ano C",
+     "276"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Júlia tem 45 lápis de cor e Téo tem 32. Quantos lápis Júlia tem a mais?",
+   "linha": true,
+   "resposta": "13 lápis"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um álbum tem 120 espaços para figurinhas. Já colei 85. Quantas figurinhas faltam?",
+   "linha": true,
+   "resposta": "35 figurinhas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O prédio A tem 18 andares e o prédio B tem 27. Quantos andares o prédio B tem a mais?",
+   "alternativas": [
+    "9",
+    "45",
+    "11",
+    "8"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma fita azul mede 95 cm e uma fita vermelha mede 140 cm. Quantos centímetros a fita vermelha tem a mais?",
+   "alternativas": [
+    "55 cm",
+    "235 cm",
+    "45 cm",
+    "35 cm"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um tênis custa 230 reais e eu tenho 175 reais. Quanto falta para comprar o tênis?",
+   "linha": true,
+   "resposta": "55 reais"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa escola há 312 meninas e 289 meninos. Há mais meninas ou meninos? Quantos a mais?",
+   "linha": true,
+   "resposta": "Meninas, 23 a mais (312 - 289 = 23)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num jogo, Gabi precisa de 1 000 pontos para passar de fase. Ela tem 640. Quantos pontos faltam?",
+   "alternativas": [
+    "460",
+    "360",
+    "1 640",
+    "340"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um livro tem 180 páginas. Já li 96. Quantas páginas faltam para terminar?",
+   "linha": true,
+   "resposta": "84 páginas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O time Azul fez 47 pontos. O time Verde fez 9 pontos a menos. Quantos pontos o time Verde fez?",
+   "alternativas": [
+    "56",
+    "37",
+    "39",
+    "38"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Léo fez 315 pontos num jogo. Bia fez 28 pontos a mais que Léo. Quantos pontos Bia fez?",
+   "linha": true,
+   "resposta": "343 pontos (315 + 28)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Olhe o quadro das latinhas. Quantas latinhas o 3º ano B recolheu a mais que o 3º ano A?",
+   "linha": true,
+   "resposta": "64 latinhas (318 - 254)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No quadro, quantas latinhas faltam para o 3º ano C chegar a 300?",
+   "alternativas": [
+    "24",
+    "34",
+    "76",
+    "576"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas latinhas as três turmas recolheram juntas?",
+   "linha": true,
+   "resposta": "848 latinhas (254 + 318 + 276)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual conta responde: \"Quantas latinhas o 3º ano C recolheu a mais que o 3º ano A?\"",
+   "alternativas": [
+    "276 + 254",
+    "318 - 276",
+    "276 - 254",
+    "318 - 254"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente um problema de \"quanto falta\" usando os números 500 e 380. Depois resolva.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: Tenho 380 reais e quero juntar 500. Faltam 120 reais (500 - 380 = 120)."
+  }
+ ]
+}

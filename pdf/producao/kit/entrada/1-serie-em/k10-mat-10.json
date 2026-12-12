@@ -1,0 +1,158 @@
+{
+ "id": "k10-mat-10",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Funções definidas por mais de uma sentença",
+ "resumo": "Ler, escrever e calcular funções com regras diferentes em cada intervalo, como contas de água e de luz, tarifas e o módulo de um número.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT404"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Algumas funções mudam de regra conforme o valor de x. Exemplo: em uma cidade fictícia, a conta de água custa R$ 40 até 10 m³ (tarifa mínima). Acima disso, cada m³ a mais custa R$ 6. Então f(x) = 40, se 0 ≤ x ≤ 10, e f(x) = 40 + 6(x − 10), se x > 10. Para 14 m³: 40 + 6 × 4 = R$ 64. Antes de calcular, veja sempre em qual faixa está o valor de x."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Tarifa de energia de uma cidade fictícia",
+   "cab": [
+    "Consumo mensal",
+    "Preço"
+   ],
+   "linhas": [
+    [
+     "Até 100 kWh",
+     "R$ 0,50 por kWh"
+    ],
+    [
+     "Acima de 100 kWh",
+     "R$ 50 pelos primeiros 100 kWh mais R$ 0,80 por kWh que passar de 100"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Use a conta de água do quadro \"Vamos entender\". Quanto paga quem consome 7 m³?",
+   "linha": true,
+   "resposta": "R$ 40 (está na faixa da tarifa mínima)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "E quem consome exatamente 10 m³?",
+   "linha": true,
+   "resposta": "R$ 40"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto paga, pela conta de água, quem consome 18 m³?",
+   "alternativas": [
+    "R$ 88",
+    "R$ 108",
+    "R$ 48",
+    "R$ 148"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma família pagou R$ 76 de água. Quantos metros cúbicos ela consumiu?",
+   "linha": true,
+   "resposta": "16 m³ (76 − 40 = 36 e 36 ÷ 6 = 6 m³ acima de 10)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual faixa a função da conta de água é constante?",
+   "alternativas": [
+    "Acima de 10 m³",
+    "Em nenhuma faixa",
+    "De 0 a 10 m³",
+    "Em todo o domínio"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela de energia, quanto paga quem consome 80 kWh?",
+   "linha": true,
+   "resposta": "R$ 40 (80 × 0,50)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela de energia, quanto paga quem consome 150 kWh?",
+   "alternativas": [
+    "R$ 75",
+    "R$ 120",
+    "R$ 80",
+    "R$ 90"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma conta de energia deu R$ 106. Qual foi o consumo?",
+   "linha": true,
+   "resposta": "170 kWh (106 − 50 = 56 e 56 ÷ 0,8 = 70 kWh acima de 100)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a lei da tarifa de energia para consumos x acima de 100 kWh?",
+   "alternativas": [
+    "f(x) = 0,8x",
+    "f(x) = 50 + 0,8(x − 100)",
+    "f(x) = 0,5x + 0,8",
+    "f(x) = 0,8x − 100"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um estacionamento cobra R$ 8 pela primeira hora e R$ 3 por hora adicional. Quanto paga quem fica 5 horas?",
+   "linha": true,
+   "resposta": "R$ 20 (8 + 3 × 4)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nesse estacionamento, quantas horas, no máximo, é possível ficar com R$ 26?",
+   "alternativas": [
+    "6 horas",
+    "7 horas",
+    "8 horas",
+    "9 horas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O módulo de um número é definido por |x| = x, se x ≥ 0, e |x| = −x, se x < 0. Quanto vale |−7|?",
+   "linha": true,
+   "resposta": "7"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Seja f(x) = x + 2, se x < 0, e f(x) = x², se x ≥ 0. Quanto vale f(−5) + f(3)?",
+   "alternativas": [
+    "12",
+    "6",
+    "34",
+    "−16"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um plano de celular fictício custa R$ 50 por mês com 10 GB de internet. Cada GB extra custa R$ 8. Escreva a função do valor mensal e calcule o valor para quem usou 13 GB.",
+   "linhas": 3,
+   "resposta": "f(x) = 50, se 0 ≤ x ≤ 10, e f(x) = 50 + 8(x − 10), se x > 10. Para 13 GB: 50 + 8 × 3 = R$ 74."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que o gráfico da conta de água do quadro \"Vamos entender\" tem um trecho horizontal e depois um trecho inclinado.",
+   "linhas": 3,
+   "resposta": "Até 10 m³ o valor é fixo (R$ 40), então o gráfico é horizontal. Depois de 10 m³ o valor cresce R$ 6 a cada m³, então o gráfico vira uma reta crescente."
+  }
+ ]
+}

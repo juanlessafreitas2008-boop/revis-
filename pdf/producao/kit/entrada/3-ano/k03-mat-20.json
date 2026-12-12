@@ -1,0 +1,197 @@
+{
+ "id": "k03-mat-20",
+ "colecao": "Kit de atividades",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Sólidos geométricos ao nosso redor",
+ "resumo": "Reconhecer cubo, bloco retangular, pirâmide, cone, cilindro e esfera em objetos do dia a dia.",
+ "tipo": "lista",
+ "bncc": [
+  "EF03MA13"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "As figuras geométricas espaciais, também chamadas de sólidos, não são achatadas: ocupam espaço. Alguns exemplos são o cubo (como um dado), o bloco retangular (como uma caixa de sapatos), a pirâmide, o cone (como um chapéu de festa), o cilindro (como uma lata) e a esfera (como uma bola). Os sólidos que têm só partes planas, como o cubo, não rolam. Os que têm partes arredondadas, como a esfera e o cilindro, podem rolar."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Sólidos e objetos parecidos",
+   "cab": [
+    "Sólido",
+    "Objeto parecido",
+    "Rola?"
+   ],
+   "linhas": [
+    [
+     "Cubo",
+     "dado",
+     "Não"
+    ],
+    [
+     "Bloco retangular",
+     "caixa de sapatos, tijolo",
+     "Não"
+    ],
+    [
+     "Pirâmide",
+     "enfeite em forma de pirâmide",
+     "Não"
+    ],
+    [
+     "Cone",
+     "chapéu de festa, casquinha de sorvete",
+     "Sim, de lado"
+    ],
+    [
+     "Cilindro",
+     "lata, cano",
+     "Sim, de lado"
+    ],
+    [
+     "Esfera",
+     "bola, laranja",
+     "Sim, para todos os lados"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um dado tem a forma de qual sólido?",
+   "alternativas": [
+    "Cubo",
+    "Esfera",
+    "Cilindro",
+    "Cone"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma lata de milho tem a forma de qual sólido?",
+   "alternativas": [
+    "Cubo",
+    "Pirâmide",
+    "Cilindro",
+    "Esfera"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma bola de futebol tem a forma de qual sólido?",
+   "alternativas": [
+    "Cone",
+    "Esfera",
+    "Cilindro",
+    "Bloco retangular"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o nome do sólido parecido com uma caixa de sapatos?",
+   "linha": true,
+   "resposta": "Bloco retangular"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual sólido lembra uma casquinha de sorvete?",
+   "linha": true,
+   "resposta": "Cone"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes sólidos NÃO rola?",
+   "alternativas": [
+    "Esfera",
+    "Cilindro",
+    "Cone",
+    "Cubo"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marque os objetos que têm forma de cilindro.",
+   "itens": [
+    "Rolo de papel-toalha",
+    "Dado",
+    "Lata de leite em pó",
+    "Bola de gude",
+    "Pedaço de cano"
+   ],
+   "resposta": "Rolo de papel-toalha, lata de leite em pó e pedaço de cano."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite um objeto da sala de aula parecido com um bloco retangular.",
+   "linha": true,
+   "resposta": "Exemplos: livro, caixa de giz, estojo retangular, borracha."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas faces tem um cubo?",
+   "alternativas": [
+    "4",
+    "6",
+    "8",
+    "12"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como são as faces de um cubo?",
+   "alternativas": [
+    "Quadrados todos do mesmo tamanho",
+    "Triângulos",
+    "Círculos",
+    "Retângulos de tamanhos diferentes"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual sólido tem uma ponta e uma base redonda?",
+   "linha": true,
+   "resposta": "Cone"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual sólido tem duas bases redondas e iguais?",
+   "alternativas": [
+    "Cone",
+    "Esfera",
+    "Cilindro",
+    "Pirâmide"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pirâmide de base quadrada tem quantas faces em forma de triângulo?",
+   "linha": true,
+   "resposta": "4 faces"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes objetos tem forma parecida com a de uma esfera?",
+   "alternativas": [
+    "Uma caixa de leite",
+    "Um chapéu de festa",
+    "Um tijolo",
+    "Uma laranja"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que é mais fácil empilhar caixas do que bolas?",
+   "linhas": 2,
+   "resposta": "Porque as caixas têm faces planas, que ficam apoiadas umas sobre as outras. As bolas são arredondadas e rolam."
+  }
+ ]
+}

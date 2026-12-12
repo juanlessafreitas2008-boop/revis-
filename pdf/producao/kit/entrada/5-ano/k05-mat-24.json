@@ -1,0 +1,177 @@
+{
+ "id": "k05-mat-24",
+ "colecao": "Kit de atividades",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Sólidos geométricos, planificações e volume",
+ "resumo": "Reconhecer prismas, pirâmides, cilindros e cones, suas planificações e características, e medir volume com cubinhos.",
+ "tipo": "lista",
+ "bncc": [
+  "EF05MA16",
+  "EF05MA21"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Prismas têm duas bases iguais e faces laterais retangulares. Pirâmides têm uma base e faces laterais triangulares que se encontram em um vértice. Cilindro e cone têm partes arredondadas. Se abrirmos um sólido e o deixarmos plano, temos a sua planificação: a do cilindro tem 2 círculos e 1 retângulo. Volume é o espaço que um sólido ocupa. Podemos medi-lo contando cubinhos: uma caixa com 3 cubinhos de comprimento, 2 de largura e 2 de altura tem 3 x 2 x 2 = 12 cubinhos."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Faces, vértices e arestas",
+   "cab": [
+    "Sólido",
+    "Faces",
+    "Vértices",
+    "Arestas"
+   ],
+   "linhas": [
+    [
+     "Cubo",
+     "6",
+     "8",
+     "12"
+    ],
+    [
+     "Prisma de base triangular",
+     "5",
+     "6",
+     "9"
+    ],
+    [
+     "Pirâmide de base quadrada",
+     "5",
+     "5",
+     "8"
+    ],
+    [
+     "Pirâmide de base triangular",
+     "4",
+     "4",
+     "6"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "A planificação formada por 2 círculos e 1 retângulo é de qual sólido?",
+   "alternativas": [
+    "Cone",
+    "Cilindro",
+    "Prisma",
+    "Pirâmide"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A planificação formada por 1 círculo e uma parte de outro círculo, parecida com um leque, é de qual sólido?",
+   "alternativas": [
+    "Cone",
+    "Cilindro",
+    "Esfera",
+    "Cubo"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas faces tem um cubo?",
+   "linha": true,
+   "resposta": "6 faces"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos vértices tem uma pirâmide de base quadrada?",
+   "alternativas": [
+    "4",
+    "8",
+    "6",
+    "5"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a forma das faces laterais de uma pirâmide?",
+   "linha": true,
+   "resposta": "Triângulos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas faces tem um prisma de base triangular? Qual é a forma das suas bases?",
+   "linha": true,
+   "resposta": "5 faces. As bases são triângulos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes sólidos NÃO tem vértices?",
+   "alternativas": [
+    "Cubo",
+    "Pirâmide",
+    "Esfera",
+    "Prisma"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma lata de milho tem a forma de qual sólido geométrico?",
+   "linha": true,
+   "resposta": "Cilindro"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique uma diferença entre um prisma e uma pirâmide.",
+   "linhas": 2,
+   "resposta": "O prisma tem duas bases iguais e faces laterais retangulares. A pirâmide tem uma só base e faces laterais triangulares que se encontram em um vértice."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pirâmide tem base com 6 lados (hexágono). Quantas faces laterais ela tem?",
+   "linha": true,
+   "resposta": "6 faces laterais"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa foi preenchida com 4 cubinhos de comprimento, 3 de largura e 2 de altura. Quantos cubinhos cabem nela?",
+   "linha": true,
+   "resposta": "24 cubinhos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pilha tem 5 camadas iguais, cada uma com 6 cubinhos. Qual é o volume da pilha em cubinhos?",
+   "alternativas": [
+    "11",
+    "30",
+    "25",
+    "36"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A caixa A tem 2 x 2 x 3 cubinhos e a caixa B tem 3 x 3 x 1 cubinhos. Qual tem maior volume?",
+   "alternativas": [
+    "A caixa B, com 9 cubinhos",
+    "As duas têm o mesmo volume",
+    "A caixa A, com 12 cubinhos",
+    "A caixa B, com 12 cubinhos"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um cubo grande foi montado com 3 cubinhos em cada aresta. Quantos cubinhos foram usados?",
+   "linha": true,
+   "resposta": "27 cubinhos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 12 cubinhos, é possível montar caixas de formatos diferentes. Escreva as medidas de duas caixas diferentes usando todos os 12.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplos: 2 x 2 x 3, 1 x 3 x 4, 2 x 6 x 1 ou 1 x 1 x 12."
+  }
+ ]
+}

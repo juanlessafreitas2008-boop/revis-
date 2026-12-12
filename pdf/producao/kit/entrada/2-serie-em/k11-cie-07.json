@@ -1,0 +1,166 @@
+{
+ "id": "k11-cie-07",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Física: calor sensível, calor latente e trocas de calor",
+ "resumo": "Calcular a quantidade de calor que muda a temperatura ou o estado físico de um corpo e resolver problemas de equilíbrio térmico.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT102"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Calor sensível é o que muda a temperatura: Q = m × c × ΔT, em que c é o calor específico. Calor latente é o que muda o estado físico, sem mudar a temperatura: Q = m × L. Na água, c = 1 cal/(g °C), o calor latente de fusão do gelo é 80 cal/g e o de vaporização é 540 cal/g. Exemplo: para aquecer 200 g de água de 20 °C a 70 °C, Q = 200 × 1 × 50 = 10 000 cal."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Calores específicos aproximados",
+   "cab": [
+    "Material",
+    "c em cal/(g °C)"
+   ],
+   "linhas": [
+    [
+     "Água",
+     "1,0"
+    ],
+    [
+     "Gelo",
+     "0,5"
+    ],
+    [
+     "Alumínio",
+     "0,22"
+    ],
+    [
+     "Ferro",
+     "0,11"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "A caloria (cal) é a quantidade de calor necessária para:",
+   "alternativas": [
+    "derreter 1 g de gelo",
+    "elevar em 1 °C a temperatura de 1 g de água",
+    "ferver 1 L de água",
+    "elevar em 1 K a temperatura de 1 kg de ferro"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto calor é preciso para aquecer 500 g de água de 20 °C até 60 °C?",
+   "linha": true,
+   "resposta": "20 000 cal"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto calor é preciso para aquecer 300 g de ferro em 100 °C?",
+   "alternativas": [
+    "33 000 cal",
+    "330 cal",
+    "3 300 cal",
+    "30 000 cal"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao meio-dia, a areia da praia está muito mais quente que a água do mar. Por quê?",
+   "alternativas": [
+    "A água tem calor específico maior, precisa de mais calor para esquentar",
+    "A areia recebe mais luz do sol que a água",
+    "A água do mar é salgada e não esquenta",
+    "A areia tem calor específico maior que a água"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto calor é necessário para derreter 100 g de gelo que já está a 0 °C?",
+   "linha": true,
+   "resposta": "8 000 cal (100 × 80)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto calor é necessário para vaporizar 50 g de água que já está a 100 °C?",
+   "alternativas": [
+    "5 000 cal",
+    "4 000 cal",
+    "540 cal",
+    "27 000 cal"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Durante a mudança de estado de uma substância pura, a temperatura:",
+   "alternativas": [
+    "aumenta sempre",
+    "permanece constante",
+    "diminui sempre",
+    "oscila sem parar"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto calor é preciso para transformar 200 g de gelo a -10 °C em água a 0 °C?",
+   "linha": true,
+   "resposta": "17 000 cal (aquecer o gelo: 200 × 0,5 × 10 = 1 000 cal; derreter: 200 × 80 = 16 000 cal)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Misturam-se 200 g de água a 80 °C com 300 g de água a 20 °C, sem perdas para o ambiente. A temperatura final é:",
+   "alternativas": [
+    "50 °C",
+    "44 °C",
+    "56 °C",
+    "40 °C"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um corpo tem capacidade térmica de 50 cal/°C. Quanto calor ele precisa receber para sua temperatura subir 30 °C?",
+   "linha": true,
+   "resposta": "1 500 cal"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a capacidade térmica de uma panela de alumínio de 400 g?",
+   "linha": true,
+   "resposta": "88 cal/°C (400 × 0,22)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o suor ajuda a resfriar o corpo em dias quentes?",
+   "linhas": 2,
+   "resposta": "Para evaporar, a água do suor precisa receber calor latente de vaporização. Ela retira esse calor da pele, e o corpo esfria."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um aquecedor fornece 500 cal por segundo a 1 kg de água. Quanto tempo leva para aquecer essa água de 25 °C a 75 °C, sem perdas?",
+   "linha": true,
+   "resposta": "100 s (Q = 1 000 × 1 × 50 = 50 000 cal; 50 000 / 500 = 100 s)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sabendo que 1 cal vale cerca de 4,2 J, quanto valem 10 000 cal em joules?",
+   "linha": true,
+   "resposta": "42 000 J"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que cozinhar com a panela tampada economiza gás? Relacione com o calor latente.",
+   "linhas": 3,
+   "resposta": "Sem tampa, muito vapor escapa, e cada grama de água que evapora leva consigo bastante calor latente (cerca de 540 cal). A tampa diminui essa perda e a perda por correntes de ar, então a comida esquenta com menos gás."
+  }
+ ]
+}

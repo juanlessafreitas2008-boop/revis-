@@ -1,0 +1,156 @@
+{
+ "id": "k11-mat-08",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Determinantes de 2ª e 3ª ordem",
+ "resumo": "Calcular determinantes de matrizes 2 x 2 e 3 x 3, conhecer propriedades e usar o determinante para achar áreas e testar alinhamento de pontos.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT301"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O determinante é um número associado a uma matriz quadrada. Em uma matriz 2 x 2 com linhas (a, b) e (c, d), o determinante é a x d - b x c. Exemplo: linhas (2, 3) e (1, 4): det = 2 x 4 - 3 x 1 = 5. Em uma matriz 3 x 3, usa-se a regra de Sarrus: repetimos as duas primeiras colunas ao lado, somamos os produtos das três diagonais que descem para a direita e subtraímos os produtos das três que sobem."
+  },
+  {
+   "t": "lista",
+   "titulo": "Propriedades úteis",
+   "itens": [
+    "Se uma linha (ou coluna) é toda de zeros, o determinante é 0.",
+    "Se duas linhas são iguais ou proporcionais, o determinante é 0.",
+    "Trocar duas linhas de lugar troca o sinal do determinante.",
+    "Uma matriz e a sua transposta têm o mesmo determinante.",
+    "A área do triângulo de vértices (x1, y1), (x2, y2) e (x3, y3) é a metade do valor absoluto do determinante de linhas (x1, y1, 1), (x2, y2, 1) e (x3, y3, 1)."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule o determinante da matriz de linhas (5, 2) e (3, 1).",
+   "linha": true,
+   "resposta": "5 x 1 - 2 x 3 = -1"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o determinante da matriz de linhas (4, -2) e (3, 1)?",
+   "alternativas": [
+    "-2",
+    "2",
+    "10",
+    "-10"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que valores de x o determinante da matriz de linhas (x, 3) e (2, x) é igual a 10?",
+   "linha": true,
+   "resposta": "x² - 6 = 10, então x = 4 ou x = -4."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o determinante da matriz identidade de ordem 3?",
+   "alternativas": [
+    "1",
+    "0",
+    "3",
+    "9"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule, pela regra de Sarrus, o determinante da matriz de linhas (1, 2, 3), (0, 1, 4) e (5, 6, 0).",
+   "linha": true,
+   "resposta": "1"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o determinante da matriz de linhas (2, 0, 0), (0, 3, 0) e (0, 0, 4)?",
+   "alternativas": [
+    "9",
+    "0",
+    "24",
+    "2"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma matriz 3 x 3 tem a segunda linha formada só por zeros. Quanto vale o seu determinante?",
+   "alternativas": [
+    "1",
+    "0",
+    "A soma das outras linhas",
+    "Não dá para saber"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o determinante da matriz de linhas (1, 2) e (2, 4) é zero?",
+   "alternativas": [
+    "Porque tem um elemento igual a 1",
+    "Porque é uma matriz quadrada",
+    "Porque os números são pares",
+    "Porque a segunda linha é o dobro da primeira"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma matriz 2 x 2 tem determinante 5. Qual é o determinante da matriz obtida multiplicando todos os seus elementos por 3?",
+   "linha": true,
+   "resposta": "45 (cada uma das 2 linhas fica multiplicada por 3: 5 x 3 x 3)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O determinante de uma matriz é -7. Quanto vale o determinante da sua transposta?",
+   "linha": true,
+   "resposta": "-7"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o determinante da matriz de linhas (2, 1, 3), (1, 0, 2) e (4, 1, 1)?",
+   "alternativas": [
+    "6",
+    "-6",
+    "4",
+    "10"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Use o determinante para calcular a área do triângulo de vértices (0, 0), (4, 0) e (0, 3).",
+   "linha": true,
+   "resposta": "O determinante vale 12, então a área é 12 ÷ 2 = 6 unidades de área."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a área do triângulo de vértices (1, 1), (5, 2) e (2, 6).",
+   "linha": true,
+   "resposta": "O determinante vale 19 (em valor absoluto), então a área é 9,5 unidades de área."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os pontos (1, 2), (2, 4) e (3, 6) estão alinhados?",
+   "alternativas": [
+    "Não, porque o determinante é diferente de zero",
+    "Sim, porque todos os números são positivos",
+    "Não, porque não formam triângulo retângulo",
+    "Sim, porque o determinante de linhas (1, 2, 1), (2, 4, 1) e (3, 6, 1) é zero"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Mostre, usando a matriz de linhas (a, b) e (c, d), que trocar as duas linhas de lugar troca o sinal do determinante.",
+   "linhas": 3,
+   "resposta": "Antes: ad - bc. Depois da troca, as linhas são (c, d) e (a, b), e o determinante é cb - da = -(ad - bc). O valor é o mesmo, com sinal trocado."
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "id": "k08-mat-15",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Congruência de triângulos e quadriláteros",
+ "resumo": "Identificar os casos de congruência de triângulos e usá-los para justificar propriedades de paralelogramos, retângulos e losangos.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08MA14"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Dois triângulos são congruentes quando têm a mesma forma e o mesmo tamanho: lados e ângulos correspondentes iguais. Não é preciso conferir tudo; bastam alguns casos. Exemplo: uma diagonal divide o paralelogramo ABCD em dois triângulos, ABC e CDA. Eles têm o lado AC em comum e dois pares de ângulos iguais (alternos internos), então são congruentes pelo caso ALA. Por isso, os lados opostos do paralelogramo são iguais."
+  },
+  {
+   "t": "lista",
+   "titulo": "Casos de congruência",
+   "itens": [
+    "LLL: os três lados iguais.",
+    "LAL: dois lados iguais e o ângulo entre eles igual.",
+    "ALA: dois ângulos iguais e o lado entre eles igual.",
+    "LAAo: um lado, um ângulo junto a ele e o ângulo oposto a esse lado iguais."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que significa dizer que dois triângulos são congruentes?",
+   "alternativas": [
+    "Têm a mesma forma e o mesmo tamanho",
+    "Têm a mesma cor",
+    "Têm apenas a mesma forma",
+    "Têm apenas o mesmo perímetro"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois triângulos têm os três lados correspondentes iguais. Que caso de congruência garante que eles são congruentes?",
+   "alternativas": [
+    "LAL",
+    "LLL",
+    "ALA",
+    "AAA"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual caso de congruência usa dois lados e o ângulo formado entre eles?",
+   "linha": true,
+   "resposta": "LAL"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois triângulos com os três ângulos iguais são sempre congruentes?",
+   "alternativas": [
+    "Sim, sempre",
+    "Só se forem retângulos",
+    "Só se forem pequenos",
+    "Não, pois podem ter tamanhos diferentes"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os triângulos ABC e DEF são congruentes, com A correspondendo a D, B a E e C a F. Se o ângulo A mede 50° e o ângulo B mede 70°, quanto mede o ângulo F?",
+   "linha": true,
+   "resposta": "60°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao provar que a diagonal divide o paralelogramo em dois triângulos congruentes, concluímos que:",
+   "alternativas": [
+    "todos os lados são iguais",
+    "as diagonais são perpendiculares",
+    "os lados opostos são congruentes",
+    "todos os ângulos são retos"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em todo retângulo, as diagonais:",
+   "alternativas": [
+    "são sempre perpendiculares",
+    "são congruentes",
+    "têm medidas diferentes",
+    "não se cruzam"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em todo losango, as diagonais:",
+   "alternativas": [
+    "são perpendiculares",
+    "são sempre congruentes",
+    "são paralelas",
+    "não se cortam ao meio"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "No paralelogramo ABCD, AB = 8 cm e BC = 5 cm. Qual é o perímetro?",
+   "linha": true,
+   "resposta": "26 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No paralelogramo ABCD, o ângulo A mede 70°. Quanto medem os ângulos C e B?",
+   "linha": true,
+   "resposta": "C = 70° e B = 110°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual afirmação vale para todo quadrado?",
+   "alternativas": [
+    "As diagonais são diferentes",
+    "Só dois ângulos são retos",
+    "As diagonais são congruentes e perpendiculares",
+    "Os lados opostos são diferentes"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "No triângulo isósceles ABC, AB = AC, e M é o ponto médio de BC. Por que os triângulos ABM e ACM são congruentes?",
+   "linhas": 3,
+   "resposta": "Pelo caso LLL: AB = AC, BM = MC (M é ponto médio) e AM é lado comum aos dois triângulos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Da congruência entre ABM e ACM, na questão anterior, concluímos que, no triângulo isósceles:",
+   "alternativas": [
+    "os três lados são iguais",
+    "os ângulos da base são iguais",
+    "o triângulo é retângulo",
+    "a base é o maior lado"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um trapézio isósceles, os dois ângulos de uma mesma base são:",
+   "alternativas": [
+    "congruentes",
+    "sempre retos",
+    "suplementares",
+    "sempre agudos"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que as diagonais de um paralelogramo se cortam ao meio.",
+   "linhas": 3,
+   "resposta": "As diagonais formam triângulos opostos com lados opostos iguais do paralelogramo e ângulos alternos internos iguais. Esses triângulos são congruentes (ALA), então cada diagonal fica dividida em duas partes iguais."
+  }
+ ]
+}

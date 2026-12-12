@@ -1,0 +1,152 @@
+{
+ "id": "k07-mat-22",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Volume de blocos retangulares",
+ "resumo": "Calcular o volume de caixas e blocos, converter entre metro cúbico, decímetro cúbico, centímetro cúbico e litro e reconhecer que medidas são aproximadas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF07MA30",
+  "EF07MA29"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O volume mede o espaço ocupado por um objeto. Em um bloco retangular, como uma caixa, multiplicamos as três medidas: V = comprimento × largura × altura. Exemplo: uma caixa de 20 cm por 10 cm por 5 cm tem V = 20 × 10 × 5 = 1 000 cm³. Como 1 000 cm³ = 1 dm³ = 1 litro, nessa caixa cabe 1 litro. Lembre: toda medida feita com régua ou trena é aproximada."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Unidades de volume e capacidade",
+   "cab": [
+    "Unidade",
+    "Equivale a"
+   ],
+   "linhas": [
+    [
+     "1 m³",
+     "1 000 dm³ = 1 000 litros"
+    ],
+    [
+     "1 dm³",
+     "1 000 cm³ = 1 litro"
+    ],
+    [
+     "1 cm³",
+     "1 mililitro (mL)"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o volume de uma caixa de 6 cm por 4 cm por 3 cm?",
+   "linha": true,
+   "resposta": "72 cm³"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o volume de um cubo com aresta de 5 cm?",
+   "linha": true,
+   "resposta": "125 cm³"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um aquário tem 50 cm de comprimento, 30 cm de largura e 40 cm de altura. Quantos litros cabem nele quando cheio?",
+   "alternativas": [
+    "60 L",
+    "600 L",
+    "6 L",
+    "120 L"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos litros cabem em 3 m³?",
+   "linha": true,
+   "resposta": "3 000 litros."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 2 500 cm³ em litros?",
+   "alternativas": [
+    "25 L",
+    "2,5 L",
+    "250 L",
+    "0,25 L"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa d'água tem formato de bloco retangular de 2 m por 1,5 m por 1 m. Qual é o seu volume em m³ e em litros?",
+   "linha": true,
+   "resposta": "3 m³, ou seja, 3 000 litros."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma piscina mede 8 m de comprimento, 4 m de largura e 1,5 m de profundidade. Qual é o seu volume?",
+   "alternativas": [
+    "13,5 m³",
+    "24 m³",
+    "96 m³",
+    "48 m³"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos cubinhos de 1 cm³ cabem em uma caixa de 10 cm por 10 cm por 10 cm? Isso equivale a quantos litros?",
+   "linha": true,
+   "resposta": "1 000 cubinhos, que equivalem a 1 litro."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas caixas tem volume de exatamente 1 litro?",
+   "alternativas": [
+    "10 cm × 10 cm × 10 cm",
+    "10 cm × 10 cm × 1 cm",
+    "100 cm × 10 cm × 10 cm",
+    "1 cm × 1 cm × 1 cm"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um bloco tem volume de 240 cm³, comprimento de 10 cm e largura de 6 cm. Quanto mede a altura?",
+   "linha": true,
+   "resposta": "4 cm."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se dobrarmos as três medidas de uma caixa, o volume:",
+   "alternativas": [
+    "dobra",
+    "triplica",
+    "fica 6 vezes maior",
+    "fica 8 vezes maior"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "A caçamba de um caminhão tem 4 m por 2 m por 0,5 m. Qual é o volume de areia que ela comporta quando está cheia até a borda?",
+   "linha": true,
+   "resposta": "4 m³"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma torneira pingando enche um copo de 200 mL a cada 2 horas. Quantos litros ela desperdiça em um dia (24 horas)?",
+   "linha": true,
+   "resposta": "2,4 litros (12 copos × 200 mL = 2 400 mL)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas pessoas mediram a mesma caixa com réguas diferentes e acharam 20,1 cm e 19,9 cm de comprimento. Por que as medidas foram diferentes?",
+   "linhas": 3,
+   "resposta": "Porque toda medida é aproximada: depende do instrumento, da posição da régua e de quem mede. As duas medidas estão bem próximas do valor real."
+  }
+ ]
+}

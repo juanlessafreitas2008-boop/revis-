@@ -1,0 +1,200 @@
+{
+ "id": "k04-por-18",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Português",
+ "faixa": "Português · 4º ano",
+ "titulo": "Lendo uma conta de luz",
+ "resumo": "Ler e compreender uma fatura de energia, localizando campos como consumo, vencimento, valor e código de barras.",
+ "tipo": "lista",
+ "bncc": [
+  "EF04LP09"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Faturas, boletos e carnês são textos do dia a dia que informam quanto pagar, até quando e por quê. Na conta de luz aparecem: o nome do cliente, o endereço, o mês de referência, a leitura do medidor, o consumo em kWh (quilowatt-hora, a unidade de energia), o valor total, a data de vencimento e o código de barras, usado para pagar. Exemplo: se a leitura anterior foi 1 200 e a atual é 1 350, o consumo foi de 150 kWh."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Conta de energia elétrica (modelo inventado)",
+   "cab": [
+    "Campo",
+    "Informação"
+   ],
+   "linhas": [
+    [
+     "Cliente",
+     "Rosa Almeida dos Santos"
+    ],
+    [
+     "Endereço",
+     "Rua das Palmeiras, 45, Vila Nova"
+    ],
+    [
+     "Mês de referência",
+     "Agosto"
+    ],
+    [
+     "Leitura anterior",
+     "4 520"
+    ],
+    [
+     "Leitura atual",
+     "4 682"
+    ],
+    [
+     "Consumo do mês",
+     "162 kWh"
+    ],
+    [
+     "Consumo de junho e julho",
+     "junho: 150 kWh; julho: 171 kWh"
+    ],
+    [
+     "Valor total",
+     "R$ 128,40"
+    ],
+    [
+     "Vencimento",
+     "15 de setembro"
+    ],
+    [
+     "Código de barras",
+     "Faixa de barras com números, usada para pagar"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o nome da cliente?",
+   "linha": true,
+   "resposta": "Rosa Almeida dos Santos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A conta é de qual mês?",
+   "linha": true,
+   "resposta": "Agosto."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o valor a pagar?",
+   "alternativas": [
+    "R$ 162,00",
+    "R$ 128,40",
+    "R$ 45,00",
+    "R$ 150,00"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Até que dia a conta deve ser paga?",
+   "alternativas": [
+    "15 de agosto",
+    "15 de setembro",
+    "4 de setembro",
+    "1º de agosto"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que significa kWh na conta?",
+   "alternativas": [
+    "A unidade que mede a energia gasta",
+    "O preço da conta",
+    "O número da casa",
+    "O dia do pagamento"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi o consumo de agosto?",
+   "alternativas": [
+    "150 kWh",
+    "171 kWh",
+    "162 kWh",
+    "4 682 kWh"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Mostre como se chega ao consumo de agosto usando as leituras do medidor.",
+   "linhas": 2,
+   "resposta": "Leitura atual menos leitura anterior: 4 682 - 4 520 = 162 kWh."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual dos três meses a família gastou mais energia?",
+   "alternativas": [
+    "Junho",
+    "Julho",
+    "Agosto",
+    "Os três gastaram igual"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O consumo de agosto foi maior ou menor que o de julho?",
+   "linha": true,
+   "resposta": "Menor (162 kWh em agosto e 171 kWh em julho)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que serve o código de barras?",
+   "alternativas": [
+    "Para enfeitar a conta",
+    "Para pagar a conta no banco, em lotérica ou pelo celular",
+    "Para medir a energia",
+    "Para escrever o endereço"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem produziu esse texto e para quem?",
+   "alternativas": [
+    "Um aluno, para a professora",
+    "A empresa de energia, para a cliente",
+    "A cliente, para a escola",
+    "Um jornal, para os leitores"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que pode acontecer se a conta for paga depois do vencimento?",
+   "linhas": 2,
+   "resposta": "Pode haver cobrança de multa e juros, e a conta fica mais cara."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dê duas dicas para a família diminuir o consumo de energia no próximo mês.",
+   "linhas": 2,
+   "resposta": "Exemplos: apagar a luz ao sair do cômodo; tomar banhos mais curtos; tirar aparelhos da tomada quando não estão em uso."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a conta mostra o consumo de outros meses?",
+   "linhas": 2,
+   "resposta": "Para a família comparar e perceber se está gastando mais ou menos energia."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A conta de luz pertence a qual grupo de textos?",
+   "alternativas": [
+    "Textos literários",
+    "Textos do cotidiano que informam cobranças",
+    "Textos de humor",
+    "Textos teatrais"
+   ],
+   "correta": 1
+  }
+ ]
+}

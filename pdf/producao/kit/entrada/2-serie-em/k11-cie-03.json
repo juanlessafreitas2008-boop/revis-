@@ -1,0 +1,178 @@
+{
+ "id": "k11-cie-03",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Biologia: como classificamos os seres vivos",
+ "resumo": "Conhecer as categorias taxonômicas, a nomenclatura binomial e os grandes grupos de seres vivos, entendendo a classificação como reflexo do parentesco evolutivo.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13CNT202"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Classificar os seres vivos é organizá-los em grupos, do mais amplo ao mais restrito. A ciência que faz isso é a taxonomia. No século XVIII, Carlos Lineu propôs a nomenclatura binomial: cada espécie tem um nome científico de duas palavras, em latim. A primeira é o gênero, com inicial maiúscula; a segunda é o epíteto específico, com inicial minúscula. O nome é escrito em itálico ou sublinhado. Exemplo: Felis catus, o gato doméstico, pertence ao gênero Felis."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "As categorias taxonômicas"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Classificação de duas espécies",
+   "cab": [
+    "Categoria",
+    "Ser humano",
+    "Gato doméstico"
+   ],
+   "linhas": [
+    [
+     "Reino",
+     "Animalia",
+     "Animalia"
+    ],
+    [
+     "Filo",
+     "Chordata",
+     "Chordata"
+    ],
+    [
+     "Classe",
+     "Mammalia",
+     "Mammalia"
+    ],
+    [
+     "Ordem",
+     "Primates",
+     "Carnivora"
+    ],
+    [
+     "Família",
+     "Hominidae",
+     "Felidae"
+    ],
+    [
+     "Gênero",
+     "Homo",
+     "Felis"
+    ],
+    [
+     "Espécie",
+     "Homo sapiens",
+     "Felis catus"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Reinos e domínios"
+  },
+  {
+   "t": "lista",
+   "titulo": "Os cinco reinos",
+   "itens": [
+    "Monera: seres procariontes, como as bactérias.",
+    "Protista: eucariontes simples, como protozoários e algas unicelulares.",
+    "Fungi: fungos, como cogumelos, bolores e leveduras.",
+    "Plantae: plantas, eucariontes que fazem fotossíntese.",
+    "Animalia: animais, eucariontes multicelulares que se alimentam de outros seres."
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Classificação e evolução",
+   "paragrafos": [
+    "Hoje a classificação procura mostrar o parentesco evolutivo. Seres que compartilham um ancestral comum mais recente ficam em grupos mais próximos. Essas relações são representadas em árvores chamadas cladogramas.",
+    "Estudos de moléculas como o RNA levaram Carl Woese a propor, no século XX, três domínios acima dos reinos: Bacteria, Archaea e Eukarya. Os dois primeiros reúnem seres procariontes; o terceiro, todos os eucariontes."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem propôs a nomenclatura binomial usada até hoje?",
+   "alternativas": [
+    "Charles Darwin",
+    "Carlos Lineu",
+    "Gregor Mendel",
+    "Louis Pasteur"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No nome científico Felis catus, a palavra Felis indica:",
+   "alternativas": [
+    "a espécie",
+    "a família",
+    "o gênero",
+    "a ordem"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva as categorias taxonômicas da mais ampla para a mais restrita, de reino até espécie.",
+   "linha": true,
+   "resposta": "Reino, filo, classe, ordem, família, gênero e espécie."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual categoria reúne seres semelhantes capazes de cruzar entre si e gerar descendentes férteis?",
+   "alternativas": [
+    "Espécie",
+    "Gênero",
+    "Família",
+    "Classe"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela, qual é a categoria mais restrita que o ser humano e o gato têm em comum?",
+   "alternativas": [
+    "Família",
+    "Ordem",
+    "Gênero",
+    "Classe"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "No sistema de cinco reinos, qual reino reúne os seres procariontes?",
+   "linha": true,
+   "resposta": "Monera"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são os três domínios propostos por Carl Woese?",
+   "linha": true,
+   "resposta": "Bacteria, Archaea e Eukarya."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os cogumelos pertencem a qual reino?",
+   "alternativas": [
+    "Plantae",
+    "Fungi",
+    "Protista",
+    "Monera"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O leão se chama Panthera leo e a onça-pintada, Panthera onca. O que os nomes científicos revelam sobre esses dois animais?",
+   "linhas": 2,
+   "resposta": "Que pertencem ao mesmo gênero (Panthera), mas são espécies diferentes. Por estarem no mesmo gênero, são bem aparentados."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A mesma planta é chamada de mandioca, aipim ou macaxeira, dependendo da região do Brasil. Use esse exemplo para explicar a vantagem do nome científico.",
+   "linhas": 3,
+   "resposta": "Os nomes populares mudam de uma região ou língua para outra e podem causar confusão. O nome científico é único e usado no mundo todo, então qualquer cientista sabe de qual espécie se trata."
+  }
+ ]
+}

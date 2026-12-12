@@ -1,0 +1,197 @@
+{
+ "id": "k04-mat-28",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Temperatura em graus Celsius",
+ "resumo": "Ler temperaturas em graus Celsius, comparar máximas e mínimas e interpretar dados de temperatura de uma semana.",
+ "tipo": "lista",
+ "bncc": [
+  "EF04MA23",
+  "EF04MA24"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Temperatura é o quanto algo está quente ou frio. Medimos a temperatura com o termômetro, e a unidade mais usada no Brasil é o grau Celsius (°C). Ao nível do mar, a água congela a 0 °C e ferve a 100 °C. Em um dia, a temperatura mais alta é a máxima e a mais baixa é a mínima. A variação do dia é a diferença entre elas. Exemplo: máxima 27 °C e mínima 18 °C, variação de 9 graus."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Temperaturas de uma semana na cidade de Vila Serena (dados inventados)",
+   "cab": [
+    "Dia",
+    "Mínima",
+    "Máxima"
+   ],
+   "linhas": [
+    [
+     "Segunda",
+     "18 °C",
+     "27 °C"
+    ],
+    [
+     "Terça",
+     "17 °C",
+     "29 °C"
+    ],
+    [
+     "Quarta",
+     "19 °C",
+     "31 °C"
+    ],
+    [
+     "Quinta",
+     "16 °C",
+     "24 °C"
+    ],
+    [
+     "Sexta",
+     "15 °C",
+     "22 °C"
+    ],
+    [
+     "Sábado",
+     "17 °C",
+     "26 °C"
+    ],
+    [
+     "Domingo",
+     "18 °C",
+     "28 °C"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que instrumento usamos para medir a temperatura?",
+   "alternativas": [
+    "Balança",
+    "Régua",
+    "Termômetro",
+    "Relógio"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O símbolo °C significa:",
+   "alternativas": [
+    "centímetro",
+    "grau Celsius",
+    "caloria",
+    "quilograma"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi a maior temperatura da semana em Vila Serena e em que dia ela aconteceu?",
+   "linha": true,
+   "resposta": "31 °C, na quarta-feira."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi a menor temperatura mínima da semana e em que dia?",
+   "linha": true,
+   "resposta": "15 °C, na sexta-feira."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi a variação de temperatura na terça-feira?",
+   "alternativas": [
+    "17 graus",
+    "29 graus",
+    "46 graus",
+    "12 graus"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que dia a temperatura máxima foi de 24 °C?",
+   "linha": true,
+   "resposta": "Na quinta-feira."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual dia houve a menor variação entre a máxima e a mínima?",
+   "alternativas": [
+    "Segunda-feira",
+    "Quinta-feira",
+    "Sexta-feira",
+    "Domingo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao nível do mar, a água pura congela a:",
+   "alternativas": [
+    "100 °C",
+    "37 °C",
+    "10 °C",
+    "0 °C"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "A temperatura de uma pessoa saudável fica perto de:",
+   "alternativas": [
+    "36 °C",
+    "10 °C",
+    "60 °C",
+    "100 °C"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença entre a maior temperatura máxima e a menor temperatura mínima da semana?",
+   "linha": true,
+   "resposta": "16 graus (31 - 15)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Às 7h, um termômetro marcava 19 °C. Até as 14h, a temperatura subiu 8 graus. Quanto o termômetro passou a marcar?",
+   "linha": true,
+   "resposta": "27 °C"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num gráfico de colunas com as temperaturas máximas da semana, a coluna mais alta seria a de:",
+   "alternativas": [
+    "Segunda-feira",
+    "Sexta-feira",
+    "Quarta-feira",
+    "Domingo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em quantos dias a temperatura máxima passou de 27 °C?",
+   "linha": true,
+   "resposta": "3 dias (terça, quarta e domingo)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas atitudes ajuda a combater o aquecimento global?",
+   "alternativas": [
+    "Deixar luzes acesas sem ninguém no cômodo",
+    "Queimar o lixo no quintal",
+    "Usar o carro até para distâncias bem curtas",
+    "Plantar árvores e economizar energia"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva um pequeno texto contando como a temperatura variou em Vila Serena durante essa semana.",
+   "linhas": 3,
+   "resposta": "Exemplo: a máxima subiu de segunda até quarta, quando chegou a 31 °C; depois esfriou na quinta e na sexta, que teve a menor mínima (15 °C), e voltou a esquentar no fim de semana."
+  }
+ ]
+}

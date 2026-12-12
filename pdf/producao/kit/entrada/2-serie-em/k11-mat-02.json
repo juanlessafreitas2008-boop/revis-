@@ -1,0 +1,196 @@
+{
+ "id": "k11-mat-02",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Seno e cosseno no ciclo trigonométrico",
+ "resumo": "Entender o seno e o cosseno de qualquer arco no ciclo trigonométrico, seus sinais nos quadrantes e a redução ao 1º quadrante.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13MAT306"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O ciclo trigonométrico é uma circunferência de raio 1 com centro na origem do plano cartesiano. Os arcos começam no ponto (1, 0) e crescem no sentido anti-horário. Para um arco x, a extremidade P tem coordenadas (cos x, sen x): o cosseno é a abscissa (eixo horizontal) e o seno é a ordenada (eixo vertical). Exemplo: o arco de 90° termina no ponto (0, 1), então cos 90° = 0 e sen 90° = 1."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Sinais nos quadrantes"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Sinal do seno e do cosseno",
+   "cab": [
+    "Quadrante",
+    "Arcos (graus)",
+    "Seno",
+    "Cosseno"
+   ],
+   "linhas": [
+    [
+     "1º",
+     "de 0° a 90°",
+     "+",
+     "+"
+    ],
+    [
+     "2º",
+     "de 90° a 180°",
+     "+",
+     "-"
+    ],
+    [
+     "3º",
+     "de 180° a 270°",
+     "-",
+     "-"
+    ],
+    [
+     "4º",
+     "de 270° a 360°",
+     "-",
+     "+"
+    ]
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Valores notáveis",
+   "cab": [
+    "Arco",
+    "0°",
+    "30°",
+    "45°",
+    "60°",
+    "90°"
+   ],
+   "linhas": [
+    [
+     "seno",
+     "0",
+     "1/2",
+     "√2/2",
+     "√3/2",
+     "1"
+    ],
+    [
+     "cosseno",
+     "1",
+     "√3/2",
+     "√2/2",
+     "1/2",
+     "0"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Redução ao 1º quadrante"
+  },
+  {
+   "t": "lista",
+   "titulo": "Arcos que têm o mesmo \"tamanho\" de seno e cosseno, mudando só o sinal",
+   "itens": [
+    "2º quadrante: 180° - x. Exemplo: sen 150° = sen 30° = 1/2 e cos 150° = -cos 30° = -√3/2.",
+    "3º quadrante: 180° + x. Exemplo: sen 210° = -sen 30° = -1/2.",
+    "4º quadrante: 360° - x. Exemplo: cos 300° = cos 60° = 1/2 e sen 300° = -sen 60° = -√3/2.",
+    "Relação fundamental: sen² x + cos² x = 1, para qualquer arco x.",
+    "Tangente: tg x = sen x ÷ cos x, quando cos x é diferente de 0."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto vale sen 90°?",
+   "alternativas": [
+    "0",
+    "-1",
+    "1",
+    "1/2"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto vale cos 180°?",
+   "linha": true,
+   "resposta": "-1 (o arco termina no ponto (-1, 0))."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No 2º quadrante, quais são os sinais do seno e do cosseno?",
+   "alternativas": [
+    "Seno e cosseno positivos",
+    "Seno negativo e cosseno positivo",
+    "Seno e cosseno negativos",
+    "Seno positivo e cosseno negativo"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto vale sen 150°?",
+   "alternativas": [
+    "-1/2",
+    "1/2",
+    "√3/2",
+    "-√3/2"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto vale cos 120°?",
+   "linha": true,
+   "resposta": "-1/2 (cos 120° = -cos 60°)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto vale sen 210°?",
+   "alternativas": [
+    "-1/2",
+    "1/2",
+    "-√3/2",
+    "√3/2"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto vale cos 300°?",
+   "linha": true,
+   "resposta": "1/2 (cos 300° = cos 60°)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto valem sen 270° e cos 270°?",
+   "linha": true,
+   "resposta": "sen 270° = -1 e cos 270° = 0 (o arco termina no ponto (0, -1))."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sabendo que sen x = 3/5 e que x está no 2º quadrante, quanto vale cos x?",
+   "alternativas": [
+    "4/5",
+    "-4/5",
+    "-3/5",
+    "5/3"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto vale tg 135°?",
+   "linha": true,
+   "resposta": "-1 (sen 135° = √2/2 e cos 135° = -√2/2)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Existe algum arco x com sen x = 1,2? Justifique usando o ciclo trigonométrico.",
+   "linhas": 2,
+   "resposta": "Não. O raio do ciclo é 1, então a ordenada de qualquer ponto dele fica entre -1 e 1. Por isso o seno nunca passa de 1."
+  }
+ ]
+}

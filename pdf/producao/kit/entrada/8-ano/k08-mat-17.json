@@ -1,0 +1,157 @@
+{
+ "id": "k08-mat-17",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Polígonos regulares e o hexágono",
+ "resumo": "Calcular ângulos centrais e internos de polígonos regulares e descrever o algoritmo de construção do hexágono regular.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08MA15",
+  "EF08MA16"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Um polígono é regular quando todos os lados e todos os ângulos são iguais. Se o polígono regular tem n lados e está inscrito em uma circunferência, o ângulo central mede 360° : n. O ângulo interno mede 180° · (n - 2) : n. Exemplo: no hexágono regular, o ângulo central é 360° : 6 = 60°. Os seis triângulos formados com o centro são equiláteros, por isso o lado do hexágono é igual ao raio da circunferência."
+  },
+  {
+   "t": "passos",
+   "titulo": "Algoritmo para construir um hexágono regular",
+   "itens": [
+    "Escolha a medida do lado e abra o compasso com essa medida.",
+    "Trace uma circunferência com essa abertura (o raio é igual ao lado).",
+    "Marque um ponto A sobre a circunferência.",
+    "Com a ponta seca em A e a mesma abertura, marque o ponto B na circunferência. Repita a partir de B, e assim por diante, até ter 6 pontos.",
+    "Ligue os 6 pontos em ordem com a régua."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede o ângulo central de um quadrado?",
+   "linha": true,
+   "resposta": "90°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede o ângulo central de um hexágono regular?",
+   "alternativas": [
+    "45°",
+    "120°",
+    "90°",
+    "60°"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede o ângulo central de um pentágono regular?",
+   "alternativas": [
+    "108°",
+    "60°",
+    "90°",
+    "72°"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a soma dos ângulos internos de um hexágono?",
+   "linha": true,
+   "resposta": "720°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede cada ângulo interno de um hexágono regular?",
+   "alternativas": [
+    "60°",
+    "108°",
+    "135°",
+    "120°"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede cada ângulo interno de um octógono regular?",
+   "linha": true,
+   "resposta": "135°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um polígono regular tem ângulo central de 40°. Quantos lados ele tem?",
+   "alternativas": [
+    "8",
+    "9",
+    "10",
+    "40"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um hexágono regular está inscrito em uma circunferência de raio 5 cm. Qual é o perímetro do hexágono?",
+   "linha": true,
+   "resposta": "30 cm (cada lado mede 5 cm)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o lado do hexágono regular é igual ao raio da circunferência em que ele está inscrito?",
+   "linhas": 3,
+   "resposta": "Ligando o centro aos vértices, formam-se 6 triângulos com ângulo central de 60° e dois lados iguais ao raio. Os outros dois ângulos também medem 60°, então os triângulos são equiláteros e o lado do hexágono é igual ao raio."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede cada ângulo interno de um triângulo equilátero?",
+   "alternativas": [
+    "90°",
+    "45°",
+    "120°",
+    "60°"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual polígono regular tem ângulos internos de 108°?",
+   "alternativas": [
+    "Hexágono",
+    "Quadrado",
+    "Octógono",
+    "Pentágono"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Depois de marcar os 6 pontos do hexágono na circunferência, como obter um triângulo equilátero?",
+   "alternativas": [
+    "Ligando os pontos de 2 em 2",
+    "Ligando pontos vizinhos",
+    "Ligando só 3 pontos vizinhos",
+    "Traçando os raios"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o ângulo central de um polígono regular de 12 lados?",
+   "linha": true,
+   "resposta": "30°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva um algoritmo para construir um hexágono regular com lados de 4 cm usando compasso e régua.",
+   "linhas": 4,
+   "resposta": "Abrir o compasso em 4 cm; traçar uma circunferência; marcar um ponto nela; com a mesma abertura, marcar pontos seguidos na circunferência até completar 6; ligar os pontos em ordem."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Existe polígono regular com ângulo central de 50°? Explique.",
+   "linhas": 2,
+   "resposta": "Não. 360 : 50 = 7,2, que não é número inteiro. O número de lados precisa ser inteiro."
+  }
+ ]
+}

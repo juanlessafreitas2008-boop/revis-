@@ -1,0 +1,151 @@
+{
+ "id": "k11-mat-20",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Prismas e cilindros: áreas e volumes",
+ "resumo": "Calcular áreas e volumes de prismas e cilindros e usá-los em problemas de embalagens, reservatórios e pintura.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT309",
+  "EM13MAT201"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Em prismas e cilindros, o volume é a área da base vezes a altura: V = Ab x h. No cilindro de raio r, a base é um círculo, então V = pi x r² x h. A área total é a soma das duas bases com a área lateral. A lateral do cilindro, planificada, é um retângulo de lados 2 x pi x r e h. Lembre: 1 m³ = 1 000 litros e 1 dm³ = 1 litro. Exemplo: uma caixa de 2 m x 1,5 m x 1 m tem volume 3 m³, ou seja, 3 000 litros. Use pi = 3,14."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o volume de um cubo de aresta 3 cm?",
+   "alternativas": [
+    "9 cm³",
+    "54 cm³",
+    "27 cm³",
+    "18 cm³"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área total desse cubo de aresta 3 cm?",
+   "linha": true,
+   "resposta": "6 x 9 = 54 cm²"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o volume de um paralelepípedo de 5 cm x 4 cm x 3 cm?",
+   "alternativas": [
+    "12 cm³",
+    "94 cm³",
+    "47 cm³",
+    "60 cm³"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a medida da diagonal desse paralelepípedo? (Use d = √(a² + b² + c²).)",
+   "linha": true,
+   "resposta": "√50 = 5√2, cerca de 7,07 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um prisma reto tem como base um triângulo retângulo de catetos 3 cm e 4 cm e altura de 10 cm. Qual é o seu volume?",
+   "alternativas": [
+    "120 cm³",
+    "60 cm³",
+    "70 cm³",
+    "35 cm³"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um prisma hexagonal regular tem aresta da base de 2 cm e altura de 5 cm. Usando √3 = 1,73, qual é o seu volume?",
+   "linha": true,
+   "resposta": "Base: 6 x (4 x 1,73 ÷ 4) = 10,38 cm². Volume: 10,38 x 5 = 51,9 cm³."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o volume de um cilindro de raio 3 m e altura 10 m?",
+   "alternativas": [
+    "282,6 m³",
+    "94,2 m³",
+    "188,4 m³",
+    "90 m³"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma lata cilíndrica tem raio de 5 cm e altura de 12 cm. Calcule a área lateral e a área total de metal usado.",
+   "linha": true,
+   "resposta": "Lateral: 2 x 3,14 x 5 x 12 = 376,8 cm². Bases: 2 x 78,5 = 157 cm². Total: 533,8 cm²."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um recipiente cilíndrico tem raio de 10 cm e altura de 20 cm. Quantos litros ele comporta?",
+   "alternativas": [
+    "62,8 litros",
+    "6,28 litros",
+    "0,628 litro",
+    "628 litros"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o raio de um cilindro dobra e a altura continua a mesma, o volume:",
+   "alternativas": [
+    "dobra",
+    "fica 8 vezes maior",
+    "fica 4 vezes maior",
+    "não muda"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma piscina tem 8 m de comprimento, 4 m de largura e 1,5 m de profundidade. Quantos litros de água há nela quando está com 80% da capacidade?",
+   "linha": true,
+   "resposta": "Volume: 48 m³ = 48 000 L. 80%: 38 400 litros."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma sala tem 5 m x 4 m e pé-direito de 3 m. Uma lata de tinta pinta 30 m². Quantas latas são necessárias para pintar só as quatro paredes, sem descontar portas e janelas?",
+   "alternativas": [
+    "2 latas",
+    "1 lata",
+    "3 latas",
+    "4 latas"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um reservatório cilíndrico de raio 0,5 m deve guardar 1 570 litros. Qual deve ser a altura?",
+   "linha": true,
+   "resposta": "1 570 L = 1,57 m³. h = 1,57 ÷ (3,14 x 0,25) = 2 m."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma embalagem cúbica de aresta 10 cm e uma cilíndrica de raio 5 cm e altura 10 cm. Qual comporta mais?",
+   "alternativas": [
+    "A cilíndrica: 785 cm³, contra 500 cm³",
+    "As duas comportam o mesmo",
+    "A cúbica: 1 000 cm³, contra 785 cm³",
+    "A cilíndrica: 1 570 cm³, contra 1 000 cm³"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma comunidade quer construir uma cisterna cilíndrica com raio de 2 m para guardar 16 000 litros de água da chuva. Qual deve ser a altura mínima? Mostre a conta.",
+   "linhas": 3,
+   "resposta": "16 000 L = 16 m³. Área da base: 3,14 x 4 = 12,56 m². Altura: 16 ÷ 12,56, cerca de 1,27 m."
+  }
+ ]
+}

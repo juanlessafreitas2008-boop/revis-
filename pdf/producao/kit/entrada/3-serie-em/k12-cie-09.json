@@ -1,0 +1,171 @@
+{
+ "id": "k12-cie-09",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Física: associação de resistores",
+ "resumo": "Calcular resistência equivalente, correntes e tensões em associações em série, em paralelo e mistas, e entender a ligação dos aparelhos de uma casa.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT107"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Em série, os resistores ficam um depois do outro: a corrente é a mesma em todos e a resistência equivalente é a soma, Req = R1 + R2 + .... Em paralelo, todos ficam ligados aos mesmos dois pontos: a tensão é a mesma em todos e 1 ÷ Req = 1 ÷ R1 + 1 ÷ R2 + .... Para dois resistores em paralelo, vale Req = (R1 × R2) ÷ (R1 + R2). Exemplo: 6 Ω e 3 Ω em paralelo dão (6 × 3) ÷ (6 + 3) = 18 ÷ 9 = 2 Ω."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Série e paralelo",
+   "cab": [
+    "Associação",
+    "O que é igual em todos",
+    "Resistência equivalente"
+   ],
+   "linhas": [
+    [
+     "Série",
+     "a corrente",
+     "soma das resistências (aumenta)"
+    ],
+    [
+     "Paralelo",
+     "a tensão",
+     "menor que a menor delas"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Três resistores de 2 Ω, 3 Ω e 5 Ω estão ligados em série. Qual é a resistência equivalente?",
+   "linha": true,
+   "resposta": "Req = 2 + 3 + 5 = 10 Ω."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Essa associação (2 Ω, 3 Ω e 5 Ω em série) é ligada a 20 V. Qual é a corrente no circuito?",
+   "alternativas": [
+    "0,5 A",
+    "2 A",
+    "10 A",
+    "200 A"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mesmo circuito, qual é a tensão no resistor de 5 Ω?",
+   "linha": true,
+   "resposta": "U = 5 × 2 = 10 V."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a resistência equivalente de dois resistores de 6 Ω e 3 Ω ligados em paralelo?",
+   "alternativas": [
+    "9 Ω",
+    "4,5 Ω",
+    "2 Ω",
+    "18 Ω"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Esses dois resistores (6 Ω e 3 Ω em paralelo) são ligados a 12 V. Qual é a corrente em cada um e a corrente total?",
+   "linha": true,
+   "resposta": "No de 6 Ω: 2 A. No de 3 Ω: 4 A. Total: 6 A."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Três resistores iguais de 30 Ω são ligados em paralelo. A resistência equivalente é:",
+   "alternativas": [
+    "90 Ω",
+    "30 Ω",
+    "15 Ω",
+    "10 Ω"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois resistores de 10 Ω podem ser ligados em série ou em paralelo. As resistências equivalentes são, respectivamente:",
+   "alternativas": [
+    "20 Ω e 5 Ω",
+    "5 Ω e 20 Ω",
+    "20 Ω e 10 Ω",
+    "10 Ω e 5 Ω"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma associação em série, a corrente:",
+   "alternativas": [
+    "é maior no primeiro resistor",
+    "é a mesma em todos os resistores",
+    "divide-se entre os resistores",
+    "é maior no resistor de maior resistência"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um resistor de 4 Ω está em série com um conjunto de 6 Ω e 12 Ω ligados em paralelo. Qual é a resistência equivalente do circuito?",
+   "linha": true,
+   "resposta": "6 Ω e 12 Ω em paralelo dão 72 ÷ 18 = 4 Ω. Somando com 4 Ω em série: Req = 8 Ω."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Esse circuito (Req = 8 Ω) é ligado a 24 V. Qual é a corrente que sai da fonte?",
+   "alternativas": [
+    "8 A",
+    "6 A",
+    "3 A",
+    "1,5 A"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mesmo circuito, qual é a corrente que passa pelo resistor de 12 Ω?",
+   "linha": true,
+   "resposta": "A tensão no conjunto em paralelo é 3 × 4 = 12 V. No de 12 Ω: i = 12 ÷ 12 = 1 A."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao ligar mais um resistor em paralelo a uma associação, a resistência equivalente:",
+   "alternativas": [
+    "aumenta",
+    "não se altera",
+    "diminui",
+    "fica igual a zero"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um conjunto de lâmpadas ligadas em série, uma delas queima. O que acontece?",
+   "alternativas": [
+    "Só ela apaga",
+    "As outras brilham mais",
+    "Nada muda",
+    "Todas apagam, porque o circuito é interrompido"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os aparelhos de uma casa são ligados em paralelo, e não em série?",
+   "linhas": 3,
+   "resposta": "Em paralelo, cada aparelho recebe a tensão completa da rede e funciona de forma independente: ligar, desligar ou queimar um aparelho não interrompe os outros. Em série, a tensão seria dividida e, se um aparelho fosse desligado, todos parariam."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com três resistores de 10 Ω, monte uma associação mista e calcule a resistência equivalente.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplos: dois em paralelo (5 Ω) em série com o terceiro dão 15 Ω; dois em série (20 Ω) em paralelo com o terceiro dão 200 ÷ 30, cerca de 6,7 Ω."
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "id": "k10-cie-02",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 1ª série EM",
+ "titulo": "Química: matéria, propriedades e estados físicos",
+ "resumo": "Identificar propriedades da matéria, os estados físicos e as mudanças de estado, e prever o estado de uma substância pela temperatura.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT307"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Matéria é tudo o que tem massa e ocupa lugar no espaço. Algumas propriedades são gerais, como massa e volume. Outras são específicas e ajudam a identificar uma substância, como densidade, ponto de fusão (PF) e ponto de ebulição (PE). Para saber o estado de uma substância, compare a temperatura com o PF e o PE. Exemplo: ao nível do mar, a água tem PF = 0 °C e PE = 100 °C; a 25 °C, ela está entre os dois, então é líquida."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Substâncias fictícias, ao nível do mar",
+   "cab": [
+    "Substância",
+    "PF (°C)",
+    "PE (°C)"
+   ],
+   "linhas": [
+    [
+     "A",
+     "−10",
+     "80"
+    ],
+    [
+     "B",
+     "120",
+     "300"
+    ],
+    [
+     "C",
+     "−180",
+     "−40"
+    ],
+    [
+     "D",
+     "30",
+     "210"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é matéria?",
+   "alternativas": [
+    "Tudo o que pode ser visto",
+    "Somente o que é sólido",
+    "Tudo o que tem massa e ocupa lugar no espaço",
+    "Tudo o que tem cor e cheiro"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se chama a passagem do estado sólido para o líquido?",
+   "linha": true,
+   "resposta": "Fusão"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se chama a passagem do estado gasoso para o líquido?",
+   "linha": true,
+   "resposta": "Condensação (ou liquefação)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O gelo-seco passa direto do estado sólido para o gasoso. Esse processo se chama:",
+   "alternativas": [
+    "fusão",
+    "ebulição",
+    "solidificação",
+    "sublimação"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "A roupa secando no varal é um exemplo de:",
+   "alternativas": [
+    "ebulição",
+    "evaporação",
+    "condensação",
+    "fusão"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela, em que estado está a substância A a 25 °C?",
+   "alternativas": [
+    "Líquido",
+    "Sólido",
+    "Gasoso",
+    "Não é possível saber"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela, em que estado está a substância C a 25 °C?",
+   "linha": true,
+   "resposta": "Gasoso (25 °C está acima do PE, −40 °C)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela, em que estado está a substância D a 25 °C? E a 50 °C?",
+   "linha": true,
+   "resposta": "Sólido a 25 °C (abaixo do PF) e líquido a 50 °C (entre o PF e o PE)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas é uma propriedade específica, que ajuda a identificar uma substância?",
+   "alternativas": [
+    "Massa",
+    "Volume",
+    "Densidade",
+    "Extensão"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um objeto de 135 g ocupa 50 cm³. Qual é a sua densidade?",
+   "linha": true,
+   "resposta": "2,7 g/cm³"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um objeto com densidade de 0,9 g/cm³ é colocado em água (densidade de 1,0 g/cm³). O que acontece?",
+   "alternativas": [
+    "Ele flutua",
+    "Ele afunda",
+    "Ele se dissolve",
+    "Ele afunda e depois sobe sozinho"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Enquanto uma substância pura está derretendo, a sua temperatura:",
+   "alternativas": [
+    "aumenta sem parar",
+    "diminui",
+    "permanece constante",
+    "varia ao acaso"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a água ferve a uma temperatura menor que 100 °C no alto de montanhas?",
+   "linha": true,
+   "resposta": "Porque lá a pressão atmosférica é menor."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença entre evaporação e ebulição?",
+   "linhas": 3,
+   "resposta": "A evaporação é lenta, ocorre só na superfície do líquido e em várias temperaturas. A ebulição é rápida, ocorre em todo o líquido, com formação de bolhas, e na temperatura de ebulição."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que aparecem gotas de água do lado de fora de um copo com água gelada?",
+   "linhas": 2,
+   "resposta": "Porque o vapor de água do ar, ao encostar na superfície fria do copo, perde calor e se condensa, formando gotas."
+  }
+ ]
+}

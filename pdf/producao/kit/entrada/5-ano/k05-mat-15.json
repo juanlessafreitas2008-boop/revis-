@@ -1,0 +1,164 @@
+{
+ "id": "k05-mat-15",
+ "colecao": "Kit de atividades",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Porcentagem: 10%, 25%, 50%, 75% e 100%",
+ "resumo": "Entender o que é porcentagem e calcular 10%, 25%, 50%, 75% e 100% de uma quantidade.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF05MA06"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Porcentagem é uma forma de dizer quantas partes em 100. O símbolo % se lê \"por cento\". 50% quer dizer 50 em cada 100, ou seja, a metade. Algumas porcentagens são fáceis de calcular porque viram frações simples. Exemplo: 25% de 80. Como 25% é a quarta parte, fazemos 80 ÷ 4 = 20."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Porcentagens e frações",
+   "cab": [
+    "Porcentagem",
+    "Fração",
+    "Como calcular",
+    "Exemplo com 200"
+   ],
+   "linhas": [
+    [
+     "10%",
+     "1/10 (décima parte)",
+     "dividir por 10",
+     "20"
+    ],
+    [
+     "25%",
+     "1/4 (quarta parte)",
+     "dividir por 4",
+     "50"
+    ],
+    [
+     "50%",
+     "1/2 (metade)",
+     "dividir por 2",
+     "100"
+    ],
+    [
+     "75%",
+     "3/4 (três quartos)",
+     "dividir por 4 e multiplicar por 3",
+     "150"
+    ],
+    [
+     "100%",
+     "1 (o inteiro)",
+     "é o próprio número",
+     "200"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Calculando 75%"
+  },
+  {
+   "t": "passos",
+   "titulo": "Como calcular 75% de 40",
+   "itens": [
+    "75% é o mesmo que 3/4.",
+    "Divida por 4: 40 ÷ 4 = 10. Isso é 25%.",
+    "Multiplique por 3: 10 x 3 = 30.",
+    "Então 75% de 40 é 30."
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Usando o 10% para outras porcentagens",
+   "paragrafos": [
+    "Sabendo 10%, fica fácil achar 20%, 30% e outras: basta multiplicar. 10% de 150 é 15. Então 20% de 150 é 15 x 2 = 30.",
+    "Na calculadora, também podemos dividir por 100 e multiplicar pelo número da porcentagem."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 50% de 120?",
+   "alternativas": [
+    "50",
+    "60",
+    "12",
+    "70"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 10% de 350?",
+   "linha": true,
+   "resposta": "35"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 25% de 64?",
+   "linha": true,
+   "resposta": "16"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 75% de 40?",
+   "linha": true,
+   "resposta": "30"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 100% de 87?",
+   "alternativas": [
+    "100",
+    "1",
+    "87",
+    "187"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "25% corresponde a qual fração?",
+   "alternativas": [
+    "1/4",
+    "1/25",
+    "2/5",
+    "1/2"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma turma tem 40 alunos, e 75% deles foram ao passeio. Quantos alunos foram?",
+   "linha": true,
+   "resposta": "30 alunos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa pesquisa com 200 alunos, 25% preferem vôlei. Quantos alunos preferem vôlei?",
+   "alternativas": [
+    "25",
+    "75",
+    "100",
+    "50"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique como calcular 20% de 150 usando o valor de 10%.",
+   "linhas": 2,
+   "resposta": "10% de 150 é 15 (150 ÷ 10). 20% é o dobro: 15 x 2 = 30."
+  },
+  {
+   "t": "questao",
+   "enunciado": "É verdade que 50% de 80 é igual a 25% de 160? Mostre as contas.",
+   "linhas": 2,
+   "resposta": "Sim. 50% de 80 = 40 e 25% de 160 = 40."
+  }
+ ]
+}

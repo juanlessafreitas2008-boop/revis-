@@ -1,0 +1,166 @@
+{
+ "id": "k06-geo-10",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Geografia",
+ "faixa": "Geografia · 6º ano",
+ "titulo": "Escala: medindo distâncias no mapa",
+ "resumo": "Usar escalas numéricas e gráficas para calcular distâncias reais a partir de medidas feitas em mapas e plantas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF06GE08"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A escala mostra quantas vezes o espaço real foi reduzido para caber no mapa. Na escala numérica 1 : 100 000, cada 1 cm no mapa vale 100 000 cm no real, ou seja, 1 km (lembre: 1 km = 100 000 cm). Na escala gráfica, um segmento de reta mostra a distância real que cada pedaço representa. Exemplo: em um mapa de escala 1 : 500 000, duas cidades estão a 4 cm uma da outra. A distância real é 4 × 500 000 = 2 000 000 cm, que são 20 km."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Escalas e o que 1 cm representa",
+   "cab": [
+    "Escala",
+    "1 cm no mapa equivale a"
+   ],
+   "linhas": [
+    [
+     "1 : 100",
+     "1 m"
+    ],
+    [
+     "1 : 50 000",
+     "500 m"
+    ],
+    [
+     "1 : 100 000",
+     "1 km"
+    ],
+    [
+     "1 : 1 000 000",
+     "10 km"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mapa de escala 1 : 100 000, quanto vale 1 cm na realidade?",
+   "alternativas": [
+    "100 m",
+    "1 km",
+    "10 km",
+    "100 km"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mapa de escala 1 : 100 000, duas praias estão a 6 cm uma da outra. Qual é a distância real?",
+   "linha": true,
+   "resposta": "6 km"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mapa de escala 1 : 1 000 000, a distância entre duas cidades é de 3,5 cm. Qual é a distância real?",
+   "linha": true,
+   "resposta": "35 km"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mapa de escala 1 : 50 000, um caminho mede 8 cm. Qual é a distância real?",
+   "alternativas": [
+    "400 m",
+    "4 km",
+    "40 km",
+    "8 km"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma escala gráfica, cada 1 cm representa 20 km. Se duas cidades estão a 7 cm no mapa, qual é a distância real?",
+   "linha": true,
+   "resposta": "140 km"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas cidades ficam a 30 km uma da outra. Em um mapa de escala 1 : 500 000, quantos centímetros as separam?",
+   "alternativas": [
+    "3 cm",
+    "15 cm",
+    "6 cm",
+    "60 cm"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas escalas mostra mais detalhes de uma área pequena, como um bairro?",
+   "alternativas": [
+    "1 : 10 000",
+    "1 : 1 000 000",
+    "1 : 50 000 000",
+    "1 : 100 000 000"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um mapa-múndi e um mapa de bairro foram desenhados em folhas do mesmo tamanho. Qual deles precisa de uma escala que reduz mais o espaço real? Por quê?",
+   "linhas": 2,
+   "resposta": "O mapa-múndi, porque representa uma área muito maior (o mundo inteiro) no mesmo espaço de papel."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a escala gráfica continua correta mesmo se o mapa for ampliado ou reduzido em uma copiadora?",
+   "linhas": 2,
+   "resposta": "Porque o segmento da escala gráfica é ampliado ou reduzido junto com o mapa, mantendo a mesma proporção."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mapa de escala 1 : 25 000, quanto vale 1 cm na realidade?",
+   "linha": true,
+   "resposta": "250 m"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na planta de uma casa, de escala 1 : 100, um quarto mede 4 cm por 3 cm. Quais são as medidas reais do quarto?",
+   "alternativas": [
+    "40 m por 30 m",
+    "4 m por 3 m",
+    "40 cm por 30 cm",
+    "400 m por 300 m"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mapa de escala 1 : 2 000 000, duas cidades estão a 12 cm uma da outra. Qual é a distância real? Um carro a 80 km por hora levaria quanto tempo para percorrê-la?",
+   "linhas": 3,
+   "resposta": "12 × 2 000 000 = 24 000 000 cm = 240 km. A 80 km por hora, levaria 3 horas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se lê a escala 1 : 250 000?",
+   "linha": true,
+   "resposta": "1 cm no mapa corresponde a 250 000 cm na realidade, ou seja, 2,5 km."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma escala gráfica mostra que 2 cm equivalem a 50 km. Qual é a distância real entre dois pontos que estão a 5 cm no mapa?",
+   "alternativas": [
+    "100 km",
+    "250 km",
+    "75 km",
+    "125 km"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que todo mapa deve ter uma escala?",
+   "linhas": 2,
+   "resposta": "Porque a escala informa quanto o espaço real foi reduzido, permitindo calcular as distâncias e os tamanhos verdadeiros."
+  }
+ ]
+}

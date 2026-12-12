@@ -1,0 +1,181 @@
+{
+ "id": "k10-cie-16",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 1ª série EM",
+ "titulo": "Biologia: membrana plasmática e transportes",
+ "resumo": "Conhecer a estrutura da membrana plasmática e os tipos de transporte entre a célula e o meio, como difusão, osmose e transporte ativo.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT202"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A membrana plasmática envolve a célula e é formada por uma dupla camada de fosfolipídios com proteínas espalhadas. Ela tem permeabilidade seletiva: escolhe o que entra e o que sai. No transporte passivo não há gasto de energia, e as substâncias vão do meio mais concentrado para o menos concentrado. No transporte ativo, a célula gasta energia (ATP) para levar substâncias no sentido contrário. Exemplo de transporte passivo: o gás oxigênio entra nas células por difusão."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Tipos de transporte",
+   "cab": [
+    "Tipo",
+    "Gasta energia?",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "Difusão simples",
+     "Não",
+     "entrada de O₂ e saída de CO₂"
+    ],
+    [
+     "Difusão facilitada",
+     "Não, mas usa proteínas da membrana",
+     "entrada de glicose em muitas células"
+    ],
+    [
+     "Osmose",
+     "Não",
+     "passagem de água através da membrana"
+    ],
+    [
+     "Transporte ativo",
+     "Sim",
+     "bomba de sódio e potássio"
+    ],
+    [
+     "Endocitose e exocitose",
+     "Sim",
+     "glóbulo branco englobando uma bactéria"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "De que é formada a membrana plasmática?",
+   "linha": true,
+   "resposta": "De uma dupla camada de fosfolipídios com proteínas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que significa dizer que a membrana tem permeabilidade seletiva?",
+   "alternativas": [
+    "Que deixa passar tudo",
+    "Que controla o que entra e o que sai da célula",
+    "Que não deixa passar nada",
+    "Que só deixa sair água"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é osmose?",
+   "alternativas": [
+    "A passagem de soluto do meio menos concentrado para o mais concentrado",
+    "O englobamento de partículas grandes",
+    "A passagem de água através de uma membrana, do meio menos concentrado para o mais concentrado",
+    "O gasto de energia para levar íons"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que acontece com uma hemácia colocada em água pura?",
+   "linha": true,
+   "resposta": "Ela recebe água por osmose, incha e pode se romper."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que acontece com uma hemácia colocada em uma solução muito salgada?",
+   "alternativas": [
+    "Ela incha",
+    "Ela murcha, porque perde água",
+    "Ela não se altera",
+    "Ela se divide"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual tipo de transporte gasta energia da célula?",
+   "alternativas": [
+    "Difusão simples",
+    "Osmose",
+    "Difusão facilitada",
+    "Transporte ativo"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dê um exemplo de transporte ativo.",
+   "linha": true,
+   "resposta": "A bomba de sódio e potássio."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como o gás oxigênio entra nas células?",
+   "alternativas": [
+    "Por difusão simples",
+    "Por transporte ativo",
+    "Por fagocitose",
+    "Por exocitose"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é fagocitose?",
+   "linha": true,
+   "resposta": "É o englobamento de partículas grandes pela célula, como um glóbulo branco englobando uma bactéria."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma salada de alface temperada com sal murcha depois de algum tempo. Que processo explica isso?",
+   "alternativas": [
+    "Fagocitose",
+    "Exocitose",
+    "Osmose",
+    "Transporte ativo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença entre a difusão simples e a difusão facilitada?",
+   "linha": true,
+   "resposta": "Na facilitada, a substância atravessa a membrana com a ajuda de proteínas transportadoras; na simples, passa direto pela membrana."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um meio é hipertônico em relação a uma célula quando:",
+   "alternativas": [
+    "tem menos soluto que a célula",
+    "tem a mesma concentração da célula",
+    "não tem água",
+    "tem mais soluto dissolvido que a célula"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é exocitose?",
+   "linha": true,
+   "resposta": "É a eliminação de substâncias para fora da célula por meio de vesículas que se fundem à membrana."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Salgar a carne, como no preparo da carne de sol e do charque, ajuda a conservá-la. Explique por quê, usando a osmose.",
+   "linhas": 3,
+   "resposta": "O sal deixa o meio hipertônico. A água sai das células da carne e dos micro-organismos por osmose. Com pouca água disponível, os micro-organismos não conseguem se multiplicar, e a carne demora a estragar."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o transporte ativo precisa de energia, e o transporte passivo não?",
+   "linhas": 2,
+   "resposta": "Porque no transporte ativo a substância é levada do meio menos concentrado para o mais concentrado, contra a tendência natural. No passivo, ela vai a favor dessa tendência, sem gasto de energia."
+  }
+ ]
+}

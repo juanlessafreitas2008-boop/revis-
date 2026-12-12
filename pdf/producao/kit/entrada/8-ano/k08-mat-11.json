@@ -1,0 +1,156 @@
+{
+ "id": "k08-mat-11",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Equações do 2º grau do tipo ax² = b",
+ "resumo": "Resolver equações do tipo ax² = b, reconhecer quando há duas, uma ou nenhuma solução real e aplicá-las em problemas de área.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08MA09"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Na equação x² = 25, procuramos números que, elevados ao quadrado, dão 25. São dois: 5 e -5, porque 5² = 25 e (-5)² = 25. Em ax² = b, primeiro dividimos por a e depois tiramos a raiz. Exemplo: 3x² = 48, então x² = 16 e x = 4 ou x = -4. Se x² der um número negativo, como x² = -9, não há solução real, pois nenhum número real ao quadrado dá negativo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: x² = 49",
+   "linha": true,
+   "resposta": "x = 7 ou x = -7"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são as soluções de x² = 81?",
+   "alternativas": [
+    "9 apenas",
+    "9 e -9",
+    "40,5 e -40,5",
+    "81 e -81"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são as soluções de 2x² = 50?",
+   "alternativas": [
+    "5 e -5",
+    "25 e -25",
+    "5 apenas",
+    "10 e -10"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 5x² = 80",
+   "linha": true,
+   "resposta": "x = 4 ou x = -4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: x² - 36 = 0",
+   "linha": true,
+   "resposta": "x = 6 ou x = -6"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que se pode dizer da equação x² = -4?",
+   "alternativas": [
+    "Tem solução x = -2",
+    "Não tem solução real",
+    "Tem soluções 2 e -2",
+    "Tem solução x = 0"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a solução de 3x² = 0?",
+   "alternativas": [
+    "x = 3",
+    "x = 3 ou x = -3",
+    "Não tem solução",
+    "x = 0"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 4x² - 9 = 0",
+   "linha": true,
+   "resposta": "x = 3/2 ou x = -3/2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são as soluções de x²/2 = 32?",
+   "alternativas": [
+    "4 e -4",
+    "8 e -8",
+    "16 e -16",
+    "64 e -64"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um terreno quadrado tem 225 m² de área. Quanto mede o lado?",
+   "linha": true,
+   "resposta": "15 m"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na questão anterior, a equação x² = 225 tem duas soluções, 15 e -15. Por que usamos só uma delas?",
+   "linhas": 2,
+   "resposta": "Porque x é a medida de um lado, e uma medida de comprimento não pode ser negativa. Por isso descartamos -15."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O triplo do quadrado de um número é 75. Que número pode ser esse?",
+   "alternativas": [
+    "25 ou -25",
+    "5 ou -5",
+    "5 apenas",
+    "15 ou -15"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A área de um círculo é A = π · r². Usando π = 3,14, qual é o raio de um círculo com área de 50,24 cm²?",
+   "linha": true,
+   "resposta": "4 cm (r² = 16)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um terreno retangular tem comprimento igual ao dobro da largura e área de 288 m². Quais são suas medidas?",
+   "linha": true,
+   "resposta": "Largura 12 m e comprimento 24 m (2x² = 288, x² = 144)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Desprezando a resistência do ar, a distância de queda de um objeto pode ser aproximada por d = 5t², com d em metros e t em segundos. Em quanto tempo um objeto cai 80 m?",
+   "alternativas": [
+    "16 segundos",
+    "8 segundos",
+    "4 segundos",
+    "2 segundos"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas equações tem duas soluções reais diferentes?",
+   "alternativas": [
+    "x² = 10",
+    "x² = -10",
+    "x² = 0",
+    "2x² = -8"
+   ],
+   "correta": 0
+  }
+ ]
+}

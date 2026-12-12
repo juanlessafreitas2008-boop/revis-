@@ -1,0 +1,199 @@
+{
+ "id": "k04-mat-26",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Área na malha quadriculada",
+ "resumo": "Medir e comparar áreas contando quadradinhos e metades, percebendo que figuras diferentes podem ter a mesma área.",
+ "tipo": "lista",
+ "bncc": [
+  "EF04MA21"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A área mostra o tamanho da superfície que uma figura ocupa. Na malha quadriculada, medimos a área contando quantos quadradinhos cobrem a figura. Duas metades de quadradinho formam um quadradinho inteiro. Num retângulo, podemos multiplicar: um retângulo de 4 quadradinhos de comprimento por 3 de largura tem área de 4 × 3 = 12 quadradinhos. Figuras com formas diferentes podem ter a mesma área."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Figura A (cada X é um quadradinho)",
+   "cab": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "linhas": [
+    [
+     "X",
+     "X",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X"
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Figura B (cada X é um quadradinho)",
+   "cab": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "linhas": [
+    [
+     "X",
+     "X",
+     "",
+     ""
+    ],
+    [
+     "X",
+     "X",
+     "",
+     ""
+    ],
+    [
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos quadradinhos formam a Figura A?",
+   "linha": true,
+   "resposta": "12 quadradinhos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos quadradinhos formam a Figura B?",
+   "linha": true,
+   "resposta": "8 quadradinhos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual figura tem a maior área?",
+   "alternativas": [
+    "A Figura B",
+    "As duas têm a mesma área",
+    "A Figura A",
+    "Não dá para saber"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área de um retângulo de 5 quadradinhos por 2 quadradinhos?",
+   "alternativas": [
+    "7 quadradinhos",
+    "10 quadradinhos",
+    "14 quadradinhos",
+    "12 quadradinhos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área de um quadrado com 4 quadradinhos de lado?",
+   "linha": true,
+   "resposta": "16 quadradinhos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma figura é formada por 6 quadradinhos inteiros e 4 metades de quadradinho. Qual é a sua área?",
+   "alternativas": [
+    "10 quadradinhos",
+    "6 quadradinhos",
+    "8 quadradinhos",
+    "7 quadradinhos"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas metades de quadradinho formam quanto?",
+   "linha": true,
+   "resposta": "Um quadradinho inteiro."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes retângulos tem a mesma área que um retângulo de 6 por 2 quadradinhos?",
+   "alternativas": [
+    "6 por 3",
+    "5 por 2",
+    "7 por 2",
+    "4 por 3"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O chão de uma cozinha foi coberto com pisos quadrados, em 8 fileiras de 9 pisos. Quantos pisos foram usados?",
+   "alternativas": [
+    "17",
+    "72",
+    "64",
+    "81"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um retângulo tem 3 quadradinhos de comprimento e 2 de largura. Qual é a sua área? E o seu perímetro, contando os lados dos quadradinhos?",
+   "linha": true,
+   "resposta": "Área: 6 quadradinhos. Perímetro: 10 lados de quadradinho."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A área de uma figura mede:",
+   "alternativas": [
+    "o contorno da figura",
+    "a superfície que a figura ocupa",
+    "a altura da figura",
+    "o peso da figura"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo ocupa exatamente a metade de um retângulo de 4 por 2 quadradinhos. Qual é a área do triângulo?",
+   "linha": true,
+   "resposta": "4 quadradinhos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Compare um quadrado de 3 por 3 quadradinhos com um retângulo de 9 por 1 quadradinhos.",
+   "alternativas": [
+    "O quadrado tem área maior",
+    "O retângulo tem área maior",
+    "Os dois têm a mesma área",
+    "Não dá para comparar"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva as medidas de dois retângulos diferentes que tenham, cada um, área de 24 quadradinhos.",
+   "linhas": 2,
+   "resposta": "Dois entre: 4 por 6, 3 por 8, 2 por 12, 1 por 24."
+  }
+ ]
+}

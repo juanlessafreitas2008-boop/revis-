@@ -1,0 +1,172 @@
+{
+ "id": "k06-mat-22",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Perímetro, área, ampliação e planta baixa",
+ "resumo": "Calcular perímetros e áreas de retângulos, quadrados e triângulos, perceber o que muda ao ampliar um quadrado e interpretar uma planta baixa.",
+ "tipo": "lista",
+ "bncc": [
+  "EF06MA29",
+  "EF06MA28"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Perímetro é a medida do contorno, a soma de todos os lados. Área é a medida da superfície, quantos quadradinhos de 1 unidade cabem na figura. Num retângulo, a área é o número de linhas vezes o de colunas de quadradinhos. Exemplo: um quadrado de lado 2 cm tem perímetro 8 cm e área 4 cm². Se o lado dobrar para 4 cm, o perímetro dobra (16 cm), mas a área fica 4 vezes maior (16 cm²). A planta baixa é um desenho da casa vista de cima."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Planta baixa de uma casa: medidas dos cômodos retangulares",
+   "cab": [
+    "Cômodo",
+    "Comprimento",
+    "Largura"
+   ],
+   "linhas": [
+    [
+     "Sala",
+     "5 m",
+     "4 m"
+    ],
+    [
+     "Quarto",
+     "3 m",
+     "3 m"
+    ],
+    [
+     "Cozinha",
+     "4 m",
+     "2,5 m"
+    ],
+    [
+     "Banheiro",
+     "2 m",
+     "1,5 m"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o perímetro de um quadrado com lado de 6 cm?",
+   "linha": true,
+   "resposta": "24 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área de um quadrado com lado de 6 cm?",
+   "linha": true,
+   "resposta": "36 cm²"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o lado desse quadrado dobrar, passando a 12 cm, o que acontece com o perímetro?",
+   "alternativas": [
+    "Continua 24 cm",
+    "Dobra: 48 cm",
+    "Fica 4 vezes maior: 96 cm",
+    "Aumenta 6 cm: 30 cm"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "E o que acontece com a área quando o lado passa de 6 cm para 12 cm?",
+   "alternativas": [
+    "Dobra: 72 cm²",
+    "Continua 36 cm²",
+    "Triplica: 108 cm²",
+    "Fica 4 vezes maior: 144 cm²"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o lado de um quadrado for multiplicado por 3, quantas vezes maior fica a área?",
+   "linha": true,
+   "resposta": "9 vezes maior"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela planta baixa, qual é a área da sala?",
+   "linha": true,
+   "resposta": "20 m²"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área da cozinha?",
+   "alternativas": [
+    "6,5 m²",
+    "10 m²",
+    "13 m²",
+    "8 m²"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos metros de rodapé são necessários para contornar todo o quarto (sem descontar a porta)?",
+   "linha": true,
+   "resposta": "12 m"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual cômodo tem a maior área?",
+   "alternativas": [
+    "Quarto",
+    "Cozinha",
+    "Sala",
+    "Banheiro"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O piso para a sala custa R$ 40 o metro quadrado. Quanto será gasto para cobrir toda a sala?",
+   "linha": true,
+   "resposta": "R$ 800 (20 × 40)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Somando os quatro cômodos, qual é a área total?",
+   "linha": true,
+   "resposta": "42 m² (20 + 9 + 10 + 3)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um retângulo de 6 cm por 4 cm foi cortado ao meio por uma diagonal, formando dois triângulos iguais. Qual é a área de cada triângulo?",
+   "alternativas": [
+    "12 cm²",
+    "24 cm²",
+    "10 cm²",
+    "20 cm²"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um retângulo de 2 por 3 quadradinhos foi ampliado numa malha, dobrando a medida dos lados. Quais são as novas medidas? Quantas vezes a área aumentou?",
+   "linhas": 2,
+   "resposta": "Novas medidas: 4 por 6 quadradinhos. A área passou de 6 para 24 quadradinhos, ficou 4 vezes maior."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é uma planta baixa?",
+   "alternativas": [
+    "Um desenho da casa vista de frente",
+    "Um desenho visto de cima, mostrando a divisão dos cômodos",
+    "Uma foto da fachada",
+    "Uma lista de materiais de construção"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dê as medidas de dois retângulos diferentes que tenham perímetro de 16 cm, mas áreas diferentes. Calcule as áreas.",
+   "linhas": 3,
+   "resposta": "Exemplo: 4 cm por 4 cm (área 16 cm²) e 2 cm por 6 cm (área 12 cm²). Há outras respostas."
+  }
+ ]
+}

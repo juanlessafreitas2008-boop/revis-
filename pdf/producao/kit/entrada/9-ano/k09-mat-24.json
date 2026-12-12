@@ -1,0 +1,173 @@
+{
+ "id": "k09-mat-24",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Gráficos que enganam e medidas de tendência central",
+ "resumo": "Identificar erros de leitura em gráficos, escolher o gráfico adequado e calcular média, mediana, moda e amplitude.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09MA21",
+  "EF09MA22"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Um gráfico pode enganar sem mentir nos números: se o eixo vertical começa em 90 em vez de 0, uma diferença pequena parece enorme. Desconfie também de gráfico sem fonte, sem data ou sem legenda. Para resumir dados, usamos a média (soma dividida pela quantidade), a mediana (valor do meio, com os dados em ordem), a moda (valor mais frequente) e a amplitude (maior menos menor). Exemplo: 3, 5, 5, 8, 9. Média 30 : 5 = 6, mediana 5, moda 5, amplitude 9 - 3 = 6."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Qual gráfico usar",
+   "cab": [
+    "Objetivo",
+    "Gráfico mais adequado"
+   ],
+   "linhas": [
+    [
+     "Comparar quantidades de categorias",
+     "Colunas ou barras"
+    ],
+    [
+     "Mostrar partes de um todo",
+     "Setores (pizza)"
+    ],
+    [
+     "Mostrar a evolução ao longo do tempo",
+     "Linhas"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um gráfico de colunas mostra as vendas de duas lojas: 92 e 96 unidades. O eixo vertical começa em 90. Que efeito isso causa?",
+   "alternativas": [
+    "Nenhum, o gráfico está perfeito",
+    "A diferença entre as lojas parece muito maior do que é",
+    "As duas colunas ficam iguais",
+    "As vendas parecem menores do que são"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que informações todo gráfico confiável deve trazer, além dos dados?",
+   "alternativas": [
+    "Somente cores bonitas",
+    "Somente o título",
+    "Fonte e data dos dados",
+    "O nome de quem desenhou"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual gráfico é o mais adequado para mostrar como o tempo livre de um aluno se divide entre atividades, em partes de um todo?",
+   "alternativas": [
+    "Setores",
+    "Linhas",
+    "Colunas agrupadas",
+    "Pictograma sem legenda"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual tipo de gráfico é o mais adequado para mostrar a temperatura de uma cidade ao longo dos 12 meses do ano?",
+   "linha": true,
+   "resposta": "Gráfico de linhas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a média dos valores 2, 5, 5, 6, 8 e 10.",
+   "linha": true,
+   "resposta": "6"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a mediana dos valores 2, 5, 5, 6, 8 e 10?",
+   "linha": true,
+   "resposta": "5,5 ((5 + 6) : 2)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a moda dos valores 2, 5, 5, 6, 8 e 10?",
+   "alternativas": [
+    "6",
+    "10",
+    "5",
+    "2"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a amplitude dos valores 2, 5, 5, 6, 8 e 10?",
+   "linha": true,
+   "resposta": "8"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um gráfico de setores, uma fatia representa 25% do total. Qual é o ângulo dessa fatia?",
+   "alternativas": [
+    "25°",
+    "45°",
+    "90°",
+    "180°"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma pesquisa com 200 pessoas, 40 escolheram vôlei. Que porcentagem isso representa e qual o ângulo do setor no gráfico?",
+   "linha": true,
+   "resposta": "20% e 72°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um pictograma mostra figuras de livros, mas não diz quanto vale cada figura. Qual é o problema?",
+   "alternativas": [
+    "Não há problema",
+    "Fica bonito demais",
+    "Não dá para saber quantos livros cada figura representa",
+    "O gráfico deveria ser de linhas"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um gráfico de setores mostra fatias de 40%, 35% e 35%. O que há de errado?",
+   "alternativas": [
+    "A soma dá 110%, mais que o total",
+    "Faltam cores",
+    "Os setores deveriam ser iguais",
+    "Nada, está correto"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os salários de uma pequena empresa inventada são R$ 1 500, R$ 1 500, R$ 1 600, R$ 1 700 e R$ 12 000. Qual medida representa melhor o salário típico?",
+   "alternativas": [
+    "A média, que é R$ 3 660",
+    "A mediana, que é R$ 1 600",
+    "A amplitude, que é R$ 10 500",
+    "O maior salário"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a média dos salários da questão anterior.",
+   "linha": true,
+   "resposta": "R$ 3 660,00 (18 300 : 5)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Você vai pesquisar o esporte favorito dos colegas da turma. Que gráfico usaria para apresentar o resultado e por quê?",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se gráfico de colunas ou barras (compara categorias) ou de setores (mostra partes do total), com título, fonte e data."
+  }
+ ]
+}

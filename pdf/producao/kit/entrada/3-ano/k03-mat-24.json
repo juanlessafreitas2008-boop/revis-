@@ -1,0 +1,176 @@
+{
+ "id": "k03-mat-24",
+ "colecao": "Kit de atividades",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Metro, centímetro e milímetro",
+ "resumo": "Medir e comparar comprimentos usando metro, centímetro e milímetro e escolher a unidade adequada.",
+ "tipo": "lista",
+ "bncc": [
+  "EF03MA17",
+  "EF03MA19"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para medir comprimentos usamos unidades. Com palmos ou passos, a medida muda de pessoa para pessoa, porque cada um tem um tamanho de palmo. Por isso usamos unidades padronizadas: o metro (m), o centímetro (cm) e o milímetro (mm). 1 metro tem 100 centímetros e 1 centímetro tem 10 milímetros. Usamos o metro para coisas grandes, como uma sala; o centímetro para coisas menores, como um lápis; e o milímetro para coisas bem pequenas, como uma formiga."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Unidades de comprimento",
+   "cab": [
+    "Unidade",
+    "Símbolo",
+    "Equivale a",
+    "Exemplo de uso"
+   ],
+   "linhas": [
+    [
+     "metro",
+     "m",
+     "100 cm",
+     "comprimento da sala"
+    ],
+    [
+     "centímetro",
+     "cm",
+     "10 mm",
+     "comprimento de um lápis"
+    ],
+    [
+     "milímetro",
+     "mm",
+     "a menor marquinha da régua",
+     "tamanho de uma formiga"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual instrumento é o mais adequado para medir o comprimento de um lápis?",
+   "alternativas": [
+    "Régua",
+    "Balança",
+    "Relógio",
+    "Copo medidor"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos centímetros tem 1 metro?",
+   "alternativas": [
+    "10",
+    "1 000",
+    "100",
+    "50"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos milímetros tem 1 centímetro?",
+   "linha": true,
+   "resposta": "10 mm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 2 metros = ___ centímetros",
+   "linha": true,
+   "resposta": "200"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 3 centímetros = ___ milímetros",
+   "linha": true,
+   "resposta": "30"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a unidade mais adequada para medir o comprimento de uma quadra de esportes?",
+   "alternativas": [
+    "Milímetro",
+    "Centímetro",
+    "Litro",
+    "Metro"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a unidade mais adequada para medir o tamanho de uma formiga?",
+   "alternativas": [
+    "Metro",
+    "Milímetro",
+    "Litro",
+    "Quilograma"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lia mediu a mesa com palmos e encontrou 8 palmos. O pai dela mediu a mesma mesa e encontrou 6 palmos. Por que as medidas foram diferentes?",
+   "alternativas": [
+    "Porque o palmo do pai é maior que o palmo de Lia",
+    "Porque a mesa encolheu",
+    "Porque o palmo de Lia é maior",
+    "Porque os dois contaram errado"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um lápis mede 15 cm e outro mede 9 cm. Quantos centímetros o primeiro tem a mais?",
+   "linha": true,
+   "resposta": "6 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Eu tinha uma fita de 1 metro e usei 35 cm. Quantos centímetros sobraram?",
+   "linha": true,
+   "resposta": "65 cm (100 - 35)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual comprimento é maior: 1 m ou 90 cm?",
+   "alternativas": [
+    "90 cm",
+    "São iguais",
+    "1 m",
+    "Não dá para comparar"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma porta tem 2 metros de altura. Um menino tem 130 cm. Quantos centímetros a porta é mais alta que o menino?",
+   "linha": true,
+   "resposta": "70 cm (200 - 130)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana juntou 3 pedaços de barbante de 25 cm cada um. Quantos centímetros ela tem? Quanto falta para completar 1 metro?",
+   "linhas": 2,
+   "resposta": "Ela tem 75 cm (3 × 25). Faltam 25 cm para 1 metro."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é uma boa estimativa para a altura de uma criança de 8 anos?",
+   "alternativas": [
+    "13 centímetros",
+    "13 metros",
+    "30 milímetros",
+    "1 metro e 30 centímetros"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique como usar a régua para medir corretamente o comprimento de uma borracha.",
+   "linhas": 2,
+   "resposta": "Colocar o zero da régua bem no começo da borracha e ler o número que fica no lugar onde a borracha termina."
+  }
+ ]
+}

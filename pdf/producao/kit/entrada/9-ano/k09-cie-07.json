@@ -1,0 +1,163 @@
+{
+ "id": "k09-cie-07",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 9º ano",
+ "titulo": "O espectro das radiações eletromagnéticas",
+ "resumo": "Classificar as radiações eletromagnéticas pela frequência e conhecer suas fontes e aplicações no dia a dia.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF09CI06"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "As ondas eletromagnéticas não precisam de meio material e, no vácuo, todas viajam à mesma velocidade, a da luz, cerca de 300 000 km por segundo. O que muda de uma para outra é a frequência. Organizadas da menor para a maior frequência, elas formam o espectro eletromagnético: ondas de rádio, micro-ondas, infravermelho, luz visível, ultravioleta, raios X e raios gama. Quanto maior a frequência, maior a energia da radiação. A luz visível é só uma pequena faixa desse espectro."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "O espectro, da menor para a maior frequência"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Radiações e usos",
+   "cab": [
+    "Radiação",
+    "Alguns usos e fontes"
+   ],
+   "linhas": [
+    [
+     "Ondas de rádio",
+     "Rádio, televisão, comunicação a distância"
+    ],
+    [
+     "Micro-ondas",
+     "Forno de micro-ondas, celular, internet sem fio"
+    ],
+    [
+     "Infravermelho",
+     "Controle remoto, câmeras térmicas, calor de objetos quentes"
+    ],
+    [
+     "Luz visível",
+     "Visão, iluminação, fotocélulas"
+    ],
+    [
+     "Ultravioleta",
+     "Vem do Sol; esterilização de materiais; causa bronzeamento e queimaduras"
+    ],
+    [
+     "Raios X",
+     "Radiografias e tomografias"
+    ],
+    [
+     "Raios gama",
+     "Tratamento de câncer, esterilização de materiais"
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Fotocélulas",
+   "paragrafos": [
+    "Fotocélulas são dispositivos que reagem à luz. Em muitos postes, uma fotocélula faz a lâmpada acender quando escurece e apagar quando amanhece. As células dos painéis solares transformam a luz em energia elétrica."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Cuidados",
+   "itens": [
+    "Radiações de alta frequência, como raios X e raios gama, são ionizantes: têm energia para danificar células, por isso a exposição deve ser controlada.",
+    "O ultravioleta do Sol pode queimar a pele e os olhos; protetor solar, chapéu e óculos com proteção ajudam.",
+    "Aparelhos devem ser usados conforme as orientações do fabricante."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O controle remoto da televisão costuma funcionar com qual radiação?",
+   "alternativas": [
+    "Raios X",
+    "Ultravioleta",
+    "Infravermelho",
+    "Raios gama"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que radiação o forno de micro-ondas usa para aquecer os alimentos?",
+   "linha": true,
+   "resposta": "Micro-ondas, que agitam as moléculas de água dos alimentos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Entre as radiações abaixo, qual tem a maior frequência?",
+   "alternativas": [
+    "Ondas de rádio",
+    "Luz visível",
+    "Infravermelho",
+    "Raios gama"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O protetor solar serve principalmente para proteger a pele de qual radiação?",
+   "alternativas": [
+    "Ultravioleta",
+    "Ondas de rádio",
+    "Micro-ondas",
+    "Infravermelho"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual radiação é usada para fazer radiografias dos ossos?",
+   "linha": true,
+   "resposta": "Raios X."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No vácuo, como são as velocidades das diferentes ondas eletromagnéticas?",
+   "alternativas": [
+    "As de rádio são as mais rápidas",
+    "Todas têm a mesma velocidade, a da luz",
+    "Os raios X são os mais lentos",
+    "Depende da cor"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a função da fotocélula em um poste de iluminação?",
+   "linha": true,
+   "resposta": "Acender a lâmpada quando escurece e apagá-la quando amanhece."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual sequência está em ordem crescente de frequência?",
+   "alternativas": [
+    "Raios X, luz visível, rádio",
+    "Rádio, micro-ondas, infravermelho, luz visível",
+    "Luz visível, rádio, raios gama",
+    "Micro-ondas, rádio, ultravioleta"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os técnicos de radiologia se protegem com aventais de chumbo ou saem da sala durante o exame de raio X?",
+   "linhas": 2,
+   "resposta": "Porque os raios X são radiações ionizantes, que em excesso podem danificar células. Como os técnicos trabalham com isso todos os dias, precisam limitar a exposição."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escolha uma radiação do espectro e cite uma vantagem do seu uso e um cuidado necessário.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: ultravioleta esteriliza materiais, mas em excesso queima a pele; raios X permitem ver ossos, mas a exposição deve ser controlada."
+  }
+ ]
+}

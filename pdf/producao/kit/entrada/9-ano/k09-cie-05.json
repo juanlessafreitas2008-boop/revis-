@@ -1,0 +1,171 @@
+{
+ "id": "k09-cie-05",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 9º ano",
+ "titulo": "Luz, cores primárias e a cor dos objetos",
+ "resumo": "Compreender a composição da luz branca, as cores primárias da luz e por que a cor de um objeto depende da luz que o ilumina.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09CI04"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A luz branca do Sol é uma mistura de várias cores, que podem ser separadas por um prisma ou por gotas de chuva, formando o arco-íris. As cores primárias da luz são vermelho, verde e azul: combinando essas três em diferentes quantidades, formamos todas as outras, e as três juntas formam o branco. Um objeto tem a cor da luz que ele reflete. Exemplo: uma maçã vermelha, sob luz branca, reflete o vermelho e absorve as outras cores. Sob luz azul, ela parece escura, quase preta."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Somando luzes coloridas",
+   "cab": [
+    "Luzes que se juntam",
+    "Cor resultante"
+   ],
+   "linhas": [
+    [
+     "Vermelho + verde",
+     "Amarelo"
+    ],
+    [
+     "Vermelho + azul",
+     "Magenta"
+    ],
+    [
+     "Verde + azul",
+     "Ciano"
+    ],
+    [
+     "Vermelho + verde + azul",
+     "Branco"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são as cores primárias da luz?",
+   "alternativas": [
+    "Vermelho, amarelo e azul",
+    "Vermelho, verde e azul",
+    "Amarelo, verde e roxo",
+    "Branco, preto e cinza"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que cor aparece quando juntamos luz vermelha e luz verde?",
+   "linha": true,
+   "resposta": "Amarelo"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que cor aparece quando juntamos luz verde e luz azul?",
+   "alternativas": [
+    "Ciano",
+    "Magenta",
+    "Amarelo",
+    "Laranja"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que cor se forma ao juntar as três cores primárias da luz?",
+   "linha": true,
+   "resposta": "Branco"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um papel branco, iluminado por luz branca, parece branco porque:",
+   "alternativas": [
+    "absorve todas as cores",
+    "emite luz própria",
+    "reflete só o azul",
+    "reflete todas as cores"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que acontece com a luz que atinge um objeto preto?",
+   "linha": true,
+   "resposta": "Ele absorve praticamente todas as cores e reflete muito pouca luz."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma camiseta verde é iluminada apenas por luz vermelha. Como ela aparece?",
+   "alternativas": [
+    "Verde",
+    "Amarela",
+    "Vermelha",
+    "Escura, quase preta"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma folha de papel vermelha é iluminada apenas por luz vermelha. Como ela aparece?",
+   "linha": true,
+   "resposta": "Vermelha"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando a luz branca atravessa um prisma e se separa em cores, o fenômeno é chamado de:",
+   "alternativas": [
+    "dispersão",
+    "condensação",
+    "fusão",
+    "evaporação"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O arco-íris se forma quando:",
+   "alternativas": [
+    "a luz do Sol é separada em cores pelas gotas de chuva",
+    "as nuvens são pintadas pelo vento",
+    "a Lua reflete as cores do mar",
+    "a luz atravessa o solo"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Olhando a tela de um celular com uma lupa, vemos pontinhos de quais cores?",
+   "linha": true,
+   "resposta": "Vermelho, verde e azul (as cores primárias da luz)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nas tintas e nas impressoras coloridas, as cores básicas usadas para misturar pigmentos são diferentes das da luz. Quais são elas?",
+   "alternativas": [
+    "Vermelho, verde e azul",
+    "Branco, cinza e preto",
+    "Ciano, magenta e amarelo",
+    "Laranja, roxo e verde"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma parede branca, uma lanterna com filtro vermelho e outra com filtro azul iluminam o mesmo ponto. Que cor aparece nesse ponto?",
+   "linha": true,
+   "resposta": "Magenta"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que roupas pretas esquentam mais ao sol do que roupas brancas?",
+   "linhas": 2,
+   "resposta": "Porque o preto absorve quase toda a luz que recebe e essa energia vira calor. O branco reflete a maior parte da luz e por isso esquenta menos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Planeje um experimento simples para mostrar que a cor de um objeto depende da cor da luz que o ilumina. Diga o material e o que você espera ver.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: em um quarto escuro, iluminar objetos de cores diferentes com lanternas cobertas por papel celofane vermelho, verde e azul. Espera-se que cada objeto mude de aparência, ficando escuro quando a luz não tem a cor que ele reflete."
+  }
+ ]
+}

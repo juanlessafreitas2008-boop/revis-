@@ -1,0 +1,186 @@
+{
+ "id": "k10-cie-05",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 1ª série EM",
+ "titulo": "Química: substâncias, misturas e separação",
+ "resumo": "Diferenciar substâncias simples e compostas, misturas homogêneas e heterogêneas, e escolher o método certo para separar os componentes de uma mistura.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT307"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma substância pura tem composição fixa. Ela é simples quando é formada por um só elemento químico, como o gás oxigênio (O₂), e composta quando tem dois ou mais elementos, como a água (H₂O). Uma mistura reúne duas ou mais substâncias. Se tem um só aspecto (uma fase), é homogênea, como água com sal dissolvido. Se tem duas ou mais fases, é heterogênea, como água e óleo. Para separar uma mistura, usamos as diferenças entre os componentes: tamanho, densidade, ponto de ebulição, magnetismo."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Alguns métodos de separação",
+   "cab": [
+    "Método",
+    "Separa",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "Filtração",
+     "sólido não dissolvido de um líquido",
+     "areia e água"
+    ],
+    [
+     "Decantação",
+     "componentes de densidades diferentes",
+     "água e óleo, com funil de separação"
+    ],
+    [
+     "Destilação simples",
+     "líquido de um sólido dissolvido",
+     "água e sal"
+    ],
+    [
+     "Destilação fracionada",
+     "líquidos com pontos de ebulição diferentes",
+     "frações do petróleo"
+    ],
+    [
+     "Separação magnética",
+     "material atraído por ímã",
+     "limalha de ferro e areia"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas é uma substância simples?",
+   "alternativas": [
+    "H₂O",
+    "CO₂",
+    "O₂",
+    "NaCl"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas é uma substância composta?",
+   "alternativas": [
+    "H₂O",
+    "O₂",
+    "N₂",
+    "Fe"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "A mistura de água e óleo é homogênea ou heterogênea?",
+   "linha": true,
+   "resposta": "Heterogênea, porque tem duas fases."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas é uma mistura homogênea?",
+   "alternativas": [
+    "Água e areia",
+    "Água com sal dissolvido",
+    "Água e óleo",
+    "Água e gelo com serragem"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas fases tem uma mistura de água, óleo e areia?",
+   "linha": true,
+   "resposta": "Três fases"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual método separa a areia da água?",
+   "alternativas": [
+    "Destilação",
+    "Filtração",
+    "Sublimação",
+    "Separação magnética"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual método permite obter água pura a partir de água salgada?",
+   "alternativas": [
+    "Filtração",
+    "Decantação",
+    "Destilação simples",
+    "Peneiração"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual método separa limalha de ferro misturada com areia?",
+   "linha": true,
+   "resposta": "Separação magnética (com um ímã)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual processo é usado nas refinarias para separar os componentes do petróleo?",
+   "alternativas": [
+    "Filtração",
+    "Catação",
+    "Peneiração",
+    "Destilação fracionada"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que equipamento de laboratório se usa para separar água e óleo?",
+   "linha": true,
+   "resposta": "O funil de separação (funil de decantação)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nas salinas, o sal é obtido da água do mar por:",
+   "alternativas": [
+    "evaporação da água",
+    "filtração",
+    "destilação fracionada",
+    "catação"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se chama o método de escolher com as mãos as pedrinhas que estão misturadas ao feijão?",
+   "linha": true,
+   "resposta": "Catação"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Durante a ebulição de uma mistura como água com sal, a temperatura:",
+   "alternativas": [
+    "permanece constante",
+    "vai variando",
+    "cai para zero",
+    "é sempre 100 °C"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No tratamento de água, há etapas de decantação e de filtração. Para que serve cada uma?",
+   "linhas": 3,
+   "resposta": "Na decantação, as partículas mais pesadas (os flocos de sujeira) se depositam no fundo do tanque. Na filtração, a água passa por camadas que retêm as partículas menores que sobraram."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Planeje como separar uma mistura de sal, areia e água, dizendo os métodos na ordem.",
+   "linhas": 3,
+   "resposta": "Primeiro, filtrar para reter a areia. Depois, evaporar ou destilar a água que passou pelo filtro; o sal fica no recipiente (na destilação, a água também é recuperada)."
+  }
+ ]
+}

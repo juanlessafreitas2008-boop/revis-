@@ -1,0 +1,165 @@
+{
+ "id": "k04-mat-01",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Números até 99 999: ler, escrever e comparar",
+ "resumo": "Ler, escrever, comparar e ordenar números naturais até a ordem das dezenas de milhar.",
+ "tipo": "lista",
+ "bncc": [
+  "EF04MA01"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Os números grandes são lidos em grupos de três algarismos, da direita para a esquerda. No número 45 302, o 4 está na ordem das dezenas de milhar, o 5 nas unidades de milhar, o 3 nas centenas, o 0 nas dezenas e o 2 nas unidades. Lemos: quarenta e cinco mil, trezentos e dois. Para comparar dois números com a mesma quantidade de algarismos, olhamos primeiro o algarismo da esquerda. Se forem iguais, passamos para o seguinte."
+  },
+  {
+   "t": "tabela",
+   "titulo": "O número 45 302 no quadro de ordens",
+   "cab": [
+    "Dezena de milhar",
+    "Unidade de milhar",
+    "Centena",
+    "Dezena",
+    "Unidade"
+   ],
+   "linhas": [
+    [
+     "4",
+     "5",
+     "3",
+     "0",
+     "2"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva por extenso o número 3 508.",
+   "linha": true,
+   "resposta": "três mil, quinhentos e oito"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva com algarismos: vinte e sete mil, quatrocentos e dez.",
+   "linha": true,
+   "resposta": "27 410"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se lê o número 60 045?",
+   "alternativas": [
+    "seiscentos e quarenta e cinco",
+    "seis mil e quarenta e cinco",
+    "sessenta mil e quarenta e cinco",
+    "sessenta mil, quatrocentos e cinco"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes é o maior número?",
+   "alternativas": [
+    "38 900",
+    "39 800",
+    "38 990",
+    "39 089"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes é o menor número?",
+   "alternativas": [
+    "12 450",
+    "12 540",
+    "12 504",
+    "12 405"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com > (maior que) ou < (menor que): 45 678 ___ 45 768",
+   "linha": true,
+   "resposta": "<"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva em ordem crescente (do menor para o maior): 9 870, 10 200, 9 087, 10 020.",
+   "linha": true,
+   "resposta": "9 087, 9 870, 10 020, 10 200"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o sucessor de 29 999 (o número que vem logo depois)?",
+   "alternativas": [
+    "30 000",
+    "29 998",
+    "30 999",
+    "39 999"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o antecessor de 50 000 (o número que vem logo antes)?",
+   "linha": true,
+   "resposta": "49 999"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No número 72 315, o algarismo 7 está na ordem das:",
+   "alternativas": [
+    "unidades de milhar",
+    "centenas",
+    "dezenas",
+    "dezenas de milhar"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um estádio recebeu 23 480 torcedores no sábado e 23 840 no domingo. Em qual dia foi mais gente?",
+   "alternativas": [
+    "No sábado",
+    "No domingo",
+    "Foi igual nos dois dias",
+    "Não dá para saber"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete a sequência: 15 000, 16 000, 17 000, ______, ______.",
+   "linha": true,
+   "resposta": "18 000 e 19 000"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O número 34 650 está entre:",
+   "alternativas": [
+    "34 000 e 34 500",
+    "35 000 e 35 500",
+    "34 500 e 35 000",
+    "33 500 e 34 000"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o maior número de cinco algarismos, todos diferentes?",
+   "linha": true,
+   "resposta": "98 765"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com os algarismos 4, 0, 7, 2 e 9, sem repetir nenhum, escreva o maior e o menor número de cinco algarismos. Lembre: um número não começa com zero.",
+   "linhas": 2,
+   "resposta": "Maior: 97 420. Menor: 20 479."
+  }
+ ]
+}

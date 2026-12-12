@@ -1,0 +1,174 @@
+{
+ "id": "k01-mat-11",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1º ano",
+ "titulo": "Quem é maior? Comparando números",
+ "resumo": "Comparar números de até dois algarismos, ordenar e usar a reta numérica.",
+ "tipo": "lista",
+ "bncc": [
+  "EF01MA05"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para saber qual número é MAIOR, olhamos primeiro as DEZENAS. Quem tem mais dezenas é maior. Se as dezenas forem iguais, olhamos as UNIDADES. Exemplo: 34 e 29. O 34 tem 3 dezenas e o 29 tem 2. Então 34 é MAIOR que 29. Na RETA NUMÉRICA, quanto mais à direita, maior o número."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Reta numérica de 10 a 20",
+   "cab": [
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20"
+   ],
+   "linhas": [
+    [
+     "|",
+     "|",
+     "|",
+     "|",
+     "|",
+     "|",
+     "|",
+     "|",
+     "|",
+     "|",
+     "|"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o MAIOR número?",
+   "alternativas": [
+    "15",
+    "21",
+    "9"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o MENOR número?",
+   "alternativas": [
+    "13",
+    "23",
+    "32"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número é MAIOR: 45 ou 54?",
+   "alternativas": [
+    "45",
+    "54",
+    "São iguais"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Entre 28 e 26, qual é o maior?",
+   "linha": true,
+   "resposta": "28"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Entre 40 e 14, qual é o menor?",
+   "linha": true,
+   "resposta": "14"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na reta numérica, qual número fica mais à DIREITA?",
+   "alternativas": [
+    "11",
+    "15",
+    "19"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na reta numérica, qual número fica mais à ESQUERDA?",
+   "alternativas": [
+    "10",
+    "17",
+    "20"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Coloque em ordem, do MENOR para o MAIOR: 18, 9, 30.",
+   "linha": true,
+   "resposta": "9, 18, 30"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Coloque em ordem, do MAIOR para o MENOR: 25, 52, 15.",
+   "linha": true,
+   "resposta": "52, 25, 15"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Caio tem 12 bolinhas de gude e Rosa tem 21. Quem tem MAIS?",
+   "alternativas": [
+    "Rosa",
+    "Caio",
+    "Têm igual"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número é maior que 30 e menor que 40?",
+   "alternativas": [
+    "29",
+    "35",
+    "43"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na reta numérica, qual número fica no meio entre 14 e 16?",
+   "linha": true,
+   "resposta": "15"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva um número MAIOR que 47 e MENOR que 50.",
+   "linha": true,
+   "resposta": "48 ou 49"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No jogo, Duda fez 17 pontos e Gael fez 17 pontos. O que aconteceu?",
+   "alternativas": [
+    "Duda venceu",
+    "Gael venceu",
+    "Empataram"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique como você sabe que 41 é maior que 39.",
+   "linhas": 2,
+   "resposta": "41 tem 4 dezenas e 39 tem só 3 dezenas."
+  }
+ ]
+}

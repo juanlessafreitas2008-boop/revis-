@@ -1,0 +1,153 @@
+{
+ "id": "k06-geo-11",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Geografia",
+ "faixa": "Geografia · 6º ano",
+ "titulo": "Curvas de nível, perfis e blocos-diagramas",
+ "resumo": "Ler curvas de nível, entender como se faz um perfil topográfico e conhecer blocos-diagramas, maquetes e mapas de altitude.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF06GE09"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para representar o relevo em um papel plano, usamos curvas de nível: linhas que ligam pontos de mesma altitude. Imagine um morro cortado em fatias horizontais a cada 100 metros e visto de cima: cada fatia vira uma linha fechada. Quando as curvas estão muito próximas, o terreno é íngreme; quando estão afastadas, a subida é suave. Exemplo: se as curvas de um morro marcam 100 m, 200 m, 300 m e 400 m, a diferença entre duas curvas seguidas, chamada equidistância, é de 100 m."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Do mapa para o \"corte\" do terreno"
+  },
+  {
+   "t": "passos",
+   "titulo": "Como fazer um perfil topográfico",
+   "itens": [
+    "Trace uma linha reta sobre o mapa com curvas de nível, atravessando o relevo.",
+    "Coloque uma tira de papel sobre essa linha e marque cada ponto onde ela cruza uma curva, anotando a altitude.",
+    "Desenhe um gráfico: na horizontal, as distâncias da tira; na vertical, as altitudes.",
+    "Marque os pontos no gráfico e ligue-os com uma linha. O desenho mostra o \"corte\" lateral do terreno, com subidas e descidas."
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Outras formas de representar o relevo"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Representações do relevo",
+   "cab": [
+    "Representação",
+    "O que é"
+   ],
+   "linhas": [
+    [
+     "Curvas de nível",
+     "Linhas que unem pontos de mesma altitude, vistas de cima"
+    ],
+    [
+     "Perfil topográfico",
+     "Desenho do terreno visto de lado, como um corte"
+    ],
+    [
+     "Bloco-diagrama",
+     "Desenho em três dimensões de um pedaço do terreno, mostrando a superfície e, às vezes, as camadas de rocha"
+    ],
+    [
+     "Maquete",
+     "Modelo em três dimensões, feito com materiais como papelão, isopor ou massa"
+    ],
+    [
+     "Mapa hipsométrico",
+     "Mapa que usa cores diferentes para cada faixa de altitude, por exemplo, verde para as partes baixas e marrom para as altas"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que são curvas de nível?",
+   "alternativas": [
+    "Linhas que mostram o caminho dos rios",
+    "Linhas que unem pontos de mesma altitude",
+    "Linhas que separam os países",
+    "Linhas que indicam estradas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mapa, as curvas de nível de uma encosta estão muito próximas umas das outras. Isso indica que o terreno é:",
+   "alternativas": [
+    "plano",
+    "íngreme",
+    "alagado",
+    "coberto de neve"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mapa, as curvas de nível marcam 100 m, 200 m, 300 m e 400 m. Qual é a equidistância entre elas?",
+   "linha": true,
+   "resposta": "100 m"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que mostra um perfil topográfico?",
+   "linha": true,
+   "resposta": "Mostra o terreno visto de lado, como um corte, com as subidas e descidas do relevo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um desenho em três dimensões de um pedaço do terreno, que mostra a superfície e as camadas de rocha, é chamado de:",
+   "alternativas": [
+    "bloco-diagrama",
+    "escala gráfica",
+    "rosa dos ventos",
+    "legenda"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um modelo do relevo feito com camadas de papelão ou isopor recortadas é uma:",
+   "alternativas": [
+    "planta baixa",
+    "fotografia aérea",
+    "maquete",
+    "escala numérica"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mapa hipsométrico, o que as cores representam?",
+   "linha": true,
+   "resposta": "As diferentes faixas de altitude do terreno."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um morro, as curvas de nível estão muito juntas no lado leste e bem afastadas no lado oeste. Por qual lado a subida é mais suave?",
+   "alternativas": [
+    "Pelo lado leste",
+    "Pelos dois lados igualmente",
+    "Não dá para saber",
+    "Pelo lado oeste"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite duas situações em que é útil conhecer o relevo por meio de curvas de nível e perfis.",
+   "linhas": 2,
+   "resposta": "Duas entre: planejar estradas e ferrovias; escolher onde plantar; evitar construir em encostas de risco; planejar trilhas; estudar por onde a água da chuva vai escorrer."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique, com suas palavras, como transformar as curvas de nível de um mapa em um perfil topográfico.",
+   "linhas": 3,
+   "resposta": "Traçar uma linha sobre o mapa, marcar numa tira de papel onde ela cruza cada curva e sua altitude, passar esses pontos para um gráfico de distância e altitude e ligar os pontos."
+  }
+ ]
+}

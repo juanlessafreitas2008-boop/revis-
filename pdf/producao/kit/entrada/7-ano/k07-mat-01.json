@@ -1,0 +1,181 @@
+{
+ "id": "k07-mat-01",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Múltiplos e divisores no dia a dia",
+ "resumo": "Reconhecer múltiplos e divisores, usar critérios de divisibilidade e resolver problemas de repartir e repetir.",
+ "tipo": "lista",
+ "bncc": [
+  "EF07MA01"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Um número é múltiplo de outro quando é o resultado da multiplicação desse outro por um número natural. Se a divisão de um número por outro é exata, com resto zero, dizemos que o segundo é divisor do primeiro. Exemplo: 6 × 4 = 24, então 24 é múltiplo de 6, e 6 é divisor de 24. Os divisores de 12 são 1, 2, 3, 4, 6 e 12. Um número com exatamente dois divisores, o 1 e ele mesmo, é chamado de número primo, como 2, 3, 5, 7 e 11."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Critérios de divisibilidade",
+   "cab": [
+    "Divisível por",
+    "Regra",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "2",
+     "Termina em 0, 2, 4, 6 ou 8",
+     "358"
+    ],
+    [
+     "3",
+     "A soma dos algarismos é divisível por 3",
+     "123 (1 + 2 + 3 = 6)"
+    ],
+    [
+     "5",
+     "Termina em 0 ou 5",
+     "745"
+    ],
+    [
+     "9",
+     "A soma dos algarismos é divisível por 9",
+     "621 (6 + 2 + 1 = 9)"
+    ],
+    [
+     "10",
+     "Termina em 0",
+     "1 930"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva todos os múltiplos de 7 que são maiores que 0 e menores que 40.",
+   "linha": true,
+   "resposta": "7, 14, 21, 28 e 35."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva todos os divisores de 18.",
+   "linha": true,
+   "resposta": "1, 2, 3, 6, 9 e 18."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes números é múltiplo de 9?",
+   "alternativas": [
+    "124",
+    "126",
+    "128",
+    "131"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O número 2 345 é divisível por:",
+   "alternativas": [
+    "2",
+    "3",
+    "5",
+    "10"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos divisores tem o número 36?",
+   "linha": true,
+   "resposta": "9 divisores: 1, 2, 3, 4, 6, 9, 12, 18 e 36."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes números é primo?",
+   "alternativas": [
+    "21",
+    "27",
+    "29",
+    "33"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva 60 como uma multiplicação de números primos.",
+   "linha": true,
+   "resposta": "60 = 2 × 2 × 3 × 5."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lucas quer guardar 48 bombons em caixas, todas com a mesma quantidade e sem sobrar nenhum. Qual quantidade por caixa NÃO é possível?",
+   "alternativas": [
+    "6",
+    "8",
+    "9",
+    "12"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ônibus passa no ponto a cada 15 minutos, a partir das 7h. Ele vai passar às 8h20? Explique.",
+   "linhas": 2,
+   "resposta": "Não. De 7h até 8h20 são 80 minutos, e 80 não é múltiplo de 15. O ônibus passa às 8h15 e depois às 8h30."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o menor número de três algarismos que é múltiplo de 8?",
+   "alternativas": [
+    "100",
+    "104",
+    "108",
+    "112"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma professora tem 30 alunos e quer formar grupos iguais, sem sobrar ninguém, com mais de 2 e menos de 10 alunos em cada grupo. De quantas formas diferentes ela pode fazer isso?",
+   "alternativas": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Encontre o único número entre 50 e 60 que é múltiplo de 2 e de 3 ao mesmo tempo.",
+   "linha": true,
+   "resposta": "54"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual afirmação é verdadeira?",
+   "alternativas": [
+    "Todo múltiplo de 2 é múltiplo de 4.",
+    "Todo número par é múltiplo de 6.",
+    "Todo múltiplo de 3 é ímpar.",
+    "Todo múltiplo de 4 é múltiplo de 2."
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que o número 1 é divisor de qualquer número natural.",
+   "linhas": 2,
+   "resposta": "Porque qualquer número dividido por 1 dá ele mesmo, com resto zero."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana diz que todo número divisível por 9 também é divisível por 3. Ela está certa? Justifique.",
+   "linhas": 3,
+   "resposta": "Sim. Como 9 = 3 × 3, um número que é 9 vezes outro também é 3 vezes o triplo desse outro, então a divisão por 3 é exata."
+  }
+ ]
+}

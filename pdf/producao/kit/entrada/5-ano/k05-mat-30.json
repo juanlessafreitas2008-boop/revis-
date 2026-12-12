@@ -1,0 +1,172 @@
+{
+ "id": "k05-mat-30",
+ "colecao": "Kit de atividades",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Chances e probabilidade",
+ "resumo": "Listar os resultados possíveis de um experimento, comparar chances e calcular probabilidades simples.",
+ "tipo": "lista",
+ "bncc": [
+  "EF05MA22",
+  "EF05MA23"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Em um experimento aleatório, não sabemos o resultado antes, mas podemos listar todos os resultados possíveis. Quando todos têm a mesma chance, a probabilidade de um resultado é a fração: resultados que queremos sobre o total de resultados. Exemplo: um dado comum tem 6 faces (1, 2, 3, 4, 5 e 6). A probabilidade de sair o 4 é 1/6. A de sair um número par (2, 4 ou 6) é 3/6, ou seja, 1/2."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Palavras da probabilidade",
+   "cab": [
+    "Palavra",
+    "Significado",
+    "Exemplo com um dado comum"
+   ],
+   "linhas": [
+    [
+     "Impossível",
+     "não pode acontecer",
+     "sair o número 7"
+    ],
+    [
+     "Pouco provável",
+     "tem pouca chance",
+     "sair o número 6"
+    ],
+    [
+     "Muito provável",
+     "tem muita chance",
+     "sair um número maior que 1"
+    ],
+    [
+     "Certo",
+     "vai acontecer com certeza",
+     "sair um número menor que 7"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são os resultados possíveis ao lançar uma moeda?",
+   "linha": true,
+   "resposta": "Cara ou coroa"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao lançar um dado comum, qual é a probabilidade de sair o número 5?",
+   "alternativas": [
+    "1/5",
+    "5/6",
+    "1/6",
+    "1/2"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao lançar um dado comum, qual é a probabilidade de sair um número par? Escreva a fração.",
+   "linha": true,
+   "resposta": "3/6, que é igual a 1/2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um saco tem 3 bolas vermelhas, 2 azuis e 5 verdes. Tirando uma bola sem olhar, que cor tem mais chance de sair?",
+   "alternativas": [
+    "Vermelha",
+    "Verde",
+    "Azul",
+    "Todas têm a mesma chance"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mesmo saco, qual é a probabilidade de tirar uma bola azul?",
+   "linha": true,
+   "resposta": "2/10, que é igual a 1/5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sair o número 7 em um dado comum é um resultado:",
+   "alternativas": [
+    "certo",
+    "muito provável",
+    "pouco provável",
+    "impossível"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sair um número menor que 7 em um dado comum é um resultado certo, provável ou impossível?",
+   "linha": true,
+   "resposta": "Certo"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma roleta está dividida em 4 partes iguais: amarela, azul, verde e vermelha. Qual é a probabilidade de parar no verde?",
+   "alternativas": [
+    "1/2",
+    "1/4",
+    "1/3",
+    "4/1"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Outra roleta tem metade azul, um quarto vermelho e um quarto branco. As três cores têm a mesma chance? Qual é a probabilidade de sair azul?",
+   "linhas": 2,
+   "resposta": "Não. O azul tem mais chance porque ocupa metade da roleta. A probabilidade de sair azul é 1/2."
+  },
+  {
+   "t": "questao",
+   "enunciado": "As letras da palavra BANANA foram escritas em 6 fichas iguais. Sorteando uma ficha, qual é a probabilidade de sair a letra A?",
+   "alternativas": [
+    "1/6",
+    "1/2",
+    "1/3",
+    "2/3"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os números de 1 a 10 foram escritos em papéis iguais e um foi sorteado. Qual é a probabilidade de sair um múltiplo de 3?",
+   "linha": true,
+   "resposta": "3/10 (podem sair 3, 6 ou 9)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas moedas são lançadas juntas. Escreva todos os resultados possíveis. Qual é a probabilidade de saírem duas caras?",
+   "linhas": 3,
+   "resposta": "Cara e cara, cara e coroa, coroa e cara, coroa e coroa. São 4 resultados, e a probabilidade de duas caras é 1/4."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um saco há 4 bolas brancas e 4 pretas. A chance de tirar uma bola branca é:",
+   "alternativas": [
+    "maior que a de tirar preta",
+    "menor que a de tirar preta",
+    "igual à de tirar preta",
+    "impossível"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Rafa lançou uma moeda e saiu cara 3 vezes seguidas. Ele disse: \"Agora vai sair coroa com certeza.\" Ele está certo? Explique.",
+   "linhas": 2,
+   "resposta": "Não. A moeda não lembra os resultados anteriores. Em cada lançamento, cara e coroa continuam com a mesma chance, 1/2."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Monte um saco com 10 bolinhas em que a probabilidade de tirar vermelha seja 3/10 e a de tirar azul seja 1/2. Quantas bolinhas de cada cor você colocaria?",
+   "linhas": 2,
+   "resposta": "3 vermelhas e 5 azuis. As outras 2 bolinhas são de outra cor."
+  }
+ ]
+}

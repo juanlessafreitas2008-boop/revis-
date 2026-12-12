@@ -1,0 +1,155 @@
+{
+ "id": "k06-mat-18",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Triângulos e quadriláteros",
+ "resumo": "Reconhecer polígonos, classificar triângulos pelos lados e pelos ângulos e identificar os principais quadriláteros e suas relações.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF06MA19",
+  "EF06MA20"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Polígono é uma figura plana fechada, formada por segmentos de reta que não se cruzam. O nome depende do número de lados: triângulo (3), quadrilátero (4), pentágono (5), hexágono (6) e octógono (8). Quando todos os lados e todos os ângulos são iguais, o polígono é regular. Exemplo: o quadrado é um quadrilátero regular, mas um retângulo de 2 cm por 5 cm não é, porque os lados não são todos iguais."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Triângulos"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Como classificar os triângulos",
+   "cab": [
+    "Pelos lados",
+    "Pelos ângulos"
+   ],
+   "linhas": [
+    [
+     "Equilátero: 3 lados com a mesma medida",
+     "Acutângulo: 3 ângulos agudos (menores que 90°)"
+    ],
+    [
+     "Isósceles: 2 lados com a mesma medida",
+     "Retângulo: 1 ângulo reto (90°)"
+    ],
+    [
+     "Escaleno: 3 lados com medidas diferentes",
+     "Obtusângulo: 1 ângulo obtuso (maior que 90°)"
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Uma propriedade importante",
+   "paragrafos": [
+    "Em qualquer triângulo, a soma das medidas dos três ângulos internos é 180°. Se dois ângulos medem 40° e 80°, o terceiro mede 180° - 40° - 80° = 60°."
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Quadriláteros"
+  },
+  {
+   "t": "lista",
+   "titulo": "Os principais quadriláteros",
+   "itens": [
+    "Retas paralelas nunca se cruzam; retas perpendiculares se cruzam formando ângulos retos.",
+    "Trapézio: tem apenas um par de lados paralelos.",
+    "Paralelogramo: tem dois pares de lados paralelos.",
+    "Retângulo: paralelogramo com quatro ângulos retos.",
+    "Losango: paralelogramo com quatro lados de mesma medida.",
+    "Quadrado: tem quatro lados iguais e quatro ângulos retos. Por isso, ele é ao mesmo tempo retângulo e losango."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos lados tem um hexágono?",
+   "linha": true,
+   "resposta": "6 lados"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo tem lados de 5 cm, 5 cm e 8 cm. Como ele é classificado quanto aos lados?",
+   "alternativas": [
+    "Equilátero",
+    "Isósceles",
+    "Escaleno",
+    "Retângulo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo tem um ângulo de 90°. Como ele é classificado quanto aos ângulos?",
+   "alternativas": [
+    "Acutângulo",
+    "Obtusângulo",
+    "Retângulo",
+    "Equilátero"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois ângulos de um triângulo medem 50° e 60°. Quanto mede o terceiro ângulo?",
+   "linha": true,
+   "resposta": "70° (180° - 50° - 60°)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual quadrilátero tem quatro lados iguais, mas não precisa ter ângulos retos?",
+   "alternativas": [
+    "Losango",
+    "Retângulo",
+    "Trapézio",
+    "Paralelogramo qualquer"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que podemos dizer que todo quadrado também é um retângulo?",
+   "linhas": 2,
+   "resposta": "Porque o retângulo é o quadrilátero com quatro ângulos retos e dois pares de lados paralelos, e o quadrado tem tudo isso (além de ter os quatro lados iguais)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "As linhas de uma folha de caderno, que nunca se encontram, são retas:",
+   "alternativas": [
+    "perpendiculares",
+    "paralelas",
+    "curvas",
+    "que se cruzam em ângulo reto"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas figuras é um polígono regular?",
+   "alternativas": [
+    "Retângulo de 2 cm por 5 cm",
+    "Losango com ângulos de 60° e 120°",
+    "Trapézio",
+    "Quadrado"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o perímetro de um hexágono regular com lados de 7 cm?",
+   "linha": true,
+   "resposta": "42 cm (6 × 7)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pode existir um triângulo com dois ângulos retos? Explique.",
+   "linhas": 2,
+   "resposta": "Não. Dois ângulos retos já somam 180°, e não sobraria nada para o terceiro ângulo."
+  }
+ ]
+}

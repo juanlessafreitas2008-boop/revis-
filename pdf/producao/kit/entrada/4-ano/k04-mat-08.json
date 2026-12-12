@@ -1,0 +1,161 @@
+{
+ "id": "k04-mat-08",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Multiplicação com o algoritmo",
+ "resumo": "Multiplicar números de até quatro algarismos por um algarismo e números de dois algarismos entre si, resolvendo problemas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF04MA06"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para multiplicar com a conta armada, começamos pelas unidades. Exemplo: 23 × 4. Primeiro 4 × 3 = 12: escrevemos 2 e vai 1. Depois 4 × 2 = 8, mais 1 que foi, dá 9. Resultado: 92. Quando o segundo número tem dois algarismos, multiplicamos por partes e somamos. Exemplo: 34 × 12 = 34 × 2 + 34 × 10 = 68 + 340 = 408."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Como calcular 34 × 12 por partes",
+   "cab": [
+    "Parte",
+    "Conta",
+    "Resultado"
+   ],
+   "linhas": [
+    [
+     "Unidades do 12",
+     "34 × 2",
+     "68"
+    ],
+    [
+     "Dezenas do 12",
+     "34 × 10",
+     "340"
+    ],
+    [
+     "Soma",
+     "68 + 340",
+     "408"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 32 × 3 =",
+   "linha": true,
+   "resposta": "96"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 47 × 2 =",
+   "linha": true,
+   "resposta": "94"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 125 × 4 =",
+   "linha": true,
+   "resposta": "500"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 236 × 3 =",
+   "linha": true,
+   "resposta": "708"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 409 × 5 =",
+   "linha": true,
+   "resposta": "2 045"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 1 213 × 3 =",
+   "linha": true,
+   "resposta": "3 639"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 26 × 10?",
+   "alternativas": [
+    "26",
+    "2 600",
+    "260",
+    "206"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 15 × 100?",
+   "alternativas": [
+    "1 500",
+    "150",
+    "15 000",
+    "1 050"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 23 × 12 =",
+   "linha": true,
+   "resposta": "276"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 45 × 21 =",
+   "linha": true,
+   "resposta": "945"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma escola comprou 18 caixas com 24 cadernos em cada uma. Quantos cadernos comprou?",
+   "alternativas": [
+    "422",
+    "342",
+    "442",
+    "432"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ônibus leva 42 passageiros sentados. Quantos passageiros sentados cabem em 6 ônibus iguais?",
+   "alternativas": [
+    "242",
+    "252",
+    "262",
+    "48"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Bia guarda 15 reais por semana. Quanto ela terá guardado em 12 semanas?",
+   "linha": true,
+   "resposta": "180 reais"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma padaria faz 135 pães por dia. Quantos pães faz em 7 dias?",
+   "alternativas": [
+    "845",
+    "935",
+    "1 045",
+    "945"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma sala de cinema tem 16 fileiras com 25 poltronas. Num sábado, houve 3 sessões com a sala cheia. Quantas pessoas assistiram ao filme nesse dia? Mostre as contas.",
+   "linhas": 3,
+   "resposta": "16 × 25 = 400 poltronas. 400 × 3 = 1 200 pessoas."
+  }
+ ]
+}

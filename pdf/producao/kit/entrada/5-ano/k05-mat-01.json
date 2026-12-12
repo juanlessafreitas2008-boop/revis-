@@ -1,0 +1,156 @@
+{
+ "id": "k05-mat-01",
+ "colecao": "Kit de atividades",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Números até as centenas de milhar",
+ "resumo": "Ler, escrever, comparar, ordenar e arredondar números naturais de até seis algarismos.",
+ "tipo": "lista",
+ "bncc": [
+  "EF05MA01"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para ler um número grande, separamos os algarismos em grupos de três, da direita para a esquerda. Cada grupo é uma classe: a das unidades simples e a dos milhares. Lemos primeiro a classe dos milhares, dizemos \"mil\" e depois lemos o resto. Exemplo: 482 306 se lê \"quatrocentos e oitenta e dois mil, trezentos e seis\". Para comparar dois números, o que tem mais algarismos é maior; se tiverem a mesma quantidade, comparamos da esquerda para a direita."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Lendo 482 306",
+   "cab": [
+    "Classe dos milhares",
+    "Classe das unidades simples",
+    "Leitura"
+   ],
+   "linhas": [
+    [
+     "482",
+     "306",
+     "quatrocentos e oitenta e dois mil, trezentos e seis"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se lê o número 25 480?",
+   "alternativas": [
+    "dois mil, quinhentos e quarenta e oito",
+    "vinte e cinco mil, quatrocentos e oitenta",
+    "duzentos e cinquenta e quatro mil e oitenta",
+    "vinte e cinco mil e quarenta e oito"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva com algarismos: cento e trinta mil, quatrocentos e cinco.",
+   "linha": true,
+   "resposta": "130 405"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva por extenso o número 307 052.",
+   "linha": true,
+   "resposta": "Trezentos e sete mil e cinquenta e dois."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes é o número setecentos mil e setenta?",
+   "alternativas": [
+    "770 000",
+    "700 700",
+    "700 070",
+    "707 000"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o maior número?",
+   "alternativas": [
+    "98 765",
+    "179 999",
+    "99 999",
+    "189 000"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva em ordem crescente: 45 300, 45 030, 54 300, 43 500.",
+   "linha": true,
+   "resposta": "43 500, 45 030, 45 300, 54 300"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o antecessor e qual é o sucessor de 100 000?",
+   "linha": true,
+   "resposta": "Antecessor: 99 999. Sucessor: 100 001."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Arredondando 36 780 para a unidade de milhar mais próxima, obtemos:",
+   "alternativas": [
+    "37 000",
+    "36 000",
+    "36 800",
+    "40 000"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Arredonde 248 500 para a dezena de milhar mais próxima.",
+   "linha": true,
+   "resposta": "250 000"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número fica entre 199 990 e 200 010?",
+   "alternativas": [
+    "199 980",
+    "200 100",
+    "200 005",
+    "190 000"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Continue a sequência, contando de 10 000 em 10 000: 345 000, 355 000, 365 000, ____, ____.",
+   "linha": true,
+   "resposta": "375 000 e 385 000"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um carro usado foi anunciado por 89 900 reais. Escreva esse valor por extenso.",
+   "linha": true,
+   "resposta": "Oitenta e nove mil e novecentos reais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual sinal completa corretamente: 512 008 ___ 512 080?",
+   "alternativas": [
+    ">",
+    "=",
+    "<",
+    "+"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com os algarismos 7, 0, 3, 9, 1 e 5, sem repetir, escreva o maior número de seis algarismos possível.",
+   "linha": true,
+   "resposta": "975 310"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva um número de seis algarismos que tenha o algarismo 4 na ordem das dezenas de milhar. Depois escreva como ele se lê.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: 143 260, cento e quarenta e três mil, duzentos e sessenta."
+  }
+ ]
+}

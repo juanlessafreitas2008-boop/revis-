@@ -1,0 +1,171 @@
+{
+ "id": "k09-mat-08",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Produtos notáveis sem mistério",
+ "resumo": "Desenvolver o quadrado da soma, o quadrado da diferença e o produto da soma pela diferença.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09MA09"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Produtos notáveis são multiplicações que aparecem tanto que vale a pena conhecer o resultado de cor. Quadrado da soma: (a + b)² = a² + 2ab + b². Quadrado da diferença: (a - b)² = a² - 2ab + b². Produto da soma pela diferença: (a + b)(a - b) = a² - b². Exemplo: (x + 3)² = x² + 2 · x · 3 + 3² = x² + 6x + 9. Cuidado: (x + 3)² não é x² + 9, porque falta o termo do meio, 6x."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Os três produtos notáveis",
+   "cab": [
+    "Produto",
+    "Resultado",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "(a + b)²",
+     "a² + 2ab + b²",
+     "(x + 2)² = x² + 4x + 4"
+    ],
+    [
+     "(a - b)²",
+     "a² - 2ab + b²",
+     "(y - 1)² = y² - 2y + 1"
+    ],
+    [
+     "(a + b)(a - b)",
+     "a² - b²",
+     "(m + 6)(m - 6) = m² - 36"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o desenvolvimento de (x + 5)²?",
+   "alternativas": [
+    "x² + 25",
+    "x² + 10x + 25",
+    "x² + 5x + 25",
+    "2x + 10"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Desenvolva (y - 4)².",
+   "linha": true,
+   "resposta": "y² - 8y + 16"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Desenvolva (a + 7)(a - 7).",
+   "linha": true,
+   "resposta": "a² - 49"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Desenvolva (2x + 1)².",
+   "linha": true,
+   "resposta": "4x² + 4x + 1"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o desenvolvimento de (3m - 2)²?",
+   "alternativas": [
+    "9m² - 4",
+    "9m² + 12m + 4",
+    "3m² - 12m + 4",
+    "9m² - 12m + 4"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Desenvolva (x + 2y)².",
+   "linha": true,
+   "resposta": "x² + 4xy + 4y²"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O produto (5 - x)(5 + x) é igual a:",
+   "alternativas": [
+    "25 - x²",
+    "x² - 25",
+    "25 - 10x + x²",
+    "10 - x²"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Use (100 + 1)² para calcular 101² sem armar a conta.",
+   "linha": true,
+   "resposta": "10 000 + 200 + 1 = 10 201"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando (100 - 1)(100 + 1), o valor de 99 · 101 é:",
+   "alternativas": [
+    "9 801",
+    "10 199",
+    "9 999",
+    "10 001"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Use (50 - 1)² para calcular 49².",
+   "linha": true,
+   "resposta": "2 500 - 100 + 1 = 2 401"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para a = 3 e b = 2, compare (a + b)² e a² + b². O que se conclui?",
+   "alternativas": [
+    "Os dois valem 25, então são sempre iguais",
+    "(a + b)² = 25 e a² + b² = 13, então são diferentes",
+    "Os dois valem 13",
+    "(a + b)² = 10 e a² + b² = 13"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um quadrado tem lado (x + 4) cm. Qual expressão representa a sua área?",
+   "alternativas": [
+    "x² + 16",
+    "x² + 4x + 16",
+    "x² + 8x + 16",
+    "4x + 16"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Simplifique (x + 1)² - (x - 1)².",
+   "linha": true,
+   "resposta": "4x"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o desenvolvimento de (x/2 + 3)²?",
+   "alternativas": [
+    "x²/4 + 9",
+    "x²/4 + 6x + 9",
+    "x²/2 + 6x + 9",
+    "x²/4 + 3x + 9"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Desenhe mentalmente um quadrado de lado a + b dividido em quatro partes. Explique por que a área total é a² + 2ab + b².",
+   "linhas": 3,
+   "resposta": "O quadrado grande fica dividido em um quadrado de lado a (área a²), um quadrado de lado b (área b²) e dois retângulos de lados a e b (área ab cada). Somando: a² + 2ab + b²."
+  }
+ ]
+}

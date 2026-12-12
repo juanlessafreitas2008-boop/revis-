@@ -1,0 +1,160 @@
+{
+ "id": "k09-mat-19",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Relações métricas no triângulo retângulo",
+ "resumo": "Conhecer os elementos do triângulo retângulo, demonstrar o teorema de Pitágoras por semelhança e usar as relações métricas.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF09MA13"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "No triângulo retângulo, o lado oposto ao ângulo reto é a hipotenusa (a) e os outros dois são os catetos (b e c). Ao traçar a altura (h) relativa à hipotenusa, ela fica dividida em duas projeções, m e n, e surgem dois triângulos menores semelhantes ao triângulo inteiro. Dessa semelhança saem as relações métricas. A mais famosa é o teorema de Pitágoras: a² = b² + c². Exemplo: com catetos 6 e 8, a² = 36 + 64 = 100, então a = 10."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Os elementos"
+  },
+  {
+   "t": "lista",
+   "titulo": "No triângulo retângulo ABC, com ângulo reto em A",
+   "itens": [
+    "a: hipotenusa, o maior lado, oposto ao ângulo reto.",
+    "b e c: catetos, os lados que formam o ângulo reto.",
+    "h: altura relativa à hipotenusa.",
+    "m e n: projeções dos catetos b e c sobre a hipotenusa (m + n = a)."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Relações métricas",
+   "cab": [
+    "Relação",
+    "Fórmula",
+    "Exemplo (b = 6, c = 8, a = 10)"
+   ],
+   "linhas": [
+    [
+     "Pitágoras",
+     "a² = b² + c²",
+     "100 = 36 + 64"
+    ],
+    [
+     "Cateto e projeção",
+     "b² = a · m",
+     "36 = 10 · 3,6"
+    ],
+    [
+     "Cateto e projeção",
+     "c² = a · n",
+     "64 = 10 · 6,4"
+    ],
+    [
+     "Altura e projeções",
+     "h² = m · n",
+     "4,8² = 3,6 · 6,4 = 23,04"
+    ],
+    [
+     "Catetos e altura",
+     "b · c = a · h",
+     "6 · 8 = 10 · 4,8"
+    ]
+   ]
+  },
+  {
+   "t": "passos",
+   "titulo": "Demonstração do teorema de Pitágoras",
+   "itens": [
+    "Pela semelhança dos triângulos, b² = a · m e c² = a · n.",
+    "Somando as duas igualdades: b² + c² = a · m + a · n.",
+    "Colocando a em evidência: b² + c² = a · (m + n).",
+    "Como m + n = a, temos b² + c² = a · a = a²."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um triângulo retângulo, a hipotenusa é:",
+   "alternativas": [
+    "o menor lado",
+    "o lado oposto ao ângulo reto",
+    "a altura do triângulo",
+    "qualquer um dos catetos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os catetos de um triângulo retângulo medem 3 cm e 4 cm. Quanto mede a hipotenusa?",
+   "linha": true,
+   "resposta": "5 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A hipotenusa de um triângulo retângulo mede 13 cm e um cateto mede 5 cm. Quanto mede o outro cateto?",
+   "linha": true,
+   "resposta": "12 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "As projeções dos catetos sobre a hipotenusa medem m = 4 e n = 9. Quanto mede a altura h?",
+   "alternativas": [
+    "6,5",
+    "13",
+    "36",
+    "6"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um triângulo retângulo, a hipotenusa mede 10 e a projeção m do cateto b mede 3,6. Quanto mede b?",
+   "linha": true,
+   "resposta": "6 (b² = 10 · 3,6 = 36)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os catetos medem 6 e 8 e a hipotenusa mede 10. Pela relação b · c = a · h, a altura relativa à hipotenusa mede:",
+   "alternativas": [
+    "4,8",
+    "2,4",
+    "14",
+    "7"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo tem lados 7, 24 e 25. Ele é retângulo?",
+   "alternativas": [
+    "Não, porque 25 é ímpar",
+    "Não, porque 7 + 24 = 31",
+    "Sim, porque 7² + 24² = 25²",
+    "Sim, porque todo triângulo é retângulo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo de lados 5, 6 e 7 é retângulo? Justifique com uma conta.",
+   "linha": true,
+   "resposta": "Não, pois 5² + 6² = 61 e 7² = 49; os valores são diferentes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "As projeções dos catetos sobre a hipotenusa medem 2 cm e 8 cm. Calcule a hipotenusa, a altura e a área do triângulo.",
+   "linha": true,
+   "resposta": "Hipotenusa 10 cm, altura 4 cm (h² = 2 · 8 = 16) e área 20 cm² (10 · 4 : 2)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique, com suas palavras, como a semelhança de triângulos ajuda a demonstrar o teorema de Pitágoras.",
+   "linhas": 3,
+   "resposta": "A altura divide o triângulo retângulo em dois triângulos semelhantes a ele. Das proporções entre os lados saem b² = a · m e c² = a · n. Somando, b² + c² = a(m + n) = a²."
+  }
+ ]
+}

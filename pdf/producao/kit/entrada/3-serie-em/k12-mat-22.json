@@ -1,0 +1,151 @@
+{
+ "id": "k12-mat-22",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Revisão para o ENEM: problemas mistos",
+ "resumo": "Revisar os principais conteúdos do Ensino Médio com problemas contextualizados de funções, porcentagem, estatística, matemática financeira e geometria analítica, no estilo do ENEM.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT101",
+  "EM13MAT104"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Nas provas do ENEM, a maior parte das questões de Matemática traz uma situação do cotidiano. Uma boa estratégia é: ler a pergunta primeiro, sublinhar os dados, identificar o conteúdo (porcentagem, função, estatística, geometria), resolver e conferir se a resposta faz sentido. Exemplo: um produto de R$ 200 teve desconto de 20% e depois aumento de 25%. Contas: 200 × 0,8 = 160 e 160 × 1,25 = 200. Ele voltou ao preço inicial, apesar de 25 ser maior que 20."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um produto de R$ 200 recebeu um desconto de 20% e, um mês depois, um aumento de 25%. O preço final é:",
+   "alternativas": [
+    "R$ 210",
+    "R$ 190",
+    "R$ 200",
+    "R$ 205"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O preço de um serviço subiu 20% em um ano e mais 20% no ano seguinte. O aumento total no período foi de:",
+   "alternativas": [
+    "40%",
+    "44%",
+    "42%",
+    "24%"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "As notas de um candidato em cinco provas foram 7, 8, 6, 9 e 10. Qual é a média?",
+   "linha": true,
+   "resposta": "8"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os tempos, em minutos, de seis corredores foram 12, 15, 11, 18, 20 e 14. Qual é a mediana?",
+   "alternativas": [
+    "14,5",
+    "15",
+    "16,5",
+    "14"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um capital de R$ 1 000 é aplicado a juros compostos de 10% ao ano. Qual é o montante após 2 anos?",
+   "linha": true,
+   "resposta": "R$ 1 210"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma empresa tem custo fixo de R$ 30 mil por mês e cada produto vendido dá lucro de R$ 5 por unidade (dados fictícios). A partir de quantas unidades vendidas no mês a empresa deixa de ter prejuízo?",
+   "alternativas": [
+    "5 000",
+    "30 000",
+    "6 000",
+    "600"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A população de bactérias de um experimento dobra a cada 3 horas. Começando com 500 bactérias, quantas haverá depois de 12 horas?",
+   "linha": true,
+   "resposta": "8 000 (dobra 4 vezes: 500 × 16)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um gráfico de função afim, a reta passa por (0, 30) e (4, 50). O coeficiente angular é:",
+   "alternativas": [
+    "4",
+    "20",
+    "8",
+    "5"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma pesquisa com 180 pessoas, 45 disseram preferir ônibus. Que porcentagem isso representa?",
+   "linha": true,
+   "resposta": "25%"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma fila tem 50 pessoas no começo do dia e, a cada hora, chegam 5 pessoas a mais do que saem. Quantas pessoas haverá na fila depois de 29 horas de funcionamento contínuo, segundo esse modelo?",
+   "alternativas": [
+    "145",
+    "195",
+    "200",
+    "150"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mapa, os pontos A(0, 0), B(6, 0) e C(0, 4) são os cantos de um terreno triangular, com coordenadas em metros. Qual é a área do terreno?",
+   "linha": true,
+   "resposta": "12 metros quadrados"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um financiamento pelo sistema SAC tem amortização mensal de R$ 500 e juros de 1% ao mês. Se o saldo devedor no início de um mês é R$ 10 000, a parcela desse mês é:",
+   "alternativas": [
+    "R$ 600",
+    "R$ 510",
+    "R$ 500",
+    "R$ 1 000"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma loja vende um produto por R$ 120 à vista ou em duas parcelas de R$ 65, a primeira no ato e a segunda em 30 dias. A taxa de juros mensal embutida no parcelamento é de, aproximadamente:",
+   "alternativas": [
+    "8,3%",
+    "5%",
+    "18,2%",
+    "10%"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são as raízes da equação x^2 - 2x + 5 = 0 no conjunto dos números complexos?",
+   "linha": true,
+   "resposta": "1 + 2i e 1 - 2i"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escolha uma das questões desta lista que você achou mais difícil. Explique qual conteúdo ela usa e escreva, em poucas linhas, o caminho para resolvê-la.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se que o aluno identifique o conteúdo (por exemplo, juros embutidos) e descreva os passos da resolução."
+  }
+ ]
+}

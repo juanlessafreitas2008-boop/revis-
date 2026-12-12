@@ -1,0 +1,167 @@
+{
+ "id": "k04-mat-18",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Sequências de múltiplos",
+ "resumo": "Reconhecer e continuar sequências formadas pelos múltiplos de um número, descobrindo a regra.",
+ "tipo": "lista",
+ "bncc": [
+  "EF04MA11"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Os múltiplos de um número são os resultados da tabuada desse número. Os múltiplos de 3 são 0, 3, 6, 9, 12, 15 e assim por diante. Em uma sequência de múltiplos, cada número é o anterior mais o mesmo valor. Na sequência 0, 3, 6, 9, a regra é somar 3. Os múltiplos de 2 são os números pares. Os múltiplos de 10 terminam em 0."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Alguns múltiplos",
+   "cab": [
+    "Número",
+    "Múltiplos"
+   ],
+   "linhas": [
+    [
+     "2",
+     "0, 2, 4, 6, 8, 10, 12 ..."
+    ],
+    [
+     "5",
+     "0, 5, 10, 15, 20, 25 ..."
+    ],
+    [
+     "10",
+     "0, 10, 20, 30, 40 ..."
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete a sequência dos múltiplos de 4: 0, 4, 8, ___, ___, ___.",
+   "linha": true,
+   "resposta": "12, 16, 20"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete a sequência dos múltiplos de 6: 6, 12, 18, ___, ___.",
+   "linha": true,
+   "resposta": "24, 30"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes números é múltiplo de 5?",
+   "alternativas": [
+    "23",
+    "38",
+    "45",
+    "51"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes números não é múltiplo de 3?",
+   "alternativas": [
+    "12",
+    "25",
+    "21",
+    "30"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a regra da sequência 7, 14, 21, 28?",
+   "linha": true,
+   "resposta": "Somar 7 (são múltiplos de 7)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o próximo número da sequência 9, 18, 27, 36, ___?",
+   "linha": true,
+   "resposta": "45"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na sequência 0, 8, 16, 24, ..., qual é o 7º número?",
+   "alternativas": [
+    "40",
+    "56",
+    "48",
+    "42"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Todos os múltiplos de 10 terminam em:",
+   "alternativas": [
+    "5",
+    "0 ou 5",
+    "1",
+    "0"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "De 1 a 50, quantos números são múltiplos de 10?",
+   "alternativas": [
+    "10",
+    "5",
+    "4",
+    "25"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva os múltiplos de 9 que estão entre 50 e 80.",
+   "linha": true,
+   "resposta": "54, 63 e 72"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ônibus passa no ponto a cada 15 minutos, a partir das 7h. Escreva os 4 primeiros horários.",
+   "linha": true,
+   "resposta": "7h, 7h15, 7h30 e 7h45"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lucas conta de 3 em 3, começando no 0. Ele vai falar o número 31?",
+   "alternativas": [
+    "Sim, porque 31 é ímpar",
+    "Sim, porque 31 é maior que 30",
+    "Não, porque 31 não é múltiplo de 3",
+    "Não, porque ele para no 21"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 11, 22, 33, ___, 55, ___.",
+   "linha": true,
+   "resposta": "44 e 66"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os múltiplos de 2 também são chamados de:",
+   "alternativas": [
+    "números ímpares",
+    "números pares",
+    "números decimais",
+    "frações"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os números 12 e 24 aparecem na sequência dos múltiplos de 3 e também na dos múltiplos de 4. Escreva outro número, menor que 50, que apareça nas duas sequências.",
+   "linhas": 2,
+   "resposta": "36 ou 48 (também vale o 0)."
+  }
+ ]
+}

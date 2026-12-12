@@ -1,0 +1,204 @@
+{
+ "id": "k12-mat-08",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Financiamentos: sistemas SAC e Price",
+ "resumo": "Entender como funcionam as parcelas de um financiamento, separando juros e amortização, e comparar o sistema de amortização constante (SAC) com o sistema Price.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13MAT203"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Em um financiamento, cada parcela paga duas coisas: os juros do período, calculados sobre o saldo devedor, e a amortização, que é a parte que reduz a dívida. Parcela = juros + amortização. Exemplo: em uma dívida de R$ 10 000 a 1% ao mês, os juros do primeiro mês são R$ 100. Se a parcela for de R$ 1 100, a amortização é R$ 1 000 e o saldo cai para R$ 9 000."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Sistema de amortização constante (SAC)"
+  },
+  {
+   "t": "texto",
+   "titulo": "Amortização igual, parcelas decrescentes",
+   "paragrafos": [
+    "No SAC, a dívida é dividida em partes iguais: a amortização é sempre a mesma. Como o saldo devedor diminui, os juros caem a cada mês, e as parcelas também. A primeira parcela é a maior."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "SAC: R$ 12 000 em 4 meses, a 2% ao mês",
+   "cab": [
+    "Mês",
+    "Juros",
+    "Amortização",
+    "Parcela",
+    "Saldo devedor"
+   ],
+   "linhas": [
+    [
+     "1",
+     "R$ 240,00",
+     "R$ 3 000,00",
+     "R$ 3 240,00",
+     "R$ 9 000,00"
+    ],
+    [
+     "2",
+     "R$ 180,00",
+     "R$ 3 000,00",
+     "R$ 3 180,00",
+     "R$ 6 000,00"
+    ],
+    [
+     "3",
+     "R$ 120,00",
+     "R$ 3 000,00",
+     "R$ 3 120,00",
+     "R$ 3 000,00"
+    ],
+    [
+     "4",
+     "R$ 60,00",
+     "R$ 3 000,00",
+     "R$ 3 060,00",
+     "R$ 0,00"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Sistema Price (francês)"
+  },
+  {
+   "t": "texto",
+   "titulo": "Parcelas iguais, amortização crescente",
+   "paragrafos": [
+    "No sistema Price, todas as parcelas são iguais. Ela é calculada pela fórmula P = V × i ÷ (1 - (1 + i)^(-n)), em que V é o valor financiado, i a taxa e n o número de parcelas. No começo, a maior parte da parcela é de juros; com o tempo, os juros diminuem e a amortização aumenta."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Price: R$ 12 000 em 4 meses, a 2% ao mês",
+   "cab": [
+    "Mês",
+    "Juros",
+    "Amortização",
+    "Parcela",
+    "Saldo devedor"
+   ],
+   "linhas": [
+    [
+     "1",
+     "R$ 240,00",
+     "R$ 2 911,49",
+     "R$ 3 151,49",
+     "R$ 9 088,51"
+    ],
+    [
+     "2",
+     "R$ 181,77",
+     "R$ 2 969,71",
+     "R$ 3 151,49",
+     "R$ 6 118,80"
+    ],
+    [
+     "3",
+     "R$ 122,38",
+     "R$ 3 029,11",
+     "R$ 3 151,49",
+     "R$ 3 089,69"
+    ],
+    [
+     "4",
+     "R$ 61,79",
+     "R$ 3 089,69",
+     "R$ 3 151,49",
+     "R$ 0,00"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qualquer financiamento, a amortização é:",
+   "alternativas": [
+    "a parte da parcela que paga os juros",
+    "a parte da parcela que reduz o saldo devedor",
+    "o valor total da dívida",
+    "a taxa de juros mensal"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No SAC, o que é constante?",
+   "alternativas": [
+    "A parcela",
+    "Os juros",
+    "A amortização",
+    "O saldo devedor"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "No sistema Price, o que acontece com os juros ao longo do tempo?",
+   "alternativas": [
+    "Diminuem, e a amortização aumenta",
+    "Aumentam, e a amortização diminui",
+    "Ficam constantes",
+    "Ficam iguais à amortização"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelas tabelas, quanto se paga de juros no total no SAC e no Price?",
+   "linha": true,
+   "resposta": "SAC: R$ 600,00; Price: R$ 605,94"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo exemplo, qual sistema tem a primeira parcela maior e qual cobra menos juros no total?",
+   "alternativas": [
+    "Price e Price",
+    "SAC e Price",
+    "Price e SAC",
+    "SAC e SAC"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um financiamento de R$ 60 000 pelo SAC será pago em 10 parcelas mensais a 1% ao mês. Qual é o valor da amortização mensal?",
+   "linha": true,
+   "resposta": "R$ 6 000"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nesse financiamento, quanto vale a primeira parcela?",
+   "linha": true,
+   "resposta": "R$ 6 600 (juros de R$ 600, que é 1% de R$ 60 000, mais R$ 6 000 de amortização)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "E a segunda parcela?",
+   "linha": true,
+   "resposta": "R$ 6 540 (saldo de R$ 54 000, juros de R$ 540, mais R$ 6 000)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "E a última (10ª) parcela?",
+   "linha": true,
+   "resposta": "R$ 6 060 (saldo de R$ 6 000, juros de R$ 60, mais R$ 6 000)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma família tem renda apertada agora, mas espera ganhar mais nos próximos anos. Qual sistema parece mais adequado para ela? Justifique.",
+   "linhas": 3,
+   "resposta": "O Price, porque as parcelas iniciais são menores que as do SAC e ficam iguais até o fim. O SAC começa com parcelas mais altas, que pesariam mais no orçamento no início, embora cobre menos juros no total."
+  }
+ ]
+}

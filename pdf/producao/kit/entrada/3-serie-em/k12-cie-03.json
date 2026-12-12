@@ -1,0 +1,150 @@
+{
+ "id": "k12-cie-03",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Física: carga elétrica, lei de Coulomb e campo elétrico",
+ "resumo": "Calcular cargas, forças entre cargas e campo elétrico, e explicar processos de eletrização do dia a dia.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT301"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Um corpo se eletriza ao perder ou ganhar elétrons. Sua carga é Q = n × e, com e = 1,6 × 10^-19 C. Cargas de mesmo sinal se repelem; de sinais opostos, se atraem. Lei de Coulomb: F = k × q1 × q2 ÷ d², com k = 9 × 10^9 N·m²/C². Exemplo: q1 = 2 µC e q2 = 3 µC a 3 m (1 µC = 10^-6 C): F = 9 × 10^9 × 2 × 10^-6 × 3 × 10^-6 ÷ 9 = 6 × 10^-3 N. Campo elétrico: E = F ÷ q, em N/C."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um corpo inicialmente neutro ficou com carga positiva. O que aconteceu com ele?",
+   "alternativas": [
+    "Ganhou prótons",
+    "Perdeu elétrons",
+    "Ganhou elétrons",
+    "Perdeu prótons"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas cargas elétricas de mesmo sinal, colocadas próximas, se atraem ou se repelem?",
+   "linha": true,
+   "resposta": "Elas se repelem."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um corpo perdeu elétrons e ficou com carga de 3,2 × 10^-6 C. Quantos elétrons ele perdeu?",
+   "alternativas": [
+    "2 × 10^12",
+    "2 × 10^-13",
+    "5,12 × 10^-25",
+    "2 × 10^13"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um corpo neutro recebeu 5 × 10^12 elétrons. Qual é a sua carga?",
+   "linha": true,
+   "resposta": "Q = -5 × 10^12 × 1,6 × 10^-19 = -8 × 10^-7 C (carga negativa)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na eletrização por atrito de dois materiais diferentes, inicialmente neutros, eles ficam:",
+   "alternativas": [
+    "com cargas de mesmo sinal",
+    "neutros",
+    "com cargas de sinais opostos",
+    "com carga apenas no material mais pesado"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas esferas metálicas iguais: uma tem carga de +8 µC e a outra está neutra. Elas se tocam e depois são separadas. Qual é a carga final de cada uma?",
+   "linha": true,
+   "resposta": "+4 µC em cada esfera."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas esferas metálicas iguais, com cargas de +6 µC e -2 µC, são colocadas em contato e separadas. Qual fica sendo a carga de cada uma?",
+   "alternativas": [
+    "+2 µC",
+    "+4 µC",
+    "+3 µC",
+    "-2 µC"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a força entre duas cargas de 4 µC e 5 µC separadas por 0,3 m, no vácuo?",
+   "alternativas": [
+    "0,2 N",
+    "2 N",
+    "20 N",
+    "6 N"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a distância entre duas cargas dobrar, a força elétrica entre elas:",
+   "alternativas": [
+    "dobra",
+    "cai pela metade",
+    "fica 4 vezes menor",
+    "fica 4 vezes maior"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se cada uma de duas cargas for triplicada, sem mudar a distância, quantas vezes a força entre elas aumenta?",
+   "linha": true,
+   "resposta": "9 vezes (3 × 3)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma carga de prova de 2 µC, colocada em um ponto, sofre uma força de 6 N. Qual é a intensidade do campo elétrico nesse ponto?",
+   "linha": true,
+   "resposta": "E = 6 ÷ (2 × 10^-6) = 3 × 10^6 N/C."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o campo elétrico criado por uma carga de 2 µC em um ponto a 0,3 m dela, no vácuo? (Use E = k × Q ÷ d².)",
+   "alternativas": [
+    "2 × 10^3 N/C",
+    "6 × 10^4 N/C",
+    "2 × 10^5 N/C",
+    "6 × 10^5 N/C"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "As linhas de campo elétrico de uma carga positiva isolada:",
+   "alternativas": [
+    "saem da carga, afastando-se dela",
+    "chegam à carga, apontando para ela",
+    "formam círculos em volta da carga",
+    "não existem"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma região, o campo elétrico aponta para a direita. Para que lado é a força sobre um elétron colocado ali?",
+   "linha": true,
+   "resposta": "Para a esquerda, porque a carga do elétron é negativa."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em dias secos, é comum levar um pequeno choque ao tocar a maçaneta depois de andar sobre um tapete. Explique o que acontece.",
+   "linhas": 3,
+   "resposta": "Ao caminhar, o atrito dos sapatos com o tapete eletriza o corpo. Com o ar seco, a carga não escapa facilmente para o ambiente. Ao tocar a maçaneta de metal, que é condutora, a carga passa de uma vez, produzindo uma pequena descarga, sentida como choque."
+  }
+ ]
+}

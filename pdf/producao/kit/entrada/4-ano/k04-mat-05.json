@@ -1,0 +1,163 @@
+{
+ "id": "k04-mat-05",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Operações inversas: a conta que desfaz a outra",
+ "resumo": "Usar a relação entre adição e subtração e entre multiplicação e divisão para descobrir números e tirar a prova.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF04MA04",
+  "EF04MA13"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Algumas operações desfazem o que a outra fez. A subtração desfaz a adição: se 25 + 17 = 42, então 42 - 17 = 25. A divisão desfaz a multiplicação: se 6 × 8 = 48, então 48 ÷ 8 = 6. Chamamos isso de operações inversas. Elas servem para tirar a prova de uma conta e para descobrir um número que está faltando."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Adição e subtração"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Conta e prova",
+   "cab": [
+    "Conta",
+    "Prova com a operação inversa"
+   ],
+   "linhas": [
+    [
+     "350 + 120 = 470",
+     "470 - 120 = 350"
+    ],
+    [
+     "900 - 250 = 650",
+     "650 + 250 = 900"
+    ],
+    [
+     "1 345 + 655 = 2 000",
+     "2 000 - 655 = 1 345"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Multiplicação e divisão"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Conta e prova",
+   "cab": [
+    "Conta",
+    "Prova com a operação inversa"
+   ],
+   "linhas": [
+    [
+     "7 × 9 = 63",
+     "63 ÷ 9 = 7"
+    ],
+    [
+     "72 ÷ 8 = 9",
+     "9 × 8 = 72"
+    ],
+    [
+     "12 × 5 = 60",
+     "60 ÷ 5 = 12"
+    ]
+   ]
+  },
+  {
+   "t": "passos",
+   "titulo": "Como descobrir o número que pensei",
+   "itens": [
+    "Leia o que foi feito com o número.",
+    "Comece pelo resultado.",
+    "Faça a operação inversa: se somou, subtraia; se multiplicou, divida.",
+    "Confira fazendo a conta original com o número encontrado."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual conta serve para tirar a prova de 135 + 248 = 383?",
+   "alternativas": [
+    "383 + 248 = 631",
+    "248 - 135 = 113",
+    "383 - 248 = 135",
+    "135 × 248"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual conta tira a prova de 56 ÷ 7 = 8?",
+   "alternativas": [
+    "56 + 7 = 63",
+    "8 × 7 = 56",
+    "8 + 7 = 15",
+    "56 - 8 = 48"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pensei em um número, somei 45 e deu 120. Em que número pensei?",
+   "linha": true,
+   "resposta": "75"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pensei em um número, multipliquei por 6 e deu 54. Em que número pensei?",
+   "linha": true,
+   "resposta": "9"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um número menos 230 dá 470. Que número é esse?",
+   "linha": true,
+   "resposta": "700"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um número dividido por 5 dá 12. Que número é esse?",
+   "linha": true,
+   "resposta": "60"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana fez 1 000 - 365 = 745. Para conferir, ela calculou 745 + 365. O que aconteceu?",
+   "alternativas": [
+    "Deu 1 000, então ela acertou",
+    "Deu 1 110, então ela errou; o certo é 635",
+    "Deu 1 110, então ela acertou",
+    "Deu 900, então o certo é 735"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sabendo que 24 × 15 = 360, quanto é 360 ÷ 15?",
+   "alternativas": [
+    "15",
+    "345",
+    "375",
+    "24"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Caio tinha algumas figurinhas. Ganhou 38 de um amigo e ficou com 125. Quantas figurinhas ele tinha antes? Mostre a conta.",
+   "linhas": 2,
+   "resposta": "125 - 38 = 87. Ele tinha 87 figurinhas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa de balas foi dividida igualmente entre 4 amigos e cada um ficou com 23 balas. Quantas balas havia na caixa? Use a operação inversa.",
+   "linhas": 2,
+   "resposta": "23 × 4 = 92. Havia 92 balas."
+  }
+ ]
+}

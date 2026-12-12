@@ -1,0 +1,166 @@
+{
+ "id": "k05-mat-17",
+ "colecao": "Kit de atividades",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Quantas combinações são possíveis?",
+ "resumo": "Resolver problemas de contagem combinando elementos com tabelas, árvores de possibilidades e multiplicação.",
+ "tipo": "lista",
+ "bncc": [
+  "EF05MA09"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando combinamos cada elemento de um grupo com todos os elementos de outro grupo, podemos contar as possibilidades com uma tabela, com uma árvore ou com uma multiplicação. Exemplo: Mia tem 3 camisetas (branca, azul e verde) e 2 bermudas (jeans e preta). Cada camiseta combina com as 2 bermudas: 3 x 2 = 6 combinações diferentes."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Combinações de Mia",
+   "cab": [
+    "",
+    "Bermuda jeans",
+    "Bermuda preta"
+   ],
+   "linhas": [
+    [
+     "Camiseta branca",
+     "branca e jeans",
+     "branca e preta"
+    ],
+    [
+     "Camiseta azul",
+     "azul e jeans",
+     "azul e preta"
+    ],
+    [
+     "Camiseta verde",
+     "verde e jeans",
+     "verde e preta"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma lanchonete tem 2 tipos de suco e 3 tipos de sanduíche. Quantos lanches diferentes com 1 suco e 1 sanduíche podem ser montados?",
+   "alternativas": [
+    "5",
+    "6",
+    "8",
+    "9"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma sorveteria tem 4 sabores de sorvete e 2 tipos de casquinha. Quantas opções de sorvete de uma bola com casquinha há?",
+   "linha": true,
+   "resposta": "8 opções (4 x 2)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 3 blusas e 4 saias, quantos conjuntos diferentes de blusa e saia é possível formar?",
+   "alternativas": [
+    "7",
+    "10",
+    "12",
+    "14"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma padaria faz sanduíches com 5 tipos de pão e 3 tipos de recheio. Quantos sanduíches diferentes de 1 pão e 1 recheio podem ser feitos?",
+   "linha": true,
+   "resposta": "15 sanduíches"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma moeda é lançada e um dado comum, de 6 faces, também. Quantos resultados diferentes podem acontecer juntando os dois?",
+   "linha": true,
+   "resposta": "12 resultados (2 x 6)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando só os algarismos 1, 2 e 3, quantos números de dois algarismos podem ser formados se for permitido repetir algarismo? Escreva todos.",
+   "linhas": 3,
+   "resposta": "9 números: 11, 12, 13, 21, 22, 23, 31, 32, 33."
+  },
+  {
+   "t": "questao",
+   "enunciado": "E se NÃO for permitido repetir algarismo, quantos números de dois algarismos podem ser formados com 1, 2 e 3?",
+   "linha": true,
+   "resposta": "6 números: 12, 13, 21, 23, 31, 32."
+  },
+  {
+   "t": "questao",
+   "enunciado": "De casa até a praça há 3 caminhos. Da praça até a escola há 2 caminhos. De quantas maneiras diferentes dá para ir de casa até a escola passando pela praça?",
+   "alternativas": [
+    "5",
+    "3",
+    "9",
+    "6"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um restaurante oferece 2 entradas, 3 pratos principais e 2 sobremesas. Quantas refeições diferentes, com uma opção de cada, podem ser escolhidas?",
+   "linha": true,
+   "resposta": "12 refeições (2 x 3 x 2)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com algumas camisetas e 3 calças é possível formar 18 combinações. Quantas camisetas há?",
+   "alternativas": [
+    "6",
+    "15",
+    "21",
+    "54"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para um jogo, a professora quer formar duplas com 1 menina e 1 menino. Há 4 meninas e 3 meninos. Quantas duplas diferentes são possíveis?",
+   "linha": true,
+   "resposta": "12 duplas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos números de dois algarismos podem ser formados com a dezena escolhida entre 1, 2, 3 e 4 e a unidade escolhida entre 5 e 6?",
+   "alternativas": [
+    "6",
+    "8",
+    "10",
+    "12"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Leo tem 2 bonés (azul e verde) e 3 camisetas (branca, preta e amarela). Escreva todas as combinações de 1 boné com 1 camiseta.",
+   "linhas": 3,
+   "resposta": "Azul e branca, azul e preta, azul e amarela, verde e branca, verde e preta, verde e amarela. São 6 combinações."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Mia tinha 3 camisetas e 2 bermudas. Ganhou mais 1 bermuda. Quantas combinações ela pode fazer agora?",
+   "alternativas": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente um problema de combinações que se resolva com a conta 4 x 5 e resolva.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. A resposta do problema deve ser 20 combinações."
+  }
+ ]
+}

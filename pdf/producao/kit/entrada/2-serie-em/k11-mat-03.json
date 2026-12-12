@@ -1,0 +1,172 @@
+{
+ "id": "k11-mat-03",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Lei dos senos e lei dos cossenos",
+ "resumo": "Usar a lei dos senos e a lei dos cossenos para calcular lados e ângulos de triângulos quaisquer, inclusive em situações práticas.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT308"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Em um triângulo qualquer de lados a, b e c, opostos aos ângulos A, B e C, valem duas leis. Lei dos senos: a/sen A = b/sen B = c/sen C (e essa razão é igual a 2R, o diâmetro da circunferência circunscrita). Lei dos cossenos: a² = b² + c² - 2bc x cos A. Exemplo: se b = 5, c = 8 e A = 60°, então a² = 25 + 64 - 2 x 5 x 8 x 1/2 = 49, e a = 7."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Valores úteis",
+   "cab": [
+    "Ângulo",
+    "30°",
+    "45°",
+    "60°",
+    "120°"
+   ],
+   "linhas": [
+    [
+     "seno",
+     "0,5",
+     "0,71",
+     "0,87",
+     "0,87"
+    ],
+    [
+     "cosseno",
+     "0,87",
+     "0,71",
+     "0,5",
+     "-0,5"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um triângulo, dois ângulos medem 30° e 45°. Quanto mede o terceiro?",
+   "alternativas": [
+    "75°",
+    "105°",
+    "95°",
+    "115°"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois lados de um triângulo medem 6 cm e 10 cm e formam um ângulo de 120°. Quanto mede o terceiro lado?",
+   "linha": true,
+   "resposta": "14 cm (36 + 100 - 2 x 6 x 10 x (-0,5) = 196)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um triângulo, a = 5 cm, A = 30° e B = 45°. Quanto mede o lado b?",
+   "alternativas": [
+    "2,5 cm",
+    "5 cm",
+    "10 cm",
+    "5√2 cm, cerca de 7,1 cm"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um triângulo, o lado a mede 10 cm e o ângulo oposto A mede 30°. Qual é o raio da circunferência circunscrita?",
+   "linha": true,
+   "resposta": "10 cm (a/sen A = 10/0,5 = 20 = 2R)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo tem lados 5, 7 e 8. Quanto mede o ângulo oposto ao lado 7?",
+   "linha": true,
+   "resposta": "60° (cos = (25 + 64 - 49) ÷ 80 = 1/2)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo tem lados 3, 5 e 7. Quanto mede o seu maior ângulo?",
+   "alternativas": [
+    "120°",
+    "90°",
+    "60°",
+    "150°"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo tem lados 4, 5 e 6. Como ele é classificado quanto aos ângulos?",
+   "alternativas": [
+    "Retângulo, pois 6² = 4² + 5²",
+    "Obtusângulo, pois 6² > 4² + 5²",
+    "Acutângulo, pois 6² < 4² + 5²",
+    "Equilátero, pois os lados são próximos"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo tem lados 5, 6 e 9. Ele é acutângulo, retângulo ou obtusângulo? Mostre a comparação.",
+   "linha": true,
+   "resposta": "Obtusângulo: 9² = 81 é maior que 5² + 6² = 61."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para medir a distância de A até B, do outro lado de um rio, uma equipe mediu AC = 100 m, o ângulo em A igual a 75° e o ângulo em C igual a 45°. Usando a tabela, quanto mede AB, aproximadamente?",
+   "alternativas": [
+    "82 m",
+    "71 m",
+    "100 m",
+    "122 m"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois barcos saem do mesmo porto em rotas que formam 60° entre si. Um percorre 30 km e o outro, 80 km. Qual é a distância entre eles?",
+   "linha": true,
+   "resposta": "70 km (900 + 6 400 - 2 x 30 x 80 x 0,5 = 4 900)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um paralelogramo tem lados de 6 cm e 4 cm e um ângulo de 60°. Quanto mede a diagonal menor? Deixe na forma de raiz e dê o valor aproximado.",
+   "linha": true,
+   "resposta": "√28 = 2√7 cm, cerca de 5,3 cm (36 + 16 - 2 x 6 x 4 x 0,5 = 28)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um triângulo, a = 12 cm, A = 60° e B = 45°. Quanto mede b, aproximadamente?",
+   "alternativas": [
+    "8,5 cm",
+    "12 cm",
+    "9,8 cm",
+    "14,7 cm"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qualquer triângulo, qual afirmação é verdadeira?",
+   "alternativas": [
+    "Ao maior lado se opõe o menor ângulo",
+    "Ao maior lado se opõe o maior ângulo",
+    "Os três ângulos são sempre iguais",
+    "A soma dos ângulos depende dos lados"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Mostre que, quando o ângulo A mede 90°, a lei dos cossenos vira o teorema de Pitágoras.",
+   "linhas": 2,
+   "resposta": "Como cos 90° = 0, o termo 2bc x cos A some, e fica a² = b² + c², que é o teorema de Pitágoras (a é a hipotenusa)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma praça triangular tem dois lados de 40 m e 50 m, que formam um ângulo de 60°. Quantos metros de cerca são necessários para contornar toda a praça? Use √21 = 4,58.",
+   "linhas": 3,
+   "resposta": "Terceiro lado: 1 600 + 2 500 - 2 x 40 x 50 x 0,5 = 2 100, e √2 100 = 10√21, cerca de 45,8 m. Perímetro: 40 + 50 + 45,8 = 135,8 m."
+  }
+ ]
+}

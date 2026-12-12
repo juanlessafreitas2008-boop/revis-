@@ -1,0 +1,168 @@
+{
+ "id": "k02-mat-05",
+ "colecao": "Kit de atividades",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2º ano",
+ "titulo": "Estimar e contar coleções",
+ "resumo": "Fazer estimativas de quantidades e conferir contando em grupos de 2, de 5, de 10 e de 100.",
+ "tipo": "lista",
+ "bncc": [
+  "EF02MA02"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "ESTIMAR é dar um bom palpite sobre uma quantidade, sem contar um por um. Depois, CONTAMOS para conferir. Para contar muitos objetos, é mais fácil fazer GRUPOS. Exemplo: em um pote há muitas bolinhas. Separamos em grupos de 10 e formamos 6 grupos, sobrando 3 bolinhas. Então há 63 bolinhas, porque 60 + 3 = 63."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Contando por grupos",
+   "cab": [
+    "Grupos de 10",
+    "Soltos",
+    "Total"
+   ],
+   "linhas": [
+    [
+     "4",
+     "7",
+     "47"
+    ],
+    [
+     "8",
+     "0",
+     "80"
+    ],
+    [
+     "2",
+     "9",
+     "29"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é ESTIMAR?",
+   "alternativas": [
+    "Contar um por um",
+    "Dar um palpite próximo, sem contar tudo",
+    "Escrever qualquer número"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana fez 5 grupos de 10 tampinhas e sobraram 6. Quantas tampinhas ela tem?",
+   "linha": true,
+   "resposta": "56"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Gabriel fez 9 grupos de 10 bolinhas e não sobrou nenhuma. Quantas bolinhas ele tem?",
+   "linha": true,
+   "resposta": "90"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos grupos de 10 cabem em 70?",
+   "alternativas": [
+    "7",
+    "70",
+    "10"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um pote tem 48 balas. Qual palpite está MAIS PERTO do número certo?",
+   "alternativas": [
+    "20",
+    "50",
+    "90"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual quantidade faz mais sentido para o número de alunos de uma sala de aula?",
+   "alternativas": [
+    "250",
+    "2",
+    "25"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Rafa estimou 30 figurinhas no envelope. Ao contar, achou 34. A estimativa dele foi:",
+   "alternativas": [
+    "muito longe",
+    "bem próxima",
+    "exata"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Bia guardou 8 PARES de meias. Contando de 2 em 2, quantas meias ela guardou?",
+   "linha": true,
+   "resposta": "16"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Caio fez 6 montinhos com 5 moedas de brinquedo em cada um. Contando de 5 em 5, quantas moedas ele tem?",
+   "linha": true,
+   "resposta": "30"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa tem 100 clipes. Quantos clipes há em 2 caixas iguais?",
+   "alternativas": [
+    "102",
+    "200",
+    "1100"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lucas separou 3 grupos de 100 grãos de feijão, 4 grupos de 10 e sobraram 2 grãos. Quantos grãos ele tem?",
+   "linha": true,
+   "resposta": "342"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o jeito mais rápido de contar 80 palitos?",
+   "alternativas": [
+    "Um por um",
+    "Em grupos de 3",
+    "Em grupos de 10"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Joana estimou 50 bolinhas em um pote. Ao contar, achou 5 grupos de 10 e mais 2 soltas. O que aconteceu?",
+   "alternativas": [
+    "A estimativa foi 2 a menos que o total",
+    "A estimativa foi 2 a mais que o total",
+    "A estimativa foi igual ao total"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que fazer grupos de 10 ajuda a contar muitos objetos?",
+   "linhas": 2,
+   "resposta": "Porque é mais fácil e rápido contar os grupos e depois juntar os que sobraram. Assim erramos menos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Estime quantos passos você dá da porta da sala até a mesa da professora. Depois, conte os passos. Escreva o palpite e o resultado.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Espera-se que a criança registre o palpite e a contagem e diga se ficaram próximos."
+  }
+ ]
+}

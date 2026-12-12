@@ -1,0 +1,170 @@
+{
+ "id": "k03-mat-14",
+ "colecao": "Kit de atividades",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Divisão com resto: o que sobra?",
+ "resumo": "Resolver divisões em que sobra resto e conferir o resultado com a multiplicação.",
+ "tipo": "lista",
+ "bncc": [
+  "EF03MA08"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Nem toda divisão termina certinha. Às vezes sobra uma quantidade que não dá para repartir igualmente: é o resto. Exemplo: 14 bolinhas de gude para 3 crianças. Cada uma recebe 4 (porque 3 × 4 = 12) e sobram 2. Escrevemos: 14 ÷ 3 = 4 e resto 2. O resto é sempre menor que o divisor. Se sobrassem 3 bolinhas ou mais, daria para dar mais uma para cada criança."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Conferindo: divisor × quociente + resto = dividendo",
+   "cab": [
+    "Divisão",
+    "Quociente",
+    "Resto",
+    "Prova"
+   ],
+   "linhas": [
+    [
+     "14 ÷ 3",
+     "4",
+     "2",
+     "3 × 4 + 2 = 14"
+    ],
+    [
+     "17 ÷ 5",
+     "3",
+     "2",
+     "5 × 3 + 2 = 17"
+    ],
+    [
+     "20 ÷ 4",
+     "5",
+     "0",
+     "4 × 5 + 0 = 20"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule: 13 ÷ 2 = ___ e resto ___",
+   "linha": true,
+   "resposta": "6 e resto 1"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule: 17 ÷ 3 = ___ e resto ___",
+   "linha": true,
+   "resposta": "5 e resto 2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule: 23 ÷ 5 = ___ e resto ___",
+   "linha": true,
+   "resposta": "4 e resto 3"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule: 30 ÷ 4 = ___ e resto ___",
+   "linha": true,
+   "resposta": "7 e resto 2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o resultado de 25 ÷ 10?",
+   "alternativas": [
+    "2 e resto 5",
+    "2 e resto 0",
+    "5 e resto 2",
+    "3 e resto 5"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas divisões tem resto zero?",
+   "alternativas": [
+    "33 ÷ 4",
+    "31 ÷ 4",
+    "30 ÷ 4",
+    "32 ÷ 4"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa divisão por 5, qual destes números NÃO pode ser o resto?",
+   "alternativas": [
+    "1",
+    "5",
+    "3",
+    "4"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma turma de 19 crianças vai formar grupos de 4 para um jogo. Quantos grupos completos se formam e quantas crianças sobram?",
+   "linha": true,
+   "resposta": "4 grupos completos e sobram 3 crianças."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cinco amigos vão repartir 27 balas igualmente. Quantas balas cada um recebe e quantas sobram?",
+   "linha": true,
+   "resposta": "5 balas para cada um e sobram 2."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Vovó fez 22 pastéis e vai repartir igualmente em 3 pratos. Como fica?",
+   "alternativas": [
+    "7 em cada prato e sobram 2",
+    "6 em cada prato e sobram 4",
+    "7 em cada prato e sobra 1",
+    "8 em cada prato e não sobra nada"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Faça a prova da divisão 29 ÷ 3 = 9 e resto 2.",
+   "linha": true,
+   "resposta": "3 × 9 + 2 = 29"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lucas dividiu 15 por 2 e respondeu \"6 e resto 3\". Ele acertou?",
+   "alternativas": [
+    "Não, o certo é 7 e resto 1",
+    "Sim, ele acertou",
+    "Não, o certo é 6 e resto 1",
+    "Não, o certo é 8 e resto 0"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dez colegas vão repartir 45 figurinhas igualmente. Quantas cada um recebe e quantas sobram?",
+   "linha": true,
+   "resposta": "4 figurinhas para cada um e sobram 5."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa divisão por 4, qual é o maior resto possível?",
+   "alternativas": [
+    "4",
+    "3",
+    "2",
+    "0"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Seu Jorge quer colocar 35 laranjas em 4 sacolas, com a mesma quantidade em cada uma. Quantas laranjas vão em cada sacola? Sobra alguma? Explique como pensou.",
+   "linhas": 3,
+   "resposta": "8 laranjas em cada sacola e sobram 3, porque 4 × 8 = 32 e 35 - 32 = 3."
+  }
+ ]
+}

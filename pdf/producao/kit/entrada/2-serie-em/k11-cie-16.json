@@ -1,0 +1,181 @@
+{
+ "id": "k11-cie-16",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Química: equilíbrio químico e pH",
+ "resumo": "Entender o equilíbrio dinâmico, calcular a constante de equilíbrio, prever deslocamentos pelo princípio de Le Chatelier e interpretar a escala de pH.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13CNT101",
+  "EM13CNT104"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Muitas reações são reversíveis: os reagentes formam produtos, e os produtos voltam a formar reagentes. Quando as duas reações ocorrem com a mesma velocidade, o sistema chega ao equilíbrio químico. As concentrações ficam constantes (não necessariamente iguais), mas as reações continuam acontecendo: o equilíbrio é dinâmico. Exemplo: na síntese da amônia, N₂ + 3 H₂ ⇌ 2 NH₃, depois de algum tempo as quantidades de N₂, H₂ e NH₃ param de variar, embora a amônia continue se formando e se decompondo."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "A constante de equilíbrio"
+  },
+  {
+   "t": "texto",
+   "titulo": "Como calcular Kc",
+   "paragrafos": [
+    "A constante de equilíbrio em concentração, Kc, é o produto das concentrações dos produtos dividido pelo produto das concentrações dos reagentes, cada uma elevada ao seu coeficiente na equação.",
+    "Exemplo: em A + B ⇌ C, no equilíbrio, [A] = 0,2 mol/L, [B] = 0,5 mol/L e [C] = 0,4 mol/L. Então Kc = 0,4 / (0,2 × 0,5) = 4. Um Kc grande indica que, no equilíbrio, há mais produtos que reagentes."
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Princípio de Le Chatelier"
+  },
+  {
+   "t": "lista",
+   "titulo": "Quando um equilíbrio é perturbado, ele se desloca para diminuir a perturbação",
+   "itens": [
+    "Aumentar a concentração de um reagente desloca o equilíbrio no sentido dos produtos.",
+    "Aumentar a temperatura favorece o sentido endotérmico; diminuir favorece o exotérmico.",
+    "Aumentar a pressão favorece o lado com menor quantidade, em mols, de gases.",
+    "Um catalisador não desloca o equilíbrio: só faz o sistema chegar a ele mais depressa."
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "A escala de pH"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Ácido, neutro ou básico (a 25 °C)",
+   "cab": [
+    "pH",
+    "Classificação",
+    "Exemplos"
+   ],
+   "linhas": [
+    [
+     "menor que 7",
+     "ácido",
+     "suco de limão, vinagre, suco gástrico"
+    ],
+    [
+     "igual a 7",
+     "neutro",
+     "água pura"
+    ],
+    [
+     "maior que 7",
+     "básico",
+     "sabão, leite de magnésia"
+    ]
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Para lembrar",
+   "itens": [
+    "pH = -log[H+]: se [H+] = 10^-5 mol/L, o pH é 5.",
+    "Cada unidade a menos no pH significa uma concentração de H+ dez vezes maior."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "No equilíbrio químico, é correto afirmar que:",
+   "alternativas": [
+    "as reações param de acontecer",
+    "a velocidade da reação direta é igual à da reação inversa",
+    "as concentrações de reagentes e produtos são sempre iguais",
+    "só existem produtos no recipiente"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No equilíbrio H₂ + I₂ ⇌ 2 HI, as concentrações são [H₂] = 0,1 mol/L, [I₂] = 0,1 mol/L e [HI] = 0,8 mol/L. Calcule Kc.",
+   "linha": true,
+   "resposta": "Kc = 0,8 ao quadrado / (0,1 × 0,1) = 0,64 / 0,01 = 64"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No equilíbrio N₂ (g) + 3 H₂ (g) ⇌ 2 NH₃ (g), um aumento de pressão desloca o equilíbrio:",
+   "alternativas": [
+    "para a esquerda, formando mais N₂ e H₂",
+    "para nenhum lado",
+    "para a direita, formando mais NH₃",
+    "para os dois lados ao mesmo tempo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um equilíbrio cuja reação direta é exotérmica, aumentar a temperatura desloca o equilíbrio:",
+   "alternativas": [
+    "no sentido dos reagentes",
+    "no sentido dos produtos",
+    "para nenhum lado",
+    "até acabar o reagente"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que acontece quando se coloca um catalisador em um sistema que já está em equilíbrio?",
+   "alternativas": [
+    "Ele desloca o equilíbrio para os produtos",
+    "Ele desloca o equilíbrio para os reagentes",
+    "Ele aumenta o valor de Kc",
+    "Nada muda no equilíbrio: o catalisador só faz o sistema chegar mais rápido a ele"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma solução tem [H+] = 10^-3 mol/L. Qual é o seu pH, e ela é ácida ou básica?",
+   "linha": true,
+   "resposta": "pH = 3; é ácida."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma solução com pH 9 é:",
+   "alternativas": [
+    "ácida",
+    "básica",
+    "neutra",
+    "impossível de classificar"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Comparando uma solução de pH 2 com outra de pH 4, a de pH 2 tem concentração de H+:",
+   "alternativas": [
+    "2 vezes maior",
+    "2 vezes menor",
+    "100 vezes maior",
+    "100 vezes menor"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os antiácidos usados contra azia são ácidos ou bases? Como eles agem?",
+   "linha": true,
+   "resposta": "São bases (ou sais de caráter básico). Neutralizam parte do excesso de ácido do estômago."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Gases como o dióxido de enxofre e os óxidos de nitrogênio, lançados por indústrias e veículos, reagem com a água da atmosfera. Explique o que é a chuva ácida e cite dois danos que ela causa.",
+   "linhas": 3,
+   "resposta": "Esses gases formam ácidos na atmosfera, que caem com a chuva e baixam o seu pH. Danos: acidificação de rios e lagos, prejudicando peixes; danos às plantas e ao solo; corrosão de monumentos, prédios e estruturas metálicas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se no equilíbrio as concentrações não mudam mais, por que dizemos que a reação não parou?",
+   "linhas": 2,
+   "resposta": "Porque a reação direta e a inversa continuam acontecendo, ao mesmo tempo e com a mesma velocidade. O que se forma de um lado é consumido na mesma rapidez, e por isso as quantidades ficam constantes."
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "id": "k07-mat-23",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Probabilidade e frequência em experimentos",
+ "resumo": "Descrever o espaço amostral, calcular probabilidades simples e comparar com a frequência obtida em experimentos.",
+ "tipo": "lista",
+ "bncc": [
+  "EF07MA34"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Um experimento é aleatório quando não sabemos o resultado antes de fazê-lo, como lançar um dado. O espaço amostral é o conjunto de todos os resultados possíveis. Se todos têm a mesma chance, a probabilidade de um evento é: casos favoráveis ÷ casos possíveis. Exemplo: no dado, sair número par tem 3 casos favoráveis (2, 4, 6) em 6 possíveis: 3/6 = 1/2 = 50%. Repetindo o experimento muitas vezes, a frequência relativa (vezes que ocorreu ÷ total) fica perto da probabilidade."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Uma moeda lançada 50 vezes (dados de um exercício)",
+   "cab": [
+    "Resultado",
+    "Vezes",
+    "Frequência relativa"
+   ],
+   "linhas": [
+    [
+     "Cara",
+     "27",
+     "27/50 = 54%"
+    ],
+    [
+     "Coroa",
+     "23",
+     "23/50 = 46%"
+    ],
+    [
+     "Total",
+     "50",
+     "100%"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o espaço amostral do lançamento de um dado comum.",
+   "linha": true,
+   "resposta": "{1, 2, 3, 4, 5, 6}"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de sair o número 5 ao lançar um dado comum?",
+   "alternativas": [
+    "1/5",
+    "1/6",
+    "5/6",
+    "1/2"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de sair um número maior que 4 ao lançar um dado comum?",
+   "linha": true,
+   "resposta": "2/6 = 1/3."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma urna tem 3 bolas vermelhas, 5 azuis e 2 verdes. Sorteando uma bola, qual é a probabilidade de ela ser azul?",
+   "alternativas": [
+    "3/10",
+    "1/5",
+    "1/10",
+    "1/2"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na mesma urna, qual é a probabilidade de a bola sorteada NÃO ser vermelha?",
+   "linha": true,
+   "resposta": "7/10"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o espaço amostral do lançamento de duas moedas.",
+   "linha": true,
+   "resposta": "(cara, cara), (cara, coroa), (coroa, cara), (coroa, coroa)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lançando duas moedas, qual é a probabilidade de saírem duas caras?",
+   "alternativas": [
+    "1/2",
+    "1/3",
+    "1/4",
+    "3/4"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de sair 7 ao lançar um dado comum?",
+   "alternativas": [
+    "0, é um evento impossível",
+    "1/7",
+    "1/6",
+    "1, é um evento certo"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na tabela da moeda lançada 50 vezes, a frequência de cara foi 54%. Qual era a probabilidade teórica de sair cara?",
+   "linha": true,
+   "resposta": "1/2, ou seja, 50%."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a mesma moeda for lançada 1 000 vezes, o mais provável é que a frequência relativa de cara fique:",
+   "alternativas": [
+    "perto de 54%",
+    "perto de 50%",
+    "exatamente igual a 27%",
+    "perto de 100%"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma roleta tem 8 setores iguais: 3 amarelos, 4 verdes e 1 branco. Qual é a probabilidade de parar no verde? E no amarelo?",
+   "linha": true,
+   "resposta": "Verde: 4/8 = 1/2 = 50%. Amarelo: 3/8 = 37,5%."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um número de 1 a 20 será sorteado. Qual é a probabilidade de sair um múltiplo de 5?",
+   "alternativas": [
+    "1/4",
+    "1/5",
+    "4/5",
+    "1/20"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lançando dois dados, há 36 resultados possíveis. Em quantos a soma é 7? Qual é essa probabilidade?",
+   "linha": true,
+   "resposta": "Em 6 resultados: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1). A probabilidade é 6/36 = 1/6."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Rita lançou um dado 60 vezes e o 6 saiu 14 vezes. Qual foi a frequência relativa do 6? Compare com a probabilidade teórica.",
+   "linha": true,
+   "resposta": "14/60, cerca de 0,23 (23%). A probabilidade teórica é 1/6, cerca de 0,17 (17%). Com mais lançamentos, a frequência tende a ficar mais perto de 1/6."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Planeje um experimento para estimar a probabilidade de uma tampinha de garrafa cair com a parte aberta para cima.",
+   "linhas": 3,
+   "resposta": "Lançar a tampinha muitas vezes, do mesmo jeito (por exemplo, 100 vezes), anotar em uma tabela quantas vezes caiu com a parte aberta para cima e dividir esse número pelo total de lançamentos."
+  }
+ ]
+}

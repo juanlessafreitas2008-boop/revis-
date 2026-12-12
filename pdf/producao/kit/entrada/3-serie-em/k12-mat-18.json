@@ -1,0 +1,159 @@
+{
+ "id": "k12-mat-18",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Divisão de polinômios e teorema do resto",
+ "resumo": "Dividir polinômios pelo método da chave e pelo dispositivo de Briot-Ruffini, e usar o teorema do resto para descobrir restos e fatores sem fazer a divisão.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13MAT302"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Dividir um polinômio P(x) por D(x) é encontrar o quociente Q(x) e o resto R(x) tais que P(x) = D(x) × Q(x) + R(x), com o grau de R menor que o de D. Exemplo: (x^2 - 5x + 6) ÷ (x - 2). Como x^2 - 5x + 6 = (x - 2)(x - 3), o quociente é x - 3 e o resto é 0. Quando o resto é zero, dizemos que P é divisível por D."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Dispositivo de Briot-Ruffini (divisão por x - a)"
+  },
+  {
+   "t": "passos",
+   "titulo": "Como fazer",
+   "itens": [
+    "Escreva a raiz do divisor (a) à esquerda e, à direita, todos os coeficientes de P, inclusive os zeros dos termos que faltam.",
+    "Baixe o primeiro coeficiente.",
+    "Multiplique o número baixado por a e some ao próximo coeficiente. Repita até o fim.",
+    "Os números obtidos, menos o último, são os coeficientes do quociente; o último é o resto."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Exemplo: (2x^3 - 3x^2 + 5) ÷ (x - 1)",
+   "cab": [
+    "a",
+    "2",
+    "-3",
+    "0",
+    "5"
+   ],
+   "linhas": [
+    [
+     "1",
+     "2",
+     "-1",
+     "-1",
+     "4 (resto)"
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Leitura do exemplo e teoremas importantes",
+   "paragrafos": [
+    "No exemplo, o quociente é 2x^2 - x - 1 e o resto é 4.",
+    "Teorema do resto: o resto da divisão de P(x) por x - a é P(a). No exemplo, P(1) = 2 - 3 + 0 + 5 = 4, o mesmo resto.",
+    "Teorema de D'Alembert: P(x) é divisível por x - a se, e somente se, P(a) = 0, ou seja, se a é raiz de P. Assim, cada raiz a dá um fator (x - a)."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o resto da divisão de x^2 - 5x + 6 por x - 2?",
+   "alternativas": [
+    "2",
+    "6",
+    "0",
+    "-2"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sem fazer a divisão, calcule o resto de 2x^3 + 3x^2 - x + 4 por x + 2.",
+   "linha": true,
+   "resposta": "2 (P(-2) = -16 + 12 + 2 + 4)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Use Briot-Ruffini para dividir x^3 - 8 por x - 2.",
+   "linha": true,
+   "resposta": "Quociente x^2 + 2x + 4 e resto 0"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O quociente da divisão de x^3 - 6x^2 + 11x - 6 por x - 1 é:",
+   "alternativas": [
+    "x^2 - 5x + 6",
+    "x^2 - 6x + 11",
+    "x^2 + 5x - 6",
+    "x^2 - 7x + 18"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O polinômio x^3 - 27 é divisível por x - 3?",
+   "alternativas": [
+    "Não, porque o resto é -27",
+    "Sim, porque P(3) = 0",
+    "Não, porque falta o termo em x^2",
+    "Sim, porque 27 é ímpar"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual deve ser o valor de m para que x^3 + mx - 4 seja divisível por x - 2?",
+   "linha": true,
+   "resposta": "m = -2 (8 + 2m - 4 = 0)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dividindo um polinômio de grau 5 por um de grau 2, o quociente tem grau:",
+   "alternativas": [
+    "2",
+    "7",
+    "10",
+    "3"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sabendo que -1 é raiz de x^3 + 2x^2 - 5x - 6, divida esse polinômio por x + 1 e escreva-o na forma fatorada.",
+   "linha": true,
+   "resposta": "Quociente x^2 + x - 6 = (x + 3)(x - 2); forma fatorada (x + 1)(x + 3)(x - 2)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na divisão de P(x) por x^2 + 1, o quociente é x - 2 e o resto é 3. Então P(x) é:",
+   "alternativas": [
+    "x^3 - 2x^2 + x - 2",
+    "x^3 - 2x^2 + x + 1",
+    "x^3 + x + 1",
+    "x^3 - 2x^2 + 4"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o resto da divisão de x^100 por x - 1?",
+   "alternativas": [
+    "0",
+    "100",
+    "1",
+    "-1"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique, usando a relação P(x) = (x - a) × Q(x) + R, por que o resto da divisão de P(x) por x - a é igual a P(a).",
+   "linhas": 3,
+   "resposta": "Como o divisor tem grau 1, o resto R é um número. Trocando x por a, o fator (x - a) vira zero, então P(a) = 0 × Q(a) + R = R."
+  }
+ ]
+}

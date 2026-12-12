@@ -1,0 +1,160 @@
+{
+ "id": "k10-mat-12",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Parábola: concavidade, vértice e gráfico",
+ "resumo": "Estudar o gráfico da função quadrática: concavidade, ponto de corte no eixo y, raízes, vértice, eixo de simetria e conjunto imagem.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13MAT402"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O gráfico de f(x) = ax² + bx + c é uma curva chamada parábola. Se a > 0, a concavidade é para cima e o vértice é o ponto mais baixo (mínimo). Se a < 0, a concavidade é para baixo e o vértice é o ponto mais alto (máximo). Exemplo: f(x) = x² − 4x + 3. O vértice tem x = −b ÷ (2a) = 4 ÷ 2 = 2 e y = f(2) = 4 − 8 + 3 = −1. Logo V = (2, −1), e as raízes são 1 e 3."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Elementos da parábola",
+   "cab": [
+    "Elemento",
+    "Como encontrar"
+   ],
+   "linhas": [
+    [
+     "Concavidade",
+     "Sinal de a"
+    ],
+    [
+     "Corte no eixo y",
+     "Ponto (0, c)"
+    ],
+    [
+     "Raízes",
+     "Resolver ax² + bx + c = 0"
+    ],
+    [
+     "Vértice",
+     "xv = −b ÷ (2a) e yv = f(xv)"
+    ],
+    [
+     "Eixo de simetria",
+     "Reta vertical x = xv"
+    ]
+   ]
+  },
+  {
+   "t": "passos",
+   "titulo": "Para esboçar a parábola",
+   "itens": [
+    "Veja o sinal de a para saber a concavidade.",
+    "Marque o ponto (0, c).",
+    "Calcule as raízes, se existirem, e marque-as no eixo x.",
+    "Calcule e marque o vértice.",
+    "Ligue os pontos com uma curva simétrica em relação ao eixo x = xv."
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "A simetria ajuda",
+   "paragrafos": [
+    "A parábola é simétrica em relação à reta vertical que passa pelo vértice. Por isso, quando existem duas raízes, o x do vértice fica exatamente no meio delas: é a média das duas raízes.",
+    "A imagem da função também sai do vértice. Se a > 0, a função assume valores a partir de yv (y ≥ yv). Se a < 0, assume valores até yv (y ≤ yv)."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "A concavidade da parábola de f(x) = −2x² + x + 5 é voltada:",
+   "alternativas": [
+    "para cima",
+    "para baixo",
+    "para a direita",
+    "para cima ou para baixo, dependendo de c"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que ponto a parábola de f(x) = x² − 6x + 8 corta o eixo y?",
+   "linha": true,
+   "resposta": "No ponto (0, 8)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o vértice da parábola de f(x) = x² − 6x + 8?",
+   "linha": true,
+   "resposta": "V = (3, −1)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são as raízes de f(x) = x² − 6x + 8?",
+   "alternativas": [
+    "−2 e −4",
+    "1 e 8",
+    "3 e −1",
+    "2 e 4"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sobre f(x) = x² − 6x + 8, é correto dizer que ela tem:",
+   "alternativas": [
+    "valor máximo −1",
+    "valor mínimo −1",
+    "valor mínimo 3",
+    "valor máximo 8"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o eixo de simetria da parábola de f(x) = 2x² + 8x − 1?",
+   "linha": true,
+   "resposta": "A reta x = −2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma parábola corta o eixo x nos pontos de abscissa −1 e 5. Qual é o x do vértice?",
+   "alternativas": [
+    "2",
+    "3",
+    "4",
+    "−3"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o valor máximo de f(x) = −x² + 4x, e para qual x ele ocorre?",
+   "linha": true,
+   "resposta": "Valor máximo 4, para x = 2."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o conjunto imagem de f(x) = x² − 2x + 5?",
+   "alternativas": [
+    "y ≤ 4",
+    "y ≥ 1",
+    "y ≥ 4",
+    "Todos os números reais"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descreva o gráfico de f(x) = x² − 4: concavidade, vértice e raízes.",
+   "linhas": 2,
+   "resposta": "Concavidade para cima, vértice (0, −4) e raízes −2 e 2."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma parábola tem concavidade para baixo e vértice no ponto (1, −3). Ela corta o eixo x? Explique.",
+   "linhas": 3,
+   "resposta": "Não. O vértice é o ponto mais alto da parábola e está abaixo do eixo x, então a curva inteira fica abaixo do eixo. A função não tem raízes reais."
+  }
+ ]
+}

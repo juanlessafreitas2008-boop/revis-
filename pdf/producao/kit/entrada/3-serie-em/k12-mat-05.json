@@ -1,0 +1,165 @@
+{
+ "id": "k12-mat-05",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Leitura crítica de gráficos e pesquisas",
+ "resumo": "Identificar escalas enganosas, amostras inadequadas, porcentagens mal usadas e conclusões apressadas em gráficos e pesquisas divulgados pela mídia.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT102"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Gráficos e pesquisas podem induzir ao erro mesmo com números verdadeiros. É preciso conferir: onde começa o eixo vertical, se a amostra representa a população, se os números são absolutos ou relativos, se a soma das partes faz sentido e se a conclusão vai além dos dados. Exemplo: se um eixo começa em 90, uma barra de valor 100 fica com o dobro da altura de uma barra de valor 95, mas a diferença real é de apenas cerca de 5%."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um gráfico de barras mostra as vendas de duas lojas: 95 mil e 100 mil unidades. Como o eixo vertical começa em 90 mil, a barra da segunda loja parece ter o dobro do tamanho. Na verdade, a segunda loja vendeu quanto a mais que a primeira?",
+   "alternativas": [
+    "O dobro",
+    "Cerca de 50% a mais",
+    "Cerca de 5% a mais",
+    "Cerca de 95% a mais"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para saber se os moradores de uma cidade gostam de ler, um grupo entrevistou apenas pessoas na saída de uma livraria. Qual é o principal problema dessa pesquisa?",
+   "alternativas": [
+    "A amostra não representa a população da cidade",
+    "O número de perguntas foi pequeno",
+    "A pesquisa deveria ser feita à noite",
+    "Não há problema algum"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um gráfico de setores sobre a preferência de transporte mostra: ônibus 45%, bicicleta 35% e carro 30%, e diz que cada pessoa escolheu só uma opção. O que está errado?",
+   "alternativas": [
+    "Nada, os valores estão corretos",
+    "As partes somam 110%, mais que o todo",
+    "Faltou a opção a pé",
+    "Gráfico de setores não pode ter porcentagem"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A cidade A teve 500 acidentes de trânsito em um ano e tem 1 000 000 de habitantes. A cidade B teve 300 acidentes e tem 200 000 habitantes (dados fictícios). Calcule o número de acidentes por 100 mil habitantes em cada cidade.",
+   "linha": true,
+   "resposta": "A: 50 acidentes por 100 mil habitantes; B: 150 acidentes por 100 mil habitantes"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com os dados da questão anterior, é correto dizer que:",
+   "alternativas": [
+    "A cidade A é mais perigosa, porque teve mais acidentes",
+    "As duas são igualmente perigosas",
+    "Não se pode comparar cidades de tamanhos diferentes",
+    "Proporcionalmente, a cidade B tem mais acidentes"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual pergunta de pesquisa é a mais neutra?",
+   "alternativas": [
+    "Você concorda que o novo parque é uma ótima ideia?",
+    "Você não acha que o novo parque é caro demais?",
+    "Qual é a sua opinião sobre a construção do novo parque?",
+    "Você apoia o parque, como a maioria dos vizinhos?"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma cidade, nos meses em que se vende mais sorvete também há mais casos de queimadura de sol. A conclusão mais adequada é:",
+   "alternativas": [
+    "Tomar sorvete causa queimaduras",
+    "As duas coisas aumentam no calor, sem que uma cause a outra",
+    "Queimaduras fazem as pessoas comprarem sorvete",
+    "Os dados estão errados"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pesquisa fictícia de intenção de voto mostra o candidato X com 42% e o candidato Y com 39%, com margem de erro de 3 pontos percentuais para mais ou para menos. O que se pode concluir?",
+   "alternativas": [
+    "X está tecnicamente empatado com Y",
+    "X vai ganhar com certeza",
+    "Y vai ganhar com certeza",
+    "A pesquisa não vale nada"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um anúncio diz: \"9 em cada 10 pessoas aprovaram nosso produto\", mas só 10 pessoas foram ouvidas. Qual é a crítica mais adequada?",
+   "alternativas": [
+    "A porcentagem está calculada errada",
+    "A amostra é pequena demais para tirar uma conclusão geral",
+    "Deviam ter ouvido só pessoas que não gostaram",
+    "Não há crítica a fazer"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um pictograma, a figura que representa o ano 2 tem o dobro da altura e o dobro da largura da figura do ano 1, para mostrar que a produção dobrou. Qual é o problema?",
+   "alternativas": [
+    "Nenhum, a figura dobrou",
+    "A figura parece ter o dobro do tamanho",
+    "A figura parece ter o triplo do tamanho",
+    "A área da figura fica 4 vezes maior, exagerando o crescimento"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um gráfico de linha mostra dados dos anos 2000, 2010, 2015, 2016 e 2017, com o mesmo espaço entre todos os anos no eixo horizontal. Qual é o problema?",
+   "alternativas": [
+    "Os intervalos de tempo são diferentes, o que distorce a inclinação da linha",
+    "Gráfico de linha não pode mostrar anos",
+    "Faltou colocar cores",
+    "Não há problema"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma notícia diz que as vendas de uma loja subiram de 80 para 100 unidades, \"um aumento de 20%\". Qual foi o aumento percentual correto?",
+   "linha": true,
+   "resposta": "25% (20 ÷ 80 = 0,25)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma loja anuncia \"50% de desconto e mais 20% no caixa\", e um cliente pensa que o desconto total é de 70%. Qual é o desconto total de verdade?",
+   "alternativas": [
+    "70%",
+    "60%",
+    "65%",
+    "80%"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma manchete diz: \"Casos de uma doença dobram na cidade!\". Os casos passaram de 2 para 4 em uma cidade de 300 mil habitantes. Comente essa manchete.",
+   "linhas": 2,
+   "resposta": "A manchete é alarmista. Em números absolutos o aumento foi de só 2 casos, muito pouco para uma cidade desse tamanho. Dobrar a partir de um número tão pequeno pode ser variação ao acaso."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite três cuidados que você deve ter antes de confiar em um gráfico publicado em uma rede social.",
+   "linhas": 3,
+   "resposta": "Três entre: ver onde começa o eixo e se a escala é uniforme; conferir a fonte e a data dos dados; verificar o tamanho e a forma de escolha da amostra; ver se os números são absolutos ou proporcionais; conferir se as partes somam o todo; não confundir relação entre dados com causa."
+  }
+ ]
+}

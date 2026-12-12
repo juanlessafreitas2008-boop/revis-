@@ -39,17 +39,32 @@ export function ligarPalco({ hero, palco, nav, reduzido }) {
   let altura = palco.clientHeight;
   let ultimaChave = '';
 
+  // o laço de quadros só roda enquanto algo se mexe (rolagem, mouse, redimensionar); parado, ele dorme
+  let rodando = false;
+  let visivel = true;
+  function acordar() {
+    if (rodando) return;
+    rodando = true;
+    antes = performance.now();
+    requestAnimationFrame(quadro);
+  }
   addEventListener('pointermove', (e) => {
     if (e.pointerType !== 'mouse') return;
     alvoCursor.x = (e.clientX / innerWidth) * 2 - 1;
     alvoCursor.y = (e.clientY / innerHeight) * 2 - 1;
-  });
-  document.documentElement.addEventListener('pointerleave', () => { alvoCursor.x = 0; alvoCursor.y = 0; });
-  addEventListener('resize', () => (altura = palco.clientHeight));
+    if (visivel) acordar();
+  }, { passive: true });
+  document.documentElement.addEventListener('pointerleave', () => { alvoCursor.x = 0; alvoCursor.y = 0; acordar(); });
+  addEventListener('resize', () => { altura = palco.clientHeight; acordar(); });
+  addEventListener('scroll', acordar, { passive: true });
 
   const progressoRolagem = () => { const curso = hero.offsetHeight - innerHeight; return curso > 0 ? limitar(scrollY / curso) : 0; };
   // fora da tela, deriva das nuvens e flutuação da ilha pausam (classe palco--parado no CSS)
-  new IntersectionObserver(([e]) => palco.classList.toggle('palco--parado', !e.isIntersecting)).observe(palco);
+  new IntersectionObserver(([e]) => {
+    visivel = e.isIntersecting;
+    palco.classList.toggle('palco--parado', !visivel);
+    if (visivel) acordar();
+  }).observe(palco);
 
   let antes = performance.now();
   function quadro(agora) {
@@ -64,6 +79,9 @@ export function ligarPalco({ hero, palco, nav, reduzido }) {
     if (Math.abs(alvo - progresso) < 4e-4) progresso = alvo;
     const chave = `${cursor.x.toFixed(4)}|${cursor.y.toFixed(4)}|${progresso.toFixed(4)}|${altura}`;
     if (chave !== ultimaChave) { ultimaChave = chave; aplicar(); } // só mexe no DOM quando algo muda
+    const parado = progresso === alvo &&
+      Math.abs(alvoCursor.x - cursor.x) < 2e-4 && Math.abs(alvoCursor.y - cursor.y) < 2e-4;
+    if (parado) { rodando = false; return; } // nada se mexe: dorme até o próximo evento
     requestAnimationFrame(quadro);
   }
 
@@ -92,6 +110,6 @@ export function ligarPalco({ hero, palco, nav, reduzido }) {
     nav?.classList.toggle('nav--fecho', p > SAIDA.navFecho);
   }
 
-  requestAnimationFrame(quadro);
+  acordar();
   return { progresso: () => progresso };
 }

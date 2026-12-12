@@ -1,0 +1,182 @@
+{
+ "id": "k10-geo-12",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Geografia",
+ "faixa": "Geografia · 1ª série EM",
+ "titulo": "Fontes de energia e sustentabilidade",
+ "resumo": "Comparar fontes de energia renováveis e não renováveis, conhecer a matriz elétrica brasileira e avaliar os impactos socioambientais de cada fonte.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CHS304",
+  "EM13CHS306"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "As fontes de energia podem ser renováveis, que se recompõem na natureza em pouco tempo (água dos rios, Sol, vento, biomassa), ou não renováveis, que levam milhões de anos para se formar e podem acabar (petróleo, carvão mineral, gás natural, urânio). A matriz energética reúne todas as fontes usadas por um país, inclusive nos transportes e nas indústrias; a matriz elétrica reúne só as fontes usadas para gerar eletricidade. No Brasil, a principal fonte de eletricidade são as usinas hidrelétricas, uma fonte renovável."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Algumas fontes e seus impactos",
+   "cab": [
+    "Fonte",
+    "Tipo",
+    "Um impacto ou limitação"
+   ],
+   "linhas": [
+    [
+     "Hidrelétrica",
+     "renovável",
+     "alaga grandes áreas e pode deslocar populações"
+    ],
+    [
+     "Eólica",
+     "renovável",
+     "depende do vento; altera a paisagem e pode afetar aves"
+    ],
+    [
+     "Solar",
+     "renovável",
+     "não gera à noite e varia com as nuvens"
+    ],
+    [
+     "Petróleo e carvão",
+     "não renováveis",
+     "emitem gases de efeito estufa e poluentes"
+    ],
+    [
+     "Nuclear",
+     "não renovável",
+     "gera resíduos radioativos que exigem guarda segura"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas fontes de energia é renovável?",
+   "alternativas": [
+    "Petróleo",
+    "Carvão mineral",
+    "Eólica",
+    "Gás natural"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas fontes de energia é não renovável?",
+   "alternativas": [
+    "Petróleo",
+    "Solar",
+    "Eólica",
+    "Hidráulica"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença entre matriz energética e matriz elétrica?",
+   "linha": true,
+   "resposta": "A matriz energética reúne todas as fontes de energia usadas (transporte, indústria, casas); a elétrica reúne só as fontes usadas para gerar eletricidade."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a principal fonte de geração de eletricidade no Brasil?",
+   "alternativas": [
+    "Usinas nucleares",
+    "Usinas a carvão",
+    "Usinas solares",
+    "Usinas hidrelétricas"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual combustível renovável é produzido em grande escala no Brasil a partir da cana-de-açúcar?",
+   "linha": true,
+   "resposta": "O etanol."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é um impacto socioambiental comum da construção de grandes hidrelétricas?",
+   "alternativas": [
+    "Aumento das geleiras",
+    "Alagamento de grandes áreas e deslocamento de populações ribeirinhas e indígenas",
+    "Formação de desertos",
+    "Fim das chuvas na região"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual região do Brasil a geração de energia eólica tem grande destaque?",
+   "linha": true,
+   "resposta": "Na Região Nordeste."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual município ficam as usinas nucleares brasileiras?",
+   "alternativas": [
+    "Belo Horizonte (MG)",
+    "Manaus (AM)",
+    "Angra dos Reis (RJ)",
+    "Porto Alegre (RS)"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o principal problema ambiental do uso de combustíveis fósseis?",
+   "linha": true,
+   "resposta": "A emissão de gases de efeito estufa, como o gás carbônico, que intensificam o aquecimento global, além de poluentes do ar."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é uma limitação da energia solar?",
+   "alternativas": [
+    "Ela não gera eletricidade à noite e diminui com o céu nublado",
+    "Ela polui muito o ar",
+    "Ela é não renovável",
+    "Ela depende da queima de carvão"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é biomassa, como fonte de energia?",
+   "linha": true,
+   "resposta": "É a matéria orgânica, como bagaço de cana, lenha e restos agrícolas, usada para gerar energia."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual atitude é um exemplo de eficiência energética?",
+   "alternativas": [
+    "Deixar aparelhos ligados sem uso",
+    "Tomar banhos mais longos",
+    "Abrir a geladeira muitas vezes",
+    "Trocar lâmpadas antigas por lâmpadas de LED"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que é arriscado um país depender quase só de hidrelétricas para gerar eletricidade?",
+   "linha": true,
+   "resposta": "Porque em períodos de seca os reservatórios baixam, a geração cai e pode faltar energia; diversificar as fontes dá mais segurança."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa diz: \"Energia renovável não causa nenhum impacto\". Você concorda? Justifique com exemplos.",
+   "linhas": 3,
+   "resposta": "Não. As fontes renováveis poluem menos, mas também têm impactos: hidrelétricas alagam áreas e deslocam populações, parques eólicos alteram a paisagem e podem afetar aves e comunidades vizinhas, e painéis solares exigem mineração e descarte adequado."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Proponha três ações para economizar energia elétrica em casa ou na escola.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplos: apagar luzes de salas vazias, aproveitar a luz natural, desligar aparelhos da tomada, usar lâmpadas de LED, reduzir o tempo do banho quente."
+  }
+ ]
+}

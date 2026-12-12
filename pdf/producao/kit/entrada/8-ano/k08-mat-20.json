@@ -1,0 +1,159 @@
+{
+ "id": "k08-mat-20",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Círculo: comprimento da circunferência e área",
+ "resumo": "Calcular o comprimento da circunferência e a área do círculo e aplicar essas fórmulas em problemas.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF08MA19"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O comprimento de uma circunferência é C = 2 · π · r, e a área do círculo é A = π · r², em que r é o raio. O número π (pi) vale aproximadamente 3,14. Exemplo: para r = 5 cm, C = 2 · 3,14 · 5 = 31,4 cm e A = 3,14 · 5² = 3,14 · 25 = 78,5 cm². Lembre: o diâmetro é o dobro do raio."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Circunferência e círculo"
+  },
+  {
+   "t": "lista",
+   "titulo": "Elementos",
+   "itens": [
+    "Circunferência é a linha formada pelos pontos que estão à mesma distância do centro. É o \"contorno\".",
+    "Círculo é a região plana formada pela circunferência e todo o seu interior.",
+    "Raio (r) é a distância do centro até a circunferência.",
+    "Diâmetro (d) é o segmento que passa pelo centro e liga dois pontos da circunferência: d = 2r."
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "De onde vem o π",
+   "paragrafos": [
+    "Se medirmos o contorno de vários objetos redondos, como um prato, uma tampa e uma roda, e dividirmos pelo diâmetro de cada um, o resultado será sempre o mesmo número, um pouco maior que 3. Esse número é o π.",
+    "O π tem infinitas casas decimais que não se repetem (3,14159...). Nas contas do dia a dia, usamos 3,14."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Exemplos com π = 3,14",
+   "cab": [
+    "Raio",
+    "Comprimento C = 2πr",
+    "Área A = πr²"
+   ],
+   "linhas": [
+    [
+     "1 cm",
+     "6,28 cm",
+     "3,14 cm²"
+    ],
+    [
+     "2 cm",
+     "12,56 cm",
+     "12,56 cm²"
+    ],
+    [
+     "10 cm",
+     "62,8 cm",
+     "314 cm²"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma circunferência tem 12 cm de diâmetro. Quanto mede o raio?",
+   "linha": true,
+   "resposta": "6 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o comprimento de uma circunferência de raio 10 cm? (Use π = 3,14.)",
+   "alternativas": [
+    "31,4 cm",
+    "314 cm",
+    "628 cm",
+    "62,8 cm"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área de um círculo de raio 10 cm? (Use π = 3,14.)",
+   "alternativas": [
+    "314 cm²",
+    "62,8 cm²",
+    "31,4 cm²",
+    "100 cm²"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "A roda de uma bicicleta tem 60 cm de diâmetro. Quantos centímetros a bicicleta anda a cada volta completa da roda? (Use π = 3,14.)",
+   "linha": true,
+   "resposta": "188,4 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas voltas completas essa roda dá para a bicicleta percorrer 942 m?",
+   "linha": true,
+   "resposta": "500 voltas (94 200 cm : 188,4 cm)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pizza tem 40 cm de diâmetro. Qual é a sua área? (Use π = 3,14.)",
+   "alternativas": [
+    "125,6 cm²",
+    "5 024 cm²",
+    "628 cm²",
+    "1 256 cm²"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que tem mais pizza: uma pizza de 40 cm de diâmetro ou duas pizzas de 20 cm de diâmetro? Mostre as contas.",
+   "linhas": 3,
+   "resposta": "Uma de 40 cm: 3,14 · 20² = 1 256 cm². Duas de 20 cm: 2 · 3,14 · 10² = 628 cm². A pizza grande tem o dobro."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma circunferência mede 25,12 m de comprimento. Qual é o seu raio? (Use π = 3,14.)",
+   "alternativas": [
+    "8 m",
+    "4 m",
+    "2 m",
+    "12,56 m"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma arruela tem a forma de coroa circular: raio externo de 5 cm e furo com raio de 3 cm. Qual é a área da arruela? (Use π = 3,14.)",
+   "linha": true,
+   "resposta": "50,24 cm² (3,14 · 25 - 3,14 · 9)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o raio de um círculo dobrar, a área:",
+   "alternativas": [
+    "fica 4 vezes maior",
+    "fica 2 vezes maior",
+    "não muda",
+    "fica 8 vezes maior"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma praça circular tem 15 m de raio. Plantar grama custa R$ 8,00 por metro quadrado. Quanto custa gramar a praça inteira? (Use π = 3,14.)",
+   "linhas": 3,
+   "resposta": "Área: 3,14 · 15² = 706,5 m². Custo: 706,5 · 8 = R$ 5 652,00."
+  }
+ ]
+}

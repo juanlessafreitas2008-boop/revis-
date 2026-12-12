@@ -1,0 +1,159 @@
+{
+ "id": "k12-por-19",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Português",
+ "faixa": "Português · 3ª série EM",
+ "titulo": "Concordância verbal: casos especiais do ENEM",
+ "resumo": "Estudar os casos especiais de concordância verbal (verbos impessoais, sujeito posposto, partícula se, expressões partitivas) e aplicá-los na revisão de textos.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13LP08",
+  "EM13LP15"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A regra geral da concordância verbal é simples: o verbo concorda com o núcleo do sujeito em número e pessoa. Os problemas aparecem nos casos especiais, muito cobrados em provas e redações. Exemplo: em “Faltam três dias para a prova”, o sujeito é “três dias”, que vem depois do verbo; por isso o verbo fica no plural. Muita gente escreve “Falta três dias”, porque estranha o sujeito posposto."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Verbos impessoais: ficam no singular"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Haver e fazer",
+   "cab": [
+    "Uso",
+    "Certo",
+    "Errado"
+   ],
+   "linhas": [
+    [
+     "Haver no sentido de existir",
+     "Havia muitos candidatos.",
+     "Haviam muitos candidatos."
+    ],
+    [
+     "Haver indicando tempo passado",
+     "Há dois anos não chove.",
+     "Hão dois anos…"
+    ],
+    [
+     "Fazer indicando tempo",
+     "Faz dez dias que ele viajou.",
+     "Fazem dez dias…"
+    ],
+    [
+     "Auxiliar + haver (existir)",
+     "Deve haver soluções.",
+     "Devem haver soluções."
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Outros casos frequentes"
+  },
+  {
+   "t": "lista",
+   "titulo": "Casos que caem na prova",
+   "itens": [
+    "Sujeito posposto: “Chegaram as encomendas.”",
+    "Partícula apassivadora: o verbo concorda com o sujeito. “Vendem-se casas.” (casas são vendidas)",
+    "Índice de indeterminação do sujeito: o verbo fica no singular. “Precisa-se de professores.” “Trata-se de casos graves.”",
+    "Expressão partitiva (a maioria de, grande parte de): verbo no singular ou no plural. “A maioria dos alunos aprovou (ou aprovaram) a proposta.”",
+    "“Mais de um”: verbo geralmente no singular. “Mais de um aluno faltou.”",
+    "Pronome relativo “que”: o verbo concorda com o antecedente. “Fui eu que fiz.” “Fomos nós que pagamos.”"
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Dica de revisão",
+   "paragrafos": [
+    "Para achar o sujeito, pergunte ao verbo “o que” ou “quem” e coloque a frase na ordem direta: “Ainda restam dúvidas” fica “Dúvidas ainda restam”. Com a partícula se, transforme em voz passiva: “Alugam-se salas” equivale a “Salas são alugadas”, então o verbo vai para o plural."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase está de acordo com a norma-padrão?",
+   "alternativas": [
+    "Haviam muitas pessoas na fila.",
+    "Houve muitas reclamações.",
+    "Houveram muitos problemas.",
+    "Devem haver erros no texto."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Corrija, se necessário: “Fazem três meses que a obra parou.”",
+   "linha": true,
+   "resposta": "“Faz três meses que a obra parou.” (fazer indicando tempo é impessoal)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em “Ainda restam vagas no curso”, o verbo está no plural porque:",
+   "alternativas": [
+    "o sujeito é “curso”",
+    "o sujeito “vagas” está posposto e no plural",
+    "o verbo é impessoal",
+    "há partícula apassivadora"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete corretamente: “____ apartamentos no centro.”",
+   "alternativas": [
+    "Vende-se",
+    "Vendem-se",
+    "Vendesse",
+    "Vende-se de"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Corrija, se necessário: “Precisam-se de voluntários.”",
+   "linha": true,
+   "resposta": "“Precisa-se de voluntários.” (o “se” indetermina o sujeito; o verbo fica no singular)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique a diferença entre “Alugam-se casas” e “Precisa-se de casas”.",
+   "linhas": 3,
+   "resposta": "Em “Alugam-se casas”, o “se” é partícula apassivadora: “casas” é o sujeito (casas são alugadas), e o verbo concorda no plural. Em “Precisa-se de casas”, o verbo exige preposição e o “se” indetermina o sujeito: o verbo fica no singular."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase está correta?",
+   "alternativas": [
+    "Fui eu que fez o trabalho.",
+    "Fomos nós que organizou a festa.",
+    "Foram eles que pagaram a conta.",
+    "Fui eu que fizeram."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Corrija o desvio comum em redações: “Existe muitas causas para o problema.”",
+   "linha": true,
+   "resposta": "“Existem muitas causas para o problema.” (existir não é impessoal; concorda com o sujeito “causas”)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Revise o trecho, corrigindo a concordância: “Na sociedade atual, haviam muitos desafios. Ainda falta políticas públicas eficientes, e devem haver mais investimentos.”",
+   "linhas": 3,
+   "resposta": "“Na sociedade atual, havia muitos desafios. Ainda faltam políticas públicas eficientes, e deve haver mais investimentos.”"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma frase com “a maioria de” e explique as duas concordâncias possíveis.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Ex.: “A maioria dos jovens prefere/preferem estudar à tarde.” O verbo pode concordar com “maioria” (singular) ou com “jovens” (plural); as duas formas são aceitas."
+  }
+ ]
+}

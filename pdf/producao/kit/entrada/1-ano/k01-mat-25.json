@@ -1,0 +1,148 @@
+{
+ "id": "k01-mat-25",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1º ano",
+ "titulo": "Partes do dia e dias da semana",
+ "resumo": "Reconhecer manhã, tarde e noite, contar a sequência de acontecimentos de um dia e usar os dias da semana.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF01MA16",
+  "EF01MA17"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O dia tem partes: MANHÃ, TARDE e NOITE. De manhã o Sol aparece, à tarde ainda está claro e à noite fica escuro. Uma SEMANA tem 7 DIAS. Exemplo: se hoje é segunda-feira, amanhã será terça-feira e ontem foi domingo."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "As partes do dia"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Um dia de Pietra",
+   "cab": [
+    "Parte do dia",
+    "Horário",
+    "O que ela faz"
+   ],
+   "linhas": [
+    [
+     "MANHÃ",
+     "7 horas",
+     "Toma café e vai para a escola"
+    ],
+    [
+     "TARDE",
+     "2 horas da tarde",
+     "Faz a lição e brinca"
+    ],
+    [
+     "NOITE",
+     "8 horas da noite",
+     "Janta, escova os dentes e dorme"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Os 7 dias da semana"
+  },
+  {
+   "t": "lista",
+   "titulo": "Em ordem",
+   "itens": [
+    "DOMINGO",
+    "SEGUNDA-FEIRA",
+    "TERÇA-FEIRA",
+    "QUARTA-FEIRA",
+    "QUINTA-FEIRA",
+    "SEXTA-FEIRA",
+    "SÁBADO"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que parte do dia Pietra toma café da manhã?",
+   "alternativas": [
+    "Manhã",
+    "Tarde",
+    "Noite"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que parte do dia Pietra dorme?",
+   "alternativas": [
+    "Manhã",
+    "Tarde",
+    "Noite"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos dias tem uma semana?",
+   "linha": true,
+   "resposta": "7"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que dia vem depois da QUARTA-FEIRA?",
+   "alternativas": [
+    "Terça-feira",
+    "Quinta-feira",
+    "Sábado"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se hoje é SEXTA-FEIRA, amanhã será:",
+   "alternativas": [
+    "sábado",
+    "domingo",
+    "quinta-feira"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se hoje é SEGUNDA-FEIRA, que dia foi ontem?",
+   "linha": true,
+   "resposta": "DOMINGO"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que acontece primeiro no dia?",
+   "alternativas": [
+    "Jantar",
+    "Acordar",
+    "Dormir"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Coloque em ordem: JANTAR, ALMOÇAR, TOMAR CAFÉ DA MANHÃ.",
+   "linha": true,
+   "resposta": "TOMAR CAFÉ DA MANHÃ, ALMOÇAR, JANTAR"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em quais dias da semana você vai à escola?",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Em geral, de segunda a sexta-feira."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Conte o seu dia: o que você faz de MANHÃ, de TARDE e de NOITE?",
+   "linhas": 3,
+   "resposta": "Resposta pessoal."
+  }
+ ]
+}

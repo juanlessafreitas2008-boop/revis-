@@ -1,0 +1,187 @@
+{
+ "id": "k08-mat-03",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Raízes e potências de expoente fracionário",
+ "resumo": "Relacionar potência e raiz, escrevendo raízes como potências de expoente fracionário e calculando seus valores.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08MA02"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A raiz é a operação inversa da potência. Como 4² = 16, a raiz quadrada de 16 é 4. Como 2³ = 8, a raiz cúbica de 8 é 2. Uma raiz pode ser escrita como potência de expoente fracionário: o denominador da fração é o índice da raiz e o numerador é o expoente do número de dentro. Exemplo: 8^(2/3) é a raiz cúbica de 8², ou seja, (raiz cúbica de 8)² = 2² = 4."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Raiz e potência",
+   "cab": [
+    "Raiz",
+    "Potência",
+    "Valor"
+   ],
+   "linhas": [
+    [
+     "√25",
+     "25^(1/2)",
+     "5"
+    ],
+    [
+     "raiz cúbica de 27",
+     "27^(1/3)",
+     "3"
+    ],
+    [
+     "raiz quarta de 16",
+     "16^(1/4)",
+     "2"
+    ],
+    [
+     "raiz cúbica de 8²",
+     "8^(2/3)",
+     "4"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule: √49 =",
+   "linha": true,
+   "resposta": "7"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a raiz cúbica de 64?",
+   "alternativas": [
+    "8",
+    "16",
+    "4",
+    "32"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a raiz cúbica de -27?",
+   "alternativas": [
+    "3",
+    "-9",
+    "Não existe",
+    "-3"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule: 25^(1/2) =",
+   "linha": true,
+   "resposta": "5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como escrever √7 na forma de potência?",
+   "alternativas": [
+    "7²",
+    "7⁻²",
+    "7^(1/2)",
+    "2⁷"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A raiz cúbica de 5² pode ser escrita como:",
+   "alternativas": [
+    "5^(3/2)",
+    "5⁶",
+    "5^(2/3)",
+    "5^(1/6)"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule: 16^(3/4) =",
+   "linha": true,
+   "resposta": "8 (raiz quarta de 16 é 2, e 2³ = 8)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o valor de 27^(2/3)?",
+   "alternativas": [
+    "9",
+    "18",
+    "3",
+    "6"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule: 32^(1/5) =",
+   "linha": true,
+   "resposta": "2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule: 100^(1/2) + 8^(1/3) =",
+   "linha": true,
+   "resposta": "12 (10 + 2)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o valor de 4^(-1/2)?",
+   "alternativas": [
+    "-2",
+    "2",
+    "-1/2",
+    "1/2"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas raízes quadradas é exata?",
+   "alternativas": [
+    "√50",
+    "√144",
+    "√8",
+    "√90"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O número √40 está entre quais números inteiros?",
+   "alternativas": [
+    "5 e 6",
+    "7 e 8",
+    "19 e 21",
+    "6 e 7"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um terreno quadrado tem 196 m² de área. Quanto mede cada lado?",
+   "linha": true,
+   "resposta": "14 m"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa em forma de cubo tem volume de 125 cm³. Quanto mede cada aresta?",
+   "linha": true,
+   "resposta": "5 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando a propriedade (aᵐ)ⁿ = aᵐ·ⁿ, explique por que 9^(1/2) é igual a 3.",
+   "linhas": 3,
+   "resposta": "(9^(1/2))² = 9^(1/2 · 2) = 9¹ = 9. Então 9^(1/2) é o número positivo que, elevado ao quadrado, dá 9, ou seja, 3."
+  }
+ ]
+}

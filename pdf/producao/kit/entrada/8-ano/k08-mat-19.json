@@ -1,0 +1,179 @@
+{
+ "id": "k08-mat-19",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Áreas de quadriláteros e triângulos",
+ "resumo": "Calcular áreas de retângulos, paralelogramos, triângulos, trapézios e losangos em problemas como medida de terrenos.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08MA19"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Área é a medida da superfície de uma figura. Cada figura tem sua fórmula: retângulo e paralelogramo, base vezes altura; triângulo, base vezes altura dividido por 2; trapézio, soma das bases vezes a altura dividido por 2; losango, diagonal maior vezes diagonal menor dividido por 2. Exemplo: um terreno em forma de trapézio com bases de 30 m e 20 m e altura de 16 m tem área (30 + 20) · 16 : 2 = 400 m²."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Fórmulas de área",
+   "cab": [
+    "Figura",
+    "Fórmula"
+   ],
+   "linhas": [
+    [
+     "Retângulo",
+     "A = b · h"
+    ],
+    [
+     "Quadrado",
+     "A = l · l = l²"
+    ],
+    [
+     "Paralelogramo",
+     "A = b · h"
+    ],
+    [
+     "Triângulo",
+     "A = b · h : 2"
+    ],
+    [
+     "Trapézio",
+     "A = (B + b) · h : 2"
+    ],
+    [
+     "Losango",
+     "A = D · d : 2"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área de um retângulo de 12 m por 7,5 m?",
+   "linha": true,
+   "resposta": "90 m²"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área de um quadrado de lado 9 cm?",
+   "alternativas": [
+    "81 cm²",
+    "36 cm²",
+    "18 cm²",
+    "72 cm²"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um paralelogramo tem base de 10 cm e altura de 6 cm. Qual é a sua área?",
+   "alternativas": [
+    "30 cm²",
+    "32 cm²",
+    "60 cm²",
+    "16 cm²"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área de um triângulo com base de 14 cm e altura de 9 cm?",
+   "linha": true,
+   "resposta": "63 cm²"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um trapézio tem bases de 12 cm e 8 cm e altura de 5 cm. Qual é a sua área?",
+   "alternativas": [
+    "50 cm²",
+    "100 cm²",
+    "25 cm²",
+    "480 cm²"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um losango tem diagonais de 10 cm e 6 cm. Qual é a sua área?",
+   "linha": true,
+   "resposta": "30 cm²"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um terreno retangular mede 20 m por 30 m, e o metro quadrado custa R$ 150,00. Qual é a área e qual é o preço do terreno?",
+   "linha": true,
+   "resposta": "600 m² e R$ 90 000,00"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma figura em forma de L foi feita tirando um retângulo de 4 m por 3 m do canto de um retângulo de 10 m por 6 m. Qual é a área da figura?",
+   "alternativas": [
+    "60 m²",
+    "72 m²",
+    "48 m²",
+    "12 m²"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo retângulo tem catetos de 6 cm e 8 cm. Qual é a sua área?",
+   "alternativas": [
+    "24 cm²",
+    "48 cm²",
+    "14 cm²",
+    "28 cm²"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma sala de 5 m por 4 m vai receber pisos quadrados de 50 cm de lado. Quantos pisos são necessários, sem contar perdas?",
+   "linha": true,
+   "resposta": "80 pisos (20 m² : 0,25 m²)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se dobrarmos a medida do lado de um quadrado, a área fica:",
+   "alternativas": [
+    "2 vezes maior",
+    "igual",
+    "4 vezes maior",
+    "8 vezes maior"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um retângulo tem 72 cm² de área e base de 9 cm. Qual é a sua altura?",
+   "linha": true,
+   "resposta": "8 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um hectare (ha) tem 10 000 m². Quantos hectares tem um terreno retangular de 250 m por 400 m?",
+   "alternativas": [
+    "100 ha",
+    "1 ha",
+    "10 ha",
+    "1 000 ha"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um paralelogramo e um retângulo têm a mesma base e a mesma altura. Por que eles têm a mesma área?",
+   "linhas": 3,
+   "resposta": "Cortando um triângulo de um lado do paralelogramo e encaixando-o do outro lado, formamos um retângulo com a mesma base e a mesma altura. A superfície não muda, então a área é a mesma."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um terreno tem forma de trapézio, com bases de 30 m e 20 m e altura de 16 m. Plantar grama custa R$ 12,00 por metro quadrado. Quanto custa gramar todo o terreno?",
+   "linhas": 3,
+   "resposta": "Área: (30 + 20) · 16 : 2 = 400 m². Custo: 400 · 12 = R$ 4 800,00."
+  }
+ ]
+}

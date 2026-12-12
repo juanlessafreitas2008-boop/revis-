@@ -1,0 +1,145 @@
+{
+ "id": "k11-cie-13",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Física: reflexão da luz e espelhos",
+ "resumo": "Aplicar as leis da reflexão, construir e calcular imagens em espelhos planos e esféricos e reconhecer seus usos no dia a dia.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT301"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Na reflexão, o ângulo de incidência é igual ao ângulo de reflexão, ambos medidos em relação à reta normal (perpendicular ao espelho). No espelho plano, a imagem é virtual, direita, do mesmo tamanho do objeto e fica à mesma distância do espelho, do outro lado. Exemplo: uma pessoa a 2 m de um espelho plano vê sua imagem 2 m atrás dele, ou seja, a 4 m de si. Nos espelhos esféricos, usa-se 1/f = 1/p + 1/p' e o aumento A = -p'/p, com f = R/2."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um raio de luz incide em um espelho plano formando 30° com a normal. O ângulo de reflexão é:",
+   "alternativas": [
+    "60°",
+    "30°",
+    "15°",
+    "90°"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um raio incide em um espelho plano formando 20° com a superfície do espelho. Qual é o ângulo de reflexão, medido em relação à normal?",
+   "linha": true,
+   "resposta": "70°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa está a 1,5 m de um espelho plano. A que distância ela está da própria imagem?",
+   "linha": true,
+   "resposta": "3 m"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa que estava diante de um espelho plano se afasta 1 m dele. A distância entre a pessoa e sua imagem aumenta:",
+   "alternativas": [
+    "1 m",
+    "0,5 m",
+    "não muda",
+    "2 m"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são as características da imagem em um espelho plano?",
+   "alternativas": [
+    "Real, invertida e menor",
+    "Virtual, direita e do mesmo tamanho",
+    "Virtual, invertida e maior",
+    "Real, direita e do mesmo tamanho"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a palavra AMBULÂNCIA é pintada ao contrário na frente dessas viaturas?",
+   "linhas": 2,
+   "resposta": "Porque o espelho plano troca a esquerda pela direita na imagem. O motorista do carro da frente vê a palavra pelo retrovisor, e ela aparece escrita do jeito certo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois espelhos planos formam um ângulo de 90° entre si. Quantas imagens de um objeto colocado entre eles se formam?",
+   "linha": true,
+   "resposta": "3 imagens (360/90 - 1)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "E se o ângulo entre os dois espelhos for de 60°?",
+   "alternativas": [
+    "6 imagens",
+    "4 imagens",
+    "5 imagens",
+    "3 imagens"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um espelho côncavo tem raio de curvatura de 40 cm. Qual é a sua distância focal?",
+   "linha": true,
+   "resposta": "20 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um objeto está a 60 cm de um espelho côncavo de foco 20 cm. A imagem se forma a:",
+   "alternativas": [
+    "30 cm do espelho, real e invertida",
+    "15 cm do espelho, virtual e direita",
+    "60 cm do espelho, real e direita",
+    "40 cm do espelho, virtual e invertida"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os espelhos de vigilância em lojas e garagens costumam ser convexos?",
+   "alternativas": [
+    "Porque formam imagens maiores",
+    "Porque formam imagens reais",
+    "Porque concentram a luz em um ponto",
+    "Porque ampliam o campo visual, com imagens virtuais, direitas e menores"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um objeto é colocado a 10 cm de um espelho côncavo de foco 20 cm. Calcule a posição e descreva a imagem.",
+   "linha": true,
+   "resposta": "p' = -20 cm: imagem virtual, direita e ampliada 2 vezes, atrás do espelho (é o uso do espelho de maquiagem)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um objeto de 4 cm de altura forma, em um espelho esférico, uma imagem com aumento A = -0,5. Qual é a altura da imagem e como ela está?",
+   "linha": true,
+   "resposta": "2 cm, invertida (o sinal negativo indica imagem invertida)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Conseguimos ver um livro de qualquer ponto da sala porque a superfície dele:",
+   "alternativas": [
+    "emite luz própria",
+    "faz reflexão difusa, espalhando a luz em várias direções",
+    "faz reflexão regular, como um espelho",
+    "absorve toda a luz"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Proponha um experimento simples para verificar que o ângulo de incidência é igual ao de reflexão. Diga o material e como medir.",
+   "linhas": 3,
+   "resposta": "Material: lanterna com fenda estreita ou ponteira de luz (sem apontar para os olhos), espelho plano, folha de papel e transferidor. Desenhar a normal no papel, apoiar o espelho perpendicular, mandar o raio em vários ângulos, marcar os raios incidente e refletido e medir os ângulos com o transferidor. Comparar os valores em uma tabela."
+  }
+ ]
+}

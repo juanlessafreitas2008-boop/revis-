@@ -1,0 +1,140 @@
+{
+ "id": "k10-cie-12",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 1ª série EM",
+ "titulo": "Física: queda livre e lançamento vertical",
+ "resumo": "Aplicar as equações do movimento uniformemente variado à queda livre e ao lançamento vertical, entendendo o papel da gravidade e do ar.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT204"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Desprezando a resistência do ar, todos os corpos caem com a mesma aceleração, a aceleração da gravidade, que perto da superfície da Terra vale cerca de 9,8 m/s² (nos exercícios, use g = 10 m/s²). Na queda livre a partir do repouso: v = g × t e h = g × t² ÷ 2. Exemplo: depois de 3 s de queda, v = 30 m/s e o corpo caiu h = 10 × 9 ÷ 2 = 45 m. No lançamento para cima, a velocidade diminui 10 m/s a cada segundo, até zerar no ponto mais alto."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No vácuo, uma pena e um martelo são soltos juntos da mesma altura. O que acontece?",
+   "alternativas": [
+    "O martelo chega antes",
+    "A pena chega antes",
+    "Os dois chegam juntos",
+    "A pena não cai"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um objeto é solto do repouso e cai durante 2 s. Qual é a sua velocidade nesse instante? (g = 10 m/s²)",
+   "linha": true,
+   "resposta": "20 m/s"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos metros ele caiu nesses 2 s?",
+   "linha": true,
+   "resposta": "20 m"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um objeto é solto de uma altura de 80 m. Quanto tempo leva para chegar ao chão?",
+   "alternativas": [
+    "2 s",
+    "4 s",
+    "8 s",
+    "16 s"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com que velocidade esse objeto chega ao chão?",
+   "linha": true,
+   "resposta": "40 m/s"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma bola é lançada para cima com velocidade de 20 m/s. Quanto tempo leva para chegar ao ponto mais alto?",
+   "alternativas": [
+    "20 s",
+    "1 s",
+    "4 s",
+    "2 s"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a altura máxima atingida por essa bola?",
+   "linha": true,
+   "resposta": "20 m (v₀² ÷ 2g = 400 ÷ 20)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No ponto mais alto da trajetória de uma bola lançada para cima:",
+   "alternativas": [
+    "a velocidade e a aceleração são zero",
+    "a velocidade é zero e a aceleração continua sendo g, para baixo",
+    "a velocidade é máxima",
+    "a aceleração é zero"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto tempo a bola leva, desde o lançamento, para voltar ao ponto de onde foi lançada?",
+   "linha": true,
+   "resposta": "4 s (2 s subindo e 2 s descendo)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No ar, uma pena cai bem mais devagar que uma pedra. Por quê?",
+   "alternativas": [
+    "Por causa da resistência do ar, que afeta muito mais a pena",
+    "Porque a gravidade não age sobre a pena",
+    "Porque a pena é mais leve e, por isso, a gravidade é menor",
+    "Porque a pedra é atraída pelo chão"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que distância um objeto percorre em 5 s de queda livre a partir do repouso?",
+   "linha": true,
+   "resposta": "125 m"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em queda livre, a cada segundo, a velocidade do corpo:",
+   "alternativas": [
+    "dobra",
+    "aumenta 10 m",
+    "aumenta cerca de 10 m/s",
+    "fica igual"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma bola é lançada verticalmente para cima a 30 m/s. Qual é a altura máxima?",
+   "linha": true,
+   "resposta": "45 m"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma folha de papel aberta cai mais devagar que uma bolinha feita com uma folha igual. Explique por quê, se a massa é a mesma.",
+   "linhas": 2,
+   "resposta": "Porque a folha aberta tem uma área maior em contato com o ar e sofre muito mais resistência do ar. Amassada, a folha enfrenta menos resistência e cai mais rápido."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na Lua, a aceleração da gravidade é de cerca de 1,6 m/s². Quanto tempo um objeto levaria para cair de 20 m de altura na Lua? Compare com a Terra.",
+   "linhas": 3,
+   "resposta": "Na Lua: 20 = 1,6 × t² ÷ 2, então t² = 25 e t = 5 s. Na Terra (g = 10 m/s²), t² = 4 e t = 2 s: a queda na Lua é bem mais lenta."
+  }
+ ]
+}

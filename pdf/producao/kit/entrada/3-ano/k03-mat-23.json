@@ -1,0 +1,223 @@
+{
+ "id": "k03-mat-23",
+ "colecao": "Kit de atividades",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Figuras iguais na malha quadriculada",
+ "resumo": "Reconhecer figuras congruentes comparando forma e tamanho na malha quadriculada.",
+ "tipo": "lista",
+ "bncc": [
+  "EF03MA16"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Duas figuras são congruentes quando têm a mesma forma e o mesmo tamanho. Se recortarmos uma e colocarmos sobre a outra, elas se encaixam perfeitamente, mesmo que uma esteja virada ou girada. Na malha quadriculada, comparamos contando os quadradinhos de cada lado. Exemplo: um retângulo com 2 quadradinhos de altura e 3 de largura é congruente a um retângulo com 3 de altura e 2 de largura: basta girar um deles."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Malha quadriculada: cada letra pinta um quadradinho da sua figura",
+   "cab": [
+    "",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "linhas": [
+    [
+     "1",
+     "A",
+     "A",
+     "A",
+     "",
+     "B",
+     "B",
+     "",
+     "C",
+     "C"
+    ],
+    [
+     "2",
+     "A",
+     "A",
+     "A",
+     "",
+     "B",
+     "B",
+     "",
+     "C",
+     "C"
+    ],
+    [
+     "3",
+     "",
+     "",
+     "",
+     "",
+     "B",
+     "B",
+     "",
+     "C",
+     "C"
+    ],
+    [
+     "4",
+     "D",
+     "D",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "C",
+     "C"
+    ],
+    [
+     "5",
+     "D",
+     "D",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos quadradinhos formam a figura A?",
+   "linha": true,
+   "resposta": "6"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos quadradinhos formam a figura B?",
+   "linha": true,
+   "resposta": "6"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos quadradinhos formam a figura C?",
+   "linha": true,
+   "resposta": "8"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos quadradinhos formam a figura D?",
+   "linha": true,
+   "resposta": "4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais figuras da malha são congruentes?",
+   "alternativas": [
+    "A e C",
+    "C e D",
+    "A e B",
+    "B e D"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que as figuras A e C não são congruentes?",
+   "alternativas": [
+    "Porque têm tamanhos diferentes",
+    "Porque têm letras diferentes",
+    "Porque uma está mais à direita",
+    "Porque as duas são retângulos"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas figuras congruentes têm:",
+   "alternativas": [
+    "a mesma cor",
+    "só a mesma forma",
+    "só a mesma posição na folha",
+    "a mesma forma e o mesmo tamanho"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se girarmos a figura B, ela:",
+   "alternativas": [
+    "fica maior",
+    "continua congruente à figura A",
+    "deixa de ser um retângulo",
+    "vira um triângulo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A figura D é um quadrado. Quantos quadradinhos de lado deve ter um quadrado congruente a ela?",
+   "linha": true,
+   "resposta": "2 quadradinhos de lado."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas folhas novas do mesmo caderno, colocadas uma sobre a outra, se encaixam perfeitamente. Essas folhas são:",
+   "alternativas": [
+    "congruentes",
+    "de formas diferentes",
+    "de tamanhos diferentes",
+    "figuras sem lados"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "desenho",
+   "enunciado": "No espaço abaixo, desenhe uma figura congruente à figura A, mas girada (em pé).",
+   "altura": 45
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos quadradinhos tem a figura que você desenhou?",
+   "linha": true,
+   "resposta": "6 quadradinhos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um quadrado com 3 quadradinhos de lado é congruente a:",
+   "alternativas": [
+    "um quadrado com 2 quadradinhos de lado",
+    "um retângulo de 2 por 3 quadradinhos",
+    "um retângulo de 3 por 4 quadradinhos",
+    "outro quadrado com 3 quadradinhos de lado"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Juntando as figuras A e B, quantos quadradinhos temos ao todo?",
+   "linha": true,
+   "resposta": "12"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Caio desenhou dois retângulos: um de 2 por 5 quadradinhos e outro de 5 por 2. Ele disse que são congruentes. Ele está certo? Explique.",
+   "linhas": 2,
+   "resposta": "Sim. Girando um deles, ele fica igual ao outro: os dois têm a mesma forma e o mesmo tamanho."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Luíza desenhou um retângulo de 1 por 6 quadradinhos e outro de 2 por 3. Os dois têm 6 quadradinhos. Eles são congruentes? Explique.",
+   "linhas": 3,
+   "resposta": "Não. Têm a mesma quantidade de quadradinhos, mas formas diferentes: colocando um sobre o outro, eles não se encaixam."
+  }
+ ]
+}

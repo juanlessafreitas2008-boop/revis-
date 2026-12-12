@@ -1,0 +1,183 @@
+{
+ "id": "k01-por-01",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "Português",
+ "faixa": "Português · 1º ano",
+ "titulo": "Letra, número ou sinal?",
+ "resumo": "Diferenciar as letras do alfabeto dos números e de outros sinais da escrita.",
+ "tipo": "lista",
+ "bncc": [
+  "EF01LP04"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Na escrita usamos LETRAS, como A, B e C. Também usamos NÚMEROS, como 1, 2 e 3, e outros SINAIS, como o ponto (.), a vírgula (,) e o ponto de interrogação (?). Só as letras formam as palavras. Exemplo: na palavra BOLA há 4 letras: B, O, L, A. Já no 25 não há letras, só números."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Letras, números e sinais",
+   "cab": [
+    "Letras",
+    "Números",
+    "Sinais"
+   ],
+   "linhas": [
+    [
+     "A",
+     "1",
+     "."
+    ],
+    [
+     "M",
+     "5",
+     "?"
+    ],
+    [
+     "S",
+     "8",
+     "!"
+    ],
+    [
+     "Z",
+     "0",
+     ","
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes é uma LETRA?",
+   "alternativas": [
+    "7",
+    "R",
+    "?"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes é um NÚMERO?",
+   "alternativas": [
+    "4",
+    "B",
+    "!"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes é um SINAL?",
+   "alternativas": [
+    "E",
+    "9",
+    "?"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas letras tem a palavra GATO?",
+   "linha": true,
+   "resposta": "4 letras: G, A, T, O."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas letras tem a palavra SOL?",
+   "linha": true,
+   "resposta": "3 letras: S, O, L."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marque apenas as LETRAS:",
+   "itens": [
+    "P",
+    "3",
+    "U",
+    "!",
+    "L",
+    "6"
+   ],
+   "resposta": "P, U e L."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marque apenas os NÚMEROS:",
+   "itens": [
+    "2",
+    "T",
+    "8",
+    ".",
+    "A",
+    "1"
+   ],
+   "resposta": "2, 8 e 1."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na placa CASA 12, o que é o 12?",
+   "alternativas": [
+    "Uma palavra",
+    "Um número",
+    "Um sinal"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que aparece no fim da frase: VOCÊ QUER BRINCAR?",
+   "alternativas": [
+    "Um ponto de interrogação",
+    "Uma letra",
+    "Um número"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva a primeira letra do seu nome.",
+   "linha": true,
+   "resposta": "Resposta pessoal. A primeira letra do nome da criança."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual grupo tem SÓ letras?",
+   "alternativas": [
+    "1 2 3",
+    "T 4 !",
+    "M A R"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual grupo tem SÓ números?",
+   "alternativas": [
+    "5 9 2",
+    "5 A 2",
+    "? 9 E"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos NÚMEROS aparecem aqui: A 4 B 7 C",
+   "linha": true,
+   "resposta": "2 números: 4 e 7."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas LETRAS aparecem aqui: A 4 B 7 C",
+   "linha": true,
+   "resposta": "3 letras: A, B e C."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva duas letras do seu nome e o número que mostra a sua idade.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Duas letras do nome e um número, por exemplo 6."
+  }
+ ]
+}

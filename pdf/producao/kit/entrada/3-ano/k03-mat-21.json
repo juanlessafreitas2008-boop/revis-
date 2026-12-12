@@ -1,0 +1,170 @@
+{
+ "id": "k03-mat-21",
+ "colecao": "Kit de atividades",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Planificações: abrindo as caixas",
+ "resumo": "Relacionar sólidos geométricos com suas planificações e descrever suas faces.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF03MA14"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Planificar é abrir um sólido e deixar todas as suas faces deitadas no plano, como quando desmontamos uma caixa de papelão. A planificação mostra quantas faces o sólido tem e qual é a forma de cada uma. Exemplo: desmontando um cubo, aparecem 6 quadrados iguais. Desmontando uma caixa de sapatos, que é um bloco retangular, aparecem 6 faces retangulares, iguais de duas em duas."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Prismas e pirâmides"
+  },
+  {
+   "t": "texto",
+   "titulo": "Faces planas",
+   "paragrafos": [
+    "Prismas, como o cubo e o bloco retangular, têm duas bases iguais, uma em cima e outra embaixo, e faces dos lados em forma de retângulo. No cubo, todas as faces são quadrados.",
+    "Pirâmides têm uma só base e faces dos lados em forma de triângulo. Esses triângulos se encontram numa ponta, chamada vértice da pirâmide. A pirâmide de base quadrada tem 1 quadrado e 4 triângulos."
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Corpos redondos"
+  },
+  {
+   "t": "texto",
+   "titulo": "Partes curvas",
+   "paragrafos": [
+    "O cilindro planificado mostra 2 círculos (as bases) e 1 retângulo, que é a parte que dá a volta, como o rótulo de uma lata.",
+    "O cone planificado mostra 1 círculo (a base) e uma parte curva parecida com um leque.",
+    "A esfera não pode ser planificada sem rasgar ou amassar, porque ela não tem nenhuma parte plana."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Resumo das planificações",
+   "cab": [
+    "Sólido",
+    "O que aparece na planificação"
+   ],
+   "linhas": [
+    [
+     "Cubo",
+     "6 quadrados iguais"
+    ],
+    [
+     "Bloco retangular",
+     "6 faces retangulares, iguais de duas em duas"
+    ],
+    [
+     "Pirâmide de base quadrada",
+     "1 quadrado e 4 triângulos"
+    ],
+    [
+     "Cilindro",
+     "2 círculos e 1 retângulo"
+    ],
+    [
+     "Cone",
+     "1 círculo e 1 parte curva em forma de leque"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é planificar um sólido?",
+   "alternativas": [
+    "Pintar as faces do sólido",
+    "Abrir o sólido e deixar todas as faces no plano",
+    "Medir a altura do sólido",
+    "Empilhar vários sólidos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos quadrados aparecem na planificação de um cubo?",
+   "alternativas": [
+    "4",
+    "5",
+    "8",
+    "6"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma planificação tem 2 círculos e 1 retângulo. De qual sólido ela é?",
+   "alternativas": [
+    "Cilindro",
+    "Cone",
+    "Cubo",
+    "Pirâmide"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que figuras aparecem na planificação de uma pirâmide de base quadrada?",
+   "linha": true,
+   "resposta": "1 quadrado e 4 triângulos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que não conseguimos planificar uma esfera sem rasgar ou amassar?",
+   "linhas": 2,
+   "resposta": "Porque a esfera não tem nenhuma parte plana: ela é toda arredondada."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O rótulo de uma lata, quando descolado e esticado sobre a mesa, tem forma de:",
+   "alternativas": [
+    "círculo",
+    "triângulo",
+    "retângulo",
+    "cone"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma planificação tem 1 círculo e uma parte curva em forma de leque. De qual sólido ela é?",
+   "alternativas": [
+    "Cone",
+    "Cilindro",
+    "Pirâmide",
+    "Bloco retangular"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas faces tem uma caixa de sapatos?",
+   "linha": true,
+   "resposta": "6 faces"
+  },
+  {
+   "t": "questao",
+   "enunciado": "As faces dos lados de uma pirâmide têm forma de:",
+   "alternativas": [
+    "círculo",
+    "triângulo",
+    "retângulo",
+    "leque"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Joana desmontou uma caixa de creme dental e viu 6 retângulos. Que sólido era a caixa? Explique.",
+   "linhas": 2,
+   "resposta": "Um bloco retangular, porque sua planificação tem 6 faces retangulares."
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe como fica um cubo planificado: 6 quadrados ligados uns aos outros.",
+   "altura": 50
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "id": "k05-mat-28",
+ "colecao": "Kit de atividades",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Tempo, temperatura e tabelas de dados",
+ "resumo": "Transformar medidas de tempo, calcular durações e ler temperaturas em uma tabela de dupla entrada.",
+ "tipo": "lista",
+ "bncc": [
+  "EF05MA19",
+  "EF05MA24"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Medidas de tempo: 1 minuto tem 60 segundos, 1 hora tem 60 minutos e 1 dia tem 24 horas. Uma década tem 10 anos e um século tem 100 anos. Para saber quando algo termina, somamos a duração ao horário de início. Exemplo: um filme começa às 14h35 e dura 1 hora e 50 minutos. 14h35 + 1h = 15h35; 15h35 + 50 min = 16h25. A temperatura é medida em graus Celsius (°C). Numa tabela de dupla entrada, cruzamos a linha e a coluna para achar cada dado."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Temperaturas de uma cidade imaginária durante uma semana (°C)",
+   "cab": [
+    "",
+    "Segunda",
+    "Terça",
+    "Quarta",
+    "Quinta",
+    "Sexta"
+   ],
+   "linhas": [
+    [
+     "Máxima",
+     "27",
+     "29",
+     "24",
+     "26",
+     "31"
+    ],
+    [
+     "Mínima",
+     "18",
+     "19",
+     "17",
+     "20",
+     "22"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos minutos há em 3 horas?",
+   "linha": true,
+   "resposta": "180 minutos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva 150 minutos em horas e minutos.",
+   "linha": true,
+   "resposta": "2 horas e 30 minutos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos segundos há em 2 minutos?",
+   "alternativas": [
+    "60",
+    "100",
+    "120",
+    "200"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um filme começa às 14h35 e dura 1 hora e 50 minutos. A que horas termina?",
+   "alternativas": [
+    "15h85",
+    "16h25",
+    "16h35",
+    "15h25"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A aula de Pedro começa às 7h30 e termina às 11h45. Quanto tempo ela dura?",
+   "linha": true,
+   "resposta": "4 horas e 15 minutos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas horas há em 2 dias?",
+   "linha": true,
+   "resposta": "48 horas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos anos tem um século?",
+   "alternativas": [
+    "10 anos",
+    "50 anos",
+    "100 anos",
+    "1 000 anos"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ônibus sai às 22h40 e a viagem dura 3 horas e 30 minutos. A que horas ele chega?",
+   "linha": true,
+   "resposta": "Às 2h10 do dia seguinte"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao nível do mar, a água ferve a:",
+   "alternativas": [
+    "0 °C",
+    "37 °C",
+    "50 °C",
+    "100 °C"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na tabela, em que dia a temperatura máxima foi a mais alta?",
+   "alternativas": [
+    "Segunda",
+    "Terça",
+    "Quinta",
+    "Sexta"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na tabela, qual foi a menor temperatura mínima da semana e em que dia?",
+   "linha": true,
+   "resposta": "17 °C, na quarta-feira"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na segunda-feira, qual foi a diferença entre a temperatura máxima e a mínima?",
+   "linha": true,
+   "resposta": "9 °C (27 - 18)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que dia houve a maior diferença entre a máxima e a mínima?",
+   "alternativas": [
+    "Segunda",
+    "Terça",
+    "Quarta",
+    "Sexta"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em quantos dias a temperatura máxima passou de 25 °C?",
+   "linha": true,
+   "resposta": "4 dias (segunda, terça, quinta e sexta)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma frase que resuma o que a tabela mostra sobre as temperaturas dessa semana.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: a semana foi quente, as máximas ficaram entre 24 °C e 31 °C, e a sexta foi o dia mais quente."
+  }
+ ]
+}

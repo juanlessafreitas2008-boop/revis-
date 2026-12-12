@@ -1,0 +1,152 @@
+{
+ "id": "k02-mat-09",
+ "colecao": "Kit de atividades",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2º ano",
+ "titulo": "Fatos básicos da subtração",
+ "resumo": "Treinar subtrações de cabeça e perceber que adição e subtração andam juntas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF02MA05"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A subtração e a adição são parceiras. Se 6 + 4 = 10, então 10 - 4 = 6 e 10 - 6 = 4. Para fazer 13 - 5, pense: quanto falta do 5 até o 13? Do 5 até o 10 faltam 5. Do 10 até o 13 faltam 3. Então 5 + 3 = 8, e 13 - 5 = 8. Tirar ZERO não muda o número: 9 - 0 = 9."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Família de fatos",
+   "cab": [
+    "Adição",
+    "Subtração"
+   ],
+   "linhas": [
+    [
+     "7 + 5 = 12",
+     "12 - 5 = 7"
+    ],
+    [
+     "5 + 7 = 12",
+     "12 - 7 = 5"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "9 - 4 =",
+   "linha": true,
+   "resposta": "5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "10 - 7 =",
+   "linha": true,
+   "resposta": "3"
+  },
+  {
+   "t": "questao",
+   "enunciado": "15 - 8 =",
+   "linha": true,
+   "resposta": "7"
+  },
+  {
+   "t": "questao",
+   "enunciado": "12 - 6 =",
+   "linha": true,
+   "resposta": "6"
+  },
+  {
+   "t": "questao",
+   "enunciado": "14 - 5 =",
+   "alternativas": [
+    "8",
+    "9",
+    "19"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "11 - 0 =",
+   "alternativas": [
+    "11",
+    "0",
+    "1"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se 8 + 9 = 17, então 17 - 9 é:",
+   "alternativas": [
+    "26",
+    "8",
+    "9"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 16 - ___ = 8",
+   "linha": true,
+   "resposta": "8"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 13 - ___ = 4",
+   "linha": true,
+   "resposta": "9"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual conta tem resultado 6?",
+   "alternativas": [
+    "10 - 3",
+    "13 - 6",
+    "12 - 6"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Léo tinha 12 bexigas e 4 estouraram. Quantas bexigas ficaram?",
+   "linha": true,
+   "resposta": "8 bexigas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual conta é parceira de 9 + 6 = 15?",
+   "alternativas": [
+    "15 - 6 = 9",
+    "15 + 6 = 21",
+    "9 - 6 = 3"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "7 - 7 =",
+   "linha": true,
+   "resposta": "0"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto falta do 11 até o 18?",
+   "alternativas": [
+    "6",
+    "7",
+    "8"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva a família de fatos com os números 4, 7 e 11: duas contas de mais e duas de menos.",
+   "linhas": 2,
+   "resposta": "4 + 7 = 11, 7 + 4 = 11, 11 - 4 = 7 e 11 - 7 = 4."
+  }
+ ]
+}

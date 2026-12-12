@@ -1,0 +1,175 @@
+{
+ "id": "k07-geo-05",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Geografia",
+ "faixa": "Geografia · 7º ano",
+ "titulo": "Regionalizações e mapas temáticos do Brasil",
+ "resumo": "Conhecer formas de regionalizar o Brasil e interpretar mapas temáticos e cartogramas com informações sobre o país.",
+ "tipo": "lista",
+ "bncc": [
+  "EF07GE09"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Regionalizar é dividir um espaço em regiões que têm características em comum. A divisão oficial do IBGE separa o Brasil em cinco regiões (Norte, Nordeste, Centro-Oeste, Sudeste e Sul), respeitando os limites dos estados. Outra divisão, a dos complexos regionais, separa o país em Amazônia, Nordeste e Centro-Sul, usando a história e a economia, sem seguir os limites dos estados. Mapas temáticos mostram um tema, como população ou clima, e precisam de título, legenda e fonte."
+  },
+  {
+   "t": "tabela",
+   "titulo": "As regiões do IBGE",
+   "cab": [
+    "Região",
+    "Estados"
+   ],
+   "linhas": [
+    [
+     "Norte",
+     "AC, AM, AP, PA, RO, RR, TO"
+    ],
+    [
+     "Nordeste",
+     "AL, BA, CE, MA, PB, PE, PI, RN, SE"
+    ],
+    [
+     "Centro-Oeste",
+     "GO, MT, MS e o Distrito Federal"
+    ],
+    [
+     "Sudeste",
+     "ES, MG, RJ, SP"
+    ],
+    [
+     "Sul",
+     "PR, RS, SC"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em quantas regiões o IBGE divide o Brasil?",
+   "alternativas": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais estados formam a Região Sul?",
+   "linha": true,
+   "resposta": "Paraná, Santa Catarina e Rio Grande do Sul."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A Bahia pertence a qual região do IBGE?",
+   "alternativas": [
+    "Sudeste",
+    "Nordeste",
+    "Norte",
+    "Centro-Oeste"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O Tocantins pertence a qual região do IBGE?",
+   "alternativas": [
+    "Norte",
+    "Centro-Oeste",
+    "Nordeste",
+    "Sudeste"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a principal diferença entre as regiões do IBGE e os complexos regionais?",
+   "linha": true,
+   "resposta": "As regiões do IBGE seguem os limites dos estados; os complexos regionais não seguem, pois usam critérios históricos e econômicos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são os três complexos regionais do Brasil?",
+   "alternativas": [
+    "Norte, Sul e Centro",
+    "Amazônia, Nordeste e Centro-Sul",
+    "Litoral, Sertão e Pampa",
+    "Sudeste, Sul e Centro-Oeste"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que serve a legenda de um mapa?",
+   "linha": true,
+   "resposta": "Para explicar o significado das cores, símbolos e linhas usados no mapa."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um mapa temático é aquele que:",
+   "alternativas": [
+    "mostra apenas os nomes das cidades",
+    "representa um tema específico, como população, clima ou produção agrícola",
+    "não tem legenda",
+    "só pode ser feito à mão"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é um cartograma?",
+   "linha": true,
+   "resposta": "Um mapa em que o tamanho das áreas é modificado para ficar proporcional a um dado, como o número de habitantes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mapa de densidade demográfica, a legenda diz: \"quanto mais escura a cor, mais habitantes por km²\". Uma área pintada com a cor mais clara tem:",
+   "alternativas": [
+    "a maior densidade",
+    "a menor densidade",
+    "a maior área",
+    "o maior número de cidades"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que tipo de símbolo você usaria em um mapa para mostrar onde ficam as maiores cidades de um estado?",
+   "linha": true,
+   "resposta": "Resposta possível: círculos de tamanhos diferentes, maiores para as cidades com mais habitantes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual região do IBGE fica o Distrito Federal, onde está Brasília?",
+   "alternativas": [
+    "Sudeste",
+    "Norte",
+    "Centro-Oeste",
+    "Nordeste"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual estado da Região Sudeste tem a parte norte de seu território incluída no complexo regional do Nordeste?",
+   "linha": true,
+   "resposta": "Minas Gerais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Imagine um mapa temático sobre o seu município. Que tema você escolheria e o que colocaria na legenda?",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: tema \"escolas e postos de saúde\", com um símbolo para cada tipo de serviço explicado na legenda."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que existem diferentes formas de regionalizar o Brasil?",
+   "linhas": 3,
+   "resposta": "Porque cada regionalização usa critérios diferentes (limites dos estados, economia, história, natureza) e serve a objetivos diferentes, como planejar, estudar ou administrar."
+  }
+ ]
+}

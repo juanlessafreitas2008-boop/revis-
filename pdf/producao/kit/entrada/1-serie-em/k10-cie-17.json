@@ -1,0 +1,175 @@
+{
+ "id": "k10-cie-17",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 1ª série EM",
+ "titulo": "Química: ligações iônica, covalente e metálica",
+ "resumo": "Entender por que os átomos se ligam, diferenciar as ligações iônica, covalente e metálica e montar fórmulas de compostos iônicos.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT307"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Pela regra do octeto, muitos átomos ficam estáveis com 8 elétrons na última camada (ou 2, como o hélio). Para isso, eles se ligam. Na ligação iônica, um metal perde elétrons e um não metal ganha, formando íons que se atraem. Exemplo: o sódio perde 1 elétron (Na⁺), o cloro ganha 1 (Cl⁻), e forma-se o NaCl, o sal de cozinha. Na ligação covalente, não metais compartilham pares de elétrons, como na água (H₂O). Na ligação metálica, os elétrons ficam livres entre os cátions do metal, como um \"mar de elétrons\"."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Comparando as ligações",
+   "cab": [
+    "Ligação",
+    "Entre",
+    "Exemplo",
+    "Característica"
+   ],
+   "linhas": [
+    [
+     "Iônica",
+     "metal e não metal",
+     "NaCl",
+     "conduz eletricidade quando fundido ou dissolvido em água"
+    ],
+    [
+     "Covalente",
+     "não metais",
+     "H₂O, CO₂, O₂",
+     "forma moléculas"
+    ],
+    [
+     "Metálica",
+     "metais",
+     "cobre, ferro",
+     "conduz eletricidade no estado sólido"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que tipo de ligação existe no cloreto de sódio (NaCl)?",
+   "alternativas": [
+    "Covalente",
+    "Metálica",
+    "Iônica",
+    "Nenhuma"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que tipo de ligação une os átomos na molécula de água (H₂O)?",
+   "alternativas": [
+    "Covalente",
+    "Iônica",
+    "Metálica",
+    "Nenhuma"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a fórmula do composto formado pelos íons Mg²⁺ e Cl⁻?",
+   "linha": true,
+   "resposta": "MgCl₂"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a fórmula do composto formado pelos íons Ca²⁺ e O²⁻?",
+   "linha": true,
+   "resposta": "CaO"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a fórmula do composto formado pelos íons Al³⁺ e O²⁻?",
+   "alternativas": [
+    "AlO",
+    "Al₂O₃",
+    "Al₃O₂",
+    "AlO₃"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos elétrons o sódio (Z = 11) perde para ficar estável?",
+   "linha": true,
+   "resposta": "1 elétron"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos elétrons o cloro (Z = 17) ganha para ficar estável, e que íon ele forma?",
+   "linha": true,
+   "resposta": "Ganha 1 elétron e forma o íon Cl⁻."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que um fio de cobre conduz bem a eletricidade?",
+   "alternativas": [
+    "Porque tem íons presos em posições fixas",
+    "Porque é formado por moléculas",
+    "Porque não tem elétrons",
+    "Porque tem elétrons livres, típicos da ligação metálica"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na molécula de O₂, quantos pares de elétrons são compartilhados entre os átomos?",
+   "alternativas": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que tipo de ligação covalente existe na molécula de N₂: simples, dupla ou tripla?",
+   "linha": true,
+   "resposta": "Tripla (três pares de elétrons compartilhados)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas substâncias, dissolvida em água, conduz bem a eletricidade?",
+   "alternativas": [
+    "Açúcar",
+    "Óleo",
+    "Sal de cozinha",
+    "Parafina"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas ligações covalentes o carbono costuma fazer?",
+   "linha": true,
+   "resposta": "4 ligações"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na molécula de CO₂ (O=C=O), o carbono faz:",
+   "alternativas": [
+    "uma ligação tripla",
+    "duas ligações duplas",
+    "quatro ligações simples",
+    "duas ligações simples"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que um composto iônico sólido não conduz eletricidade, mas conduz quando está fundido ou dissolvido em água?",
+   "linhas": 3,
+   "resposta": "No sólido, os íons estão presos em posições fixas e não conseguem se mover. Fundido ou dissolvido, os íons ficam livres para se movimentar e levar a corrente elétrica."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique como se forma o cloreto de sódio a partir dos átomos de sódio e de cloro.",
+   "linhas": 3,
+   "resposta": "O sódio, com 1 elétron na última camada, perde esse elétron e vira Na⁺. O cloro, com 7, ganha esse elétron e vira Cl⁻. Os íons de cargas opostas se atraem e formam a ligação iônica do NaCl."
+  }
+ ]
+}

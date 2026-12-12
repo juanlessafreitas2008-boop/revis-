@@ -1,0 +1,224 @@
+{
+ "id": "k01-mat-26",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1º ano",
+ "titulo": "Meses do ano e a data",
+ "resumo": "Conhecer os meses do ano, ler um calendário e escrever datas com dia, mês e ano.",
+ "tipo": "lista",
+ "bncc": [
+  "EF01MA17",
+  "EF01MA18"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O ano tem 12 MESES. Para escrever uma DATA, escrevemos o DIA, o MÊS e o ANO. Exemplo: 21 de abril de 2027 também pode ser escrito assim: 21/4/2027. O CALENDÁRIO mostra os dias de cada mês e em que dia da semana cada um cai."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Os 12 meses do ano",
+   "cab": [
+    "1º a 4º",
+    "5º a 8º",
+    "9º a 12º"
+   ],
+   "linhas": [
+    [
+     "JANEIRO",
+     "MAIO",
+     "SETEMBRO"
+    ],
+    [
+     "FEVEREIRO",
+     "JUNHO",
+     "OUTUBRO"
+    ],
+    [
+     "MARÇO",
+     "JULHO",
+     "NOVEMBRO"
+    ],
+    [
+     "ABRIL",
+     "AGOSTO",
+     "DEZEMBRO"
+    ]
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Calendário de ABRIL de 2027",
+   "cab": [
+    "DOM",
+    "SEG",
+    "TER",
+    "QUA",
+    "QUI",
+    "SEX",
+    "SÁB"
+   ],
+   "linhas": [
+    [
+     "",
+     "",
+     "",
+     "",
+     "1",
+     "2",
+     "3"
+    ],
+    [
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    [
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "17"
+    ],
+    [
+     "18",
+     "19",
+     "20",
+     "21",
+     "22",
+     "23",
+     "24"
+    ],
+    [
+     "25",
+     "26",
+     "27",
+     "28",
+     "29",
+     "30",
+     ""
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos meses tem um ano?",
+   "linha": true,
+   "resposta": "12"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o PRIMEIRO mês do ano?",
+   "alternativas": [
+    "Janeiro",
+    "Março",
+    "Dezembro"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o ÚLTIMO mês do ano?",
+   "alternativas": [
+    "Novembro",
+    "Dezembro",
+    "Janeiro"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que mês vem depois de JUNHO?",
+   "alternativas": [
+    "Maio",
+    "Agosto",
+    "Julho"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que mês vem antes de OUTUBRO?",
+   "linha": true,
+   "resposta": "SETEMBRO"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No calendário, em que dia da semana cai o dia 1 de abril de 2027?",
+   "alternativas": [
+    "Segunda-feira",
+    "Quinta-feira",
+    "Domingo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No calendário, o dia 21 de abril de 2027 cai numa:",
+   "alternativas": [
+    "terça-feira",
+    "sexta-feira",
+    "quarta-feira"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos dias tem o mês de abril? Olhe o calendário.",
+   "linha": true,
+   "resposta": "30"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva os dias de abril de 2027 que são DOMINGO.",
+   "linha": true,
+   "resposta": "4, 11, 18, 25"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos SÁBADOS há em abril de 2027?",
+   "alternativas": [
+    "3",
+    "4",
+    "5"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o jeito certo de escrever a data 10 de abril de 2027 só com números?",
+   "alternativas": [
+    "10/4/2027",
+    "4/10/2027",
+    "2027/10/4"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva a data 15 de abril de 2027 só com números.",
+   "linha": true,
+   "resposta": "15/4/2027"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que mês é o seu aniversário?",
+   "linha": true,
+   "resposta": "Resposta pessoal."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva a data de hoje: dia, mês e ano.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal, com a data do dia."
+  }
+ ]
+}

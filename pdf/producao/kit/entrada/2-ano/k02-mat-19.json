@@ -1,0 +1,139 @@
+{
+ "id": "k02-mat-19",
+ "colecao": "Kit de atividades",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2º ano",
+ "titulo": "Descubra o padrão e o que falta",
+ "resumo": "Descrever o padrão de sequências repetitivas e recursivas e descobrir os elementos que faltam.",
+ "tipo": "lista",
+ "bncc": [
+  "EF02MA10",
+  "EF02MA11"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Em uma sequência REPETITIVA, um grupo de elementos se repete sempre igual. Exemplo: BOLA, CUBO, BOLA, CUBO, BOLA... O próximo é CUBO. Em uma sequência RECURSIVA, cada número vem do anterior por uma regra. Exemplo: 3, 6, 9, 12: cada número é o anterior mais 3. Para descobrir o que FALTA, encontre a regra primeiro."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: SOL, LUA, SOL, LUA, ___, ___",
+   "linha": true,
+   "resposta": "SOL, LUA"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Veja a sequência: VERMELHO, AZUL, AZUL, VERMELHO, AZUL, AZUL, VERMELHO... Qual cor vem depois?",
+   "alternativas": [
+    "VERMELHO",
+    "AZUL",
+    "VERDE"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número falta? 2, 4, ___, 8, 10",
+   "linha": true,
+   "resposta": "6"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número falta? 15, 20, ___, 30",
+   "linha": true,
+   "resposta": "25"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número falta? 90, 80, ___, 60",
+   "alternativas": [
+    "70",
+    "75",
+    "50"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na sequência A, B, C, A, B, C, A... qual é a 8ª letra?",
+   "alternativas": [
+    "C",
+    "A",
+    "B"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descreva com palavras o padrão: PALMA, PALMA, PÉ, PALMA, PALMA, PÉ.",
+   "linhas": 2,
+   "resposta": "Duas palmas e uma batida de pé, e o grupo se repete."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais números faltam? 11, 13, ___, 17, ___, 21",
+   "linha": true,
+   "resposta": "15 e 19"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o padrão da sequência 1, 2, 1, 2, 1, 2?",
+   "alternativas": [
+    "O 1 e o 2 se repetem",
+    "Soma 1 a cada número",
+    "Soma 2 a cada número"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais números faltam? 100, ___, 300, ___, 500",
+   "linha": true,
+   "resposta": "200 e 400"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na fila de figuras CÍRCULO, QUADRADO, TRIÂNGULO, CÍRCULO, QUADRADO, ___, qual figura falta?",
+   "alternativas": [
+    "CÍRCULO",
+    "TRIÂNGULO",
+    "QUADRADO"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número falta? 48, 46, 44, ___, 40",
+   "linha": true,
+   "resposta": "42"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os degraus de uma escada são numerados 5, 10, 15 e assim por diante. Qual é o número do 6º degrau?",
+   "alternativas": [
+    "35",
+    "25",
+    "30"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas sequências é REPETITIVA?",
+   "alternativas": [
+    "1, 2, 3, 4, 5",
+    "GATO, CÃO, GATO, CÃO",
+    "10, 20, 30, 40"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente uma sequência repetitiva com cores, frutas ou sons e explique o padrão.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: MAÇÃ, UVA, UVA, MAÇÃ, UVA, UVA. Uma maçã e duas uvas se repetem."
+  }
+ ]
+}

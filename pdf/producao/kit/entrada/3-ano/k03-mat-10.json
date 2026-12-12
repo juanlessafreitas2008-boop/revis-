@@ -1,0 +1,194 @@
+{
+ "id": "k03-mat-10",
+ "colecao": "Kit de atividades",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Tabuadas do 2, do 3 e do 4",
+ "resumo": "Memorizar e usar as tabuadas do 2, do 3 e do 4 em contas e problemas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF03MA03",
+  "EF03MA07"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "As tabuadas guardam fatos da multiplicação que usamos o tempo todo. A tabuada do 2 é o dobro: 2 × 7 = 14. A do 4 é o dobro do dobro: 4 × 7 é o dobro de 14, que é 28. Na tabuada do 3, os resultados crescem de 3 em 3: 3, 6, 9, 12, 15... Exemplo: para descobrir 4 × 6, calcule o dobro de 6 (12) e depois o dobro de 12. Resultado: 24."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Tabuadas do 2, do 3 e do 4",
+   "cab": [
+    "×",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "linhas": [
+    [
+     "2",
+     "2",
+     "4",
+     "6",
+     "8",
+     "10",
+     "12",
+     "14",
+     "16",
+     "18",
+     "20"
+    ],
+    [
+     "3",
+     "3",
+     "6",
+     "9",
+     "12",
+     "15",
+     "18",
+     "21",
+     "24",
+     "27",
+     "30"
+    ],
+    [
+     "4",
+     "4",
+     "8",
+     "12",
+     "16",
+     "20",
+     "24",
+     "28",
+     "32",
+     "36",
+     "40"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule: 2 × 8 =",
+   "linha": true,
+   "resposta": "16"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule: 3 × 6 =",
+   "linha": true,
+   "resposta": "18"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule: 4 × 9 =",
+   "linha": true,
+   "resposta": "36"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule: 3 × 9 =",
+   "linha": true,
+   "resposta": "27"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 4 × 7?",
+   "alternativas": [
+    "24",
+    "28",
+    "32",
+    "11"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 3 × 8?",
+   "alternativas": [
+    "21",
+    "27",
+    "11",
+    "24"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Continue a sequência da tabuada do 3: 3, 6, 9, ___, ___, 18",
+   "linha": true,
+   "resposta": "12, 15"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Continue a sequência da tabuada do 4: 4, 8, 12, ___, ___, 24",
+   "linha": true,
+   "resposta": "16, 20"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes números NÃO aparece na tabuada do 2?",
+   "alternativas": [
+    "15",
+    "14",
+    "18",
+    "20"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triciclo tem 3 rodas. Quantas rodas têm 5 triciclos?",
+   "alternativas": [
+    "8",
+    "12",
+    "15",
+    "18"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma mesa tem 4 pernas. Quantas pernas têm 8 mesas?",
+   "linha": true,
+   "resposta": "32 pernas (8 × 4 = 32)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A professora deu 2 maçãs para cada uma das 9 crianças do grupo. Quantas maçãs ela deu?",
+   "linha": true,
+   "resposta": "18 maçãs (9 × 2 = 18)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "4 × 5 é o dobro de qual conta?",
+   "alternativas": [
+    "3 × 5",
+    "2 × 5",
+    "4 × 10",
+    "2 × 4"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que número multiplicado por 3 dá 21?",
+   "linha": true,
+   "resposta": "7"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique como usar a tabuada do 2 para descobrir quanto é 4 × 8.",
+   "linhas": 2,
+   "resposta": "Calculo o dobro de 8, que é 16, e depois o dobro de 16, que é 32. Então 4 × 8 = 32."
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "id": "k10-ing-01",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Inglês",
+ "faixa": "Inglês · 1ª série EM",
+ "titulo": "Reading strategies: cognatos, skimming e scanning",
+ "resumo": "Usar cognatos, falsos cognatos, palavras repetidas, skimming e scanning para ler textos em inglês com mais segurança.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13LGG103",
+  "EM13LGG403"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Ler em inglês não exige saber todas as palavras. Estratégias ajudam muito. Cognatos são palavras parecidas com o português na forma e no sentido, como “important” (importante) e “university” (universidade). Falsos cognatos parecem, mas têm outro sentido: “pretend” significa fingir, não pretender. Skimming é ler rapidamente para pegar a ideia geral; scanning é procurar uma informação específica, como uma data ou um nome. Exemplo: para saber de que trata uma notícia, faça skimming do título e do primeiro parágrafo."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Estratégias antes, durante e depois da leitura"
+  },
+  {
+   "t": "passos",
+   "titulo": "Passo a passo",
+   "itens": [
+    "Observe título, imagens, fonte e formato: que gênero é este texto?",
+    "Ative o que você já sabe sobre o assunto.",
+    "Faça skimming: leia rápido para captar a ideia geral.",
+    "Marque cognatos e palavras repetidas: elas mostram o tema.",
+    "Faça scanning: procure só a informação que a pergunta pede.",
+    "Use o contexto para deduzir palavras desconhecidas antes de ir ao dicionário."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Falsos cognatos comuns",
+   "cab": [
+    "Palavra em inglês",
+    "Significa",
+    "Não significa"
+   ],
+   "linhas": [
+    [
+     "pretend",
+     "fingir",
+     "pretender"
+    ],
+    [
+     "push",
+     "empurrar",
+     "puxar"
+    ],
+    [
+     "parents",
+     "pais (pai e mãe)",
+     "parentes"
+    ],
+    [
+     "library",
+     "biblioteca",
+     "livraria"
+    ],
+    [
+     "actually",
+     "na verdade",
+     "atualmente"
+    ],
+    [
+     "college",
+     "faculdade",
+     "colégio"
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Text: Young Volunteers Clean a Local Beach",
+   "paragrafos": [
+    "Last Saturday, a group of 35 students from a public school organized a volunteer day to clean a local beach. The students collected plastic bottles, bags and other garbage. According to the organizers, the main objective was to protect marine animals and to inform the community about recycling.",
+    "The activity started at 8 a.m. and finished at noon. Actually, many families also participated. The students plan to repeat the project every month."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Faça skimming: qual é a ideia geral do texto?",
+   "linha": true,
+   "resposta": "Um grupo de estudantes organizou um dia de voluntariado para limpar uma praia e conscientizar a comunidade sobre reciclagem."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Faça scanning: quantos estudantes participaram?",
+   "alternativas": [
+    "25",
+    "53",
+    "35",
+    "8"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A que horas a atividade começou e a que horas terminou?",
+   "linha": true,
+   "resposta": "Começou às 8 da manhã e terminou ao meio-dia."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marque os cognatos que aparecem no texto.",
+   "itens": [
+    "students",
+    "organized",
+    "objective",
+    "garbage",
+    "community",
+    "recycling"
+   ],
+   "resposta": "students, organized, objective, community e recycling (garbage não é cognato: significa lixo)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No texto, a palavra “Actually” significa:",
+   "alternativas": [
+    "atualmente",
+    "finalmente",
+    "rapidamente",
+    "na verdade"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual era o objetivo principal da ação?",
+   "alternativas": [
+    "Vender garrafas plásticas",
+    "Organizar uma festa",
+    "Construir uma escola",
+    "Proteger os animais marinhos e informar a comunidade sobre reciclagem"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo contexto, “garbage” significa:",
+   "alternativas": [
+    "lixo",
+    "jardim",
+    "garagem",
+    "areia"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que os estudantes planejam fazer no futuro?",
+   "linha": true,
+   "resposta": "Repetir o projeto todo mês."
+  },
+  {
+   "t": "questao",
+   "enunciado": "“My parents are teachers” significa:",
+   "alternativas": [
+    "Meus parentes são professores.",
+    "Meus amigos são professores.",
+    "Meus pais são professores.",
+    "Meus professores são parentes."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique a diferença entre skimming e scanning e dê um exemplo de situação em que você usaria cada uma.",
+   "linhas": 3,
+   "resposta": "Skimming é ler rapidamente para ter a ideia geral (por exemplo, ver do que trata uma notícia). Scanning é procurar uma informação específica (por exemplo, o horário de um filme em uma programação)."
+  }
+ ]
+}

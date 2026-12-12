@@ -1,0 +1,150 @@
+{
+ "id": "k12-mat-15",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Circunferência no plano cartesiano",
+ "resumo": "Escrever e interpretar a equação da circunferência, encontrar centro e raio, e analisar a posição de pontos e retas em relação a ela.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT301"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A circunferência é o conjunto dos pontos que estão a uma mesma distância r (o raio) de um ponto C(a, b) (o centro). Pela fórmula da distância, a equação reduzida é (x - a)^2 + (y - b)^2 = r^2. Exemplo: centro (2, -1) e raio 3 dão (x - 2)^2 + (y + 1)^2 = 9. Para saber se um ponto P está dentro, sobre ou fora, compare a distância de P ao centro com o raio: menor (interior), igual (pertence) ou maior (exterior)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o centro e qual é o raio da circunferência (x - 3)^2 + (y - 4)^2 = 25?",
+   "linha": true,
+   "resposta": "Centro (3, 4) e raio 5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a equação da circunferência de centro na origem e raio 6?",
+   "alternativas": [
+    "x^2 + y^2 = 6",
+    "x^2 + y^2 = 36",
+    "(x - 6)^2 + (y - 6)^2 = 0",
+    "x + y = 36"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a equação da circunferência de centro (-1, 2) e raio 4?",
+   "alternativas": [
+    "(x - 1)^2 + (y + 2)^2 = 16",
+    "(x + 1)^2 + (y - 2)^2 = 4",
+    "(x + 1)^2 + (y - 2)^2 = 16",
+    "(x - 1)^2 + (y - 2)^2 = 16"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ponto (6, 8) pertence à circunferência x^2 + y^2 = 100?",
+   "alternativas": [
+    "Sim, porque 36 + 64 = 100",
+    "Não, porque 6 + 8 = 14",
+    "Não, porque o ponto está fora",
+    "Sim, porque 6 × 8 é menor que 100"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em relação à circunferência (x - 3)^2 + (y - 4)^2 = 25, o ponto (1, 1) é:",
+   "alternativas": [
+    "exterior",
+    "pertence a ela",
+    "interior",
+    "o centro"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "E o ponto (9, 4), em relação à mesma circunferência, é interior, exterior ou pertence a ela?",
+   "linha": true,
+   "resposta": "Exterior: a distância ao centro é 6, maior que o raio 5."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva a equação da circunferência de centro (2, 3) que passa pelo ponto (5, 7).",
+   "linha": true,
+   "resposta": "(x - 2)^2 + (y - 3)^2 = 25 (raio 5)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os pontos (1, 1) e (7, 9) são extremos de um diâmetro. Dê o centro, o raio e a equação da circunferência.",
+   "linha": true,
+   "resposta": "Centro (4, 5), raio 5; (x - 4)^2 + (y - 5)^2 = 25"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Completando quadrados, a equação x^2 + y^2 - 6x + 4y - 12 = 0 representa uma circunferência de:",
+   "alternativas": [
+    "centro (-3, 2) e raio 5",
+    "centro (3, -2) e raio 25",
+    "centro (6, -4) e raio 12",
+    "centro (3, -2) e raio 5"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Encontre o centro e o raio da circunferência x^2 + y^2 - 4x - 6y + 9 = 0.",
+   "linha": true,
+   "resposta": "Centro (2, 3) e raio 2, pois (x - 2)^2 + (y - 3)^2 = 4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em quais pontos a circunferência x^2 + y^2 = 25 corta o eixo x?",
+   "alternativas": [
+    "(0, 5) e (0, -5)",
+    "(5, 0) e (-5, 0)",
+    "(25, 0) e (-25, 0)",
+    "Só na origem"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A reta y = 5, em relação à circunferência x^2 + y^2 = 25, é:",
+   "alternativas": [
+    "secante",
+    "exterior",
+    "tangente no ponto (0, 5)",
+    "passa pelo centro"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que pontos a reta x = 3 corta a circunferência x^2 + y^2 = 25?",
+   "linha": true,
+   "resposta": "(3, 4) e (3, -4); a reta é secante"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma antena fica na origem de um mapa em quilômetros e atende casas a até 10 km. Uma casa está no ponto (6, 7). Ela é atendida?",
+   "alternativas": [
+    "Sim, porque a distância é a raiz de 85, menor que 10 km",
+    "Não, porque 6 + 7 = 13 km",
+    "Não, porque a casa está fora do eixo",
+    "Sim, porque 6 e 7 são menores que 10"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Mostre que a equação x^2 + y^2 + 2x + 10 = 0 não representa nenhuma circunferência.",
+   "linhas": 2,
+   "resposta": "Completando quadrados: (x + 1)^2 + y^2 = -9. Uma soma de quadrados não pode ser negativa, então nenhum ponto satisfaz a equação e não há circunferência."
+  }
+ ]
+}

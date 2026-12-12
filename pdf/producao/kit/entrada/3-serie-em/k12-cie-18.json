@@ -1,0 +1,181 @@
+{
+ "id": "k12-cie-18",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Biologia: biotecnologia e engenharia genética",
+ "resumo": "Conhecer técnicas da biotecnologia, como DNA recombinante, PCR, transgênicos, clonagem e células-tronco, e debater seus usos e limites éticos.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT304"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Biotecnologia é o uso de seres vivos ou de suas partes para produzir bens e serviços. A engenharia genética manipula o DNA diretamente. Na técnica do DNA recombinante, enzimas de restrição cortam o DNA em pontos específicos, e um gene de interesse é colocado em um plasmídeo (pequeno DNA circular de bactérias). A bactéria passa a produzir a proteína desse gene. Exemplo: bactérias com o gene da insulina humana fabricam insulina para pessoas com diabetes."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Algumas técnicas e seus usos",
+   "cab": [
+    "Técnica",
+    "O que faz",
+    "Exemplo de uso"
+   ],
+   "linhas": [
+    [
+     "DNA recombinante",
+     "insere um gene em outro organismo",
+     "produção de insulina por bactérias"
+    ],
+    [
+     "PCR",
+     "faz muitas cópias de um trecho de DNA",
+     "diagnóstico de doenças e testes de DNA"
+    ],
+    [
+     "Transgenia",
+     "cria organismos com genes de outra espécie",
+     "plantas resistentes a certas pragas"
+    ],
+    [
+     "Clonagem reprodutiva",
+     "gera um indivíduo geneticamente igual a outro",
+     "a ovelha Dolly, nascida em 1996"
+    ],
+    [
+     "Terapia gênica",
+     "tenta corrigir ou substituir genes defeituosos",
+     "pesquisas para doenças genéticas"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a função das enzimas de restrição na engenharia genética?",
+   "alternativas": [
+    "Copiar o DNA muitas vezes",
+    "Cortar o DNA em sequências específicas",
+    "Ligar aminoácidos",
+    "Destruir bactérias"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é um plasmídeo?",
+   "linha": true,
+   "resposta": "Uma pequena molécula de DNA circular, encontrada em bactérias, separada do DNA principal."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A técnica de PCR serve para:",
+   "alternativas": [
+    "cortar proteínas",
+    "clonar animais",
+    "fazer muitas cópias de um trecho de DNA",
+    "produzir vacinas de vírus atenuado"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um organismo transgênico é aquele que:",
+   "alternativas": [
+    "recebeu um gene de outra espécie",
+    "foi clonado",
+    "nasceu por cruzamento natural",
+    "não tem DNA"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite um exemplo de substância produzida por bactérias geneticamente modificadas e usada como medicamento.",
+   "linha": true,
+   "resposta": "Insulina humana (usada no tratamento do diabetes)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A ovelha Dolly, primeiro mamífero clonado a partir de uma célula adulta, foi obtida por:",
+   "alternativas": [
+    "fecundação de dois óvulos",
+    "transgenia de bactérias",
+    "PCR",
+    "transferência do núcleo de uma célula adulta para um óvulo sem núcleo"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um clone tem o mesmo DNA do doador. Por que, mesmo assim, ele pode ser diferente do original em comportamento e aparência?",
+   "linha": true,
+   "resposta": "Porque as características também dependem do ambiente, da alimentação e das experiências de vida, e não só dos genes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a principal característica das células-tronco?",
+   "alternativas": [
+    "São células mortas",
+    "Podem se dividir e se transformar em vários tipos de célula",
+    "Só existem em plantas",
+    "Não têm núcleo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "As células-tronco embrionárias são chamadas de pluripotentes porque:",
+   "alternativas": [
+    "só formam células do sangue",
+    "não se dividem",
+    "podem originar quase todos os tipos de célula do corpo",
+    "são retiradas da pele"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como o teste de DNA pode ajudar em uma investigação criminal?",
+   "linha": true,
+   "resposta": "Comparando o DNA de vestígios (sangue, cabelo, pele) com o DNA de suspeitos, o que pode confirmar ou excluir a participação de uma pessoa."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um teste de paternidade por DNA se baseia no fato de que:",
+   "alternativas": [
+    "metade do DNA nuclear do filho vem do pai e metade da mãe",
+    "o filho tem o DNA igual ao do pai",
+    "o DNA muda com a idade",
+    "só a mãe transmite DNA"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o objetivo da terapia gênica?",
+   "linha": true,
+   "resposta": "Tratar doenças genéticas corrigindo, substituindo ou desativando genes defeituosos nas células da pessoa."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite um possível benefício e um possível risco ou preocupação relacionados ao cultivo de plantas transgênicas.",
+   "linhas": 3,
+   "resposta": "Benefício: plantas mais resistentes a pragas ou à seca, com maior produtividade ou menor uso de alguns agrotóxicos. Preocupações: possíveis efeitos sobre o ambiente, como a passagem de genes para plantas silvestres e o surgimento de pragas resistentes, e a concentração do controle das sementes em poucas empresas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A edição de genes em embriões humanos é um tema muito debatido. Apresente um argumento a favor e um argumento contra, de forma respeitosa.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. A favor: poderia prevenir doenças genéticas graves. Contra: as mudanças passariam às gerações seguintes, os efeitos a longo prazo são desconhecidos e há o risco de uso para escolher características sem relação com saúde, o que levanta questões éticas e de desigualdade."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a pesquisa em biotecnologia precisa de leis e comitês de ética?",
+   "linhas": 3,
+   "resposta": "Porque essas técnicas mexem com a vida e a saúde e podem ter consequências para as pessoas e o ambiente. Leis e comitês avaliam riscos, garantem a segurança e o consentimento das pessoas envolvidas e evitam usos abusivos ou discriminatórios."
+  }
+ ]
+}

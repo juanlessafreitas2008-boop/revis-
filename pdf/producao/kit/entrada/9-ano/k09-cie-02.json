@@ -1,0 +1,158 @@
+{
+ "id": "k09-cie-02",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 9º ano",
+ "titulo": "Modelos atômicos: de Dalton a Bohr",
+ "resumo": "Conhecer a evolução dos modelos atômicos e as partículas que formam o átomo.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF09CI03"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Desde a Grécia Antiga, pensadores como Demócrito imaginavam que a matéria era feita de partes indivisíveis, chamadas átomos. A partir do século XIX, cientistas passaram a propor modelos baseados em experimentos. Um modelo atômico é uma representação que explica o que se observa; quando surgem novos resultados que ele não explica, o modelo é corrigido ou substituído. Por isso o modelo do átomo mudou várias vezes, e cada cientista aproveitou o trabalho dos anteriores."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "A sequência dos modelos"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Modelos atômicos",
+   "cab": [
+    "Cientista",
+    "Época",
+    "Ideia principal"
+   ],
+   "linhas": [
+    [
+     "John Dalton",
+     "Início do século XIX",
+     "Átomo como esfera maciça e indivisível; cada elemento tem um tipo de átomo."
+    ],
+    [
+     "J. J. Thomson",
+     "Virada do século XIX para o XX",
+     "Descobriu o elétron. Átomo como esfera positiva com elétrons espalhados (\"pudim de passas\")."
+    ],
+    [
+     "Ernest Rutherford",
+     "1911",
+     "Átomo com núcleo pequeno, denso e positivo, e elétrons ao redor, na eletrosfera. O átomo é quase todo vazio."
+    ],
+    [
+     "Niels Bohr",
+     "1913",
+     "Elétrons giram em camadas (níveis de energia) definidas e só mudam de camada ao ganhar ou perder energia."
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "O experimento de Rutherford",
+   "paragrafos": [
+    "A equipe de Rutherford lançou partículas alfa, que têm carga positiva, contra uma lâmina de ouro muito fina. A maioria atravessou a lâmina sem desviar, algumas desviaram e pouquíssimas voltaram.",
+    "Conclusão: o átomo tem um grande espaço vazio e um núcleo muito pequeno, onde a carga positiva está concentrada."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "As partículas do átomo",
+   "itens": [
+    "Prótons: carga positiva, ficam no núcleo.",
+    "Nêutrons: sem carga elétrica, ficam no núcleo.",
+    "Elétrons: carga negativa, ficam na eletrosfera.",
+    "O número atômico é o número de prótons e identifica o elemento químico. Em um átomo neutro, o número de elétrons é igual ao de prótons."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual cientista representou o átomo como uma esfera maciça e indivisível?",
+   "alternativas": [
+    "Dalton",
+    "Thomson",
+    "Rutherford",
+    "Bohr"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O modelo conhecido como \"pudim de passas\" foi proposto por:",
+   "alternativas": [
+    "Bohr",
+    "Rutherford",
+    "Thomson",
+    "Dalton"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual parte do átomo Rutherford descobriu com o experimento da lâmina de ouro?",
+   "linha": true,
+   "resposta": "O núcleo (pequeno, denso e positivo)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No experimento de Rutherford, por que a maioria das partículas alfa atravessou a lâmina de ouro?",
+   "alternativas": [
+    "Porque o ouro é líquido",
+    "Porque o átomo é formado, em grande parte, por espaço vazio",
+    "Porque as partículas alfa não têm massa",
+    "Porque os elétrons empurraram as partículas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi a principal novidade do modelo de Bohr?",
+   "linha": true,
+   "resposta": "Os elétrons ficam em camadas ou níveis de energia definidos e só mudam de camada ao ganhar ou perder energia."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual partícula do átomo tem carga elétrica negativa?",
+   "alternativas": [
+    "Próton",
+    "Nêutron",
+    "Núcleo",
+    "Elétron"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um átomo neutro tem 11 prótons. Qual é o seu número atômico e quantos elétrons ele tem?",
+   "linha": true,
+   "resposta": "Número atômico 11 e 11 elétrons."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a ordem cronológica correta dos modelos atômicos?",
+   "alternativas": [
+    "Bohr, Rutherford, Thomson, Dalton",
+    "Dalton, Thomson, Rutherford, Bohr",
+    "Thomson, Dalton, Bohr, Rutherford",
+    "Dalton, Rutherford, Thomson, Bohr"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o modelo do átomo mudou tantas vezes ao longo da história?",
+   "linhas": 2,
+   "resposta": "Porque novos experimentos mostraram fatos que o modelo anterior não explicava. A ciência então corrigiu ou substituiu o modelo, aproveitando o que já se sabia."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ninguém consegue ver um átomo como vemos uma bola. Então, por que os modelos atômicos são úteis?",
+   "linhas": 2,
+   "resposta": "Porque são representações que ajudam a explicar e prever o comportamento da matéria, mesmo sem ser uma fotografia do átomo."
+  }
+ ]
+}

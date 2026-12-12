@@ -1,0 +1,158 @@
+{
+ "id": "k12-mat-09",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "À vista ou a prazo? Valor do dinheiro no tempo",
+ "resumo": "Trazer valores futuros para o valor presente e decidir entre pagar à vista ou parcelado, descobrindo os juros escondidos nas compras a prazo.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT203",
+  "EM13MAT304"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Um real hoje vale mais que um real daqui a um mês, porque o dinheiro de hoje pode ser aplicado e render juros. Para comparar valores em datas diferentes, levamos todos para a mesma data. O valor presente de uma quantia F que será paga daqui a n períodos, com taxa i, é VP = F ÷ (1 + i)^n. Exemplo: R$ 1 100 daqui a 1 mês, com taxa de 10% ao mês, valem hoje 1 100 ÷ 1,1 = R$ 1 000."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com taxa de 10% ao mês, quanto vale hoje um pagamento de R$ 1 210 que será feito daqui a 2 meses?",
+   "linha": true,
+   "resposta": "R$ 1 000 (1 210 ÷ 1,21)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com taxa de 10% ao mês, qual é o valor presente de R$ 2 662 a serem pagos daqui a 3 meses?",
+   "alternativas": [
+    "R$ 2 420",
+    "R$ 2 000",
+    "R$ 1 862",
+    "R$ 2 200"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto maior a taxa de juros, o valor presente de uma quantia futura fica:",
+   "alternativas": [
+    "maior",
+    "igual",
+    "menor",
+    "negativo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um prêmio de R$ 5 000 será pago daqui a 2 anos. Se o dinheiro rende 25% ao ano, quanto ele vale hoje?",
+   "linha": true,
+   "resposta": "R$ 3 200 (5 000 ÷ 1,5625)"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Uma geladeira",
+   "cab": [
+    "Forma de pagamento",
+    "Condição"
+   ],
+   "linhas": [
+    [
+     "À vista",
+     "R$ 1 900 (5% de desconto sobre R$ 2 000)"
+    ],
+    [
+     "A prazo",
+     "2 parcelas de R$ 1 000: uma no ato e outra daqui a 1 mês"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na compra a prazo da tabela, quanto o cliente fica devendo logo depois de pagar a entrada, comparado ao preço à vista?",
+   "linha": true,
+   "resposta": "R$ 900 (1 900 - 1 000)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nesse caso, quem compra a prazo fica devendo R$ 900 e paga R$ 1 000 um mês depois. Qual é a taxa de juros embutida?",
+   "alternativas": [
+    "Cerca de 11,1% ao mês",
+    "5% ao mês",
+    "10% ao mês",
+    "1% ao mês"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o cliente consegue aplicar o dinheiro a 1% ao mês, qual é o valor presente das duas parcelas de R$ 1 000? Arredonde para centavos.",
+   "linha": true,
+   "resposta": "R$ 1 990,10 (1 000 + 1 000 ÷ 1,01)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Comparando R$ 1 990,10 (valor presente do parcelado) com R$ 1 900 (à vista), o que é melhor para esse cliente?",
+   "alternativas": [
+    "A prazo, porque as parcelas são menores",
+    "À vista, porque custa menos em valor presente",
+    "Tanto faz",
+    "A prazo, porque não há juros"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um celular custa 3 parcelas de R$ 400, sendo a primeira no ato e as outras a cada mês. Com taxa de 2% ao mês, qual é o valor presente dessas parcelas? Arredonde para reais.",
+   "linha": true,
+   "resposta": "Cerca de R$ 1 177 (400 + 400 ÷ 1,02 + 400 ÷ 1,0404)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A loja do celular oferece desconto à vista de R$ 1 150. Com taxa de 2% ao mês, vale mais a pena:",
+   "alternativas": [
+    "parcelar, porque 1 200 é mais que 1 150",
+    "pagar à vista, porque R$ 1 150 é menos que o valor presente do parcelado",
+    "parcelar, porque o valor presente é R$ 1 200",
+    "tanto faz"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma loja anuncia \"10 vezes sem juros\" e não dá nenhum desconto à vista. O que isso pode indicar?",
+   "alternativas": [
+    "Que o preço à vista já pode incluir juros escondidos",
+    "Que a loja está perdendo dinheiro",
+    "Que os juros são negativos",
+    "Que é sempre melhor pagar à vista"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa pode receber R$ 1 000 hoje ou R$ 1 050 daqui a um mês. Se ela consegue aplicar o dinheiro a 6% ao mês, o que é melhor?",
+   "alternativas": [
+    "Receber R$ 1 050 daqui a um mês",
+    "Tanto faz",
+    "Receber R$ 1 000 hoje e aplicar, pois terá R$ 1 060",
+    "Não é possível comparar"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique, com suas palavras, por que não se pode simplesmente somar parcelas pagas em datas diferentes para comparar com o preço à vista.",
+   "linhas": 2,
+   "resposta": "Porque o dinheiro muda de valor com o tempo: uma parcela paga no futuro vale menos hoje, já que o dinheiro poderia ficar aplicado rendendo juros até lá. Para comparar, é preciso levar todos os valores para a mesma data."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente uma situação de compra em que o parcelamento é vantajoso e mostre a conta.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: produto de R$ 1 000 à vista ou 2 parcelas de R$ 500 (no ato e em 1 mês), com aplicação de 1% ao mês: o valor presente é 500 + 500 ÷ 1,01, cerca de R$ 995,05, menor que R$ 1 000."
+  }
+ ]
+}

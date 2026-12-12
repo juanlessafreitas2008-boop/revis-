@@ -1,0 +1,162 @@
+{
+ "id": "k10-mat-17",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Função exponencial: crescer e decrescer",
+ "resumo": "Conhecer a função exponencial, o seu gráfico e as suas características, e usá-la em situações de crescimento e de decaimento.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13MAT304",
+  "EM13MAT403"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma função exponencial tem a forma f(x) = aˣ, com a > 0 e a ≠ 1. Nela, a variável está no expoente. Exemplo: em f(x) = 2ˣ, temos f(0) = 1, f(3) = 2 × 2 × 2 = 8 e f(−1) = 1/2. Quando x aumenta 1, o valor é multiplicado pela base. Por isso a exponencial cresce (ou diminui) muito mais depressa que uma função afim."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Comparando duas bases",
+   "cab": [
+    "x",
+    "−2",
+    "−1",
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "linhas": [
+    [
+     "2ˣ",
+     "1/4",
+     "1/2",
+     "1",
+     "2",
+     "4",
+     "8"
+    ],
+    [
+     "(1/2)ˣ",
+     "4",
+     "2",
+     "1",
+     "1/2",
+     "1/4",
+     "1/8"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Características do gráfico"
+  },
+  {
+   "t": "lista",
+   "titulo": "Em toda função f(x) = aˣ",
+   "itens": [
+    "o domínio são todos os números reais;",
+    "a imagem são os números reais positivos (o gráfico nunca toca o eixo x);",
+    "o gráfico passa pelo ponto (0, 1), pois a⁰ = 1;",
+    "se a > 1, a função é crescente; se 0 < a < 1, é decrescente."
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Exponenciais no dia a dia",
+   "paragrafos": [
+    "Muitos fenômenos crescem por multiplicação: uma população que dobra a cada período, um valor aplicado a juros compostos, o número de pessoas que recebem uma mensagem repassada em corrente. Eles podem ser descritos por Q(t) = Q₀ × bᵗ, em que Q₀ é a quantidade inicial e b é o fator de multiplicação em cada período.",
+    "Outros diminuem por multiplicação, como a quantidade de uma substância radioativa. A meia-vida é o tempo para a quantidade cair pela metade: depois de duas meias-vidas, resta 1/4; depois de três, resta 1/8."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se f(x) = 3ˣ, quanto vale f(2)?",
+   "alternativas": [
+    "6",
+    "9",
+    "8",
+    "5"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se f(x) = 2ˣ, quanto vale f(−2)?",
+   "linha": true,
+   "resposta": "1/4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas funções é decrescente?",
+   "alternativas": [
+    "f(x) = 5ˣ",
+    "f(x) = (1,5)ˣ",
+    "f(x) = 10ˣ",
+    "f(x) = (0,4)ˣ"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o conjunto imagem da função f(x) = 2ˣ?",
+   "alternativas": [
+    "Os números reais positivos",
+    "Todos os números reais",
+    "Os números maiores ou iguais a 1",
+    "Os números inteiros"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por qual ponto passa o gráfico de toda função f(x) = aˣ?",
+   "linha": true,
+   "resposta": "Pelo ponto (0, 1)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva a equação 2ˣ = 32.",
+   "linha": true,
+   "resposta": "x = 5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva a equação 3ˣ⁺¹ = 81.",
+   "linha": true,
+   "resposta": "x = 3 (3ˣ⁺¹ = 3⁴, então x + 1 = 4)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma população fictícia de 2 000 indivíduos dobra a cada 10 anos. Quantos indivíduos haverá depois de 30 anos?",
+   "alternativas": [
+    "6 000",
+    "8 000",
+    "16 000",
+    "60 000"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma substância fictícia tem meia-vida de 5 anos. De uma amostra de 80 g, quanto restará depois de 15 anos?",
+   "linha": true,
+   "resposta": "10 g (80 → 40 → 20 → 10)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que a base de uma função exponencial não pode ser igual a 1.",
+   "linhas": 2,
+   "resposta": "Porque 1 elevado a qualquer número dá 1. A função ficaria f(x) = 1, que é constante, e não cresce nem decresce."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A cidade fictícia A ganha 500 habitantes por ano. A cidade fictícia B cresce 5% ao ano. Que tipo de função descreve o crescimento de cada uma?",
+   "linhas": 3,
+   "resposta": "A cidade A cresce somando sempre o mesmo valor: função afim. A cidade B cresce multiplicando sempre por 1,05: função exponencial."
+  }
+ ]
+}

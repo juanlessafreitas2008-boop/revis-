@@ -1,0 +1,148 @@
+{
+ "id": "k01-por-05",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "Português",
+ "faixa": "Português · 1º ano",
+ "titulo": "Lemos da esquerda para a direita",
+ "resumo": "Entender a direção da leitura e da escrita e copiar frases com espaço entre as palavras.",
+ "tipo": "lista",
+ "bncc": [
+  "EF01LP01",
+  "EF12LP03"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando lemos e escrevemos, começamos no ALTO da página, do lado ESQUERDO, e seguimos para o lado DIREITO. Quando a linha acaba, descemos para a linha de baixo e começamos de novo pela esquerda. Exemplo: na frase O PATO NADA, lemos primeiro O, depois PATO e por último NADA."
+  },
+  {
+   "t": "frases",
+   "titulo": "Leia na ordem certa",
+   "itens": [
+    "O PATO NADA.",
+    "A BOLA É AZUL.",
+    "EU GOSTO DE LER."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por onde começamos a ler uma página?",
+   "alternativas": [
+    "Embaixo, do lado direito",
+    "No alto, do lado esquerdo",
+    "No meio da página"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que lado seguimos quando lemos uma linha?",
+   "alternativas": [
+    "Da esquerda para a direita",
+    "Da direita para a esquerda",
+    "De baixo para cima"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando uma linha acaba, para onde vamos?",
+   "alternativas": [
+    "Para a linha de cima",
+    "Para o fim da página",
+    "Para a linha de baixo, começando pela esquerda"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na frase A BOLA É AZUL, qual é a primeira palavra?",
+   "linha": true,
+   "resposta": "A"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na frase A BOLA É AZUL, qual é a última palavra?",
+   "linha": true,
+   "resposta": "AZUL"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na frase EU GOSTO DE LER, que palavra vem depois de GOSTO?",
+   "linha": true,
+   "resposta": "DE"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na palavra SAPO, qual letra lemos primeiro?",
+   "alternativas": [
+    "O",
+    "S",
+    "P"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na palavra MALA, qual letra lemos por último?",
+   "alternativas": [
+    "A",
+    "M",
+    "L"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Organize as palavras para formar uma frase: CORRE / O / CACHORRO",
+   "linhas": 2,
+   "resposta": "O CACHORRO CORRE."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Organize as palavras para formar uma frase: GOSTA / LUANA / DE / FRUTA",
+   "linhas": 2,
+   "resposta": "LUANA GOSTA DE FRUTA."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Copie a frase com capricho, deixando espaço entre as palavras: A LUA BRILHA.",
+   "linhas": 2,
+   "resposta": "A LUA BRILHA."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Copie a frase: MEU GATO DORME NA CAMA.",
+   "linhas": 2,
+   "resposta": "MEU GATO DORME NA CAMA."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase está na ordem certa?",
+   "alternativas": [
+    "SAPO O PULA.",
+    "PULA SAPO O.",
+    "O SAPO PULA."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Leia: O SOL NASCEU. A MANHÃ CHEGOU. Qual frase você leu primeiro?",
+   "linha": true,
+   "resposta": "O SOL NASCEU."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Leia a palavra ROMA de trás para a frente. Que palavra aparece?",
+   "alternativas": [
+    "AMOR",
+    "MORA",
+    "RAMO"
+   ],
+   "correta": 0
+  }
+ ]
+}

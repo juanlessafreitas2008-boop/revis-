@@ -1,0 +1,176 @@
+{
+ "id": "k06-mat-06",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Algoritmos e fluxogramas: passo a passo",
+ "resumo": "Entender o que é um algoritmo, ler e montar fluxogramas simples, como o que decide se um número é par, e interpretar esquemas de caminhos.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF06MA04",
+  "EF06MA34"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Algoritmo é uma sequência de passos claros, em ordem, que resolve um problema e sempre chega ao fim. Uma receita de bolo e as instruções para montar um brinquedo são algoritmos. O fluxograma é um desenho que mostra o algoritmo com formas e setas. Exemplo: para saber se 34 é par, dividimos 34 por 2. O resto é 0, então a resposta é: 34 é par."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "As formas de um fluxograma"
+  },
+  {
+   "t": "tabela",
+   "titulo": "O que cada forma indica",
+   "cab": [
+    "Forma",
+    "Para que serve"
+   ],
+   "linhas": [
+    [
+     "Oval",
+     "Início e fim"
+    ],
+    [
+     "Retângulo",
+     "Uma ação: calcular, ler, escrever"
+    ],
+    [
+     "Losango",
+     "Uma pergunta com resposta sim ou não (decisão)"
+    ],
+    [
+     "Seta",
+     "Mostra o caminho a seguir"
+    ]
+   ]
+  },
+  {
+   "t": "passos",
+   "titulo": "Fluxograma em palavras: o número é par?",
+   "itens": [
+    "Início (oval).",
+    "Leia um número natural N (retângulo).",
+    "Divida N por 2 e observe o resto (retângulo).",
+    "Pergunta: o resto é 0? (losango).",
+    "Se a resposta for sim, escreva \"N é par\". Se for não, escreva \"N é ímpar\" (retângulo).",
+    "Fim (oval)."
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Fluxogramas também mostram ligações",
+   "paragrafos": [
+    "Esquemas com caixas e setas também servem para mostrar relações, como as estradas que ligam cidades. Veja as distâncias entre as cidades A, B, C e D:"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Estradas entre as cidades",
+   "cab": [
+    "Estrada",
+    "Distância"
+   ],
+   "linhas": [
+    [
+     "A até B",
+     "20 km"
+    ],
+    [
+     "A até C",
+     "35 km"
+    ],
+    [
+     "B até D",
+     "15 km"
+    ],
+    [
+     "C até D",
+     "10 km"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um fluxograma, qual forma representa uma decisão (pergunta de sim ou não)?",
+   "alternativas": [
+    "Oval",
+    "Retângulo",
+    "Losango",
+    "Seta"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Seguindo o fluxograma do número par, o que será escrito para N = 47?",
+   "linha": true,
+   "resposta": "\"47 é ímpar\", porque 47 ÷ 2 deixa resto 1."
+  },
+  {
+   "t": "questao",
+   "enunciado": "E para N = 1 358, qual será a saída do fluxograma?",
+   "alternativas": [
+    "1 358 é par",
+    "1 358 é ímpar",
+    "O fluxograma não termina",
+    "Depende do primeiro algarismo"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o fluxograma do número par precisa de um losango?",
+   "linhas": 2,
+   "resposta": "Porque existem dois caminhos possíveis (par ou ímpar) e o losango faz a pergunta que decide qual caminho seguir."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete o algoritmo: \"Para saber se um número é múltiplo de 5, olhe o último algarismo. Se ele for ______, o número é múltiplo de 5.\"",
+   "linha": true,
+   "resposta": "0 ou 5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os passos para fazer um suco estão fora de ordem: (A) Servir no copo. (B) Lavar e cortar as frutas. (C) Bater no liquidificador com água. (D) Coar. Escreva a ordem correta.",
+   "linha": true,
+   "resposta": "B, C, D, A"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela de estradas, qual é o caminho mais curto de A até D?",
+   "alternativas": [
+    "Passando por B, com 35 km",
+    "Passando por C, com 45 km",
+    "Passando por B, com 45 km",
+    "Direto, com 20 km"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos quilômetros tem o caminho de A até D passando por C?",
+   "linha": true,
+   "resposta": "45 km (35 + 10)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Siga o algoritmo: comece com 5; multiplique por 3; se o resultado for maior que 100, pare; se não for, multiplique por 3 de novo. Com qual número o algoritmo para?",
+   "alternativas": [
+    "45",
+    "135",
+    "405",
+    "100"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um brinquedo de parque só permite pessoas com 1,40 m de altura ou mais. Escreva, em passos, um algoritmo que decida se uma pessoa pode entrar.",
+   "linhas": 4,
+   "resposta": "Início. Leia a altura da pessoa. A altura é maior ou igual a 1,40 m? Se sim, escreva \"pode entrar\". Se não, escreva \"não pode entrar\". Fim."
+  }
+ ]
+}

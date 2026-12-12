@@ -1,0 +1,146 @@
+{
+ "id": "k09-mat-18",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Semelhança de triângulos e teorema de Tales",
+ "resumo": "Reconhecer triângulos semelhantes, calcular medidas com a razão de semelhança e aplicar o teorema de Tales.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09MA12",
+  "EF09MA14"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Dois triângulos são semelhantes quando têm os ângulos correspondentes iguais e os lados correspondentes proporcionais. Basta conferir uma destas condições: dois ângulos iguais (caso AA), os três lados proporcionais (LLL) ou dois lados proporcionais com o ângulo entre eles igual (LAL). Exemplo: os triângulos de lados 3, 4, 5 e 6, 8, 10 são semelhantes, com razão 2. O teorema de Tales diz que retas paralelas cortadas por duas transversais determinam segmentos proporcionais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a razão de semelhança entre os triângulos de lados 6, 8, 10 e 3, 4, 5?",
+   "linha": true,
+   "resposta": "2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual condição, sozinha, já garante que dois triângulos são semelhantes?",
+   "alternativas": [
+    "Ter um ângulo igual",
+    "Ter dois ângulos iguais",
+    "Ter o mesmo perímetro",
+    "Ter um lado igual"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois triângulos são semelhantes com razão 3 (o maior é o triplo do menor). Um lado do menor mede 5 cm. Quanto mede o lado correspondente no maior?",
+   "linha": true,
+   "resposta": "15 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mesmo horário, uma pessoa de 1,6 m projeta uma sombra de 2 m, e um poste projeta uma sombra de 6 m. Qual é a altura do poste?",
+   "alternativas": [
+    "4,8 m",
+    "7,5 m",
+    "3,6 m",
+    "5,4 m"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Três retas paralelas cortam duas transversais. Em uma, determinam segmentos de 4 cm e 6 cm; na outra, de 6 cm e x. Calcule x.",
+   "linha": true,
+   "resposta": "x = 9 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo teorema de Tales, se 3/x = 5/10, qual é o valor de x?",
+   "alternativas": [
+    "5",
+    "6",
+    "15",
+    "16,7"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais triângulos são semelhantes?",
+   "alternativas": [
+    "Um com ângulos de 50°, 60° e 70° e outro com 70°, 50° e 60°",
+    "Um com lados 2, 3, 4 e outro com lados 4, 6, 9",
+    "Um retângulo e um quadrado",
+    "Um com ângulos de 30°, 60° e 90° e outro com 30°, 70° e 80°"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os triângulos de lados 2, 3, 4 e 4, 6, 9 são semelhantes?",
+   "alternativas": [
+    "Sim, pois a razão é 2 em todos os lados",
+    "Sim, pois os lados são números inteiros",
+    "Não, pois 9 : 4 é diferente de 2",
+    "Não, pois os perímetros são diferentes"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois triângulos semelhantes têm razão de semelhança 2. O menor tem perímetro de 12 cm. Qual é o perímetro do maior?",
+   "linha": true,
+   "resposta": "24 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a razão de semelhança entre dois triângulos é 3, a área do maior é quantas vezes a área do menor?",
+   "alternativas": [
+    "3 vezes",
+    "6 vezes",
+    "9 vezes",
+    "27 vezes"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo teorema de Tales, (x + 1)/6 = 4/8. Qual é o valor de x?",
+   "linha": true,
+   "resposta": "x = 2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A maquete de um prédio foi feita na escala 1 : 200 e tem 15 cm de altura. Qual é a altura real do prédio?",
+   "linha": true,
+   "resposta": "30 m"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No triângulo ABC, o segmento DE é paralelo a BC, com D em AB e E em AC. Se AD = 4, DB = 6 e AE = 6, quanto mede EC?",
+   "alternativas": [
+    "4",
+    "6",
+    "8",
+    "9"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um bastão de 1 m, em pé, faz uma sombra de 0,5 m. No mesmo momento, uma árvore faz uma sombra de 4 m. Qual é a altura da árvore?",
+   "linha": true,
+   "resposta": "8 m"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Todos os triângulos equiláteros são semelhantes entre si? Justifique.",
+   "linhas": 2,
+   "resposta": "Sim. Todo triângulo equilátero tem os três ângulos medindo 60°, então quaisquer dois deles têm ângulos iguais (caso AA) e são semelhantes."
+  }
+ ]
+}

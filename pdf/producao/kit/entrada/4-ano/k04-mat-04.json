@@ -1,0 +1,151 @@
+{
+ "id": "k04-mat-04",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Cálculo mental e estimativas",
+ "resumo": "Fazer contas de cabeça com estratégias espertas e estimar resultados arredondando números.",
+ "tipo": "lista",
+ "bncc": [
+  "EF04MA03"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para calcular de cabeça, podemos trocar um número por outro mais fácil e depois acertar a diferença. Exemplo: 398 + 245. Pensamos 400 + 245 = 645. Como somamos 2 a mais, tiramos 2: 643. Para estimar, arredondamos os números. Exemplo: 4 870 + 3 120 fica perto de 5 000 + 3 000, ou seja, cerca de 8 000. A estimativa ajuda a saber se a resposta exata faz sentido."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Arredondando 4 863",
+   "cab": [
+    "Para a dezena mais próxima",
+    "Para a centena mais próxima",
+    "Para o milhar mais próximo"
+   ],
+   "linhas": [
+    [
+     "4 860",
+     "4 900",
+     "5 000"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule de cabeça: 4 000 + 3 000 =",
+   "linha": true,
+   "resposta": "7 000"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule de cabeça: 2 500 + 2 500 =",
+   "linha": true,
+   "resposta": "5 000"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule de cabeça: 9 000 - 4 500 =",
+   "linha": true,
+   "resposta": "4 500"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 99 + 57 pensando em 100 + 57 e tirando 1.",
+   "linha": true,
+   "resposta": "156"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule de cabeça: 345 + 198 =",
+   "linha": true,
+   "resposta": "543"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule de cabeça: 820 - 199 =",
+   "linha": true,
+   "resposta": "621"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Arredondando 4 863 para a centena mais próxima, obtemos:",
+   "alternativas": [
+    "4 800",
+    "4 860",
+    "5 000",
+    "4 900"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Arredondando 7 450 para o milhar mais próximo, obtemos:",
+   "alternativas": [
+    "7 000",
+    "7 500",
+    "8 000",
+    "7 400"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a melhor estimativa para 3 980 + 2 010?",
+   "alternativas": [
+    "5 000",
+    "6 000",
+    "7 000",
+    "8 000"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a melhor estimativa para 8 120 - 2 950?",
+   "alternativas": [
+    "6 000",
+    "4 000",
+    "5 000",
+    "11 000"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marta tem 50 reais. Ela quer comprar um livro de 18 reais e um jogo de 29 reais. O que podemos concluir?",
+   "alternativas": [
+    "Não dá, porque 18 + 29 passa de 50",
+    "Dá, porque 18 + 29 é menos de 50",
+    "Dá, e sobram mais de 20 reais",
+    "Não dá, faltam 10 reais"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 25 + 37 + 75 juntando primeiro 25 + 75.",
+   "linha": true,
+   "resposta": "137 (25 + 75 = 100 e 100 + 37 = 137)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule de cabeça: 1 000 - 368 =",
+   "linha": true,
+   "resposta": "632"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um teatro tem 1 200 lugares. Foram vendidos 489 ingressos de manhã e 512 à tarde. Faça uma estimativa de quantos lugares sobraram e depois confira com a conta exata.",
+   "linhas": 3,
+   "resposta": "Estimativa: 500 + 500 = 1 000, sobram cerca de 200. Conta exata: 489 + 512 = 1 001 e 1 200 - 1 001 = 199 lugares."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique como você faria 598 + 304 de cabeça.",
+   "linhas": 3,
+   "resposta": "Exemplo: 600 + 300 = 900; como 598 tem 2 a menos e 304 tem 4 a mais, fica 900 - 2 + 4 = 902."
+  }
+ ]
+}

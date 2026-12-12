@@ -1,0 +1,161 @@
+{
+ "id": "k12-ing-01",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Inglês",
+ "faixa": "Inglês · 3ª série EM",
+ "titulo": "Reading for ENEM: inferência e pegadinhas",
+ "resumo": "Aprender estratégias para responder questões de leitura em inglês no estilo ENEM: localizar, inferir e evitar alternativas armadilha.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13LGG103",
+  "EM13LGG403"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Nas provas de inglês do ENEM, as perguntas são em português e pedem que você entenda o sentido geral, localize uma informação ou faça uma inferência, isto é, conclua algo que o texto sugere sem dizer com todas as letras. Exemplo: o texto diz “Bring a jacket: the evenings get chilly in the mountains”. Ele não fala de temperatura em graus, mas podemos inferir que as noites nas montanhas são frias. Cuidado: inferir não é inventar. A conclusão precisa estar apoiada em pistas do texto."
+  },
+  {
+   "t": "passos",
+   "titulo": "Passo a passo para uma questão de leitura",
+   "itens": [
+    "Leia primeiro o enunciado e as alternativas: saiba o que procurar.",
+    "Identifique o gênero e a fonte (notícia, anúncio, tirinha, poema, post) e o objetivo do texto.",
+    "Faça o skimming (leitura rápida para a ideia geral) e depois volte ao trecho que responde à pergunta.",
+    "Confirme a resposta com uma frase ou expressão do texto. Se não achar apoio, desconfie.",
+    "Elimine as alternativas armadilha antes de marcar."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Alternativas armadilha mais comuns",
+   "cab": [
+    "Armadilha",
+    "Como reconhecer"
+   ],
+   "linhas": [
+    [
+     "Verdade fora do texto",
+     "A frase é verdadeira no mundo, mas o texto não fala disso"
+    ],
+    [
+     "Generalização",
+     "Palavras como “sempre”, “todos”, “nunca” exageram o que o texto diz (o texto fala em “some” ou “many”)"
+    ],
+    [
+     "Falso cognato",
+     "A palavra parece português, mas significa outra coisa: “actually” (na verdade), “pretend” (fingir)"
+    ],
+    [
+     "Inversão",
+     "A alternativa usa as palavras do texto, mas troca causa e consequência ou quem faz o quê"
+    ],
+    [
+     "Palavra isolada",
+     "A alternativa repete uma palavra do texto, mas o sentido do trecho é outro"
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Text: The station that became a library",
+   "paragrafos": [
+    "For decades, the old railway station in a small town stood empty. The last train left in 1985, and the building slowly fell apart. Some residents wanted to demolish it; others said it was part of the town's history.",
+    "Five years ago, a group of volunteers proposed a different idea: turning the station into a public library. They raised money with concerts and food fairs, and local carpenters donated their work. Today, the old waiting room is full of bookshelves, and the ticket office lends tablets to people who do not have internet at home.",
+    "“We didn't erase the past,” says one of the volunteers. “We gave it a new stop.” Not everyone was convinced at first, but now the library receives visitors almost every day, especially students after school."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o assunto principal do texto?",
+   "alternativas": [
+    "A história das ferrovias no mundo",
+    "A demolição de prédios antigos em pequenas cidades",
+    "A transformação de uma estação de trem abandonada em biblioteca pública",
+    "A venda de tablets para estudantes"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que ano o último trem saiu da estação?",
+   "linha": true,
+   "resposta": "Em 1985."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como os voluntários conseguiram dinheiro para o projeto?",
+   "alternativas": [
+    "Com empréstimos de bancos",
+    "Cobrando entrada dos visitantes",
+    "Vendendo os livros da biblioteca",
+    "Com shows e feiras de comida"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "A frase “Some residents wanted to demolish it; others said it was part of the town's history” mostra que:",
+   "alternativas": [
+    "todos os moradores queriam demolir a estação",
+    "a estação já tinha sido demolida",
+    "ninguém se importava com a estação",
+    "havia opiniões diferentes sobre o destino do prédio"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "A alternativa “Todos os moradores apoiaram a biblioteca desde o início” está errada porque:",
+   "alternativas": [
+    "o texto não fala dos moradores",
+    "o texto diz que nem todos ficaram convencidos no começo",
+    "a biblioteca foi fechada",
+    "os moradores queriam um shopping"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O texto diz que a antiga bilheteria empresta tablets a quem não tem internet em casa. O que podemos inferir sobre o papel da biblioteca na cidade?",
+   "linhas": 2,
+   "resposta": "Que ela também ajuda a reduzir a exclusão digital, oferecendo acesso à tecnologia a quem não tem."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na frase do voluntário “We gave it a new stop”, a palavra “stop” é usada de forma figurada. Ela sugere que:",
+   "alternativas": [
+    "o prédio ganhou uma nova função, como se fosse uma nova parada na sua história",
+    "os trens voltaram a parar na estação",
+    "a biblioteca foi fechada",
+    "os voluntários pararam de trabalhar"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "No texto, “raised money” significa:",
+   "alternativas": [
+    "perderam dinheiro",
+    "emprestaram dinheiro",
+    "arrecadaram dinheiro",
+    "esconderam dinheiro"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Segundo o texto, quem mais visita a biblioteca?",
+   "linha": true,
+   "resposta": "Estudantes, depois da aula."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma alternativa diz: “O texto defende que todas as estações antigas do país sejam transformadas em bibliotecas”. Explique por que ela é uma armadilha.",
+   "linhas": 3,
+   "resposta": "Porque é uma generalização: o texto conta o caso de uma estação em uma cidade e não faz nenhuma proposta para todas as estações do país."
+  }
+ ]
+}

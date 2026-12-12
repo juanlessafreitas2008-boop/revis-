@@ -1,0 +1,168 @@
+{
+ "id": "k11-cie-04",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Física: dilatação térmica dos materiais",
+ "resumo": "Calcular a dilatação linear, superficial e volumétrica, explicar situações do dia a dia e entender o comportamento anômalo da água.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT102",
+  "EM13CNT307"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando um material é aquecido, suas partículas se agitam mais e se afastam: ele dilata. Para barras e fios, a dilatação linear é ΔL = L0 × α × ΔT, em que L0 é o comprimento inicial, α é o coeficiente de dilatação linear do material e ΔT é a variação de temperatura. Para áreas, usa-se β = 2α; para volumes, γ = 3α. Exemplo: um trilho de aço de 10 m (α = 1,2 × 10^-5 por °C) aquecido em 50 °C dilata ΔL = 10 × 0,000012 × 50 = 0,006 m, ou seja, 6 mm."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Coeficientes de dilatação linear aproximados",
+   "cab": [
+    "Material",
+    "α (por °C)"
+   ],
+   "linhas": [
+    [
+     "Aço",
+     "1,2 × 10^-5"
+    ],
+    [
+     "Cobre",
+     "1,7 × 10^-5"
+    ],
+    [
+     "Alumínio",
+     "2,4 × 10^-5"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os trilhos de trem são instalados com pequenos espaços entre um trecho e outro?",
+   "alternativas": [
+    "Para economizar aço",
+    "Para permitir a dilatação nos dias quentes sem que os trilhos entortem",
+    "Para o trem fazer menos barulho",
+    "Para a água da chuva escoar"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma barra de alumínio de 2 m é aquecida em 100 °C. Quanto ela dilata?",
+   "linha": true,
+   "resposta": "4,8 mm (ΔL = 2 × 2,4 × 10^-5 × 100 = 0,0048 m)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um fio de cobre de 50 m sofre aumento de temperatura de 20 °C. Seu comprimento aumenta:",
+   "alternativas": [
+    "1,7 mm",
+    "17 cm",
+    "0,17 mm",
+    "1,7 cm"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o coeficiente de dilatação superficial (β) do alumínio?",
+   "linha": true,
+   "resposta": "4,8 × 10^-5 por °C (β = 2α)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o coeficiente de dilatação volumétrica (γ) do aço?",
+   "alternativas": [
+    "3,6 × 10^-5 por °C",
+    "2,4 × 10^-5 por °C",
+    "1,2 × 10^-5 por °C",
+    "0,4 × 10^-5 por °C"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma chapa de aço de 2 m² é aquecida em 50 °C. Qual é o aumento da sua área?",
+   "linha": true,
+   "resposta": "0,0024 m² (ΔA = 2 × 2,4 × 10^-5 × 50)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma barra de aço mede 5 m a 20 °C. Qual será o seu comprimento a 70 °C?",
+   "linha": true,
+   "resposta": "5,003 m (ΔL = 5 × 1,2 × 10^-5 × 50 = 0,003 m)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma lâmina bimetálica é feita de cobre e aço colados. Ao ser aquecida, ela se curva. Para que lado?",
+   "alternativas": [
+    "Para o lado do cobre, que dilata mais",
+    "Para o lado do aço, que dilata menos",
+    "Não se curva, só aumenta de tamanho",
+    "Para qualquer lado, ao acaso"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A tampa metálica de um pote de vidro está muito presa. Por que colocar a tampa sob água quente ajuda a abrir o pote?",
+   "linhas": 2,
+   "resposta": "O metal da tampa tem coeficiente de dilatação maior que o do vidro. Com o calor, a tampa dilata mais que a boca do pote e fica mais folgada."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Entre 0 °C e 4 °C, ao ser aquecida, a água:",
+   "alternativas": [
+    "dilata como os outros líquidos",
+    "evapora totalmente",
+    "tem o volume diminuído, atingindo a densidade máxima em 4 °C",
+    "mantém o volume constante"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em lugares muito frios, os lagos congelam primeiro na superfície, e os peixes sobrevivem no fundo. Como o comportamento anômalo da água explica isso?",
+   "linhas": 3,
+   "resposta": "A água a 4 °C é a mais densa e fica no fundo. A água mais fria, e depois o gelo, que é menos denso, ficam por cima. A camada de gelo isola a água de baixo, que continua líquida."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma chapa metálica tem um furo no meio. Ao aquecer a chapa, o furo:",
+   "alternativas": [
+    "diminui",
+    "aumenta",
+    "não muda",
+    "fecha completamente"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um tanque está completamente cheio com 50 L de um líquido de γ = 1 × 10^-3 por °C. A temperatura sobe 20 °C. Desprezando a dilatação do tanque, quanto líquido transborda?",
+   "linha": true,
+   "resposta": "1 L (ΔV = 50 × 0,001 × 20)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma barra de 4 m aumenta 2,4 mm quando aquecida em 50 °C. Pela tabela, de que material ela é feita?",
+   "alternativas": [
+    "Cobre",
+    "Alumínio",
+    "Vidro",
+    "Aço"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma equipe vai construir uma ponte de concreto armado em uma região com grande variação de temperatura entre o dia e a noite. Que cuidados ela deve ter, pensando na dilatação?",
+   "linhas": 3,
+   "resposta": "Prever juntas de dilatação, que deixam espaço para a estrutura aumentar e diminuir sem rachar, e usar materiais que dilatem de forma parecida, como o concreto e o aço, que têm coeficientes próximos."
+  }
+ ]
+}

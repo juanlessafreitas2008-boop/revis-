@@ -1,0 +1,167 @@
+{
+ "id": "k10-mat-20",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Logaritmos: definição e propriedades",
+ "resumo": "Entender o logaritmo como o expoente procurado, calcular logaritmos, usar as suas propriedades e resolver problemas com exponenciais.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT305",
+  "EM13MAT403"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O logaritmo responde à pergunta: a que expoente devo elevar a base para obter o número? Escrevemos logₐ b = x quando aˣ = b, com a > 0, a ≠ 1 e b > 0. Exemplo: log₂ 8 = 3, porque 2³ = 8. Quando a base é 10, ela não costuma ser escrita: log 1 000 = 3, porque 10³ = 1 000. O logaritmo é a operação inversa da potência, assim como a subtração é a inversa da adição."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Propriedades (com números positivos)",
+   "cab": [
+    "Propriedade",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "log (a × b) = log a + log b",
+     "log 20 = log 2 + log 10"
+    ],
+    [
+     "log (a ÷ b) = log a − log b",
+     "log 5 = log 10 − log 2"
+    ],
+    [
+     "log (aⁿ) = n × log a",
+     "log 8 = 3 × log 2"
+    ],
+    [
+     "logₐ a = 1 e logₐ 1 = 0",
+     "log 10 = 1 e log 1 = 0"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule log₂ 32.",
+   "linha": true,
+   "resposta": "5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule log₃ 81.",
+   "linha": true,
+   "resposta": "4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto vale log 1 000?",
+   "alternativas": [
+    "3",
+    "100",
+    "30",
+    "10"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto vale log₅ 1?",
+   "alternativas": [
+    "5",
+    "1",
+    "0",
+    "Não existe"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule log₂ (1/8).",
+   "linha": true,
+   "resposta": "−3"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto vale log₄ 2?",
+   "alternativas": [
+    "2",
+    "1/2",
+    "4",
+    "8"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se log x = 2, qual é o valor de x?",
+   "linha": true,
+   "resposta": "x = 100"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se log₂ x = 6, qual é o valor de x?",
+   "linha": true,
+   "resposta": "x = 64"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sabendo que log 2 ≈ 0,30 e log 3 ≈ 0,48, quanto vale, aproximadamente, log 6?",
+   "alternativas": [
+    "0,144",
+    "1,08",
+    "0,18",
+    "0,78"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando log 2 ≈ 0,30, calcule log 8.",
+   "linha": true,
+   "resposta": "log 8 = 3 × log 2 ≈ 0,90"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando log 2 ≈ 0,30, quanto vale, aproximadamente, log 5?",
+   "alternativas": [
+    "0,15",
+    "0,60",
+    "0,70",
+    "1,30"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva 2ˣ = 10, usando log 2 ≈ 0,30.",
+   "linha": true,
+   "resposta": "x = 1 ÷ log 2 ≈ 1 ÷ 0,30 ≈ 3,33"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O pH de uma solução é dado por pH = −log [H⁺], em que [H⁺] é a concentração de íons de hidrogênio em mol/L. Qual é o pH de uma solução com [H⁺] = 10⁻³ mol/L?",
+   "alternativas": [
+    "3",
+    "−3",
+    "0,001",
+    "11"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma aplicação fictícia de R$ 1 000 rende 10% ao mês, a juros compostos: M = 1 000 × 1,1ᵗ. Em quantos meses o valor dobra? Use log 2 ≈ 0,301 e log 1,1 ≈ 0,0414.",
+   "linhas": 3,
+   "resposta": "1,1ᵗ = 2, então t = log 2 ÷ log 1,1 ≈ 0,301 ÷ 0,0414 ≈ 7,3 meses. Como os juros entram mês a mês, o valor passa do dobro no fim do 8º mês."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que log₂ (−4) não existe nos números reais.",
+   "linhas": 2,
+   "resposta": "Porque 2 elevado a qualquer número real sempre dá um resultado positivo. Nenhum expoente faz 2 virar −4."
+  }
+ ]
+}

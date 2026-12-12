@@ -1,0 +1,175 @@
+{
+ "id": "k08-por-03",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Português",
+ "faixa": "Português · 8º ano",
+ "titulo": "Fato ou boato? Checagem de informações",
+ "resumo": "Comparar informações em textos diferentes, reconhecer sinais de notícia falsa e usar procedimentos de checagem.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08LP02",
+  "EF89LP02"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Notícia falsa (ou boato) é um conteúdo que imita uma notícia, mas traz informação inventada ou distorcida. Ela costuma ter título alarmante, não citar fontes, pedir que você \"compartilhe antes que apaguem\" e não aparecer em veículos conhecidos. Agências de checagem verificam essas informações e classificam como verdadeiras, falsas ou enganosas. Exemplo: uma mensagem diz \"Escolas fecharão por um ano, avisa ministro\". Antes de compartilhar, procure o nome do ministro, a data e se sites oficiais ou jornais confiáveis publicaram o mesmo."
+  },
+  {
+   "t": "texto",
+   "titulo": "Duas mensagens sobre o mesmo assunto",
+   "paragrafos": [
+    "Mensagem 1 (recebida por aplicativo): \"URGENTE!!! Beber água gelada depois do almoço causa doença grave. Os médicos escondem isso. Compartilhe com todos os seus contatos AGORA!\"",
+    "Mensagem 2 (site de divulgação científica): \"Não há evidência científica de que beber água gelada após as refeições cause doenças. Segundo profissionais de saúde ouvidos pela reportagem, o mais importante é se hidratar ao longo do dia.\""
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual das mensagens apresenta sinais de boato?",
+   "alternativas": [
+    "A mensagem 1",
+    "A mensagem 2",
+    "As duas",
+    "Nenhuma"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marque os sinais de boato que aparecem na mensagem 1.",
+   "itens": [
+    "Uso de \"URGENTE\" e muitos pontos de exclamação",
+    "Citação do nome de uma pesquisa e da data",
+    "Pedido para compartilhar imediatamente",
+    "Ideia de que \"os médicos escondem\" a informação",
+    "Indicação do site oficial onde a informação foi publicada"
+   ],
+   "resposta": "Marcar: uso de \"URGENTE\" e exclamações; pedido para compartilhar imediatamente; ideia de que \"os médicos escondem\". Não marcar: citação de pesquisa e data; indicação de site oficial (essas coisas não aparecem na mensagem)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que a mensagem 2 faz para ser mais confiável?",
+   "alternativas": [
+    "Usa letras maiúsculas",
+    "Pede para compartilhar",
+    "Informa que ouviu profissionais de saúde e fala de evidência científica",
+    "Ameaça o leitor"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique a diferença no tratamento da mesma informação nas duas mensagens.",
+   "linhas": 3,
+   "resposta": "A mensagem 1 afirma, sem provas e de forma alarmante, que a água gelada causa doença. A mensagem 2 informa, com base em profissionais e na ciência, que não há evidência disso."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que faz uma agência de checagem?",
+   "alternativas": [
+    "Escreve notícias falsas para testar o leitor",
+    "Verifica se informações que circulam são verdadeiras, falsas ou enganosas",
+    "Vende anúncios em jornais",
+    "Apaga mensagens dos celulares"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma informação \"enganosa\" é aquela que:",
+   "alternativas": [
+    "é totalmente verdadeira e completa",
+    "mistura dados verdadeiros com distorções ou tira algo de contexto",
+    "nunca foi publicada",
+    "é sempre uma piada"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "passos",
+   "titulo": "Antes de compartilhar, confira",
+   "itens": [
+    "Leia o texto inteiro, não só o título.",
+    "Veja quem publicou e se há autor e data.",
+    "Procure a mesma informação em veículos confiáveis ou sites oficiais.",
+    "Consulte uma agência de checagem.",
+    "Desconfie de pedidos de \"compartilhe já\" e de tom alarmante."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o primeiro passo ao receber uma notícia surpreendente?",
+   "alternativas": [
+    "Compartilhar com a família",
+    "Ler o texto inteiro, não só o título",
+    "Apagar o aplicativo",
+    "Responder com um emoji"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma foto real de uma enchente de anos atrás circula como se fosse de ontem. Esse conteúdo é:",
+   "alternativas": [
+    "verdadeiro, porque a foto é real",
+    "enganoso, porque tira a foto do seu contexto e da data verdadeira",
+    "uma reportagem confiável",
+    "uma propaganda"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual informação você deve procurar para saber se uma notícia é recente?",
+   "linha": true,
+   "resposta": "A data de publicação (e a data do fato)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que boatos se espalham tão rápido nas redes?",
+   "alternativas": [
+    "Porque as pessoas compartilham sem conferir, muitas vezes levadas pela emoção",
+    "Porque são sempre verdadeiros",
+    "Porque são escritos por jornalistas",
+    "Porque são longos e cheios de dados"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao curtir, comentar ou compartilhar uma notícia, você:",
+   "alternativas": [
+    "não tem nenhuma responsabilidade",
+    "ajuda a espalhar a informação, por isso deve conferir antes",
+    "apaga a notícia da rede",
+    "transforma a notícia em verdadeira"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um colega compartilhou no grupo da turma um boato sobre a escola. Escreva uma mensagem educada explicando por que ele deveria apagar.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se uma mensagem respeitosa que mostre que a informação não foi confirmada e sugira checar fontes confiáveis antes de compartilhar."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite duas consequências ruins que uma notícia falsa pode causar.",
+   "linhas": 2,
+   "resposta": "Duas entre: pânico ou medo sem motivo; prejuízo à saúde; ataque injusto à reputação de alguém; decisões erradas; desconfiança em informações verdadeiras."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual título tem MAIS cara de boato?",
+   "alternativas": [
+    "Prefeitura divulga calendário de vacinação de dezembro",
+    "CHOCANTE: cientistas descobrem que dormir faz mal e ninguém te conta!",
+    "Escola do bairro abre inscrições para curso de férias",
+    "Chuva deve continuar até domingo, informa instituto de meteorologia"
+   ],
+   "correta": 1
+  }
+ ]
+}

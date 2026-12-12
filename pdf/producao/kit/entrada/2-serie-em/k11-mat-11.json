@@ -1,0 +1,163 @@
+{
+ "id": "k11-mat-11",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Princípio fundamental da contagem",
+ "resumo": "Contar possibilidades sem listar uma a uma, usando o princípio multiplicativo, o princípio aditivo e a árvore de possibilidades.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13MAT310"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Se uma escolha pode ser feita de m maneiras e, depois dela, outra escolha pode ser feita de n maneiras, as duas juntas podem ser feitas de m x n maneiras. Esse é o princípio fundamental da contagem, ou princípio multiplicativo. Exemplo: com 3 camisetas e 4 bermudas, dá para montar 3 x 4 = 12 combinações diferentes de roupa."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Como usar o princípio multiplicativo"
+  },
+  {
+   "t": "passos",
+   "titulo": "Roteiro",
+   "itens": [
+    "Divida a situação em etapas (cada posição, cada escolha).",
+    "Conte quantas opções existem em cada etapa, prestando atenção nas restrições (sem repetir, não pode começar com zero etc.).",
+    "Comece pelas etapas com restrição.",
+    "Multiplique os números de opções de todas as etapas."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Exemplos",
+   "cab": [
+    "Situação",
+    "Conta",
+    "Total"
+   ],
+   "linhas": [
+    [
+     "Senhas de 3 algarismos (pode repetir)",
+     "10 x 10 x 10",
+     "1 000"
+    ],
+    [
+     "Senhas de 3 algarismos distintos",
+     "10 x 9 x 8",
+     "720"
+    ],
+    [
+     "Números de 2 algarismos",
+     "9 x 10 (o primeiro não pode ser 0)",
+     "90"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Princípio aditivo"
+  },
+  {
+   "t": "texto",
+   "titulo": "Quando é \"ou\"",
+   "paragrafos": [
+    "Quando a escolha é entre caminhos que não acontecem juntos, somamos. Por exemplo, para ir de uma cidade a outra há 3 horários de ônibus ou 2 horários de trem. Como a pessoa vai de ônibus ou de trem, há 3 + 2 = 5 opções.",
+    "Resumo: etapas que acontecem uma depois da outra (\"e\") multiplicam; opções que se excluem (\"ou\") somam."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma sorveteria oferece 4 sabores e 3 coberturas. De quantas maneiras é possível montar um sorvete com 1 sabor e 1 cobertura?",
+   "alternativas": [
+    "7",
+    "4",
+    "24",
+    "12"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "As placas de um país fictício têm 3 letras (entre 26) seguidas de 4 algarismos, podendo repetir. Quantas placas diferentes são possíveis?",
+   "linha": true,
+   "resposta": "26 x 26 x 26 x 10 x 10 x 10 x 10 = 175 760 000 placas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas senhas de 4 algarismos existem, podendo repetir algarismos?",
+   "alternativas": [
+    "40",
+    "10 000",
+    "5 040",
+    "9 999"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "E quantas senhas de 4 algarismos existem sem repetir nenhum algarismo?",
+   "linha": true,
+   "resposta": "10 x 9 x 8 x 7 = 5 040"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos números de 3 algarismos distintos podem ser formados com os algarismos 1, 2, 3, 4 e 5?",
+   "alternativas": [
+    "60",
+    "125",
+    "15",
+    "120"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos números pares de 3 algarismos existem (de 100 a 999)?",
+   "linha": true,
+   "resposta": "9 x 10 x 5 = 450"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Há 3 estradas de A até B e 4 de B até C. Uma pessoa vai de A até C passando por B e volta de C até A, sem usar na volta nenhuma estrada que usou na ida. Quantas viagens de ida e volta são possíveis?",
+   "alternativas": [
+    "144",
+    "72",
+    "12",
+    "24"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para ir a uma cidade há 3 horários de ônibus ou 2 voos de avião por dia. Quantas opções de transporte uma pessoa tem para ir em um dia?",
+   "alternativas": [
+    "6",
+    "3",
+    "5",
+    "2"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma prova tem 10 questões de verdadeiro ou falso. De quantas maneiras diferentes é possível preencher o gabarito, respondendo todas?",
+   "linha": true,
+   "resposta": "2 elevado a 10 = 1 024 maneiras."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma bandeira tem 3 faixas horizontais. Há 5 cores disponíveis, e faixas vizinhas não podem ter a mesma cor (a de cima e a de baixo podem). Quantas bandeiras diferentes podem ser feitas? Explique.",
+   "linhas": 3,
+   "resposta": "Faixa de cima: 5 cores. Do meio: 4 (diferente da de cima). De baixo: 4 (diferente da do meio). Total: 5 x 4 x 4 = 80 bandeiras."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie um problema do seu dia a dia que se resolva com o princípio multiplicativo e resolva.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: 2 tipos de pão, 3 recheios e 2 sucos formam 2 x 3 x 2 = 12 lanches diferentes."
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "id": "k10-geo-03",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Geografia",
+ "faixa": "Geografia · 1ª série EM",
+ "titulo": "Projeções cartográficas e visões de mundo",
+ "resumo": "Entender por que todo mapa tem distorções, conhecer os principais tipos de projeção e perceber como a escolha do mapa transmite uma visão de mundo.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13CHS106",
+  "EM13CHS101"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A Terra tem forma quase esférica, e o mapa é plano. Não há como passar uma superfície curva para o papel sem esticar ou cortar alguma parte, por isso todo mapa-múndi tem distorções. A forma de fazer essa passagem se chama projeção cartográfica. Cada projeção conserva algumas características (formas, áreas ou distâncias) e sacrifica outras. Exemplo: um mapa que mantém as formas dos continentes aumenta as áreas perto dos polos."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Tipos de projeção pela superfície usada"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Superfícies de projeção",
+   "cab": [
+    "Tipo",
+    "Como é feita",
+    "Uso mais comum"
+   ],
+   "linhas": [
+    [
+     "Cilíndrica",
+     "A Terra é projetada em um cilindro que a envolve",
+     "mapas-múndi"
+    ],
+    [
+     "Cônica",
+     "A projeção é feita em um cone",
+     "regiões de latitudes médias"
+    ],
+    [
+     "Plana (azimutal)",
+     "A projeção é feita em um plano que toca a Terra em um ponto",
+     "regiões polares e mapas centrados em um lugar"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Tipos de projeção pelo que conservam"
+  },
+  {
+   "t": "lista",
+   "titulo": "O que cada projeção preserva",
+   "itens": [
+    "Conforme: mantém as formas e os ângulos, mas distorce as áreas. Exemplo: projeção de Mercator, do século XVI, muito usada na navegação, porque uma linha reta no mapa corresponde a um rumo constante.",
+    "Equivalente: mantém a proporção entre as áreas, mas distorce as formas. Exemplo: projeção de Peters, divulgada no século XX.",
+    "Equidistante: mantém as distâncias a partir de certos pontos. O emblema da ONU usa uma projeção azimutal equidistante centrada no Polo Norte."
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Mapas também expressam ideias",
+   "paragrafos": [
+    "Na projeção de Mercator, as áreas próximas aos polos aparecem muito maiores do que são. A Groenlândia, por exemplo, parece quase do tamanho da América do Sul, que na realidade é muito maior. Como a Europa costuma aparecer no centro e na parte de cima, muitos críticos dizem que esse mapa reforçou uma visão eurocêntrica do mundo.",
+    "A projeção de Peters foi apresentada como uma alternativa que valoriza o tamanho real dos países da África, da América Latina e da Ásia. Não existe projeção perfeita: cada mapa é uma escolha, e é importante ler o mapa sabendo o que ele mostra bem e o que ele distorce."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que todo mapa-múndi tem algum tipo de distorção?",
+   "alternativas": [
+    "Porque os cartógrafos erram nas medidas",
+    "Porque não é possível passar uma superfície quase esférica para um plano sem distorcer",
+    "Porque os continentes se movem muito rápido",
+    "Porque os mapas são sempre feitos à mão"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A projeção de Mercator é classificada como:",
+   "alternativas": [
+    "cônica equivalente",
+    "plana equidistante",
+    "cilíndrica conforme",
+    "cilíndrica equivalente"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na projeção de Mercator, quais regiões aparecem com as áreas mais exageradas?",
+   "linha": true,
+   "resposta": "As regiões de altas latitudes, perto dos polos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual tipo de projeção preserva a proporção entre as áreas dos continentes?",
+   "alternativas": [
+    "Conforme",
+    "Azimutal conforme",
+    "Cônica conforme",
+    "Equivalente"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que tipo de projeção é mais usado para representar as regiões polares?",
+   "linha": true,
+   "resposta": "A projeção plana (azimutal)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que tipo de região a projeção cônica costuma ser mais adequada?",
+   "alternativas": [
+    "Regiões de latitudes médias",
+    "Regiões polares",
+    "A linha do Equador inteira",
+    "O planeta inteiro de uma vez"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a projeção de Mercator foi tão útil para os navegadores?",
+   "linha": true,
+   "resposta": "Porque conserva os ângulos: uma linha reta traçada no mapa corresponde a um rumo constante da bússola."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é uma crítica comum feita à projeção de Mercator?",
+   "alternativas": [
+    "Ela diminui a Europa",
+    "Ela aumenta as regiões de altas latitudes e coloca a Europa em destaque, reforçando uma visão eurocêntrica",
+    "Ela não mostra os oceanos",
+    "Ela só pode ser usada para regiões polares"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique a frase: \"Não existe mapa errado; existe mapa adequado ou inadequado ao seu objetivo\".",
+   "linhas": 3,
+   "resposta": "Como toda projeção distorce algo, nenhuma é perfeita. Cada uma serve melhor para um fim: a conforme para navegação, a equivalente para comparar áreas, a azimutal para os polos. O importante é escolher a projeção que atende ao objetivo do mapa."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um mapa-múndi com o sul na parte de cima está errado? Justifique.",
+   "linhas": 3,
+   "resposta": "Não. Colocar o norte em cima é uma convenção, não uma regra da natureza: no espaço não existe \"em cima\". Um mapa invertido mostra os mesmos lugares e ajuda a perceber que a forma de representar o mundo é uma escolha."
+  }
+ ]
+}

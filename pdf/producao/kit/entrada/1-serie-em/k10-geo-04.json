@@ -1,0 +1,177 @@
+{
+ "id": "k10-geo-04",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Geografia",
+ "faixa": "Geografia · 1ª série EM",
+ "titulo": "Fusos horários e a rotação da Terra",
+ "resumo": "Entender a origem dos fusos horários, calcular diferenças de horário entre lugares e conhecer os fusos do Brasil.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CHS106",
+  "EM13CHS206"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A Terra gira de oeste para leste e completa uma volta (360°) em cerca de 24 horas. Por isso, a cada hora ela gira 15° (360 ÷ 24), e o planeta foi dividido em 24 fusos horários de 15°. O horário de referência é o do meridiano de Greenwich (UTC). Os lugares a leste têm horas adiantadas, e os lugares a oeste têm horas atrasadas. Exemplo: quando são 12 h em Greenwich, em um lugar no fuso UTC−3 são 9 h. Os limites reais dos fusos seguem fronteiras de países e estados."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Fusos horários do Brasil",
+   "cab": [
+    "Fuso",
+    "Em relação a Greenwich",
+    "Exemplos de áreas"
+   ],
+   "linhas": [
+    [
+     "1º",
+     "UTC−2",
+     "ilhas oceânicas, como Fernando de Noronha"
+    ],
+    [
+     "2º (horário de Brasília)",
+     "UTC−3",
+     "Distrito Federal e a maior parte do país"
+    ],
+    [
+     "3º",
+     "UTC−4",
+     "Amazonas (maior parte), Mato Grosso, Mato Grosso do Sul, Rondônia, Roraima"
+    ],
+    [
+     "4º",
+     "UTC−5",
+     "Acre e o extremo oeste do Amazonas"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos graus a Terra gira em 1 hora?",
+   "linha": true,
+   "resposta": "15°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em quantos fusos horários a Terra foi dividida, em teoria?",
+   "alternativas": [
+    "12",
+    "24",
+    "36",
+    "360"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os lugares a leste do meridiano de Greenwich têm horas:",
+   "alternativas": [
+    "atrasadas",
+    "iguais às de Greenwich",
+    "adiantadas",
+    "sem relação com Greenwich"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando são 12 h em Greenwich (UTC 0), que horas são em um lugar no fuso UTC−3?",
+   "linha": true,
+   "resposta": "9 h"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um lugar está a 60° a leste de Greenwich. Quando são 10 h em Greenwich, que horas são lá, pelo fuso teórico?",
+   "linha": true,
+   "resposta": "14 h (60 ÷ 15 = 4 horas adiantado)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "São 15 h em Brasília (UTC−3). Que horas são em uma cidade no fuso UTC+5?",
+   "alternativas": [
+    "23 h",
+    "20 h",
+    "7 h",
+    "18 h"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos fusos horários o Brasil tem?",
+   "alternativas": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o horário oficial do Brasil e o seu fuso em relação a Greenwich?",
+   "linha": true,
+   "resposta": "O horário de Brasília, no fuso UTC−3."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um avião sai de uma cidade no fuso UTC−3 às 22 h e o voo dura 10 h. A que horas, no horário local, ele chega a uma cidade no fuso UTC+1?",
+   "alternativas": [
+    "8 h do dia seguinte",
+    "12 h do dia seguinte",
+    "4 h do dia seguinte",
+    "18 h do dia seguinte"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os limites dos fusos horários não seguem exatamente os meridianos?",
+   "linha": true,
+   "resposta": "Porque eles acompanham fronteiras de países e estados, para que um mesmo território tenha um horário único ou poucos horários, facilitando a vida das pessoas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao atravessar a Linha Internacional de Data viajando para o oeste, o calendário:",
+   "alternativas": [
+    "volta um dia",
+    "não muda",
+    "avança um dia",
+    "avança uma hora"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um lugar está a 45° a oeste de Greenwich. Pelo fuso teórico, quantas horas ele está atrasado em relação a Greenwich?",
+   "linha": true,
+   "resposta": "3 horas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um jogo começa às 16 h em uma cidade no fuso UTC+1. A que horas ele começa no horário de Brasília (UTC−3)?",
+   "alternativas": [
+    "20 h",
+    "13 h",
+    "12 h",
+    "16 h"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que o Sol nasce primeiro nos lugares que ficam mais a leste.",
+   "linhas": 2,
+   "resposta": "Porque a Terra gira de oeste para leste. Assim, os lugares mais a leste são os primeiros a \"chegar\" à parte iluminada pelo Sol."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma empresa tem sede em uma cidade no fuso UTC−3 e uma filial no fuso UTC+8. Os dois escritórios funcionam das 9 h às 18 h. Existe um horário de reunião on-line dentro do expediente dos dois? Explique.",
+   "linhas": 3,
+   "resposta": "Não. A filial está 11 horas adiantada: quando são 9 h na sede, são 20 h na filial; quando são 9 h na filial, são 22 h do dia anterior na sede. Alguém terá de se reunir fora do seu expediente."
+  }
+ ]
+}

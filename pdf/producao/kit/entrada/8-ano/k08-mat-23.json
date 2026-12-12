@@ -1,0 +1,181 @@
+{
+ "id": "k08-mat-23",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Gráficos e tabelas de frequência em classes",
+ "resumo": "Escolher o gráfico adequado para cada tipo de dado e organizar dados de variáveis contínuas em classes de frequência.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08MA23",
+  "EF08MA24"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Cada gráfico serve melhor a um tipo de dado. Colunas e barras comparam quantidades de categorias. Linhas mostram como um valor muda ao longo do tempo. Setores mostram as partes de um todo (somam 100%). Variáveis contínuas, como altura e massa, podem ter muitos valores diferentes; por isso, agrupamos os dados em classes, como \"de 150 a menos de 155 cm\". Exemplo: quem mede 154,5 cm entra nessa classe; quem mede 155 cm entra na seguinte."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Altura dos 20 alunos de uma turma (dados inventados)",
+   "cab": [
+    "Classe (cm)",
+    "Frequência"
+   ],
+   "linhas": [
+    [
+     "de 145 a menos de 150",
+     "2"
+    ],
+    [
+     "de 150 a menos de 155",
+     "5"
+    ],
+    [
+     "de 155 a menos de 160",
+     "7"
+    ],
+    [
+     "de 160 a menos de 165",
+     "4"
+    ],
+    [
+     "de 165 a menos de 170",
+     "2"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual gráfico é mais adequado para mostrar a temperatura de uma cidade em cada dia de uma semana?",
+   "alternativas": [
+    "Gráfico de linhas",
+    "Gráfico de setores",
+    "Pictograma",
+    "Nenhum gráfico"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual gráfico é mais adequado para mostrar como o orçamento de uma família se divide entre moradia, alimentação, transporte e lazer?",
+   "alternativas": [
+    "Gráfico de linhas",
+    "Gráfico de setores",
+    "Gráfico de dispersão",
+    "Tabela de classes"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual gráfico é mais adequado para comparar o número de alunos de cada turma de uma escola?",
+   "alternativas": [
+    "Gráfico de linhas",
+    "Gráfico de colunas",
+    "Gráfico de setores com 1 setor",
+    "Nenhum"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela, quantos alunos medem de 155 a menos de 160 cm?",
+   "linha": true,
+   "resposta": "7 alunos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos alunos medem menos de 155 cm?",
+   "linha": true,
+   "resposta": "7 alunos (2 + 5)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que porcentagem dos alunos está na classe de 160 a menos de 165 cm?",
+   "alternativas": [
+    "4%",
+    "20%",
+    "25%",
+    "40%"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a amplitude (largura) de cada classe da tabela?",
+   "linha": true,
+   "resposta": "5 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um aluno mede exatamente 160 cm. Em qual classe ele deve ser contado?",
+   "alternativas": [
+    "De 155 a menos de 160 cm",
+    "Nas duas classes",
+    "De 160 a menos de 165 cm",
+    "Em nenhuma classe"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a classe com maior frequência (classe modal)?",
+   "alternativas": [
+    "De 155 a menos de 160 cm",
+    "De 150 a menos de 155 cm",
+    "De 160 a menos de 165 cm",
+    "De 145 a menos de 150 cm"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um gráfico de setores com esses dados, quantos graus teria o setor da classe de 155 a menos de 160 cm?",
+   "linha": true,
+   "resposta": "126° (7/20 de 360°)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que é útil organizar dados como altura e massa em classes, em vez de listar cada valor?",
+   "linhas": 2,
+   "resposta": "Porque esses dados podem ter muitos valores diferentes. As classes resumem as informações e deixam mais fácil ver onde estão concentrados e comparar."
+  },
+  {
+   "t": "questao",
+   "enunciado": "As massas de 12 pacotes, em kg, foram: 2,1; 2,4; 2,8; 3,0; 3,3; 3,5; 3,6; 3,9; 4,0; 4,2; 4,4; 4,9. Monte uma tabela com as classes \"de 2 a menos de 3\", \"de 3 a menos de 4\" e \"de 4 a menos de 5\".",
+   "linhas": 4,
+   "resposta": "De 2 a menos de 3 kg: 3 pacotes. De 3 a menos de 4 kg: 5 pacotes. De 4 a menos de 5 kg: 4 pacotes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa quer mostrar o crescimento das vendas de uma loja mês a mês durante um ano. Qual gráfico é mais adequado?",
+   "alternativas": [
+    "Gráfico de setores",
+    "Tabela sem gráfico",
+    "Gráfico de setores para cada mês",
+    "Gráfico de linhas"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um gráfico de setores, a soma de todas as partes corresponde a:",
+   "alternativas": [
+    "100% do total (360°)",
+    "50% do total",
+    "180°",
+    "depende do número de setores"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma pesquisa sobre o esporte preferido dos alunos, que gráfico você usaria? Justifique.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Espera-se colunas ou barras, para comparar as categorias, ou setores, para mostrar a parte de cada esporte no total."
+  }
+ ]
+}

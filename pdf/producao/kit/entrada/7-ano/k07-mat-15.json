@@ -1,0 +1,166 @@
+{
+ "id": "k07-mat-15",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Grandezas diretamente e inversamente proporcionais",
+ "resumo": "Reconhecer grandezas direta ou inversamente proporcionais, escrever a relação com letras e resolver problemas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF07MA17"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Duas grandezas são diretamente proporcionais quando, ao dobrar uma, a outra também dobra; a divisão entre elas é sempre a mesma (y = k · x). Exemplo: se 2 kg de arroz custam 10 reais, 6 kg custam 30 reais. São inversamente proporcionais quando, ao dobrar uma, a outra cai pela metade; a multiplicação entre elas é sempre a mesma (x · y = k). Exemplo: 4 pedreiros fazem um muro em 6 dias; 8 pedreiros, no mesmo ritmo, fazem em 3 dias. Atenção: nem toda relação é proporcional."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Percurso de 120 km: velocidade e tempo (inversamente proporcionais)",
+   "cab": [
+    "Velocidade (km/h)",
+    "Tempo (h)",
+    "Velocidade × tempo"
+   ],
+   "linhas": [
+    [
+     "40",
+     "3",
+     "120"
+    ],
+    [
+     "60",
+     "2",
+     "120"
+    ],
+    [
+     "120",
+     "1",
+     "120"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "A quantidade de pães comprados e o preço pago, sem desconto, são grandezas:",
+   "alternativas": [
+    "diretamente proporcionais",
+    "inversamente proporcionais",
+    "não proporcionais",
+    "sem nenhuma relação"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O número de torneiras iguais abertas e o tempo para encher um tanque são grandezas:",
+   "alternativas": [
+    "diretamente proporcionais",
+    "inversamente proporcionais",
+    "não proporcionais",
+    "sempre iguais"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Três quilos de feijão custam 24 reais. Quanto custam 5 quilos do mesmo feijão?",
+   "linha": true,
+   "resposta": "40 reais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um carro a 80 km/h leva 3 horas para fazer uma viagem. Quanto tempo levaria a 60 km/h?",
+   "linha": true,
+   "resposta": "4 horas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A idade de uma pessoa e a sua altura são grandezas:",
+   "alternativas": [
+    "diretamente proporcionais",
+    "inversamente proporcionais",
+    "não proporcionais",
+    "proporcionais só na infância"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois cadernos iguais custam 14 reais. Quanto custam 5 cadernos? Quantos cadernos dá para comprar com 63 reais?",
+   "linha": true,
+   "resposta": "5 cadernos custam 35 reais. Com 63 reais dá para comprar 9 cadernos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Seis operários constroem um muro em 10 dias. No mesmo ritmo, em quantos dias 12 operários construiriam o mesmo muro?",
+   "alternativas": [
+    "20",
+    "5",
+    "12",
+    "8"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma impressora imprime 30 páginas por minuto. Escreva a fórmula das páginas p impressas em t minutos e calcule quantas páginas ela imprime em 7 minutos.",
+   "linha": true,
+   "resposta": "p = 30t. Em 7 minutos, imprime 210 páginas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um prêmio de 120 reais será dividido igualmente. Com 4 pessoas, cada uma recebe 30 reais. Quanto cada uma receberia se fossem 6 pessoas?",
+   "alternativas": [
+    "20 reais",
+    "45 reais",
+    "24 reais",
+    "180 reais"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas grandezas inversamente proporcionais seguem a relação x · y = 36. Se x = 9, quanto vale y?",
+   "linha": true,
+   "resposta": "y = 4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma receita usa 2 ovos para cada 3 xícaras de farinha. Quantos ovos são necessários para 12 xícaras de farinha?",
+   "linha": true,
+   "resposta": "8 ovos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual tabela as grandezas x e y são inversamente proporcionais?",
+   "alternativas": [
+    "x: 1, 2, 4 e y: 3, 6, 12",
+    "x: 1, 2, 4 e y: 10, 8, 6",
+    "x: 1, 2, 4 e y: 24, 12, 6",
+    "x: 1, 2, 4 e y: 5, 5, 5"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ciclista a 15 km/h faz um percurso em 2 horas. Quanto tempo levaria a 20 km/h?",
+   "linha": true,
+   "resposta": "1,5 hora, ou seja, 1 hora e 30 minutos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma torneira enche um balde em 6 minutos. Em quanto tempo duas torneiras iguais encheriam o mesmo balde? Que tipo de proporcionalidade é essa?",
+   "linhas": 2,
+   "resposta": "Em 3 minutos. É uma proporcionalidade inversa: dobrando as torneiras, o tempo cai pela metade."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dê um exemplo do dia a dia de grandezas diretamente proporcionais e outro de grandezas inversamente proporcionais.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: litros de gasolina e preço pago (direta); número de pessoas que dividem uma conta e valor que cada uma paga (inversa)."
+  }
+ ]
+}

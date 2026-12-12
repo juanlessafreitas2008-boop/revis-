@@ -1,0 +1,150 @@
+{
+ "id": "k08-mat-14",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Regra de três simples: direta e inversa",
+ "resumo": "Resolver problemas com grandezas diretamente ou inversamente proporcionais usando a regra de três e outras estratégias.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08MA13"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Na regra de três, montamos uma tabela com as duas grandezas e decidimos se a relação é direta ou inversa. Direta: 4 cadernos custam R$ 30,00; quanto custam 10? Mais cadernos, mais dinheiro: 4/10 = 30/x, então 4x = 300 e x = 75. Inversa: 3 pintores pintam uma casa em 12 dias; em quantos dias 4 pintores pintam? Mais pintores, menos dias: 3 · 12 = 4 · x, então x = 9 dias."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se 5 kg de feijão custam R$ 40,00, quanto custam 8 kg?",
+   "linha": true,
+   "resposta": "R$ 64,00"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um carro percorre 240 km com 20 litros de combustível. Quantos quilômetros percorre com 35 litros, no mesmo ritmo?",
+   "alternativas": [
+    "400 km",
+    "255 km",
+    "420 km",
+    "480 km"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Doze operários fazem uma obra em 30 dias. Em quantos dias 18 operários, no mesmo ritmo, fariam a obra?",
+   "alternativas": [
+    "20 dias",
+    "45 dias",
+    "24 dias",
+    "36 dias"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma receita usa 3 xícaras de farinha para 24 biscoitos. Quantas xícaras são necessárias para 60 biscoitos?",
+   "linha": true,
+   "resposta": "7,5 xícaras"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma viagem a 80 km/h dura 3 horas. Quanto tempo duraria a 60 km/h?",
+   "alternativas": [
+    "2 horas e 15 minutos",
+    "4 horas",
+    "2 horas",
+    "5 horas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mapa, 2 cm representam 50 km. Quantos quilômetros representam 7 cm?",
+   "linha": true,
+   "resposta": "175 km"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 15 litros de tinta pinta-se uma área de 90 m². Quantos litros são necessários para 60 m²?",
+   "alternativas": [
+    "12 litros",
+    "10 litros",
+    "22,5 litros",
+    "6 litros"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A ração de um canil dura 12 dias para 10 cães. Quanto tempo a mesma ração dura para 15 cães?",
+   "linha": true,
+   "resposta": "8 dias"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma torneira que despeja 20 litros por minuto enche uma caixa em 45 minutos. Em quanto tempo uma torneira de 30 litros por minuto encheria a mesma caixa?",
+   "alternativas": [
+    "67,5 minutos",
+    "30 minutos",
+    "35 minutos",
+    "40 minutos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma impressora imprime 120 páginas em 4 minutos. Quantas páginas imprime em 18 minutos?",
+   "linha": true,
+   "resposta": "540 páginas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "\"Quanto mais alunos dividem o valor de um presente, menos cada um paga.\" Que tipo de relação é essa?",
+   "alternativas": [
+    "Inversamente proporcional",
+    "Diretamente proporcional",
+    "Não proporcional",
+    "Constante"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um presente de R$ 360,00 seria dividido igualmente por 12 alunos, mas 3 desistiram. Quanto cada aluno que ficou vai pagar?",
+   "linha": true,
+   "resposta": "R$ 40,00 (360 : 9)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa digita 45 palavras por minuto. Quanto tempo leva para digitar um texto de 1 260 palavras?",
+   "alternativas": [
+    "32 minutos",
+    "25 minutos",
+    "28 minutos",
+    "56 minutos"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Três máquinas iguais fazem uma colheita em 10 dias. Quantas máquinas seriam necessárias para fazer a mesma colheita em 6 dias?",
+   "alternativas": [
+    "5 máquinas",
+    "2 máquinas",
+    "4 máquinas",
+    "18 máquinas"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Joana disse: \"Se 2 pessoas pintam uma sala em 6 horas, então 4 pessoas pintam a mesma sala em 12 horas.\" Ela está certa? Explique.",
+   "linhas": 3,
+   "resposta": "Não. Mais pessoas trabalhando no mesmo ritmo terminam em menos tempo; a relação é inversa. 2 · 6 = 4 · x, então x = 3 horas."
+  }
+ ]
+}

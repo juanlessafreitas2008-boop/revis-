@@ -1,0 +1,184 @@
+{
+ "id": "k12-cie-08",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Química: funções orgânicas",
+ "resumo": "Estudar os principais grupos funcionais da Química Orgânica, reconhecer álcoois, ácidos, ésteres e outras funções e relacioná-los a produtos do cotidiano.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13CNT307",
+  "EM13CNT302"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Os compostos orgânicos são agrupados em funções de acordo com o grupo funcional, um conjunto de átomos que dá a eles propriedades químicas parecidas. Por exemplo, todos os álcoois têm o grupo OH ligado a um carbono saturado; todos os ácidos carboxílicos têm o grupo COOH. Exemplo: no etanol, CH₃-CH₂-OH, o OH preso ao carbono indica a função álcool. Já no ácido acético, CH₃-COOH, presente no vinagre, o grupo COOH indica um ácido carboxílico."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Funções oxigenadas"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Principais funções com oxigênio",
+   "cab": [
+    "Função",
+    "Grupo funcional",
+    "Exemplo",
+    "Onde aparece"
+   ],
+   "linhas": [
+    [
+     "Álcool",
+     "OH em carbono saturado",
+     "etanol, CH₃-CH₂-OH",
+     "combustível e bebidas"
+    ],
+    [
+     "Fenol",
+     "OH ligado ao anel aromático",
+     "fenol comum, C₆H₅-OH",
+     "desinfetantes"
+    ],
+    [
+     "Aldeído",
+     "CHO na ponta da cadeia",
+     "metanal (formol), H-CHO",
+     "conservação de peças"
+    ],
+    [
+     "Cetona",
+     "C=O entre dois carbonos",
+     "propanona (acetona), CH₃-CO-CH₃",
+     "removedor de esmalte"
+    ],
+    [
+     "Ácido carboxílico",
+     "COOH",
+     "ácido etanoico (acético), CH₃-COOH",
+     "vinagre"
+    ],
+    [
+     "Éster",
+     "COO entre carbonos",
+     "etanoato de etila, CH₃-COO-CH₂-CH₃",
+     "aromas e essências"
+    ],
+    [
+     "Éter",
+     "O entre dois carbonos",
+     "etoxietano, CH₃-CH₂-O-CH₂-CH₃",
+     "solvente"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Funções nitrogenadas"
+  },
+  {
+   "t": "lista",
+   "titulo": "Aminas e amidas",
+   "itens": [
+    "Amina: derivada da amônia (NH₃) pela troca de hidrogênios por grupos de carbono. Exemplo: metilamina, CH₃-NH₂. Muitas aminas têm cheiro forte, como o de peixe.",
+    "Amida: tem o nitrogênio ligado a um carbono que também tem um oxigênio em ligação dupla (grupo CONH₂ ou CONH). Exemplo: a ureia, eliminada na urina.",
+    "As ligações entre os aminoácidos das proteínas são do tipo amida (ligações peptídicas)."
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Uma reação que liga funções",
+   "paragrafos": [
+    "Um ácido carboxílico reage com um álcool formando um éster e água. Essa reação se chama esterificação. Exemplo: ácido acético + etanol forma etanoato de etila + água. Muitos ésteres têm cheiro agradável e são usados como aromatizantes de alimentos."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que caracteriza a função álcool?",
+   "alternativas": [
+    "Grupo COOH",
+    "Grupo OH ligado a carbono saturado",
+    "Oxigênio entre dois carbonos",
+    "Grupo OH ligado diretamente ao anel aromático"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O vinagre contém ácido acético, CH₃-COOH. A que função ele pertence?",
+   "alternativas": [
+    "Álcool",
+    "Éster",
+    "Ácido carboxílico",
+    "Cetona"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A acetona, CH₃-CO-CH₃, usada para remover esmalte, pertence a qual função orgânica?",
+   "linha": true,
+   "resposta": "Cetona."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas substâncias é um éter?",
+   "alternativas": [
+    "CH₃-CH₂-O-CH₂-CH₃",
+    "CH₃-CH₂-OH",
+    "CH₃-COOH",
+    "CH₃-NH₂"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a função orgânica da metilamina, CH₃-NH₂?",
+   "linha": true,
+   "resposta": "Amina."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A diferença entre um álcool e um fenol é que, no fenol, o grupo OH está ligado:",
+   "alternativas": [
+    "a um nitrogênio",
+    "a um carbono de cadeia aberta",
+    "a um oxigênio",
+    "diretamente a um anel aromático"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O formol, solução de metanal (H-CHO), pertence a qual função?",
+   "alternativas": [
+    "Aldeído",
+    "Cetona",
+    "Álcool",
+    "Éter"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são os produtos da reação de esterificação entre o ácido acético e o etanol?",
+   "linha": true,
+   "resposta": "Etanoato de etila (um éster) e água."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que muitos ésteres são usados na indústria de alimentos e perfumes?",
+   "linhas": 3,
+   "resposta": "Porque muitos ésteres têm odor agradável, parecido com o de frutas e flores, e por isso servem como aromatizantes e essências."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe a fórmula CH₃-CH₂-COO-CH₃. Identifique a função e explique como chegou à resposta.",
+   "linhas": 3,
+   "resposta": "É um éster, porque tem o grupo COO com carbonos dos dois lados (um oxigênio entre a carbonila e outro carbono). Seu nome é propanoato de metila."
+  }
+ ]
+}

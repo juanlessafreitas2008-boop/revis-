@@ -1,0 +1,182 @@
+{
+ "id": "k11-por-11",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Português",
+ "faixa": "Português · 2ª série EM",
+ "titulo": "Orações subordinadas adjetivas: restritivas e explicativas",
+ "resumo": "Reconhecer orações adjetivas, usar pronomes relativos e diferenciar restritivas de explicativas pelo sentido e pela vírgula.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13LP08",
+  "EM13LP06"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A oração subordinada adjetiva funciona como um adjetivo: caracteriza um substantivo da oração principal. Ela começa com pronome relativo (que, o qual, quem, cujo, onde, quanto). A restritiva limita o sentido do substantivo e vem sem vírgulas; a explicativa acrescenta uma informação geral e vem entre vírgulas. Exemplo: “Os alunos que estudaram passaram” (só os que estudaram passaram). “Os alunos, que estudaram, passaram” (todos estudaram e todos passaram)."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Pronomes relativos",
+   "cab": [
+    "Pronome",
+    "Uso",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "que",
+     "o mais comum, para pessoas e coisas",
+     "O livro que comprei é ótimo."
+    ],
+    [
+     "o qual, a qual",
+     "substitui “que”, muito usado depois de preposição",
+     "A empresa para a qual trabalho fica longe."
+    ],
+    [
+     "quem",
+     "para pessoas, sempre com preposição",
+     "A amiga de quem falei chegou."
+    ],
+    [
+     "cujo, cuja",
+     "ideia de posse, concorda com o termo seguinte",
+     "O autor cujo livro li veio à escola."
+    ],
+    [
+     "onde",
+     "só para lugar",
+     "A cidade onde nasci é pequena."
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em “O filme que vimos ontem ganhou um prêmio”, a oração “que vimos ontem” é:",
+   "alternativas": [
+    "adjetiva restritiva",
+    "adjetiva explicativa",
+    "substantiva objetiva direta",
+    "coordenada aditiva"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em “O Sol, que é uma estrela, ilumina a Terra”, a oração entre vírgulas é:",
+   "alternativas": [
+    "adjetiva restritiva",
+    "substantiva apositiva",
+    "adjetiva explicativa",
+    "adverbial causal"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na frase “A rua onde moro é tranquila”, qual é o pronome relativo e a que palavra ele se refere?",
+   "linha": true,
+   "resposta": "“Onde”, que se refere a “rua”."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase usa “cujo” corretamente?",
+   "alternativas": [
+    "Conheci o escritor cujo os livros você indicou.",
+    "Conheci o escritor que os livros dele você indicou.",
+    "Conheci o escritor cujos livros você indicou.",
+    "Conheci o escritor cujo que os livros você indicou."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "“Os torcedores que invadiram o campo foram punidos.” Pelo sentido, entende-se que:",
+   "alternativas": [
+    "todos os torcedores invadiram o campo",
+    "nenhum torcedor foi punido",
+    "o campo foi punido",
+    "só uma parte dos torcedores invadiu o campo e foi punida"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Reescreva a frase anterior com vírgulas e explique a mudança de sentido.",
+   "linha": true,
+   "resposta": "“Os torcedores, que invadiram o campo, foram punidos.” Agora todos os torcedores invadiram o campo e foram punidos (oração explicativa)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com o pronome relativo adequado: “Este é o projeto ___ me dediquei o ano todo.”",
+   "alternativas": [
+    "que",
+    "onde",
+    "a que",
+    "cujo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase usa “onde” de modo adequado à norma-padrão?",
+   "alternativas": [
+    "Foi um momento onde todos choraram.",
+    "Li um texto onde o autor critica a guerra.",
+    "A escola onde estudo tem biblioteca.",
+    "É uma situação onde não há saída."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Una as orações com pronome relativo: “Visitei o museu.” / “O museu foi reformado.”",
+   "linha": true,
+   "resposta": "“Visitei o museu que foi reformado.” (ou “O museu que visitei foi reformado.”)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Una as orações usando “cuja”: “A artista expôs na praça.” / “A obra da artista ganhou um prêmio.”",
+   "linha": true,
+   "resposta": "“A artista cuja obra ganhou um prêmio expôs na praça.”"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em “Os brasileiros, que gostam de futebol, lotaram os estádios”, a oração explicativa sugere que:",
+   "alternativas": [
+    "todos os brasileiros gostam de futebol, o que é uma generalização",
+    "só alguns brasileiros gostam de futebol",
+    "nenhum brasileiro foi ao estádio",
+    "os estádios gostam de futebol"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a frase do item anterior pode ser vista como uma generalização? Como corrigi-la?",
+   "linhas": 2,
+   "resposta": "Porque, com vírgulas, a oração afirma que todos os brasileiros gostam de futebol. Retirando as vírgulas (“Os brasileiros que gostam de futebol lotaram os estádios”), a informação vale só para uma parte."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Substitua “que” por “o qual” ou “a qual”: “A professora com que conversei é nova na escola.”",
+   "linha": true,
+   "resposta": "“A professora com a qual conversei é nova na escola.”"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva duas frases sobre os estudantes da sua turma: uma com oração adjetiva restritiva e outra com explicativa.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplos: “Os estudantes que chegaram cedo arrumaram a sala.” / “Os estudantes, que adoram música, organizaram um sarau.”"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em textos de lei e contratos, a vírgula antes de “que” pode mudar direitos. Explique por quê, com base no que você estudou.",
+   "linhas": 2,
+   "resposta": "Porque a restritiva (sem vírgula) limita a regra a um grupo, enquanto a explicativa (com vírgula) estende a informação a todos; isso pode incluir ou excluir pessoas de um direito ou dever."
+  }
+ ]
+}

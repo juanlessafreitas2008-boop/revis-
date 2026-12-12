@@ -1,0 +1,192 @@
+{
+ "id": "k06-mat-07",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Múltiplos, divisores e regras de divisibilidade",
+ "resumo": "Relacionar múltiplos e divisores e usar os critérios de divisibilidade por 2, 3, 4, 5, 6, 8, 9, 10, 100 e 1 000.",
+ "tipo": "lista",
+ "bncc": [
+  "EF06MA05"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Se 3 × 8 = 24, dizemos que 24 é múltiplo de 3 e de 8, e que 3 e 8 são divisores (ou fatores) de 24. Um número é divisível por outro quando a divisão não deixa resto. Os critérios de divisibilidade ajudam a descobrir isso sem fazer a conta. Exemplo: 2 316 é par, então é divisível por 2. A soma 2 + 3 + 1 + 6 = 12 é divisível por 3, então 2 316 é divisível por 3 e, por isso, também por 6."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Critérios de divisibilidade",
+   "cab": [
+    "Por",
+    "Quando o número..."
+   ],
+   "linhas": [
+    [
+     "2",
+     "é par (termina em 0, 2, 4, 6 ou 8)"
+    ],
+    [
+     "3",
+     "tem soma dos algarismos divisível por 3"
+    ],
+    [
+     "4",
+     "termina em dois algarismos que formam número divisível por 4"
+    ],
+    [
+     "5",
+     "termina em 0 ou 5"
+    ],
+    [
+     "6",
+     "é divisível por 2 e por 3"
+    ],
+    [
+     "8",
+     "termina em três algarismos que formam número divisível por 8"
+    ],
+    [
+     "9",
+     "tem soma dos algarismos divisível por 9"
+    ],
+    [
+     "10, 100 e 1 000",
+     "termina em 0, 00 ou 000"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva os cinco primeiros múltiplos de 7.",
+   "linha": true,
+   "resposta": "0, 7, 14, 21 e 28"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva todos os divisores de 18.",
+   "linha": true,
+   "resposta": "1, 2, 3, 6, 9 e 18"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes números é divisível por 3?",
+   "alternativas": [
+    "124",
+    "505",
+    "711",
+    "1 000"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes números é divisível por 4?",
+   "alternativas": [
+    "1 318",
+    "2 524",
+    "3 410",
+    "5 002"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O número 4 572 é divisível por 9? Justifique.",
+   "linha": true,
+   "resposta": "Sim, porque 4 + 5 + 7 + 2 = 18, que é divisível por 9."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes números é divisível por 6?",
+   "alternativas": [
+    "2 345",
+    "4 444",
+    "3 003",
+    "1 236"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marque os números pelos quais 7 200 é divisível.",
+   "itens": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "8",
+    "9",
+    "10",
+    "100",
+    "1 000"
+   ],
+   "resposta": "2, 3, 4, 5, 8, 9, 10 e 100. Só não é divisível por 1 000."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sabendo que 5 × 8 = 40, qual frase é FALSA?",
+   "alternativas": [
+    "40 é múltiplo de 8",
+    "5 é divisor de 40",
+    "8 é fator de 40",
+    "40 é divisor de 5"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual algarismo deve ocupar o lugar do quadradinho em 3 □ 5 para que o número seja divisível por 9?",
+   "linha": true,
+   "resposta": "1 (315, pois 3 + 1 + 5 = 9)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o menor múltiplo de 12 que é maior que 100?",
+   "alternativas": [
+    "96",
+    "104",
+    "108",
+    "112"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O número 2 748 é divisível por 8? Justifique.",
+   "linha": true,
+   "resposta": "Não, porque 748 não é divisível por 8 (748 ÷ 8 deixa resto 4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Todo número divisível por 10 também é divisível por 2 e por 5? Explique.",
+   "linhas": 2,
+   "resposta": "Sim. Ele termina em 0, então é par (divisível por 2) e termina em 0 (divisível por 5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos múltiplos de 6 existem entre 1 e 50?",
+   "alternativas": [
+    "8",
+    "7",
+    "6",
+    "9"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva os divisores comuns de 12 e 30.",
+   "linha": true,
+   "resposta": "1, 2, 3 e 6"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Bruna tem 84 balas e quer reparti-las igualmente em saquinhos, sem sobrar nenhuma. Ela pode usar 5 saquinhos? E 7 saquinhos? Explique.",
+   "linhas": 3,
+   "resposta": "Com 5 não, porque 84 não termina em 0 nem em 5. Com 7 sim, porque 84 ÷ 7 = 12 balas em cada saquinho."
+  }
+ ]
+}

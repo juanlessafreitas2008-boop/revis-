@@ -1,0 +1,176 @@
+{
+ "id": "k10-cie-19",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 1ª série EM",
+ "titulo": "Biologia: divisão celular, mitose e meiose",
+ "resumo": "Comparar a mitose e a meiose, conhecer as fases da mitose e entender a importância de cada divisão para o crescimento e para a reprodução.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT202"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "As células se dividem de dois jeitos. Na mitose, uma célula origina duas células iguais a ela, com o mesmo número de cromossomos; é assim que o corpo cresce e repara ferimentos. Na meiose, uma célula origina quatro células com metade dos cromossomos; é assim que se formam os gametas dos animais. Exemplo: uma célula da pele humana tem 46 cromossomos, e cada espermatozoide ou óvulo tem 23. Na fecundação, 23 + 23 = 46 de novo."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Mitose e meiose",
+   "cab": [
+    "",
+    "Mitose",
+    "Meiose"
+   ],
+   "linhas": [
+    [
+     "Células formadas",
+     "2",
+     "4"
+    ],
+    [
+     "Número de cromossomos",
+     "igual ao da célula-mãe",
+     "metade do da célula-mãe"
+    ],
+    [
+     "Células-filhas",
+     "iguais entre si",
+     "diferentes entre si"
+    ],
+    [
+     "Para quê",
+     "crescimento, regeneração, reprodução assexuada",
+     "formação de gametas e variabilidade"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o resultado da mitose?",
+   "alternativas": [
+    "Quatro células com metade dos cromossomos",
+    "Duas células iguais à célula-mãe",
+    "Uma célula maior",
+    "Duas células com metade dos cromossomos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o resultado da meiose?",
+   "alternativas": [
+    "Duas células iguais à célula-mãe",
+    "Uma célula com o dobro de cromossomos",
+    "Quatro células com metade dos cromossomos",
+    "Oito células iguais"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos cromossomos tem uma célula da pele humana?",
+   "linha": true,
+   "resposta": "46 cromossomos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos cromossomos tem um espermatozoide humano?",
+   "linha": true,
+   "resposta": "23 cromossomos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A cicatrização de um corte na pele acontece graças a qual divisão celular?",
+   "alternativas": [
+    "Mitose",
+    "Meiose",
+    "Fecundação",
+    "Osmose"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que fase da mitose os cromossomos ficam alinhados no meio da célula?",
+   "linha": true,
+   "resposta": "Na metáfase."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que momento o DNA é duplicado, antes da divisão?",
+   "alternativas": [
+    "Prófase",
+    "Metáfase",
+    "Interfase",
+    "Telófase"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que acontece na anáfase da mitose?",
+   "linha": true,
+   "resposta": "As cromátides-irmãs de cada cromossomo se separam e vão para polos opostos da célula."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que é importante que os gametas tenham metade dos cromossomos?",
+   "alternativas": [
+    "Para que sejam maiores",
+    "Para que se dividam mais rápido",
+    "Para que tenham mais energia",
+    "Para que, na fecundação, o número de cromossomos volte ao normal da espécie"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "A permutação (crossing-over), que troca pedaços entre cromossomos e aumenta a variabilidade, ocorre na:",
+   "alternativas": [
+    "mitose",
+    "meiose",
+    "fotossíntese",
+    "respiração celular"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma célula com 8 cromossomos sofre mitose. Quantos cromossomos tem cada célula-filha? E se ela sofresse meiose?",
+   "linha": true,
+   "resposta": "8 cromossomos na mitose e 4 na meiose."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a ordem correta das fases da mitose?",
+   "alternativas": [
+    "Metáfase, prófase, telófase, anáfase",
+    "Anáfase, metáfase, prófase, telófase",
+    "Prófase, metáfase, anáfase, telófase",
+    "Telófase, anáfase, metáfase, prófase"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dê um exemplo de reprodução assexuada que acontece por mitose.",
+   "linha": true,
+   "resposta": "Exemplos: divisão de uma ameba, brotamento de leveduras, plantas que nascem de pedaços do caule (estaquia)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O câncer está ligado a células que se dividem por mitose sem controle. Por que isso pode formar um tumor?",
+   "linhas": 2,
+   "resposta": "Porque as células se multiplicam muito mais do que deveriam e não param, acumulando-se e formando uma massa de células, o tumor."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Compare a mitose e a meiose quanto ao número de células formadas, ao número de cromossomos e à função.",
+   "linhas": 3,
+   "resposta": "A mitose forma 2 células com o mesmo número de cromossomos e serve para crescimento e regeneração. A meiose forma 4 células com metade dos cromossomos e serve para formar gametas, gerando variabilidade."
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "id": "k03-mat-04",
+ "colecao": "Kit de atividades",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Milhares, centenas, dezenas e unidades",
+ "resumo": "Entender o valor de cada algarismo e compor e decompor números de até quatro ordens.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF03MA02"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "No nosso sistema de numeração, cada algarismo vale de acordo com a posição (a ordem) em que está. Contamos em grupos de 10: 10 unidades formam 1 dezena, 10 dezenas formam 1 centena e 10 centenas formam 1 unidade de milhar. Exemplo: em 3 652 há 3 unidades de milhar, 6 centenas, 5 dezenas e 2 unidades. Decompondo: 3 652 = 3 000 + 600 + 50 + 2."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "As trocas de 10 em 10"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Cada ordem vale 10 vezes a anterior",
+   "cab": [
+    "Ordem",
+    "Vale",
+    "É o mesmo que"
+   ],
+   "linhas": [
+    [
+     "Unidade (U)",
+     "1",
+     "1 unidade"
+    ],
+    [
+     "Dezena (D)",
+     "10",
+     "10 unidades"
+    ],
+    [
+     "Centena (C)",
+     "100",
+     "10 dezenas"
+    ],
+    [
+     "Unidade de milhar (UM)",
+     "1 000",
+     "10 centenas"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Compor e decompor"
+  },
+  {
+   "t": "texto",
+   "titulo": "Um número, vários jeitos de escrever",
+   "paragrafos": [
+    "Decompor é separar um número em partes. Compor é juntar as partes para formar o número.",
+    "O número 2 408 pode ser decomposto assim: 2 000 + 400 + 8. Também podemos dizer que ele tem 2 unidades de milhar, 4 centenas, nenhuma dezena e 8 unidades. O zero mostra que a casa das dezenas está vazia.",
+    "Existem outros jeitos de decompor: 2 408 = 2 400 + 8, ou 24 centenas e 8 unidades. Todos representam o mesmo número."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Quadro de ordens",
+   "cab": [
+    "Número",
+    "UM",
+    "C",
+    "D",
+    "U"
+   ],
+   "linhas": [
+    [
+     "3 652",
+     "3",
+     "6",
+     "5",
+     "2"
+    ],
+    [
+     "2 408",
+     "2",
+     "4",
+     "0",
+     "8"
+    ],
+    [
+     "1 070",
+     "1",
+     "0",
+     "7",
+     "0"
+    ]
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Lembre",
+   "itens": [
+    "O zero ocupa o lugar de uma ordem vazia.",
+    "1 000 = 10 centenas = 100 dezenas = 1 000 unidades.",
+    "O valor do algarismo muda com a posição: em 5 555, o primeiro 5 vale 5 000 e o último vale 5."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual algarismo ocupa a ordem das centenas no número 4 759?",
+   "alternativas": [
+    "4",
+    "7",
+    "5",
+    "9"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Decomponha: 6 384 =",
+   "linha": true,
+   "resposta": "6 000 + 300 + 80 + 4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Decomponha: 5 027 =",
+   "linha": true,
+   "resposta": "5 000 + 20 + 7"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Componha: 7 000 + 500 + 60 + 1 =",
+   "linha": true,
+   "resposta": "7 561"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Componha: 3 000 + 40 + 9 =",
+   "linha": true,
+   "resposta": "3 049"
+  },
+  {
+   "t": "questao",
+   "enunciado": "1 unidade de milhar é igual a:",
+   "alternativas": [
+    "10 centenas",
+    "10 dezenas",
+    "100 centenas",
+    "10 unidades"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número tem 8 unidades de milhar, 0 centenas, 3 dezenas e 6 unidades?",
+   "alternativas": [
+    "8 360",
+    "836",
+    "8 036",
+    "8 306"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "No número 9 999, quanto vale o 9 que está na ordem das dezenas?",
+   "alternativas": [
+    "9",
+    "90",
+    "900",
+    "9 000"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas centenas existem, ao todo, em 2 000?",
+   "linha": true,
+   "resposta": "20 centenas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma papelaria guarda lápis em caixas de 1 000, pacotes de 100, cartelas de 10 e lápis soltos. Chegaram 2 caixas, 5 pacotes e 7 lápis soltos. Quantos lápis chegaram?",
+   "linhas": 2,
+   "resposta": "2 507 lápis (2 000 + 500 + 7)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o número 4 260 decomposto de dois jeitos diferentes.",
+   "linhas": 2,
+   "resposta": "Exemplos: 4 000 + 200 + 60; 4 200 + 60; 42 centenas e 6 dezenas."
+  }
+ ]
+}

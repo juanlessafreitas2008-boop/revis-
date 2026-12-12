@@ -1,0 +1,160 @@
+{
+ "id": "k12-cie-15",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Física: magnetismo e indução eletromagnética",
+ "resumo": "Estudar ímãs, o campo magnético da Terra, a relação entre eletricidade e magnetismo e o funcionamento de geradores e transformadores.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13CNT107",
+  "EM13CNT106"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Todo ímã tem dois polos, norte e sul. Polos iguais se repelem e polos diferentes se atraem. Se um ímã for quebrado, cada pedaço vira um novo ímã com dois polos. A Terra também se comporta como um grande ímã: o polo norte da agulha de uma bússola aponta para o norte geográfico, onde fica, na verdade, um polo sul magnético. Exemplo: se aproximarmos o polo norte de um ímã do polo norte de outro, eles se afastam."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Eletricidade gera magnetismo"
+  },
+  {
+   "t": "texto",
+   "titulo": "A descoberta de Oersted",
+   "paragrafos": [
+    "Em 1820, Hans Christian Oersted percebeu que a agulha de uma bússola se movia quando uma corrente elétrica passava por um fio próximo. Assim, ficou claro que corrente elétrica cria campo magnético. Enrolando o fio em espiras, formamos uma bobina; com um núcleo de ferro, ela vira um eletroímã, que só funciona enquanto há corrente. Eletroímãs são usados em guindastes de ferro-velho, campainhas e motores."
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Magnetismo gera eletricidade"
+  },
+  {
+   "t": "texto",
+   "titulo": "A indução eletromagnética",
+   "paragrafos": [
+    "Em 1831, Michael Faraday mostrou o caminho inverso: quando o campo magnético que atravessa uma bobina varia, por exemplo ao aproximar ou afastar um ímã, surge uma corrente elétrica na bobina. Esse fenômeno é a indução eletromagnética. Um ímã parado dentro da bobina não gera corrente; é preciso haver variação.",
+    "É assim que funcionam os geradores das usinas: uma turbina, movida por água, vapor ou vento, gira ímãs ou bobinas, e a variação do campo produz corrente elétrica."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "O transformador",
+   "cab": [
+    "Parte",
+    "Função"
+   ],
+   "linhas": [
+    [
+     "Bobina primária",
+     "recebe a tensão de entrada, com Np espiras"
+    ],
+    [
+     "Núcleo de ferro",
+     "conduz o campo magnético variável até a outra bobina"
+    ],
+    [
+     "Bobina secundária",
+     "fornece a tensão de saída, com Ns espiras"
+    ],
+    [
+     "Relação",
+     "Up ÷ Us = Np ÷ Ns (só funciona com corrente alternada)"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ímã é partido ao meio. O que acontece?",
+   "alternativas": [
+    "Uma metade fica só com o polo norte e a outra só com o polo sul",
+    "Os pedaços perdem o magnetismo",
+    "Cada pedaço vira um ímã completo, com polo norte e polo sul",
+    "Os pedaços passam a se repelir sempre"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que acontece quando aproximamos o polo sul de um ímã do polo norte de outro?",
+   "linha": true,
+   "resposta": "Eles se atraem."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O polo norte da agulha de uma bússola aponta para:",
+   "alternativas": [
+    "o polo norte magnético da Terra",
+    "o norte geográfico, onde fica um polo sul magnético",
+    "o leste",
+    "qualquer direção, ao acaso"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que Oersted observou em 1820?",
+   "alternativas": [
+    "Que a corrente elétrica cria campo magnético",
+    "Que ímãs geram luz",
+    "Que a Terra não tem campo magnético",
+    "Que bobinas não conduzem eletricidade"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o eletroímã de um guindaste de ferro-velho é mais útil que um ímã comum?",
+   "linha": true,
+   "resposta": "Porque pode ser ligado e desligado: ele só atrai o ferro enquanto passa corrente, e solta a carga quando a corrente é desligada."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ímã é deixado parado dentro de uma bobina ligada a uma lâmpada. O que acontece?",
+   "alternativas": [
+    "A lâmpada acende forte",
+    "A lâmpada pisca sem parar",
+    "A bobina vira um ímã permanente",
+    "Não há corrente, porque o campo não varia"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma usina hidrelétrica, qual é a sequência de transformações de energia?",
+   "alternativas": [
+    "Elétrica, potencial, cinética",
+    "Potencial da água, cinética da turbina, elétrica no gerador",
+    "Química, térmica, elétrica",
+    "Nuclear, térmica, elétrica"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um transformador tem 600 espiras na bobina primária e 60 na secundária. Se a entrada é de 120 V, qual é a tensão na saída?",
+   "linha": true,
+   "resposta": "Us = 120 × 60 ÷ 600 = 12 V."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um carregador precisa baixar 220 V para 11 V. Qual deve ser a razão entre as espiras do primário e do secundário (Np ÷ Ns)?",
+   "alternativas": [
+    "11",
+    "1/20",
+    "20",
+    "2"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que um transformador não funciona se for ligado a uma pilha, que fornece corrente contínua?",
+   "linhas": 3,
+   "resposta": "Porque o transformador depende da indução eletromagnética, que exige campo magnético variável. A corrente contínua da pilha produz um campo constante no núcleo, e então não é induzida tensão na bobina secundária (só há um efeito breve ao ligar e desligar)."
+  }
+ ]
+}

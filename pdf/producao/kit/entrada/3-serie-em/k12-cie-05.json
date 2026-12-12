@@ -1,0 +1,192 @@
+{
+ "id": "k12-cie-05",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Química: hidrocarbonetos, classes e nomenclatura",
+ "resumo": "Reconhecer alcanos, alcenos, alcinos, ciclanos e aromáticos e dar nome aos hidrocarbonetos mais simples pelas regras oficiais.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT302"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Hidrocarbonetos são compostos formados só por carbono e hidrogênio. O nome oficial tem três partes: prefixo (número de carbonos da cadeia principal: met 1, et 2, prop 3, but 4, pent 5, hex 6, hept 7, oct 8), infixo (tipo de ligação: an para simples, en para dupla, in para tripla) e sufixo o. Exemplo: CH₃-CH=CH-CH₃ tem 4 carbonos (but), uma dupla (en) começando no carbono 2: but-2-eno. Nos ramificados, a cadeia principal é a maior, e a ramificação recebe o menor número possível: CH₃-CH(CH₃)-CH₃ é o metilpropano."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Classes de hidrocarbonetos",
+   "cab": [
+    "Classe",
+    "Característica",
+    "Fórmula geral",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "Alcano",
+     "cadeia aberta, só ligações simples",
+     "CnH(2n+2)",
+     "propano, C₃H₈"
+    ],
+    [
+     "Alceno",
+     "cadeia aberta, uma ligação dupla",
+     "CnH(2n)",
+     "eteno, C₂H₄"
+    ],
+    [
+     "Alcino",
+     "cadeia aberta, uma ligação tripla",
+     "CnH(2n-2)",
+     "etino, C₂H₂"
+    ],
+    [
+     "Ciclano",
+     "cadeia fechada, só ligações simples",
+     "CnH(2n)",
+     "ciclo-hexano, C₆H₁₂"
+    ],
+    [
+     "Aromático",
+     "tem anel benzênico",
+     "varia",
+     "benzeno, C₆H₆"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o nome do hidrocarboneto CH₄?",
+   "linha": true,
+   "resposta": "Metano."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual prefixo indica uma cadeia principal com 5 carbonos?",
+   "alternativas": [
+    "but",
+    "hex",
+    "pent",
+    "prop"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "No nome de um hidrocarboneto, o infixo \"en\" indica:",
+   "alternativas": [
+    "uma ligação dupla entre carbonos",
+    "uma ligação tripla entre carbonos",
+    "apenas ligações simples",
+    "um anel aromático"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a fórmula molecular do hexano, um alcano de 6 carbonos?",
+   "alternativas": [
+    "C₆H₁₂",
+    "C₆H₆",
+    "C₆H₁₀",
+    "C₆H₁₄"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dê o nome de CH₃-CH₂-CH₂-CH₃.",
+   "linha": true,
+   "resposta": "Butano."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o nome de CH₂=CH-CH₃?",
+   "alternativas": [
+    "Propano",
+    "Propeno",
+    "Propino",
+    "Eteno"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O alcino de dois carbonos, usado em maçaricos, chama-se:",
+   "alternativas": [
+    "etano",
+    "eteno",
+    "etino",
+    "metino"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a fórmula molecular do but-1-eno, CH₂=CH-CH₂-CH₃?",
+   "linha": true,
+   "resposta": "C₄H₈."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o nome de CH₃-CH₂-CH=CH-CH₃?",
+   "alternativas": [
+    "Pent-3-eno",
+    "Pent-2-eno",
+    "Pentano",
+    "But-2-eno"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o nome de CH₃-CH(CH₃)-CH₂-CH₃?",
+   "alternativas": [
+    "2-metilbutano",
+    "3-metilbutano",
+    "Pentano",
+    "2-metilpropano"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se chama o hidrocarboneto de cadeia fechada com 6 carbonos e só ligações simples?",
+   "linha": true,
+   "resposta": "Ciclo-hexano."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um hidrocarboneto de cadeia aberta tem fórmula C₅H₁₀ e uma ligação dupla. A que classe ele pertence?",
+   "linha": true,
+   "resposta": "Alceno (é um penteno)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual hidrocarboneto é o principal componente do gás natural?",
+   "alternativas": [
+    "Butano",
+    "Benzeno",
+    "Octano",
+    "Metano"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva a fórmula estrutural condensada do 2-metilpropano e dê sua fórmula molecular.",
+   "linhas": 2,
+   "resposta": "CH₃-CH(CH₃)-CH₃. Fórmula molecular: C₄H₁₀."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um aluno deu o nome \"4-metilpentano\" para o composto CH₃-CH₂-CH₂-CH(CH₃)-CH₃. Explique o erro e dê o nome correto.",
+   "linhas": 3,
+   "resposta": "A cadeia deve ser numerada a partir da ponta mais próxima da ramificação, para que ela receba o menor número. Numerando pela outra ponta, o metil fica no carbono 2. O nome correto é 2-metilpentano."
+  }
+ ]
+}

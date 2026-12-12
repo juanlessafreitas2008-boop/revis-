@@ -1,0 +1,165 @@
+{
+ "id": "k11-mat-06",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Matrizes: organizar dados em linhas e colunas",
+ "resumo": "Entender o que é uma matriz, como localizar seus elementos, montar matrizes por lei de formação e reconhecer os tipos mais comuns.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13MAT301",
+  "EM13MAT203"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma matriz é uma tabela de números organizada em linhas e colunas, como uma planilha. Uma matriz com m linhas e n colunas tem ordem m x n. Cada elemento é indicado por aij, em que i é o número da linha e j o da coluna. Exemplo: na matriz de vendas abaixo, o elemento a21 (linha 2, coluna 1) vale 30 e indica que foram vendidos 30 sucos no sábado. Essa matriz tem ordem 3 x 2."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Vendas de uma lanchonete fictícia (matriz 3 x 2)",
+   "cab": [
+    "Produto",
+    "Sábado (coluna 1)",
+    "Domingo (coluna 2)"
+   ],
+   "linhas": [
+    [
+     "Pastel (linha 1)",
+     "40",
+     "55"
+    ],
+    [
+     "Suco (linha 2)",
+     "30",
+     "45"
+    ],
+    [
+     "Bolo (linha 3)",
+     "12",
+     "20"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Tipos de matriz"
+  },
+  {
+   "t": "lista",
+   "titulo": "Os mais usados",
+   "itens": [
+    "Matriz linha: tem uma só linha. Matriz coluna: tem uma só coluna.",
+    "Matriz quadrada: número de linhas igual ao de colunas. Nela, a diagonal principal é formada pelos elementos com i = j (a11, a22, a33...).",
+    "Matriz nula: todos os elementos são zero.",
+    "Matriz identidade: quadrada, com 1 na diagonal principal e 0 nos outros lugares.",
+    "Matriz transposta: obtida trocando as linhas pelas colunas. Se A é 2 x 3, a transposta de A é 3 x 2.",
+    "Matriz simétrica: quadrada e igual à sua transposta, ou seja, aij = aji."
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Lei de formação"
+  },
+  {
+   "t": "texto",
+   "titulo": "Montando uma matriz a partir de uma regra",
+   "paragrafos": [
+    "Às vezes a matriz é dada por uma regra. Por exemplo, a matriz A de ordem 2 x 2 com aij = 2i + j tem a11 = 2 x 1 + 1 = 3, a12 = 2 x 1 + 2 = 4, a21 = 2 x 2 + 1 = 5 e a22 = 2 x 2 + 2 = 6. Assim, a linha 1 é (3, 4) e a linha 2 é (5, 6)."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a ordem de uma matriz com 3 linhas e 4 colunas?",
+   "alternativas": [
+    "4 x 3",
+    "3 x 4",
+    "7",
+    "12"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos elementos tem uma matriz de ordem 2 x 5?",
+   "linha": true,
+   "resposta": "10 elementos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na matriz de vendas da lanchonete, qual é o valor do elemento a12?",
+   "alternativas": [
+    "30",
+    "40",
+    "45",
+    "55"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na matriz de vendas, o que representa o elemento a32 e qual é o seu valor?",
+   "linha": true,
+   "resposta": "Os bolos vendidos no domingo: 20."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva a matriz A de ordem 2 x 2 com aij = i + 2j.",
+   "linha": true,
+   "resposta": "Linha 1: 3 e 5. Linha 2: 4 e 6."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como é a matriz identidade de ordem 3?",
+   "alternativas": [
+    "Tem 1 na diagonal principal e 0 em todas as outras posições",
+    "Tem todos os elementos iguais a 1",
+    "Tem todos os elementos iguais a 0",
+    "Tem 1 só na primeira linha"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "A matriz A tem linha 1 igual a (1, 2, 3) e linha 2 igual a (4, 5, 6). Como é a transposta de A?",
+   "alternativas": [
+    "Linhas (4, 5, 6) e (1, 2, 3)",
+    "Linhas (3, 2, 1) e (6, 5, 4)",
+    "Linhas (1, 4), (2, 5) e (3, 6)",
+    "Linhas (1, 2) e (4, 5)"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma matriz quadrada tem linha 1 igual a (7, 1, 0), linha 2 igual a (2, 9, 4) e linha 3 igual a (5, 3, 6). Quais são os elementos da diagonal principal?",
+   "linha": true,
+   "resposta": "7, 9 e 6"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma matriz quadrada de ordem 3 tem aij = 0 sempre que i é diferente de j. Que tipo de matriz é essa?",
+   "alternativas": [
+    "Diagonal: só a diagonal principal pode ter números diferentes de zero",
+    "Matriz linha",
+    "Matriz coluna",
+    "Matriz com todos os elementos iguais"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "A matriz de linha 1 igual a (1, x + 1) e linha 2 igual a (5, 2) é simétrica. Qual é o valor de x?",
+   "linha": true,
+   "resposta": "x = 4 (a12 = a21, então x + 1 = 5)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente uma situação do seu dia a dia que possa ser organizada em uma matriz 2 x 3. Diga o que representam as linhas, as colunas e um dos elementos.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: linhas = dois amigos; colunas = três dias da semana; cada elemento = minutos de estudo daquele amigo naquele dia."
+  }
+ ]
+}

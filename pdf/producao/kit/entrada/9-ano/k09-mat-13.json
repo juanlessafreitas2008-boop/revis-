@@ -1,0 +1,167 @@
+{
+ "id": "k09-mat-13",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Funções em tabelas, fórmulas e gráficos",
+ "resumo": "Ler e construir tabelas e gráficos de funções, encontrar valores e comparar situações do dia a dia.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09MA06"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Funções do tipo y = ax + b têm gráfico em forma de reta. O número a é a taxa de variação: diz quanto y muda quando x aumenta 1. O número b é o valor de y quando x = 0, ou seja, onde a reta corta o eixo y. Exemplo: em y = 2x + 1, quando x = 0, y = 1; quando x = 1, y = 3; quando x = 2, y = 5. A cada passo, y aumenta 2. Se a for positivo, a função é crescente; se for negativo, é decrescente."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Valores de y = 2x + 1",
+   "cab": [
+    "x",
+    "-1",
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "linhas": [
+    [
+     "y",
+     "-1",
+     "1",
+     "3",
+     "5",
+     "7"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para f(x) = 2x + 1, calcule f(0).",
+   "linha": true,
+   "resposta": "1"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para f(x) = 2x + 1, quanto vale f(-3)?",
+   "alternativas": [
+    "-7",
+    "-5",
+    "5",
+    "7"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que ponto o gráfico de y = 2x + 1 corta o eixo y?",
+   "alternativas": [
+    "(1, 0)",
+    "(0, 2)",
+    "(0, 1)",
+    "(2, 1)"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para qual valor de x a função y = 2x - 6 vale zero?",
+   "linha": true,
+   "resposta": "x = 3"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A função y = -3x + 4 é:",
+   "alternativas": [
+    "crescente, porque 4 é positivo",
+    "decrescente, porque a taxa de variação é negativa",
+    "constante",
+    "crescente, porque -3 é menor que 4"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe a tabela: x = 0, 1, 2 e y = 10, 8, 6. Escreva a lei da função.",
+   "linha": true,
+   "resposta": "y = 10 - 2x (ou y = -2x + 10)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma reta passa pelos pontos (0, 2) e (1, 5). Qual é a sua lei?",
+   "alternativas": [
+    "y = 2x + 3",
+    "y = 5x + 2",
+    "y = x + 2",
+    "y = 3x + 2"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma academia cobra R$ 50,00 de matrícula e R$ 80,00 por mês. Escreva a lei do total gasto y depois de x meses.",
+   "linha": true,
+   "resposta": "y = 50 + 80x"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nessa academia, quanto uma pessoa gasta no total em 6 meses?",
+   "alternativas": [
+    "R$ 480,00",
+    "R$ 530,00",
+    "R$ 780,00",
+    "R$ 300,00"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa d'água com 1 000 litros perde 50 litros por minuto. A lei é V = 1 000 - 50t. Em quantos minutos ela fica vazia?",
+   "linha": true,
+   "resposta": "20 minutos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O gráfico da função y = x² tem a forma de:",
+   "alternativas": [
+    "uma reta",
+    "uma circunferência",
+    "uma parábola",
+    "um segmento horizontal"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para f(x) = x² - 4, calcule f(3).",
+   "linha": true,
+   "resposta": "5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual função representa duas grandezas diretamente proporcionais?",
+   "alternativas": [
+    "y = 5x + 1",
+    "y = x²",
+    "y = 5/x",
+    "y = 5x"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O plano A de um aplicativo custa 20 + 2x reais e o plano B custa 4x reais, em que x é o número de usos no mês. Para quantos usos os dois planos custam o mesmo?",
+   "linha": true,
+   "resposta": "10 usos (20 + 2x = 4x, então x = 10)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando a questão anterior, qual plano é mais barato para quem usa o aplicativo mais de 10 vezes no mês? Mostre um exemplo.",
+   "linhas": 3,
+   "resposta": "O plano A. Por exemplo, com 11 usos: A custa 20 + 22 = R$ 42,00 e B custa 44 reais. Depois de 10 usos, o plano B cresce mais rápido (4 por uso contra 2)."
+  }
+ ]
+}

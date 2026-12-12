@@ -1,0 +1,151 @@
+{
+ "id": "k12-mat-13",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Retas paralelas, perpendiculares e interseção",
+ "resumo": "Reconhecer retas paralelas, coincidentes e perpendiculares pelos coeficientes angulares e encontrar o ponto de encontro de duas retas resolvendo sistemas.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT301",
+  "EM13MAT401"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Duas retas não verticais são paralelas quando têm o mesmo coeficiente angular e coeficientes lineares diferentes; se tudo for igual, são coincidentes. São perpendiculares quando o produto dos coeficientes angulares é -1 (m1 × m2 = -1). Retas concorrentes se cruzam em um ponto, que é a solução do sistema formado pelas duas equações. Exemplo: y = x + 1 e y = -x + 5. Igualando, x + 1 = -x + 5, então x = 2 e y = 3. Elas se cruzam em (2, 3) e, como 1 × (-1) = -1, são perpendiculares."
+  },
+  {
+   "t": "questao",
+   "enunciado": "As retas y = 2x + 1 e y = 2x - 3 são:",
+   "alternativas": [
+    "perpendiculares",
+    "coincidentes",
+    "paralelas",
+    "concorrentes não perpendiculares"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "As retas y = 3x + 1 e y = -x/3 + 2 são:",
+   "alternativas": [
+    "paralelas",
+    "perpendiculares",
+    "coincidentes",
+    "a mesma reta"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o coeficiente angular de uma reta perpendicular a y = 4x - 1?",
+   "linha": true,
+   "resposta": "-1/4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva a equação da reta paralela a y = -2x + 7 que passa pelo ponto (1, 3).",
+   "linha": true,
+   "resposta": "y = -2x + 5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a reta perpendicular a y = 2x que passa por (4, 1)?",
+   "alternativas": [
+    "y = 2x - 7",
+    "y = -2x + 9",
+    "y = x/2 - 1",
+    "y = -x/2 + 3"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que ponto se cruzam as retas y = x + 1 e y = -x + 5?",
+   "linha": true,
+   "resposta": "(2, 3)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o ponto de interseção das retas 2x + y = 7 e x - y = 2?",
+   "alternativas": [
+    "(3, 1)",
+    "(1, 3)",
+    "(2, 3)",
+    "(3, -1)"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "As equações y = 2x + 1 e 4x - 2y + 2 = 0 representam retas:",
+   "alternativas": [
+    "perpendiculares",
+    "coincidentes",
+    "paralelas distintas",
+    "concorrentes no ponto (1, 3)"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que a reta y = kx + 1 seja paralela à reta 3x - y + 2 = 0, qual deve ser o valor de k?",
+   "linha": true,
+   "resposta": "k = 3"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que a reta y = kx seja perpendicular à reta y = 5x - 1, o valor de k é:",
+   "alternativas": [
+    "5",
+    "-5",
+    "1/5",
+    "-1/5"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um plano de celular A custa R$ 30 mais R$ 0,50 por minuto, e o plano B custa R$ 50 mais R$ 0,25 por minuto (valores fictícios). Com quantos minutos os dois planos custam o mesmo valor?",
+   "linha": true,
+   "resposta": "80 minutos (os dois custam R$ 70)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para quem usa mais de 80 minutos por mês, qual plano é mais barato?",
+   "alternativas": [
+    "O plano A",
+    "Os dois custam o mesmo",
+    "O plano B",
+    "Depende do mês"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O triângulo de vértices A(0, 0), B(4, 2) e C(3, -6) tem um ângulo reto em A. Por quê?",
+   "alternativas": [
+    "Porque AB e AC têm o mesmo comprimento",
+    "Porque os coeficientes angulares de AB (1/2) e de AC (-2) têm produto -1",
+    "Porque A é a origem",
+    "Porque B e C estão em quadrantes diferentes"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A mediatriz de um segmento é a reta perpendicular a ele que passa pelo seu ponto médio. Encontre a mediatriz do segmento de extremos (0, 0) e (4, 2).",
+   "linha": true,
+   "resposta": "y = -2x + 5 (ponto médio (2, 1) e coeficiente angular -2)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois ciclistas andam na mesma estrada e no mesmo sentido. A posição do primeiro é s = 20t e a do segundo é s = 30 + 10t (s em km, t em horas). Quando e onde o primeiro alcança o segundo? Relacione com a interseção de retas.",
+   "linhas": 3,
+   "resposta": "Igualando, 20t = 30 + 10t, então t = 3 h e s = 60 km. É o ponto (3, 60), onde as duas retas do gráfico posição por tempo se cruzam."
+  }
+ ]
+}

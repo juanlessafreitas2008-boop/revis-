@@ -1,0 +1,135 @@
+{
+ "id": "k05-mat-29",
+ "colecao": "Kit de atividades",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Área e perímetro",
+ "resumo": "Calcular perímetros e áreas de figuras e descobrir que mesmo perímetro não garante mesma área.",
+ "tipo": "lista",
+ "bncc": [
+  "EF05MA20"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Perímetro é a medida do contorno de uma figura: somamos todos os lados. Área é a medida da superfície: contamos quantos quadradinhos cabem dentro. Um quadrado de 1 cm de lado tem 1 cm² (centímetro quadrado) de área. Exemplo: um retângulo de 4 cm por 3 cm tem perímetro 4 + 3 + 4 + 3 = 14 cm e área 4 x 3 = 12 cm². Atenção: figuras com o mesmo perímetro podem ter áreas diferentes. Um retângulo de 5 por 1 e um quadrado de 3 por 3 têm perímetro 12, mas áreas 5 e 9."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o perímetro de um retângulo de 6 cm por 4 cm?",
+   "linha": true,
+   "resposta": "20 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área do retângulo de 6 cm por 4 cm?",
+   "alternativas": [
+    "24 cm²",
+    "20 cm²",
+    "10 cm²",
+    "26 cm²"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um quadrado tem lado de 7 m. Qual é o seu perímetro? E a sua área?",
+   "linha": true,
+   "resposta": "Perímetro 28 m e área 49 m²."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um terreno retangular mede 10 m por 8 m. Qual é a sua área?",
+   "alternativas": [
+    "18 m²",
+    "80 m²",
+    "36 m²",
+    "800 m²"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo tem lados de 5 cm, 6 cm e 7 cm. Qual é o seu perímetro?",
+   "linha": true,
+   "resposta": "18 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma horta retangular mede 5 m por 3 m. Quantos metros de tela são necessários para cercá-la?",
+   "linha": true,
+   "resposta": "16 m"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma sala mede 4 m por 5 m. Quantas lajotas quadradas de 1 m² são necessárias para cobrir o piso?",
+   "alternativas": [
+    "9",
+    "18",
+    "20",
+    "25"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Compare um retângulo de 6 cm por 2 cm e um quadrado de 4 cm por 4 cm. Calcule o perímetro e a área de cada um. O que você percebe?",
+   "linhas": 3,
+   "resposta": "Os dois têm perímetro 16 cm. O retângulo tem área 12 cm² e o quadrado 16 cm². Mesmo perímetro, áreas diferentes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Compare um retângulo de 12 cm por 1 cm e outro de 4 cm por 3 cm. Calcule a área e o perímetro de cada um. O que você percebe?",
+   "linhas": 3,
+   "resposta": "Os dois têm área 12 cm². Os perímetros são 26 cm e 14 cm. Mesma área, perímetros diferentes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes retângulos tem perímetro de 20 cm?",
+   "alternativas": [
+    "5 cm por 4 cm",
+    "6 cm por 5 cm",
+    "10 cm por 2 cm",
+    "7 cm por 3 cm"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um quadrado tem perímetro de 36 cm. Quanto mede cada lado?",
+   "linha": true,
+   "resposta": "9 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um retângulo tem área de 30 cm² e um dos lados mede 5 cm. Quanto mede o outro lado?",
+   "linha": true,
+   "resposta": "6 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Entre os retângulos de lados inteiros com perímetro de 12 cm, qual tem a maior área?",
+   "alternativas": [
+    "5 cm por 1 cm",
+    "4 cm por 2 cm",
+    "3 cm por 3 cm",
+    "Todos têm a mesma área"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma sala tem forma de L, formada por um retângulo de 4 m por 3 m e outro de 2 m por 2 m. Qual é a área total?",
+   "linha": true,
+   "resposta": "16 m² (12 + 4)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas figuras com o mesmo perímetro sempre têm a mesma área? Explique com um exemplo.",
+   "linhas": 2,
+   "resposta": "Não. Exemplo: o retângulo de 5 por 1 e o quadrado de 3 por 3 têm perímetro 12, mas áreas 5 e 9."
+  }
+ ]
+}

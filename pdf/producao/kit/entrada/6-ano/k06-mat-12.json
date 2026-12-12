@@ -1,0 +1,164 @@
+{
+ "id": "k06-mat-12",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Frações, decimais e a reta numérica",
+ "resumo": "Passar números da forma de fração para a forma decimal e vice-versa, comparar e localizar esses números na reta numérica.",
+ "tipo": "lista",
+ "bncc": [
+  "EF06MA08"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma fração e um número decimal podem representar a mesma quantidade. Frações com denominador 10, 100 ou 1 000 viram decimais direto: 3/10 = 0,3 e 25/100 = 0,25. Nas outras, dividimos o numerador pelo denominador: 1/4 = 1 ÷ 4 = 0,25. Para o caminho de volta, lemos o decimal: 0,7 são sete décimos, ou seja, 7/10. Na reta numérica, 0,5 (ou 1/2) fica exatamente no meio entre 0 e 1."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Frações e decimais que aparecem muito",
+   "cab": [
+    "Fração",
+    "1/2",
+    "1/4",
+    "3/4",
+    "1/5",
+    "1/10",
+    "1/100"
+   ],
+   "linhas": [
+    [
+     "Decimal",
+     "0,5",
+     "0,25",
+     "0,75",
+     "0,2",
+     "0,1",
+     "0,01"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva 7/10 na forma decimal.",
+   "linha": true,
+   "resposta": "0,7"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva 0,09 na forma de fração.",
+   "linha": true,
+   "resposta": "9/100"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a forma decimal de 3/4?",
+   "alternativas": [
+    "0,34",
+    "0,75",
+    "3,4",
+    "0,43"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva 2/5 na forma decimal.",
+   "linha": true,
+   "resposta": "0,4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual fração irredutível corresponde a 1,25?",
+   "alternativas": [
+    "125/10",
+    "1/25",
+    "5/4",
+    "12/5"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma reta numérica de 0 a 1 foi dividida em 4 partes iguais. Que número fica na 3ª marca depois do zero? Escreva em fração e em decimal.",
+   "linha": true,
+   "resposta": "3/4 = 0,75"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número fica entre 1/4 e 1/2 na reta numérica?",
+   "alternativas": [
+    "0,2",
+    "0,6",
+    "0,15",
+    "0,3"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva em ordem crescente: 0,6; 1/2; 3/4; 0,55.",
+   "linha": true,
+   "resposta": "1/2 < 0,55 < 0,6 < 3/4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Compare 3/5 e 0,65.",
+   "alternativas": [
+    "3/5 é maior",
+    "0,65 é maior",
+    "São iguais",
+    "Não dá para comparar"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "R$ 0,25 representa que fração de R$ 1,00?",
+   "linha": true,
+   "resposta": "1/4 (um quarto)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Maria correu 2,5 km e João correu 5/2 km. Quem correu mais?",
+   "alternativas": [
+    "Maria",
+    "João",
+    "Os dois correram a mesma distância",
+    "Não é possível saber"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Use a divisão para escrever 7/8 na forma decimal.",
+   "linha": true,
+   "resposta": "0,875"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva 1,6 como fração irredutível e como número misto.",
+   "linhas": 2,
+   "resposta": "1,6 = 16/10 = 8/5 = 1 inteiro e 3/5."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas frações NÃO é igual a 0,5?",
+   "alternativas": [
+    "1/2",
+    "5/10",
+    "50/100",
+    "5/100"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique, usando frações, por que 0,3 e 0,30 são o mesmo número.",
+   "linhas": 2,
+   "resposta": "0,3 = 3/10 e 0,30 = 30/100. Simplificando 30/100 (dividindo por 10), obtemos 3/10. São a mesma quantidade."
+  }
+ ]
+}

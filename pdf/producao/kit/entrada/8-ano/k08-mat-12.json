@@ -1,0 +1,157 @@
+{
+ "id": "k08-mat-12",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Sequências e fluxogramas",
+ "resumo": "Descobrir a regra de sequências recursivas e não recursivas e representar regras por meio de fluxogramas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08MA10",
+  "EF08MA11"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma sequência é recursiva quando cada termo é calculado a partir do anterior. Exemplo: o 1º termo é 3 e cada termo é o anterior mais 4: 3, 7, 11, 15... Ela é não recursiva quando o termo depende só da posição n. Exemplo: aₙ = 2n + 1 dá 3, 5, 7, 9... (para n = 1, 2, 3, 4). Um fluxograma mostra, em passos, as instruções para gerar os termos, incluindo decisões do tipo \"sim ou não\"."
+  },
+  {
+   "t": "passos",
+   "titulo": "Fluxograma em passos",
+   "itens": [
+    "Início.",
+    "Escreva o número 2.",
+    "Multiplique o último número escrito por 3.",
+    "O resultado é menor que 500? Se sim, escreva o resultado e volte ao passo 3.",
+    "Se não, termine."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o próximo termo da sequência 5, 9, 13, 17, ...?",
+   "linha": true,
+   "resposta": "21"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o próximo termo da sequência 3, 6, 12, 24, ...?",
+   "alternativas": [
+    "36",
+    "30",
+    "42",
+    "48"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma sequência, aₙ = 3n - 1. Qual é o 5º termo?",
+   "alternativas": [
+    "14",
+    "15",
+    "16",
+    "12"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva os 4 primeiros termos da sequência aₙ = n² + 1.",
+   "linha": true,
+   "resposta": "2, 5, 10, 17"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O 1º termo de uma sequência é 10, e cada termo é o anterior menos 3. Qual é o 4º termo?",
+   "alternativas": [
+    "1",
+    "4",
+    "-2",
+    "7"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na sequência 1, 1, 2, 3, 5, 8, ..., cada termo é a soma dos dois anteriores. Qual é o próximo termo?",
+   "linha": true,
+   "resposta": "13"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual regra recursiva gera a sequência 2, 7, 12, 17, ...?",
+   "alternativas": [
+    "O 1º termo é 2 e cada termo é o anterior vezes 5",
+    "O 1º termo é 5 e cada termo é o anterior mais 2",
+    "Cada termo é o dobro do anterior mais 3",
+    "O 1º termo é 2 e cada termo é o anterior mais 5"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma fórmula não recursiva (aₙ em função de n) para a sequência 2, 7, 12, 17, ...",
+   "linha": true,
+   "resposta": "aₙ = 5n - 3"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com palitos, a figura 1 é um quadrado (4 palitos), a figura 2 são dois quadrados lado a lado (7 palitos), a figura 3 são três quadrados (10 palitos). Quantos palitos terá a figura 10?",
+   "alternativas": [
+    "40",
+    "31",
+    "30",
+    "34"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na mesma sequência de figuras, quantos palitos terá a figura 25?",
+   "linha": true,
+   "resposta": "76 palitos (3 · 25 + 1)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais números o fluxograma do quadro escreve?",
+   "linhas": 2,
+   "resposta": "2, 6, 18, 54, 162 e 486."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na sequência dos números ímpares, aₙ = 2n - 1. Em que posição está o número 99?",
+   "alternativas": [
+    "49ª",
+    "99ª",
+    "50ª",
+    "100ª"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na sequência 1, 4, 9, 16, 25, ..., qual é o 12º termo?",
+   "alternativas": [
+    "121",
+    "169",
+    "144",
+    "60"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O número 100 é termo da sequência aₙ = 3n + 1? Se for, em que posição?",
+   "linhas": 2,
+   "resposta": "Sim. 3n + 1 = 100, então 3n = 99 e n = 33. É o 33º termo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva, em passos, um fluxograma que gere os múltiplos de 4 menores que 50.",
+   "linhas": 4,
+   "resposta": "Exemplo: início; escreva 4; some 4 ao último número escrito; se o resultado for menor que 50, escreva e repita a soma; se não, termine. (Gera 4, 8, 12, ..., 48.)"
+  }
+ ]
+}

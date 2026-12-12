@@ -1,0 +1,158 @@
+{
+ "id": "k04-mat-02",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Valor posicional e decomposição de números",
+ "resumo": "Entender o valor de cada algarismo conforme a posição e decompor números usando 10, 100, 1 000 e 10 000.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF04MA02"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Em nosso sistema de numeração, o valor de um algarismo depende da posição que ele ocupa. No número 36 452, o 3 vale 30 000, o 6 vale 6 000, o 4 vale 400, o 5 vale 50 e o 2 vale 2. Por isso podemos decompor: 36 452 = 30 000 + 6 000 + 400 + 50 + 2. Também podemos escrever com multiplicações: 3 × 10 000 + 6 × 1 000 + 4 × 100 + 5 × 10 + 2."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Cada ordem vale 10 vezes a ordem da direita"
+  },
+  {
+   "t": "tabela",
+   "titulo": "As ordens e seus valores",
+   "cab": [
+    "Ordem",
+    "Quanto vale 1 dessa ordem",
+    "No número 36 452"
+   ],
+   "linhas": [
+    [
+     "Dezena de milhar",
+     "10 000",
+     "3 × 10 000 = 30 000"
+    ],
+    [
+     "Unidade de milhar",
+     "1 000",
+     "6 × 1 000 = 6 000"
+    ],
+    [
+     "Centena",
+     "100",
+     "4 × 100 = 400"
+    ],
+    [
+     "Dezena",
+     "10",
+     "5 × 10 = 50"
+    ],
+    [
+     "Unidade",
+     "1",
+     "2 × 1 = 2"
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "O mesmo algarismo, valores diferentes",
+   "paragrafos": [
+    "No número 5 555, todos os algarismos são 5, mas cada um vale uma quantia diferente: 5 000, 500, 50 e 5. É a posição que muda o valor.",
+    "O zero também é importante. Em 4 080, ele mostra que não há centenas nem unidades. Sem o zero, o número viraria 48, que é bem menor."
+   ]
+  },
+  {
+   "t": "passos",
+   "titulo": "Como compor um número a partir das partes",
+   "itens": [
+    "Veja quantas dezenas de milhar, unidades de milhar, centenas, dezenas e unidades existem.",
+    "Coloque cada quantidade na sua ordem do quadro.",
+    "Escreva zero nas ordens que ficaram vazias.",
+    "Leia o número formado."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Decomponha 8 307 em uma adição, de acordo com o valor de cada algarismo.",
+   "linha": true,
+   "resposta": "8 000 + 300 + 7"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o valor do algarismo 6 no número 46 125?",
+   "alternativas": [
+    "6",
+    "60",
+    "6 000",
+    "600"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o número formado por 5 × 10 000 + 2 × 1 000 + 9 × 100 + 4 × 10 + 1.",
+   "linha": true,
+   "resposta": "52 941"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual decomposição representa o número 70 508?",
+   "alternativas": [
+    "7 000 + 500 + 8",
+    "70 000 + 5 000 + 8",
+    "70 000 + 50 + 8",
+    "70 000 + 500 + 8"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "No número 33 333, quanto vale o 3 que está na ordem das dezenas de milhar? E o 3 que está na ordem das dezenas?",
+   "linha": true,
+   "resposta": "30 000 e 30"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas centenas inteiras há em 4 500?",
+   "alternativas": [
+    "45",
+    "5",
+    "450",
+    "4"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva com algarismos: 9 × 1 000 + 3 × 10 + 6.",
+   "linha": true,
+   "resposta": "9 036"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A expressão 2 × 10 000 + 4 × 100 é igual a:",
+   "alternativas": [
+    "24 000",
+    "2 400",
+    "20 400",
+    "20 040"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Decomponha 61 074 usando multiplicações por 10 000, 1 000, 100 e 10.",
+   "linhas": 2,
+   "resposta": "6 × 10 000 + 1 × 1 000 + 7 × 10 + 4 (não há centenas)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lucas escreveu que 4 080 = 4 000 + 8. Ele está certo? Explique.",
+   "linhas": 3,
+   "resposta": "Não. O 8 está na ordem das dezenas e vale 80. O certo é 4 080 = 4 000 + 80."
+  }
+ ]
+}

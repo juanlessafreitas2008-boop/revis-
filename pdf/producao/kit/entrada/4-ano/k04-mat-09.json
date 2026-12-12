@@ -1,0 +1,162 @@
+{
+ "id": "k04-mat-09",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Dobro, triplo e proporcionalidade",
+ "resumo": "Calcular dobro, triplo e quádruplo e resolver problemas em que as quantidades crescem na mesma proporção.",
+ "tipo": "lista",
+ "bncc": [
+  "EF04MA06"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O dobro de um número é ele vezes 2, o triplo é vezes 3 e o quádruplo é vezes 4. O dobro de 15 é 30 e o triplo de 15 é 45. Em muitas situações, quando uma quantidade dobra, a outra também dobra. Se 1 pacote de biscoito custa 6 reais, 2 pacotes custam 12 reais e 3 pacotes custam 18 reais. Isso se chama proporcionalidade."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Preço dos pacotes de biscoito",
+   "cab": [
+    "Pacotes",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "linhas": [
+    [
+     "Preço (reais)",
+     "6",
+     "12",
+     "18",
+     "24",
+     "30"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o dobro de 45?",
+   "linha": true,
+   "resposta": "90"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o triplo de 32?",
+   "linha": true,
+   "resposta": "96"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o quádruplo de 15?",
+   "alternativas": [
+    "45",
+    "19",
+    "60",
+    "30"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um caderno custa 9 reais. Quanto custam 4 cadernos iguais?",
+   "alternativas": [
+    "13 reais",
+    "32 reais",
+    "45 reais",
+    "36 reais"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para fazer 1 bolo são usados 3 ovos. Quantos ovos são usados para fazer 5 bolos iguais?",
+   "linha": true,
+   "resposta": "15 ovos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para fazer 1 litro de limonada são usados 4 limões. Quantos limões são usados para fazer 6 litros?",
+   "linha": true,
+   "resposta": "24 limões"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um carro percorre 12 km com 1 litro de combustível. Quantos quilômetros ele percorre com 8 litros, no mesmo ritmo?",
+   "alternativas": [
+    "96 km",
+    "20 km",
+    "86 km",
+    "108 km"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um pacote tem 8 figurinhas. Quantas figurinhas há em 5 pacotes? E em 10 pacotes?",
+   "linha": true,
+   "resposta": "40 figurinhas e 80 figurinhas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Tiago tem 9 anos. A avó dele tem o quádruplo dessa idade. Quantos anos tem a avó?",
+   "alternativas": [
+    "18 anos",
+    "36 anos",
+    "27 anos",
+    "45 anos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Três bonés iguais custam 45 reais. Quanto custa 1 boné?",
+   "alternativas": [
+    "12 reais",
+    "18 reais",
+    "42 reais",
+    "15 reais"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Seis sanduíches iguais custam 30 reais. Quanto custam 9 desses sanduíches?",
+   "linha": true,
+   "resposta": "45 reais (cada um custa 5 reais)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o triplo do dobro de 7?",
+   "alternativas": [
+    "14",
+    "21",
+    "42",
+    "49"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Rita leu 25 páginas de um livro na segunda-feira. Na terça, leu o dobro. Quantas páginas ela leu nos dois dias?",
+   "linha": true,
+   "resposta": "75 páginas (25 + 50)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa festa, é preciso 1 pizza para cada 4 crianças. Quantas pizzas são necessárias para 28 crianças? Explique como pensou.",
+   "linhas": 2,
+   "resposta": "7 pizzas, porque 28 ÷ 4 = 7 (ou 7 × 4 = 28)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma máquina embala 3 caixas por minuto. Quantas caixas ela embala em 8 minutos? E em 24 minutos?",
+   "linhas": 2,
+   "resposta": "8 × 3 = 24 caixas. 24 × 3 = 72 caixas."
+  }
+ ]
+}

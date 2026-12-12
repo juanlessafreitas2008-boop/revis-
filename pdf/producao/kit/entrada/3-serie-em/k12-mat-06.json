@@ -1,0 +1,191 @@
+{
+ "id": "k12-mat-06",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Duas variáveis: dispersão e reta de ajuste",
+ "resumo": "Ler diagramas de dispersão, reconhecer correlação positiva, negativa ou ausente e usar uma reta de ajuste para descrever tendências e fazer estimativas.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT510"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando medimos duas variáveis em cada pessoa ou objeto (horas de estudo e nota, por exemplo), marcamos cada par como um ponto no plano: é o diagrama de dispersão. Se os pontos sobem da esquerda para a direita, a correlação é positiva; se descem, é negativa; se ficam espalhados sem padrão, não há correlação linear. Uma reta de ajuste passa perto dos pontos e resume a tendência. Exemplo: com a reta y = x + 3, quem estuda 2 horas tem nota estimada 2 + 3 = 5."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Horas de estudo na semana e nota na prova de cinco alunos",
+   "cab": [
+    "Horas (x)",
+    "Nota (y)"
+   ],
+   "linhas": [
+    [
+     "1",
+     "4,2"
+    ],
+    [
+     "2",
+     "4,8"
+    ],
+    [
+     "3",
+     "6,1"
+    ],
+    [
+     "4",
+     "7,0"
+    ],
+    [
+     "5",
+     "7,9"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela, à medida que as horas de estudo aumentam, as notas tendem a aumentar. Que tipo de correlação é essa?",
+   "alternativas": [
+    "Negativa",
+    "Positiva",
+    "Nula",
+    "Impossível de saber"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma cidade, quanto maior a temperatura do dia, menos agasalhos uma loja vende. Que tipo de correlação há entre temperatura e venda de agasalhos?",
+   "alternativas": [
+    "Positiva",
+    "Nula",
+    "Negativa",
+    "Perfeita e positiva"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual par de variáveis é mais provável não haver correlação?",
+   "alternativas": [
+    "Altura de um estudante e o número da sua casa",
+    "Área de uma casa e o preço do aluguel",
+    "Distância percorrida e combustível gasto",
+    "Idade de uma árvore e a altura dela"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma professora usou a reta y = x + 3 para descrever os dados da tabela. Qual é a nota estimada de um aluno que estuda 3,5 horas?",
+   "linha": true,
+   "resposta": "6,5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na reta y = x + 3, o que significa o coeficiente angular igual a 1?",
+   "alternativas": [
+    "A nota mínima é 1",
+    "Cada hora a mais de estudo está associada, em média, a 1 ponto a mais na nota",
+    "Todos os alunos estudaram 1 hora",
+    "A nota máxima é 3"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para o aluno que estudou 2 horas e tirou 4,8, qual é a diferença entre a nota real e a nota prevista pela reta?",
+   "linha": true,
+   "resposta": "-0,2 (a reta prevê 5 e a nota real foi 4,8)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual ponto da tabela fica exatamente sobre a reta y = x + 3?",
+   "alternativas": [
+    "(1; 4,2)",
+    "(3; 6,1)",
+    "(5; 7,9)",
+    "(4; 7,0)"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando a reta, um aluno que estudasse 10 horas teria nota 13, mas a prova vale no máximo 10. O que isso ensina sobre o uso da reta de ajuste?",
+   "linhas": 2,
+   "resposta": "A reta só descreve bem a tendência perto dos dados observados (de 1 a 5 horas). Usá-la muito longe desse intervalo, a chamada extrapolação, pode dar resultados sem sentido."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um diagrama, os pontos de tendência (0; 20) e (10; 35) foram usados para traçar uma reta de ajuste. Qual é o coeficiente angular e qual é a equação dessa reta?",
+   "linha": true,
+   "resposta": "Coeficiente angular 1,5 ((35 - 20) ÷ 10); equação y = 1,5x + 20"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se os pontos de um diagrama de dispersão ficam muito próximos de uma reta que desce, a correlação é:",
+   "alternativas": [
+    "negativa e forte",
+    "positiva e fraca",
+    "nula",
+    "positiva e forte"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "tabela",
+   "titulo": "Preço do ingresso (x, em reais) e público esperado (y) em um teatro, segundo a reta y = -50x + 2 000",
+   "cab": [
+    "Preço (R$)",
+    "Público esperado"
+   ],
+   "linhas": [
+    [
+     "10",
+     "1 500"
+    ],
+    [
+     "20",
+     "?"
+    ],
+    [
+     "30",
+     "500"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela reta, qual é o público esperado com ingresso a R$ 20?",
+   "linha": true,
+   "resposta": "1 000 pessoas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por essa reta, a partir de qual preço o público esperado chegaria a zero?",
+   "linha": true,
+   "resposta": "R$ 40 (-50x + 2 000 = 0, então x = 40)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pesquisa mostrou que bairros com mais farmácias têm mais pessoas idosas. Qual conclusão é a mais cuidadosa?",
+   "alternativas": [
+    "As farmácias fazem as pessoas envelhecerem",
+    "Há uma relação entre as variáveis, mas isso não prova que uma causa a outra",
+    "Não existe relação nenhuma",
+    "Os idosos constroem farmácias"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dê um exemplo de duas variáveis do seu dia a dia que devem ter correlação negativa e explique por quê.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: velocidade média de uma viagem e tempo gasto para percorrer a mesma distância; quanto maior a velocidade, menor o tempo."
+  }
+ ]
+}

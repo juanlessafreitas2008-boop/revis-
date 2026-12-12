@@ -1,0 +1,175 @@
+{
+ "id": "k06-geo-04",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Geografia",
+ "faixa": "Geografia · 6º ano",
+ "titulo": "Tempo, clima e circulação do ar",
+ "resumo": "Diferenciar tempo atmosférico e clima, conhecer os elementos e fatores do clima e entender como o ar circula, formando ventos e chuvas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF06GE03"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Tempo atmosférico é a condição do ar em um momento: se está chovendo, frio ou ventando agora. Clima é o comportamento do tempo observado em um lugar durante muitos anos, cerca de 30 ou mais. Elementos do clima são temperatura, umidade, chuvas, pressão e ventos. Fatores do clima são o que influencia esses elementos: latitude, altitude, proximidade do mar, massas de ar, relevo e vegetação. O ar também circula: o ar quente sobe, o ar frio desce e o vento sopra das áreas de alta pressão para as de baixa pressão. Exemplo: \"Hoje está garoando em Curitiba\" fala do tempo."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Três cidades fictícias",
+   "cab": [
+    "Cidade",
+    "Localização",
+    "Altitude",
+    "Temperatura média anual"
+   ],
+   "linhas": [
+    [
+     "A",
+     "Litoral, perto do Equador",
+     "10 m",
+     "26 °C"
+    ],
+    [
+     "B",
+     "Na mesma latitude de A, em uma serra",
+     "1 100 m",
+     "19 °C"
+    ],
+    [
+     "C",
+     "Litoral, bem mais longe do Equador",
+     "10 m",
+     "18 °C"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "A frase \"Hoje está chovendo forte em Belém\" se refere ao:",
+   "alternativas": [
+    "tempo atmosférico",
+    "clima",
+    "relevo",
+    "solo"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "A frase \"Em Manaus faz calor e chove bastante durante quase todo o ano\" se refere ao:",
+   "alternativas": [
+    "tempo atmosférico",
+    "clima",
+    "relevo",
+    "horário"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual instrumento mede a quantidade de chuva?",
+   "alternativas": [
+    "Termômetro",
+    "Pluviômetro",
+    "Barômetro",
+    "Bússola"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela, qual fator do clima explica a diferença de temperatura entre as cidades A e B?",
+   "linha": true,
+   "resposta": "A altitude: B é mais fria porque fica em lugar mais alto."
+  },
+  {
+   "t": "questao",
+   "enunciado": "E qual fator explica a diferença de temperatura entre as cidades A e C?",
+   "linha": true,
+   "resposta": "A latitude: C é mais fria porque fica mais longe do Equador."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que geralmente acontece com a temperatura quando subimos uma montanha?",
+   "alternativas": [
+    "Aumenta",
+    "Diminui",
+    "Não muda",
+    "Fica igual à do mar"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cidades no litoral costumam ter menor diferença de temperatura entre o dia e a noite do que cidades no interior do continente. Isso se deve à:",
+   "alternativas": [
+    "influência do mar, que esquenta e esfria mais devagar",
+    "falta de ventos",
+    "altitude elevada",
+    "ausência de sol"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é o vento?",
+   "linha": true,
+   "resposta": "É o ar em movimento, que se desloca das áreas de alta pressão para as de baixa pressão."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando o ar é aquecido, ele tende a:",
+   "alternativas": [
+    "descer",
+    "subir",
+    "parar",
+    "congelar"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na praia, durante o dia, a terra esquenta mais rápido que o mar. Para que lado sopra a brisa? Explique.",
+   "linhas": 2,
+   "resposta": "Do mar para a terra. O ar sobre a terra fica mais quente e sobe, e o ar mais fresco do mar vem ocupar o lugar dele."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando uma frente fria chega a uma cidade, o que costuma acontecer?",
+   "alternativas": [
+    "A temperatura sobe muito",
+    "A temperatura cai e pode haver chuva e vento",
+    "O dia fica mais longo",
+    "Nada muda no tempo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Classifique em elemento ou fator do clima: temperatura e altitude.",
+   "linha": true,
+   "resposta": "Temperatura é elemento do clima; altitude é fator do clima."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que chove muito nas regiões próximas à linha do Equador?",
+   "linhas": 3,
+   "resposta": "Porque o calor forte faz o ar úmido subir. Lá em cima ele esfria, o vapor de água se condensa em nuvens e cai como chuva."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite duas atividades que dependem da previsão do tempo.",
+   "linha": true,
+   "resposta": "Duas entre: agricultura, pesca, aviação, navegação, eventos ao ar livre, defesa civil."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que não podemos dizer como é o clima de um lugar observando o tempo de uma só semana?",
+   "linhas": 2,
+   "resposta": "Porque o clima é o comportamento do tempo ao longo de muitos anos. Uma semana pode ser diferente do normal, mais quente ou mais chuvosa."
+  }
+ ]
+}

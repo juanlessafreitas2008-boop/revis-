@@ -1,0 +1,178 @@
+{
+ "id": "k11-geo-02",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Geografia",
+ "faixa": "Geografia · 2ª série EM",
+ "titulo": "Pirâmides etárias e estrutura da população",
+ "resumo": "Ler e interpretar pirâmides etárias, reconhecer populações jovens, adultas e envelhecidas e relacionar a estrutura etária com as demandas de um país.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13CHS106",
+  "EM13CHS201"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A pirâmide etária é um gráfico de barras que mostra a população dividida por faixas de idade e por sexo: em geral, homens à esquerda e mulheres à direita, com os mais novos na base e os mais velhos no topo. A forma da pirâmide conta a história da população. Exemplo: uma base larga indica muitas crianças e natalidade alta; um topo largo indica muitos idosos e expectativa de vida alta."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Três formatos de pirâmide"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Formato e significado",
+   "cab": [
+    "Tipo",
+    "Formato",
+    "O que indica"
+   ],
+   "linhas": [
+    [
+     "Jovem",
+     "base larga e topo estreito, parecida com um triângulo",
+     "natalidade alta e expectativa de vida baixa"
+    ],
+    [
+     "Adulta (em transição)",
+     "base estreitando e meio mais largo",
+     "natalidade em queda e mais adultos"
+    ],
+    [
+     "Envelhecida",
+     "base estreita e topo largo",
+     "natalidade baixa e expectativa de vida alta"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Estrutura etária e economia"
+  },
+  {
+   "t": "lista",
+   "titulo": "Conceitos úteis",
+   "itens": [
+    "População em idade ativa: em muitas estatísticas, as pessoas de 15 a 64 anos.",
+    "Razão de dependência: quantos jovens (0 a 14 anos) e idosos (65 anos ou mais) existem para cada 100 pessoas em idade ativa.",
+    "Bônus (ou janela) demográfico: período em que há muitos adultos em idade de trabalhar em relação a crianças e idosos, o que pode favorecer a economia, se houver emprego e educação."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "País Y (fictício): população por faixa etária",
+   "cab": [
+    "Faixa etária",
+    "Porcentagem da população"
+   ],
+   "linhas": [
+    [
+     "0 a 14 anos",
+     "20%"
+    ],
+    [
+     "15 a 64 anos",
+     "65%"
+    ],
+    [
+     "65 anos ou mais",
+     "15%"
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "A pirâmide brasileira",
+   "paragrafos": [
+    "Ao longo das últimas décadas, a base da pirâmide do Brasil ficou mais estreita, por causa da queda da natalidade, e o topo ficou mais largo, com o aumento da expectativa de vida. O país passa por um processo de envelhecimento da população."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pirâmide etária com base muito larga indica:",
+   "alternativas": [
+    "alta natalidade, com muitas crianças e jovens",
+    "muitos idosos",
+    "baixa natalidade",
+    "população só de adultos"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que indica uma pirâmide com o topo largo?",
+   "linha": true,
+   "resposta": "Que há muitos idosos, ou seja, expectativa de vida alta."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um país cuja pirâmide tem base estreita e topo largo tem população:",
+   "alternativas": [
+    "jovem",
+    "em explosão demográfica",
+    "envelhecida",
+    "sem idosos"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela do País Y, qual é a porcentagem de idosos?",
+   "linha": true,
+   "resposta": "15%"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é, aproximadamente, a razão de dependência do País Y?",
+   "alternativas": [
+    "35 dependentes para cada 100 pessoas em idade ativa",
+    "54 dependentes para cada 100 pessoas em idade ativa",
+    "65 dependentes para cada 100 pessoas em idade ativa",
+    "20 dependentes para cada 100 pessoas em idade ativa"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O bônus demográfico é o período em que:",
+   "alternativas": [
+    "há muitos idosos e poucos adultos",
+    "a natalidade é a maior da história",
+    "a população diminui rapidamente",
+    "há muitos adultos em idade de trabalhar em relação a crianças e idosos"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em geral, as barras do lado feminino são mais largas no topo da pirâmide. Por quê?",
+   "linha": true,
+   "resposta": "Porque as mulheres, em média, têm expectativa de vida maior que os homens."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um país com pirâmide jovem precisa investir principalmente em:",
+   "alternativas": [
+    "asilos e aposentadorias",
+    "escolas, saúde infantil e geração de empregos para os jovens",
+    "apenas em estradas",
+    "redução do número de professores"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que políticas um país com população envelhecida deve adotar? Cite três.",
+   "linhas": 3,
+   "resposta": "Exemplos: ampliar o atendimento de saúde para doenças crônicas e a formação de geriatras e cuidadores; adaptar as cidades e os transportes para pessoas idosas; reorganizar a previdência; criar programas de lazer, convivência e trabalho para idosos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como você imagina a pirâmide etária do Brasil nas próximas décadas? Justifique com o que estudou.",
+   "linhas": 3,
+   "resposta": "Base ainda mais estreita e topo mais largo, com mais idosos e proporcionalmente menos crianças, porque a natalidade continua baixa e a expectativa de vida tende a aumentar."
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "id": "k05-mat-25",
+ "colecao": "Kit de atividades",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Polígonos: lados, vértices e ângulos",
+ "resumo": "Reconhecer e nomear polígonos pelo número de lados e comparar seus lados, vértices e ângulos.",
+ "tipo": "lista",
+ "bncc": [
+  "EF05MA17"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Polígono é uma figura plana e fechada formada só por linhas retas, os lados. O encontro de dois lados é um vértice. Todo polígono tem o mesmo número de lados, vértices e ângulos. Os polígonos recebem nomes de acordo com o número de lados. Os ângulos podem ser retos (90°, como o canto de uma folha), agudos (menores que o reto) ou obtusos (maiores que o reto). Exemplo: o retângulo tem 4 lados, 4 vértices e 4 ângulos retos."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Nomes dos polígonos",
+   "cab": [
+    "Lados",
+    "Nome"
+   ],
+   "linhas": [
+    [
+     "3",
+     "triângulo"
+    ],
+    [
+     "4",
+     "quadrilátero"
+    ],
+    [
+     "5",
+     "pentágono"
+    ],
+    [
+     "6",
+     "hexágono"
+    ],
+    [
+     "7",
+     "heptágono"
+    ],
+    [
+     "8",
+     "octógono"
+    ],
+    [
+     "10",
+     "decágono"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se chama o polígono que tem 5 lados?",
+   "alternativas": [
+    "Hexágono",
+    "Pentágono",
+    "Quadrilátero",
+    "Octógono"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos vértices tem um hexágono?",
+   "linha": true,
+   "resposta": "6 vértices"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas figuras NÃO é um polígono?",
+   "alternativas": [
+    "Triângulo",
+    "Retângulo",
+    "Círculo",
+    "Pentágono"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos lados tem um octógono?",
+   "linha": true,
+   "resposta": "8 lados"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ângulo menor que o ângulo reto é chamado de:",
+   "alternativas": [
+    "obtuso",
+    "raso",
+    "agudo",
+    "inteiro"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos ângulos retos tem um retângulo?",
+   "linha": true,
+   "resposta": "4 ângulos retos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que um quadrado e um losango têm sempre em comum?",
+   "alternativas": [
+    "Quatro ângulos retos",
+    "Quatro lados de mesma medida",
+    "Três vértices",
+    "Cinco lados"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se chama o triângulo que tem os três lados com a mesma medida?",
+   "linha": true,
+   "resposta": "Triângulo equilátero"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se chama o triângulo que tem um ângulo reto?",
+   "linha": true,
+   "resposta": "Triângulo retângulo"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Às 3 horas em ponto, os ponteiros do relógio formam um ângulo:",
+   "alternativas": [
+    "agudo",
+    "reto",
+    "obtuso",
+    "de volta inteira"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Às 2 horas em ponto, os ponteiros do relógio formam um ângulo agudo, reto ou obtuso?",
+   "linha": true,
+   "resposta": "Agudo"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se chama o polígono de 7 lados? Quantos vértices ele tem?",
+   "linha": true,
+   "resposta": "Heptágono, com 7 vértices."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual quadrilátero tem só um par de lados paralelos?",
+   "alternativas": [
+    "Quadrado",
+    "Retângulo",
+    "Losango",
+    "Trapézio"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um polígono tem 10 vértices. Quantos lados ele tem e como se chama?",
+   "linha": true,
+   "resposta": "10 lados. É um decágono."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique a diferença entre um quadrado e um retângulo que não é quadrado.",
+   "linhas": 2,
+   "resposta": "Os dois têm 4 lados e 4 ângulos retos. No quadrado, os 4 lados têm a mesma medida. No retângulo que não é quadrado, dois lados são maiores que os outros dois."
+  }
+ ]
+}

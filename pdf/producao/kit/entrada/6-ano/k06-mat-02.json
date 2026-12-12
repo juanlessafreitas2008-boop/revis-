@@ -1,0 +1,183 @@
+{
+ "id": "k06-mat-02",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Sistemas de numeração ao longo da história",
+ "resumo": "Conhecer os sistemas egípcio e romano e comparar com o sistema decimal, entendendo base, valor posicional e a importância do zero.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF06MA02"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Ao longo da história, diferentes povos criaram formas de registrar quantidades. Os egípcios usavam desenhos, os romanos usavam letras, e nós usamos os algarismos indo-arábicos. A grande diferença é que no nosso sistema o lugar do algarismo muda o valor dele, e existe um símbolo para o nada: o zero. Exemplo: com os mesmos algarismos 1 e 2 formamos 12 e 21, que são números diferentes. No sistema romano, XII é 12 e IIX não é usado."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "O sistema egípcio"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Alguns símbolos egípcios",
+   "cab": [
+    "Símbolo",
+    "Valor"
+   ],
+   "linhas": [
+    [
+     "Traço (bastão)",
+     "1"
+    ],
+    [
+     "Arco, parecido com uma ferradura",
+     "10"
+    ],
+    [
+     "Corda enrolada",
+     "100"
+    ],
+    [
+     "Flor de lótus",
+     "1 000"
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Como os egípcios contavam",
+   "paragrafos": [
+    "Para escrever um número, os egípcios repetiam cada símbolo quantas vezes fosse preciso e somavam os valores. Por exemplo, 2 flores de lótus, 1 corda e 3 traços valem 2 000 + 100 + 3 = 2 103.",
+    "A ordem dos símbolos não mudava o valor, por isso o sistema não era posicional e não precisava do zero."
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "O sistema romano"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Símbolos romanos",
+   "cab": [
+    "I",
+    "V",
+    "X",
+    "L",
+    "C",
+    "D",
+    "M"
+   ],
+   "linhas": [
+    [
+     "1",
+     "5",
+     "10",
+     "50",
+     "100",
+     "500",
+     "1 000"
+    ]
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Regras dos números romanos",
+   "itens": [
+    "I, X, C e M podem ser repetidos até três vezes seguidas: III = 3, XXX = 30.",
+    "Símbolo menor à direita de um maior soma: VI = 6, LX = 60.",
+    "I, X e C à esquerda de um símbolo maior subtraem: IV = 4, IX = 9, XL = 40, XC = 90, CD = 400, CM = 900."
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "O sistema indo-arábico",
+   "paragrafos": [
+    "Os algarismos que usamos foram desenvolvidos na Índia e levados para outros lugares pelos árabes, que os espalharam pelo comércio. Depois chegaram à Europa e se espalharam pelo mundo.",
+    "O sistema decimal tem base 10, usa apenas dez algarismos (0 a 9), é posicional e tem o zero para marcar a ordem vazia. Isso torna as contas muito mais fáceis."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o valor do número romano XLVII?",
+   "alternativas": [
+    "67",
+    "47",
+    "42",
+    "57"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o número 2026 em algarismos romanos.",
+   "linha": true,
+   "resposta": "MMXXVI"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o valor do número romano CDXC?",
+   "alternativas": [
+    "490",
+    "510",
+    "640",
+    "4 090"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um número egípcio tem 3 flores de lótus, 2 cordas enroladas, 4 arcos e 5 traços. Que número é esse no nosso sistema?",
+   "linha": true,
+   "resposta": "3 245"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela regra que usamos hoje, qual número romano representa 900?",
+   "alternativas": [
+    "DCCCC",
+    "MC",
+    "CM",
+    "IM"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o sistema egípcio não precisava de um símbolo para o zero?",
+   "linhas": 2,
+   "resposta": "Porque o valor de cada símbolo não dependia da posição. Se não havia centenas, por exemplo, bastava não desenhar a corda enrolada."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual característica existe no sistema decimal, mas não existe no romano nem no egípcio?",
+   "alternativas": [
+    "Usar símbolos para representar quantidades",
+    "Repetir símbolos para formar números",
+    "Ter valor posicional e um símbolo para o zero",
+    "Somar o valor dos símbolos"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos algarismos diferentes o sistema decimal usa? Quais são?",
+   "linha": true,
+   "resposta": "10 algarismos: 0, 1, 2, 3, 4, 5, 6, 7, 8 e 9."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os algarismos que usamos são chamados de indo-arábicos?",
+   "linhas": 2,
+   "resposta": "Porque foram desenvolvidos na Índia e divulgados pelos árabes, que os levaram a outras regiões."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o número 38 nos sistemas romano e egípcio. Conte quantos símbolos foram usados em cada um e compare com os 2 algarismos do nosso sistema. O que você conclui?",
+   "linhas": 3,
+   "resposta": "Romano: XXXVIII (8 símbolos). Egípcio: 3 arcos e 8 traços (11 símbolos). No decimal bastam 2 algarismos. O sistema decimal é mais curto e prático por ser posicional."
+  }
+ ]
+}

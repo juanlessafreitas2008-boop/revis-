@@ -1,0 +1,159 @@
+{
+ "id": "k11-mat-21",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Pirâmides, cones e o princípio de Cavalieri",
+ "resumo": "Entender o princípio de Cavalieri e por que o volume da pirâmide e do cone é um terço do volume do prisma e do cilindro correspondentes.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13MAT504",
+  "EM13MAT309"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O princípio de Cavalieri diz: se dois sólidos têm a mesma altura e, em cada altura, os cortes paralelos à base têm a mesma área, então os dois têm o mesmo volume. Ele explica, por exemplo, por que um prisma reto e um prisma inclinado de mesma base e mesma altura têm o mesmo volume: V = Ab x h. Para pirâmides e cones, o volume é um terço disso: V = Ab x h ÷ 3. Exemplo: pirâmide de base quadrada de lado 6 cm e altura 10 cm: V = 36 x 10 ÷ 3 = 120 cm³."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Uma pilha de moedas"
+  },
+  {
+   "t": "texto",
+   "titulo": "A ideia de Cavalieri no dia a dia",
+   "paragrafos": [
+    "Imagine uma pilha reta de moedas iguais e, ao lado, outra pilha com as mesmas moedas, mas empurrada para ficar inclinada. Em cada altura, a moeda tem a mesma área. A quantidade de metal é a mesma, então os volumes são iguais, mesmo com formas diferentes.",
+    "O mesmo vale para pirâmides: duas pirâmides com bases de mesma área e mesma altura têm o mesmo volume, mesmo que uma seja inclinada."
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Por que um terço?"
+  },
+  {
+   "t": "lista",
+   "titulo": "O que se pode mostrar",
+   "itens": [
+    "Um prisma triangular pode ser cortado em 3 pirâmides de mesmo volume (pelo princípio de Cavalieri). Por isso a pirâmide tem um terço do volume do prisma de mesma base e altura.",
+    "Um experimento simples confirma: são necessários 3 copos cônicos cheios de água para encher um copo cilíndrico de mesma base e mesma altura.",
+    "No cone de raio r e altura h: V = pi x r² x h ÷ 3.",
+    "No cone reto, a geratriz g (a \"linha inclinada\" da superfície) vale g = √(h² + r²), e a área lateral é pi x r x g."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Fórmulas",
+   "cab": [
+    "Sólido",
+    "Volume",
+    "Observação"
+   ],
+   "linhas": [
+    [
+     "Prisma ou cilindro",
+     "Ab x h",
+     "mesma base e altura"
+    ],
+    [
+     "Pirâmide ou cone",
+     "Ab x h ÷ 3",
+     "um terço do anterior"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o volume de uma pirâmide de base quadrada com lado 6 m e altura 10 m?",
+   "alternativas": [
+    "360 m³",
+    "120 m³",
+    "60 m³",
+    "200 m³"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o volume de um cone de raio 3 cm e altura 4 cm? Use pi = 3,14.",
+   "linha": true,
+   "resposta": "3,14 x 9 x 4 ÷ 3 = 37,68 cm³"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a geratriz desse cone de raio 3 cm e altura 4 cm?",
+   "alternativas": [
+    "7 cm",
+    "12 cm",
+    "25 cm",
+    "5 cm"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área lateral desse cone?",
+   "linha": true,
+   "resposta": "3,14 x 3 x 5 = 47,1 cm²"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um prisma e uma pirâmide têm bases de mesma área e mesma altura. Quantas vezes o volume do prisma é maior?",
+   "alternativas": [
+    "3 vezes",
+    "2 vezes",
+    "4 vezes",
+    "São iguais"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas pilhas com as mesmas 20 moedas, uma reta e outra inclinada, têm volumes:",
+   "alternativas": [
+    "diferentes, porque a inclinada é mais alta",
+    "diferentes, porque a reta ocupa menos espaço",
+    "impossíveis de comparar",
+    "iguais, pelo princípio de Cavalieri"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pirâmide quadrangular regular tem aresta da base de 6 cm e altura de 4 cm. Calcule o apótema (altura de cada face triangular) e a área lateral.",
+   "linha": true,
+   "resposta": "Apótema: √(4² + 3²) = 5 cm. Área lateral: 4 x (6 x 5 ÷ 2) = 60 cm²."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um funil cônico tem raio de 6 cm e altura de 10 cm. Qual é, aproximadamente, a sua capacidade?",
+   "alternativas": [
+    "3,8 litros",
+    "0,38 litro",
+    "1,13 litro",
+    "0,12 litro"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma casquinha de sorvete em forma de cone tem raio de 3 cm e altura de 12 cm. Qual é o seu volume?",
+   "linha": true,
+   "resposta": "3,14 x 9 x 12 ÷ 3 = 113,04 cm³"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma barraca tem a forma de pirâmide de base quadrada com 4 m de lado e 3 m de altura. Qual é o volume de ar dentro dela?",
+   "linha": true,
+   "resposta": "16 x 3 ÷ 3 = 16 m³"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique, com suas palavras, o princípio de Cavalieri e dê um exemplo de como ele pode ser usado.",
+   "linhas": 3,
+   "resposta": "Se dois sólidos têm a mesma altura e, em cada nível, cortes com a mesma área, eles têm o mesmo volume. Exemplo: uma pilha reta e uma pilha inclinada das mesmas folhas de papel têm o mesmo volume."
+  }
+ ]
+}

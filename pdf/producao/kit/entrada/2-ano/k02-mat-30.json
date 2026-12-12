@@ -1,0 +1,241 @@
+{
+ "id": "k02-mat-30",
+ "colecao": "Kit de atividades",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2º ano",
+ "titulo": "Tabelas e gráficos de colunas",
+ "resumo": "Ler e comparar dados de pesquisas em tabelas simples, tabelas de dupla entrada e gráficos de colunas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF02MA22",
+  "EF02MA23"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma PESQUISA junta as respostas de várias pessoas. Organizamos as respostas em TABELAS e em GRÁFICOS DE COLUNAS. No gráfico, cada coluna mostra uma resposta: quanto mais alta a coluna, mais pessoas escolheram aquela resposta. Exemplo: se a coluna da manga é a mais alta, a manga foi a fruta mais escolhida."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Gráfico de colunas: fruta preferida da turma (cada X é um voto)",
+   "cab": [
+    "Votos",
+    "Banana",
+    "Maçã",
+    "Manga",
+    "Uva"
+   ],
+   "linhas": [
+    [
+     "9",
+     "",
+     "",
+     "X",
+     ""
+    ],
+    [
+     "8",
+     "X",
+     "",
+     "X",
+     ""
+    ],
+    [
+     "7",
+     "X",
+     "",
+     "X",
+     ""
+    ],
+    [
+     "6",
+     "X",
+     "X",
+     "X",
+     ""
+    ],
+    [
+     "5",
+     "X",
+     "X",
+     "X",
+     ""
+    ],
+    [
+     "4",
+     "X",
+     "X",
+     "X",
+     "X"
+    ],
+    [
+     "3",
+     "X",
+     "X",
+     "X",
+     "X"
+    ],
+    [
+     "2",
+     "X",
+     "X",
+     "X",
+     "X"
+    ],
+    [
+     "1",
+     "X",
+     "X",
+     "X",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Brincadeira preferida no recreio",
+   "cab": [
+    "Brincadeira",
+    "Meninas",
+    "Meninos"
+   ],
+   "linhas": [
+    [
+     "Pega-pega",
+     "5",
+     "7"
+    ],
+    [
+     "Amarelinha",
+     "6",
+     "2"
+    ],
+    [
+     "Futebol",
+     "3",
+     "6"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "No gráfico, qual fruta teve MAIS votos?",
+   "alternativas": [
+    "Banana",
+    "Manga",
+    "Uva"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual fruta teve MENOS votos?",
+   "alternativas": [
+    "Maçã",
+    "Banana",
+    "Uva"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas crianças votaram em banana?",
+   "linha": true,
+   "resposta": "8 crianças"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas crianças votaram ao todo?",
+   "linha": true,
+   "resposta": "27 crianças"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos votos a manga teve a mais que a uva?",
+   "linha": true,
+   "resposta": "5 votos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais duas frutas, juntas, tiveram 14 votos?",
+   "alternativas": [
+    "Manga e uva",
+    "Banana e maçã",
+    "Maçã e uva"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na tabela das brincadeiras, quantas meninas preferem amarelinha?",
+   "alternativas": [
+    "2",
+    "3",
+    "6"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos meninos preferem futebol?",
+   "linha": true,
+   "resposta": "6 meninos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual brincadeira os meninos mais escolheram?",
+   "alternativas": [
+    "Pega-pega",
+    "Amarelinha",
+    "Futebol"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas crianças, entre meninas e meninos, preferem pega-pega?",
+   "linha": true,
+   "resposta": "12 crianças"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas meninas responderam à pesquisa das brincadeiras?",
+   "alternativas": [
+    "15",
+    "14",
+    "29"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos meninos responderam à pesquisa das brincadeiras?",
+   "linha": true,
+   "resposta": "15 meninos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um gráfico de colunas, a altura de cada coluna mostra:",
+   "alternativas": [
+    "a quantidade de votos",
+    "a cor da resposta",
+    "o nome de quem votou"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual brincadeira a diferença entre meninas e meninos é maior? Explique com números.",
+   "linhas": 2,
+   "resposta": "Na amarelinha: 6 meninas e 2 meninos, uma diferença de 4. No pega-pega a diferença é 2 e no futebol é 3."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Faça uma pesquisa com 10 colegas sobre a cor preferida deles e organize as respostas em uma tabela.",
+   "linhas": 4,
+   "resposta": "Resposta pessoal. A tabela deve ter as cores e a quantidade de votos, e a soma dos votos deve dar 10."
+  }
+ ]
+}

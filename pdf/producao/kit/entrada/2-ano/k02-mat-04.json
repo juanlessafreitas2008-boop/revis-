@@ -1,0 +1,138 @@
+{
+ "id": "k02-mat-04",
+ "colecao": "Kit de atividades",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2º ano",
+ "titulo": "Maior, menor e em ordem",
+ "resumo": "Comparar números até 999 usando os sinais maior que e menor que, e colocá-los em ordem.",
+ "tipo": "lista",
+ "bncc": [
+  "EF02MA01"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para comparar dois números, olhamos primeiro a casa de MAIOR valor. Exemplo: 352 e 325. As centenas são iguais (3). Então comparamos as dezenas: 5 é maior que 2. Logo, 352 é MAIOR que 325. Escrevemos 352 > 325. O sinal > quer dizer MAIOR QUE e o sinal < quer dizer MENOR QUE. A boca aberta do sinal fica sempre virada para o número maior."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número é maior: 47 ou 74?",
+   "alternativas": [
+    "47",
+    "74",
+    "São iguais"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com > ou <: 58 ___ 85",
+   "linha": true,
+   "resposta": "<"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com > ou <: 120 ___ 102",
+   "linha": true,
+   "resposta": ">"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com > ou <: 99 ___ 100",
+   "linha": true,
+   "resposta": "<"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o MENOR número?",
+   "alternativas": [
+    "310",
+    "301",
+    "130"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o MAIOR número?",
+   "alternativas": [
+    "768",
+    "687",
+    "678"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva em ordem CRESCENTE, do menor para o maior: 45, 12, 89, 30.",
+   "linha": true,
+   "resposta": "12, 30, 45, 89"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva em ordem DECRESCENTE, do maior para o menor: 250, 520, 205, 502.",
+   "linha": true,
+   "resposta": "520, 502, 250, 205"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase está CERTA?",
+   "alternativas": [
+    "36 > 63",
+    "210 < 201",
+    "450 > 405"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número fica ENTRE 59 e 61?",
+   "alternativas": [
+    "58",
+    "60",
+    "62"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Bia tem 148 figurinhas, Caio tem 184 e Davi tem 141. Quem tem MAIS figurinhas?",
+   "alternativas": [
+    "Bia",
+    "Davi",
+    "Caio"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "No problema anterior, quem tem MENOS figurinhas?",
+   "linha": true,
+   "resposta": "Davi, com 141 figurinhas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número é maior que 300 e menor que 310?",
+   "alternativas": [
+    "305",
+    "299",
+    "315"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva todos os números maiores que 95 e menores que 100.",
+   "linha": true,
+   "resposta": "96, 97, 98, 99"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lia disse que 98 é maior que 102, porque 9 é maior que 1. Ela está certa? Explique.",
+   "linhas": 2,
+   "resposta": "Não. O 102 tem três algarismos, tem 1 centena, e o 98 tem só dois algarismos. Então 102 é maior que 98."
+  }
+ ]
+}

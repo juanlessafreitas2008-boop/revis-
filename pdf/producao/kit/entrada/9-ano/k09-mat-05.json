@@ -1,0 +1,177 @@
+{
+ "id": "k09-mat-05",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Medidas do muito grande, do muito pequeno e da informática",
+ "resumo": "Usar ano-luz, unidade astronômica, micrômetro, nanômetro e as unidades de armazenamento de dados em problemas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09MA18",
+  "EF09MA04"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para distâncias enormes, o metro e o quilômetro ficam pequenos demais. A unidade astronômica (UA) é a distância média da Terra ao Sol, cerca de 1,5 · 10⁸ km. O ano-luz é a distância que a luz percorre em um ano, cerca de 9,5 · 10¹² km. Para coisas minúsculas usamos o micrômetro (1 µm = 10⁻⁶ m) e o nanômetro (1 nm = 10⁻⁹ m). Na informática, 1 byte tem 8 bits, e é comum usar 1 KB = 1 024 bytes, 1 MB = 1 024 KB e 1 GB = 1 024 MB. Exemplo: 2 GB = 2 · 1 024 = 2 048 MB."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Unidades e seus valores",
+   "cab": [
+    "Unidade",
+    "Valor aproximado",
+    "Uso"
+   ],
+   "linhas": [
+    [
+     "Ano-luz",
+     "9,5 · 10¹² km",
+     "Distância entre estrelas"
+    ],
+    [
+     "Unidade astronômica (UA)",
+     "1,5 · 10⁸ km",
+     "Distâncias no Sistema Solar"
+    ],
+    [
+     "Micrômetro (µm)",
+     "10⁻⁶ m",
+     "Células"
+    ],
+    [
+     "Nanômetro (nm)",
+     "10⁻⁹ m",
+     "Vírus e moléculas"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto vale 1 nanômetro em metros?",
+   "alternativas": [
+    "10⁻³ m",
+    "10⁻⁶ m",
+    "10⁻⁹ m",
+    "10⁹ m"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto vale 1 micrômetro em metros? Use potência de 10.",
+   "linha": true,
+   "resposta": "10⁻⁶ m"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A unidade astronômica vale cerca de 150 milhões de quilômetros. Em notação científica:",
+   "alternativas": [
+    "1,5 · 10⁶ km",
+    "1,5 · 10⁸ km",
+    "15 · 10⁸ km",
+    "1,5 · 10⁹ km"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ano-luz é uma unidade de:",
+   "alternativas": [
+    "tempo",
+    "velocidade",
+    "distância",
+    "massa"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual unidade é a mais adequada para indicar a distância entre duas estrelas?",
+   "alternativas": [
+    "Ano-luz",
+    "Quilômetro",
+    "Micrômetro",
+    "Unidade astronômica"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual unidade é a mais adequada para medir a espessura de um fio de cabelo?",
+   "alternativas": [
+    "Quilômetro",
+    "Metro",
+    "Micrômetro",
+    "Ano-luz"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando 1 GB = 1 024 MB, quantos megabytes há em 4 GB?",
+   "linha": true,
+   "resposta": "4 096 MB"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um pen drive de 16 GB vai receber vídeos de 512 MB cada. Quantos vídeos cabem nele, no máximo? (Use 1 GB = 1 024 MB.)",
+   "linha": true,
+   "resposta": "32 vídeos (16 · 1 024 = 16 384 MB; 16 384 : 512 = 32)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos bits há em 3 bytes?",
+   "linha": true,
+   "resposta": "24 bits"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Transforme 2 500 nm em micrômetros.",
+   "linha": true,
+   "resposta": "2,5 µm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma célula imaginária mede 0,000 02 m. Quanto ela mede em micrômetros?",
+   "linha": true,
+   "resposta": "20 µm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um arquivo de 300 MB é baixado a uma velocidade de 10 MB por segundo. Quanto tempo leva o download?",
+   "alternativas": [
+    "3 segundos",
+    "30 segundos",
+    "300 segundos",
+    "3 000 segundos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Mercúrio fica a cerca de 0,4 UA do Sol. Usando 1 UA = 1,5 · 10⁸ km, essa distância é de aproximadamente:",
+   "alternativas": [
+    "6 · 10⁷ km",
+    "6 · 10⁸ km",
+    "4 · 10⁸ km",
+    "1,9 · 10⁸ km"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma estrela imaginária está a 4 anos-luz da Terra. Usando 1 ano-luz = 9,5 · 10¹² km, qual é essa distância em quilômetros?",
+   "linha": true,
+   "resposta": "3,8 · 10¹³ km"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os cientistas preferem usar ano-luz e nanômetro, em vez de escrever tudo em metros?",
+   "linhas": 2,
+   "resposta": "Porque, em metros, as distâncias astronômicas e os tamanhos microscópicos teriam muitos zeros ou muitas casas decimais. Unidades adequadas deixam os números mais fáceis de ler, comparar e calcular."
+  }
+ ]
+}

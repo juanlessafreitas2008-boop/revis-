@@ -1,0 +1,177 @@
+{
+ "id": "k06-por-24",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Português",
+ "faixa": "Português · 6º ano",
+ "titulo": "Ortografia e pontuação na revisão do texto",
+ "resumo": "Revisar textos corrigindo dúvidas frequentes de ortografia e usando vírgula, ponto e outros sinais de forma adequada.",
+ "tipo": "lista",
+ "bncc": [
+  "EF67LP32",
+  "EF67LP33"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Revisar é reler o próprio texto para corrigir e melhorar. Duas atenções importantes: a ortografia e a pontuação. Algumas dúvidas comuns: \"mas\" indica oposição e \"mais\" indica quantidade; \"mal\" é o contrário de \"bem\" e \"mau\" é o contrário de \"bom\"; \"por que\" aparece em perguntas e \"porque\" em respostas. A vírgula separa itens de uma enumeração (\"comprei pão, leite e frutas\"), isola o vocativo (\"Ana, venha cá\") e separa o aposto (\"Recife, capital de Pernambuco, é banhada pelo mar\")."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Dúvidas frequentes",
+   "cab": [
+    "Palavra",
+    "Uso",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "mas / mais",
+     "oposição / quantidade",
+     "Quis ir, mas choveu. / Quero mais suco."
+    ],
+    [
+     "mal / mau",
+     "contrário de bem / contrário de bom",
+     "Dormi mal. / Ele não é mau."
+    ],
+    [
+     "por que / porque",
+     "pergunta / explicação",
+     "Por que saiu? Porque estava cansado."
+    ],
+    [
+     "há / a",
+     "tempo passado / tempo futuro ou distância",
+     "Cheguei há dez minutos. / Daqui a dez minutos."
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com \"mas\" ou \"mais\": \"Estudei bastante, ______ ainda tenho dúvidas.\"",
+   "linha": true,
+   "resposta": "mas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com \"mas\" ou \"mais\": \"Preciso de ______ tempo para terminar.\"",
+   "linha": true,
+   "resposta": "mais"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase está correta?",
+   "alternativas": [
+    "O lobo mal assustou os porquinhos.",
+    "O lobo mau dormiu mau.",
+    "O lobo mal dormiu mau.",
+    "O lobo mau assustou os porquinhos."
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase está correta?",
+   "alternativas": [
+    "Porque você chegou tarde?",
+    "Por que você chegou tarde?",
+    "Por quê você chegou tarde?",
+    "Porquê você chegou tarde?"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com \"há\" ou \"a\": \"Moro nesta cidade ______ cinco anos.\"",
+   "linha": true,
+   "resposta": "há"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra está escrita corretamente?",
+   "alternativas": [
+    "excessão",
+    "exceção",
+    "eceção",
+    "esseção"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual grupo está todo escrito corretamente?",
+   "alternativas": [
+    "xuva, chícara, enchada",
+    "chuva, chícara, enxada",
+    "xuva, xícara, enchada",
+    "chuva, xícara, enxada"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra se escreve com Z?",
+   "alternativas": [
+    "bele_a",
+    "ca_a (moradia)",
+    "pesqui_a",
+    "atrá_"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual frase a vírgula separa um vocativo?",
+   "alternativas": [
+    "Comprei maçã, uva e pera.",
+    "São Paulo, a maior cidade do país, é agitada.",
+    "Pedro, feche a porta, por favor.",
+    "Choveu, mas saímos."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pontue a frase com vírgulas: \"Na mochila eu levo caderno lápis borracha e régua.\"",
+   "linhas": 2,
+   "resposta": "\"Na mochila, eu levo caderno, lápis, borracha e régua.\" (a vírgula depois de \"mochila\" é opcional)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Coloque vírgulas para isolar o aposto: \"Clarice a nova aluna veio do Pará.\"",
+   "linhas": 2,
+   "resposta": "\"Clarice, a nova aluna, veio do Pará.\""
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual sinal de pontuação é mais adequado no fim de \"Que surpresa maravilhosa\"?",
+   "alternativas": [
+    "Ponto de interrogação",
+    "Vírgula",
+    "Dois-pontos",
+    "Ponto de exclamação"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que sinal de pontuação usamos antes de uma enumeração anunciada, como em \"Traga três coisas ___ lanche, garrafa de água e boné\"?",
+   "linha": true,
+   "resposta": "Dois-pontos (:)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique a diferença de sentido: \"Não, quero sair\" e \"Não quero sair\".",
+   "linhas": 2,
+   "resposta": "Na primeira, a pessoa recusa algo e diz que quer sair. Na segunda, a pessoa diz que não quer sair. A vírgula muda o sentido."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Revise o bilhete, corrigindo ortografia e pontuação: \"Mãe fui na casa da Júlia mas volto as seis. Porque a gente vai fazer o trabalho de ciencias.\"",
+   "linhas": 3,
+   "resposta": "Exemplo: \"Mãe, fui à casa da Júlia, mas volto às seis, porque a gente vai fazer o trabalho de Ciências.\""
+  }
+ ]
+}

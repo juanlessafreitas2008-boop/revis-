@@ -1,0 +1,187 @@
+{
+ "id": "k12-por-21",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Português",
+ "faixa": "Português · 3ª série EM",
+ "titulo": "Regência de verbos difíceis e pronome relativo com preposição",
+ "resumo": "Usar corretamente verbos de regência variável (assistir, visar, aspirar, preferir, implicar, chegar) e pronomes relativos precedidos de preposição.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13LP08",
+  "EM13LP15"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Regência é a relação entre um verbo (ou nome) e seus complementos: alguns pedem preposição, outros não, e há verbos que mudam de sentido conforme a regência. Exemplo: “assistir a” significa ver (“Assisti ao filme”), mas “assistir” sem preposição significa ajudar (“O médico assistiu o paciente”). Quando um verbo pede preposição e aparece numa oração com pronome relativo, a preposição vai antes do pronome: “O filme a que assisti era ótimo” (quem assiste, assiste a algo)."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Verbos que caem na prova",
+   "cab": [
+    "Verbo",
+    "Sentido e regência",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "assistir",
+     "ver: assistir a / ajudar: assistir alguém",
+     "Assistimos ao jogo."
+    ],
+    [
+     "visar",
+     "pretender: visar a / mirar ou dar visto: visar algo",
+     "O projeto visa à inclusão."
+    ],
+    [
+     "aspirar",
+     "desejar: aspirar a / respirar: aspirar algo",
+     "Ela aspira a uma vaga."
+    ],
+    [
+     "preferir",
+     "preferir uma coisa a outra (sem “mais” e sem “do que”)",
+     "Prefiro ler a assistir à TV."
+    ],
+    [
+     "implicar",
+     "acarretar: implicar algo (sem “em”)",
+     "A decisão implica riscos."
+    ],
+    [
+     "chegar, ir",
+     "chegar a, ir a (lugar)",
+     "Cheguei à escola cedo."
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase está de acordo com a norma-padrão?",
+   "alternativas": [
+    "Assisti o filme ontem.",
+    "Assisti com o filme ontem.",
+    "Assisti no filme ontem.",
+    "Assisti ao filme ontem."
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "“O enfermeiro assistiu o paciente durante a noite.” Nesse caso, “assistir” significa:",
+   "alternativas": [
+    "ver",
+    "pertencer",
+    "morar",
+    "ajudar, dar assistência"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Corrija, se necessário: “Prefiro mais estudar de manhã do que à noite.”",
+   "linha": true,
+   "resposta": "“Prefiro estudar de manhã a estudar à noite.”"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase está correta?",
+   "alternativas": [
+    "A mudança implica em novos gastos.",
+    "A mudança implica de novos gastos.",
+    "A mudança implica para novos gastos.",
+    "A mudança implica novos gastos."
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com a preposição adequada: “O jovem aspira ____ uma carreira na medicina.”",
+   "linha": true,
+   "resposta": "a (aspira a uma carreira)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "“O programa visa à redução da evasão escolar.” O acento grave em “à” aparece porque:",
+   "alternativas": [
+    "todo verbo leva crase",
+    "“visar”, no sentido de pretender, pede a preposição “a”, que se funde com o artigo “a”",
+    "“redução” é palavra masculina",
+    "é um erro de digitação"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique a diferença de sentido entre “O atirador visou o alvo” e “O plano visa ao lucro”.",
+   "linhas": 2,
+   "resposta": "Na primeira frase, “visar” significa mirar e não tem preposição. Na segunda, significa ter como objetivo e pede a preposição “a”."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: “Este é o cargo ____ ela aspira.”",
+   "alternativas": [
+    "que",
+    "de que",
+    "a que",
+    "em que"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: “Esta é a cidade ____ mais gosto.” (quem gosta, gosta de algo)",
+   "alternativas": [
+    "que",
+    "de que",
+    "a que",
+    "com que"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Corrija, se necessário: “O livro que te falei está esgotado.”",
+   "linha": true,
+   "resposta": "“O livro de que te falei está esgotado.” (quem fala, fala de algo)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase usa “cujo” corretamente?",
+   "alternativas": [
+    "O autor cujo o livro li ganhou um prêmio.",
+    "O autor cujo que livro li ganhou um prêmio.",
+    "O autor que o livro dele li ganhou um prêmio.",
+    "O autor cujo livro li ganhou um prêmio."
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Corrija, se necessário: “Cheguei em casa tarde.” (norma-padrão escrita)",
+   "linha": true,
+   "resposta": "“Cheguei a casa tarde.” (na norma-padrão, “chegar” pede a preposição “a”; antes de “casa” sem determinante não há crase)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Reescreva unindo as frases com pronome relativo e a preposição adequada: “Este é o filme. Todos assistiram ao filme.”",
+   "linhas": 2,
+   "resposta": "“Este é o filme a que todos assistiram.”"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Revise o trecho de redação: “A medida implica em gastos, mas visa a melhoria do transporte, que a população tanto aspira.”",
+   "linhas": 3,
+   "resposta": "“A medida implica gastos, mas visa à melhoria do transporte, a que a população tanto aspira.”"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma frase com “preferir” na norma-padrão, comparando duas atividades de que você gosta.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Ex.: “Prefiro jogar futebol a nadar.”"
+  }
+ ]
+}

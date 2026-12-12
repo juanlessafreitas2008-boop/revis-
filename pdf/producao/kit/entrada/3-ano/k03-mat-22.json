@@ -1,0 +1,194 @@
+{
+ "id": "k03-mat-22",
+ "colecao": "Kit de atividades",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Figuras planas: lados e vértices",
+ "resumo": "Classificar triângulos, quadrados, retângulos, trapézios e paralelogramos pelos lados e vértices.",
+ "tipo": "lista",
+ "bncc": [
+  "EF03MA15"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Figuras planas são figuras achatadas, que cabem inteiras numa folha de papel. Os lados são as linhas retas que formam a figura, e os vértices são os pontos onde dois lados se encontram. O triângulo tem 3 lados e 3 vértices. O quadrado tem 4 lados do mesmo tamanho. No retângulo, os lados que ficam um de frente para o outro têm o mesmo tamanho. Lados paralelos seguem lado a lado sem nunca se encontrar, como os trilhos de um trem."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Figuras planas",
+   "cab": [
+    "Figura",
+    "Lados",
+    "Vértices",
+    "Característica"
+   ],
+   "linhas": [
+    [
+     "Triângulo",
+     "3",
+     "3",
+     "Três lados"
+    ],
+    [
+     "Quadrado",
+     "4",
+     "4",
+     "Quatro lados iguais e cantos retos"
+    ],
+    [
+     "Retângulo",
+     "4",
+     "4",
+     "Lados opostos iguais e cantos retos"
+    ],
+    [
+     "Trapézio",
+     "4",
+     "4",
+     "Apenas um par de lados paralelos"
+    ],
+    [
+     "Paralelogramo",
+     "4",
+     "4",
+     "Dois pares de lados paralelos"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos lados tem um triângulo?",
+   "linha": true,
+   "resposta": "3 lados"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos vértices tem um retângulo?",
+   "linha": true,
+   "resposta": "4 vértices"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual figura tem 4 lados do mesmo tamanho e cantos retos?",
+   "alternativas": [
+    "Triângulo",
+    "Trapézio",
+    "Quadrado",
+    "Círculo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual figura tem apenas um par de lados paralelos?",
+   "alternativas": [
+    "Trapézio",
+    "Quadrado",
+    "Retângulo",
+    "Paralelogramo"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual figura não tem lados retos nem vértices?",
+   "alternativas": [
+    "Triângulo",
+    "Quadrado",
+    "Trapézio",
+    "Círculo"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos lados há, ao todo, em 2 triângulos e 1 quadrado?",
+   "linha": true,
+   "resposta": "10 lados (3 + 3 + 4)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma figura tem 4 cantos retos, 2 lados compridos e 2 lados curtos. Que figura é?",
+   "alternativas": [
+    "Quadrado",
+    "Retângulo",
+    "Triângulo",
+    "Trapézio"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marque as figuras que têm 4 lados.",
+   "itens": [
+    "Triângulo",
+    "Quadrado",
+    "Retângulo",
+    "Círculo",
+    "Trapézio",
+    "Paralelogramo"
+   ],
+   "resposta": "Quadrado, retângulo, trapézio e paralelogramo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um lado de um quadrado mede 5 cm. Quanto medem os outros lados?",
+   "linha": true,
+   "resposta": "5 cm cada um."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um retângulo tem lados de 8 cm e 3 cm. Quanto mede a volta inteira desse retângulo?",
+   "linha": true,
+   "resposta": "22 cm (8 + 3 + 8 + 3)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A porta da sala de aula geralmente tem a forma de:",
+   "alternativas": [
+    "um retângulo",
+    "um triângulo",
+    "um círculo",
+    "um trapézio"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é o vértice de uma figura plana?",
+   "alternativas": [
+    "O lado mais comprido",
+    "O meio da figura",
+    "O ponto onde dois lados se encontram",
+    "Uma linha curva"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos vértices há, ao todo, em 3 triângulos?",
+   "linha": true,
+   "resposta": "9 vértices"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dobrando um quadrado ao meio, de um canto até o canto oposto, formamos:",
+   "alternativas": [
+    "2 quadrados",
+    "2 círculos",
+    "4 retângulos",
+    "2 triângulos"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença entre um quadrado e um retângulo de lados compridos e curtos?",
+   "linhas": 3,
+   "resposta": "Os dois têm 4 lados e 4 cantos retos. No quadrado, os 4 lados são iguais. No retângulo, os lados opostos são iguais, mas 2 são compridos e 2 são curtos."
+  }
+ ]
+}

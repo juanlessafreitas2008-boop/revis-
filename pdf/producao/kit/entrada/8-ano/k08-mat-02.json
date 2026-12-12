@@ -1,0 +1,166 @@
+{
+ "id": "k08-mat-02",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Notação científica: do muito grande ao muito pequeno",
+ "resumo": "Escrever números em notação científica e fazer multiplicações e divisões com eles.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF08MA01"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Notação científica é um jeito curto de escrever números muito grandes ou muito pequenos. O número fica na forma a · 10ⁿ, em que a é maior ou igual a 1 e menor que 10, e n é um número inteiro. Exemplo: 45 000 = 4,5 · 10⁴, porque a vírgula andou 4 casas para a esquerda. Já 0,0032 = 3,2 · 10⁻³, porque a vírgula andou 3 casas para a direita."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Como passar para a notação científica"
+  },
+  {
+   "t": "passos",
+   "titulo": "Passo a passo",
+   "itens": [
+    "Coloque a vírgula logo depois do primeiro algarismo diferente de zero.",
+    "Conte quantas casas a vírgula andou.",
+    "Se andou para a esquerda (número grande), o expoente é positivo.",
+    "Se andou para a direita (número pequeno), o expoente é negativo.",
+    "Confira: o número antes do 10 precisa estar entre 1 e 10 (o 10 não entra)."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Exemplos",
+   "cab": [
+    "Número",
+    "Notação científica"
+   ],
+   "linhas": [
+    [
+     "7 000 000",
+     "7 · 10⁶"
+    ],
+    [
+     "380 000",
+     "3,8 · 10⁵"
+    ],
+    [
+     "0,5",
+     "5 · 10⁻¹"
+    ],
+    [
+     "0,00027",
+     "2,7 · 10⁻⁴"
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Contas em notação científica",
+   "paragrafos": [
+    "Para multiplicar, multiplicamos os números da frente e somamos os expoentes das potências de 10: (2 · 10³) · (4 · 10⁵) = 8 · 10⁸.",
+    "Para dividir, dividimos os números da frente e subtraímos os expoentes: (6 · 10⁸) : (3 · 10²) = 2 · 10⁶.",
+    "Se o número da frente passar de 10, ajustamos: 20 · 10⁵ = 2 · 10¹ · 10⁵ = 2 · 10⁶."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número está escrito em notação científica?",
+   "alternativas": [
+    "3,7 · 10⁵",
+    "37 · 10⁴",
+    "0,37 · 10⁶",
+    "3,7 + 10⁵"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva 2 300 000 em notação científica.",
+   "linha": true,
+   "resposta": "2,3 · 10⁶"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a notação científica de 0,00051?",
+   "alternativas": [
+    "5,1 · 10⁴",
+    "5,1 · 10⁻⁴",
+    "51 · 10⁻⁵",
+    "5,1 · 10⁻³"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva 7,2 · 10³ na forma decimal comum.",
+   "linha": true,
+   "resposta": "7 200"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O número 4 · 10⁻² é igual a:",
+   "alternativas": [
+    "0,4",
+    "400",
+    "0,04",
+    "0,004"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A distância média entre a Terra e o Sol é de cerca de 150 000 000 km. Escreva esse número em notação científica.",
+   "linha": true,
+   "resposta": "1,5 · 10⁸ km"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o resultado de (3 · 10⁴) · (2 · 10⁵)?",
+   "alternativas": [
+    "6 · 10²⁰",
+    "5 · 10⁹",
+    "6 · 10⁹",
+    "6 · 10¹"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule e dê a resposta em notação científica: (8 · 10⁷) : (2 · 10³) =",
+   "linha": true,
+   "resposta": "4 · 10⁴"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O produto (5 · 10³) · (4 · 10²), escrito corretamente em notação científica, é:",
+   "alternativas": [
+    "20 · 10⁵",
+    "2 · 10⁵",
+    "2 · 10⁶",
+    "9 · 10⁵"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes números é o menor?",
+   "alternativas": [
+    "3 · 10⁻²",
+    "2 · 10¹",
+    "1,2 · 10⁻²",
+    "5 · 10⁻³"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "A luz percorre cerca de 3 · 10⁵ km por segundo e leva cerca de 500 segundos para chegar do Sol à Terra. Use a notação científica para calcular a distância percorrida.",
+   "linhas": 3,
+   "resposta": "3 · 10⁵ · 5 · 10² = 15 · 10⁷ = 1,5 · 10⁸ km."
+  }
+ ]
+}

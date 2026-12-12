@@ -1,0 +1,185 @@
+{
+ "id": "k10-por-15",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Português",
+ "faixa": "Português · 1ª série EM",
+ "titulo": "Acentuação gráfica sem mistério",
+ "resumo": "Aplicar as regras de acentuação das oxítonas, paroxítonas, proparoxítonas, monossílabos e hiatos, de acordo com o Acordo Ortográfico.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13LP15"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para acentuar, primeiro descubra a sílaba tônica (a mais forte). Pela posição dela, a palavra é oxítona (última sílaba: café), paroxítona (penúltima: fácil) ou proparoxítona (antepenúltima: lâmpada). Todas as proparoxítonas são acentuadas. As oxítonas levam acento quando terminam em a, e, o (seguidos ou não de s), em e ens: sofá, você, avô, também, parabéns. As paroxítonas levam acento em terminações como l, n, r, x, ps, ã, ão, i, us, um e ditongo: amável, hífen, açúcar, tórax, órfã, júri, vírus, álbum, história."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Outras regras",
+   "cab": [
+    "Regra",
+    "Exemplos"
+   ],
+   "linhas": [
+    [
+     "Monossílabos tônicos terminados em a, e, o (s)",
+     "pá, pé, pó, mês"
+    ],
+    [
+     "I e U tônicos sozinhos na sílaba (hiato)",
+     "saída, baú, juíza"
+    ],
+    [
+     "Ditongos abertos éi, ói, éu em oxítonas",
+     "papéis, herói, chapéu"
+    ],
+    [
+     "Sem acento depois do Acordo",
+     "ideia, heroico, assembleia, voo, enjoo"
+    ],
+    [
+     "Acento diferencial",
+     "pôr (verbo) e por (preposição); pôde (passado) e pode (presente)"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra é proparoxítona?",
+   "alternativas": [
+    "café",
+    "fácil",
+    "médico",
+    "parede"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que “sofá” tem acento?",
+   "alternativas": [
+    "É oxítona terminada em a",
+    "É paroxítona terminada em a",
+    "É proparoxítona",
+    "Tem hiato"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra está acentuada corretamente segundo o Acordo Ortográfico?",
+   "alternativas": [
+    "idéia",
+    "heróico",
+    "ideia",
+    "assembléia"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que “fácil” é acentuada?",
+   "linha": true,
+   "resposta": "Porque é paroxítona terminada em l."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas paroxítonas NÃO deve receber acento?",
+   "alternativas": [
+    "açúcar",
+    "caneta",
+    "vírus",
+    "álbum"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Acentue, se necessário: “ultimo”, “parabens”, “mesa”.",
+   "linha": true,
+   "resposta": "último, parabéns, mesa (sem acento)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em “saída”, o acento no “i” existe porque:",
+   "alternativas": [
+    "o i é tônico e forma hiato, sozinho na sílaba",
+    "é monossílabo",
+    "é oxítona",
+    "é proparoxítona"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete corretamente: “Ontem ele não ___ ir, mas hoje ele ___.”",
+   "alternativas": [
+    "pode, pôde",
+    "pôde, pode",
+    "pôde, pôde",
+    "pode, pode"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase usa corretamente “pôr” e “por”?",
+   "alternativas": [
+    "Vou por a mesa pôr você.",
+    "Vou pôr a mesa pôr você.",
+    "Vou pôr a mesa por você.",
+    "Vou por a mesa por você."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que “herói” tem acento e “heroico” não tem?",
+   "linha": true,
+   "resposta": "“Herói” é oxítona com ditongo aberto ói (mantém acento); “heroico” é paroxítona com ditongo oi, que perdeu o acento no Acordo Ortográfico."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra é oxítona e deve ser acentuada?",
+   "alternativas": [
+    "jacare",
+    "tatu",
+    "caju",
+    "anzol"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Classifique quanto à sílaba tônica: “lâmpada”, “café”, “mesa”.",
+   "linha": true,
+   "resposta": "lâmpada: proparoxítona; café: oxítona; mesa: paroxítona."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual alternativa tem só palavras corretamente acentuadas?",
+   "alternativas": [
+    "pé, avô, órfã",
+    "pê, avó, órfa",
+    "pe, avô, orfã",
+    "pé, ávo, órfã"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que “caneta” não tem acento, mas “hífen” tem, se as duas são paroxítonas.",
+   "linhas": 2,
+   "resposta": "Porque só se acentuam paroxítonas com certas terminações; “caneta” termina em a (não acentua), e “hífen” termina em n (acentua)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma frase com “têm” (plural) e outra com “tem” (singular).",
+   "linhas": 2,
+   "resposta": "Exemplo: Ela tem um irmão. Eles têm dois irmãos."
+  }
+ ]
+}

@@ -52,45 +52,53 @@
       })();
     </script>
     <script>
-      /* teste grátis: simulação com exemplos prontos (nada é gerado de verdade, não gasta IA).
-         As imagens e os PDFs só carregam depois do clique, uma página por vez. */
+      /* teste grátis: a pessoa escolhe uma das 3 revisões da escola (Português, Matemática, Alfabetização) tocando na folha.
+         Simulação com exemplos prontos (nada é gerado de verdade, não gasta IA). A foto grande, as páginas e os PDFs
+         só carregam depois do clique, uma página por vez. Para trocar um exemplo, mude a tabela EX (arquivos em exemplos/).
+         pronto: false = as páginas desse exemplo ainda não foram geradas pelo modelo de PDF (mostra só o aviso). */
       (function () {
         var box = document.getElementById('teste'); if (!box) return;
         var $ = function (id) { return document.getElementById(id); };
-        var ver = $('teste-ver'), foto = $('teste-foto'), passos = $('teste-passos'), res = $('teste-res'), img = $('teste-img'), nav = $('teste-nav');
+        var escolha = $('teste-escolha'), foto = $('teste-foto'), fotoImg = $('teste-foto-img'), passos = $('teste-passos'),
+            res = $('teste-res'), img = $('teste-img'), nav = $('teste-nav'), outro = $('teste-outro');
         var reduzido = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var PAGS = { personalizada: ['Página 1', '2', 'Gabarito'], simples: ['Página 1', '2'] };
+        var DESC = { personalizada: 'Com papel, ondas e a Nuvi. Bonita para imprimir colorida.', simples: 'No padrão ABNT, papel branco, pronta para a escola. Gasta pouca tinta.' };
         var EX = {
-          familia: {
-            tt: 'Revisão da escola, por foto', ss: 'Ciências · 5º ano · 8 questões', botao: 'Testar com esta foto',
-            passos: ['Lendo a foto da revisão', 'Reescrevendo com outras palavras', 'Conferindo com a BNCC (EF05CI02)', 'Montando os PDFs'],
-            arq: 'revisao', pdf: 'revisao-exemplo-', pags: { personalizada: ['Página 1', '2', 'Gabarito'], simples: ['Página 1', '2', 'Gabarito'] },
-            desc: { personalizada: 'Com papel, ondas e a Nuvi. Bonita para imprimir colorida.', simples: 'Papel branco, só com a Nuvi. Gasta pouca tinta.' }
+          portugues: {
+            ss: 'Português · 3º ano · 8 questões', alt: 'Foto de uma revisão de Português do 3º ano, impressa pela escola, em cima da mesa',
+            passos: ['Lendo a foto da revisão', 'Reescrevendo com outras palavras', 'Conferindo com a BNCC (EF03LP03, EF03LP08)', 'Montando os PDFs'],
+            pags: PAGS, pronto: true
           },
-          prof: {
-            tt: 'Plano de aula pronto', ss: 'Ciências · 5º ano · Ciclo da água num saco plástico', botao: 'Gerar o plano de aula',
-            passos: ['Escolhendo a habilidade da BNCC (EF05CI02)', 'Escrevendo objetivos e etapas', 'Revisando tempo e materiais', 'Montando os PDFs'],
-            arq: 'plano', pdf: 'plano-exemplo-', pags: { personalizada: ['Página 1'], simples: ['Página 1', '2'] },
-            desc: { personalizada: 'Visual da Revisô, com linha do tempo da aula. Para projetar ou imprimir colorido.', simples: 'Padrão ABNT: margens 3 e 2 cm, Arial 12, referência pela NBR 6023.' }
+          matematica: {
+            ss: 'Matemática · 4º ano · 8 questões', alt: 'Foto de uma revisão de Matemática do 4º ano, impressa pela escola, em cima da mesa',
+            passos: ['Lendo a foto da revisão', 'Trocando os números e as situações', 'Conferindo com a BNCC (EF04MA06, EF04MA07)', 'Montando os PDFs'],
+            pags: PAGS, pronto: true
+          },
+          alfabetizacao: {
+            ss: 'Alfabetização · 1º ano · 8 questões', alt: 'Foto de uma revisão de Alfabetização do 1º ano, impressa pela escola, em cima da mesa',
+            passos: ['Lendo a foto da revisão', 'Criando atividades de letras e sílabas', 'Conferindo com a BNCC (EF01LP06, EF01LP08)', 'Montando os PDFs'],
+            pags: PAGS, pronto: true
           }
         };
-        var q = 'familia', v = 'personalizada', pag = 1, timer = null, giro = null;
-        // (o exemplo do professor fica na seção de material de aula pronto)
+        var q = null, v = 'personalizada', pag = 1, timer = null, giro = null;
         function marcar(sel, attr, val) { box.querySelectorAll(sel).forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset[attr] === String(val))); }); }
         function inicio() {
           clearTimeout(timer); clearInterval(giro);
-          var ex = EX[q];
-          $('teste-tt').textContent = ex.tt; $('teste-ss').textContent = ex.ss; $('teste-ver-txt').textContent = ex.botao;
-          ver.hidden = false; passos.hidden = true; res.hidden = true; v = 'personalizada'; pag = 1;
-          foto.hidden = false; foto.classList.remove('lendo');
-          marcar('[data-q]', 'q', q);
+          q = null; v = 'personalizada'; pag = 1;
+          $('teste-ss').textContent = 'Toque numa folha para testar';
+          box.classList.remove('lp-ex--escolheu');
+          escolha.querySelectorAll('.lp-ex__op').forEach(function (b) { b.classList.remove('lp-ex__op--sai', 'lp-ex__op--vai'); });
+          escolha.hidden = false; foto.hidden = true; passos.hidden = true; res.hidden = true;
+          foto.classList.remove('lendo', 'lp-ex__foto--entra');
         }
         function mostrar() {
           var ex = EX[q], ps = ex.pags[v];
           if (pag > ps.length) pag = 1;
-          img.src = 'exemplos/' + ex.arq + '-' + v + '-' + pag + '.webp';
+          img.src = 'exemplos/teste-' + q + '-' + v + '-' + pag + '.webp';
           img.alt = ps[pag - 1] + ' do exemplo, versão ' + v;
-          $('teste-pdf').href = 'exemplos/' + ex.pdf + v + '.pdf';
-          $('teste-desc').textContent = ex.desc[v];
+          $('teste-pdf').href = 'exemplos/teste-' + q + '-' + v + '.pdf';
+          $('teste-desc').textContent = DESC[v];
           nav.innerHTML = '';
           ps.forEach(function (nome, i) {
             var b = document.createElement('button'); b.type = 'button'; b.dataset.p = i + 1; b.textContent = nome;
@@ -101,22 +109,45 @@
         }
         function gerar() {
           var ex = EX[q], i = 0;
-          ver.hidden = true; passos.hidden = false; passos.innerHTML = ''; foto.classList.add('lendo');
+          passos.hidden = false; passos.innerHTML = ''; foto.classList.add('lendo');
           ex.passos.forEach(function (t) { var li = document.createElement('li'); li.textContent = t; passos.appendChild(li); });
           var lis = passos.children;
           (function passo() {
             if (i > 0) lis[i - 1].className = 'feito';
             if (i < lis.length) { lis[i].className = 'agora'; i++; timer = setTimeout(passo, reduzido ? 0 : 650); return; }
-            passos.hidden = true; foto.hidden = true; foto.classList.remove('lendo'); res.hidden = false; mostrar();
+            passos.hidden = true; foto.classList.remove('lendo');
+            if (!ex.pronto) { res.hidden = true; $('teste-ss').textContent = ex.ss + ' · as páginas deste exemplo ainda vão ser geradas'; outro.hidden = false; return; }
+            foto.hidden = true; res.hidden = false; outro.hidden = false; mostrar();
             if (!reduzido) giro = setInterval(function () { v = v === 'personalizada' ? 'simples' : 'personalizada'; pag = 1; mostrar(); }, 5000);
             res.scrollIntoView({ behavior: reduzido ? 'auto' : 'smooth', block: 'nearest' });
           })();
         }
-        ver.addEventListener('click', gerar);
+        function escolher(b) {
+          if (q) return;
+          q = b.dataset.t; var ex = EX[q];
+          $('teste-ss').textContent = ex.ss;
+          fotoImg.alt = ex.alt;
+          fotoImg.src = 'exemplos/teste-' + q + '-foto.webp'; // a foto grande só baixa agora
+          box.classList.add('lp-ex--escolheu');
+          // animação: a folha escolhida sobe e cresce, as outras descem e somem; depois a foto aparece e a Nuvi lê
+          escolha.querySelectorAll('.lp-ex__op').forEach(function (o) { o.classList.add(o === b ? 'lp-ex__op--vai' : 'lp-ex__op--sai'); });
+          timer = setTimeout(function () {
+            escolha.hidden = true; foto.hidden = false;
+            if (!reduzido) { foto.classList.add('lp-ex__foto--entra'); void foto.offsetWidth; }
+            requestAnimationFrame(function () { foto.classList.remove('lp-ex__foto--entra'); });
+            foto.scrollIntoView({ behavior: reduzido ? 'auto' : 'smooth', block: 'nearest' });
+            timer = setTimeout(gerar, reduzido ? 0 : 450);
+          }, reduzido ? 0 : 420);
+        }
+        escolha.addEventListener('click', function (e) { var b = e.target.closest('.lp-ex__op'); if (b) escolher(b); });
+        outro.addEventListener('click', function () {
+          outro.hidden = true; inicio();
+          box.scrollIntoView({ behavior: reduzido ? 'auto' : 'smooth', block: 'nearest' });
+        });
         box.addEventListener('click', function (e) {
-          var b = e.target.closest('button'); if (!b || b === ver) return;
+          var b = e.target.closest('button'); if (!b || b === outro || b.classList.contains('lp-ex__op')) return;
           clearInterval(giro);
-                    if (b.dataset.v) { v = b.dataset.v; pag = 1; }
+          if (b.dataset.v) { v = b.dataset.v; pag = 1; }
           if (b.dataset.p) pag = +b.dataset.p;
           if (!res.hidden) mostrar();
         });

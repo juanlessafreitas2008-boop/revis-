@@ -1,0 +1,182 @@
+{
+ "id": "k08-mat-05",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Porcentagem: aumentos, descontos e juros simples",
+ "resumo": "Calcular porcentagens, aumentos e descontos com fator multiplicativo e resolver problemas de juros simples.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08MA04"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Porcentagem é uma razão com denominador 100: 15% = 15/100 = 0,15. Para calcular 15% de 80, fazemos 0,15 · 80 = 12. Em aumentos e descontos, o fator multiplicativo ajuda: um aumento de 20% multiplica o valor por 1,20, e um desconto de 15% multiplica por 0,85 (100% - 15%). Exemplo: uma camiseta de R$ 80,00 com 15% de desconto custa 80 · 0,85 = R$ 68,00."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Fatores multiplicativos",
+   "cab": [
+    "Situação",
+    "Conta",
+    "Fator"
+   ],
+   "linhas": [
+    [
+     "Aumento de 20%",
+     "100% + 20% = 120%",
+     "1,20"
+    ],
+    [
+     "Aumento de 5%",
+     "100% + 5% = 105%",
+     "1,05"
+    ],
+    [
+     "Desconto de 15%",
+     "100% - 15% = 85%",
+     "0,85"
+    ],
+    [
+     "Desconto de 30%",
+     "100% - 30% = 70%",
+     "0,70"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 25% de 360.",
+   "linha": true,
+   "resposta": "90"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 12% de 250?",
+   "alternativas": [
+    "30",
+    "12",
+    "25",
+    "300"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 3% de 1 500.",
+   "linha": true,
+   "resposta": "45"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um produto custa R$ 120,00 e está com 10% de desconto. Qual é o novo preço?",
+   "alternativas": [
+    "R$ 110,00",
+    "R$ 12,00",
+    "R$ 132,00",
+    "R$ 108,00"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um salário de R$ 2 400,00 teve aumento de 5%. Qual é o novo salário?",
+   "linha": true,
+   "resposta": "R$ 2 520,00"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o fator multiplicativo de um aumento de 35%?",
+   "alternativas": [
+    "0,35",
+    "0,65",
+    "35",
+    "1,35"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o fator multiplicativo de um desconto de 8%?",
+   "alternativas": [
+    "0,08",
+    "1,08",
+    "0,92",
+    "0,8"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma turma de 60 alunos, 18 vão à escola de bicicleta. Que porcentagem isso representa?",
+   "linha": true,
+   "resposta": "30%"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O preço de um caderno passou de R$ 50,00 para R$ 65,00. De quantos por cento foi o aumento?",
+   "alternativas": [
+    "15%",
+    "30%",
+    "65%",
+    "23%"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O preço de um tênis caiu de R$ 80,00 para R$ 60,00. De quantos por cento foi o desconto?",
+   "linha": true,
+   "resposta": "25%"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um produto teve aumento de 10% e, depois, desconto de 10%. Em relação ao preço inicial, o preço final ficou:",
+   "alternativas": [
+    "igual",
+    "1% maior",
+    "10% menor",
+    "1% menor"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana aplicou R$ 1 000,00 a juros simples de 2% ao mês durante 6 meses. Quanto ela recebeu de juros e qual foi o montante?",
+   "linha": true,
+   "resposta": "Juros de R$ 120,00 e montante de R$ 1 120,00."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um capital de R$ 500,00, aplicado a juros simples de 3% ao mês, rendeu R$ 60,00 de juros. Por quantos meses ficou aplicado?",
+   "alternativas": [
+    "4 meses",
+    "2 meses",
+    "3 meses",
+    "6 meses"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma pesquisa com 40 alunos, 14 disseram preferir vôlei. Qual é a porcentagem desses alunos?",
+   "linha": true,
+   "resposta": "35%"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A loja A vende uma bicicleta por R$ 200,00 com 15% de desconto. A loja B vende a mesma bicicleta por R$ 190,00 com 10% de desconto. Qual loja tem o menor preço final? Mostre as contas.",
+   "linhas": 3,
+   "resposta": "Loja A: 200 · 0,85 = R$ 170,00. Loja B: 190 · 0,90 = R$ 171,00. A loja A tem o menor preço."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique como calcular 15% de 80 de cabeça, usando 10% e 5%.",
+   "linhas": 2,
+   "resposta": "10% de 80 é 8, e 5% é a metade disso, 4. Somando, 15% de 80 é 12."
+  }
+ ]
+}

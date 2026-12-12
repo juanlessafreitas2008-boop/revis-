@@ -1,0 +1,164 @@
+{
+ "id": "k10-cie-20",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 1ª série EM",
+ "titulo": "Biologia: cadeias alimentares e ciclos da matéria",
+ "resumo": "Analisar cadeias e teias alimentares, o fluxo de energia e os ciclos do carbono, da água e do nitrogênio, avaliando os efeitos da ação humana.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT203",
+  "EM13CNT105"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Em um ecossistema, os produtores (como as plantas) fazem fotossíntese e produzem matéria orgânica. Os consumidores se alimentam de outros seres, e os decompositores (fungos e bactérias) transformam restos de seres mortos em nutrientes que voltam ao solo. A energia percorre a cadeia em um só sentido e diminui a cada nível, porque grande parte é gasta ou perdida como calor. Já a matéria circula: os mesmos átomos de carbono, nitrogênio e a água passam do ambiente para os seres vivos e voltam, nos ciclos biogeoquímicos."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Uma cadeia alimentar",
+   "cab": [
+    "Capim",
+    "Gafanhoto",
+    "Sapo",
+    "Cobra"
+   ],
+   "linhas": [
+    [
+     "produtor",
+     "consumidor primário",
+     "consumidor secundário",
+     "consumidor terciário"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na cadeia da tabela, quem é o produtor?",
+   "linha": true,
+   "resposta": "O capim."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na cadeia da tabela, quem é o consumidor secundário?",
+   "linha": true,
+   "resposta": "O sapo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o papel dos decompositores?",
+   "alternativas": [
+    "Produzir alimento pela fotossíntese",
+    "Decompor a matéria orgânica morta e devolver nutrientes ao ambiente",
+    "Caçar os consumidores",
+    "Absorver gás carbônico do ar"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que acontece com a energia ao longo de uma cadeia alimentar?",
+   "alternativas": [
+    "Aumenta a cada nível",
+    "Permanece igual",
+    "Volta para o produtor",
+    "Diminui a cada nível"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se os sapos da cadeia desaparecessem, o que tenderia a acontecer em seguida?",
+   "alternativas": [
+    "O capim aumentaria de imediato",
+    "As cobras aumentariam",
+    "Os gafanhotos aumentariam",
+    "Nada mudaria"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença entre cadeia alimentar e teia alimentar?",
+   "linha": true,
+   "resposta": "A cadeia é uma única sequência de quem come quem. A teia reúne várias cadeias interligadas de um ecossistema."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No ciclo do carbono, qual processo retira gás carbônico (CO₂) da atmosfera?",
+   "alternativas": [
+    "Respiração",
+    "Fotossíntese",
+    "Queima de combustíveis",
+    "Decomposição"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite dois processos que devolvem CO₂ para a atmosfera.",
+   "linha": true,
+   "resposta": "Dois entre: respiração, decomposição, queima de combustíveis e queimadas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "As bactérias que fixam o nitrogênio do ar e o tornam aproveitável pelas plantas vivem associadas às raízes de quais plantas?",
+   "alternativas": [
+    "Leguminosas, como feijão e soja",
+    "Cactos",
+    "Musgos",
+    "Samambaias"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que plantar feijão pode ajudar a enriquecer o solo?",
+   "linha": true,
+   "resposta": "Porque nas raízes do feijão vivem bactérias que fixam o nitrogênio do ar, deixando o solo mais rico em compostos de nitrogênio."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se chama a liberação de vapor de água pelas folhas das plantas, que faz parte do ciclo da água?",
+   "alternativas": [
+    "Condensação",
+    "Precipitação",
+    "Infiltração",
+    "Transpiração"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual gás tem a sua quantidade na atmosfera aumentada pela queima de combustíveis fósseis e intensifica o efeito estufa?",
+   "linha": true,
+   "resposta": "O gás carbônico (CO₂)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a pirâmide de energia de um ecossistema nunca fica invertida?",
+   "alternativas": [
+    "Porque os consumidores são sempre maiores",
+    "Porque há mais animais que plantas",
+    "Porque os decompositores ficam no topo",
+    "Porque a energia sempre diminui de um nível para o seguinte"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique dois efeitos do desmatamento sobre os ciclos do carbono e da água.",
+   "linhas": 3,
+   "resposta": "Carbono: há menos plantas fazendo fotossíntese, e as queimadas liberam CO₂, aumentando esse gás na atmosfera. Água: há menos transpiração, o que pode reduzir a umidade e as chuvas da região, e o solo fica mais exposto à erosão."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Proponha uma ação individual ou coletiva que ajude a diminuir o excesso de CO₂ na atmosfera e explique como ela funciona.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplos: reflorestar áreas degradadas (mais fotossíntese), usar transporte coletivo ou bicicleta (menos queima de combustíveis), evitar queimadas."
+  }
+ ]
+}

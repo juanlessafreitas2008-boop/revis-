@@ -47,9 +47,12 @@ main.lp > .fecho {
   left: 0;
   height: auto;
   opacity: 0.75;
-  will-change: transform;
   animation: lp-deriva var(--d, 90s) linear infinite;
   animation-delay: var(--a, 0s);
+}
+/* seção fora da tela: as nuvens param (classe posta pelo main.js) */
+.lp-ceu--parado .lp-n {
+  animation-play-state: paused;
 }
 
 @keyframes lp-deriva {
@@ -161,14 +164,13 @@ main.lp > .fecho {
 }
 
 .lp-vidro {
-  background: rgba(255, 250, 244, 0.55);
+  /* sem backdrop-filter: as nuvens andam atrás o tempo todo e o desfoque era refeito a cada quadro (travava) */
+  background: rgba(255, 250, 244, 0.8);
   border: 1px solid rgba(255, 255, 255, 0.75);
   border-radius: 26px;
   box-shadow:
     0 22px 50px rgba(84, 58, 90, 0.14),
     inset 0 1px 0 rgba(255, 255, 255, 0.8);
-  -webkit-backdrop-filter: blur(14px);
-  backdrop-filter: blur(14px);
 }
 
 /* como funciona */
@@ -185,6 +187,29 @@ main.lp > .fecho {
 .lp-extra .lp-n-p {
   width: auto;
   padding: 0 12px;
+}
+/* o que já existe no site, com as quantidades */
+.lp-qtd {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+.lp-passos .lp-qtd li {
+  padding: 0;
+  display: grid;
+  grid-template-columns: 3.6em minmax(0, 1fr);
+  gap: 10px;
+  align-items: baseline;
+  color: var(--cor-tinta-2);
+  line-height: 1.35;
+}
+.lp-qtd b {
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 1.05rem;
+  color: var(--cor-tinta);
 }
 @media (max-width: 1100px) and (min-width: 901px) {
   .lp-passos {
@@ -522,15 +547,32 @@ main.lp > .fecho {
   height: 8px;
   border-radius: 50%;
   background: #7fe7a0;
-  box-shadow: 0 0 0 0 rgba(127, 231, 160, 0.6);
+  position: relative;
+}
+/* pulso só com transform e opacity (box-shadow animado repintava a cada quadro) */
+.lp-lanc__ao i::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: rgba(127, 231, 160, 0.6);
   animation: lp-pulso 1.8s ease-out infinite;
 }
 @keyframes lp-pulso {
-  70% {
-    box-shadow: 0 0 0 8px rgba(127, 231, 160, 0);
+  0% {
+    transform: scale(1);
+    opacity: 1;
   }
+  70%,
   100% {
-    box-shadow: 0 0 0 0 rgba(127, 231, 160, 0);
+    transform: scale(3);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lp-lanc__ao i::after {
+    animation: none;
+    opacity: 0;
   }
 }
 .lp-aviso {
@@ -618,11 +660,9 @@ main.lp > .fecho {
   gap: 14px;
   padding: 28px;
   border-radius: 28px;
-  background: rgba(255, 250, 244, 0.62);
+  background: rgba(255, 250, 244, 0.84);
   border: 1px solid rgba(255, 255, 255, 0.8);
   box-shadow: 0 22px 50px rgba(84, 58, 90, 0.14);
-  -webkit-backdrop-filter: blur(14px);
-  backdrop-filter: blur(14px);
 }
 
 .lp-card header {
@@ -915,8 +955,17 @@ main.lp > .fecho {
   margin: 0;
   border-radius: 16px;
   overflow: hidden;
-  aspect-ratio: 720 / 600;
+  aspect-ratio: 720 / 960;
   box-shadow: 0 14px 30px rgba(60, 40, 30, 0.2);
+  transition:
+    transform 0.55s var(--suave),
+    opacity 0.45s ease;
+}
+/* a foto escolhida entra crescendo do tamanho do cartão */
+.lp-ex__foto--entra {
+  transform: scale(0.82) translateY(14px);
+  opacity: 0;
+  transition: none;
 }
 .lp-ex__foto[hidden] {
   display: none;
@@ -926,7 +975,7 @@ main.lp > .fecho {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 18%;
+  object-position: center top;
 }
 .lp-ex__foto figcaption {
   position: absolute;
@@ -959,6 +1008,142 @@ main.lp > .fecho {
   }
   to {
     transform: translateY(470%);
+  }
+}
+/* escolha da revisão do teste grátis: três folhas para tocar */
+.lp-ex__escolha {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.lp-ex__escolha[hidden] {
+  display: none;
+}
+.lp-ex__op {
+  font: inherit;
+  color: var(--cor-tinta);
+  display: grid;
+  gap: 8px;
+  padding: 8px 8px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 18px;
+  background: rgba(255, 252, 248, 0.92);
+  box-shadow: 0 10px 24px rgba(84, 58, 90, 0.12);
+  cursor: pointer;
+  text-align: left;
+  transition:
+    transform 0.42s var(--suave),
+    opacity 0.32s ease;
+}
+.lp-ex__mini {
+  display: block;
+  border-radius: 12px;
+  overflow: hidden;
+  aspect-ratio: 1;
+  background: #c9a57d;
+}
+.lp-ex__mini img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s var(--suave);
+}
+.lp-ex__opt {
+  display: grid;
+  line-height: 1.15;
+  padding: 0 4px;
+}
+.lp-ex__opt b {
+  font-size: 0.94rem;
+}
+.lp-ex__opt small {
+  font-family: var(--mono);
+  font-size: var(--t-micro);
+  color: var(--cor-tinta-2);
+}
+.lp-ex__opir {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  justify-self: start;
+  min-height: 32px;
+  padding: 0 12px;
+  margin: 0 4px;
+  border-radius: 999px;
+  background: var(--cor-tinta);
+  color: var(--cor-papel);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+.lp-ex__opir svg {
+  width: 13px;
+  height: 13px;
+}
+.lp-ex__op:focus-visible {
+  outline: 2px solid var(--cor-tinta);
+  outline-offset: 3px;
+}
+@media (hover: hover) {
+  .lp-ex__op:hover {
+    transform: translateY(-4px) rotate(-0.6deg);
+  }
+  .lp-ex__op:hover .lp-ex__mini img {
+    transform: scale(1.05);
+  }
+}
+/* animação da escolha: a folha escolhida sobe e cresce; as outras descem e somem */
+.lp-ex__op--vai {
+  transform: translateY(-10px) scale(1.06);
+  z-index: 1;
+}
+.lp-ex__op--sai {
+  transform: translateY(18px) scale(0.94);
+  opacity: 0;
+}
+.lp-ex__outro {
+  font: inherit;
+  justify-self: start;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(22, 33, 63, 0.25);
+  background: transparent;
+  color: var(--cor-tinta);
+  font-weight: 600;
+  cursor: pointer;
+}
+.lp-ex__outro[hidden] {
+  display: none;
+}
+/* telas menores: as três folhas em lista (miniatura à esquerda), para o nome caber inteiro */
+@media (max-width: 1100px) {
+  .lp-ex__escolha {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .lp-ex__op {
+    grid-template-columns: 72px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 12px;
+    padding: 6px 10px 6px 6px;
+    border-radius: 16px;
+  }
+  .lp-ex__mini {
+    border-radius: 10px;
+  }
+  .lp-ex__op--vai {
+    transform: scale(1.03);
+  }
+  .lp-ex__op--sai {
+    transform: translateY(10px) scale(0.96);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lp-ex__op,
+  .lp-ex__mini img,
+  .lp-ex__foto {
+    transition: none;
   }
 }
 .lp-ex__cta {

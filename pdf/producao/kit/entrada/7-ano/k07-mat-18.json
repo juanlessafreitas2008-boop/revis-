@@ -1,0 +1,163 @@
+{
+ "id": "k07-mat-18",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Triângulos: existência e soma dos ângulos",
+ "resumo": "Verificar se três medidas formam um triângulo, usar a soma dos ângulos internos e entender por que o triângulo é uma figura rígida.",
+ "tipo": "lista",
+ "bncc": [
+  "EF07MA24",
+  "EF07MA25"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Nem toda combinação de três medidas forma um triângulo. A condição de existência é: cada lado tem de ser menor que a soma dos outros dois. Exemplo: com 3 cm, 4 cm e 8 cm não dá, porque 3 + 4 = 7, que é menor que 8. Em todo triângulo, a soma dos ângulos internos é 180°. O triângulo também é uma figura rígida: com os lados fixos, ele não se deforma. Por isso aparece em telhados, torres e pontes."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Classificação dos triângulos",
+   "cab": [
+    "Pelos lados",
+    "Pelos ângulos"
+   ],
+   "linhas": [
+    [
+     "Equilátero: 3 lados iguais",
+     "Acutângulo: 3 ângulos agudos"
+    ],
+    [
+     "Isósceles: 2 lados iguais",
+     "Retângulo: 1 ângulo reto (90°)"
+    ],
+    [
+     "Escaleno: 3 lados diferentes",
+     "Obtusângulo: 1 ângulo obtuso (maior que 90°)"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com qual trio de medidas é possível construir um triângulo?",
+   "alternativas": [
+    "2 cm, 3 cm e 6 cm",
+    "5 cm, 6 cm e 9 cm",
+    "1 cm, 4 cm e 5 cm",
+    "3 cm, 3 cm e 7 cm"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Existe triângulo com lados de 7 cm, 10 cm e 18 cm? Justifique.",
+   "linha": true,
+   "resposta": "Não, porque 7 + 10 = 17, que é menor que 18."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois ângulos de um triângulo medem 50° e 70°. Quanto mede o terceiro?",
+   "linha": true,
+   "resposta": "60°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um triângulo retângulo, um dos ângulos agudos mede 35°. Quanto mede o outro ângulo agudo?",
+   "alternativas": [
+    "55°",
+    "45°",
+    "145°",
+    "65°"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede cada ângulo interno de um triângulo equilátero?",
+   "linha": true,
+   "resposta": "60°"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um triângulo isósceles, o ângulo diferente mede 40°. Quanto mede cada um dos outros dois?",
+   "alternativas": [
+    "40°",
+    "70°",
+    "140°",
+    "50°"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os ângulos de um triângulo medem x, 2x e 3x. Quanto vale x e quanto mede cada ângulo?",
+   "linha": true,
+   "resposta": "x = 30°; os ângulos medem 30°, 60° e 90°."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se classifica, quanto aos ângulos, um triângulo com ângulos de 30°, 60° e 90°?",
+   "alternativas": [
+    "Acutângulo",
+    "Obtusângulo",
+    "Equilátero",
+    "Retângulo"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo tem lados de 4 cm e 9 cm. Se o terceiro lado tem medida inteira em centímetros, quais valores ele pode ter?",
+   "linha": true,
+   "resposta": "6, 7, 8, 9, 10, 11 ou 12 cm (precisa ser maior que 5 e menor que 13)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os triângulos são tão usados em estruturas de telhados e torres metálicas?",
+   "alternativas": [
+    "Porque são as figuras mais fáceis de desenhar",
+    "Porque não se deformam quando seus lados estão fixos",
+    "Porque têm quatro lados",
+    "Porque sempre têm um ângulo reto"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um quadrado feito de varetas presas só nos cantos vira um losango quando é empurrado. O que fazer para ele ficar firme?",
+   "linha": true,
+   "resposta": "Prender uma vareta na diagonal, dividindo o quadrado em dois triângulos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo pode ter dois ângulos obtusos?",
+   "alternativas": [
+    "Não, porque a soma dos ângulos passaria de 180°",
+    "Sim, se o terceiro ângulo for agudo",
+    "Sim, se o triângulo for isósceles",
+    "Só se o triângulo for equilátero"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo tem dois ângulos de 45°. Classifique-o quanto aos ângulos e quanto aos lados.",
+   "linha": true,
+   "resposta": "Retângulo (o terceiro ângulo mede 90°) e isósceles (tem dois ângulos iguais e, por isso, dois lados iguais)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva os passos para construir, com régua e compasso, um triângulo com lados de 5 cm, 4 cm e 3 cm.",
+   "linhas": 4,
+   "resposta": "Traçar o segmento AB de 5 cm. Com o compasso aberto em 4 cm e ponta seca em A, fazer um arco. Com abertura de 3 cm e ponta seca em B, fazer outro arco. O ponto C é onde os arcos se cruzam. Ligar C a A e a B."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Recorte os três cantos de um triângulo de papel e junte as pontas lado a lado. Que ângulo eles formam? O que isso mostra?",
+   "linhas": 3,
+   "resposta": "Formam um ângulo raso, de meia volta (180°). Isso mostra que a soma dos ângulos internos do triângulo é 180°."
+  }
+ ]
+}

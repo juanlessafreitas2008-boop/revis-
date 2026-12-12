@@ -1,0 +1,176 @@
+{
+ "id": "k07-geo-06",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Geografia",
+ "faixa": "Geografia · 7º ano",
+ "titulo": "Ler e construir gráficos sobre as regiões",
+ "resumo": "Escolher, ler e interpretar gráficos de barras, de setores e histogramas com dados socioeconômicos.",
+ "tipo": "lista",
+ "bncc": [
+  "EF07GE10"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Gráficos mostram dados de forma rápida de ler. O gráfico de barras compara quantidades entre categorias, como a produção de diferentes estados. O gráfico de setores mostra as partes de um todo, em porcentagem; o círculo inteiro vale 100% e tem 360°. O histograma usa barras encostadas umas nas outras para mostrar faixas de valores, como faixas de idade ou de renda. Todo gráfico precisa de título, legenda ou nomes nos eixos e da fonte dos dados."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Moradores de um município por faixa de idade (dados de um exercício)",
+   "cab": [
+    "Faixa de idade",
+    "Moradores",
+    "Porcentagem"
+   ],
+   "linhas": [
+    [
+     "0 a 14 anos",
+     "3 000",
+     "20%"
+    ],
+    [
+     "15 a 29 anos",
+     "4 500",
+     "30%"
+    ],
+    [
+     "30 a 59 anos",
+     "6 000",
+     "40%"
+    ],
+    [
+     "60 anos ou mais",
+     "1 500",
+     "10%"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual gráfico é mais indicado para mostrar as partes de um todo em porcentagem?",
+   "alternativas": [
+    "Gráfico de barras",
+    "Gráfico de setores",
+    "Histograma",
+    "Gráfico de linhas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual gráfico é mais indicado para mostrar os moradores por faixas de idade, como na tabela?",
+   "alternativas": [
+    "Histograma",
+    "Gráfico de setores",
+    "Mapa de localização",
+    "Planta baixa"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para comparar a quantidade de leite produzida em cinco estados, o gráfico mais simples de ler é o:",
+   "alternativas": [
+    "de setores",
+    "histograma",
+    "de barras",
+    "cartograma"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos moradores o município da tabela tem ao todo?",
+   "linha": true,
+   "resposta": "15 000 moradores."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual faixa de idade tem mais moradores?",
+   "linha": true,
+   "resposta": "De 30 a 59 anos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que porcentagem dos moradores tem 60 anos ou mais?",
+   "linha": true,
+   "resposta": "10%"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um gráfico de setores feito com a tabela, quantos graus terá o setor da faixa de 30 a 59 anos?",
+   "alternativas": [
+    "40°",
+    "144°",
+    "90°",
+    "180°"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas vezes o número de moradores de 30 a 59 anos é maior que o de moradores com 60 anos ou mais?",
+   "linha": true,
+   "resposta": "4 vezes (6 000 ÷ 1 500 = 4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que é importante que o gráfico informe a fonte dos dados?",
+   "alternativas": [
+    "Para enfeitar o gráfico",
+    "Para que o leitor saiba de onde vieram os dados e possa avaliar se são confiáveis",
+    "Porque a fonte muda os números",
+    "Não é importante"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite três elementos que todo gráfico deve ter.",
+   "linha": true,
+   "resposta": "Título, legenda (ou nomes nos eixos) e fonte."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que as barras de um histograma ficam encostadas umas nas outras?",
+   "alternativas": [
+    "Para economizar espaço",
+    "Porque representam faixas de valores que se seguem, sem intervalos entre elas",
+    "Porque os dados são todos iguais",
+    "Por engano de quem desenhou"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um gráfico de barras, a barra da cidade A chega a 120 e a da cidade B chega a 80. Quanto A tem a mais que B? Em porcentagem, quanto isso representa em relação a B?",
+   "linha": true,
+   "resposta": "40 a mais, o que é 50% a mais que B."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um gráfico de barras começa o eixo vertical em 70, e não em 0. Isso pode:",
+   "alternativas": [
+    "deixar as diferenças entre as barras parecendo maiores do que são",
+    "tornar o gráfico mais exato",
+    "mostrar a fonte dos dados",
+    "transformar o gráfico em histograma"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que decisões a prefeitura poderia tomar a partir dos dados da tabela de faixas de idade?",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplos: planejar vagas em escolas para os 3 000 jovens de 0 a 14 anos, criar programas de emprego para os jovens de 15 a 29 anos e oferecer serviços de saúde para os idosos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escolha um tema que poderia ser pesquisado na sua escola e diga qual tipo de gráfico você usaria para mostrar os resultados. Justifique.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: meio de transporte usado pelos alunos, em gráfico de setores, porque mostra como o total de alunos se divide."
+  }
+ ]
+}

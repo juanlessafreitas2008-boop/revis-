@@ -1,0 +1,186 @@
+{
+ "id": "k08-cie-05",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 8º ano",
+ "titulo": "Usinas de energia elétrica e seus impactos",
+ "resumo": "Comparar usinas hidrelétricas, termelétricas, nucleares, eólicas e solares, seus impactos e o caminho da energia até as casas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08CI06"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Nas usinas, uma forma de energia é transformada em energia elétrica. Na maioria delas, algo faz girar uma turbina ligada a um gerador: a água que desce na hidrelétrica, o vapor na termelétrica e na nuclear, o vento na eólica. A usina solar fotovoltaica é diferente: as placas transformam a luz direto em eletricidade. Depois, linhas de transmissão levam a energia até as cidades, e transformadores ajustam a tensão até ela chegar às casas."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Usinas e impactos",
+   "cab": [
+    "Usina",
+    "O que movimenta o gerador",
+    "Alguns impactos"
+   ],
+   "linhas": [
+    [
+     "Hidrelétrica",
+     "Água em movimento",
+     "Alaga áreas, desloca moradores, muda a vida do rio"
+    ],
+    [
+     "Termelétrica",
+     "Vapor da queima de combustível",
+     "Emite gases poluentes e de efeito estufa"
+    ],
+    [
+     "Nuclear",
+     "Vapor aquecido pela fissão do urânio",
+     "Produz lixo radioativo e exige muita segurança"
+    ],
+    [
+     "Eólica",
+     "Vento",
+     "Barulho, mudança na paisagem, risco para aves"
+    ],
+    [
+     "Solar fotovoltaica",
+     "Não tem gerador: as placas convertem a luz",
+     "Ocupa áreas grandes; descarte das placas"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "De que tipo de usina vem a maior parte da energia elétrica produzida no Brasil?",
+   "alternativas": [
+    "Nuclear",
+    "Hidrelétrica",
+    "Termelétrica a carvão",
+    "Solar"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite dois impactos socioambientais da construção de uma grande hidrelétrica.",
+   "linhas": 2,
+   "resposta": "Alagamento de grandes áreas de floresta ou de terras; deslocamento de populações ribeirinhas e indígenas; mudanças na vida dos peixes e do rio."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usinas termelétricas que queimam carvão ou gás natural lançam no ar:",
+   "alternativas": [
+    "apenas vapor de água limpo",
+    "gases poluentes e de efeito estufa",
+    "oxigênio puro",
+    "lixo radioativo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nas usinas nucleares, o calor que produz o vapor vem:",
+   "alternativas": [
+    "da fissão (quebra) de átomos de urânio",
+    "da queima de lenha",
+    "da luz do Sol",
+    "do movimento das marés"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "As usinas nucleares brasileiras ficam em qual município?",
+   "alternativas": [
+    "Itaipu (PR)",
+    "Brasília (DF)",
+    "Angra dos Reis (RJ)",
+    "Manaus (AM)"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que tipo de energia a usina eólica transforma em energia elétrica?",
+   "linha": true,
+   "resposta": "A energia do vento (energia cinética do ar em movimento)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual região do Brasil se destaca na produção de energia eólica, por ter ventos fortes e constantes?",
+   "alternativas": [
+    "Nordeste",
+    "Norte",
+    "Centro-Oeste",
+    "Sul da Amazônia"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença da usina solar fotovoltaica em relação às outras usinas da tabela?",
+   "linha": true,
+   "resposta": "Ela não usa turbina nem gerador: as placas transformam a luz do Sol diretamente em eletricidade."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que a maioria das usinas tem em comum?",
+   "alternativas": [
+    "Todas queimam combustível",
+    "Uma turbina que gira um gerador",
+    "Todas usam urânio",
+    "Todas dependem do vento"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a função das linhas de transmissão?",
+   "alternativas": [
+    "Produzir energia elétrica",
+    "Guardar energia para a noite",
+    "Medir o consumo das casas",
+    "Levar a energia das usinas até as cidades"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite uma vantagem e uma desvantagem das usinas eólicas.",
+   "linhas": 2,
+   "resposta": "Vantagem: usam fonte renovável e não emitem gases na geração. Desvantagem: dependem do vento, fazem barulho, mudam a paisagem e podem afetar aves."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que, em anos de pouca chuva, a produção das hidrelétricas pode cair?",
+   "linhas": 2,
+   "resposta": "Porque o nível dos rios e dos reservatórios baixa, e há menos água para movimentar as turbinas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que servem os transformadores no caminho da energia até a sua casa?",
+   "linha": true,
+   "resposta": "Para mudar a tensão (voltagem): aumentá-la para a transmissão e diminuí-la para o uso nas casas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Muitas usinas termelétricas de biomassa no Brasil queimam:",
+   "alternativas": [
+    "bagaço de cana-de-açúcar",
+    "urânio",
+    "areia",
+    "água do mar"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma cidade no litoral tem sol forte e muito vento quase o ano todo. Que tipo de usina você indicaria para ela? Justifique.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se a indicação de usina eólica ou solar, que aproveitam fontes renováveis abundantes no local e não emitem gases na geração."
+  }
+ ]
+}

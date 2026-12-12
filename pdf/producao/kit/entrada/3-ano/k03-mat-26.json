@@ -1,0 +1,176 @@
+{
+ "id": "k03-mat-26",
+ "colecao": "Kit de atividades",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Qual figura ocupa mais espaço?",
+ "resumo": "Comparar áreas de figuras e superfícies por superposição e contando quadradinhos.",
+ "tipo": "lista",
+ "bncc": [
+  "EF03MA21"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A área é o tamanho da superfície de uma figura, o espaço que ela ocupa no plano. Para comparar áreas, podemos colocar uma figura sobre a outra (superposição) e ver qual sobra para fora. Também podemos cobrir as figuras com quadradinhos iguais e contar: quem tem mais quadradinhos tem a área maior. Exemplo: um tapete coberto por 12 quadradinhos tem área maior do que um tapete coberto por 9 quadradinhos do mesmo tamanho."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Tapetes da escola cobertos por quadradinhos iguais",
+   "cab": [
+    "Tapete",
+    "Linhas",
+    "Quadradinhos em cada linha"
+   ],
+   "linhas": [
+    [
+     "Azul",
+     "3",
+     "4"
+    ],
+    [
+     "Verde",
+     "2",
+     "6"
+    ],
+    [
+     "Amarelo",
+     "4",
+     "4"
+    ],
+    [
+     "Vermelho",
+     "2",
+     "5"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é a área de uma figura?",
+   "alternativas": [
+    "A medida da volta da figura",
+    "O tamanho da superfície que ela ocupa",
+    "A altura da figura",
+    "O peso da figura"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos quadradinhos tem o tapete Azul?",
+   "linha": true,
+   "resposta": "12 quadradinhos (3 × 4)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos quadradinhos tem o tapete Amarelo?",
+   "linha": true,
+   "resposta": "16 quadradinhos (4 × 4)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual tapete tem a maior área?",
+   "alternativas": [
+    "Azul",
+    "Verde",
+    "Amarelo",
+    "Vermelho"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual tapete tem a menor área?",
+   "alternativas": [
+    "Azul",
+    "Verde",
+    "Amarelo",
+    "Vermelho"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que podemos dizer dos tapetes Azul e Verde?",
+   "alternativas": [
+    "Têm a mesma área",
+    "O Azul tem área maior",
+    "O Verde tem área maior",
+    "Não dá para comparar"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos quadradinhos o tapete Amarelo tem a mais que o Vermelho?",
+   "linha": true,
+   "resposta": "6 quadradinhos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para comparar duas folhas por superposição, devemos:",
+   "alternativas": [
+    "pesar as duas folhas",
+    "colocar uma sobre a outra e ver qual sobra",
+    "medir só a altura de uma delas",
+    "ver qual folha tem a cor mais forte"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que tem a maior área: uma folha de caderno ou um selo de carta?",
+   "alternativas": [
+    "A folha de caderno",
+    "O selo",
+    "Têm a mesma área",
+    "Depende da cor"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual tem a maior área: uma face de um dado ou a tampa de uma caixa de sapatos?",
+   "linha": true,
+   "resposta": "A tampa da caixa de sapatos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um quadrado tem 3 linhas com 3 quadradinhos em cada uma. Quantos quadradinhos formam sua área?",
+   "linha": true,
+   "resposta": "9 quadradinhos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dobrei uma folha bem ao meio e cortei na dobra. Cada pedaço tem:",
+   "alternativas": [
+    "a mesma área da folha inteira",
+    "o dobro da área da folha",
+    "a área de três folhas",
+    "a metade da área da folha"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma parede será coberta com azulejos iguais: 5 linhas com 4 azulejos em cada uma. Quantos azulejos serão usados?",
+   "linha": true,
+   "resposta": "20 azulejos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um retângulo tem 2 linhas de 8 quadradinhos. Outro tem 4 linhas de 4 quadradinhos. Qual tem a maior área? Explique.",
+   "linhas": 2,
+   "resposta": "Os dois têm a mesma área: 16 quadradinhos cada um (2 × 8 = 16 e 4 × 4 = 16)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas figuras de formas diferentes podem ter a mesma área? Dê um exemplo usando quadradinhos.",
+   "linhas": 3,
+   "resposta": "Sim. Exemplo: um retângulo de 2 por 6 e outro de 3 por 4 têm formas diferentes, mas os dois têm 12 quadradinhos."
+  }
+ ]
+}

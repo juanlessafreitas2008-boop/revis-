@@ -1,0 +1,189 @@
+{
+ "id": "k07-mat-24",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Média, amplitude e gráfico de setores",
+ "resumo": "Calcular a média e a amplitude de um conjunto de dados, interpretar o que elas mostram e ler e montar gráficos de setores.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF07MA35",
+  "EF07MA37"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A média aritmética é a soma dos valores dividida pela quantidade de valores. A amplitude é a diferença entre o maior e o menor valor. Exemplo: notas 6, 8, 7 e 9. Média: (6 + 8 + 7 + 9) ÷ 4 = 30 ÷ 4 = 7,5. Amplitude: 9 - 6 = 3. A média resume os dados em um só número; a amplitude mostra se os dados estão próximos ou espalhados."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Média e amplitude juntas"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Temperaturas máximas em duas cidades, em quatro dias (dados de um exercício)",
+   "cab": [
+    "Cidade",
+    "Temperaturas (°C)",
+    "Média",
+    "Amplitude"
+   ],
+   "linhas": [
+    [
+     "A",
+     "24, 25, 26, 25",
+     "25 °C",
+     "2 °C"
+    ],
+    [
+     "B",
+     "18, 32, 20, 30",
+     "25 °C",
+     "14 °C"
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "O que a tabela mostra",
+   "paragrafos": [
+    "As duas cidades têm a mesma média, 25 °C, mas o tempo foi bem diferente. Na cidade A as temperaturas ficaram próximas da média; na cidade B variaram muito. Por isso é bom olhar a média e a amplitude juntas."
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Gráfico de setores"
+  },
+  {
+   "t": "texto",
+   "titulo": "Partes de um todo",
+   "paragrafos": [
+    "O gráfico de setores é um círculo dividido em fatias. Ele é indicado quando queremos mostrar como um total se divide em partes. O círculo inteiro vale 100% e tem 360°. Para achar o ângulo de cada fatia, multiplicamos a porcentagem por 360°: 25% de 360° = 90°."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Esporte preferido de 40 alunos (dados de um exercício)",
+   "cab": [
+    "Esporte",
+    "Alunos",
+    "Porcentagem",
+    "Ângulo do setor"
+   ],
+   "linhas": [
+    [
+     "Futebol",
+     "20",
+     "50%",
+     "180°"
+    ],
+    [
+     "Vôlei",
+     "10",
+     "25%",
+     "90°"
+    ],
+    [
+     "Basquete",
+     "6",
+     "15%",
+     "54°"
+    ],
+    [
+     "Natação",
+     "4",
+     "10%",
+     "36°"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a média de 5, 7, 9, 10 e 9.",
+   "linha": true,
+   "resposta": "8"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a amplitude do conjunto 12, 18, 7, 15, 20.",
+   "linha": true,
+   "resposta": "13 (20 - 7)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um time marcou 2, 0, 3, 1 e 4 gols em cinco jogos. Qual foi a média de gols por jogo?",
+   "alternativas": [
+    "2,5",
+    "10",
+    "2",
+    "4"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na pesquisa sobre esporte preferido, quantos graus tem o setor do vôlei?",
+   "alternativas": [
+    "25°",
+    "90°",
+    "45°",
+    "180°"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que porcentagem dos 40 alunos prefere basquete?",
+   "linha": true,
+   "resposta": "15%"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual situação o gráfico de setores é uma boa escolha?",
+   "alternativas": [
+    "Mostrar como a temperatura mudou ao longo do ano",
+    "Mostrar a altura de cada aluno da turma",
+    "Comparar valores que não formam um todo",
+    "Mostrar como um total se divide em partes"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Olhando a tabela das cidades A e B, em qual delas as temperaturas foram mais regulares? Por quê?",
+   "linha": true,
+   "resposta": "Na cidade A, porque a amplitude foi menor (2 °C contra 14 °C)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Bia tirou 6, 7 e 8 em três provas. Quanto ela precisa tirar na quarta prova para que a média das quatro seja 7,5?",
+   "alternativas": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um gráfico de setores, uma fatia tem 72°. Que porcentagem ela representa?",
+   "linha": true,
+   "resposta": "20% (72 ÷ 360 = 0,2)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma pesquisa com 200 pessoas, 30% disseram que vão ao trabalho de ônibus. Quantas pessoas são? Qual é o ângulo do setor que representa esse grupo?",
+   "linhas": 2,
+   "resposta": "60 pessoas. O setor tem 108° (30% de 360°)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma pequena empresa (dados de um exercício), 4 funcionários ganham 2 000 reais por mês e o dono ganha 12 000 reais. A média dos salários é 4 000 reais. Essa média representa bem o salário da maioria? Explique.",
+   "linhas": 3,
+   "resposta": "Não. Quatro das cinco pessoas ganham 2 000 reais, bem menos que a média. O salário alto do dono puxa a média para cima, e a amplitude, de 10 000 reais, mostra que os dados estão muito espalhados."
+  }
+ ]
+}

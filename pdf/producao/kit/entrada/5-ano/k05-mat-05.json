@@ -1,0 +1,135 @@
+{
+ "id": "k05-mat-05",
+ "colecao": "Kit de atividades",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Divisão passo a passo",
+ "resumo": "Aprender o algoritmo da divisão, entender o resto e conferir o resultado com a prova real.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF05MA08"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Dividir é repartir em partes iguais ou descobrir quantas vezes uma quantidade cabe em outra. Na conta 538 ÷ 4, o 538 é o dividendo, o 4 é o divisor, o resultado 134 é o quociente e o que sobra, 2, é o resto. O resto é sempre menor que o divisor. Quando o resto é zero, dizemos que a divisão é exata."
+  },
+  {
+   "t": "passos",
+   "titulo": "Como dividir 538 por 4",
+   "itens": [
+    "Começamos pela ordem maior: 5 centenas divididas por 4 dá 1 centena e sobra 1 centena.",
+    "1 centena vira 10 dezenas. Com as 3 dezenas, ficam 13 dezenas. 13 ÷ 4 = 3 dezenas e sobra 1 dezena.",
+    "1 dezena vira 10 unidades. Com as 8 unidades, ficam 18 unidades. 18 ÷ 4 = 4 unidades e sobram 2.",
+    "Quociente: 134. Resto: 2."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "As partes da divisão 538 ÷ 4",
+   "cab": [
+    "Dividendo",
+    "Divisor",
+    "Quociente",
+    "Resto"
+   ],
+   "linhas": [
+    [
+     "538",
+     "4",
+     "134",
+     "2"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Prova real"
+  },
+  {
+   "t": "texto",
+   "titulo": "Conferindo a divisão",
+   "paragrafos": [
+    "Para saber se a divisão está certa, multiplicamos o quociente pelo divisor e somamos o resto. O resultado tem que ser o dividendo.",
+    "Exemplo: 134 x 4 = 536 e 536 + 2 = 538. Está certa."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 84 ÷ 4 =",
+   "linha": true,
+   "resposta": "21"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 156 ÷ 6 =",
+   "linha": true,
+   "resposta": "26"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 735 ÷ 5 =",
+   "linha": true,
+   "resposta": "147"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 1 248 ÷ 8 =",
+   "linha": true,
+   "resposta": "156"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o quociente e o resto de 97 ÷ 4?",
+   "alternativas": [
+    "Quociente 23 e resto 5",
+    "Quociente 24 e resto 1",
+    "Quociente 25 e resto 0",
+    "Quociente 24 e resto 3"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 360 ÷ 12?",
+   "alternativas": [
+    "30",
+    "300",
+    "36",
+    "3"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os 245 alunos de uma escola foram divididos em equipes de 7 alunos. Quantas equipes foram formadas?",
+   "linha": true,
+   "resposta": "35 equipes"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma granja tem 150 ovos para guardar em caixas de 12. Quantas caixas ficam cheias? Quantos ovos sobram? Quantas caixas são necessárias para guardar todos?",
+   "linhas": 3,
+   "resposta": "12 caixas cheias e sobram 6 ovos (150 ÷ 12 = 12, resto 6). Para guardar todos são necessárias 13 caixas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma divisão por 6, qual destes NÃO pode ser o resto?",
+   "alternativas": [
+    "0",
+    "3",
+    "5",
+    "6"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Use a prova real para conferir se 458 ÷ 9 dá quociente 50 e resto 8.",
+   "linhas": 2,
+   "resposta": "Está certa: 50 x 9 = 450 e 450 + 8 = 458."
+  }
+ ]
+}

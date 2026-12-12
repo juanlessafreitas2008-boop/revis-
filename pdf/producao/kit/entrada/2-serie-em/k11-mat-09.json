@@ -1,0 +1,145 @@
+{
+ "id": "k11-mat-09",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Sistemas lineares com três incógnitas",
+ "resumo": "Resolver sistemas lineares 3 x 3 por substituição e por escalonamento e usar esses sistemas para modelar problemas.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT301"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Um sistema linear com três incógnitas (x, y e z) pode ser resolvido por escalonamento: usamos as equações para eliminar incógnitas até chegar a uma forma em \"escada\", em que a última equação tem uma só incógnita. Depois, resolvemos de baixo para cima. Exemplo: x + y + z = 6, y + z = 5 e z = 3. Da última, z = 3. Na segunda, y = 5 - 3 = 2. Na primeira, x = 6 - 2 - 3 = 1. A solução é (1, 2, 3)."
+  },
+  {
+   "t": "passos",
+   "titulo": "Como escalonar",
+   "itens": [
+    "Escolha uma equação com x e use-a para eliminar o x das outras (somando múltiplos dela).",
+    "Com as novas equações, elimine o y de uma delas.",
+    "Resolva a equação que ficou com uma incógnita só.",
+    "Substitua o valor encontrado nas equações de cima, de baixo para cima.",
+    "Confira a solução em todas as equações do sistema original."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O terno (1, 2, 3) é solução do sistema x + y + z = 6, 2x - y + z = 3 e x + 2y - z = 2?",
+   "alternativas": [
+    "Não, só satisfaz a primeira",
+    "Sim, satisfaz as três equações",
+    "Não, só satisfaz as duas primeiras",
+    "Não satisfaz nenhuma"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva o sistema escalonado: x + 2y - z = 3, y + z = 7 e 2z = 8.",
+   "linha": true,
+   "resposta": "z = 4, y = 3 e x = 1. Solução (1, 3, 4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: x + y + z = 10, x - y = 2 e y - z = 1.",
+   "linha": true,
+   "resposta": "x = y + 2 e z = y - 1; então 3y + 1 = 10, y = 3, x = 5 e z = 2. Solução (5, 3, 2)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: x + y = 5, y + z = 7 e x + z = 6. Qual é a solução?",
+   "alternativas": [
+    "(3, 2, 4)",
+    "(1, 4, 3)",
+    "(2, 3, 4)",
+    "(2, 4, 3)"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva por escalonamento: x + y + z = 6, 2x + y - z = 2 e 3x - y + z = 8.",
+   "linha": true,
+   "resposta": "(2, 1, 3)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma lanchonete, um suco, um sanduíche e uma sobremesa custam juntos R$ 25. Dois sucos e um sanduíche custam R$ 26. Um suco e duas sobremesas custam R$ 16. Quanto custa o sanduíche?",
+   "alternativas": [
+    "R$ 6",
+    "R$ 5",
+    "R$ 12",
+    "R$ 14"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um cofre tem 20 moedas, de 10, 25 e 50 centavos, somando R$ 4,80. O número de moedas de 10 centavos é o dobro do de 50 centavos. Quantas moedas há de cada tipo?",
+   "linha": true,
+   "resposta": "8 de 10 centavos, 8 de 25 centavos e 4 de 50 centavos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Três irmãos têm, juntos, 45 anos. O mais velho tem 5 anos a mais que o do meio e tem o dobro da idade do mais novo. Quais são as idades, do mais velho ao mais novo?",
+   "alternativas": [
+    "20, 15 e 10 anos",
+    "25, 15 e 5 anos",
+    "18, 15 e 12 anos",
+    "20, 17 e 8 anos"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cada equação linear com três incógnitas, como x + y + z = 6, pode ser representada no espaço por:",
+   "alternativas": [
+    "Uma reta",
+    "Um ponto",
+    "Uma circunferência",
+    "Um plano"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela regra de Cramer, resolva 2x + y = 7 e x - y = 2, calculando D, Dx e Dy.",
+   "linha": true,
+   "resposta": "D = 2 x (-1) - 1 x 1 = -3; Dx = 7 x (-1) - 1 x 2 = -9; Dy = 2 x 2 - 7 x 1 = -3. Então x = -9 ÷ (-3) = 3 e y = -3 ÷ (-3) = 1."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a matriz dos coeficientes do sistema x + 2y - z = 4, 3x - y = 1 e y + 5z = 0?",
+   "alternativas": [
+    "Linhas (1, 2, -1), (3, -1, 0) e (0, 1, 5)",
+    "Linhas (1, 2, -1), (3, -1, 1) e (1, 5, 0)",
+    "Linhas (4, 1, 0), (1, 2, -1) e (3, -1, 0)",
+    "Linhas (1, 3, 0), (2, -1, 1) e (-1, 0, 5)"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Encontre a função y = ax² + bx + c cujo gráfico passa pelos pontos (0, 1), (1, 2) e (2, 5).",
+   "linha": true,
+   "resposta": "c = 1, a + b = 1 e 4a + 2b = 4; então a = 1 e b = 0: y = x² + 1."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma escola comprou 60 ingressos para três sessões de cinema. A primeira e a segunda sessão receberam o mesmo número de ingressos, e a terceira recebeu 6 ingressos a mais que a segunda. Quantos ingressos foram para cada sessão?",
+   "linha": true,
+   "resposta": "18, 18 e 24 ingressos (x = y, z = y + 6 e x + y + z = 60, então 3y + 6 = 60 e y = 18)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente um problema com três incógnitas cuja solução seja x = 2, y = 5 e z = 1. Escreva o sistema e mostre que a solução funciona.",
+   "linhas": 4,
+   "resposta": "Resposta pessoal. Exemplo: x + y + z = 8, x - z = 1 e y - x = 3; substituindo (2, 5, 1): 8 = 8, 1 = 1 e 3 = 3."
+  }
+ ]
+}

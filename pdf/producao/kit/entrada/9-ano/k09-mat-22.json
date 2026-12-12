@@ -1,0 +1,145 @@
+{
+ "id": "k09-mat-22",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Volume de prismas e cilindros",
+ "resumo": "Calcular volumes de prismas e cilindros e transformar as medidas em litros em situações do cotidiano.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09MA19"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O volume de um prisma ou de um cilindro é a área da base vezes a altura: V = Ab · h. No paralelepípedo, V = comprimento · largura · altura. No cilindro, a base é um círculo, então V = π · r² · h. Lembre que 1 dm³ = 1 litro, 1 cm³ = 1 mL e 1 m³ = 1 000 litros. Exemplo: um cilindro com raio 2 cm e altura 5 cm tem V = 3,14 · 2² · 5 = 62,8 cm³, ou seja, cerca de 62,8 mL. Nesta atividade, use π = 3,14."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o volume de um cubo de aresta 4 cm?",
+   "linha": true,
+   "resposta": "64 cm³"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o volume de um paralelepípedo de 5 cm por 3 cm por 2 cm?",
+   "alternativas": [
+    "10 cm³",
+    "30 cm³",
+    "62 cm³",
+    "15 cm³"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa d'água tem a forma de paralelepípedo com 2 m por 1,5 m por 1 m. Quantos litros cabem nela?",
+   "linha": true,
+   "resposta": "3 m³ = 3 000 litros"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um prisma tem base em forma de triângulo retângulo com catetos de 3 cm e 4 cm, e altura de 10 cm. Qual é o seu volume?",
+   "alternativas": [
+    "120 cm³",
+    "70 cm³",
+    "60 cm³",
+    "35 cm³"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule o volume de um cilindro de raio 3 cm e altura 10 cm.",
+   "linha": true,
+   "resposta": "282,6 cm³ (3,14 · 9 · 10)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma lata cilíndrica tem raio de 5 cm e altura de 12 cm. Quantos mililitros cabem nela?",
+   "alternativas": [
+    "942 mL",
+    "188,4 mL",
+    "300 mL",
+    "1 884 mL"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um litro corresponde a:",
+   "alternativas": [
+    "1 cm³",
+    "100 cm³",
+    "1 m³",
+    "1 000 cm³"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma piscina tem 10 m de comprimento, 5 m de largura e 1,5 m de profundidade. Quantos litros de água ela comporta?",
+   "linha": true,
+   "resposta": "75 m³ = 75 000 litros"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o raio de um cilindro dobra e a altura continua a mesma, o volume fica:",
+   "alternativas": [
+    "2 vezes maior",
+    "3 vezes maior",
+    "4 vezes maior",
+    "8 vezes maior"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um aquário mede 60 cm por 30 cm por 40 cm. Qual é a sua capacidade em litros?",
+   "linha": true,
+   "resposta": "72 litros (72 000 cm³)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um prisma hexagonal tem área da base de 24 cm² e altura de 10 cm. Qual é o seu volume?",
+   "linha": true,
+   "resposta": "240 cm³"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um copo cilíndrico tem 3 cm de raio e 10 cm de altura (282,6 mL). Quantos copos cheios é possível servir com uma jarra de 2 litros?",
+   "alternativas": [
+    "5 copos",
+    "6 copos",
+    "8 copos",
+    "7 copos"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa com base de 20 cm por 10 cm deve ter volume de 1 litro. Qual deve ser a sua altura?",
+   "linha": true,
+   "resposta": "5 cm (1 000 cm³ : 200 cm²)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual tem o maior volume: um cubo de aresta 10 cm ou um cilindro de raio 5 cm e altura 10 cm?",
+   "alternativas": [
+    "O cilindro, com 1 570 cm³",
+    "Os dois têm 1 000 cm³",
+    "O cubo, com 1 000 cm³ contra 785 cm³ do cilindro",
+    "O cilindro, com 785 cm³"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que o volume de um prisma pode ser calculado multiplicando a área da base pela altura.",
+   "linhas": 3,
+   "resposta": "Porque podemos imaginar o prisma como pilhas de camadas finas iguais à base. Cada camada de 1 unidade de altura tem volume igual à área da base, e a quantidade de camadas é a altura."
+  }
+ ]
+}

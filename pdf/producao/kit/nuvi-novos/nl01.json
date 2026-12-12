@@ -1,0 +1,88 @@
+{
+ "id": "nl01",
+ "colecao": "Nuvi Leituras",
+ "faixa": "Alfabetização · 2º ano",
+ "titulo": "H no começo da palavra",
+ "resumo": "Perceber que o H no começo da palavra não tem som e ler palavras como HORA, HOJE e HIPOPÓTAMO.",
+ "blocos": [
+  {
+   "t": "silabas",
+   "titulo": "Leia em voz alta: o H fica quietinho",
+   "itens": [
+    "HA",
+    "HE",
+    "HI",
+    "HO",
+    "HU"
+   ]
+  },
+  {
+   "t": "palavras",
+   "titulo": "Palavras para ler",
+   "itens": [
+    "HORA",
+    "HOJE",
+    "HOMEM",
+    "HOTEL",
+    "HORTA",
+    "HIPOPÓTAMO"
+   ]
+  },
+  {
+   "t": "frases",
+   "titulo": "Leia e marque quando conseguir",
+   "itens": [
+    "HOJE É DIA DE CUIDAR DA HORTA.",
+    "O HIPOPÓTAMO TOMA BANHO NO RIO.",
+    "QUE HORAS SÃO?"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra começa com a letra H?",
+   "alternativas": [
+    "OVO",
+    "HORA",
+    "UVA",
+    "ILHA"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com H e escreva a palavra inteira: __OJE",
+   "resposta": "HOJE",
+   "linha": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra está escrita certa?",
+   "alternativas": [
+    "OMEM",
+    "HOMEM",
+    "HOMÉM",
+    "ONEM"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Separe as sílabas da palavra HIPOPÓTAMO:",
+   "resposta": "HI-PO-PÓ-TA-MO",
+   "linha": true
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe um HIPOPÓTAMO cuidando de uma HORTA.",
+   "altura": 45
+  },
+  {
+   "t": "dica",
+   "texto": "No começo da palavra, o H não tem som: lemos HORA como se fosse ORA. Mesmo sem som, ele precisa ser escrito. Tape o H com o dedo, leia a palavra e mostre que o som não muda, mas a escrita certa tem H."
+  }
+ ],
+ "grupo": "leituras",
+ "turmas": [
+  "2º ano"
+ ]
+}

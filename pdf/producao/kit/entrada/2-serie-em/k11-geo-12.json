@@ -1,0 +1,182 @@
+{
+ "id": "k11-geo-12",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Geografia",
+ "faixa": "Geografia · 2ª série EM",
+ "titulo": "Transportes e circulação de mercadorias",
+ "resumo": "Comparar os modais de transporte, analisar a matriz de transportes brasileira e avaliar como a logística influencia a economia e o espaço.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CHS202",
+  "EM13CHS206"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Os principais meios, ou modais, de transporte são: rodoviário (caminhões e ônibus), ferroviário (trens), hidroviário (rios, lagos e mares), aéreo e dutoviário (dutos, como oleodutos e gasodutos). Cada um tem vantagens. Para grandes volumes e longas distâncias, trens e navios costumam ter custo por tonelada mais baixo; o caminhão é flexível e chega a quase qualquer lugar; o avião é rápido, mas caro. Exemplo: transportar grãos por milhares de quilômetros de caminhão sai mais caro do que por trem ou por hidrovia. No Brasil, a maior parte das cargas é transportada por rodovias."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Comparação dos modais",
+   "cab": [
+    "Modal",
+    "Vantagem",
+    "Limitação"
+   ],
+   "linhas": [
+    [
+     "Rodoviário",
+     "flexível, porta a porta",
+     "custo alto em longas distâncias, mais poluição e acidentes"
+    ],
+    [
+     "Ferroviário",
+     "barato para grandes volumes e longas distâncias",
+     "rede limitada, alto custo de construção"
+    ],
+    [
+     "Hidroviário",
+     "o mais barato para grandes volumes",
+     "depende de rios navegáveis e de portos"
+    ],
+    [
+     "Aéreo",
+     "muito rápido",
+     "caro, carga limitada"
+    ],
+    [
+     "Dutoviário",
+     "transporte contínuo de líquidos e gases",
+     "só serve para alguns produtos"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual modal transporta a maior parte das cargas no Brasil?",
+   "alternativas": [
+    "Ferroviário",
+    "Rodoviário",
+    "Hidroviário",
+    "Aéreo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o Brasil passou a depender tanto das rodovias?",
+   "linhas": 2,
+   "resposta": "Por uma escolha histórica, principalmente a partir dos anos 1950, quando o governo priorizou a construção de estradas e atraiu a indústria automobilística, enquanto as ferrovias receberam poucos investimentos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para levar grandes quantidades de soja por longas distâncias até os portos, os modais mais adequados, pelo custo, são:",
+   "alternativas": [
+    "aéreo e rodoviário",
+    "rodoviário e dutoviário",
+    "ferroviário e hidroviário",
+    "apenas o aéreo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O transporte aéreo de cargas é mais indicado para:",
+   "alternativas": [
+    "minério de ferro",
+    "grãos em grande quantidade",
+    "petróleo bruto",
+    "mercadorias leves, de alto valor ou perecíveis, que precisam chegar rápido"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é transportado pelo modal dutoviário?",
+   "linha": true,
+   "resposta": "Líquidos e gases, como petróleo, derivados e gás natural (e também minérios misturados com água)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cabotagem é:",
+   "alternativas": [
+    "a navegação entre portos de um mesmo país, ao longo da costa",
+    "o transporte por dutos",
+    "o transporte de cargas por avião",
+    "o uso de caminhões em estradas de terra"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é intermodalidade (ou transporte multimodal)?",
+   "linha": true,
+   "resposta": "É o uso combinado de dois ou mais modais em um mesmo trajeto, por exemplo caminhão até a ferrovia e trem até o porto."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o contêiner revolucionou o transporte de mercadorias?",
+   "alternativas": [
+    "Porque substituiu os navios",
+    "Porque padronizou as cargas, facilitando a passagem rápida entre navios, trens e caminhões",
+    "Porque só pode ser usado em aviões",
+    "Porque eliminou a necessidade de portos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma empresa vai transportar 500 toneladas por 800 km. Pelos dados do exercício, o frete rodoviário custa R$ 0,20 por tonelada por quilômetro e o ferroviário, R$ 0,10. Qual é o custo de cada um e quanto se economiza com o trem?",
+   "linha": true,
+   "resposta": "Rodoviário: R$ 80 000. Ferroviário: R$ 40 000. Economia de R$ 40 000."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é uma consequência da grande dependência das rodovias no Brasil?",
+   "alternativas": [
+    "Fretes mais baratos para longas distâncias",
+    "Menos acidentes nas estradas",
+    "Fim do uso de combustíveis fósseis",
+    "Custos de frete mais altos, mais emissões de poluentes e mais acidentes"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o principal porto brasileiro na movimentação de contêineres, localizado no litoral de São Paulo?",
+   "alternativas": [
+    "Porto de Santos",
+    "Porto de Manaus",
+    "Porto de Itaqui",
+    "Porto de Rio Grande"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que servem as eclusas em uma hidrovia?",
+   "linha": true,
+   "resposta": "Para permitir que as embarcações vençam desníveis do rio, como os criados por barragens."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o transporte fluvial é tão usado na Amazônia?",
+   "linha": true,
+   "resposta": "Porque a região tem muitos rios grandes e navegáveis e poucas estradas, por causa da floresta e das áreas alagáveis."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como o crescimento do comércio pela internet mudou a circulação de mercadorias nas cidades?",
+   "linhas": 3,
+   "resposta": "Aumentaram as entregas em domicílio, os centros de distribuição perto das rodovias e das grandes cidades e o número de veículos de entrega e de entregadores, exigindo uma logística mais rápida."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Proponha duas medidas para diminuir a dependência do Brasil em relação ao transporte rodoviário de cargas e explique os benefícios.",
+   "linhas": 3,
+   "resposta": "Exemplos: ampliar e modernizar as ferrovias; aproveitar melhor as hidrovias e a cabotagem; integrar os modais em terminais. Benefícios: fretes mais baratos para grandes volumes, menos emissões de poluentes, menos acidentes e menos desgaste das estradas."
+  }
+ ]
+}

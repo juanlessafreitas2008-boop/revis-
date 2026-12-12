@@ -1,0 +1,151 @@
+{
+ "id": "k02-mat-10",
+ "colecao": "Kit de atividades",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2º ano",
+ "titulo": "Adição com reagrupamento: o vai um",
+ "resumo": "Entender e usar o vai um na adição armada, trocando 10 unidades por 1 dezena.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF02MA05",
+  "EF02MA06"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Na adição armada, somamos primeiro as UNIDADES. Quando a soma das unidades dá 10 ou mais, trocamos 10 unidades por 1 dezena. É o famoso VAI UM. Exemplo: 38 + 25. Unidades: 8 + 5 = 13. Escrevemos o 3 e o 1 dezena vai para a coluna das dezenas. Dezenas: 3 + 2 + 1 = 6. Resultado: 63."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Como armar 38 + 25",
+   "cab": [
+    "",
+    "Dezena",
+    "Unidade"
+   ],
+   "linhas": [
+    [
+     "vai um",
+     "1",
+     ""
+    ],
+    [
+     "",
+     "3",
+     "8"
+    ],
+    [
+     "+",
+     "2",
+     "5"
+    ],
+    [
+     "=",
+     "6",
+     "3"
+    ]
+   ]
+  },
+  {
+   "t": "passos",
+   "titulo": "Passo a passo da adição armada",
+   "itens": [
+    "Escreva unidade embaixo de unidade e dezena embaixo de dezena.",
+    "Some as unidades.",
+    "Se der 10 ou mais, escreva só o algarismo das unidades e leve 1 dezena para o alto da coluna das dezenas.",
+    "Some as dezenas, sem esquecer o 1 que subiu.",
+    "Confira se o resultado faz sentido."
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Com centenas também funciona"
+  },
+  {
+   "t": "texto",
+   "titulo": "Exemplo com três algarismos",
+   "paragrafos": [
+    "Vamos fazer 156 + 237. Unidades: 6 + 7 = 13. Escrevemos 3 e vai 1 para as dezenas.",
+    "Dezenas: 5 + 3 + 1 = 9. Centenas: 1 + 2 = 3. Resultado: 393."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Arme e resolva: 27 + 15 =",
+   "linha": true,
+   "resposta": "42"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Arme e resolva: 46 + 38 =",
+   "linha": true,
+   "resposta": "84"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Arme e resolva: 59 + 33 =",
+   "linha": true,
+   "resposta": "92"
+  },
+  {
+   "t": "questao",
+   "enunciado": "18 + 18 =",
+   "alternativas": [
+    "26",
+    "36",
+    "216"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na conta 47 + 26, quanto dá a soma das UNIDADES?",
+   "alternativas": [
+    "11",
+    "13",
+    "6"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Arme e resolva: 145 + 128 =",
+   "linha": true,
+   "resposta": "273"
+  },
+  {
+   "t": "questao",
+   "enunciado": "264 + 119 =",
+   "alternativas": [
+    "373",
+    "3713",
+    "383"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na conta 35 + 47, Rui esqueceu o vai um e achou 72. Qual é o resultado certo?",
+   "alternativas": [
+    "72",
+    "82",
+    "712"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No 2º ano de uma escola há 68 meninas e 57 meninos. Quantas crianças há ao todo?",
+   "linha": true,
+   "resposta": "125 crianças"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique com suas palavras o que é o VAI UM.",
+   "linhas": 2,
+   "resposta": "Quando a soma das unidades dá 10 ou mais, trocamos 10 unidades por 1 dezena e levamos esse 1 para a coluna das dezenas."
+  }
+ ]
+}

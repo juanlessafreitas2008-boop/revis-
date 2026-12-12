@@ -1,0 +1,140 @@
+{
+ "id": "k10-mat-16",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Progressão geométrica",
+ "resumo": "Reconhecer progressões geométricas, calcular a razão, o termo geral e a soma dos termos e resolver problemas de crescimento e de desvalorização.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT508"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma progressão geométrica (PG) é uma sequência em que cada termo é o anterior multiplicado por um número fixo, a razão q. O termo geral é aₙ = a₁ × qⁿ⁻¹, e a soma dos n primeiros termos é Sₙ = a₁ × (qⁿ − 1) ÷ (q − 1), para q ≠ 1. Exemplo: na PG 3, 6, 12, ..., a razão é 2 e o 6º termo é a₆ = 3 × 2⁵ = 96."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas sequências é uma PG?",
+   "alternativas": [
+    "2, 4, 6, 8",
+    "1, 4, 9, 16",
+    "2, 6, 18, 54",
+    "5, 10, 20, 30"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a razão da PG 81, 27, 9, 3, ...?",
+   "linha": true,
+   "resposta": "q = 1/3"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o 7º termo da PG 2, 4, 8, ...?",
+   "linha": true,
+   "resposta": "a₇ = 2 × 2⁶ = 128"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma PG, a₁ = 5 e q = 3. Quanto vale a₅?",
+   "alternativas": [
+    "135",
+    "1 215",
+    "405",
+    "75"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o termo geral da PG 4, 12, 36, ...",
+   "linha": true,
+   "resposta": "aₙ = 4 × 3ⁿ⁻¹"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma cultura começa com 100 bactérias, e a quantidade dobra a cada hora. Quantas bactérias haverá depois de 5 horas?",
+   "alternativas": [
+    "500",
+    "1 000",
+    "3 200",
+    "6 400"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Depois de quantas horas essa cultura terá 12 800 bactérias?",
+   "linha": true,
+   "resposta": "7 horas (2⁷ = 128)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a soma dos 6 primeiros termos da PG 1, 3, 9, ...?",
+   "alternativas": [
+    "243",
+    "364",
+    "729",
+    "121"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Insira dois números entre 3 e 81 de modo que os quatro formem uma PG.",
+   "linha": true,
+   "resposta": "9 e 27 (razão 3)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um carro fictício vale R$ 50 000 e perde 20% do valor a cada ano. Quanto ele valerá depois de 2 anos?",
+   "alternativas": [
+    "R$ 30 000",
+    "R$ 40 000",
+    "R$ 36 000",
+    "R$ 32 000"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os valores anuais desse carro formam uma PG. Qual é a razão?",
+   "linha": true,
+   "resposta": "q = 0,8"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A PG 6, −12, 24, −48, ... é:",
+   "alternativas": [
+    "crescente",
+    "alternante",
+    "decrescente",
+    "constante"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que valor de x a sequência x, x + 3, x + 9 é uma PG? Escreva a sequência.",
+   "linha": true,
+   "resposta": "x = 3, e a sequência é 3, 6, 12."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Compare o crescimento das sequências 2, 4, 6, 8, ... e 2, 4, 8, 16, ... Qual cresce mais rápido com o passar dos termos e por quê?",
+   "linhas": 2,
+   "resposta": "A segunda (PG). Na PA soma-se sempre 2, enquanto na PG cada termo é multiplicado por 2, então os aumentos ficam cada vez maiores."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma lenda, um rei colocou 1 grão de trigo na 1ª casa de um tabuleiro, 2 na 2ª, 4 na 3ª, sempre dobrando. Quantos grãos há na 10ª casa? Quantos há, no total, nas 10 primeiras casas?",
+   "linhas": 3,
+   "resposta": "Na 10ª casa: 2⁹ = 512 grãos. Total: (2¹⁰ − 1) ÷ (2 − 1) = 1 023 grãos."
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "id": "k03-mat-28",
+ "colecao": "Kit de atividades",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Dinheiro, compras e troco",
+ "resumo": "Reconhecer cédulas e moedas do real, trocar valores equivalentes e calcular preços e troco.",
+ "tipo": "lista",
+ "bncc": [
+  "EF03MA24"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O dinheiro do Brasil é o real (R$). Hoje usamos moedas de 5, 10, 25 e 50 centavos e de 1 real, e cédulas de 2, 5, 10, 20, 50, 100 e 200 reais. 100 centavos formam 1 real. Um mesmo valor pode ser formado de jeitos diferentes: 10 reais são 2 cédulas de 5 ou 5 cédulas de 2. Troco é o que volta quando pagamos com mais dinheiro do que o preço. Exemplo: um caderno custa R$ 13,00 e pago com R$ 20,00. O troco é 20 - 13 = R$ 7,00."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Preços da cantina (inventados)",
+   "cab": [
+    "Produto",
+    "Preço"
+   ],
+   "linhas": [
+    [
+     "Suco",
+     "R$ 4,00"
+    ],
+    [
+     "Pão de queijo",
+     "R$ 3,50"
+    ],
+    [
+     "Fruta",
+     "R$ 2,00"
+    ],
+    [
+     "Sanduíche",
+     "R$ 7,50"
+    ],
+    [
+     "Bolo",
+     "R$ 5,00"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos centavos formam 1 real?",
+   "alternativas": [
+    "10 centavos",
+    "50 centavos",
+    "100 centavos",
+    "1 000 centavos"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas moedas de 50 centavos formam 1 real?",
+   "alternativas": [
+    "2",
+    "5",
+    "10",
+    "50"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto dinheiro há em 3 cédulas de 10 reais e 1 cédula de 5 reais?",
+   "linha": true,
+   "resposta": "R$ 35,00"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas cédulas de 2 reais formam 10 reais?",
+   "linha": true,
+   "resposta": "5 cédulas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes grupos de cédulas NÃO forma 20 reais?",
+   "alternativas": [
+    "2 cédulas de 10 reais",
+    "4 cédulas de 5 reais",
+    "10 cédulas de 2 reais",
+    "3 cédulas de 5 reais"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na cantina, quanto custam juntos um suco e um bolo?",
+   "linha": true,
+   "resposta": "R$ 9,00"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto custam juntos um pão de queijo e uma fruta?",
+   "linha": true,
+   "resposta": "R$ 5,50"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Caio comprou um sanduíche e pagou com uma cédula de 10 reais. Quanto recebeu de troco?",
+   "alternativas": [
+    "R$ 3,50",
+    "R$ 2,50",
+    "R$ 2,00",
+    "R$ 17,50"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lia tem R$ 10,00. Ela consegue comprar um suco, uma fruta e um pão de queijo? Sobra dinheiro?",
+   "linha": true,
+   "resposta": "Consegue: gasta R$ 9,50 e sobram R$ 0,50."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma compra custou R$ 36,00 e foi paga com uma cédula de 50 reais. Qual foi o troco?",
+   "alternativas": [
+    "R$ 14,00",
+    "R$ 24,00",
+    "R$ 16,00",
+    "R$ 86,00"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto custam 3 frutas na cantina?",
+   "linha": true,
+   "resposta": "R$ 6,00"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas moedas de 25 centavos formam 1 real?",
+   "alternativas": [
+    "2",
+    "5",
+    "4",
+    "25"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Juntei 2 moedas de 1 real, 3 moedas de 50 centavos e 1 moeda de 25 centavos. Quanto tenho?",
+   "linha": true,
+   "resposta": "R$ 3,75"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um brinquedo custa R$ 45,00. Qual destes pagamentos dá o valor exato?",
+   "alternativas": [
+    "4 cédulas de 10",
+    "2 cédulas de 20",
+    "1 cédula de 50 e 1 cédula de 5",
+    "2 cédulas de 20 e 1 cédula de 5"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Você tem R$ 20,00 para lanchar com um amigo na cantina. Monte um pedido para os dois, calcule o total e o troco.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. O total precisa ser no máximo R$ 20,00 e o troco é 20 menos o total. Exemplo: 2 sucos e 2 bolos custam R$ 18,00; troco de R$ 2,00."
+  }
+ ]
+}

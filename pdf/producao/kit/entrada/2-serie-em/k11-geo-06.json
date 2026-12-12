@@ -1,0 +1,166 @@
+{
+ "id": "k11-geo-06",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Geografia",
+ "faixa": "Geografia · 2ª série EM",
+ "titulo": "Problemas urbanos e direito à cidade",
+ "resumo": "Analisar problemas ambientais e sociais das cidades, como enchentes, ilhas de calor e segregação, e conhecer instrumentos para garantir o direito à cidade.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13CHS301",
+  "EM13CHS606"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O crescimento das cidades trouxe empregos e serviços, mas também problemas: falta de moradia, trânsito, poluição, enchentes e desigualdade entre bairros. Muitos deles têm causas que podem ser identificadas e enfrentadas. Exemplo: quando o solo é coberto por asfalto e concreto, a água da chuva não infiltra e escorre toda de uma vez para os córregos; se eles também foram canalizados e recebem lixo, a enchente fica mais provável."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Problemas ambientais urbanos"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Causas e possíveis soluções",
+   "cab": [
+    "Problema",
+    "Principais causas",
+    "Possíveis soluções"
+   ],
+   "linhas": [
+    [
+     "Enchentes",
+     "impermeabilização do solo, ocupação das margens dos rios, lixo nos bueiros",
+     "áreas verdes, reservatórios, drenagem e coleta de lixo"
+    ],
+    [
+     "Ilha de calor",
+     "muito asfalto e concreto, poucas árvores, calor de veículos e máquinas",
+     "arborização, parques e telhados verdes"
+    ],
+    [
+     "Inversão térmica",
+     "no inverno, ar frio fica preso perto do solo e prende os poluentes",
+     "reduzir emissões de veículos e indústrias"
+    ],
+    [
+     "Poluição do ar",
+     "veículos e indústrias",
+     "transporte coletivo, fiscalização e combustíveis mais limpos"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Segregação e moradia"
+  },
+  {
+   "t": "texto",
+   "titulo": "Cidades desiguais",
+   "paragrafos": [
+    "Nas cidades brasileiras, os bairros com melhor infraestrutura costumam ter terrenos e aluguéis caros. As famílias pobres acabam morando em periferias distantes ou em áreas de risco, como encostas e beiras de rios. Essa separação dos grupos sociais no espaço da cidade é chamada de segregação socioespacial."
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Direito à cidade"
+  },
+  {
+   "t": "lista",
+   "titulo": "Ideias e instrumentos",
+   "itens": [
+    "A expressão \"direito à cidade\" foi popularizada pelo filósofo francês Henri Lefebvre, em 1968: todos devem poder usar e participar das decisões sobre a cidade.",
+    "A Constituição de 1988 determina que a propriedade urbana cumpra sua função social.",
+    "O Estatuto da Cidade, de 2001, regulamenta a política urbana e prevê instrumentos como o IPTU progressivo para imóveis vazios ou subutilizados.",
+    "O plano diretor é obrigatório para cidades com mais de 20 mil habitantes e deve ser feito com participação da população."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a impermeabilização do solo aumenta o risco de enchentes?",
+   "alternativas": [
+    "Porque aumenta a evaporação da água",
+    "Porque a água da chuva não infiltra e escorre rapidamente para rios e córregos",
+    "Porque diminui a quantidade de chuva",
+    "Porque faz os rios secarem"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é ilha de calor?",
+   "linha": true,
+   "resposta": "É a área urbana, em geral central e muito construída, onde a temperatura fica mais alta que nas áreas ao redor."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A inversão térmica agrava a poluição principalmente:",
+   "alternativas": [
+    "no verão, ao meio-dia",
+    "em dias de muito vento",
+    "em noites e manhãs frias de inverno, quando o ar frio fica preso perto do solo",
+    "apenas em cidades litorâneas"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Segregação socioespacial é:",
+   "alternativas": [
+    "a separação dos grupos sociais em diferentes áreas da cidade, de acordo com a renda",
+    "a divisão do município em bairros",
+    "a construção de parques",
+    "a mudança de pessoas do campo para a cidade"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que ano foi aprovado o Estatuto da Cidade?",
+   "linha": true,
+   "resposta": "Em 2001."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O plano diretor é obrigatório para cidades com mais de:",
+   "alternativas": [
+    "5 mil habitantes",
+    "1 milhão de habitantes",
+    "100 mil habitantes",
+    "20 mil habitantes"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que significa dizer que a propriedade urbana deve cumprir sua função social? Dê um exemplo de imóvel que não cumpre essa função.",
+   "linhas": 3,
+   "resposta": "Significa que o uso do imóvel deve atender ao interesse coletivo, por exemplo servindo de moradia, comércio ou serviço, e não ficar só para especulação. Exemplo: um prédio abandonado por anos no centro, à espera de valorização, enquanto falta moradia na cidade."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual medida melhora a mobilidade urbana para a maioria da população?",
+   "alternativas": [
+    "Construir mais vagas de estacionamento no centro",
+    "Priorizar o transporte coletivo, as ciclovias e as calçadas acessíveis",
+    "Aumentar o número de carros por família",
+    "Acabar com as faixas de pedestres"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como a coleta seletiva e as cooperativas de catadores ajudam a enfrentar o problema do lixo urbano?",
+   "linhas": 3,
+   "resposta": "A coleta seletiva separa materiais recicláveis, diminuindo o volume que vai para aterros e a extração de recursos naturais. As cooperativas geram trabalho e renda para os catadores e tornam a reciclagem mais organizada."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escolha um problema urbano do seu bairro ou da sua cidade e proponha uma solução, dizendo quem deveria participar dela.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se que o estudante identifique um problema concreto (por exemplo, alagamentos, falta de praças, lixo), proponha uma ação viável e inclua poder público e moradores, como em audiências do plano diretor."
+  }
+ ]
+}

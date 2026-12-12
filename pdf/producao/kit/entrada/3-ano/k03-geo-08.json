@@ -1,0 +1,235 @@
+{
+ "id": "k03-geo-08",
+ "colecao": "Kit de atividades",
+ "serie": "3º ano",
+ "materia": "Geografia",
+ "faixa": "Geografia · 3º ano",
+ "titulo": "Legendas e símbolos dos mapas",
+ "resumo": "Ler e criar legendas com símbolos para representar lugares em plantas e mapas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF03GE07"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Mapas e plantas usam símbolos, como desenhos, cores e sinais, para representar o que existe num lugar. A legenda é o quadro que explica o que cada símbolo quer dizer. Por exemplo, numa planta de bairro, uma cruz pode representar o hospital, um círculo pode ser uma praça e linhas onduladas podem ser um rio. Sem a legenda, não conseguimos entender o mapa. Nos mapas, a cor azul costuma representar a água."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Planta de um bairro inventado",
+   "cab": [
+    "",
+    "Coluna 1",
+    "Coluna 2",
+    "Coluna 3",
+    "Coluna 4",
+    "Coluna 5"
+   ],
+   "linhas": [
+    [
+     "Linha 1",
+     "■",
+     "=",
+     "●",
+     "=",
+     "+"
+    ],
+    [
+     "Linha 2",
+     "=",
+     "=",
+     "=",
+     "=",
+     "="
+    ],
+    [
+     "Linha 3",
+     "▲",
+     "=",
+     "◆",
+     "=",
+     "■"
+    ],
+    [
+     "Linha 4",
+     "≈",
+     "≈",
+     "≈",
+     "≈",
+     "≈"
+    ]
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Legenda",
+   "cab": [
+    "Símbolo",
+    "O que representa"
+   ],
+   "linhas": [
+    [
+     "■",
+     "Escola"
+    ],
+    [
+     "●",
+     "Praça"
+    ],
+    [
+     "+",
+     "Hospital"
+    ],
+    [
+     "▲",
+     "Mercado"
+    ],
+    [
+     "◆",
+     "Biblioteca"
+    ],
+    [
+     "≈",
+     "Rio"
+    ],
+    [
+     "=",
+     "Rua"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é a legenda de um mapa?",
+   "alternativas": [
+    "O título do mapa",
+    "O quadro que explica o que cada símbolo representa",
+    "O nome de quem fez o mapa",
+    "A rua principal"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na planta, o que o símbolo + representa?",
+   "linha": true,
+   "resposta": "O hospital."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas escolas aparecem na planta?",
+   "linha": true,
+   "resposta": "2 escolas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual linha da planta aparece o rio?",
+   "alternativas": [
+    "Linha 1",
+    "Linha 2",
+    "Linha 3",
+    "Linha 4"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual coluna fica a biblioteca?",
+   "alternativas": [
+    "Coluna 1",
+    "Coluna 2",
+    "Coluna 3",
+    "Coluna 5"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Saindo da praça e seguindo a rua da linha 1 para a direita, que lugar você encontra?",
+   "linha": true,
+   "resposta": "O hospital."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que linha e coluna fica o mercado?",
+   "linha": true,
+   "resposta": "Linha 3, coluna 1."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nos mapas, a cor azul geralmente representa:",
+   "alternativas": [
+    "a água de rios, lagos e mares",
+    "as florestas",
+    "as cidades",
+    "as estradas"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os mapas usam símbolos?",
+   "alternativas": [
+    "Só para enfeitar",
+    "Para esconder os lugares",
+    "Para mostrar muitas coisas num espaço pequeno, de um jeito fácil de entender",
+    "Para ninguém entender"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em placas e mapas, o desenho de um avião costuma indicar:",
+   "alternativas": [
+    "um hospital",
+    "um aeroporto",
+    "uma escola",
+    "um rio"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marque o que costuma aparecer num mapa.",
+   "itens": [
+    "Título",
+    "Legenda",
+    "Símbolos",
+    "Receita de bolo",
+    "Indicação das direções"
+   ],
+   "resposta": "Título, legenda, símbolos e indicação das direções."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos símbolos diferentes aparecem na legenda da planta?",
+   "linha": true,
+   "resposta": "7 símbolos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a planta não tivesse legenda, o que aconteceria?",
+   "alternativas": [
+    "A planta ficaria mais fácil",
+    "O rio sumiria",
+    "Nada mudaria",
+    "Seria difícil saber o que cada símbolo representa"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie um símbolo para representar um parque e explique por que você o escolheu.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: uma árvore pequena, porque parques têm muitas árvores."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Faça uma legenda para a planta da sua sala de aula com três símbolos (por exemplo: porta, janela e mesa da professora).",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Cada símbolo deve ter ao lado o que ele representa."
+  }
+ ]
+}

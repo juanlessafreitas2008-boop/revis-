@@ -1,0 +1,176 @@
+{
+ "id": "k12-cie-07",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Biologia: segunda lei de Mendel",
+ "resumo": "Aplicar a segregação independente a cruzamentos com duas características, prever proporções como 9:3:3:1 e calcular probabilidades.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT205"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A segunda lei de Mendel diz que genes de características diferentes, localizados em cromossomos diferentes, se separam de forma independente na formação dos gametas. Nas ervilhas, semente amarela (V) domina a verde (v) e lisa (R) domina a rugosa (r). Uma planta VvRr forma 4 tipos de gameta em iguais proporções: VR, Vr, vR e vr. No cruzamento VvRr x VvRr, a proporção esperada é 9 amarelas lisas : 3 amarelas rugosas : 3 verdes lisas : 1 verde rugosa. Dica: resolva cada característica separadamente e multiplique as probabilidades."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Cruzamento VvRr x VvRr, característica por característica",
+   "cab": [
+    "Característica",
+    "Cruzamento",
+    "Proporção"
+   ],
+   "linhas": [
+    [
+     "Cor",
+     "Vv x Vv",
+     "3/4 amarela, 1/4 verde"
+    ],
+    [
+     "Textura",
+     "Rr x Rr",
+     "3/4 lisa, 1/4 rugosa"
+    ],
+    [
+     "Juntas",
+     "multiplica",
+     "verde e rugosa: 1/4 x 1/4 = 1/16"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "A segunda lei de Mendel também é chamada de lei da:",
+   "alternativas": [
+    "dominância completa",
+    "segregação independente",
+    "codominância",
+    "herança ligada ao sexo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos tipos de gameta forma uma planta VvRr? Quais são?",
+   "linha": true,
+   "resposta": "4 tipos: VR, Vr, vR e vr."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos tipos de gameta diferentes forma um indivíduo AaBbCc, com os três genes em cromossomos diferentes?",
+   "alternativas": [
+    "3",
+    "6",
+    "8",
+    "9"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos tipos de gameta forma uma planta VVrr?",
+   "alternativas": [
+    "1",
+    "2",
+    "4",
+    "8"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a proporção fenotípica esperada no cruzamento VvRr x VvRr?",
+   "alternativas": [
+    "3 : 1",
+    "1 : 2 : 1",
+    "1 : 1 : 1 : 1",
+    "9 : 3 : 3 : 1"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "No cruzamento VvRr x VvRr, qual é a probabilidade de nascer uma planta de semente verde e rugosa?",
+   "linha": true,
+   "resposta": "1/16 (1/4 x 1/4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mesmo cruzamento, qual é a probabilidade de nascer uma planta de semente amarela e lisa?",
+   "alternativas": [
+    "3/16",
+    "9/16",
+    "1/16",
+    "3/4"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Desse cruzamento nasceram 320 plantas. Quantas devem ter sementes amarelas e lisas e quantas verdes e rugosas?",
+   "linha": true,
+   "resposta": "Cerca de 180 amarelas e lisas (9/16 de 320) e 20 verdes e rugosas (1/16 de 320)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de um descendente VVRR no cruzamento VvRr x VvRr?",
+   "alternativas": [
+    "1/4",
+    "1/8",
+    "9/16",
+    "1/16"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "No cruzamento AaBb x AaBb, qual é a probabilidade de um filho com genótipo AaBb?",
+   "alternativas": [
+    "1/4",
+    "1/16",
+    "1/2",
+    "9/16"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma planta de semente amarela e lisa, duplo heterozigota (VvRr), é cruzada com uma verde e rugosa (vvrr). Qual é a proporção fenotípica esperada?",
+   "linha": true,
+   "resposta": "1 amarela lisa : 1 amarela rugosa : 1 verde lisa : 1 verde rugosa (25% de cada)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No cruzamento Vvrr x vvRr, qual é a probabilidade de nascer uma planta verde e lisa?",
+   "alternativas": [
+    "1/16",
+    "1/4",
+    "1/2",
+    "3/4"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a segunda lei de Mendel não vale para dois genes que estão muito próximos no mesmo cromossomo?",
+   "linha": true,
+   "resposta": "Porque esses genes tendem a ir juntos para o mesmo gameta (estão ligados) e não se separam de forma independente."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um criador quer saber se uma planta de semente amarela e lisa é VVRR ou VvRr. Que cruzamento ele pode fazer e como interpretar o resultado?",
+   "linhas": 3,
+   "resposta": "Ele pode fazer o cruzamento-teste com uma planta verde e rugosa (vvrr). Se todos os descendentes forem amarelos e lisos (em uma amostra grande), a planta provavelmente é VVRR. Se aparecerem verdes ou rugosas, ela é heterozigota; com as quatro classes em proporções iguais, ela é VvRr."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que, para resolver o cruzamento VvRr x VvRr, podemos analisar cada característica separadamente e depois multiplicar as probabilidades.",
+   "linhas": 3,
+   "resposta": "Porque, pela segregação independente, o alelo de cor que vai para o gameta não influencia o alelo de textura. Eventos independentes têm probabilidade conjunta igual ao produto das probabilidades de cada um."
+  }
+ ]
+}

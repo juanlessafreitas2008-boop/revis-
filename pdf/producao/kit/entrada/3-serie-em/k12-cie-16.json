@@ -1,0 +1,175 @@
+{
+ "id": "k12-cie-16",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Biologia: evidências da evolução e especiação",
+ "resumo": "Reconhecer as principais evidências da evolução, diferenciar órgãos homólogos e análogos e entender como surgem novas espécies.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT201",
+  "EM13CNT208"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Várias evidências apoiam a evolução: os fósseis, restos ou marcas de seres que viveram há muito tempo; a anatomia comparada, que mostra órgãos com a mesma origem em espécies diferentes; a embriologia, que mostra semelhanças entre embriões; e a comparação do DNA e das proteínas. Novas espécies surgem por especiação. Exemplo: uma população dividida por um rio ou montanha passa a evoluir separada; com o tempo, as diferenças se acumulam até que os grupos não consigam mais se cruzar e gerar descendentes férteis."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Órgãos homólogos e análogos",
+   "cab": [
+    "Tipo",
+    "Origem embrionária",
+    "Função",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "Homólogos",
+     "mesma origem",
+     "pode ser diferente",
+     "braço humano, asa de morcego e nadadeira de baleia"
+    ],
+    [
+     "Análogos",
+     "origens diferentes",
+     "parecida",
+     "asa de inseto e asa de ave"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que são fósseis?",
+   "alternativas": [
+    "Seres vivos que vivem em cavernas",
+    "Restos ou vestígios de seres que viveram em épocas passadas, preservados em rochas e outros materiais",
+    "Rochas com formato de animais, sem relação com seres vivos",
+    "Animais extintos recentemente, mantidos em museus"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O braço humano, a asa do morcego e a nadadeira da baleia têm a mesma origem embrionária e ossos parecidos. Eles são órgãos:",
+   "alternativas": [
+    "análogos",
+    "vestigiais",
+    "homólogos",
+    "artificiais"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que indicam os órgãos homólogos sobre as espécies que os possuem?",
+   "linha": true,
+   "resposta": "Que essas espécies têm um ancestral comum."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A asa de uma borboleta e a asa de um beija-flor têm a mesma função, mas origens diferentes. São órgãos:",
+   "alternativas": [
+    "análogos",
+    "homólogos",
+    "vestigiais",
+    "idênticos"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se chama o processo em que espécies não aparentadas desenvolvem estruturas parecidas por viverem em ambientes semelhantes?",
+   "linha": true,
+   "resposta": "Convergência evolutiva (evolução convergente)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Algumas baleias têm pequenos ossos de quadril, sem função na locomoção. Essas estruturas são chamadas de:",
+   "alternativas": [
+    "órgãos análogos",
+    "órgãos homólogos funcionais",
+    "fósseis vivos",
+    "estruturas vestigiais"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mais parecido é o DNA de duas espécies, mais provável é que elas:",
+   "alternativas": [
+    "vivam no mesmo lugar",
+    "tenham um ancestral comum mais recente",
+    "comam os mesmos alimentos",
+    "tenham o mesmo tamanho"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O carbono-14 tem meia-vida de cerca de 5 730 anos. Um fóssil tem 25% do carbono-14 que tinha quando o ser vivo morreu. Qual é a idade aproximada do fóssil?",
+   "linha": true,
+   "resposta": "Cerca de 11 460 anos (duas meias-vidas: 100% para 50% e de 50% para 25%)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo conceito biológico, duas populações pertencem à mesma espécie quando:",
+   "alternativas": [
+    "têm a mesma cor",
+    "vivem na mesma região",
+    "podem se cruzar na natureza e gerar descendentes férteis",
+    "comem o mesmo tipo de alimento"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O cavalo e a jumenta podem se cruzar e gerar a mula, que é estéril. Cavalo e jumento são da mesma espécie? Por quê?",
+   "linha": true,
+   "resposta": "Não. Embora se cruzem, o descendente (a mula) é estéril."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na especiação alopátrica, o primeiro passo costuma ser:",
+   "alternativas": [
+    "o isolamento geográfico de parte da população",
+    "o aparecimento de um indivíduo totalmente novo",
+    "o cruzamento entre espécies diferentes",
+    "a extinção da espécie original"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os tentilhões das ilhas Galápagos têm bicos de formatos variados, adaptados a diferentes alimentos, e descendem de um ancestral comum. Esse processo é chamado de:",
+   "alternativas": [
+    "convergência",
+    "irradiação adaptativa",
+    "geração espontânea",
+    "fixismo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os estudos de fósseis e de DNA indicam que a nossa espécie, Homo sapiens, surgiu em qual continente?",
+   "linha": true,
+   "resposta": "Na África."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique o que é isolamento reprodutivo e por que ele é essencial para a formação de uma nova espécie.",
+   "linhas": 3,
+   "resposta": "É qualquer mecanismo que impede que duas populações se cruzem ou gerem descendentes férteis. Sem ele, as populações continuariam trocando genes e as diferenças acumuladas se misturariam. Com o isolamento reprodutivo, cada população segue evoluindo de forma independente e passa a ser outra espécie."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma população de roedores foi separada por um grande rio. Descreva o que pode acontecer com os dois grupos ao longo de muitas gerações.",
+   "linhas": 3,
+   "resposta": "Separados, os grupos deixam de trocar genes. Cada um sofre mutações diferentes e é submetido à seleção natural de seu ambiente, além de mudanças ao acaso. As diferenças se acumulam. Se, depois de muito tempo, os grupos se reencontrarem e não puderem mais gerar descendentes férteis, terão se tornado espécies diferentes."
+  }
+ ]
+}

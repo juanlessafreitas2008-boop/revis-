@@ -1,0 +1,165 @@
+{
+ "id": "k10-mat-05",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Lendo gráficos de funções",
+ "resumo": "Ler e interpretar funções dadas por tabelas e gráficos: máximo, mínimo, crescimento, taxa de variação e zeros, com olhar crítico para as escalas.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT101",
+  "EM13MAT102"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Ao ler o gráfico de uma função, observe: onde ela cresce (o gráfico sobe da esquerda para a direita), onde ela decresce (desce), o ponto de máximo e o de mínimo, e os zeros (onde o gráfico corta o eixo x, isto é, f(x) = 0). A taxa média de variação entre dois pontos é a variação de y dividida pela variação de x. Exemplo: se a temperatura passa de 15 °C às 6 h para 27 °C às 12 h, a taxa é (27 − 15) ÷ (12 − 6) = 2 °C por hora."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Temperatura em uma cidade fictícia ao longo de um dia (entre dois horários, considere que a temperatura varia de forma linear)",
+   "cab": [
+    "Hora",
+    "0 h",
+    "3 h",
+    "6 h",
+    "9 h",
+    "12 h",
+    "15 h",
+    "18 h",
+    "21 h",
+    "24 h"
+   ],
+   "linhas": [
+    [
+     "°C",
+     "18",
+     "16",
+     "15",
+     "20",
+     "27",
+     "30",
+     "25",
+     "21",
+     "19"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi a temperatura máxima e em que horário ela ocorreu?",
+   "linha": true,
+   "resposta": "30 °C, às 15 h."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi a temperatura mínima e em que horário ela ocorreu?",
+   "linha": true,
+   "resposta": "15 °C, às 6 h."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual intervalo a temperatura só aumentou?",
+   "alternativas": [
+    "De 0 h a 6 h",
+    "De 6 h a 15 h",
+    "De 15 h a 24 h",
+    "De 12 h a 21 h"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual intervalo a temperatura só diminuiu?",
+   "alternativas": [
+    "De 15 h a 24 h",
+    "De 3 h a 9 h",
+    "De 9 h a 15 h",
+    "De 12 h a 18 h"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi a amplitude térmica do dia (máxima menos mínima)?",
+   "linha": true,
+   "resposta": "30 − 15 = 15 °C"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi a taxa média de variação da temperatura entre 6 h e 12 h?",
+   "alternativas": [
+    "1 °C por hora",
+    "12 °C por hora",
+    "2 °C por hora",
+    "4,5 °C por hora"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi a taxa média de variação entre 15 h e 21 h? O que o sinal indica?",
+   "linha": true,
+   "resposta": "(21 − 30) ÷ 6 = −1,5 °C por hora. O sinal negativo indica que a temperatura caiu."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual intervalo de 3 horas a temperatura subiu mais?",
+   "alternativas": [
+    "Das 6 h às 9 h",
+    "Das 12 h às 15 h",
+    "Das 0 h às 3 h",
+    "Das 9 h às 12 h"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando a tabela, estime a temperatura às 13 h 30 min.",
+   "linha": true,
+   "resposta": "28,5 °C (das 12 h às 15 h ela sobe 1 °C por hora: 27 + 1,5 = 28,5)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O gráfico de uma função f é uma reta que passa pelos pontos (−2, −6), (0, −2), (1, 0) e (3, 4). Qual é o zero de f?",
+   "linha": true,
+   "resposta": "x = 1"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para a mesma função f da questão anterior, quando f(x) é positiva?",
+   "alternativas": [
+    "Para x > 1",
+    "Para x < 1",
+    "Para x > −2",
+    "Para todo x"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma bola é chutada para cima e depois cai no chão. Como é o gráfico da altura da bola em função do tempo?",
+   "alternativas": [
+    "Sempre crescente",
+    "Sempre decrescente",
+    "Primeiro crescente, depois decrescente, com um ponto de máximo",
+    "Primeiro decrescente, depois crescente, com um ponto de mínimo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um gráfico de barras de uma reportagem fictícia compara as vendas de duas lojas: 95 e 100 unidades. O eixo vertical começa em 90, e não em 0. Por que esse gráfico pode enganar o leitor?",
+   "linhas": 3,
+   "resposta": "Como o eixo começa em 90, a barra de 100 fica com o dobro da altura da barra de 95, e parece que a diferença é enorme. Na verdade, a diferença é de só 5 unidades, cerca de 5%."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma curva no plano cartesiano é cortada duas vezes por uma mesma reta vertical. Essa curva pode ser o gráfico de uma função de x? Justifique.",
+   "linhas": 2,
+   "resposta": "Não. A reta vertical marca um único valor de x, e cortar a curva em dois pontos significa que esse x teria duas imagens, o que não pode acontecer em uma função."
+  }
+ ]
+}

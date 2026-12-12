@@ -1,0 +1,183 @@
+{
+ "id": "k12-mat-16",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Transformações geométricas no plano cartesiano",
+ "resumo": "Aplicar translações, reflexões, rotações e homotetias a pontos e figuras do plano cartesiano e reconhecer o que cada transformação preserva.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT105"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Transformações geométricas movem ou mudam figuras seguindo uma regra para as coordenadas. Translação, reflexão e rotação são isometrias: não mudam distâncias nem ângulos, então a figura continua do mesmo tamanho. A homotetia amplia ou reduz a figura, mantendo a forma. Exemplo: transladar o ponto (2, 3) pelo vetor (4, -1) leva a (2 + 4, 3 - 1) = (6, 2)."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Regras com centro ou eixo na origem",
+   "cab": [
+    "Transformação",
+    "Ponto (x, y) vai para"
+   ],
+   "linhas": [
+    [
+     "Translação pelo vetor (a, b)",
+     "(x + a, y + b)"
+    ],
+    [
+     "Reflexão no eixo x",
+     "(x, -y)"
+    ],
+    [
+     "Reflexão no eixo y",
+     "(-x, y)"
+    ],
+    [
+     "Reflexão na origem (rotação de 180 graus)",
+     "(-x, -y)"
+    ],
+    [
+     "Reflexão na reta y = x",
+     "(y, x)"
+    ],
+    [
+     "Rotação de 90 graus no sentido anti-horário",
+     "(-y, x)"
+    ],
+    [
+     "Homotetia de razão k",
+     "(kx, ky)"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Translade o ponto A(2, 3) pelo vetor (4, -1).",
+   "linha": true,
+   "resposta": "(6, 2)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A reflexão do ponto (3, -5) em relação ao eixo x é:",
+   "alternativas": [
+    "(-3, -5)",
+    "(-3, 5)",
+    "(3, 5)",
+    "(5, 3)"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A reflexão do ponto (-2, 7) em relação ao eixo y é:",
+   "alternativas": [
+    "(2, 7)",
+    "(-2, -7)",
+    "(2, -7)",
+    "(7, -2)"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a imagem do ponto (4, 1) pela reflexão em relação à origem?",
+   "linha": true,
+   "resposta": "(-4, -1)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Girando o ponto (3, 1) em 90 graus no sentido anti-horário, em torno da origem, obtemos:",
+   "alternativas": [
+    "(1, 3)",
+    "(-3, 1)",
+    "(1, -3)",
+    "(-1, 3)"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a imagem do ponto (2, -6) por uma rotação de 180 graus em torno da origem?",
+   "linha": true,
+   "resposta": "(-2, 6)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A reflexão do ponto (5, 2) em relação à reta y = x é:",
+   "alternativas": [
+    "(-5, -2)",
+    "(2, 5)",
+    "(5, -2)",
+    "(-2, 5)"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Aplique uma homotetia de razão 2, com centro na origem, ao triângulo de vértices (1, 1), (3, 1) e (1, 4).",
+   "linha": true,
+   "resposta": "(2, 2), (6, 2) e (2, 8)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Depois dessa homotetia de razão 2, a área do triângulo fica:",
+   "alternativas": [
+    "igual",
+    "2 vezes maior",
+    "8 vezes maior",
+    "4 vezes maior"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas transformações muda o tamanho da figura?",
+   "alternativas": [
+    "Translação",
+    "Rotação",
+    "Homotetia de razão 3",
+    "Reflexão no eixo y"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual vetor de translação leva o ponto (1, 4) ao ponto (5, 1)?",
+   "linha": true,
+   "resposta": "(4, -3)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Refletir um ponto no eixo x e depois refletir o resultado no eixo y é o mesmo que:",
+   "alternativas": [
+    "transladar o ponto",
+    "girar o ponto 180 graus em torno da origem",
+    "girar 90 graus",
+    "não fazer nada"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um quadrado de lado 3 sofre uma homotetia de razão 1/3. Qual é o lado e qual é a área da nova figura?",
+   "linha": true,
+   "resposta": "Lado 1 e área 1 (a área original 9 fica dividida por 9)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O triângulo de vértices (1, 1), (4, 1) e (1, 3) foi transformado no triângulo (-1, 1), (-4, 1) e (-1, 3). Que transformação foi usada?",
+   "linha": true,
+   "resposta": "Reflexão em relação ao eixo y"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um artista quer criar um padrão para azulejos usando só isometrias, para que todas as peças tenham o mesmo tamanho. Quais transformações ele pode usar e por quê?",
+   "linhas": 2,
+   "resposta": "Translações, reflexões e rotações, porque elas preservam distâncias e ângulos: a figura muda de posição ou de orientação, mas continua congruente à original. A homotetia mudaria o tamanho."
+  }
+ ]
+}

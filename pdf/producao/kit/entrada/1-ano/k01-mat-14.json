@@ -1,0 +1,146 @@
+{
+ "id": "k01-mat-14",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1º ano",
+ "titulo": "Direita, esquerda, frente e atrás",
+ "resumo": "Descrever onde estão pessoas e objetos usando direita, esquerda, frente e atrás, a partir de um ponto de referência.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF01MA11",
+  "EF01MA12"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para dizer ONDE está uma pessoa ou um objeto, usamos palavras como DIREITA, ESQUERDA, FRENTE e ATRÁS. Mas atenção: depende de QUEM está olhando. Exemplo: Lia está de frente para a lousa. A porta fica à ESQUERDA dela. Se Lia virar de costas para a lousa, a porta passa a ficar à DIREITA dela."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Meu corpo como referência"
+  },
+  {
+   "t": "lista",
+   "titulo": "Pense no seu corpo",
+   "itens": [
+    "A mão que você usa para dar tchau pode ser a direita ou a esquerda. Descubra a sua!",
+    "O que está diante dos seus olhos está à sua FRENTE.",
+    "O que fica nas suas costas está ATRÁS de você."
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Na sala de aula"
+  },
+  {
+   "t": "texto",
+   "titulo": "Onde cada um senta",
+   "paragrafos": [
+    "Na sala da professora Rosa, os alunos estão olhando para a lousa.",
+    "Davi senta na FRENTE de Júlia. Júlia senta ATRÁS de Davi.",
+    "À DIREITA de Davi senta Paulo. À ESQUERDA de Davi senta Sofia."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Lugares na sala (alunos olhando para a lousa)",
+   "cab": [
+    "Esquerda",
+    "Meio",
+    "Direita"
+   ],
+   "linhas": [
+    [
+     "",
+     "LOUSA (frente da sala)",
+     ""
+    ],
+    [
+     "Sofia",
+     "Davi",
+     "Paulo"
+    ],
+    [
+     "",
+     "Júlia",
+     ""
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem senta ATRÁS de Davi?",
+   "alternativas": [
+    "Paulo",
+    "Júlia",
+    "Sofia"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem senta à DIREITA de Davi?",
+   "alternativas": [
+    "Paulo",
+    "Sofia",
+    "Júlia"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem senta à ESQUERDA de Davi?",
+   "alternativas": [
+    "Júlia",
+    "Paulo",
+    "Sofia"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem senta na FRENTE de Júlia?",
+   "linha": true,
+   "resposta": "Davi"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando você está de frente para a lousa, a lousa está:",
+   "alternativas": [
+    "atrás de você",
+    "na sua frente",
+    "embaixo de você"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para saber se algo está à direita ou à esquerda, precisamos saber:",
+   "alternativas": [
+    "a posição de quem está olhando",
+    "a cor do objeto",
+    "o tamanho do objeto"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Levante a mão DIREITA. Agora escreva: com qual mão você escreve?",
+   "linha": true,
+   "resposta": "Resposta pessoal: direita ou esquerda."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Olhe ao seu redor. Escreva o que está ATRÁS de você agora.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal."
+  },
+  {
+   "t": "desenho",
+   "enunciado": "Desenhe você no meio. Coloque uma BOLA à sua direita e uma ÁRVORE à sua esquerda.",
+   "altura": 45
+  }
+ ]
+}

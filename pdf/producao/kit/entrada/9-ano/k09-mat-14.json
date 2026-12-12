@@ -1,0 +1,150 @@
+{
+ "id": "k09-mat-14",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Velocidade, densidade e outras razões",
+ "resumo": "Resolver problemas com razões entre grandezas de espécies diferentes, como velocidade média, densidade demográfica e consumo.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09MA07"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Algumas razões comparam grandezas de tipos diferentes e por isso têm unidade composta. Velocidade média é distância dividida por tempo (km/h ou m/s). Densidade demográfica é número de habitantes dividido pela área (hab/km²). Densidade de um material é massa dividida por volume (g/cm³). Exemplo: um ônibus percorre 240 km em 3 horas. Sua velocidade média é 240 : 3 = 80 km/h. Para passar de km/h para m/s, divida por 3,6."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um carro percorreu 300 km em 4 horas. Qual foi a sua velocidade média?",
+   "linha": true,
+   "resposta": "75 km/h"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ciclista mantém 18 km/h durante 2,5 horas. Quantos quilômetros ele percorre?",
+   "alternativas": [
+    "7,2 km",
+    "20,5 km",
+    "45 km",
+    "36 km"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto tempo leva uma viagem de 360 km a uma velocidade média de 90 km/h?",
+   "linha": true,
+   "resposta": "4 horas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um município inventado tem 120 000 habitantes e 400 km² de área. Qual é a sua densidade demográfica?",
+   "alternativas": [
+    "30 hab/km²",
+    "300 hab/km²",
+    "3 000 hab/km²",
+    "48 000 hab/km²"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Outro município inventado tem 50 000 habitantes e 2 500 km². Qual é a sua densidade demográfica?",
+   "linha": true,
+   "resposta": "20 hab/km²"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Comparando os dois municípios das questões anteriores, qual é o mais povoado (com mais habitantes por km²)?",
+   "alternativas": [
+    "O segundo, porque tem área maior",
+    "Os dois são igualmente povoados",
+    "O segundo, porque tem 20 hab/km²",
+    "O primeiro, com 300 hab/km²"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a velocidade de 72 km/h em metros por segundo?",
+   "alternativas": [
+    "20 m/s",
+    "72 m/s",
+    "259,2 m/s",
+    "7,2 m/s"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Transforme 15 m/s em km/h.",
+   "linha": true,
+   "resposta": "54 km/h"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um bloco de metal tem 600 g de massa e 200 cm³ de volume. Qual é a sua densidade?",
+   "linha": true,
+   "resposta": "3 g/cm³"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um carro percorreu 420 km gastando 35 litros de combustível. Qual foi o consumo médio?",
+   "alternativas": [
+    "8 km/L",
+    "12 km/L",
+    "14 km/L",
+    "15 km/L"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O arroz é vendido em pacote de 500 g por R$ 6,00 ou de 1 kg por R$ 11,00. Qual é mais vantajoso?",
+   "alternativas": [
+    "O de 1 kg, que sai a R$ 11,00 o quilo",
+    "O de 500 g, que sai a R$ 6,00 o quilo",
+    "Os dois têm o mesmo preço por quilo",
+    "O de 500 g, porque é mais barato"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma torneira enche um tanque de 240 litros em 8 minutos. Qual é a vazão da torneira?",
+   "linha": true,
+   "resposta": "30 litros por minuto"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma atleta corre 100 m em 12,5 segundos. Qual foi a sua velocidade média?",
+   "alternativas": [
+    "12,5 m/s",
+    "80 m/s",
+    "8 m/s",
+    "1,25 m/s"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma família viajou 120 km em 2 horas e depois mais 120 km em 3 horas. Qual foi a velocidade média na viagem toda?",
+   "alternativas": [
+    "50 km/h",
+    "48 km/h",
+    "45 km/h",
+    "60 km/h"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma cidade pequena pode ter densidade demográfica maior que a de uma cidade com muito mais habitantes? Explique.",
+   "linhas": 3,
+   "resposta": "Sim. A densidade depende da população e da área. Se a cidade pequena tiver área muito pequena, pode ter mais habitantes por km² que uma cidade grande espalhada por uma área enorme."
+  }
+ ]
+}

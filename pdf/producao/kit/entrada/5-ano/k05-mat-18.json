@@ -1,0 +1,170 @@
+{
+ "id": "k05-mat-18",
+ "colecao": "Kit de atividades",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "A balança em equilíbrio",
+ "resumo": "Perceber que uma igualdade continua verdadeira quando fazemos a mesma operação dos dois lados.",
+ "tipo": "lista",
+ "bncc": [
+  "EF05MA10"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma igualdade é como uma balança em equilíbrio: os dois lados valem o mesmo. Exemplo: 5 + 3 = 8. Se colocarmos 2 a mais de cada lado, a balança continua equilibrada: 5 + 3 + 2 = 8 + 2, porque 10 = 10. O mesmo vale se tirarmos, multiplicarmos ou dividirmos os dois lados pelo mesmo número. Se mexermos em um lado só, a igualdade deixa de ser verdadeira."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Mexendo nos dois lados de 6 + 4 = 10",
+   "cab": [
+    "O que fizemos",
+    "Lado esquerdo",
+    "Lado direito",
+    "Continua igual?"
+   ],
+   "linhas": [
+    [
+     "Somamos 5",
+     "6 + 4 + 5 = 15",
+     "10 + 5 = 15",
+     "Sim"
+    ],
+    [
+     "Tiramos 3",
+     "6 + 4 - 3 = 7",
+     "10 - 3 = 7",
+     "Sim"
+    ],
+    [
+     "Multiplicamos por 2",
+     "(6 + 4) x 2 = 20",
+     "10 x 2 = 20",
+     "Sim"
+    ],
+    [
+     "Dividimos por 2",
+     "(6 + 4) ÷ 2 = 5",
+     "10 ÷ 2 = 5",
+     "Sim"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sabemos que 12 + 8 = 20. Se somarmos 5 aos dois lados, o lado direito fica igual a:",
+   "alternativas": [
+    "25",
+    "20",
+    "15",
+    "30"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sabemos que 3 x 4 = 12. Complete: 3 x 4 x 2 = 12 x 2 = ____",
+   "linha": true,
+   "resposta": "24"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sabemos que 15 = 10 + 5. Tirando 3 dos dois lados, quanto vale cada lado?",
+   "linha": true,
+   "resposta": "Cada lado vale 12 (15 - 3 = 12 e 10 + 5 - 3 = 12)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A igualdade 6 + 4 = 5 + 5 é:",
+   "alternativas": [
+    "falsa, porque os números são diferentes",
+    "verdadeira, porque os dois lados valem 10",
+    "falsa, porque 6 é maior que 5",
+    "verdadeira, porque 6 + 4 = 5"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete para a igualdade ficar verdadeira: 7 + 8 = 10 + ____",
+   "linha": true,
+   "resposta": "5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sabendo que 4 x 5 = 20, divida os dois lados por 2. O que acontece com a igualdade?",
+   "linhas": 2,
+   "resposta": "Fica 10 = 10. A igualdade continua verdadeira."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas igualdades é verdadeira?",
+   "alternativas": [
+    "8 + 7 = 20 - 6",
+    "12 + 3 = 4 x 5",
+    "9 + 6 = 20 - 5",
+    "30 - 10 = 2 x 9"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa balança equilibrada, de um lado há 2 melões iguais e do outro há dois pesos, um de 3 kg e um de 1 kg. Quantos quilos tem cada melão?",
+   "linha": true,
+   "resposta": "2 kg cada melão (3 + 1 = 4 e 4 ÷ 2 = 2)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na balança da questão anterior, tiramos 1 melão. O que fazer para a balança continuar equilibrada?",
+   "alternativas": [
+    "Tirar 1 kg do outro lado",
+    "Não precisa fazer nada",
+    "Colocar 2 kg do outro lado",
+    "Tirar 2 kg do outro lado"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 25 + 15 = 30 + ____",
+   "linha": true,
+   "resposta": "10"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 8 x 3 = 6 x ____",
+   "alternativas": [
+    "4",
+    "3",
+    "5",
+    "18"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma balança tem 500 g em cada prato e está equilibrada. Lia coloca mais 200 g só no prato da esquerda. O que acontece?",
+   "alternativas": [
+    "A balança continua equilibrada",
+    "O prato da direita desce",
+    "O prato da esquerda desce",
+    "Os dois pratos descem"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 48 ÷ 4 = 36 ÷ ____",
+   "linha": true,
+   "resposta": "3 (os dois lados valem 12)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana e Beto têm a mesma quantidade de figurinhas. Cada um ganha mais 15. Eles continuam com quantidades iguais? Explique usando a ideia da balança.",
+   "linhas": 2,
+   "resposta": "Sim. Se os dois lados eram iguais e cada um recebeu a mesma quantidade, a balança continua equilibrada."
+  }
+ ]
+}

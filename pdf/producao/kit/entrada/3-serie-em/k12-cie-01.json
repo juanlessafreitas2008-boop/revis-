@@ -1,0 +1,172 @@
+{
+ "id": "k12-cie-01",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Biologia: genética mendeliana e a primeira lei",
+ "resumo": "Usar os conceitos de gene, alelo, genótipo e fenótipo para prever, com probabilidades, o resultado de cruzamentos de um par de características.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT205",
+  "EM13CNT202"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "No século XIX, Gregor Mendel cruzou ervilhas e percebeu que cada característica é determinada por um par de fatores, hoje chamados de alelos. Um vem do pai e outro da mãe. O alelo dominante (letra maiúscula) se manifesta mesmo em dose única; o recessivo (minúscula) só aparece em dupla. Primeira lei: os dois alelos se separam na formação dos gametas. Exemplo: semente amarela (V) domina a verde (v). No cruzamento Vv x Vv, os filhos esperados são 1 VV : 2 Vv : 1 vv, ou seja, 3 amarelas para 1 verde."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Quadro de cruzamento Vv x Vv",
+   "cab": [
+    "Gametas",
+    "V",
+    "v"
+   ],
+   "linhas": [
+    [
+     "V",
+     "VV (amarela)",
+     "Vv (amarela)"
+    ],
+    [
+     "v",
+     "Vv (amarela)",
+     "vv (verde)"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem realizou os experimentos com ervilhas que deram origem à genética clássica?",
+   "alternativas": [
+    "Charles Darwin",
+    "Louis Pasteur",
+    "Gregor Mendel",
+    "Robert Hooke"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se chamam as formas diferentes de um mesmo gene, como os que determinam semente amarela ou verde?",
+   "linha": true,
+   "resposta": "Alelos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O fenótipo de um indivíduo é:",
+   "alternativas": [
+    "o conjunto de genes que ele recebeu dos pais",
+    "a característica que se observa, resultado do genótipo e do ambiente",
+    "o número de cromossomos de suas células",
+    "apenas a cor de seus olhos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se chama o indivíduo que tem dois alelos iguais para uma característica, como VV ou vv?",
+   "linha": true,
+   "resposta": "Homozigoto."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nas ervilhas, o alelo V (amarela) domina o alelo v (verde). Qual é a cor da semente de uma planta Vv?",
+   "alternativas": [
+    "Amarela",
+    "Verde",
+    "Metade amarela e metade verde",
+    "Amarelo-esverdeada"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o resultado do cruzamento de uma planta VV com uma planta vv?",
+   "alternativas": [
+    "100% de sementes verdes",
+    "50% amarelas e 50% verdes",
+    "3 amarelas para 1 verde",
+    "100% de sementes amarelas, todas Vv"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "No cruzamento Vv x Vv, qual é a proporção genotípica esperada?",
+   "alternativas": [
+    "1 VV : 2 Vv : 1 vv",
+    "3 VV : 1 vv",
+    "1 VV : 1 vv",
+    "2 VV : 1 Vv : 1 vv"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mesmo cruzamento Vv x Vv, qual é a proporção fenotípica esperada?",
+   "linha": true,
+   "resposta": "3 amarelas : 1 verde."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de nascer uma planta de semente verde do cruzamento Vv x Vv?",
+   "alternativas": [
+    "1/2",
+    "3/4",
+    "1/4",
+    "zero"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma planta Vv foi cruzada com uma planta vv. O que se espera entre os descendentes?",
+   "alternativas": [
+    "100% amarelas",
+    "50% amarelas e 50% verdes",
+    "75% amarelas e 25% verdes",
+    "100% verdes"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Do cruzamento Vv x Vv nasceram 400 sementes. Quantas sementes verdes são esperadas?",
+   "linha": true,
+   "resposta": "Cerca de 100 sementes verdes (1/4 de 400)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O albinismo é uma característica recessiva. Um casal de pigmentação normal teve um filho albino. Qual é o genótipo dos pais?",
+   "alternativas": [
+    "Os dois são homozigotos dominantes (AA)",
+    "Um é homozigoto dominante (AA) e o outro homozigoto recessivo (aa)",
+    "Os dois são homozigotos recessivos (aa)",
+    "Os dois são heterozigotos (Aa)"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de o próximo filho desse casal também ser albino?",
+   "linha": true,
+   "resposta": "1/4 (25%)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é o cruzamento-teste e para que ele serve?",
+   "linhas": 3,
+   "resposta": "É o cruzamento de um indivíduo com característica dominante, de genótipo desconhecido, com um homozigoto recessivo. Se aparecer algum descendente recessivo, o indivíduo testado é heterozigoto; se todos forem dominantes (em uma amostra grande), ele provavelmente é homozigoto dominante."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um casal Aa x Aa tem quatro filhos, e nenhum é albino. Isso contradiz a proporção de 1/4 de albinos? Explique usando a ideia de probabilidade.",
+   "linhas": 3,
+   "resposta": "Não. A proporção de 1/4 é uma probabilidade, que vale para cada nascimento e se aproxima do esperado em amostras grandes. Em poucos filhos, o resultado pode se afastar do esperado, como acontece ao jogar uma moeda poucas vezes."
+  }
+ ]
+}

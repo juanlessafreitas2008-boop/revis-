@@ -1,0 +1,175 @@
+{
+ "id": "k11-mat-17",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Probabilidade condicional e eventos sucessivos",
+ "resumo": "Calcular probabilidades de eventos que acontecem em sequência, com e sem reposição, e probabilidades condicionais a partir de tabelas.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT312"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Em experimentos sucessivos, multiplicamos as probabilidades de cada etapa: P(A e B) = P(A) x P(B, sabendo que A aconteceu). Se um resultado não muda o outro (eventos independentes), basta P(A) x P(B). A probabilidade condicional P(B dado A) é calculada só entre os casos em que A aconteceu. Exemplo: uma urna tem 3 bolas azuis e 2 vermelhas; tirando 2 bolas sem repor, P(duas azuis) = 3/5 x 2/4 = 6/20 = 3/10."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Pesquisa fictícia com 100 alunos de uma escola",
+   "cab": [
+    "Turno",
+    "Pratica esporte",
+    "Não pratica",
+    "Total"
+   ],
+   "linhas": [
+    [
+     "Manhã",
+     "30",
+     "20",
+     "50"
+    ],
+    [
+     "Tarde",
+     "25",
+     "25",
+     "50"
+    ],
+    [
+     "Total",
+     "55",
+     "45",
+     "100"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma moeda e um dado são lançados. Qual é a probabilidade de sair cara e o número 6?",
+   "alternativas": [
+    "1/12",
+    "1/8",
+    "2/6",
+    "1/6"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Da urna com 3 bolas azuis e 2 vermelhas, tiram-se 2 bolas COM reposição (a primeira volta antes da segunda). Qual é a probabilidade de as duas serem azuis?",
+   "linha": true,
+   "resposta": "3/5 x 3/5 = 9/25"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Da mesma urna, tirando 2 bolas SEM reposição, qual é a probabilidade de as duas serem vermelhas?",
+   "alternativas": [
+    "4/25",
+    "1/5",
+    "1/10",
+    "2/9"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Da mesma urna, sem reposição, qual é a probabilidade de sair uma bola de cada cor (em qualquer ordem)?",
+   "linha": true,
+   "resposta": "3/5 x 2/4 + 2/5 x 3/4 = 6/20 + 6/20 = 12/20 = 3/5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na pesquisa da tabela, qual é a probabilidade de um aluno sorteado praticar esporte?",
+   "alternativas": [
+    "30/100",
+    "55/100",
+    "30/55",
+    "1/2"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sorteando um aluno do turno da manhã, qual é a probabilidade de ele praticar esporte?",
+   "linha": true,
+   "resposta": "30/50 = 3/5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sabendo que o aluno sorteado pratica esporte, qual é a probabilidade de ele ser da manhã?",
+   "alternativas": [
+    "3/5",
+    "3/10",
+    "1/2",
+    "6/11"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de o aluno sorteado ser da tarde e não praticar esporte?",
+   "linha": true,
+   "resposta": "25/100 = 1/4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um dado é lançado duas vezes. Qual é a probabilidade de sair o mesmo número nas duas?",
+   "alternativas": [
+    "1/6",
+    "1/36",
+    "1/3",
+    "1/12"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um aluno chuta as respostas de 3 questões, cada uma com 4 alternativas e só uma certa. Qual é a probabilidade de acertar as 3?",
+   "linha": true,
+   "resposta": "(1/4) x (1/4) x (1/4) = 1/64"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nas mesmas condições, qual é a probabilidade de errar as 3?",
+   "alternativas": [
+    "3/4",
+    "1/64",
+    "9/16",
+    "27/64"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um dado foi lançado e sabe-se que saiu um número par. Qual é a probabilidade de ter saído o 6?",
+   "linha": true,
+   "resposta": "1/3 (os casos possíveis agora são só 2, 4 e 6)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois dados são lançados e a soma foi 8. Qual é a probabilidade de os dois números serem pares?",
+   "alternativas": [
+    "1/2",
+    "3/5",
+    "3/36",
+    "1/4"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa tem 10 lâmpadas, das quais 2 estão queimadas. Pegando 2 lâmpadas ao acaso, sem reposição, qual é a probabilidade de nenhuma estar queimada?",
+   "linha": true,
+   "resposta": "8/10 x 7/9 = 56/90 = 28/45"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique a diferença entre tirar bolas de uma urna com reposição e sem reposição, e por que isso muda as contas.",
+   "linhas": 3,
+   "resposta": "Com reposição, a bola volta e a urna fica igual, então a segunda retirada tem as mesmas probabilidades da primeira (eventos independentes). Sem reposição, a urna muda depois da primeira retirada, então a probabilidade da segunda depende do que saiu antes."
+  }
+ ]
+}

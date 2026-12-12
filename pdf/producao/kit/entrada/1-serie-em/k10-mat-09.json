@@ -1,0 +1,166 @@
+{
+ "id": "k10-mat-09",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Sistemas de equações lineares",
+ "resumo": "Resolver sistemas de duas equações do 1º grau pelos métodos da adição e da substituição, interpretar a solução no gráfico e classificar sistemas.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT301"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Um sistema de equações reúne duas condições que devem valer ao mesmo tempo. No método da adição, somamos as equações para eliminar uma incógnita. Exemplo: x + y = 10 e x − y = 4. Somando: 2x = 14, então x = 7. Voltando à primeira equação: 7 + y = 10, então y = 3. No gráfico, cada equação é uma reta, e a solução (7, 3) é o ponto onde as retas se cruzam."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Como classificar um sistema",
+   "cab": [
+    "Retas",
+    "Soluções",
+    "Nome"
+   ],
+   "linhas": [
+    [
+     "Concorrentes (se cruzam)",
+     "Uma única",
+     "Possível e determinado"
+    ],
+    [
+     "Coincidentes (a mesma reta)",
+     "Infinitas",
+     "Possível e indeterminado"
+    ],
+    [
+     "Paralelas distintas",
+     "Nenhuma",
+     "Impossível"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva o sistema: x + y = 12 e x − y = 2.",
+   "linha": true,
+   "resposta": "x = 7 e y = 5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva o sistema: 2x + y = 11 e x − y = 1.",
+   "linha": true,
+   "resposta": "x = 4 e y = 3"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva o sistema x = 2y e x + y = 18. A solução (x, y) é:",
+   "alternativas": [
+    "(12, 6)",
+    "(6, 12)",
+    "(9, 9)",
+    "(10, 8)"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva o sistema: 3x + 2y = 16 e x + 2y = 8.",
+   "linha": true,
+   "resposta": "x = 4 e y = 2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual par (x, y) é solução do sistema x + 3y = 11 e 2x − y = 1?",
+   "alternativas": [
+    "(3, 2)",
+    "(5, 2)",
+    "(2, 3)",
+    "(1, 1)"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um cinema, a inteira custa R$ 30 e a meia, R$ 15. Foram vendidos 40 ingressos e arrecadados R$ 870. Quantas meias-entradas foram vendidas?",
+   "alternativas": [
+    "18",
+    "22",
+    "20",
+    "24"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um estacionamento há carros e motos: são 30 veículos e 96 rodas. Quantos são os carros e quantas são as motos?",
+   "linha": true,
+   "resposta": "18 carros e 12 motos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A soma de dois números é 50 e a diferença entre eles é 14. Qual é o maior?",
+   "alternativas": [
+    "36",
+    "25",
+    "18",
+    "32"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois sanduíches e um suco custam R$ 23. Um sanduíche e dois sucos custam R$ 19. Qual é o preço de cada item?",
+   "linha": true,
+   "resposta": "Sanduíche R$ 9 e suco R$ 5."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O sistema x + y = 5 e x + y = 8 é:",
+   "alternativas": [
+    "possível e determinado",
+    "possível e indeterminado",
+    "impossível",
+    "um sistema com duas soluções"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas soluções tem o sistema x + y = 4 e 2x + 2y = 8?",
+   "alternativas": [
+    "Uma única solução",
+    "Nenhuma solução",
+    "Exatamente duas soluções",
+    "Infinitas soluções"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um pai tem o triplo da idade do filho, e a soma das idades é 48 anos. Qual é a idade de cada um?",
+   "linha": true,
+   "resposta": "Filho 12 anos e pai 36 anos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma loja, camisetas custam R$ 25 e bonés, R$ 15. Lucas comprou 7 itens e pagou R$ 145. Quantas camisetas e quantos bonés ele comprou?",
+   "linha": true,
+   "resposta": "4 camisetas e 3 bonés"
+  },
+  {
+   "t": "questao",
+   "enunciado": "As retas x + y = 5 e x − y = 1 se cruzam em um ponto. Qual é esse ponto e o que ele representa?",
+   "linhas": 2,
+   "resposta": "O ponto (3, 2). Ele representa a solução do sistema, pois satisfaz as duas equações ao mesmo tempo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie um problema que possa ser resolvido por um sistema de duas equações cuja solução seja x = 5 e y = 3. Mostre o sistema.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: dois números somam 8 e a diferença entre eles é 2 (x + y = 8 e x − y = 2)."
+  }
+ ]
+}

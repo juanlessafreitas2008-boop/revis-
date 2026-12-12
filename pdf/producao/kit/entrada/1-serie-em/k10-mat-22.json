@@ -1,0 +1,154 @@
+{
+ "id": "k10-mat-22",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Trigonometria no triângulo retângulo",
+ "resumo": "Conhecer seno, cosseno e tangente de um ângulo agudo, usar os ângulos notáveis e calcular distâncias e alturas difíceis de medir diretamente.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13MAT308"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Em um triângulo retângulo, para um ângulo agudo α: seno de α = cateto oposto ÷ hipotenusa; cosseno de α = cateto adjacente ÷ hipotenusa; tangente de α = cateto oposto ÷ cateto adjacente. Exemplo: no triângulo de lados 3, 4 e 5, para o ângulo α oposto ao lado 3, temos sen α = 3/5 = 0,6, cos α = 4/5 = 0,8 e tg α = 3/4 = 0,75. Essas razões dependem só do ângulo, não do tamanho do triângulo."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Ângulos notáveis",
+   "cab": [
+    "",
+    "30°",
+    "45°",
+    "60°"
+   ],
+   "linhas": [
+    [
+     "seno",
+     "1/2",
+     "√2/2",
+     "√3/2"
+    ],
+    [
+     "cosseno",
+     "√3/2",
+     "√2/2",
+     "1/2"
+    ],
+    [
+     "tangente",
+     "√3/3",
+     "1",
+     "√3"
+    ]
+   ]
+  },
+  {
+   "t": "passos",
+   "titulo": "Como resolver um problema",
+   "itens": [
+    "Desenhe o triângulo retângulo e marque o ângulo conhecido.",
+    "Identifique a hipotenusa, o cateto oposto e o cateto adjacente ao ângulo.",
+    "Escolha a razão que liga o que você conhece ao que procura.",
+    "Monte a equação, resolva e confira se a resposta faz sentido."
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Para que serve",
+   "paragrafos": [
+    "A trigonometria permite medir sem chegar perto: a altura de uma torre, a largura de um rio ou a altitude de um avião. Basta conhecer uma distância e um ângulo. Topógrafos, engenheiros e navegadores usam essas razões há séculos.",
+    "Uma relação importante vale para qualquer ângulo agudo: sen²α + cos²α = 1. Ela vem do teorema de Pitágoras."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um triângulo retângulo de lados 5, 12 e 13, seja α o ângulo oposto ao lado 5. Quanto vale sen α?",
+   "linha": true,
+   "resposta": "5/13"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mesmo triângulo, quanto vale cos α?",
+   "linha": true,
+   "resposta": "12/13"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mesmo triângulo, quanto vale tg α?",
+   "alternativas": [
+    "12/5",
+    "5/13",
+    "5/12",
+    "13/12"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto vale sen 30°?",
+   "alternativas": [
+    "√3/2",
+    "1/2",
+    "1",
+    "√2/2"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um triângulo retângulo, a hipotenusa mede 10 cm e um dos ângulos agudos mede 30°. Quanto mede o cateto oposto a esse ângulo?",
+   "linha": true,
+   "resposta": "5 cm (10 × sen 30° = 10 × 1/2)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma escada de 8 m forma um ângulo de 60° com o chão. A que altura ela toca a parede?",
+   "alternativas": [
+    "4 m",
+    "8√3 m",
+    "16 m",
+    "4√3 m (cerca de 6,9 m)"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa está a 20 m de um prédio e vê o topo sob um ângulo de 45° com o chão. Desprezando a altura dos olhos, qual é a altura do prédio?",
+   "linha": true,
+   "resposta": "20 m (tg 45° = 1)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um avião decola em linha reta formando 30° com a pista. Depois de percorrer 2 000 m nessa linha, a que altura ele está?",
+   "alternativas": [
+    "1 000 m",
+    "1 732 m",
+    "2 000 m",
+    "500 m"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo retângulo tem um ângulo de 60° e o cateto adjacente a ele mede 5 cm. Quanto mede o cateto oposto?",
+   "linha": true,
+   "resposta": "5√3 cm (tg 60° = √3)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Mostre que sen²α + cos²α = 1 para o ângulo α do triângulo de lados 3, 4 e 5 do quadro \"Vamos entender\".",
+   "linhas": 2,
+   "resposta": "sen α = 0,6 e cos α = 0,8. Então 0,6² + 0,8² = 0,36 + 0,64 = 1."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pipa está presa por uma linha esticada de 50 m, que forma 30° com o chão. Desprezando a altura da mão, a que altura está a pipa? Qual razão trigonométrica você usou?",
+   "linhas": 3,
+   "resposta": "25 m. Foi usado o seno: altura = 50 × sen 30° = 50 × 1/2 = 25 m."
+  }
+ ]
+}
