@@ -2836,7 +2836,15 @@
         const iaReal = () => naNuvem() || !!S.cfg.key;
         async function gemini(prompt, imgs = []) {
           if (naNuvem()) {
-            const { data, error } = await SB.functions.invoke("ia", { body: { prompt, imgs } });
+            // tenta de novo sozinho (até 2 vezes) antes de mostrar erro; plano/limite/pedido inválido não adiantam repetir
+            let data, error;
+            for (let tentativa = 0; tentativa < 3; tentativa++) {
+              ({ data, error } = await SB.functions.invoke("ia", { body: { prompt, imgs } }));
+              if (!error && data && data.resultado) break;
+              const st = error && error.context && error.context.status;
+              if (st && [400, 401, 402, 429].includes(st)) break;
+              await new Promise((r) => setTimeout(r, 1500 * (tentativa + 1)));
+            }
             if (error) {
               let j = {};
               try {

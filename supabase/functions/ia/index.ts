@@ -14,7 +14,7 @@ const resp = (status: number, corpo: unknown) =>
 
 // limite de chamadas à IA por semana (uma geração pode usar mais de uma chamada)
 const LIMITE = { essencial: 300, pro: 3000 } as Record<string, number>;
-const MODELOS = ["gemini-3.5-flash", "gemini-3.5-flash-lite"]; // 3.5-flash em tudo; o lite só se o principal falhar (2.5 foi desligado pelo Google em dez/2026)
+const MODELOS = ["gemini-3.5-flash", "gemini-3-flash-preview", "gemini-3.5-flash-lite"]; // 3.5-flash em tudo; os outros só se as 7 chaves falharem no principal (2.5 foi desligado pelo Google em dez/2026)
 
 function chaves(): string[] {
   const ks: string[] = [];
@@ -80,6 +80,7 @@ Deno.serve(async (req) => {
   };
 
   let ultimoErro = "";
+  let recusa = "";
   for (const modelo of MODELOS) {
     for (let t = 0; t < ks.length; t++) {
       const i = (inicio + t) % ks.length;
@@ -104,13 +105,17 @@ Deno.serve(async (req) => {
           return resp(200, { resultado, chave: i + 1, modelo });
         }
         ultimoErro = `chave ${i + 1}: ${r.status} ${j?.error?.status || ""}`;
-        // erro do pedido em si (não da chave): não adianta trocar de chave
-        if (r.status === 400 && !/API_KEY|API key/i.test(JSON.stringify(j))) return resp(400, { erro: "ia", mensagem: j?.error?.message || "A IA recusou o pedido." });
+        // erro do pedido em si (não da chave): não adianta trocar de chave; tenta o próximo modelo
+        if (r.status === 400 && !/API_KEY|API key/i.test(JSON.stringify(j))) {
+          recusa = j?.error?.message || "A IA recusou o pedido.";
+          break;
+        }
       } catch (e) {
         ultimoErro = `chave ${i + 1}: ${String(e).slice(0, 120)}`;
       }
     }
   }
+  if (recusa) return resp(400, { erro: "ia", mensagem: recusa });
   console.error("todas as chaves falharam:", ultimoErro);
   return resp(502, { erro: "ia_fora", mensagem: "A IA está ocupada agora. Tente de novo em alguns minutos." });
 });
