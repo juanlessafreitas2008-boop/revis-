@@ -2665,7 +2665,7 @@
           geracoes: { sem: SEM(), n: 0 },
           plano: "essencial", // mesmo plano para família e professor; o Pro só tira o limite de gerações
           prof: { escola: "", dias: [], porDia: {} },
-          cfg: { key: "", model: "gemini-2.5-flash" },
+          cfg: { key: "", model: "gemini-3.5-flash" },
         };
         let S = (() => {
           try {
@@ -2754,8 +2754,7 @@
             S.user.id = u.id;
             S.user.email = u.email;
             delete S.user.demo;
-            const { data: ass } = await SB.from("assinaturas").select("plano").eq("user_id", u.id).maybeSingle();
-            S.plano = ass && ass.plano === "pro" ? "pro" : "essencial";
+            await lerPlano(u.id);
             localStorage.removeItem("reviso-pend");
             V.auth = null;
             V.msgAuth = null;
@@ -2769,6 +2768,12 @@
           } finally {
             entrando = false;
           }
+        }
+        // plano e acesso vêm do servidor (tabela assinaturas); ativo = comprou pela Wiapy
+        async function lerPlano(uid) {
+          const { data: ass } = await SB.from("assinaturas").select("plano, ativo").eq("user_id", uid).maybeSingle();
+          S.plano = ass && ass.plano === "pro" ? "pro" : "essencial";
+          S.ativo = !!(ass && ass.ativo);
         }
         async function enviarNuvem() {
           if (!naNuvem() || !S.user || !S.user.id) return;
@@ -2946,7 +2951,7 @@
             ).then((r) => r || DEMO.transformar(qs)),
           ferias: (serie, mat, tema, n) =>
             gemini(
-              `Caderno de exercícios extras (modo Estude mais) ${serie}, ${mat}${tema ? ", tema " + tema : ""}, ${n} questões BNCC. ${FQ} Responda só JSON {"titulo":string,"questoes":[...]}`,
+              `Caderno de exercícios extras (modo caderno) ${serie}, ${mat}${tema ? ", tema " + tema : ""}, ${n} questões BNCC. ${FQ} Responda só JSON {"titulo":string,"questoes":[...]}`,
             ).then((r) => r || DEMO.ferias(serie, mat, n)),
           prof: (tipo, serie, mat, tema, n, esc, dinamica, detalhes, imgs) =>
             gemini(
@@ -3030,7 +3035,7 @@
             })),
           }),
           ferias: (s, m, n) => ({
-            titulo: `Caderno Estude mais · ${m}`,
+            titulo: `Modo caderno · ${m}`,
             questoes: Array.from({ length: n }, (_, i) => ({
               enunciado: `Questão ${i + 1} de ${m} (exemplo). Com a chave do Gemini, aqui entra uma questão de verdade.`,
               tipo: "multipla",
@@ -3567,7 +3572,7 @@
         const NAV_F = [
           ["hoje", "☀️", "HOJE"],
           ["gerar", "📷", "GERAR"],
-          ["ferias", "📓", "ESTUDE"],
+          ["ferias", "📓", "CADERNO"],
           ["ler", "📖", "LER"],
           ["biblio", "📚", "BIBLIO"],
           ["perfil", "✦", "PERFIL"],
@@ -3611,7 +3616,7 @@
      "",
    )}</div>${prox ? `<button class="btn" data-resolver="${prox.id}">▶ Começar</button>` : `<button class="btn" data-ir="gerar">📷 Gerar agora</button>`}</div></div>
  <div class="lista">${recentes.map((m, i) => `<button class="item" data-abrir="${m.id}"><span class="th" style="background:${["#f6c86e", "#c9a8ff", "#94dbe3"][i % 3]}">${["🔬", "📐", "📖"][i % 3]}</span><span><b>${esc(m.titulo)}</b><small>${m.feito ? "Concluída" : "Pendente"} · ${esc(m.materia)}</small></span><span>›</span></button>`).join("")}${[
-   ["ferias", "📓", "Estude mais", "Modo caderno, pela BNCC", "#94dbe3"],
+   ["ferias", "📓", "Modo caderno", "Exercícios novos pela BNCC", "#94dbe3"],
    ["perfil", "📈", "Progresso de " + esc(f.nome), "Sequência e acertos", "#c9a8ff"],
    ["gerar", "📷", "Nova revisão por foto", "A Nuvi reescreve", "#f6c86e"],
  ]
@@ -3624,7 +3629,7 @@
  <div class="secao"><h3>Criar agora</h3><small>${ePro() ? "gerações ilimitadas" : `${usadas()} de ${LIMITE} gerações na semana`}</small></div>
  <div class="fileira">${[
    ["gerar", "📷", "Revisão por foto", "Reescreve a revisão da escola", "linear-gradient(160deg,#ff9e8a,#c75b8a)", 1],
-   ["ferias", "📓", "Estude mais", "Modo caderno: gere mais exercícios", "linear-gradient(160deg,#6b5a86,#3d3452)"],
+   ["ferias", "📓", "Modo caderno", "Gere mais exercícios com IA", "linear-gradient(160deg,#6b5a86,#3d3452)"],
    ["perfil", "📈", "Progresso", "Sequência e acertos", "linear-gradient(160deg,#f6c86e,#c9864e)"],
    ["modo", "🧒", "Modo da criança", "Resolve as missões na tela", "linear-gradient(160deg,#7fcbd6,#4e8a9c)"],
  ]
@@ -3740,7 +3745,7 @@
           const fz = V.fz || (V.fz = {});
           const f = filho();
           if (fz.carregando) return carregando("Montando o seu caderno…");
-          return `<div class="formulario"><h2 class="tit">Estude mais</h2><p class="sub">Modo caderno: escolha a matéria e o tema e gere mais exercícios para praticar, pela BNCC da série. Cada caderno conta como uma geração.</p><span class="l">Para quem</span><div class="aviso">${f ? esc(f.nome) + " · " + esc(f.serie) : "Cadastre um filho"}</div>
+          return `<div class="formulario"><h2 class="tit">Modo caderno</h2><p class="sub">Escolha a matéria e o tema e gere mais exercícios para praticar, pela BNCC da série. Cada caderno conta como uma geração.</p><span class="l">Para quem</span><div class="aviso">${f ? esc(f.nome) + " · " + esc(f.serie) : "Cadastre um filho"}</div>
  <span class="l">Matéria</span><select class="inp" id="fz-materia">${MATERIAS.map((m) => `<option>${m}</option>`).join("")}</select><span class="l">Tema (opcional)</span><input class="inp" id="fz-tema" value="${esc(fz.tema || "")}" placeholder="Ex.: frações"><span class="l">Quantidade</span><select class="inp" id="fz-n"><option>5</option><option selected>10</option><option>15</option></select>
  <button class="btn" id="gerar-ferias" ${f ? "" : "disabled"}>Gerar caderno</button>${fz.erro ? `<p style="color:var(--erro);margin-top:10px">${esc(fz.erro)}</p>` : ""}</div>`;
         }
@@ -3761,7 +3766,12 @@
  <span class="l">Chave</span><input class="inp" id="cfg-key" type="password" value="${esc(S.cfg.key)}" placeholder="AIza…" autocomplete="off"><span class="l">Modelo</span><input class="inp" id="cfg-model" value="${esc(S.cfg.model)}"><button class="btn" id="cfg-salvar">Salvar</button><button class="btn2" id="cfg-testar">Testar conexão</button><p id="cfg-msg" class="mono" style="font-size:.75rem;margin-top:10px"></p></div>`
           }
  <div class="vidro"><b>Base da BNCC</b><p class="sub" style="margin:6px 0 0">${BNCC ? BNCC.length : "…"} habilidades oficiais da BNCC (MEC, 2018) e do complemento de Computação (2022). Dados estruturados por <a href="https://github.com/bncc-dev/bncc-dados" target="_blank" rel="noopener">bncc.dev (mantido pela Profy)</a>, licença CC BY 4.0.</p></div>
- <div class="vidro"><b>Plano</b><p class="sub" style="margin:6px 0">${NOME_PLANO()} · ${ePro() ? "gerações ilimitadas" : `${usadas()} de ${LIMITE} gerações usadas esta semana`}. Os dois planos têm tudo, para famílias e professores; o Pro só tira o limite.</p>${naNuvem() ? "" : `<button class="btn2" id="plano-demo">${ePro() ? "Voltar para o Essencial (teste)" : "Testar como Pro (o pagamento ainda não está ligado)"}</button>`}</div>
+ <div class="vidro" id="caixa-plano"><b>Plano</b>${
+   naNuvem() && !S.ativo
+     ? `<p class="sub" style="margin:6px 0">Seu acesso ainda não foi liberado. Assim que a compra é aprovada, a conta com o mesmo e-mail da compra é liberada sozinha.</p>
+ <span class="l">Comprou com outro e-mail? Adicione o e-mail da compra</span><input class="inp" id="compra-email" type="email" inputmode="email" autocomplete="email" placeholder="email@dacompra.com"><button class="btn" id="compra-liberar">Liberar meu acesso</button><a class="btn2" href="../#planos" target="_top" style="display:block;text-align:center;text-decoration:none">Ver os planos</a><p id="compra-msg" class="sub" style="margin-top:10px" aria-live="polite"></p>`
+     : `<p class="sub" style="margin:6px 0">${NOME_PLANO()}${naNuvem() ? " · acesso liberado para sempre" : ""} · ${ePro() ? "gerações ilimitadas" : `${usadas()} de ${LIMITE} gerações usadas esta semana`}. Os dois planos têm tudo, para famílias e professores; o Pro só tira o limite.</p>`
+ }${naNuvem() ? "" : `<button class="btn2" id="plano-demo">${ePro() ? "Voltar para o Essencial (teste)" : "Testar como Pro (o pagamento ainda não está ligado)"}</button>`}</div>
  <div class="vidro"><b>Conta</b><p class="sub" style="margin:6px 0">${esc(S.user.nome)}${S.user.email ? " · " + esc(S.user.email) : ""} · ${MODO()}${naNuvem() ? " · salvo na nuvem ☁️" : S.user.demo ? " · demonstração (só neste aparelho)" : ""}</p>${botaoModo()}${S.user.demo ? '<button class="btn" id="criar-conta">Criar minha conta e salvar na nuvem</button>' : ""}<button class="btn2" id="sair">${naNuvem() ? "Sair da conta" : "Sair e apagar os dados deste navegador"}</button></div></div>`;
         }
 
@@ -4339,7 +4349,7 @@
           const btn =
             quem === "prof"
               ? `<button class="btn" id="b-criar" data-tipo="${tipo === "aula" ? "Plano de aula" : "Lista de exercícios"}" style="margin-top:10px">Criar ${tipo === "aula" ? "uma aula" : "um material"} sobre isso</button>`
-              : `<button class="btn" id="b-estudar" style="margin-top:10px">Gerar exercícios no Estude mais</button>`;
+              : `<button class="btn" id="b-estudar" style="margin-top:10px">Gerar exercícios no Modo caderno</button>`;
           return `<div class="vidro vazio" id="b-vazio" hidden><p>Ainda não temos ${tipo === "aula" ? "aula pronta" : "material pronto"} sobre “<b id="b-q">${esc(q)}</b>”. A Nuvi pode criar agora, pela BNCC.</p>${btn}</div>`;
         }
         function telaTurma(s, quem) {
@@ -4353,7 +4363,7 @@
    )
    .join("")}</div>
  ${faltam.length ? `<div class="vidro" style="margin-top:12px"><b>Em produção para o ${esc(s)}</b><p class="sub" style="margin:6px 0 0">${faltam.join(" · ")}</p></div>` : ""}
- ${quem === "prof" ? "" : `<button class="btn" id="b-turma-estude" data-serie="${esc(s)}" style="margin-top:14px">Gerar exercícios do ${esc(s)} no Estude mais</button>`}</div>`;
+ ${quem === "prof" ? "" : `<button class="btn" id="b-turma-estude" data-serie="${esc(s)}" style="margin-top:14px">Gerar exercícios do ${esc(s)} no Modo caderno</button>`}</div>`;
         }
         const APOS = {};
         function telaApostila(m) {
@@ -5026,7 +5036,7 @@
           });
           on("cfg-salvar", () => {
             S.cfg.key = $("cfg-key").value.trim();
-            S.cfg.model = $("cfg-model").value.trim() || "gemini-2.5-flash";
+            S.cfg.model = $("cfg-model").value.trim() || "gemini-3.5-flash";
             salvar();
             aviso("Salvo.");
           });
@@ -5049,6 +5059,28 @@
             V.tela = S.user.papel === "familia" && !S.filhos.length ? "perfil" : "hoje";
             render();
             scrollTo(0, 0);
+          });
+          on("compra-liberar", async () => {
+            const m = $("compra-msg");
+            const email = $("compra-email").value.trim();
+            if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
+              m.textContent = "Digite o e-mail usado na compra.";
+              return;
+            }
+            m.textContent = "Procurando sua compra…";
+            const { data, error } = await SB.rpc("resgatar_compra", { p_email: email });
+            if (error) {
+              m.textContent = "Não deu certo agora. Tente de novo em instantes.";
+              return;
+            }
+            if (data && data.ok) {
+              await lerPlano(S.user.id);
+              salvar();
+              render();
+              chuvaDeNuvens(render, "Acesso liberado!");
+            } else {
+              m.textContent = "Não achamos compra aprovada com esse e-mail. Confira se digitou igual ao da compra. Se o pagamento foi por Pix ou boleto, pode levar alguns minutos.";
+            }
           });
           on("plano-demo", () => {
             S.plano = ePro() ? "essencial" : "pro";

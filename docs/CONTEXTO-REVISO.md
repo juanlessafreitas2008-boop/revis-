@@ -1,6 +1,6 @@
 # Revisô — contexto do projeto (para continuar em outro chat)
 
-> Cole este arquivo no início do novo chat e anexe o `reviso-pacote.zip`. Atualizado em 04/12/2026.
+> Atualizado em 04/12/2026; em 12/12/2026 entraram vendas pela Wiapy, Supabase ligado e IA gemini-3.5-flash (ver CLAUDE.md, seção "Vendas", e supabase/LEIA.md).
 > **O projeto-fonte completo e editável está na pasta `reviso/`** (reconstruído e conferido: compila igual ao site publicado, pixel a pixel). Não precisa do computador antigo nem do zip da biblioteca. Rode `npm install` e `npm run dev`. Guia técnico: `reviso/CLAUDE.md`.
 
 ## 1. O produto
@@ -41,7 +41,7 @@
 - Login (família ou professor, nome, e-mail) — **por enquanto dados no navegador (localStorage)**.
 - Família: Hoje (calendário navegável com setas + mês inteiro, arco, sequência, próxima missão), Gerar por foto (3 passos), Estude mais, Biblioteca (Materiais do aluno / Novidades da BNCC), Perfil (filhos com PIN, progresso diário, assinar Pro). Modo da criança com PIN, quiz, comemoração.
 - Professor: Hoje (ideia do dia, criar, últimos materiais), Criar (tipo, série, matéria, **habilidade BNCC opcional**, tema, nº de questões, escola) → folha ABNT com **Baixar Word** e PDF/imprimir, Aulas prontas (biblioteca), Meus materiais, Perfil.
-- IA: **Gemini** (`gemini-2.5-flash`), chave colada em Configurações (só no navegador por enquanto). Sem chave → **modo demonstração**.
+- IA: **Gemini** (`gemini-3.5-flash`), chave colada em Configurações (só no navegador por enquanto). Sem chave → **modo demonstração**.
 - **BNCC para orientar a IA:** `bncc.json` (amostra de 13 habilidades; precisa da **extração completa** do documento oficial do MEC + complemento de Computação). O sistema filtra 5–15 habilidades por série/matéria/tema e manda só essas no prompt; a IA escolhe da lista ou marca "ideia nova"; o código é **validado** contra a tabela (código inexistente é removido); o professor pode escolher a habilidade (opcional). Selo no resultado: "Baseado em…", "Ideia nova…" ou "Habilidade escolhida".
 - **Revisão automática:** com a chave ligada, uma 2ª chamada revisa gabarito/conteúdo/idade antes de entregar; checagem sem IA das múltiplas escolhas.
 - `biblioteca.json`: 6 novidades da BNCC (Computação, Educação Digital e Midiática 2026, PNED Lei 14.533/2023, alfabetização até o 2º ano, IA no MEC, diretrizes de Arte) + **12 aulas prontas** (1º ano EF → 3ª série EM). Códigos marcados para conferência da professora.

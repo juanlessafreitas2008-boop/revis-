@@ -1,5 +1,5 @@
 // Revisô · função da IA (Gemini) com rodízio de chaves
-// As chaves ficam só aqui no servidor, como segredos: GEMINI_KEY_1 ... GEMINI_KEY_5
+// As chaves ficam só aqui no servidor, como segredos: GEMINI_KEY_1 ... GEMINI_KEY_10 (hoje há 7)
 // Quando uma chave falha (limite, inválida, fora do ar), tenta a próxima.
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
 import { createClient } from "jsr:@supabase/supabase-js@2";
@@ -14,7 +14,7 @@ const resp = (status: number, corpo: unknown) =>
 
 // limite de chamadas à IA por semana (uma geração pode usar mais de uma chamada)
 const LIMITE = { essencial: 300, pro: 3000 } as Record<string, number>;
-const MODELOS = ["gemini-2.5-flash", "gemini-2.5-flash-lite"];
+const MODELOS = ["gemini-3.5-flash", "gemini-3.5-flash-lite"]; // 3.5-flash em tudo; o lite só se o principal falhar (2.5 foi desligado pelo Google em dez/2026)
 
 function chaves(): string[] {
   const ks: string[] = [];
@@ -59,7 +59,9 @@ Deno.serve(async (req) => {
     return resp(400, { erro: "imagem", mensagem: "Foto inválida ou grande demais." });
 
   // plano e limite da semana
-  const { data: ass } = await admin.from("assinaturas").select("plano").eq("user_id", u.user.id).maybeSingle();
+  const { data: ass } = await admin.from("assinaturas").select("plano, ativo").eq("user_id", u.user.id).maybeSingle();
+  if (!ass?.ativo)
+    return resp(402, { erro: "sem_plano", mensagem: "Seu acesso ainda não foi liberado. Se você já comprou, vá em Configurações → Adicionar e-mail da compra." });
   const plano = ass?.plano === "pro" ? "pro" : "essencial";
   const sem = semana();
   const { data: uso } = await admin.from("uso_ia").select("chamadas").eq("user_id", u.user.id).eq("semana", sem).maybeSingle();

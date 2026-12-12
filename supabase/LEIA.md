@@ -15,7 +15,7 @@ URL: https://gjfycnjiasdozawkcnup.supabase.co
 - Código: `functions/ia/index.ts` (o mesmo que está publicado).
 - Segredos: `GEMINI_KEY_1` … `GEMINI_KEY_5` (Edge Functions → Secrets). Pode pôr até 10.
 - Rodízio: começa pela próxima chave da fila; se uma falhar (limite, inválida, fora do ar), tenta a seguinte;
-  se todas falharem no gemini-2.5-flash, tenta o gemini-2.5-flash-lite.
+  se todas falharem no gemini-3.5-flash, tenta o gemini-3.5-flash-lite.
 - Sem nenhuma chave, o app usa os exemplos (modo demonstração) em vez de dar erro.
 
 ## Login
@@ -34,8 +34,24 @@ URL: https://gjfycnjiasdozawkcnup.supabase.co
 4. **Supabase → Authentication → Emails → SMTP**: o envio padrão do Supabase manda poucos e-mails por hora
    (serve para teste, não para lançamento). Ligar um SMTP próprio (ex.: Resend, Brevo) antes de divulgar.
    Em Templates, dá para traduzir os e-mails de confirmação e de nova senha para o português.
-5. **Supabase → Edge Functions → Secrets**: `GEMINI_KEY_1` … `GEMINI_KEY_5`.
+5. **Supabase → Edge Functions → Secrets**: `GEMINI_KEY_1` … `GEMINI_KEY_7` (feito em 12/12) e `WIAPY_TOKEN`.
 6. **Quem já pagou** (ex.: as 2 primeiras compras): depois que a pessoa criar a conta, Table Editor →
    `assinaturas` → mudar `plano` para `pro` (se for Pro) e `vitalicio` = true.
 7. **Pagamento (depois)**: a plataforma de pagamento avisa o Supabase (webhook) → uma função marca o plano
    em `assinaturas` e soma 1 em `vagas.vendidas`. Fica para a próxima etapa.
+
+## Vendas (Wiapy) · dez/2026
+- Produtos na Wiapy (tipo "Link enviado por E-mail": a Wiapy manda por e-mail o link do app quando o pagamento aprova):
+  - **Revisô Essencial · acesso vitalício** — R$ 19,90 — checkout https://pay.wiapy.com/6b1d9717c72f7a6448711fb2
+  - **Revisô Pro · acesso vitalício** — R$ 34,90 — checkout https://pay.wiapy.com/6b1d993ab341cf9c6b3467d0
+  - Os IDs (checkout e entregável) estão na tabela `produtos_wiapy` com o plano de cada um.
+- Webhook: Wiapy → Integrações → Webhook → URL `https://gjfycnjiasdozawkcnup.supabase.co/functions/v1/wiapy`,
+  eventos Pagamento aprovado, Pagamento estornado e Chargeback; o "Token para autenticação" é o mesmo valor do segredo
+  `WIAPY_TOKEN` (Edge Functions → Secrets). Função: `functions/wiapy/index.ts` (verify_jwt = false; quem protege é o token).
+- Tabelas: `compras` (cada pagamento), `produtos_wiapy`; `assinaturas.ativo` = comprou. Migração: `migrations/20261212_vendas.sql`.
+- Liberação: conta com o mesmo e-mail da compra é liberada sozinha (na compra ou ao criar a conta). Com outro e-mail:
+  app → Configurações → "Adicionar e-mail da compra" (função `resgatar_compra`; cada compra só vai para uma conta).
+- Estorno/chargeback tiram o acesso e devolvem a vaga. A IA (`ia`) só responde para `ativo = true`.
+- Liberar alguém na mão (ex.: as 2 vendas antigas): SQL Editor →
+  `select public.registrar_compra('manual-1','email@da.pessoa','Nome','6b1d993ab341cf9c6b3467d0','Revisô Pro','paid',3490);`
+  (isso também soma 1 nas vagas; para não somar, ajuste `vagas.vendidas` depois).

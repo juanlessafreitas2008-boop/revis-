@@ -178,7 +178,7 @@ main.lp > .fecho {
   list-style: none;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 18px;
 }
 .lp-extra {
@@ -188,31 +188,58 @@ main.lp > .fecho {
   width: auto;
   padding: 0 12px;
 }
-/* o que já existe no site, com as quantidades */
+/* extras: modo caderno, modo professor, Aprenda com a Nuvi */
+.lp-extras-t {
+  margin: 34px 0 14px;
+  font-size: 1.35rem;
+  font-weight: 520;
+  letter-spacing: -0.03em;
+}
+.lp-extras {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 18px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.lp-extras > li {
+  position: relative;
+  padding: 26px 24px 28px;
+  display: grid;
+  gap: 10px;
+  align-content: start;
+}
+.lp-extras h3 { margin: 0; font-size: 1.35rem; font-weight: 520; letter-spacing: -0.03em; }
+.lp-extras p { margin: 0; color: var(--cor-tinta-2); line-height: 1.45; }
+/* quantidades: número em cima, nome embaixo, em 2 colunas compactas */
 .lp-qtd {
   list-style: none;
-  margin: 0;
+  margin: 2px 0 0;
   padding: 0;
   display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 8px;
 }
-.lp-passos .lp-qtd li {
-  padding: 0;
+.lp-qtd li {
   display: grid;
-  grid-template-columns: 3.6em minmax(0, 1fr);
-  gap: 10px;
-  align-items: baseline;
+  gap: 2px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.55);
   color: var(--cor-tinta-2);
-  line-height: 1.35;
+  font-size: 0.9rem;
+  line-height: 1.25;
 }
 .lp-qtd b {
   font-family: var(--mono);
   font-weight: 500;
-  font-size: 1.05rem;
+  font-size: 1.3rem;
+  line-height: 1.1;
   color: var(--cor-tinta);
 }
 @media (max-width: 1100px) and (min-width: 901px) {
-  .lp-passos {
+  .lp-extras {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -1184,6 +1211,7 @@ main.lp > .fecho {
 }
 
 @media (max-width: 900px) {
+  .lp-extras { grid-template-columns: 1fr; }
   .lp-passos {
     grid-template-columns: 1fr;
   }

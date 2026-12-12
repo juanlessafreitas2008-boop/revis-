@@ -53,8 +53,8 @@ Versões travadas: vite 8.3.3, gsap 3.15.0, @fontsource-variable/archivo 5.3.0, 
 
 ## App (public/app/index.html)
 - Dados por enquanto no `localStorage` (chave `reviso2`); vai para o **Supabase** quando liberado.
-- IA: Gemini (`gemini-2.5-flash`), chave em Configurações; sem chave = modo demonstração com respostas de exemplo (objeto `DEMO`).
-- Fluxos: `ia.ler` (foto → questões), `ia.transformar` (ações por questão), `ia.ferias` (Estude mais), `ia.prof` (materiais ABNT), `revisar` (2ª passada), `blocoBNCC`/`validarBase` (BNCC orientando e validando).
+- IA: Gemini (`gemini-3.5-flash`), chave em Configurações; sem chave = modo demonstração com respostas de exemplo (objeto `DEMO`).
+- Fluxos: `ia.ler` (foto → questões), `ia.transformar` (ações por questão), `ia.ferias` (Modo caderno), `ia.prof` (materiais ABNT), `revisar` (2ª passada), `blocoBNCC`/`validarBase` (BNCC orientando e validando).
 - Layout: celular = vidro claro; computador (≥1000 px) = painel ameixa/coral com laterais.
 - Ícones: símbolos `#i-*` no `<defs>`; o texto com emoji é trocado por ícone em `iconizar()` (mapa `EMO`).
 
@@ -86,3 +86,9 @@ Versões travadas: vite 8.3.3, gsap 3.15.0, @fontsource-variable/archivo 5.3.0, 
 ## Produção dos materiais (dez/2026)
 - Kit em `pdf/producao/`: leia `LEIA-PRIMEIRO.md`. Ciclo: `proximo.py` (lote com BNCC oficial) → escrever JSON em `entrada/<ID>.json` no formato de `moldes/` → `validar.py` (formato, gabarito, BNCC) → `publicar.py --pdf` (põe no app, marca o catálogo, gera PDFs da professora em `pdf/saida/professora/`).
 - Não subir para o GitHub/Netlify sem o Juan mandar.
+
+## Vendas (dez/2026)
+- Checkouts Wiapy: Essencial https://pay.wiapy.com/6b1d9717c72f7a6448711fb2 · Pro https://pay.wiapy.com/6b1d993ab341cf9c6b3467d0 (botões "Quero o…" da landing).
+- Webhook da Wiapy → função `wiapy` → tabela `compras` → libera `assinaturas.ativo`. A função `ia` só responde para quem tem `ativo`. Detalhes em `supabase/LEIA.md` (seção "Vendas").
+- App → Configurações → "Adicionar e-mail da compra" (`resgatar_compra`) para quem comprou com outro e-mail.
+- IA: `gemini-3.5-flash` em todos os pedidos (reserva: `gemini-3.5-flash-lite`); 7 chaves em `GEMINI_KEY_1…7`.
