@@ -74,10 +74,15 @@ Deno.serve(async (req) => {
   // rodízio: começa pela próxima chave da fila
   const { data: rod } = await admin.from("ia_rodizio").select("proxima").eq("id", 1).maybeSingle();
   const inicio = (rod?.proxima || 0) % ks.length;
-  const conteudo = {
+  // "pensamento" mínimo: no teste de 12/12, o 3.5-flash caiu de ~19 s para ~6 s com a mesma qualidade de formato
+  const conteudo = (modelo: string) => ({
     contents: [{ parts: [{ text: prompt }, ...imgs.map((i) => ({ inline_data: { mime_type: i.mime, data: i.b64 } }))] }],
-    generationConfig: { responseMimeType: "application/json", temperature: 0.7 },
-  };
+    generationConfig: {
+      responseMimeType: "application/json",
+      temperature: 0.7,
+      ...(/lite/.test(modelo) ? {} : { thinkingConfig: { thinkingLevel: "minimal" } }),
+    },
+  });
 
   let ultimoErro = "";
   let recusa = "";
@@ -88,7 +93,7 @@ Deno.serve(async (req) => {
         const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${modelo}:generateContent`, {
           method: "POST",
           headers: { "Content-Type": "application/json", "x-goog-api-key": ks[i] },
-          body: JSON.stringify(conteudo),
+          body: JSON.stringify(conteudo(modelo)),
         });
         const j = await r.json().catch(() => ({}));
         if (r.ok) {

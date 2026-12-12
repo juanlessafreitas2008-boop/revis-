@@ -20,9 +20,8 @@
   }
 }
 .nav__in {
-  background: color-mix(in srgb, var(--cor-tinta) 42%, transparent);
-  -webkit-backdrop-filter: blur(14px) saturate(1.2);
-  backdrop-filter: blur(14px) saturate(1.2);
+  /* sem backdrop-filter: as nuvens andam atrás do menu e o desfoque era refeito a cada quadro (travava) */
+  background: color-mix(in srgb, var(--cor-tinta) 78%, transparent);
   height: 46px;
   box-shadow: inset 0 0 0 1px
     color-mix(in srgb, var(--cor-papel) 6%, transparent);

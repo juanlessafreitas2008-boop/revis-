@@ -99,7 +99,7 @@ dd {
   pointer-events: none;
   background-image: var(--grao);
   background-size: 160px 160px;
-  animation: 0.9s step-end infinite grao;
+  /* parado: o grão animado por cima da tela inteira pesava na rolagem em celulares mais simples */
   position: fixed;
   inset: -10%;
 }
