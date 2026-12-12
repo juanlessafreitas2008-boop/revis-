@@ -74,6 +74,9 @@
 .nuvem--flip img {
   transform: scaleX(-1);
 }
+.palco--saindo .nuvem {
+  animation-play-state: paused;
+}
 @keyframes deriva {
   0% {
     transform: translate3d(var(--de), 0, 0);

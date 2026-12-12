@@ -39,7 +39,7 @@ ligarNav(nav);
 
 // nuvens da segunda parte: param quando a seção sai da tela (regra do site: deriva pausa fora da tela)
 if ('IntersectionObserver' in window) {
-  const io = new IntersectionObserver((es) => es.forEach((e) => e.target.classList.toggle('lp-ceu--parado', !e.isIntersecting)), { rootMargin: '120px 0px' });
+  const io = new IntersectionObserver((es) => es.forEach((e) => e.target.classList.toggle('lp-ceu--parado', !e.isIntersecting)), { rootMargin: '100% 0px' } /* acorda as nuvens uma tela antes: a passagem do topo não precisa montar tudo de uma vez */);
   document.querySelectorAll('.lp-ceu').forEach((c) => { c.classList.add('lp-ceu--parado'); io.observe(c); });
 }
 

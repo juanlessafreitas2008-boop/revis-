@@ -87,18 +87,32 @@ export function ligarPalco({ hero, palco, nav, reduzido }) {
 
   function aplicar() {
     const p = progresso;
+    const opVeu = suave(...SAIDA.veu, p);
+    const veuCheio = opVeu > 0.995;
+    // na saída, as nuvens param de derivar (menos coisa para recompor a cada quadro enquanto tudo sobe)
+    palco.classList.toggle('palco--saindo', p > 0.02);
     for (const c of camadas) {
       const x = -cursor.x * CURSOR.x * c.prof;
       const y = -cursor.y * CURSOR.y * c.prof - p * c.saida * altura;
       const s = 1 + p * c.escala;
       c.el.style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, 0) scale(${s.toFixed(4)})`;
-      if (c.ilha) c.el.style.opacity = (1 - suave(...SAIDA.ilha, p)).toFixed(3);
+      if (c.ilha) {
+        const op = 1 - suave(...SAIDA.ilha, p);
+        c.el.style.opacity = op.toFixed(3);
+        c.el.style.visibility = op < 0.002 ? 'hidden' : ''; // sumiu: não compõe mais
+      }
+      // véu creme já cobre tudo: camadas de trás param de ser desenhadas
+      if (!c.ilha) c.el.style.visibility = veuCheio ? 'hidden' : '';
     }
     if (muro) {
       const y = (SAIDA.muro[0] - SAIDA.muro[1] * p) * altura;
+      muro.style.visibility = y >= altura ? 'hidden' : ''; // ainda abaixo da tela: não compõe
       muro.style.transform = `translate3d(${(-cursor.x * CURSOR.x * 1.3).toFixed(2)}px, ${y.toFixed(2)}px, 0)`;
     }
-    if (veu) veu.style.opacity = suave(...SAIDA.veu, p).toFixed(3);
+    if (veu) {
+      veu.style.opacity = opVeu.toFixed(3);
+      veu.style.visibility = opVeu < 0.002 ? 'hidden' : '';
+    }
     if (sombra) sombra.style.opacity = (1 - suave(...SAIDA.sombra, p)).toFixed(3);
     if (texto) {
       texto.style.transform = `translate3d(0, ${(-p * SAIDA.textoSobe * altura).toFixed(2)}px, 0)`;
