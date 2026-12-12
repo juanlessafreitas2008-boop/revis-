@@ -2842,12 +2842,20 @@
               try {
                 j = await error.context.json();
               } catch (e) {}
-              if (j.erro === "sem_chaves") return null; // IA ainda não ligada: usa o exemplo
+              if (j.erro === "sem_plano") {
+                V.tela = "config";
+                setTimeout(render, 0);
+              }
               throw new Error(j.mensagem || "A IA não respondeu. Tente de novo.");
             }
-            return data && data.resultado;
+            if (!data || !data.resultado) throw new Error("A IA não respondeu. Tente de novo.");
+            return data.resultado;
           }
-          if (!S.cfg.key) return null;
+          if (!S.cfg.key) {
+            // modo demonstração: não usa IA, mostra um exemplo pronto (e avisa)
+            aviso("Exemplo pronto do modo demonstração. Entre na sua conta para gerar com a IA.");
+            return null;
+          }
           const r = await fetch(
             `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(S.cfg.model)}:generateContent`,
             {
@@ -3759,20 +3767,15 @@
  <div class="folha"><h4>${esc(m.titulo)}</h4><p style="text-align:center">Nome: ${esc(f?.nome || "")} · ${esc(f?.serie || "")} · Data: ___/___/____</p>${m.questoes.map((q, i) => `<p><b>${i + 1}.</b> ${esc(q.enunciado)}</p>${q.alternativas ? `<p style="margin-left:14px">${q.alternativas.map((a, j) => `(${"abcd"[j]}) ${esc(a)}`).join("<br>")}</p>` : "<p>________________________________________</p>"}${V.gab ? `<p style="color:#0a7a3a;font-size:10pt">Gabarito: ${q.correta != null && q.alternativas ? "(" + "abcd"[q.correta] + ") " : ""}${esc(q.resposta || "")}</p>` : ""}`).join("")}</div></div>`;
         }
         function telaConfig() {
-          return `<div class="formulario"><h2 class="tit">Configurações</h2>${
-            naNuvem()
-              ? `<div class="vidro"><b>IA (Gemini)</b><p class="sub" style="margin:6px 0 0">Ligada pela sua conta. Você não precisa de chave: a Revisô cuida disso no servidor.</p></div>`
-              : `<div class="vidro"><b>IA (Gemini)</b><p class="sub" style="margin:6px 0 10px">Cole a chave da API do Gemini (aistudio.google.com). Fica salva só neste navegador; na versão com banco, vai para o servidor.</p>
- <span class="l">Chave</span><input class="inp" id="cfg-key" type="password" value="${esc(S.cfg.key)}" placeholder="AIza…" autocomplete="off"><span class="l">Modelo</span><input class="inp" id="cfg-model" value="${esc(S.cfg.model)}"><button class="btn" id="cfg-salvar">Salvar</button><button class="btn2" id="cfg-testar">Testar conexão</button><p id="cfg-msg" class="mono" style="font-size:.75rem;margin-top:10px"></p></div>`
-          }
+          return `<div class="formulario"><h2 class="tit">Configurações</h2>
  <div class="vidro"><b>Base da BNCC</b><p class="sub" style="margin:6px 0 0">${BNCC ? BNCC.length : "…"} habilidades oficiais da BNCC (MEC, 2018) e do complemento de Computação (2022). Dados estruturados por <a href="https://github.com/bncc-dev/bncc-dados" target="_blank" rel="noopener">bncc.dev (mantido pela Profy)</a>, licença CC BY 4.0.</p></div>
  <div class="vidro" id="caixa-plano"><b>Plano</b>${
    naNuvem() && !S.ativo
      ? `<p class="sub" style="margin:6px 0">Seu acesso ainda não foi liberado. Assim que a compra é aprovada, a conta com o mesmo e-mail da compra é liberada sozinha.</p>
  <span class="l">Comprou com outro e-mail? Adicione o e-mail da compra</span><input class="inp" id="compra-email" type="email" inputmode="email" autocomplete="email" placeholder="email@dacompra.com"><button class="btn" id="compra-liberar">Liberar meu acesso</button><a class="btn2" href="../#planos" target="_top" style="display:block;text-align:center;text-decoration:none">Ver os planos</a><p id="compra-msg" class="sub" style="margin-top:10px" aria-live="polite"></p>`
      : `<p class="sub" style="margin:6px 0">${NOME_PLANO()}${naNuvem() ? " · acesso liberado para sempre" : ""} · ${ePro() ? "gerações ilimitadas" : `${usadas()} de ${LIMITE} gerações usadas esta semana`}. Os dois planos têm tudo, para famílias e professores; o Pro só tira o limite.</p>`
- }${naNuvem() ? "" : `<button class="btn2" id="plano-demo">${ePro() ? "Voltar para o Essencial (teste)" : "Testar como Pro (o pagamento ainda não está ligado)"}</button>`}</div>
- <div class="vidro"><b>Conta</b><p class="sub" style="margin:6px 0">${esc(S.user.nome)}${S.user.email ? " · " + esc(S.user.email) : ""} · ${MODO()}${naNuvem() ? " · salvo na nuvem ☁️" : S.user.demo ? " · demonstração (só neste aparelho)" : ""}</p>${botaoModo()}${S.user.demo ? '<button class="btn" id="criar-conta">Criar minha conta e salvar na nuvem</button>' : ""}<button class="btn2" id="sair">${naNuvem() ? "Sair da conta" : "Sair e apagar os dados deste navegador"}</button></div></div>`;
+ }${naNuvem() ? "" : `<p class="sub" style="margin:6px 0 0">Você está no modo demonstração: tudo usa exemplos prontos. Para gerar com a IA, crie sua conta com o e-mail da compra.</p><a class="btn2" href="../#planos" target="_top" style="display:block;text-align:center;text-decoration:none">Ver os planos</a>`}</div>
+ <div class="vidro"><b>Conta</b><p class="sub" style="margin:6px 0">${esc(S.user.nome)}${S.user.email ? " · " + esc(S.user.email) : ""} · ${MODO()}${naNuvem() ? " · salvo na nuvem ☁️" : S.user.demo ? " · demonstração (só neste aparelho)" : ""}</p>${S.user.demo ? '<button class="btn" id="criar-conta">Criar minha conta e salvar na nuvem</button>' : ""}<button class="btn2" id="sair">${naNuvem() ? "Sair da conta" : "Sair e apagar os dados deste navegador"}</button></div></div>`;
         }
 
         /* ===== criança ===== */
