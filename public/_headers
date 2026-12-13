@@ -1,0 +1,7 @@
+# Cabeçalhos para o Cloudflare Pages (no Netlify isso fica no netlify.toml)
+/app/icones/*
+  Cache-Control: public, max-age=604800
+/img/*
+  Cache-Control: public, max-age=604800
+/exemplos/*
+  Cache-Control: public, max-age=86400
