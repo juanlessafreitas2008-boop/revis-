@@ -2369,6 +2369,22 @@
       .plan-i { display: flex; justify-content: space-between; gap: 10px; width: 100%; text-align: left; padding: 10px 12px; min-height: 44px; margin-top: 6px; border-radius: 16px; background: rgba(255, 255, 255, 0.75); border: 1px solid rgba(61, 52, 82, 0.1); font-size: 0.86rem; color: var(--ink); }
       .plan-av { background: rgba(201, 168, 255, 0.25); font-weight: 600; }
       .plan-vazio { font-size: 0.8rem; color: var(--ink2); margin: 4px 0 0; }
+      .datas-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+      .data-c { display: grid; gap: 2px; text-align: left; padding: 14px; min-height: 92px; color: var(--ink); }
+      .data-c small { font-family: var(--mono); font-size: 0.66rem; opacity: 0.7; text-transform: uppercase; }
+      .data-c em { font-style: normal; font-size: 0.78rem; color: var(--ink2); }
+      .data-off { opacity: 0.55; }
+      .data-topo { display: flex; gap: 14px; align-items: center; margin: 12px 0; }
+      .data-fig svg, .ft-fig svg { width: 120px; height: auto; display: block; }
+      .ft-fig { margin: 8px 0; }
+      .ft-caca { overflow-x: auto; margin: 6px 0; }
+      .ft-caca table { border-collapse: collapse; background: #fff; }
+      .ft-caca td { width: 26px; height: 26px; text-align: center; font-weight: 800; font-size: 0.82rem; border: 1px solid #d7d2e2; }
+      .ft-cx { display: inline-flex; gap: 2px; vertical-align: middle; }
+      .ft-cx i { width: 16px; height: 16px; border: 1px solid var(--ink); border-radius: 3px; background: #fff; }
+      .ft-ligar { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+      .ft-ligar ul { list-style: none; padding: 0; display: grid; gap: 6px; }
+      .ft-ligar li { padding: 8px 10px; border-radius: 12px; background: #fff; border: 1px solid #e3dcea; font-size: 0.86rem; }
     </style>
   </head>
   <body>
@@ -4524,6 +4540,13 @@
               if (b.t === "passos") return tt(b.titulo || "Passo a passo") + `<ol class="ft-pas">${its.map((x) => `<li>${esc(x)}</li>`).join("")}</ol>`;
               if (b.t === "lista") return tt(b.titulo) + `<ul class="ft-lst">${its.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
               if (b.t === "dica") return `<div class="ft-dica"><b>${esc(b.titulo || "Para o adulto")}</b><p>${esc(b.texto)}</p></div>`;
+              if (b.t === "figura") return window.ReviPDF ? `<div class="ft-fig">${ReviPDF.figura(b.nome)}</div>` : "";
+              if (b.t === "cacapalavras")
+                return tt(b.titulo || "Caça-palavras") + (b.enunciado ? `<p class="ft-q">${esc(b.enunciado)}</p>` : "") + (window.ReviPDF ? `<div class="ft-caca"><table>${ReviPDF.cacaGrade(b.palavras || [], b.tamanho).map((l) => `<tr>${l.map((x) => `<td>${x}</td>`).join("")}</tr>`).join("")}</table></div>` : "") + `<div class="ft-pal">${(b.palavras || []).map((x) => `<span>${esc(x)}</span>`).join("")}</div>`;
+              if (b.t === "cruzadinha")
+                return tt(b.titulo || "Cruzadinha") + (b.enunciado ? `<p class="ft-q">${esc(b.enunciado)}</p>` : "") + (b.itens || []).map((x, i) => `<p class="ft-q"><b>${i + 1}.</b> ${esc(x.dica)} <span class="ft-cx">${"<i></i>".repeat(String(x.resposta || "").length)}</span>${gab ? ` <span class="ft-resp">${esc(x.resposta)}</span>` : ""}</p>`).join("");
+              if (b.t === "ligar")
+                return tt(b.titulo || "Ligue") + (b.enunciado ? `<p class="ft-q">${esc(b.enunciado)}</p>` : "") + `<div class="ft-ligar"><ul>${(b.esquerda || []).map((x, i) => `<li>${esc(x)}${gab && b.pares ? ` <span class="ft-resp">→ ${esc(b.pares[i])}</span>` : ""}</li>`).join("")}</ul><ul>${(b.direita || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`;
               return "";
             })
             .join("");
@@ -4668,6 +4691,7 @@
           if (quem === "prof" && aba === "kit") return abasProf() + telaKit(true);
           if (quem === "prof" && aba === "plan") return abasProf() + telaPlanejamento();
           if (quem === "prof" && aba === "aval") return abasProf() + telaAvaliacoes();
+          if (quem === "prof" && aba === "datas") return abasProf() + telaDatas();
           if (quem === "prof" && PACOTES[aba]) {
             const c = PACOTES[aba];
             return `${abasProf()}<div class="painel-cor" style="--c:${c[1]};margin-top:6px"><span class="ic">${c[0]}</span><small class="mono" style="font-size:.68rem;letter-spacing:.08em">PACOTE EXTRA · EM BREVE</small><h3>${c[2]}</h3><p>${c[3]}</p></div><div class="vidro" style="margin-top:12px"><p class="sub" style="margin:0 0 10px">Enquanto isso, monte suas provas com as questões prontas do Kit, com gabarito e o cabeçalho da sua escola.</p><button class="btn" id="ir-banco" style="margin:0">Abrir o banco de questões</button></div>`;
@@ -4830,8 +4854,46 @@
           render();
           $("saida-doc")?.scrollIntoView();
         }
+        /* ===== Datas comemorativas (datas/indice.json e datas/<id>.json; PDF pelo tipo "ficha") ===== */
+        let DATASC = null;
+        const DATAF = {};
+        function telaDatas() {
+          if (!window.ReviPDF) carregarModelo().then(render, () => {});
+          if (!DATASC) {
+            pegarJSON("datas/indice.json", (j) => (DATASC = j));
+            return carregando("Abrindo as datas…");
+          }
+          if (DATASC.erro) {
+            DATASC = null;
+            return erroCarga("as datas comemorativas");
+          }
+          const dt = V.data && DATASC.datas.find((x) => x.id === V.data);
+          if (dt) {
+            if (!DATAF[dt.id]) {
+              pegarJSON(`datas/${dt.id}.json`, (j) => (DATAF[dt.id] = j));
+              return carregando("Abrindo " + dt.nome + "…");
+            }
+            if (DATAF[dt.id].erro) {
+              delete DATAF[dt.id];
+              delete PEGANDO[`datas/${dt.id}.json`];
+              return `<button class="chip" id="voltar-datas">← todas as datas</button>${erroCarga(dt.nome)}`;
+            }
+            const f = V.dataFicha && DATAF[dt.id].fichas.find((x) => x.id === V.dataFicha);
+            if (f)
+              return `<div class="formulario"><button class="chip" id="voltar-data">← ${esc(dt.nome)}</button><p class="mono" style="font-size:.7rem;margin-top:14px;opacity:.75">${esc(f.faixa)} · ${esc(f.materia)}</p><h2 class="tit" style="margin-top:4px">${esc(f.titulo)}</h2><p class="sub">${esc(f.resumo || "")}</p>
+ ${botoesPDF("data")}<p class="mono" style="font-size:.66rem;opacity:.7;margin-top:4px">O PDF já vem com o gabarito na última página.</p><div class="ficha-tela">${htmlFichaTela(f, true)}</div></div>`;
+            return `<div class="formulario"><button class="chip" id="voltar-datas">← todas as datas</button><div class="data-topo">${window.ReviPDF ? `<div class="data-fig">${ReviPDF.figura(dt.figura)}</div>` : ""}<div><p class="mono" style="font-size:.7rem;opacity:.75">${esc(dt.mes)}</p><h2 class="tit">${esc(dt.nome)}</h2><p class="sub">${esc(dt.resumo)}</p></div></div>
+ <div class="lista-ler">${DATAF[dt.id].fichas.map((x) => `<button class="vidro item-ler" data-dficha="${x.id}"><span class="th" style="background:${x.materia === "Matemática" ? "#f5b47c" : "#ff9ecf"}">${x.materia === "Matemática" ? "📐" : "📖"}</span><span><small>${esc(x.serie)} · ${esc(x.materia)}</small><b>${esc(x.titulo)}</b><em>${esc(x.resumo || "")}</em></span><span>›</span></button>`).join("")}</div></div>`;
+          }
+          return `<p class="sub" style="margin:4px 0 12px">Atividades prontas para as datas do ano letivo, com gabarito e PDF para imprimir.</p><div class="datas-grade">${DATASC.datas
+            .map((x) =>
+              x.pronta
+                ? `<button class="vidro data-c" data-data="${x.id}"><small>${esc(x.mes)}</small><b>${esc(x.nome)}</b><em>${x.n} atividades</em></button>`
+                : `<div class="vidro data-c data-off"><small>${esc(x.mes)}</small><b>${esc(x.nome)}</b><em>em produção</em></div>`,
+            )
+            .join("")}</div><p class="mono" style="font-size:.66rem;opacity:.7;margin-top:12px">${esc(DATASC.aviso || "")}</p>`;
+        }
         const PACOTES = {
-          datas: ["🗓", "#f6c86e", "Datas comemorativas", "Atividades para as datas do ano letivo, do 1º ao 9º ano, para imprimir e usar em sala."],
         };
         function vazioBusca(quem, tipo) {
           const q = V.bBusca || "";
@@ -4948,7 +5010,7 @@
         }
         /* ===== PDF: modelo único (pdf/modelo.js), o mesmo do gerador em lote ===== */
         function botoesPDF(de) {
-          const fam = de === "familia" || de === "ler" || de === "apostila" || de === "kit";
+          const fam = de === "familia" || de === "ler" || de === "apostila" || de === "kit" || de === "data";
           const simples = fam ? "PDF simples" : "PDF simples (ABNT)";
           return `<div class="grade2 pdfs"><button class="btn2" data-pdf="personalizada" data-de="${de}" style="margin:0">PDF personalizado</button><button class="btn2" data-pdf="simples" data-de="${de}" style="margin:0">${simples}</button></div><p class="mono" style="font-size:.68rem;opacity:.7;margin-top:6px">Personalizado: com papel, ondas e a Nuvi. Simples: ${fam ? "papel branco, gasta pouca tinta" : "padrão ABNT"}. Na janela que abrir, escolha "Salvar como PDF".</p>`;
         }
@@ -4976,6 +5038,7 @@
           }
           if (de === "apostila") return ["apostila", { ...APOS[V.apostila], nome: S.user.papel === "prof" ? "" : filho()?.nome || "" }];
           if (de === "ler") return ["ficha", { ...NUVIF[V.lerItem], nome: filho()?.nome || "" }];
+          if (de === "data") return ["ficha", { ...DATAF[V.data].fichas.find((x) => x.id === V.dataFicha), nome: "" }];
           if (de === "kit") return ["ficha", { ...KITA[V.kitItem], gabarito: true, nome: S.user.papel === "prof" ? "" : filho()?.nome || "" }];
           if (de === "aula") {
             const i = BIB.aulas.findIndex((x) => x.id === V.aula);
@@ -6029,6 +6092,11 @@
               scrollTo(0, 0);
             }),
           );
+          /* datas comemorativas */
+          all("[data-data]", (b) => (b.onclick = () => ((V.data = b.dataset.data), (V.dataFicha = null), render(), scrollTo(0, 0))));
+          all("[data-dficha]", (b) => (b.onclick = () => ((V.dataFicha = b.dataset.dficha), render(), scrollTo(0, 0))));
+          on("voltar-datas", () => ((V.data = null), render()));
+          on("voltar-data", () => ((V.dataFicha = null), render()));
           /* banco de questões */
           const bq = V.bq;
           on("bq-serie", () => ((bq.serie = $("bq-serie").value), (bq.assunto = ""), (bq.hab = ""), (bq.sel = []), render()), "onchange");

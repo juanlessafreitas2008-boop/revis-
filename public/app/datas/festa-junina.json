@@ -1,0 +1,308 @@
+{
+ "id": "festa-junina",
+ "nome": "Festa Junina",
+ "mes": "Junho",
+ "figura": "fogueira",
+ "resumo": "Festa do campo com quadrilha, comidas de milho e bandeirinhas.",
+ "fichas": [
+  {
+   "id": "dc-junina-1",
+   "colecao": "Datas comemorativas",
+   "faixa": "Festa Junina · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Arraiá da escola",
+   "resumo": "Ler um convite de festa junina e responder.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF35LP03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figura",
+     "nome": "bandeirinhas"
+    },
+    {
+     "t": "texto",
+     "titulo": "Leia o convite",
+     "paragrafos": [
+      "Venha para o Arraiá da Escola Sol Nascente!",
+      "Dia: sábado, 20 de junho. Horário: das 14h às 18h. Local: pátio da escola.",
+      "Vai ter quadrilha, pescaria, correio elegante e muitas comidas típicas: pamonha, canjica, milho cozido e pé de moleque.",
+      "Venha de roupa caipira e traga a família!"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual é o nome da festa do convite?",
+     "alternativas": [
+      "Festa da Primavera",
+      "Arraiá da Escola Sol Nascente",
+      "Carnaval da Escola",
+      "Festa do Sorvete"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Em que dia a festa vai acontecer?",
+     "linha": true,
+     "resposta": "Sábado, 20 de junho."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quanto tempo a festa vai durar?",
+     "alternativas": [
+      "2 horas",
+      "3 horas",
+      "4 horas",
+      "5 horas"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva duas comidas típicas citadas no convite.",
+     "linha": true,
+     "resposta": "Pamonha, canjica, milho cozido ou pé de moleque."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Para que serve um convite?",
+     "alternativas": [
+      "Para contar uma história inventada",
+      "Para chamar as pessoas e dar as informações da festa",
+      "Para ensinar uma receita",
+      "Para vender um produto"
+     ],
+     "correta": 1
+    }
+   ]
+  },
+  {
+   "id": "dc-junina-2",
+   "colecao": "Datas comemorativas",
+   "faixa": "Festa Junina · 1º ao 3º ano",
+   "serie": "1º ao 3º ano",
+   "titulo": "Caça-palavras do arraiá",
+   "resumo": "Encontrar palavras da festa junina e ligar as comidas ao ingrediente.",
+   "materia": "Português",
+   "bncc": [
+    "EF12LP01",
+    "EF15AR25"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figura",
+     "nome": "chapeu"
+    },
+    {
+     "t": "cacapalavras",
+     "titulo": "Caça-palavras",
+     "enunciado": "Encontre as palavras da festa junina.",
+     "palavras": [
+      "QUADRILHA",
+      "FOGUEIRA",
+      "PAMONHA",
+      "CANJICA",
+      "MILHO",
+      "PIPOCA",
+      "SANFONA"
+     ],
+     "tamanho": 11
+    },
+    {
+     "t": "ligar",
+     "titulo": "Ligue",
+     "enunciado": "Ligue cada comida ao ingrediente principal.",
+     "esquerda": [
+      "Pamonha",
+      "Pé de moleque",
+      "Pipoca",
+      "Cocada"
+     ],
+     "direita": [
+      "Amendoim",
+      "Coco",
+      "Milho verde",
+      "Milho de pipoca"
+     ],
+     "pares": [
+      "Milho verde",
+      "Amendoim",
+      "Milho de pipoca",
+      "Coco"
+     ]
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe você dançando a quadrilha.",
+     "altura": 55
+    }
+   ]
+  },
+  {
+   "id": "dc-junina-3",
+   "colecao": "Datas comemorativas",
+   "faixa": "Festa Junina · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Cruzadinha junina",
+   "resumo": "Descobrir palavras da festa a partir das dicas e brincar com rimas.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF12LP19"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "cruzadinha",
+     "titulo": "Cruzadinha",
+     "enunciado": "Leia a dica e escreva uma letra em cada quadradinho.",
+     "itens": [
+      {
+       "dica": "Dança em pares com marcação",
+       "resposta": "QUADRILHA"
+      },
+      {
+       "dica": "Grão amarelo de muitas comidas juninas",
+       "resposta": "MILHO"
+      },
+      {
+       "dica": "Instrumento de fole tocado no forró",
+       "resposta": "SANFONA"
+      },
+      {
+       "dica": "Doce feito com amendoim",
+       "resposta": "PÉDEMOLEQUE"
+      },
+      {
+       "dica": "Brincadeira de pegar peixinhos de papel",
+       "resposta": "PESCARIA"
+      },
+      {
+       "dica": "Bilhete entregue na festa",
+       "resposta": "CORREIO"
+      }
+     ]
+    },
+    {
+     "t": "dica",
+     "titulo": "Você sabia?",
+     "texto": "As festas juninas lembram as colheitas do campo. Por isso tantas comidas são feitas de milho, que é colhido nessa época em várias regiões do Brasil."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Complete a quadrinha com uma palavra que rime: “Pula a fogueira, Iaiá, / pula a fogueira, Ioiô, / cuidado para não se queimar, / olha que a fogueira já ______.”",
+     "alternativas": [
+      "queimou",
+      "apagada",
+      "molhada",
+      "dançando"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Crie um verso para o correio elegante de um colega, com uma rima.",
+     "linhas": 3,
+     "resposta": "Resposta pessoal, com uma rima e uma mensagem gentil."
+    }
+   ]
+  },
+  {
+   "id": "dc-junina-4",
+   "colecao": "Datas comemorativas",
+   "faixa": "Festa Junina · 2º ao 4º ano",
+   "serie": "2º ao 4º ano",
+   "titulo": "Matemática no arraiá",
+   "resumo": "Resolver problemas da barraca de comidas da festa.",
+   "materia": "Matemática",
+   "bncc": [
+    "EF02MA06",
+    "EF03MA06",
+    "EF04MA03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figura",
+     "nome": "milho"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Barraca da turma",
+     "cab": [
+      "Comida",
+      "Preço"
+     ],
+     "linhas": [
+      [
+       "Pipoca",
+       "R$ 3"
+      ],
+      [
+       "Pamonha",
+       "R$ 5"
+      ],
+      [
+       "Canjica",
+       "R$ 4"
+      ],
+      [
+       "Milho cozido",
+       "R$ 4"
+      ]
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Lucas comprou uma pipoca e uma pamonha. Quanto ele gastou?",
+     "linha": true,
+     "resposta": "R$ 8"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Maria tinha R$ 20 e comprou duas canjicas. Quanto sobrou?",
+     "alternativas": [
+      "R$ 8",
+      "R$ 12",
+      "R$ 16",
+      "R$ 4"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "A barraca vendeu 35 pipocas de manhã e 48 à tarde. Quantas pipocas vendeu no dia?",
+     "linha": true,
+     "resposta": "83 pipocas"
+    },
+    {
+     "t": "questao",
+     "enunciado": "A quadrilha tem 24 crianças dançando em pares. Quantos pares são?",
+     "alternativas": [
+      "6",
+      "10",
+      "12",
+      "48"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "A fogueira foi acesa às 17h e apagada às 20h. Quantas horas ficou acesa?",
+     "alternativas": [
+      "2 horas",
+      "3 horas",
+      "4 horas",
+      "5 horas"
+     ],
+     "correta": 1
+    }
+   ]
+  }
+ ]
+}

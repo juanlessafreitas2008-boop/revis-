@@ -1,0 +1,303 @@
+{
+ "id": "carnaval",
+ "nome": "Carnaval",
+ "mes": "Fevereiro",
+ "figura": "mascara",
+ "resumo": "Festa de rua com música, fantasias e blocos em todo o Brasil.",
+ "fichas": [
+  {
+   "id": "dc-carnaval-1",
+   "colecao": "Datas comemorativas",
+   "faixa": "Carnaval · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "O que é o Carnaval?",
+   "resumo": "Ler um texto curto sobre a festa e responder.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF35LP03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figura",
+     "nome": "mascara"
+    },
+    {
+     "t": "texto",
+     "titulo": "Leia o texto",
+     "paragrafos": [
+      "O Carnaval é uma das festas mais conhecidas do Brasil. Ele acontece todo ano, uns dias antes da Quaresma, e dura quatro dias de alegria.",
+      "Em cada lugar a festa tem um jeito. No Rio de Janeiro e em São Paulo, as escolas de samba desfilam com carros enfeitados. Em Salvador, o povo segue os trios elétricos pelas ruas. Em Olinda e Recife, o frevo e os bonecos gigantes animam a multidão.",
+      "Muitas pessoas usam fantasias, máscaras e confetes. O mais importante é brincar com respeito e cuidar uns dos outros."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantos dias dura o Carnaval, segundo o texto?",
+     "alternativas": [
+      "Dois dias",
+      "Três dias",
+      "Quatro dias",
+      "Uma semana"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Em qual cidade o povo segue os trios elétricos?",
+     "alternativas": [
+      "Salvador",
+      "Olinda",
+      "São Paulo",
+      "Recife"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva dois enfeites que as pessoas usam no Carnaval.",
+     "linha": true,
+     "resposta": "Fantasias, máscaras ou confetes."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual é a ideia principal do texto?",
+     "alternativas": [
+      "O Carnaval só acontece no Rio de Janeiro",
+      "O Carnaval é uma festa brasileira que tem jeitos diferentes em cada lugar",
+      "As escolas de samba não desfilam mais",
+      "O Carnaval acontece no Natal"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Para você, o que significa “brincar com respeito” no Carnaval?",
+     "linhas": 3,
+     "resposta": "Resposta pessoal: brincar sem machucar, sem ofender e cuidando dos outros."
+    }
+   ]
+  },
+  {
+   "id": "dc-carnaval-2",
+   "colecao": "Datas comemorativas",
+   "faixa": "Carnaval · 1º ao 3º ano",
+   "serie": "1º ao 3º ano",
+   "titulo": "Caça-palavras da folia",
+   "resumo": "Encontrar palavras do Carnaval e ligar cada coisa ao seu uso.",
+   "materia": "Português",
+   "bncc": [
+    "EF12LP01",
+    "EF15AR24"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figura",
+     "nome": "confete"
+    },
+    {
+     "t": "cacapalavras",
+     "titulo": "Caça-palavras",
+     "enunciado": "Encontre as palavras escondidas e pinte cada uma.",
+     "palavras": [
+      "CONFETE",
+      "MÁSCARA",
+      "FANTASIA",
+      "SAMBA",
+      "FREVO",
+      "BLOCO",
+      "ALEGRIA"
+     ],
+     "tamanho": 11
+    },
+    {
+     "t": "ligar",
+     "titulo": "Ligue",
+     "enunciado": "Ligue cada palavra ao que ela é.",
+     "esquerda": [
+      "Frevo",
+      "Serpentina",
+      "Trio elétrico",
+      "Máscara"
+     ],
+     "direita": [
+      "Caminhão com música",
+      "Ritmo de Pernambuco",
+      "Cobre o rosto",
+      "Fita de papel colorida"
+     ],
+     "pares": [
+      "Ritmo de Pernambuco",
+      "Fita de papel colorida",
+      "Caminhão com música",
+      "Cobre o rosto"
+     ]
+    },
+    {
+     "t": "desenho",
+     "enunciado": "Desenhe a fantasia que você gostaria de usar no Carnaval.",
+     "altura": 55
+    }
+   ]
+  },
+  {
+   "id": "dc-carnaval-3",
+   "colecao": "Datas comemorativas",
+   "faixa": "Carnaval · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Cruzadinha do Carnaval",
+   "resumo": "Descobrir palavras da festa a partir das dicas.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF15AR25"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "cruzadinha",
+     "titulo": "Cruzadinha",
+     "enunciado": "Leia a dica e escreva uma letra em cada quadradinho.",
+     "itens": [
+      {
+       "dica": "Papelzinho colorido jogado para o alto",
+       "resposta": "CONFETE"
+      },
+      {
+       "dica": "Ritmo das escolas de samba",
+       "resposta": "SAMBA"
+      },
+      {
+       "dica": "Roupa para virar outro personagem",
+       "resposta": "FANTASIA"
+      },
+      {
+       "dica": "Grupo de foliões que desfila pela rua",
+       "resposta": "BLOCO"
+      },
+      {
+       "dica": "Ritmo rápido de Pernambuco, dançado com sombrinha",
+       "resposta": "FREVO"
+      },
+      {
+       "dica": "Fita comprida de papel enrolado",
+       "resposta": "SERPENTINA"
+      }
+     ]
+    },
+    {
+     "t": "dica",
+     "titulo": "Você sabia?",
+     "texto": "Os bonecos gigantes de Olinda podem ter mais de 3 metros de altura e são levados por uma pessoa escondida dentro deles."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva uma marchinha ou um verso curto sobre o Carnaval, com uma rima.",
+     "linhas": 4,
+     "resposta": "Resposta pessoal, com pelo menos uma rima."
+    }
+   ]
+  },
+  {
+   "id": "dc-carnaval-4",
+   "colecao": "Datas comemorativas",
+   "faixa": "Carnaval · 2º ao 4º ano",
+   "serie": "2º ao 4º ano",
+   "titulo": "Matemática na folia",
+   "resumo": "Resolver problemas de adição e subtração com o tema do Carnaval.",
+   "materia": "Matemática",
+   "bncc": [
+    "EF02MA06",
+    "EF03MA06",
+    "EF04MA03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figura",
+     "nome": "bandeirinhas",
+     "legenda": "Hora de fazer as contas da festa!"
+    },
+    {
+     "t": "questao",
+     "enunciado": "O bloco da escola tinha 48 crianças. Chegaram mais 25 para desfilar. Quantas crianças desfilaram?",
+     "linha": true,
+     "resposta": "73 crianças"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Ana tinha 120 confetes e jogou 45. Quantos confetes sobraram?",
+     "linha": true,
+     "resposta": "75 confetes"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Cada fantasia usa 3 metros de fita. Quantos metros são precisos para 6 fantasias?",
+     "alternativas": [
+      "9 metros",
+      "12 metros",
+      "18 metros",
+      "24 metros"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "O desfile começou às 15h e durou 2 horas. A que horas terminou?",
+     "alternativas": [
+      "16h",
+      "17h",
+      "18h",
+      "13h"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "tabela",
+     "titulo": "Fantasias da turma",
+     "cab": [
+      "Fantasia",
+      "Crianças"
+     ],
+     "linhas": [
+      [
+       "Pirata",
+       "6"
+      ],
+      [
+       "Super-heroína",
+       "8"
+      ],
+      [
+       "Palhaço",
+       "4"
+      ],
+      [
+       "Bailarina",
+       "5"
+      ]
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Olhe a tabela. Qual fantasia foi a mais escolhida?",
+     "alternativas": [
+      "Pirata",
+      "Super-heroína",
+      "Palhaço",
+      "Bailarina"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantas crianças a turma tem ao todo, segundo a tabela?",
+     "linha": true,
+     "resposta": "23 crianças"
+    }
+   ]
+  }
+ ]
+}
