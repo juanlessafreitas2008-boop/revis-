@@ -4794,7 +4794,7 @@
           const d = APOS[m.id];
           if (!d || d === "…") return carregando("Abrindo a apostila…");
           return `<div class="formulario"><button class="chip" id="voltar-apos">← voltar</button><p class="mono" style="font-size:.7rem;margin-top:14px;opacity:.75">Apostila · ${esc(d.serie)} · ${esc(d.materia)}</p><h2 class="tit" style="margin-top:4px">${esc(d.titulo)}</h2><p class="sub">${esc(d.apresentacao || "")}</p>
- ${botoesPDF("apostila")}<div class="apos-prev"><div class="grupo-t"><span>${m.paginas || ""}</span>páginas · veja as primeiras</div><div class="pilulas"><button type="button" class="pil ${V.aposVer !== "simples" ? "on" : ""}" data-aposver="personalizada">Personalizada</button><button type="button" class="pil ${V.aposVer === "simples" ? "on" : ""}" data-aposver="simples">Simples</button></div><iframe id="apos-prev" title="Prévia das páginas da apostila" data-id="${esc(m.id)}"></iframe><p class="mono" style="font-size:.66rem;opacity:.7;margin-top:6px">Arraste para o lado para ver as páginas. A apostila completa sai no PDF.</p></div><div class="ficha-tela">${d.capitulos
+ ${botoesPDF("apostila")}<div class="apos-prev"><div class="grupo-t"><span>${m.paginas || ""}</span>páginas · veja a apostila inteira</div><div class="pilulas"><button type="button" class="pil ${V.aposVer !== "simples" ? "on" : ""}" data-aposver="personalizada">Personalizada</button><button type="button" class="pil ${V.aposVer === "simples" ? "on" : ""}" data-aposver="simples">Simples</button></div><iframe id="apos-prev" title="Prévia das páginas da apostila" data-id="${esc(m.id)}"></iframe><p class="mono" style="font-size:.66rem;opacity:.7;margin-top:6px">Arraste para o lado para folhear todas as páginas.</p></div><div class="ficha-tela">${d.capitulos
    .map(
      (c, k) =>
        `<h4 class="ft-h">Capítulo ${String(k + 1).padStart(2, "0")} · ${esc((c.bncc || []).map((b) => [].concat(b)[0]).join(" · "))}</h4><p class="ft-q" style="margin-top:0">${esc(c.titulo)}</p><ul class="ft-lst">${(c.aprender || []).map((a) => `<li>${esc(a)}</li>`).join("")}</ul>`,
@@ -5930,7 +5930,7 @@
               .then(() => {
                 const ver = V.aposVer === "simples" ? "simples" : "personalizada";
                 const html = ReviPDF.documento("apostila", { ...APOS[ap.dataset.id], nome: "" }, { versao: ver, base: new URL("pdf/", location.href).href, imprimir: false });
-                const extra = "<style>@media screen{html{background:transparent!important}body{display:flex;gap:16px;padding:8px!important;zoom:.4;width:max-content}.pg{margin:0!important;flex:none}}</style><script>document.addEventListener('pdf-pronto',function(){var p=document.querySelectorAll('.pg');for(var i=6;i<p.length;i++)p[i].style.display='none';});<\/script>";
+                const extra = "<style>@media screen{html{background:transparent!important}body{display:flex;gap:16px;padding:8px!important;zoom:.4;width:max-content}.pg{margin:0!important;flex:none}}</style>";
                 ap.srcdoc = html.replace("</head>", extra + "</head>");
               })
               .catch(() => ap.remove());
