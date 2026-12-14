@@ -20,8 +20,12 @@
    "gabarito": true,
    "blocos": [
     {
-     "t": "figura",
-     "nome": "bandeirinhas"
+     "t": "figuras",
+     "nomes": [
+      "bandeirinhas",
+      "fogueira",
+      "chapeu"
+     ]
     },
     {
      "t": "texto",
@@ -42,13 +46,15 @@
       "Carnaval da Escola",
       "Festa do Sorvete"
      ],
-     "correta": 1
+     "correta": 1,
+     "fig": "bandeirinhas"
     },
     {
      "t": "questao",
      "enunciado": "Em que dia a festa vai acontecer?",
      "linha": true,
-     "resposta": "Sábado, 20 de junho."
+     "resposta": "Sábado, 20 de junho.",
+     "fig": "estrela"
     },
     {
      "t": "questao",
@@ -77,6 +83,12 @@
       "Para vender um produto"
      ],
      "correta": 1
+    },
+    {
+     "t": "colorir",
+     "nome": "chapeu",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho da festa junina do seu jeito."
     }
    ]
   },
@@ -95,8 +107,12 @@
    "gabarito": true,
    "blocos": [
     {
-     "t": "figura",
-     "nome": "chapeu"
+     "t": "figuras",
+     "nomes": [
+      "chapeu",
+      "milho",
+      "sanfona"
+     ]
     },
     {
      "t": "cacapalavras",
@@ -137,9 +153,10 @@
      ]
     },
     {
-     "t": "desenho",
-     "enunciado": "Desenhe você dançando a quadrilha.",
-     "altura": 55
+     "t": "colorir",
+     "nome": "chapeu",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que quiser."
     }
    ]
   },
@@ -157,6 +174,14 @@
    ],
    "gabarito": true,
    "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "sanfona",
+      "peixe",
+      "bandeirinhas"
+     ]
+    },
     {
      "t": "cruzadinha",
      "titulo": "Cruzadinha",
@@ -209,6 +234,12 @@
      "enunciado": "Crie um verso para o correio elegante de um colega, com uma rima.",
      "linhas": 3,
      "resposta": "Resposta pessoal, com uma rima e uma mensagem gentil."
+    },
+    {
+     "t": "colorir",
+     "nome": "sanfona",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho da festa junina do seu jeito."
     }
    ]
   },
@@ -228,8 +259,12 @@
    "gabarito": true,
    "blocos": [
     {
-     "t": "figura",
-     "nome": "milho"
+     "t": "figuras",
+     "nomes": [
+      "milho",
+      "fogueira",
+      "peixe"
+     ]
     },
     {
      "t": "tabela",
@@ -261,7 +296,8 @@
      "t": "questao",
      "enunciado": "Lucas comprou uma pipoca e uma pamonha. Quanto ele gastou?",
      "linha": true,
-     "resposta": "R$ 8"
+     "resposta": "R$ 8",
+     "fig": "milho"
     },
     {
      "t": "questao",
@@ -272,13 +308,15 @@
       "R$ 16",
       "R$ 4"
      ],
-     "correta": 1
+     "correta": 1,
+     "fig": "peixe"
     },
     {
      "t": "questao",
      "enunciado": "A barraca vendeu 35 pipocas de manhã e 48 à tarde. Quantas pipocas vendeu no dia?",
      "linha": true,
-     "resposta": "83 pipocas"
+     "resposta": "83 pipocas",
+     "fig": "bandeirinhas"
     },
     {
      "t": "questao",
@@ -289,7 +327,8 @@
       "12",
       "48"
      ],
-     "correta": 2
+     "correta": 2,
+     "fig": "sanfona"
     },
     {
      "t": "questao",
@@ -300,7 +339,14 @@
       "4 horas",
       "5 horas"
      ],
-     "correta": 1
+     "correta": 1,
+     "fig": "fogueira"
+    },
+    {
+     "t": "colorir",
+     "nome": "fogueira",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho da festa junina do seu jeito."
     }
    ]
   }

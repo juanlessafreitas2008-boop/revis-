@@ -2385,6 +2385,12 @@
       .ft-ligar { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
       .ft-ligar ul { list-style: none; padding: 0; display: grid; gap: 6px; }
       .ft-ligar li { padding: 8px 10px; border-radius: 12px; background: #fff; border: 1px solid #e3dcea; font-size: 0.86rem; }
+      .ft-figs { display: flex; justify-content: space-around; align-items: center; gap: 8px; margin: 6px 0 10px; }
+      .ft-figs svg { width: 30%; max-width: 130px; height: auto; }
+      .ft-colorir { background: #fff; border: 1.5px dashed #b9b2c9; border-radius: 16px; padding: 12px; text-align: center; margin: 6px 0 12px; }
+      .ft-colorir svg { width: 100%; max-width: 360px; height: auto; }
+      .ft-qfig { float: right; margin: 0 0 6px 10px; }
+      .ft-qfig svg { width: 70px; height: auto; display: block; }
     </style>
   </head>
   <body>
@@ -4528,7 +4534,7 @@
               if (b.t === "questao")
                 return (
                   tt(b.titulo) +
-                  `<p class="ft-q"><b>${++n}.</b> ${esc(b.enunciado)}</p>${(b.itens || []).length ? `<ul class="ft-lst">${b.itens.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}${b.alternativas ? `<ol class="ft-alt">${b.alternativas.map((a) => `<li>${esc(a)}</li>`).join("")}</ol>` : ""}${gab ? `<p class="ft-resp"><b>Resposta:</b> ${esc(respTela(b))}</p>` : ""}`
+                  `<p class="ft-q">${b.fig && window.ReviPDF ? `<span class="ft-qfig">${ReviPDF.figura(b.fig)}</span>` : ""}<b>${++n}.</b> ${esc(b.enunciado)}</p>${(b.itens || []).length ? `<ul class="ft-lst">${b.itens.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}${b.alternativas ? `<ol class="ft-alt">${b.alternativas.map((a) => `<li>${esc(a)}</li>`).join("")}</ol>` : ""}${gab ? `<p class="ft-resp"><b>Resposta:</b> ${esc(respTela(b))}</p>` : ""}`
                 );
               if (b.t === "subtitulo") return `<h3 class="ft-sub">${esc(b.texto || b.titulo || "")}</h3>`;
               if (b.t === "tabela")
@@ -4541,6 +4547,8 @@
               if (b.t === "lista") return tt(b.titulo) + `<ul class="ft-lst">${its.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
               if (b.t === "dica") return `<div class="ft-dica"><b>${esc(b.titulo || "Para o adulto")}</b><p>${esc(b.texto)}</p></div>`;
               if (b.t === "figura") return window.ReviPDF ? `<div class="ft-fig">${ReviPDF.figura(b.nome)}</div>` : "";
+              if (b.t === "figuras") return window.ReviPDF ? `<div class="ft-figs">${(b.nomes || []).map((n) => ReviPDF.figura(n)).join("")}</div>` : "";
+              if (b.t === "colorir") return tt(b.titulo || "Para colorir") + `<p class="ft-q">${esc(b.enunciado || "")}</p>` + (window.ReviPDF ? `<div class="ft-colorir">${ReviPDF.figura(b.nome, true)}</div>` : "");
               if (b.t === "cacapalavras")
                 return tt(b.titulo || "Caça-palavras") + (b.enunciado ? `<p class="ft-q">${esc(b.enunciado)}</p>` : "") + (window.ReviPDF ? `<div class="ft-caca"><table>${ReviPDF.cacaGrade(b.palavras || [], b.tamanho).map((l) => `<tr>${l.map((x) => `<td>${x}</td>`).join("")}</tr>`).join("")}</table></div>` : "") + `<div class="ft-pal">${(b.palavras || []).map((x) => `<span>${esc(x)}</span>`).join("")}</div>`;
               if (b.t === "cruzadinha")

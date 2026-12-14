@@ -20,8 +20,12 @@
    "gabarito": true,
    "blocos": [
     {
-     "t": "figura",
-     "nome": "mascara"
+     "t": "figuras",
+     "nomes": [
+      "mascara",
+      "pandeiro",
+      "serpentina"
+     ]
     },
     {
      "t": "texto",
@@ -41,7 +45,8 @@
       "Quatro dias",
       "Uma semana"
      ],
-     "correta": 2
+     "correta": 2,
+     "fig": "mascara"
     },
     {
      "t": "questao",
@@ -52,7 +57,8 @@
       "São Paulo",
       "Recife"
      ],
-     "correta": 0
+     "correta": 0,
+     "fig": "pandeiro"
     },
     {
      "t": "questao",
@@ -76,6 +82,12 @@
      "enunciado": "Para você, o que significa “brincar com respeito” no Carnaval?",
      "linhas": 3,
      "resposta": "Resposta pessoal: brincar sem machucar, sem ofender e cuidando dos outros."
+    },
+    {
+     "t": "colorir",
+     "nome": "pandeiro",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho do Carnaval com as cores mais alegres que você conhece."
     }
    ]
   },
@@ -94,8 +106,12 @@
    "gabarito": true,
    "blocos": [
     {
-     "t": "figura",
-     "nome": "confete"
+     "t": "figuras",
+     "nomes": [
+      "confete",
+      "mascara",
+      "pandeiro"
+     ]
     },
     {
      "t": "cacapalavras",
@@ -136,9 +152,10 @@
      ]
     },
     {
-     "t": "desenho",
-     "enunciado": "Desenhe a fantasia que você gostaria de usar no Carnaval.",
-     "altura": 55
+     "t": "colorir",
+     "nome": "mascara",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que quiser."
     }
    ]
   },
@@ -156,6 +173,14 @@
    ],
    "gabarito": true,
    "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "serpentina",
+      "mascara",
+      "confete"
+     ]
+    },
     {
      "t": "cruzadinha",
      "titulo": "Cruzadinha",
@@ -197,6 +222,12 @@
      "enunciado": "Escreva uma marchinha ou um verso curto sobre o Carnaval, com uma rima.",
      "linhas": 4,
      "resposta": "Resposta pessoal, com pelo menos uma rima."
+    },
+    {
+     "t": "colorir",
+     "nome": "mascara",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho do Carnaval com as cores mais alegres que você conhece."
     }
    ]
   },
@@ -216,21 +247,26 @@
    "gabarito": true,
    "blocos": [
     {
-     "t": "figura",
-     "nome": "bandeirinhas",
-     "legenda": "Hora de fazer as contas da festa!"
+     "t": "figuras",
+     "nomes": [
+      "pandeiro",
+      "confete",
+      "mascara"
+     ]
     },
     {
      "t": "questao",
      "enunciado": "O bloco da escola tinha 48 crianças. Chegaram mais 25 para desfilar. Quantas crianças desfilaram?",
      "linha": true,
-     "resposta": "73 crianças"
+     "resposta": "73 crianças",
+     "fig": "mascara"
     },
     {
      "t": "questao",
      "enunciado": "Ana tinha 120 confetes e jogou 45. Quantos confetes sobraram?",
      "linha": true,
-     "resposta": "75 confetes"
+     "resposta": "75 confetes",
+     "fig": "confete"
     },
     {
      "t": "questao",
@@ -241,7 +277,8 @@
       "18 metros",
       "24 metros"
      ],
-     "correta": 2
+     "correta": 2,
+     "fig": "serpentina"
     },
     {
      "t": "questao",
@@ -252,7 +289,8 @@
       "18h",
       "13h"
      ],
-     "correta": 1
+     "correta": 1,
+     "fig": "estrela"
     },
     {
      "t": "tabela",
@@ -296,6 +334,12 @@
      "enunciado": "Quantas crianças a turma tem ao todo, segundo a tabela?",
      "linha": true,
      "resposta": "23 crianças"
+    },
+    {
+     "t": "colorir",
+     "nome": "serpentina",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho do Carnaval com as cores mais alegres que você conhece."
     }
    ]
   }
