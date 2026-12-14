@@ -297,6 +297,7 @@
     estrela: '<svg viewBox="0 0 200 120"><path d="M100 10 L118 48 L160 52 L128 80 L138 115 L100 96 L62 115 L72 80 L40 52 L82 48Z" fill="#f6c86e" stroke="' + M_ + '" stroke-width="5" stroke-linejoin="round"/></svg>',
     chapeu: '<svg viewBox="0 0 200 110"><ellipse cx="100" cy="80" rx="90" ry="20" fill="#f6c86e" stroke="' + M_ + '" stroke-width="4"/><path d="M55 78 Q60 20 100 20 Q140 20 145 78" fill="#f6c86e" stroke="' + M_ + '" stroke-width="4"/><path d="M58 64 Q100 74 142 64" fill="none" stroke="#e0708c" stroke-width="8"/><path d="M70 40 L80 55 M100 28 L100 45 M130 40 L120 55" stroke="#c9864e" stroke-width="2.5" stroke-linecap="round"/></svg>'
   };
+  function registrar(ds) { for (var k in ds || {}) if (!FIGURAS[k]) FIGURAS[k] = ds[k]; }
   function figura(nome, contorno) {
     var f = FIGURAS[nome] || "";
     return contorno ? f.replace(/fill="#(?!fff\b)[0-9a-fA-F]{3,6}"/g, 'fill="#fff"').replace(/stroke="#(?!16213f)[0-9a-fA-F]{6}" stroke-width="(5|7)"/g, 'stroke="#fff" stroke-width="$1"') : f;
@@ -349,6 +350,7 @@
     return "";
   }
   function ficha(d) {
+    registrar(d.desenhos);
     var bl = [], n = 0;
     function tit(x) { return x ? '<h2 class="h2p"><i></i>' + esc(x) + "</h2>" : ""; }
     bl.push(cabecalho([d.colecao, d.faixa].filter(Boolean).join(" · ")) + "<h1>" + esc(d.titulo) + "</h1>" +
@@ -746,5 +748,5 @@
       paginador(!!o.imprimir) + "</body></html>";
   }
 
-  raiz.ReviPDF = { documento: documento, figura: figura, figuras: function () { return Object.keys(FIGURAS); }, cacaGrade: cacaGrade, versao: "2026-12-14" };
+  raiz.ReviPDF = { documento: documento, figura: figura, registrar: registrar, figuras: function () { return Object.keys(FIGURAS); }, cacaGrade: cacaGrade, versao: "2026-12-14" };
 })(typeof window !== "undefined" ? window : this);

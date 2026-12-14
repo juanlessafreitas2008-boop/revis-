@@ -4886,6 +4886,7 @@
               delete PEGANDO[`datas/${dt.id}.json`];
               return `<button class="chip" id="voltar-datas">← todas as datas</button>${erroCarga(dt.nome)}`;
             }
+            if (window.ReviPDF && ReviPDF.registrar) ReviPDF.registrar(DATAF[dt.id].desenhos);
             const f = V.dataFicha && DATAF[dt.id].fichas.find((x) => x.id === V.dataFicha);
             if (f)
               return `<div class="formulario"><button class="chip" id="voltar-data">← ${esc(dt.nome)}</button><p class="mono" style="font-size:.7rem;margin-top:14px;opacity:.75">${esc(f.faixa)} · ${esc(f.materia)}</p><h2 class="tit" style="margin-top:4px">${esc(f.titulo)}</h2><p class="sub">${esc(f.resumo || "")}</p>
@@ -5046,7 +5047,7 @@
           }
           if (de === "apostila") return ["apostila", { ...APOS[V.apostila], nome: S.user.papel === "prof" ? "" : filho()?.nome || "" }];
           if (de === "ler") return ["ficha", { ...NUVIF[V.lerItem], nome: filho()?.nome || "" }];
-          if (de === "data") return ["ficha", { ...DATAF[V.data].fichas.find((x) => x.id === V.dataFicha), nome: "" }];
+          if (de === "data") return ["ficha", { ...DATAF[V.data].fichas.find((x) => x.id === V.dataFicha), desenhos: DATAF[V.data].desenhos || {}, nome: "" }];
           if (de === "kit") return ["ficha", { ...KITA[V.kitItem], gabarito: true, nome: S.user.papel === "prof" ? "" : filho()?.nome || "" }];
           if (de === "aula") {
             const i = BIB.aulas.findIndex((x) => x.id === V.aula);
