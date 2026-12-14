@@ -408,6 +408,33 @@
       return "<tr>" + l.map(function (c) { return "<td" + (l.length === 1 ? ' colspan="2"' : "") + "><b>" + esc(c[0]) + ":</b> " + esc(c[1] || "") + "</td>"; }).join("") + "</tr>";
     }).join("") + "</table>";
   }
+  /* cabeçalho que o professor escolheu (Perfil → Meu cabeçalho); sem ele, fica o de sempre */
+  function cabecalhoABNT(d, ident, aluno) {
+    var c = d.cab;
+    if (!c || !c.modelo) return null;
+    var L = c.linhas || {}, la = [];
+    if (aluno) {
+      if (L.nome !== false) la.push("Nome: ________________________________");
+      if (L.numero) la.push("Nº: _____");
+      if (L.data !== false) la.push("Data: ___/___/____");
+    }
+    var linhaAluno = la.length ? '<p class="cab-al">' + la.join("&nbsp;&nbsp;&nbsp;") + "</p>" : "";
+    var escola = esc(d.escola || c.escola || "NOME DA ESCOLA");
+    var slogan = c.slogan ? '<p class="cab-sl">' + esc(c.slogan) + "</p>" : "";
+    var turma = [c.turma, c.turno, c.periodo].filter(Boolean).join(" · ");
+    var instr = aluno && c.instrucoes ? '<p class="cab-in"><b>Instruções:</b> ' + esc(c.instrucoes) + "</p>" : "";
+    if (c.modelo === "imagem" && c.imagem) return '<div class="cab-p"><img class="cab-img" src="' + c.imagem + '" alt="">' + linhaAluno + "</div>" + instr;
+    if (c.modelo === "simples") return '<div class="cab-p cab-s"><p><b>' + escola + "</b><span>" + esc(turma || d.serie || "") + "</span></p>" + linhaAluno + "</div>" + instr;
+    if (c.modelo === "prova") {
+      var logo = c.logo ? '<img src="' + c.logo + '" alt="">' : "";
+      return '<table class="cab-t"><tr><td class="cab-lg">' + logo + '</td><td class="cab-m"><p class="cab-e">' + escola + "</p>" + slogan +
+        (c.rede ? '<p class="cab-r">' + esc(c.rede) + "</p>" : "") + '<p class="cab-r">Prof.(a) ' + esc(d.professor || "") + " · " + esc(d.materia || "") + (turma ? " · " + esc(turma) : "") + "</p></td>" +
+        (aluno && L.nota !== false ? '<td class="cab-n">NOTA<i></i></td>' : "") + "</tr>" + (la.length ? '<tr><td colspan="3">' + la.join("&nbsp;&nbsp;&nbsp;") + "</td></tr>" : "") + "</table>" + instr;
+    }
+    var id = ident.slice();
+    if (turma) id.splice(1, 0, [["Turma", turma]]);
+    return '<p class="esc">' + escola + "</p>" + slogan + abntIdent(id) + linhaAluno + instr;
+  }
   function abntLista(xs) {
     xs = xs || [];
     return "<ul>" + xs.map(function (x, i) { return "<li>" + esc(x) + (i === xs.length - 1 ? "." : ";") + "</li>"; }).join("") + "</ul>";
@@ -415,8 +442,8 @@
   var REF_BNCC = "BRASIL. Ministério da Educação. <b>Base Nacional Comum Curricular</b>. Brasília: MEC, 2018.";
   function planoABNT(a) {
     var bl = [];
-    bl.push('<p class="esc">' + esc(a.escola || "NOME DA ESCOLA") + "</p>" +
-      abntIdent([[["Professor(a)", a.professor], ["Componente", a.materia]], [["Ano/série", a.serie], ["Duração", a.duracao]], [["Habilidade da BNCC", [].concat(a.bncc || []).join(", ")]]]) +
+    var idP = [[["Professor(a)", a.professor], ["Componente", a.materia]], [["Ano/série", a.serie], ["Duração", a.duracao]], [["Habilidade da BNCC", [].concat(a.bncc || []).join(", ")]]];
+    bl.push((cabecalhoABNT(a, idP, false) || '<p class="esc">' + esc(a.escola || "NOME DA ESCOLA") + "</p>" + abntIdent(idP)) +
       "<h1>Plano de aula: " + esc(a.titulo) + "</h1>");
     bl.push("<h2>1 Objetivos</h2>" + abntLista(a.objetivos));
     bl.push("<h2>2 Recursos didáticos</h2>" + abntLista(a.materiais));
@@ -434,10 +461,10 @@
   function materialABNT(d) {
     var bl = [];
     var aluno = /Prova|Lista/.test(d.tipo || "");
-    bl.push('<p class="esc">' + esc(d.escola || "NOME DA ESCOLA") + "</p>" +
-      abntIdent([[["Professor(a)", d.professor], ["Componente", d.materia]], [["Ano/série", d.serie], ["Tipo", d.tipo]]].concat(
-        (d.habilidades || []).length ? [[["Habilidades da BNCC", d.habilidades.join(", ")]]] : [],
-        aluno ? [[["Aluno(a)", ""], ["Data", "___/___/____"]]] : [])) +
+    var idM = [[["Professor(a)", d.professor], ["Componente", d.materia]], [["Ano/série", d.serie], ["Tipo", d.tipo]]].concat(
+      (d.habilidades || []).length ? [[["Habilidades da BNCC", d.habilidades.join(", ")]]] : []);
+    bl.push((cabecalhoABNT(d, idM, aluno) || '<p class="esc">' + esc(d.escola || "NOME DA ESCOLA") + "</p>" +
+      abntIdent(idM.concat(aluno ? [[["Aluno(a)", ""], ["Data", "___/___/____"]]] : []))) +
       "<h1>" + esc(d.titulo) + "</h1>");
     var n = 1;
     (d.secoes || []).forEach(function (s) {
@@ -449,6 +476,8 @@
       bl.push((i === 0 ? "<h2>" + n++ + " Questões</h2>" : "") + '<p class="q-abnt"><b>' + (i + 1) + ".</b> " + esc(q.enunciado) + "</p>" +
         (alts.length ? '<p class="alt-abnt">' + alts.map(function (a, j) { return "(" + LETRAS[j] + ") " + esc(a); }).join("<br>") + "</p>" : '<p class="alt-abnt">______________________________________________</p>'));
     });
+    if (d.gabarito && (d.questoes || []).length)
+      bl.push({ quebra: "gab", html: "<h1>Gabarito</h1>" + d.questoes.map(function (q, i) { return '<p class="q-abnt"><b>' + (i + 1) + ".</b> " + esc(respostaDe(q)) + "</p>"; }).join("") });
     var refs = (d.referencias || []).length ? d.referencias.map(esc) : [REF_BNCC];
     bl.push('<div class="refs"><h2>Referências</h2>' + refs.map(function (r) { return "<p>" + r + "</p>"; }).join("") + "</div>");
     return bl;
@@ -569,6 +598,11 @@
       ".abnt .pn{position:absolute;right:20mm;top:20mm;font-size:10pt}" +
       ".abnt .rod{left:30mm;right:auto;bottom:8mm;color:#777;font:8pt Arial,'Liberation Sans',sans-serif;letter-spacing:0}" +
       ".abnt .esc{text-align:center;font-weight:bold;text-transform:uppercase}" +
+      ".abnt .cab-sl{text-align:center;text-indent:0;font-style:italic;font-size:10pt;margin:0}.abnt .cab-al{text-indent:0;margin:6pt 0}.abnt .cab-in{text-indent:0;border:.6pt solid #000;padding:2pt 6pt;font-size:10pt;margin:0 0 12pt}" +
+      ".abnt .cab-t{width:100%;border-collapse:collapse;margin:0 0 8pt;font-size:10pt;line-height:1.3}.abnt .cab-t td{border:.6pt solid #000;padding:3pt 6pt;vertical-align:middle}" +
+      ".abnt .cab-lg{width:22mm;text-align:center}.abnt .cab-lg img{max-width:18mm;max-height:18mm}.abnt .cab-n{width:24mm;text-align:center;font-size:9pt}.abnt .cab-n i{display:block;height:12mm;border:.6pt solid #000;margin-top:2pt}" +
+      ".abnt .cab-t p{text-indent:0;margin:0;text-align:center}.abnt .cab-e{font-weight:bold;text-transform:uppercase}.abnt .cab-r{font-size:9pt}" +
+      ".abnt .cab-s{border-bottom:1.2pt solid #000;margin-bottom:10pt}.abnt .cab-s p{text-indent:0;display:flex;justify-content:space-between;gap:8pt}.abnt .cab-img{display:block;width:100%;max-height:40mm;object-fit:contain;margin-bottom:4pt}" +
       ".abnt .ident{margin:12pt 0 18pt;border-collapse:collapse;width:100%}.abnt .ident td{border:.6pt solid #000;padding:2pt 6pt;vertical-align:top}" +
       ".abnt h1{font:bold 12pt/1.5 Arial,'Liberation Sans',sans-serif;text-transform:uppercase;text-align:center;margin:0 0 18pt;letter-spacing:0}" +
       ".abnt h2{font:bold 12pt/1.5 Arial,'Liberation Sans',sans-serif;text-transform:uppercase;margin:18pt 0 6pt}" +
