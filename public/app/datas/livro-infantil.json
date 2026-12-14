@@ -1,0 +1,360 @@
+{
+ "id": "livro-infantil",
+ "nome": "Dia Nacional do Livro Infantil",
+ "mes": "Abril",
+ "figura": "livro-livro",
+ "resumo": "Dia 18 de abril: festejar a leitura e o escritor Monteiro Lobato.",
+ "desenhos": {
+  "livro-livro": "<svg viewBox=\"0 0 200 120\"><path d=\"M24 36 V104 C50 92 78 94 100 108 C122 94 150 92 176 104 V36\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M100 28 C76 12 44 14 20 26 V92 C46 82 78 84 100 98 C122 84 154 82 180 92 V26 C156 14 124 12 100 28Z\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M100 28 V98 M34 42 Q60 38 86 46 M34 56 Q60 52 86 60 M114 46 Q140 38 166 42 M114 60 Q140 52 166 56\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>",
+  "livro-lapis": "<svg viewBox=\"0 0 200 120\"><g transform=\"rotate(-22 100 60)\"><rect x=\"18\" y=\"46\" width=\"22\" height=\"28\" rx=\"6\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><rect x=\"40\" y=\"46\" width=\"108\" height=\"28\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M148 46 L184 60 L148 74Z\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M172 55 L184 60 L172 65Z\" fill=\"#16213f\"/><path d=\"M40 56 H148 M40 64 H148\" stroke=\"#16213f\" stroke-width=\"2\" opacity=\".5\"/></g></svg>",
+  "livro-coruja": "<svg viewBox=\"0 0 200 120\"><path d=\"M58 34 L66 12 L84 28 M142 34 L134 12 L116 28\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><ellipse cx=\"100\" cy=\"68\" rx=\"48\" ry=\"44\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><ellipse cx=\"100\" cy=\"84\" rx=\"26\" ry=\"24\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"78\" cy=\"52\" r=\"15\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"122\" cy=\"52\" r=\"15\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"80\" cy=\"53\" r=\"6\" fill=\"#16213f\"/><circle cx=\"120\" cy=\"53\" r=\"6\" fill=\"#16213f\"/><path d=\"M92 64 L108 64 L100 76Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+  "livro-oculos": "<svg viewBox=\"0 0 200 120\"><circle cx=\"58\" cy=\"62\" r=\"30\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"142\" cy=\"62\" r=\"30\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M88 60 Q100 48 112 60\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M28 56 L8 40 M172 56 L192 40\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M40 50 C36 56 36 62 38 68 M124 50 C120 56 120 62 122 68\" fill=\"none\" stroke=\"#94dbe3\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+ },
+ "fichas": [
+  {
+   "id": "dc-livro-infantil-1",
+   "colecao": "Datas comemorativas",
+   "faixa": "Livro Infantil · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "O Dia do Livro Infantil",
+   "resumo": "Ler um texto curto sobre a data e responder.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF35LP03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "livro-livro",
+      "livro-lapis",
+      "livro-coruja"
+     ]
+    },
+    {
+     "t": "texto",
+     "titulo": "Leia o texto",
+     "paragrafos": [
+      "No dia 18 de abril, o Brasil comemora o Dia Nacional do Livro Infantil. A data foi escolhida porque nesse dia, em 1882, nasceu o escritor Monteiro Lobato.",
+      "Monteiro Lobato nasceu em Taubaté, no estado de São Paulo, e escreveu muitas histórias para crianças. As mais conhecidas se passam no Sítio do Picapau Amarelo, onde vive a Emília, uma boneca de pano muito falante.",
+      "Ler um livro é viajar sem sair do lugar. Ao ler, descobrimos lugares novos, aprendemos palavras e usamos a imaginação. Que tal visitar a biblioteca da escola e escolher uma história?"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Em que dia é comemorado o Dia Nacional do Livro Infantil?",
+     "alternativas": [
+      "18 de abril",
+      "7 de setembro",
+      "21 de abril",
+      "12 de outubro"
+     ],
+     "correta": 0,
+     "fig": "livro-livro"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quem nasceu em 18 de abril de 1882?",
+     "alternativas": [
+      "Emília",
+      "Monteiro Lobato",
+      "Um bibliotecário",
+      "Uma professora"
+     ],
+     "correta": 1,
+     "fig": "livro-lapis"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva o nome do lugar onde se passam as histórias mais conhecidas de Monteiro Lobato.",
+     "linha": true,
+     "resposta": "Sítio do Picapau Amarelo"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Segundo o texto, o que ganhamos ao ler?",
+     "alternativas": [
+      "Descobrimos lugares novos, aprendemos palavras e usamos a imaginação",
+      "Só ficamos cansados",
+      "Perdemos tempo",
+      "Esquecemos as palavras"
+     ],
+     "correta": 0,
+     "fig": "livro-coruja"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Que tipo de história você gostaria de ler? Conte em uma frase.",
+     "linhas": 3,
+     "resposta": "Resposta pessoal."
+    },
+    {
+     "t": "colorir",
+     "nome": "livro-livro",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o livro aberto com as cores que você mais gosta."
+    }
+   ]
+  },
+  {
+   "id": "dc-livro-infantil-2",
+   "colecao": "Datas comemorativas",
+   "faixa": "Livro Infantil · 1º ao 3º ano",
+   "serie": "1º ao 3º ano",
+   "titulo": "Caça-palavras dos livros",
+   "resumo": "Encontrar palavras do mundo dos livros e ligar cada uma ao que ela é.",
+   "materia": "Português",
+   "bncc": [
+    "EF12LP01",
+    "EF15AR24"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "livro-coruja",
+      "livro-livro",
+      "livro-oculos"
+     ]
+    },
+    {
+     "t": "cacapalavras",
+     "titulo": "Caça-palavras",
+     "enunciado": "Encontre as palavras escondidas e pinte cada uma.",
+     "palavras": [
+      "LIVRO",
+      "LEITURA",
+      "HISTÓRIA",
+      "AUTOR",
+      "PÁGINA",
+      "CAPA",
+      "BIBLIOTECA"
+     ],
+     "tamanho": 11
+    },
+    {
+     "t": "ligar",
+     "titulo": "Ligue",
+     "enunciado": "Ligue cada palavra ao que ela é.",
+     "esquerda": [
+      "Autor",
+      "Capa",
+      "Biblioteca",
+      "Página"
+     ],
+     "direita": [
+      "Lugar com muitos livros para ler",
+      "Quem escreve o livro",
+      "Folha do livro com texto",
+      "Parte da frente do livro"
+     ],
+     "pares": [
+      "Quem escreve o livro",
+      "Parte da frente do livro",
+      "Lugar com muitos livros para ler",
+      "Folha do livro com texto"
+     ]
+    },
+    {
+     "t": "colorir",
+     "nome": "livro-coruja",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que quiser."
+    }
+   ]
+  },
+  {
+   "id": "dc-livro-infantil-3",
+   "colecao": "Datas comemorativas",
+   "faixa": "Livro Infantil · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Cruzadinha da leitura",
+   "resumo": "Descobrir palavras do mundo dos livros a partir das dicas.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF15AR25"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "livro-oculos",
+      "livro-lapis",
+      "livro-livro"
+     ]
+    },
+    {
+     "t": "cruzadinha",
+     "titulo": "Cruzadinha",
+     "enunciado": "Leia a dica e escreva uma letra em cada quadradinho.",
+     "itens": [
+      {
+       "dica": "Tem capa, páginas e histórias",
+       "resposta": "LIVRO"
+      },
+      {
+       "dica": "Pessoa que escreve a história",
+       "resposta": "AUTOR"
+      },
+      {
+       "dica": "Lugar com muitos livros emprestados",
+       "resposta": "BIBLIOTECA"
+      },
+      {
+       "dica": "O que fazemos com os olhos nas palavras",
+       "resposta": "LEITURA"
+      },
+      {
+       "dica": "Cada folha do livro",
+       "resposta": "PÁGINA"
+      },
+      {
+       "dica": "Faz a gente criar mundos na cabeça",
+       "resposta": "IMAGINAÇÃO"
+      }
+     ]
+    },
+    {
+     "t": "dica",
+     "titulo": "Você sabia?",
+     "texto": "As histórias do Sítio do Picapau Amarelo já viraram livro, teatro, desenho animado e programa de televisão."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva um verso com rima sobre ler livros.",
+     "linhas": 4,
+     "resposta": "Resposta pessoal, com pelo menos uma rima."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Invente o título de um livro de aventura que você gostaria de escrever.",
+     "linhas": 3,
+     "resposta": "Resposta pessoal."
+    },
+    {
+     "t": "colorir",
+     "nome": "livro-oculos",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que quiser."
+    }
+   ]
+  },
+  {
+   "id": "dc-livro-infantil-4",
+   "colecao": "Datas comemorativas",
+   "faixa": "Livro Infantil · 2º ao 4º ano",
+   "serie": "2º ao 4º ano",
+   "titulo": "Matemática na biblioteca",
+   "resumo": "Resolver problemas de adição, subtração e multiplicação com livros.",
+   "materia": "Matemática",
+   "bncc": [
+    "EF02MA06",
+    "EF03MA06",
+    "EF04MA03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "livro-livro",
+      "livro-lapis",
+      "livro-coruja"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "A biblioteca tinha 120 livros e emprestou 45. Quantos livros ficaram nas estantes?",
+     "linha": true,
+     "resposta": "75 livros",
+     "fig": "livro-livro"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Um livro tem 48 páginas. Pedro já leu 25. Quantas páginas faltam?",
+     "linha": true,
+     "resposta": "23 páginas",
+     "fig": "livro-oculos"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Uma estante tem 3 prateleiras com 9 livros em cada. Quantos livros há na estante?",
+     "alternativas": [
+      "12 livros",
+      "18 livros",
+      "27 livros",
+      "30 livros"
+     ],
+     "correta": 2,
+     "fig": "livro-coruja"
+    },
+    {
+     "t": "questao",
+     "enunciado": "A turma lê 15 minutos por dia. Quantos minutos lê em 5 dias?",
+     "alternativas": [
+      "20 minutos",
+      "50 minutos",
+      "75 minutos",
+      "100 minutos"
+     ],
+     "correta": 2,
+     "fig": "livro-lapis"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Livros lidos no mês",
+     "cab": [
+      "Criança",
+      "Livros"
+     ],
+     "linhas": [
+      [
+       "Ana",
+       "7"
+      ],
+      [
+       "Bruno",
+       "5"
+      ],
+      [
+       "Carla",
+       "9"
+      ],
+      [
+       "Davi",
+       "6"
+      ]
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Olhe a tabela. Quem leu mais livros?",
+     "alternativas": [
+      "Ana",
+      "Bruno",
+      "Carla",
+      "Davi"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantos livros as quatro crianças leram juntas?",
+     "linha": true,
+     "resposta": "27 livros"
+    },
+    {
+     "t": "colorir",
+     "nome": "livro-livro",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que quiser."
+    }
+   ]
+  }
+ ]
+}

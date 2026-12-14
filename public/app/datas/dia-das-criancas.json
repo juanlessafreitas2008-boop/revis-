@@ -1,0 +1,372 @@
+{
+ "id": "dia-das-criancas",
+ "nome": "Dia das Crianças",
+ "mes": "Outubro",
+ "figura": "dia-das-criancas-pipa",
+ "resumo": "Brincadeiras e direitos das crianças brasileiras.",
+ "desenhos": {
+  "dia-das-criancas-pipa": "<svg viewBox=\"0 0 200 120\"><path d=\"M100 8 L150 50 L100 92 L50 50Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M100 8 L150 50 H100Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M100 92 L50 50 H100Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M100 8 V92 M50 50 H150\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M100 92 Q75 102 96 109 Q120 114 104 119\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"86\" cy=\"104\" r=\"5\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"112\" cy=\"115\" r=\"5\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+  "dia-das-criancas-bola": "<svg viewBox=\"0 0 200 120\"><circle cx=\"100\" cy=\"60\" r=\"50\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M100 38 L121 53 L113 77 H87 L79 53Z\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M100 38 V12 M121 53 L148 44 M113 77 L130 100 M87 77 L70 100 M79 53 L52 44\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "dia-das-criancas-amarelinha": "<svg viewBox=\"0 0 200 120\"><path d=\"M85 88 H115 V118 H85Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M85 58 H115 V88 H85Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M70 28 H100 V58 H70Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M100 28 H130 V58 H100Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"100\" cy=\"103\" r=\"7\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+  "dia-das-criancas-ursinho": "<svg viewBox=\"0 0 200 120\"><circle cx=\"62\" cy=\"32\" r=\"16\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"138\" cy=\"32\" r=\"16\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"100\" cy=\"62\" r=\"42\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><ellipse cx=\"100\" cy=\"76\" rx=\"18\" ry=\"13\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse cx=\"100\" cy=\"70\" rx=\"6\" ry=\"4\" fill=\"#16213f\" stroke=\"none\"/><circle cx=\"84\" cy=\"52\" r=\"4\" fill=\"#16213f\" stroke=\"none\"/><circle cx=\"116\" cy=\"52\" r=\"4\" fill=\"#16213f\" stroke=\"none\"/><path d=\"M100 74 V80 M92 83 Q100 88 108 83\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "dia-das-criancas-balao": "<svg viewBox=\"0 0 200 120\"><ellipse cx=\"100\" cy=\"48\" rx=\"34\" ry=\"42\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M93 92 L100 99 L107 92Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M100 99 Q90 108 102 114 Q112 118 100 120\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M80 30 Q84 22 92 20\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>"
+ },
+ "fichas": [
+  {
+   "id": "dc-dia-das-criancas-1",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia das Crianças · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Toda criança tem direitos",
+   "resumo": "Ler um texto sobre o Dia das Crianças e os direitos da criança e responder.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF35LP03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "dia-das-criancas-balao",
+      "dia-das-criancas-pipa",
+      "dia-das-criancas-bola"
+     ]
+    },
+    {
+     "t": "texto",
+     "titulo": "Leia o texto",
+     "paragrafos": [
+      "O Dia das Crianças é comemorado em 12 de outubro. É um dia de festa, brincadeira e carinho, mas também de lembrar que toda criança tem direitos.",
+      "No Brasil, uma lei chamada Estatuto da Criança e do Adolescente, criada em 1990, garante direitos como brincar, estudar, ter uma família, receber cuidados de saúde e ser protegida. Isso vale para todas as crianças, de qualquer cor, lugar e jeito.",
+      "Brincar é muito importante. Pular corda, jogar bola, soltar pipa, brincar de amarelinha e de pega-pega ajudam a crescer, a fazer amigos e a aprender a dividir."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Em que dia é comemorado o Dia das Crianças?",
+     "alternativas": [
+      "12 de outubro",
+      "22 de agosto",
+      "7 de setembro",
+      "21 de setembro"
+     ],
+     "correta": 0,
+     "fig": "dia-das-criancas-balao"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Como se chama a lei que garante os direitos das crianças?",
+     "alternativas": [
+      "Estatuto da Criança e do Adolescente",
+      "Lei do Pega-pega",
+      "Livro dos Brinquedos",
+      "Hino Nacional"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva dois direitos da criança citados no texto.",
+     "linha": true,
+     "resposta": "Brincar, estudar, ter uma família, receber cuidados de saúde ou ser protegida."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Segundo o texto, por que brincar é importante?",
+     "alternativas": [
+      "Ajuda a crescer, a fazer amigos e a aprender a dividir",
+      "Só serve para gastar energia",
+      "Atrapalha os estudos",
+      "Só vale para quem tem muitos brinquedos"
+     ],
+     "correta": 0,
+     "fig": "dia-das-criancas-pipa"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual é a sua brincadeira favorita? Conte como se brinca.",
+     "linhas": 3,
+     "resposta": "Resposta pessoal: o aluno descreve uma brincadeira."
+    },
+    {
+     "t": "colorir",
+     "nome": "dia-das-criancas-pipa",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte a pipa com cores bem alegres."
+    }
+   ]
+  },
+  {
+   "id": "dc-dia-das-criancas-2",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia das Crianças · 1º ao 3º ano",
+   "serie": "1º ao 3º ano",
+   "titulo": "Caça-palavras das brincadeiras",
+   "resumo": "Encontrar palavras das brincadeiras e ligar cada uma ao seu jeito de brincar.",
+   "materia": "Português",
+   "bncc": [
+    "EF12LP01",
+    "EF15AR25"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "dia-das-criancas-pipa",
+      "dia-das-criancas-bola",
+      "dia-das-criancas-amarelinha"
+     ]
+    },
+    {
+     "t": "cacapalavras",
+     "titulo": "Caça-palavras",
+     "enunciado": "Encontre as palavras escondidas e pinte cada uma.",
+     "palavras": [
+      "BRINCAR",
+      "PIPA",
+      "BOLA",
+      "AMARELINHA",
+      "CORDA",
+      "AMIGOS",
+      "DIREITOS"
+     ],
+     "tamanho": 11
+    },
+    {
+     "t": "ligar",
+     "titulo": "Ligue",
+     "enunciado": "Ligue cada brincadeira ao seu jeito de brincar.",
+     "esquerda": [
+      "Pipa",
+      "Bola",
+      "Amarelinha",
+      "Corda"
+     ],
+     "direita": [
+      "Gira para as crianças pularem",
+      "Sobe no céu com o vento",
+      "Pula-se nos quadrados desenhados no chão",
+      "Rola e pode ser chutada"
+     ],
+     "pares": [
+      "Sobe no céu com o vento",
+      "Rola e pode ser chutada",
+      "Pula-se nos quadrados desenhados no chão",
+      "Gira para as crianças pularem"
+     ]
+    },
+    {
+     "t": "colorir",
+     "nome": "dia-das-criancas-ursinho",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o ursinho com as cores que quiser."
+    }
+   ]
+  },
+  {
+   "id": "dc-dia-das-criancas-3",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia das Crianças · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Cruzadinha das crianças",
+   "resumo": "Descobrir palavras do mundo das crianças a partir das dicas e brincar com rimas.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF15AR25"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "dia-das-criancas-ursinho",
+      "dia-das-criancas-balao",
+      "dia-das-criancas-bola"
+     ]
+    },
+    {
+     "t": "cruzadinha",
+     "titulo": "Cruzadinha",
+     "enunciado": "Leia a dica e escreva uma letra em cada quadradinho.",
+     "itens": [
+      {
+       "dica": "Brinquedo de papel que voa preso a uma linha",
+       "resposta": "PIPA"
+      },
+      {
+       "dica": "Pessoa de quem gostamos e com quem brincamos",
+       "resposta": "AMIGO"
+      },
+      {
+       "dica": "Brinquedo redondo que rola e pode ser chutado",
+       "resposta": "BOLA"
+      },
+      {
+       "dica": "Brinquedo que gira no chão sobre a ponta",
+       "resposta": "PIÃO"
+      },
+      {
+       "dica": "Brinquedo parecido com uma pessoa pequena",
+       "resposta": "BONECA"
+      },
+      {
+       "dica": "Aquilo que toda criança pode ter, como estudar e brincar",
+       "resposta": "DIREITO"
+      }
+     ]
+    },
+    {
+     "t": "dica",
+     "titulo": "Você sabia?",
+     "texto": "Muitas brincadeiras, como pega-pega, amarelinha e pular corda, são passadas de pais para filhos e brincadas em muitos lugares do Brasil."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual palavra rima com “brincadeira”?",
+     "alternativas": [
+      "bandeira",
+      "bola",
+      "rua",
+      "festa"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva qual brincadeira deixa você mais feliz e por quê.",
+     "linhas": 3,
+     "resposta": "Resposta pessoal."
+    },
+    {
+     "t": "colorir",
+     "nome": "dia-das-criancas-balao",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o balão com a cor que você mais gosta."
+    }
+   ]
+  },
+  {
+   "id": "dc-dia-das-criancas-4",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia das Crianças · 2º ao 4º ano",
+   "serie": "2º ao 4º ano",
+   "titulo": "Matemática na brincadeira",
+   "resumo": "Resolver problemas de adição, subtração e multiplicação com o tema das brincadeiras.",
+   "materia": "Matemática",
+   "bncc": [
+    "EF02MA06",
+    "EF03MA06",
+    "EF04MA03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "dia-das-criancas-bola",
+      "dia-das-criancas-pipa",
+      "dia-das-criancas-balao"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "No parque havia 45 crianças. Chegaram mais 27. Quantas crianças há no parque agora?",
+     "linha": true,
+     "resposta": "72 crianças",
+     "fig": "dia-das-criancas-balao"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Pedro tinha 60 bolinhas de gude e deu 18 ao amigo. Com quantas ele ficou?",
+     "linha": true,
+     "resposta": "42 bolinhas",
+     "fig": "dia-das-criancas-bola"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Cada criança recebeu 3 balões. Quantos balões receberam 8 crianças?",
+     "alternativas": [
+      "11 balões",
+      "18 balões",
+      "24 balões",
+      "30 balões"
+     ],
+     "correta": 2,
+     "fig": "dia-das-criancas-balao"
+    },
+    {
+     "t": "questao",
+     "enunciado": "A festa começou às 14h e terminou às 17h. Quantas horas ela durou?",
+     "alternativas": [
+      "2 horas",
+      "3 horas",
+      "4 horas",
+      "5 horas"
+     ],
+     "correta": 1,
+     "fig": "dia-das-criancas-pipa"
+    },
+    {
+     "t": "questao",
+     "enunciado": "A turma desenhou 4 amarelinhas, cada uma com 10 quadrados. Quantos quadrados foram desenhados?",
+     "linha": true,
+     "resposta": "40 quadrados",
+     "fig": "dia-das-criancas-amarelinha"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Brincadeira favorita da turma",
+     "cab": [
+      "Brincadeira",
+      "Crianças"
+     ],
+     "linhas": [
+      [
+       "Pega-pega",
+       "7"
+      ],
+      [
+       "Pular corda",
+       "5"
+      ],
+      [
+       "Amarelinha",
+       "6"
+      ],
+      [
+       "Bola",
+       "12"
+      ]
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Olhe a tabela. Qual foi a brincadeira favorita da maioria?",
+     "alternativas": [
+      "Pega-pega",
+      "Pular corda",
+      "Amarelinha",
+      "Bola"
+     ],
+     "correta": 3
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantas crianças a tabela mostra ao todo?",
+     "linha": true,
+     "resposta": "30 crianças"
+    },
+    {
+     "t": "colorir",
+     "nome": "dia-das-criancas-bola",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte a bola com as cores que quiser."
+    }
+   ]
+  }
+ ]
+}

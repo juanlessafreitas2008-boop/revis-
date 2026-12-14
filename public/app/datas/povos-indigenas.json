@@ -1,0 +1,359 @@
+{
+ "id": "povos-indigenas",
+ "nome": "Dia dos Povos Indígenas",
+ "mes": "Abril",
+ "figura": "indigenas-arara",
+ "resumo": "Dia 19 de abril: conhecer e respeitar os muitos povos indígenas do Brasil.",
+ "desenhos": {
+  "indigenas-arara": "<svg viewBox=\"0 0 200 120\"><path d=\"M70 92 L50 116 L84 110 L98 96Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><ellipse cx=\"92\" cy=\"66\" rx=\"28\" ry=\"38\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><ellipse cx=\"86\" cy=\"70\" rx=\"14\" ry=\"26\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"108\" cy=\"30\" r=\"19\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"102\" cy=\"26\" r=\"9\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"103\" cy=\"26\" r=\"3.5\" fill=\"#16213f\"/><path d=\"M120 24 Q146 26 138 48 Q126 44 120 24Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>",
+  "indigenas-cesta": "<svg viewBox=\"0 0 200 120\"><path d=\"M28 50 H172 C172 96 142 112 100 112 C58 112 28 96 28 50Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><ellipse cx=\"100\" cy=\"50\" rx=\"72\" ry=\"13\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M42 70 L58 82 L74 70 L90 82 L106 70 L122 82 L138 70 L154 82\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M62 96 L78 104 L94 96 L110 104 L126 96 L140 102\" fill=\"none\" stroke=\"#94dbe3\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+  "indigenas-folha": "<svg viewBox=\"0 0 200 120\"><path d=\"M26 92 C26 32 88 10 172 18 C174 80 122 112 26 92Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M26 92 L138 38 M62 74 L58 52 M88 62 L86 38 M96 76 L118 82 M120 52 L146 58\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>",
+  "indigenas-mandioca": "<svg viewBox=\"0 0 200 120\"><path d=\"M26 88 C58 60 118 34 176 28 C172 58 124 92 62 102 C38 106 24 98 26 88Z\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M70 82 L74 92 M100 68 L104 78 M130 54 L134 64 M52 92 L56 98\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M26 88 C14 70 14 56 22 46 C30 58 36 70 40 80Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>"
+ },
+ "fichas": [
+  {
+   "id": "dc-povos-indigenas-1",
+   "colecao": "Datas comemorativas",
+   "faixa": "Povos Indígenas · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Povos indígenas do Brasil",
+   "resumo": "Ler um texto curto sobre os povos indígenas e responder.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF35LP03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "indigenas-arara",
+      "indigenas-cesta",
+      "indigenas-folha"
+     ]
+    },
+    {
+     "t": "texto",
+     "titulo": "Leia o texto",
+     "paragrafos": [
+      "No dia 19 de abril, o Brasil celebra o Dia dos Povos Indígenas. A data lembra que os povos indígenas fazem parte da nossa história e também do nosso presente.",
+      "Existem muitos povos indígenas diferentes no Brasil, como os Guarani, os Yanomami, os Kayapó e os Terena. Cada povo tem a sua língua, as suas músicas, as suas histórias e os seus costumes. Há indígenas que vivem em aldeias e também em cidades.",
+      "Os povos indígenas têm muitos saberes sobre a natureza, as plantas e os rios. Várias palavras que usamos todo dia vêm das línguas indígenas, como abacaxi, mandioca e tatu. Respeitar esses povos é valorizar a cultura e cuidar das florestas do Brasil."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Que dia é celebrado o Dia dos Povos Indígenas?",
+     "alternativas": [
+      "7 de setembro",
+      "19 de abril",
+      "25 de dezembro",
+      "1º de maio"
+     ],
+     "correta": 1,
+     "fig": "indigenas-arara"
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que cada povo indígena tem, segundo o texto?",
+     "alternativas": [
+      "A mesma língua dos outros",
+      "A sua língua, as suas músicas e os seus costumes",
+      "Só uma música",
+      "Nenhuma história"
+     ],
+     "correta": 1,
+     "fig": "indigenas-cesta"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva duas palavras de origem indígena que aparecem no texto.",
+     "linha": true,
+     "resposta": "Abacaxi, mandioca e tatu (duas delas)."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Onde vivem os indígenas, segundo o texto?",
+     "alternativas": [
+      "Só em aldeias",
+      "Só em cidades",
+      "Em aldeias e também em cidades",
+      "Só no mar"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Por que é importante respeitar os povos indígenas?",
+     "linhas": 3,
+     "resposta": "Resposta pessoal: porque têm culturas, saberes e direitos que devem ser valorizados e porque ajudam a cuidar da natureza."
+    },
+    {
+     "t": "colorir",
+     "nome": "indigenas-arara",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte a arara com as cores das penas que você imaginar."
+    }
+   ]
+  },
+  {
+   "id": "dc-povos-indigenas-2",
+   "colecao": "Datas comemorativas",
+   "faixa": "Povos Indígenas · 1º ao 3º ano",
+   "serie": "1º ao 3º ano",
+   "titulo": "Caça-palavras dos povos indígenas",
+   "resumo": "Encontrar palavras ligadas à cultura indígena e ligar cada uma ao que ela é.",
+   "materia": "Português",
+   "bncc": [
+    "EF12LP01",
+    "EF15AR24"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "indigenas-folha",
+      "indigenas-arara",
+      "indigenas-mandioca"
+     ]
+    },
+    {
+     "t": "cacapalavras",
+     "titulo": "Caça-palavras",
+     "enunciado": "Encontre as palavras escondidas e pinte cada uma.",
+     "palavras": [
+      "ARARA",
+      "ABACAXI",
+      "MANDIOCA",
+      "TATU",
+      "ALDEIA",
+      "CESTA",
+      "FLORESTA"
+     ],
+     "tamanho": 11
+    },
+    {
+     "t": "ligar",
+     "titulo": "Ligue",
+     "enunciado": "Ligue cada palavra ao que ela é.",
+     "esquerda": [
+      "Aldeia",
+      "Cesta",
+      "Mandioca",
+      "Arara"
+     ],
+     "direita": [
+      "Raiz que vira farinha e tapioca",
+      "Ave colorida da floresta",
+      "Lugar onde mora uma comunidade",
+      "Trançada com fibras de plantas"
+     ],
+     "pares": [
+      "Lugar onde mora uma comunidade",
+      "Trançada com fibras de plantas",
+      "Raiz que vira farinha e tapioca",
+      "Ave colorida da floresta"
+     ]
+    },
+    {
+     "t": "colorir",
+     "nome": "indigenas-cesta",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que quiser."
+    }
+   ]
+  },
+  {
+   "id": "dc-povos-indigenas-3",
+   "colecao": "Datas comemorativas",
+   "faixa": "Povos Indígenas · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Cruzadinha dos saberes",
+   "resumo": "Descobrir palavras da data a partir das dicas.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF15AR25"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "indigenas-cesta",
+      "indigenas-mandioca",
+      "indigenas-arara"
+     ]
+    },
+    {
+     "t": "cruzadinha",
+     "titulo": "Cruzadinha",
+     "enunciado": "Leia a dica e escreva uma letra em cada quadradinho.",
+     "itens": [
+      {
+       "dica": "Ave grande, de penas coloridas",
+       "resposta": "ARARA"
+      },
+      {
+       "dica": "Lugar onde mora uma comunidade indígena",
+       "resposta": "ALDEIA"
+      },
+      {
+       "dica": "Raiz usada para fazer farinha e tapioca",
+       "resposta": "MANDIOCA"
+      },
+      {
+       "dica": "Animal de casco, cujo nome vem de uma língua indígena",
+       "resposta": "TATU"
+      },
+      {
+       "dica": "Trançada com fibras de plantas",
+       "resposta": "CESTA"
+      },
+      {
+       "dica": "Lugar cheio de árvores e de bichos",
+       "resposta": "FLORESTA"
+      }
+     ]
+    },
+    {
+     "t": "dica",
+     "titulo": "Você sabia?",
+     "texto": "No Brasil, são faladas mais de 200 línguas indígenas diferentes."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva um verso com rima sobre a floresta.",
+     "linhas": 4,
+     "resposta": "Resposta pessoal, com pelo menos uma rima."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Por que devemos aprender sobre os povos indígenas?",
+     "linhas": 3,
+     "resposta": "Resposta pessoal: para conhecer sua história, respeitar suas culturas e aprender com seus saberes."
+    },
+    {
+     "t": "colorir",
+     "nome": "indigenas-folha",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que quiser."
+    }
+   ]
+  },
+  {
+   "id": "dc-povos-indigenas-4",
+   "colecao": "Datas comemorativas",
+   "faixa": "Povos Indígenas · 2º ao 4º ano",
+   "serie": "2º ao 4º ano",
+   "titulo": "Matemática da feira",
+   "resumo": "Resolver problemas com alimentos de origem indígena.",
+   "materia": "Matemática",
+   "bncc": [
+    "EF02MA06",
+    "EF03MA06",
+    "EF04MA03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "indigenas-mandioca",
+      "indigenas-cesta",
+      "indigenas-folha"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Em uma oficina de cestaria, uma turma fez 12 cestas e outra fez 15 cestas. Quantas cestas foram feitas?",
+     "linha": true,
+     "resposta": "27 cestas",
+     "fig": "indigenas-cesta"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Cada cesta leva 4 abacaxis. Quantos abacaxis são precisos para 6 cestas?",
+     "alternativas": [
+      "10 abacaxis",
+      "20 abacaxis",
+      "24 abacaxis",
+      "28 abacaxis"
+     ],
+     "correta": 2,
+     "fig": "indigenas-folha"
+    },
+    {
+     "t": "questao",
+     "enunciado": "A feira tinha 80 mandiocas e foram vendidas 35. Quantas mandiocas sobraram?",
+     "linha": true,
+     "resposta": "45 mandiocas",
+     "fig": "indigenas-mandioca"
+    },
+    {
+     "t": "questao",
+     "enunciado": "A roda de histórias começou às 14h e durou 2 horas. A que horas terminou?",
+     "alternativas": [
+      "15h",
+      "16h",
+      "17h",
+      "12h"
+     ],
+     "correta": 1,
+     "fig": "indigenas-arara"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Alimentos na feira",
+     "cab": [
+      "Alimento",
+      "Quantidade"
+     ],
+     "linhas": [
+      [
+       "Abacaxi",
+       "9"
+      ],
+      [
+       "Mandioca",
+       "14"
+      ],
+      [
+       "Amendoim",
+       "6"
+      ],
+      [
+       "Milho",
+       "11"
+      ]
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Olhe a tabela. Qual alimento tem mais unidades?",
+     "alternativas": [
+      "Abacaxi",
+      "Mandioca",
+      "Amendoim",
+      "Milho"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantas unidades há ao todo na feira, segundo a tabela?",
+     "linha": true,
+     "resposta": "40 unidades"
+    },
+    {
+     "t": "colorir",
+     "nome": "indigenas-arara",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que quiser."
+    }
+   ]
+  }
+ ]
+}

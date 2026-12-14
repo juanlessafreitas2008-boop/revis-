@@ -1,0 +1,360 @@
+{
+ "id": "dia-da-agua",
+ "nome": "Dia Mundial da Água",
+ "mes": "Março",
+ "figura": "agua-gota",
+ "resumo": "Dia 22 de março: lembrar que a água é preciosa e precisa ser cuidada.",
+ "desenhos": {
+  "agua-gota": "<svg viewBox=\"0 0 200 120\"><path d=\"M100 10 C130 50 150 70 150 85 C150 108 128 115 100 115 C72 115 50 108 50 85 C50 70 70 50 100 10Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M72 82 C72 95 82 100 90 100\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+  "agua-nuvem": "<svg viewBox=\"0 0 200 120\"><path d=\"M50 70 C28 70 26 42 52 40 C56 16 92 12 102 30 C118 16 152 28 148 50 C174 50 176 74 150 74Z\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M65 88 C71 96 73 100 65 102 C57 100 59 96 65 88Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><path d=\"M100 92 C106 100 108 104 100 106 C92 104 94 100 100 92Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><path d=\"M135 88 C141 96 143 100 135 102 C127 100 129 96 135 88Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/></svg>",
+  "agua-torneira": "<svg viewBox=\"0 0 200 120\"><rect x=\"30\" y=\"28\" width=\"95\" height=\"26\" rx=\"10\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M105 28 H135 Q155 28 155 48 V62 H125 V50\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><rect x=\"60\" y=\"12\" width=\"26\" height=\"16\" rx=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M140 78 C150 92 152 98 140 104 C128 98 130 92 140 78Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/></svg>",
+  "agua-sol": "<svg viewBox=\"0 0 200 120\"><circle cx=\"100\" cy=\"60\" r=\"30\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M142 60 L156 60\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M129 89 L139 99\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M100 102 L100 116\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M71 89 L61 99\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M58 60 L44 60\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M71 31 L61 21\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M100 18 L100 4\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M129 31 L139 21\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"90\" cy=\"56\" r=\"3\" fill=\"#16213f\"/><circle cx=\"110\" cy=\"56\" r=\"3\" fill=\"#16213f\"/><path d=\"M90 68 Q100 76 110 68\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>",
+  "agua-onda": "<svg viewBox=\"0 0 200 120\"><path d=\"M10 62 Q35 30 60 62 T110 62 T160 62 T190 62 V105 Q100 118 10 105Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M30 85 Q50 75 70 85 M100 90 Q120 80 140 90\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>"
+ },
+ "fichas": [
+  {
+   "id": "dc-dia-da-agua-1",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia da Água · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Por que cuidar da água?",
+   "resumo": "Ler um texto curto sobre a água e responder.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF35LP03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "agua-gota",
+      "agua-nuvem",
+      "agua-torneira"
+     ]
+    },
+    {
+     "t": "texto",
+     "titulo": "Leia o texto",
+     "paragrafos": [
+      "O Dia Mundial da Água é lembrado todo dia 22 de março. A data foi criada pela ONU para lembrar que a água é preciosa e que precisamos cuidar dela.",
+      "A água está nos rios, nos lagos, nos mares e até nas nuvens. Nós usamos água para beber, cozinhar, tomar banho, lavar roupa e plantar alimentos. Sem água, nenhum ser vivo sobrevive.",
+      "Cuidar da água é tarefa de todos. Podemos fechar a torneira enquanto escovamos os dentes, tomar banhos mais curtos e nunca jogar lixo nos rios."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Em que dia é lembrado o Dia Mundial da Água?",
+     "alternativas": [
+      "22 de março",
+      "1º de janeiro",
+      "12 de outubro",
+      "21 de abril"
+     ],
+     "correta": 0,
+     "fig": "agua-gota"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quem criou a data, segundo o texto?",
+     "alternativas": [
+      "A escola",
+      "A ONU",
+      "O mercado",
+      "A praia"
+     ],
+     "correta": 1,
+     "fig": "agua-nuvem"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva duas coisas para as quais usamos água.",
+     "linha": true,
+     "resposta": "Beber, cozinhar, tomar banho, lavar roupa ou plantar (duas delas)."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual é a ideia principal do texto?",
+     "alternativas": [
+      "A água é preciosa e todos devem cuidar dela",
+      "A água só serve para tomar banho",
+      "Os rios não precisam de cuidado",
+      "A água não está nas nuvens"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva uma atitude sua para economizar água.",
+     "linhas": 3,
+     "resposta": "Resposta pessoal: por exemplo, fechar a torneira ao escovar os dentes."
+    },
+    {
+     "t": "colorir",
+     "nome": "agua-gota",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte a gota com as cores da água."
+    }
+   ]
+  },
+  {
+   "id": "dc-dia-da-agua-2",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia da Água · 1º ao 3º ano",
+   "serie": "1º ao 3º ano",
+   "titulo": "Caça-palavras da água",
+   "resumo": "Encontrar palavras da água e ligar cada uma ao que ela é.",
+   "materia": "Português",
+   "bncc": [
+    "EF12LP01",
+    "EF15AR24"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "agua-nuvem",
+      "agua-gota",
+      "agua-onda"
+     ]
+    },
+    {
+     "t": "cacapalavras",
+     "titulo": "Caça-palavras",
+     "enunciado": "Encontre as palavras escondidas e pinte cada uma.",
+     "palavras": [
+      "ÁGUA",
+      "GOTA",
+      "CHUVA",
+      "RIO",
+      "MAR",
+      "NUVEM",
+      "TORNEIRA"
+     ],
+     "tamanho": 11
+    },
+    {
+     "t": "ligar",
+     "titulo": "Ligue",
+     "enunciado": "Ligue cada palavra ao que ela é.",
+     "esquerda": [
+      "Rio",
+      "Chuva",
+      "Torneira",
+      "Mar"
+     ],
+     "direita": [
+      "Grande extensão de água salgada",
+      "Água que corre em direção ao mar",
+      "Deixa a água sair em casa",
+      "Água que cai das nuvens"
+     ],
+     "pares": [
+      "Água que corre em direção ao mar",
+      "Água que cai das nuvens",
+      "Deixa a água sair em casa",
+      "Grande extensão de água salgada"
+     ]
+    },
+    {
+     "t": "colorir",
+     "nome": "agua-nuvem",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que quiser."
+    }
+   ]
+  },
+  {
+   "id": "dc-dia-da-agua-3",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia da Água · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Cruzadinha da água",
+   "resumo": "Descobrir palavras da água a partir das dicas.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF15AR25"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "agua-torneira",
+      "agua-gota",
+      "agua-sol"
+     ]
+    },
+    {
+     "t": "cruzadinha",
+     "titulo": "Cruzadinha",
+     "enunciado": "Leia a dica e escreva uma letra em cada quadradinho.",
+     "itens": [
+      {
+       "dica": "Pedacinho redondo de água",
+       "resposta": "GOTA"
+      },
+      {
+       "dica": "Água que cai das nuvens",
+       "resposta": "CHUVA"
+      },
+      {
+       "dica": "Água que corre e desemboca no mar",
+       "resposta": "RIO"
+      },
+      {
+       "dica": "Abrimos para a água sair da pia",
+       "resposta": "TORNEIRA"
+      },
+      {
+       "dica": "Usar com cuidado, sem desperdiçar",
+       "resposta": "ECONOMIZAR"
+      },
+      {
+       "dica": "Fica no céu e guarda gotinhas de água",
+       "resposta": "NUVEM"
+      }
+     ]
+    },
+    {
+     "t": "dica",
+     "titulo": "Você sabia?",
+     "texto": "Mais de dois terços da superfície da Terra são cobertos por água, mas a maior parte é salgada e não serve para beber."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva um verso com rima sobre a gota de água.",
+     "linhas": 4,
+     "resposta": "Resposta pessoal, com pelo menos uma rima."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Que bicho ou planta precisa muito de água? Explique em uma frase.",
+     "linhas": 3,
+     "resposta": "Resposta pessoal: por exemplo, as plantas precisam de água para crescer."
+    },
+    {
+     "t": "colorir",
+     "nome": "agua-torneira",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que quiser."
+    }
+   ]
+  },
+  {
+   "id": "dc-dia-da-agua-4",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia da Água · 2º ao 4º ano",
+   "serie": "2º ao 4º ano",
+   "titulo": "Matemática da água",
+   "resumo": "Resolver problemas de adição, subtração e multiplicação com água.",
+   "materia": "Matemática",
+   "bncc": [
+    "EF02MA06",
+    "EF03MA06",
+    "EF04MA03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "agua-gota",
+      "agua-torneira",
+      "agua-nuvem"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Um balde tinha 15 litros de água. Colocaram mais 8 litros. Quantos litros há agora?",
+     "linha": true,
+     "resposta": "23 litros",
+     "fig": "agua-gota"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Uma jarra leva 2 litros de água. Quantos litros cabem em 4 jarras?",
+     "alternativas": [
+      "4 litros",
+      "6 litros",
+      "8 litros",
+      "10 litros"
+     ],
+     "correta": 2,
+     "fig": "agua-torneira"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Uma caixa-d'água da escola tinha 120 litros e foram usados 45. Quantos litros sobraram?",
+     "linha": true,
+     "resposta": "75 litros",
+     "fig": "agua-nuvem"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Antes, o banho de Pedro durava 15 minutos. Agora dura 9 minutos. Quantos minutos ele economizou?",
+     "alternativas": [
+      "4 minutos",
+      "6 minutos",
+      "9 minutos",
+      "24 minutos"
+     ],
+     "correta": 1,
+     "fig": "agua-onda"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Garrafinhas enchidas no bebedouro",
+     "cab": [
+      "Dia",
+      "Garrafinhas"
+     ],
+     "linhas": [
+      [
+       "Segunda",
+       "12"
+      ],
+      [
+       "Terça",
+       "9"
+      ],
+      [
+       "Quarta",
+       "15"
+      ],
+      [
+       "Quinta",
+       "10"
+      ]
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Olhe a tabela. Em qual dia foram enchidas mais garrafinhas?",
+     "alternativas": [
+      "Segunda",
+      "Terça",
+      "Quarta",
+      "Quinta"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantas garrafinhas foram enchidas nos quatro dias?",
+     "linha": true,
+     "resposta": "46 garrafinhas"
+    },
+    {
+     "t": "colorir",
+     "nome": "agua-onda",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que quiser."
+    }
+   ]
+  }
+ ]
+}

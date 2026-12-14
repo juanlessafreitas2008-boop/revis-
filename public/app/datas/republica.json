@@ -1,0 +1,355 @@
+{
+ "id": "republica",
+ "nome": "Proclamação da República",
+ "mes": "Novembro",
+ "figura": "republica-bandeira",
+ "resumo": "Dia em que o Brasil deixou de ter imperador e virou república.",
+ "desenhos": {
+  "republica-bandeira": "<svg viewBox=\"0 0 200 120\"><rect x=\"20\" y=\"15\" width=\"160\" height=\"90\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 25 L168 60 L100 95 L32 60Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"60\" r=\"24\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M77 58 Q100 48 123 66\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"92\" cy=\"72\" r=\"2\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"110\" cy=\"76\" r=\"2\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"104\" cy=\"52\" r=\"2\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M14 8 V116\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "republica-urna": "<svg viewBox=\"0 0 200 120\"><rect x=\"78\" y=\"6\" width=\"44\" height=\"52\" rx=\"3\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M88 28 L96 37 L113 17\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"48\" y=\"46\" width=\"104\" height=\"62\" rx=\"6\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"80\" y=\"46\" width=\"40\" height=\"9\" rx=\"2\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"84\" r=\"12\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 78 V90 M94 84 H106\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "republica-palacio": "<svg viewBox=\"0 0 200 120\"><path d=\"M16 48 L100 12 L184 48Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"26\" y=\"48\" width=\"148\" height=\"10\" rx=\"2\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"36\" y=\"58\" width=\"16\" height=\"38\" rx=\"2\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"70\" y=\"58\" width=\"16\" height=\"38\" rx=\"2\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"114\" y=\"58\" width=\"16\" height=\"38\" rx=\"2\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"148\" y=\"58\" width=\"16\" height=\"38\" rx=\"2\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"18\" y=\"96\" width=\"164\" height=\"10\" rx=\"2\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"10\" y=\"106\" width=\"180\" height=\"8\" rx=\"2\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"34\" r=\"7\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+  "republica-coroa": "<svg viewBox=\"0 0 200 120\"><path d=\"M38 92 L28 36 L68 62 L100 24 L132 62 L172 36 L162 92Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M38 92 H162 V106 H38Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"34\" r=\"7\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"22\" r=\"7\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"172\" cy=\"34\" r=\"7\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"76\" r=\"6\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+ },
+ "fichas": [
+  {
+   "id": "dc-republica-1",
+   "colecao": "Datas comemorativas",
+   "faixa": "Proclamação da República · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "O dia em que o Brasil virou república",
+   "resumo": "Ler um texto curto sobre o 15 de novembro e responder.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF35LP03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "republica-bandeira",
+      "republica-coroa",
+      "republica-urna"
+     ]
+    },
+    {
+     "t": "texto",
+     "titulo": "Leia o texto",
+     "paragrafos": [
+      "No dia 15 de novembro de 1889, o Brasil deixou de ser um império e passou a ser uma república. Antes disso, o país era governado por um imperador, Dom Pedro II.",
+      "Quem proclamou a República foi o marechal Deodoro da Fonseca, que depois se tornou o primeiro presidente do Brasil. A família imperial deixou o país e foi viver na Europa.",
+      "Na república, quem governa é um presidente, e não mais um imperador. Hoje, o presidente é escolhido pelo voto, e o dia 15 de novembro é feriado nacional."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Em que ano o Brasil virou república?",
+     "alternativas": [
+      "1822",
+      "1889",
+      "1500",
+      "1964"
+     ],
+     "correta": 1,
+     "fig": "republica-bandeira"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quem governava o Brasil antes da República?",
+     "alternativas": [
+      "Um presidente",
+      "Um imperador",
+      "Um prefeito",
+      "Um rei de Portugal"
+     ],
+     "correta": 1,
+     "fig": "republica-coroa"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Segundo o texto, quem foi o primeiro presidente do Brasil?",
+     "linha": true,
+     "resposta": "O marechal Deodoro da Fonseca.",
+     "fig": "republica-palacio"
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que mudou na forma de governar o país depois de 15 de novembro de 1889?",
+     "alternativas": [
+      "O governo passou a ser de um presidente",
+      "O governo passou a ser de um imperador",
+      "O Brasil deixou de ter governo",
+      "O país voltou a ser colônia"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Por que é importante o povo escolher o presidente pelo voto? Explique com suas palavras.",
+     "linhas": 3,
+     "resposta": "Resposta pessoal: porque o povo participa e escolhe quem vai governar.",
+     "fig": "republica-urna"
+    },
+    {
+     "t": "colorir",
+     "nome": "republica-bandeira",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte a bandeira do Brasil: verde, amarelo, azul e branco."
+    }
+   ]
+  },
+  {
+   "id": "dc-republica-2",
+   "colecao": "Datas comemorativas",
+   "faixa": "Proclamação da República · 1º ao 3º ano",
+   "serie": "1º ao 3º ano",
+   "titulo": "Caça-palavras da República",
+   "resumo": "Encontrar palavras da República e ligar cada uma ao seu significado.",
+   "materia": "Português",
+   "bncc": [
+    "EF12LP01",
+    "EF15AR24"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "republica-bandeira",
+      "republica-urna",
+      "estrela"
+     ]
+    },
+    {
+     "t": "cacapalavras",
+     "titulo": "Caça-palavras",
+     "enunciado": "Encontre as palavras escondidas e pinte cada uma.",
+     "palavras": [
+      "REPÚBLICA",
+      "BANDEIRA",
+      "PRESIDENTE",
+      "VOTO",
+      "BRASIL",
+      "NOVEMBRO",
+      "CIDADÃO"
+     ],
+     "tamanho": 11
+    },
+    {
+     "t": "ligar",
+     "titulo": "Ligue",
+     "enunciado": "Ligue cada palavra ao que ela é.",
+     "esquerda": [
+      "Bandeira",
+      "Voto",
+      "Presidente",
+      "Brasil"
+     ],
+     "direita": [
+      "Quem governa o país",
+      "Nosso país",
+      "Escolha feita na urna",
+      "Símbolo verde, amarelo e azul"
+     ],
+     "pares": [
+      "Símbolo verde, amarelo e azul",
+      "Escolha feita na urna",
+      "Quem governa o país",
+      "Nosso país"
+     ]
+    },
+    {
+     "t": "colorir",
+     "nome": "republica-urna",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que quiser."
+    }
+   ]
+  },
+  {
+   "id": "dc-republica-3",
+   "colecao": "Datas comemorativas",
+   "faixa": "Proclamação da República · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Cruzadinha da República",
+   "resumo": "Descobrir palavras da República a partir das dicas.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF15AR25"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "republica-coroa",
+      "republica-bandeira",
+      "estrela"
+     ]
+    },
+    {
+     "t": "cruzadinha",
+     "titulo": "Cruzadinha",
+     "enunciado": "Leia a dica e escreva uma letra em cada quadradinho.",
+     "itens": [
+      {
+       "dica": "Quem governa o país hoje",
+       "resposta": "PRESIDENTE"
+      },
+      {
+       "dica": "Símbolo do país, com losango e círculo azul",
+       "resposta": "BANDEIRA"
+      },
+      {
+       "dica": "Escolha feita na urna",
+       "resposta": "VOTO"
+      },
+      {
+       "dica": "Forma de governo em que o povo escolhe o presidente",
+       "resposta": "REPÚBLICA"
+      },
+      {
+       "dica": "Forma de governo que existia antes, com um imperador",
+       "resposta": "IMPÉRIO"
+      },
+      {
+       "dica": "País onde nós moramos",
+       "resposta": "BRASIL"
+      }
+     ]
+    },
+    {
+     "t": "dica",
+     "titulo": "Você sabia?",
+     "texto": "A bandeira do Brasil tem 27 estrelas: uma para cada estado e uma para o Distrito Federal. O desenho que conhecemos foi adotado em 19 de novembro de 1889, quatro dias depois da República."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Desenhe ou escreva uma regra que ajuda todos a conviver bem na escola.",
+     "linhas": 3,
+     "resposta": "Resposta pessoal, por exemplo: esperar a vez de falar."
+    },
+    {
+     "t": "colorir",
+     "nome": "republica-palacio",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o prédio com as cores que quiser."
+    }
+   ]
+  },
+  {
+   "id": "dc-republica-4",
+   "colecao": "Datas comemorativas",
+   "faixa": "Proclamação da República · 2º ao 4º ano",
+   "serie": "2º ao 4º ano",
+   "titulo": "Matemática na eleição da turma",
+   "resumo": "Resolver problemas de adição e subtração com o tema da República.",
+   "materia": "Matemática",
+   "bncc": [
+    "EF02MA06",
+    "EF03MA06",
+    "EF04MA03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "republica-urna",
+      "republica-bandeira",
+      "estrela"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Uma bandeira do Brasil tem 27 estrelas. Quantas estrelas têm 2 bandeiras?",
+     "alternativas": [
+      "27 estrelas",
+      "54 estrelas",
+      "29 estrelas",
+      "81 estrelas"
+     ],
+     "correta": 1,
+     "fig": "republica-bandeira"
+    },
+    {
+     "t": "questao",
+     "enunciado": "O Império do Brasil começou em 1822 e terminou em 1889. Quantos anos durou?",
+     "alternativas": [
+      "57 anos",
+      "67 anos",
+      "77 anos",
+      "87 anos"
+     ],
+     "correta": 1,
+     "fig": "republica-coroa"
+    },
+    {
+     "t": "questao",
+     "enunciado": "A professora fez 3 grupos de 8 crianças para o jogo da votação. Quantas crianças brincaram?",
+     "linha": true,
+     "resposta": "24 crianças",
+     "fig": "republica-urna"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Na urna havia 45 papeizinhos. Foram contados 28. Quantos faltam contar?",
+     "linha": true,
+     "resposta": "17 papeizinhos",
+     "fig": "estrela"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Votos para o nome da turma",
+     "cab": [
+      "Nome",
+      "Votos"
+     ],
+     "linhas": [
+      [
+       "Sol",
+       "12"
+      ],
+      [
+       "Lua",
+       "9"
+      ],
+      [
+       "Estrela",
+       "14"
+      ],
+      [
+       "Nuvem",
+       "7"
+      ]
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Olhe a tabela. Qual nome teve mais votos?",
+     "alternativas": [
+      "Sol",
+      "Lua",
+      "Estrela",
+      "Nuvem"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantas crianças votaram ao todo, segundo a tabela?",
+     "linha": true,
+     "resposta": "42 crianças (12 + 9 + 14 + 7)"
+    },
+    {
+     "t": "colorir",
+     "nome": "republica-bandeira",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que quiser."
+    }
+   ]
+  }
+ ]
+}

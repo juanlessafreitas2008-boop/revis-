@@ -1,0 +1,355 @@
+{
+ "id": "natal",
+ "nome": "Natal",
+ "mes": "Dezembro",
+ "figura": "natal-arvore",
+ "resumo": "Festa de fim de ano com família, partilha e solidariedade.",
+ "desenhos": {
+  "natal-arvore": "<svg viewBox=\"0 0 200 120\"><rect x=\"90\" y=\"102\" width=\"20\" height=\"14\" rx=\"2\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 52 L162 106 H38Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 30 L150 78 H50Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 10 L138 50 H62Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"12\" r=\"0.1\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 0 L104 8 L112 8 L106 13 L108 21 L100 16 L92 21 L94 13 L88 8 L96 8Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"36\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"112\" cy=\"60\" r=\"5\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"78\" cy=\"70\" r=\"5\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"122\" cy=\"90\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"70\" cy=\"94\" r=\"5\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+  "natal-presente": "<svg viewBox=\"0 0 200 120\"><rect x=\"45\" y=\"54\" width=\"110\" height=\"58\" rx=\"4\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"38\" y=\"38\" width=\"124\" height=\"20\" rx=\"4\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"38\" width=\"14\" height=\"74\" rx=\"0\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 38 C72 4 52 32 100 38Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 38 C128 4 148 32 100 38Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"38\" r=\"6\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+  "natal-sino": "<svg viewBox=\"0 0 200 120\"><path d=\"M52 90 C68 80 68 52 76 38 C84 24 116 24 124 38 C132 52 132 80 148 90Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"100\" r=\"10\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"22\" r=\"6\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M80 46 Q74 60 74 74\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M100 24 C86 10 70 14 70 24 C80 32 92 30 100 24Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 24 C114 10 130 14 130 24 C120 32 108 30 100 24Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"26\" r=\"4.5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+  "natal-meia": "<svg viewBox=\"0 0 200 120\"><path d=\"M72 14 H122 V62 C122 74 152 78 162 92 C170 106 152 114 136 110 C108 104 72 88 72 62Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"64\" y=\"10\" width=\"66\" height=\"18\" rx=\"5\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M80 44 H114 M80 58 H114\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M150 96 C158 100 156 108 148 108\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"168\" cy=\"30\" r=\"5\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"40\" cy=\"70\" r=\"5\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+  "natal-bola": "<svg viewBox=\"0 0 200 120\"><path d=\"M100 22 V8\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"88\" y=\"20\" width=\"24\" height=\"14\" rx=\"3\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"74\" r=\"40\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M64 62 Q100 84 136 62\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M62 84 Q100 106 138 84\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"100\" cy=\"74\" r=\"3\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M80 50 Q86 44 94 44\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+ },
+ "fichas": [
+  {
+   "id": "dc-natal-1",
+   "colecao": "Datas comemorativas",
+   "faixa": "Natal · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "O Natal em família",
+   "resumo": "Ler um texto curto sobre o Natal e responder.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF35LP03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "natal-arvore",
+      "natal-presente",
+      "natal-sino"
+     ]
+    },
+    {
+     "t": "texto",
+     "titulo": "Leia o texto",
+     "paragrafos": [
+      "O Natal é comemorado no dia 25 de dezembro, no fim do ano. No Brasil, muitas famílias se reúnem para almoçar ou jantar juntas, e a mesa costuma ficar cheia de comidas gostosas.",
+      "É comum enfeitar a casa com árvore, luzes, bolas e estrelas. As crianças escrevem cartas, esperam pelo Papai Noel e trocam presentes com quem gostam.",
+      "Mais importante que os presentes é estar junto de quem amamos. Muita gente aproveita a data para ajudar os outros, doando brinquedos, roupas e alimentos."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Em que dia se comemora o Natal?",
+     "alternativas": [
+      "25 de dezembro",
+      "15 de outubro",
+      "1º de janeiro",
+      "12 de junho"
+     ],
+     "correta": 0,
+     "fig": "natal-arvore"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Segundo o texto, o que muitas famílias fazem no Natal?",
+     "alternativas": [
+      "Se reúnem para comer juntas",
+      "Viajam sozinhas",
+      "Trabalham o dia todo",
+      "Fecham a casa"
+     ],
+     "correta": 0,
+     "fig": "natal-presente"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva dois enfeites que as pessoas usam no Natal.",
+     "linha": true,
+     "resposta": "Árvore, luzes, bolas ou estrelas."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual é a ideia principal do texto?",
+     "alternativas": [
+      "O Natal é só dia de ganhar presentes",
+      "O Natal é uma festa de estar com a família e ajudar os outros",
+      "O Natal acontece em junho",
+      "Ninguém enfeita a casa no Natal"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Como você pode ajudar alguém no fim do ano? Escreva uma ideia.",
+     "linhas": 3,
+     "resposta": "Resposta pessoal, como doar brinquedos ou alimentos ou fazer um cartão.",
+     "fig": "natal-sino"
+    },
+    {
+     "t": "colorir",
+     "nome": "natal-arvore",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte a árvore de Natal com as cores que quiser."
+    }
+   ]
+  },
+  {
+   "id": "dc-natal-2",
+   "colecao": "Datas comemorativas",
+   "faixa": "Natal · 1º ao 3º ano",
+   "serie": "1º ao 3º ano",
+   "titulo": "Caça-palavras do Natal",
+   "resumo": "Encontrar palavras do Natal e ligar cada uma ao seu significado.",
+   "materia": "Português",
+   "bncc": [
+    "EF12LP01",
+    "EF15AR24"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "natal-bola",
+      "natal-meia",
+      "estrela"
+     ]
+    },
+    {
+     "t": "cacapalavras",
+     "titulo": "Caça-palavras",
+     "enunciado": "Encontre as palavras escondidas e pinte cada uma.",
+     "palavras": [
+      "PRESENTE",
+      "ESTRELA",
+      "ÁRVORE",
+      "SINO",
+      "CEIA",
+      "FAMÍLIA",
+      "PARTILHA"
+     ],
+     "tamanho": 11
+    },
+    {
+     "t": "ligar",
+     "titulo": "Ligue",
+     "enunciado": "Ligue cada palavra ao que ela é.",
+     "esquerda": [
+      "Presente",
+      "Sino",
+      "Árvore",
+      "Ceia"
+     ],
+     "direita": [
+      "Refeição de Natal em família",
+      "Pinheiro enfeitado com bolas",
+      "Instrumento que faz blim blom",
+      "Algo que damos com carinho"
+     ],
+     "pares": [
+      "Algo que damos com carinho",
+      "Instrumento que faz blim blom",
+      "Pinheiro enfeitado com bolas",
+      "Refeição de Natal em família"
+     ]
+    },
+    {
+     "t": "colorir",
+     "nome": "natal-presente",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que quiser."
+    }
+   ]
+  },
+  {
+   "id": "dc-natal-3",
+   "colecao": "Datas comemorativas",
+   "faixa": "Natal · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Cruzadinha do Natal",
+   "resumo": "Descobrir palavras do Natal a partir das dicas.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF15AR25"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "natal-sino",
+      "natal-arvore",
+      "natal-meia"
+     ]
+    },
+    {
+     "t": "cruzadinha",
+     "titulo": "Cruzadinha",
+     "enunciado": "Leia a dica e escreva uma letra em cada quadradinho.",
+     "itens": [
+      {
+       "dica": "Algo embrulhado que damos a alguém",
+       "resposta": "PRESENTE"
+      },
+      {
+       "dica": "Brilha no alto da árvore",
+       "resposta": "ESTRELA"
+      },
+      {
+       "dica": "Planta grande que enfeitamos no Natal",
+       "resposta": "ÁRVORE"
+      },
+      {
+       "dica": "Refeição especial da noite de Natal",
+       "resposta": "CEIA"
+      },
+      {
+       "dica": "Faz blim blom quando balança",
+       "resposta": "SINO"
+      },
+      {
+       "dica": "Festa de 25 de dezembro",
+       "resposta": "NATAL"
+      }
+     ]
+    },
+    {
+     "t": "dica",
+     "titulo": "Você sabia?",
+     "texto": "Em muitos países, as crianças penduram meias para receber pequenos presentes. No Brasil, cada família tem o seu jeito de comemorar."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva um verso curto sobre o Natal, com uma rima.",
+     "linhas": 4,
+     "resposta": "Resposta pessoal, com pelo menos uma rima."
+    },
+    {
+     "t": "colorir",
+     "nome": "natal-sino",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o sino com cores bem brilhantes."
+    }
+   ]
+  },
+  {
+   "id": "dc-natal-4",
+   "colecao": "Datas comemorativas",
+   "faixa": "Natal · 2º ao 4º ano",
+   "serie": "2º ao 4º ano",
+   "titulo": "Matemática no Natal",
+   "resumo": "Resolver problemas de adição e subtração com o tema do Natal.",
+   "materia": "Matemática",
+   "bncc": [
+    "EF02MA06",
+    "EF03MA06",
+    "EF04MA03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "natal-presente",
+      "natal-bola",
+      "estrela"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Uma campanha juntou 135 brinquedos e depois mais 48. Quantos brinquedos foram juntados ao todo?",
+     "linha": true,
+     "resposta": "183 brinquedos",
+     "fig": "natal-presente"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Cada caixa tem 6 bolas de enfeite. Quantas bolas há em 4 caixas?",
+     "alternativas": [
+      "10 bolas",
+      "18 bolas",
+      "24 bolas",
+      "30 bolas"
+     ],
+     "correta": 2,
+     "fig": "natal-bola"
+    },
+    {
+     "t": "questao",
+     "enunciado": "O Natal é em 25 de dezembro. Hoje é dia 18. Quantos dias faltam?",
+     "alternativas": [
+      "5 dias",
+      "6 dias",
+      "7 dias",
+      "8 dias"
+     ],
+     "correta": 2,
+     "fig": "natal-arvore"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Léo tinha 50 reais e comprou um presente de 35 reais. Quanto sobrou?",
+     "linha": true,
+     "resposta": "15 reais",
+     "fig": "natal-meia"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Enfeites da árvore",
+     "cab": [
+      "Enfeite",
+      "Quantidade"
+     ],
+     "linhas": [
+      [
+       "Bolas",
+       "15"
+      ],
+      [
+       "Estrelas",
+       "6"
+      ],
+      [
+       "Sinos",
+       "8"
+      ],
+      [
+       "Laços",
+       "11"
+      ]
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Olhe a tabela. Qual enfeite aparece em maior quantidade?",
+     "alternativas": [
+      "Bolas",
+      "Estrelas",
+      "Sinos",
+      "Laços"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantos enfeites a árvore tem ao todo, segundo a tabela?",
+     "linha": true,
+     "resposta": "40 enfeites (15 + 6 + 8 + 11)"
+    },
+    {
+     "t": "colorir",
+     "nome": "natal-sino",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que quiser."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,365 @@
+{
+ "id": "dia-das-maes",
+ "nome": "Dia das Mães",
+ "mes": "Maio",
+ "figura": "maes-coracao",
+ "resumo": "Dia de agradecer a quem cuida de nós, com carinho, do jeito de cada família.",
+ "desenhos": {
+  "maes-coracao": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M100 105 C20 60 35 15 70 20 C85 22 95 32 100 42 C105 32 115 22 130 20 C165 15 180 60 100 105 Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M62 38 Q55 46 58 56\" fill=\"none\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke=\"#fff\"/></svg>",
+  "maes-flor": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"95\" y=\"62\" width=\"10\" height=\"54\" rx=\"3\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><ellipse cx=\"75\" cy=\"96\" rx=\"18\" ry=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" transform=\"rotate(-30 75 96)\"/><ellipse cx=\"125\" cy=\"88\" rx=\"18\" ry=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" transform=\"rotate(30 125 88)\"/><circle cx=\"100.0\" cy=\"24.0\" r=\"16\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"120.9\" cy=\"39.2\" r=\"16\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"112.9\" cy=\"63.8\" r=\"16\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"87.1\" cy=\"63.8\" r=\"16\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"79.1\" cy=\"39.2\" r=\"16\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"46\" r=\"13\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+  "maes-presente": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"45\" y=\"58\" width=\"110\" height=\"52\" rx=\"3\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><rect x=\"38\" y=\"42\" width=\"124\" height=\"20\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><rect x=\"92\" y=\"42\" width=\"16\" height=\"68\" rx=\"2\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><ellipse cx=\"78\" cy=\"30\" rx=\"20\" ry=\"11\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" transform=\"rotate(-20 78 30)\"/><ellipse cx=\"122\" cy=\"30\" rx=\"20\" ry=\"11\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" transform=\"rotate(20 122 30)\"/><circle cx=\"100\" cy=\"36\" r=\"8\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+  "maes-carta": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"30\" y=\"28\" width=\"140\" height=\"82\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M30 34 L100 80 L170 34\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M30 106 L80 64 M170 106 L120 64\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M100 98 C84 86 88 74 96 76 C99 77 100 80 100 82 C100 80 101 77 104 76 C112 74 116 86 100 98 Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /></svg>",
+  "maes-xicara": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\"><ellipse cx=\"95\" cy=\"110\" rx=\"62\" ry=\"7\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M140 60 Q172 58 168 80 Q164 96 138 92\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M50 50 L50 85 Q50 108 78 108 L112 108 Q140 108 140 85 L140 50 Z\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><ellipse cx=\"95\" cy=\"50\" rx=\"45\" ry=\"8\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M95 94 C79 82 83 70 91 72 C94 73 95 76 95 78 C95 76 96 73 99 72 C107 70 111 82 95 94 Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M72 38 Q65 28 73 18 M98 38 Q91 28 99 18 M122 38 Q115 28 123 18\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /></svg>"
+ },
+ "fichas": [
+  {
+   "id": "dc-dia-das-maes-1",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia das Mães · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Quem cuida de você?",
+   "resumo": "Ler um texto curto sobre carinho e cuidado e responder.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF35LP03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "maes-coracao",
+      "maes-flor",
+      "maes-carta"
+     ]
+    },
+    {
+     "t": "texto",
+     "titulo": "Leia o texto",
+     "paragrafos": [
+      "Em maio, muitas famílias comemoram o Dia das Mães. No Brasil, a data cai no segundo domingo do mês. É um dia para agradecer o carinho de quem cuida da gente.",
+      "Nem toda criança é cuidada pela mesma pessoa. Algumas são cuidadas pela mãe, outras pela avó, pelo avô, por uma tia, por um pai ou por outra pessoa querida. Cada família tem o seu jeito de amar.",
+      "Cuidar é dar comida, ajudar nas lições, ouvir uma história e dar um abraço apertado. Uma carta, um desenho ou um “muito obrigado” deixam esse dia ainda mais bonito."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Em que mês muitas famílias comemoram o Dia das Mães?",
+     "alternativas": [
+      "Maio",
+      "Abril",
+      "Agosto",
+      "Dezembro"
+     ],
+     "correta": 0,
+     "fig": "maes-flor"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Segundo o texto, quem pode cuidar de uma criança?",
+     "alternativas": [
+      "Somente a mãe",
+      "Mãe, avó, avô, tia, pai ou outra pessoa querida",
+      "Só o professor",
+      "Ninguém"
+     ],
+     "correta": 1,
+     "fig": "maes-coracao"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva uma forma de cuidar que aparece no texto.",
+     "linha": true,
+     "resposta": "Dar comida, ajudar nas lições, ouvir uma história ou dar um abraço."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual é a ideia principal do texto?",
+     "alternativas": [
+      "Só as mães merecem carinho",
+      "O Dia das Mães é para agradecer a quem cuida de nós, de vários jeitos",
+      "Maio é o mês das férias",
+      "Todas as famílias são iguais"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quem cuida de você? Escreva um jeito de agradecer a essa pessoa.",
+     "linhas": 3,
+     "resposta": "Resposta pessoal."
+    },
+    {
+     "t": "colorir",
+     "nome": "maes-flor",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que você mais gostar."
+    }
+   ]
+  },
+  {
+   "id": "dc-dia-das-maes-2",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia das Mães · 1º ao 3º ano",
+   "serie": "1º ao 3º ano",
+   "titulo": "Caça-palavras do carinho",
+   "resumo": "Encontrar palavras do carinho e ligar cada uma ao que significa.",
+   "materia": "Português",
+   "bncc": [
+    "EF12LP01"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "maes-coracao",
+      "maes-flor",
+      "maes-presente"
+     ]
+    },
+    {
+     "t": "cacapalavras",
+     "titulo": "Caça-palavras",
+     "enunciado": "Encontre as palavras escondidas e pinte cada uma.",
+     "palavras": [
+      "CARINHO",
+      "ABRAÇO",
+      "FAMÍLIA",
+      "FLOR",
+      "CUIDADO",
+      "AMOR",
+      "PRESENTE"
+     ],
+     "tamanho": 11
+    },
+    {
+     "t": "ligar",
+     "titulo": "Ligue",
+     "enunciado": "Ligue cada palavra ao que ela quer dizer.",
+     "esquerda": [
+      "Abraço",
+      "Carta",
+      "Flor",
+      "Obrigado"
+     ],
+     "direita": [
+      "Palavra de agradecimento",
+      "Enfeita e perfuma",
+      "Mostra carinho com os braços",
+      "Escrevemos para dizer o que sentimos"
+     ],
+     "pares": [
+      "Mostra carinho com os braços",
+      "Escrevemos para dizer o que sentimos",
+      "Enfeita e perfuma",
+      "Palavra de agradecimento"
+     ]
+    },
+    {
+     "t": "colorir",
+     "nome": "maes-presente",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que você mais gostar."
+    }
+   ]
+  },
+  {
+   "id": "dc-dia-das-maes-3",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia das Mães · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Cruzadinha do carinho",
+   "resumo": "Descobrir palavras do Dia das Mães a partir das dicas.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF12LP19"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "maes-carta",
+      "maes-coracao",
+      "maes-xicara"
+     ]
+    },
+    {
+     "t": "cruzadinha",
+     "titulo": "Cruzadinha",
+     "enunciado": "Leia a dica e escreva uma letra em cada quadradinho.",
+     "itens": [
+      {
+       "dica": "Papel com mensagem que enviamos a alguém",
+       "resposta": "CARTA"
+      },
+      {
+       "dica": "Presente com pétalas e perfume",
+       "resposta": "FLOR"
+      },
+      {
+       "dica": "Mês do Dia das Mães",
+       "resposta": "MAIO"
+      },
+      {
+       "dica": "Pessoas que vivem juntas e se cuidam",
+       "resposta": "FAMÍLIA"
+      },
+      {
+       "dica": "Gesto gentil, como um afago",
+       "resposta": "CARINHO"
+      },
+      {
+       "dica": "Embrulhado com laço, a gente dá a quem gosta",
+       "resposta": "PRESENTE"
+      }
+     ]
+    },
+    {
+     "t": "dica",
+     "titulo": "Você sabia?",
+     "texto": "No Brasil, o Dia das Mães é comemorado no segundo domingo de maio."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva uma rima com a palavra “amor”.",
+     "linhas": 2,
+     "resposta": "Exemplos: flor, calor, cor, favor."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Que presente feito à mão você daria a quem cuida de você? Por quê?",
+     "linhas": 3,
+     "resposta": "Resposta pessoal."
+    },
+    {
+     "t": "colorir",
+     "nome": "maes-carta",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que você mais gostar."
+    }
+   ]
+  },
+  {
+   "id": "dc-dia-das-maes-4",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia das Mães · 2º ao 4º ano",
+   "serie": "2º ao 4º ano",
+   "titulo": "Matemática do carinho",
+   "resumo": "Resolver problemas de adição e subtração com o tema do Dia das Mães.",
+   "materia": "Matemática",
+   "bncc": [
+    "EF02MA06",
+    "EF03MA06",
+    "EF04MA03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "maes-presente",
+      "maes-flor",
+      "maes-carta"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Lia fez 28 flores de papel e a avó fez mais 15. Quantas flores elas têm ao todo?",
+     "linha": true,
+     "resposta": "43 flores",
+     "fig": "maes-flor"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Uma turma fez 60 cartões e já entregou 38. Quantos cartões faltam entregar?",
+     "linha": true,
+     "resposta": "22 cartões",
+     "fig": "maes-carta"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Cada caixa de presente leva 3 laços. Quantos laços são precisos para 8 caixas?",
+     "alternativas": [
+      "11 laços",
+      "21 laços",
+      "24 laços",
+      "32 laços"
+     ],
+     "correta": 2,
+     "fig": "maes-presente"
+    },
+    {
+     "t": "questao",
+     "enunciado": "A festa começou às 14h e durou 3 horas. A que horas terminou?",
+     "alternativas": [
+      "15h",
+      "16h",
+      "17h",
+      "18h"
+     ],
+     "correta": 2,
+     "fig": "maes-xicara"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Presentes feitos pela turma",
+     "cab": [
+      "Presente",
+      "Quantidade"
+     ],
+     "linhas": [
+      [
+       "Cartão",
+       "14"
+      ],
+      [
+       "Flor de papel",
+       "11"
+      ],
+      [
+       "Desenho",
+       "9"
+      ],
+      [
+       "Pulseira",
+       "6"
+      ]
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Olhe a tabela. Qual presente foi o mais feito?",
+     "alternativas": [
+      "Cartão",
+      "Flor de papel",
+      "Desenho",
+      "Pulseira"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantos presentes a turma fez ao todo, segundo a tabela?",
+     "linha": true,
+     "resposta": "40 presentes"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantos cartões foram feitos a mais que pulseiras?",
+     "linha": true,
+     "resposta": "8 cartões (14 menos 6)"
+    },
+    {
+     "t": "colorir",
+     "nome": "maes-xicara",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que você mais gostar."
+    }
+   ]
+  }
+ ]
+}

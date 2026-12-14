@@ -1,0 +1,372 @@
+{
+ "id": "transito",
+ "nome": "Semana do Trânsito",
+ "mes": "Setembro",
+ "figura": "transito-semaforo",
+ "resumo": "Semana Nacional de Trânsito: semáforo, faixa, cinto e cadeirinha para crianças.",
+ "desenhos": {
+  "transito-semaforo": "<svg viewBox=\"0 0 200 120\"><path d=\"M70 8 H130 Q138 8 138 16 V104 Q138 112 130 112 H70 Q62 112 62 104 V16 Q62 8 70 8Z\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"100\" cy=\"31\" r=\"15\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"100\" cy=\"60\" r=\"15\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"100\" cy=\"89\" r=\"15\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+  "transito-faixa": "<svg viewBox=\"0 0 200 120\"><path d=\"M10 14 H190 V106 H10Z\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M25 24 H45 V96 H25 Z\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M60 24 H80 V96 H60 Z\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M95 24 H115 V96 H95 Z\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M130 24 H150 V96 H130 Z\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M165 24 H185 V96 H165 Z\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+  "transito-placa": "<svg viewBox=\"0 0 200 120\"><path d=\"M148 40 L148 80 L120 108 L80 108 L52 80 L52 40 L80 12 L120 12Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M72 54 H128 V68 H72Z\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+  "transito-carro": "<svg viewBox=\"0 0 200 120\"><path d=\"M20 85 V65 Q20 58 28 56 L55 52 L75 28 Q80 22 90 22 H125 Q135 22 142 30 L158 52 L178 58 Q185 60 185 68 V85Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M80 30 L66 52 H100 V30Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M108 30 V52 H146 L134 32Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"55\" cy=\"88\" r=\"16\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"55\" cy=\"88\" r=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"150\" cy=\"88\" r=\"16\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"150\" cy=\"88\" r=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+  "transito-capacete": "<svg viewBox=\"0 0 200 120\"><path d=\"M30 85 C30 30 70 10 105 10 C150 10 175 45 175 85Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M90 11 Q125 40 125 85 H98 Q100 45 90 11Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M25 85 H180 V100 H25Z\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>"
+ },
+ "fichas": [
+  {
+   "id": "dc-transito-1",
+   "colecao": "Datas comemorativas",
+   "faixa": "Semana do Trânsito · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Seguro no trânsito",
+   "resumo": "Ler um texto sobre segurança no trânsito e responder.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF35LP03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "transito-semaforo",
+      "transito-faixa",
+      "transito-carro"
+     ]
+    },
+    {
+     "t": "texto",
+     "titulo": "Leia o texto",
+     "paragrafos": [
+      "De 18 a 25 de setembro acontece no Brasil a Semana Nacional de Trânsito. É um tempo para aprender como todos podem se cuidar nas ruas, a pé, de bicicleta ou de carro.",
+      "O semáforo mostra quando devemos parar e quando podemos seguir. Para os carros, a luz vermelha significa parar, a amarela pede atenção e a verde permite seguir. Quem anda a pé deve atravessar na faixa de pedestres, olhando para os dois lados, e as crianças devem ir sempre com um adulto.",
+      "Dentro do carro, todos precisam usar o cinto de segurança. As crianças pequenas devem ir no banco de trás, na cadeirinha ou no assento de elevação certo para o seu tamanho. Na bicicleta, o capacete protege a cabeça."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quando acontece a Semana Nacional de Trânsito?",
+     "alternativas": [
+      "De 18 a 25 de setembro",
+      "De 7 a 14 de setembro",
+      "De 1 a 8 de outubro",
+      "De 20 a 27 de agosto"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que significa a luz vermelha do semáforo, para os carros?",
+     "alternativas": [
+      "Parar",
+      "Seguir",
+      "Acelerar",
+      "Buzinar"
+     ],
+     "correta": 0,
+     "fig": "transito-semaforo"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Onde a pessoa que anda a pé deve atravessar a rua?",
+     "linha": true,
+     "resposta": "Na faixa de pedestres."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Onde as crianças pequenas devem ir no carro?",
+     "alternativas": [
+      "No banco de trás, na cadeirinha ou no assento de elevação",
+      "No colo do motorista",
+      "No banco da frente, sem cinto",
+      "Em pé no banco"
+     ],
+     "correta": 0,
+     "fig": "transito-carro"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Que cuidado você tem no trânsito para ficar seguro? Escreva um.",
+     "linhas": 3,
+     "resposta": "Resposta pessoal: por exemplo, usar o cinto, atravessar na faixa com um adulto ou usar capacete."
+    },
+    {
+     "t": "colorir",
+     "nome": "transito-semaforo",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte as luzes do semáforo: vermelho em cima, amarelo no meio e verde embaixo."
+    }
+   ]
+  },
+  {
+   "id": "dc-transito-2",
+   "colecao": "Datas comemorativas",
+   "faixa": "Semana do Trânsito · 1º ao 3º ano",
+   "serie": "1º ao 3º ano",
+   "titulo": "Caça-palavras do trânsito",
+   "resumo": "Encontrar palavras do trânsito e ligar cada sinal ao seu significado.",
+   "materia": "Português",
+   "bncc": [
+    "EF12LP01",
+    "EF15AR25"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "transito-placa",
+      "transito-semaforo",
+      "transito-capacete"
+     ]
+    },
+    {
+     "t": "cacapalavras",
+     "titulo": "Caça-palavras",
+     "enunciado": "Encontre as palavras escondidas e pinte cada uma.",
+     "palavras": [
+      "SEMÁFORO",
+      "FAIXA",
+      "CINTO",
+      "CARRO",
+      "PLACA",
+      "PARE",
+      "CAPACETE"
+     ],
+     "tamanho": 11
+    },
+    {
+     "t": "ligar",
+     "titulo": "Ligue",
+     "enunciado": "Ligue cada sinal ao que ele quer dizer.",
+     "esquerda": [
+      "Vermelho",
+      "Amarelo",
+      "Verde",
+      "Faixa de pedestres"
+     ],
+     "direita": [
+      "Atenção",
+      "Lugar para atravessar a rua",
+      "Pode seguir",
+      "Pare"
+     ],
+     "pares": [
+      "Pare",
+      "Atenção",
+      "Pode seguir",
+      "Lugar para atravessar a rua"
+     ]
+    },
+    {
+     "t": "colorir",
+     "nome": "transito-placa",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte a placa de pare de vermelho e a faixa de branco."
+    }
+   ]
+  },
+  {
+   "id": "dc-transito-3",
+   "colecao": "Datas comemorativas",
+   "faixa": "Semana do Trânsito · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Cruzadinha do trânsito",
+   "resumo": "Descobrir palavras do trânsito a partir das dicas e brincar com rimas.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF15AR25"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "transito-carro",
+      "transito-faixa",
+      "transito-capacete"
+     ]
+    },
+    {
+     "t": "cruzadinha",
+     "titulo": "Cruzadinha",
+     "enunciado": "Leia a dica e escreva uma letra em cada quadradinho.",
+     "itens": [
+      {
+       "dica": "Luzes vermelha, amarela e verde que organizam o trânsito",
+       "resposta": "SEMÁFORO"
+      },
+      {
+       "dica": "Protege quem anda de carro e deve ficar sempre afivelado",
+       "resposta": "CINTO"
+      },
+      {
+       "dica": "Assento seguro para a criança pequena no carro",
+       "resposta": "CADEIRINHA"
+      },
+      {
+       "dica": "Lugar marcado no chão para os pedestres atravessarem",
+       "resposta": "FAIXA"
+      },
+      {
+       "dica": "Protege a cabeça de quem anda de bicicleta",
+       "resposta": "CAPACETE"
+      },
+      {
+       "dica": "Pessoa que anda a pé na rua",
+       "resposta": "PEDESTRE"
+      }
+     ]
+    },
+    {
+     "t": "dica",
+     "titulo": "Você sabia?",
+     "texto": "A placa de pare tem o formato de um octógono, uma figura com 8 lados."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual palavra rima com “faixa”?",
+     "alternativas": [
+      "caixa",
+      "carro",
+      "rua",
+      "luz"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva um verso com rima sobre o trânsito seguro.",
+     "linhas": 3,
+     "resposta": "Resposta pessoal, com pelo menos uma rima."
+    },
+    {
+     "t": "colorir",
+     "nome": "transito-carro",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o carro com as cores que quiser e lembre do cinto de segurança."
+    }
+   ]
+  },
+  {
+   "id": "dc-transito-4",
+   "colecao": "Datas comemorativas",
+   "faixa": "Semana do Trânsito · 2º ao 4º ano",
+   "serie": "2º ao 4º ano",
+   "titulo": "Matemática no trânsito",
+   "resumo": "Resolver problemas de adição, subtração e multiplicação com o tema do trânsito.",
+   "materia": "Matemática",
+   "bncc": [
+    "EF02MA06",
+    "EF03MA06",
+    "EF04MA03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "transito-semaforo",
+      "transito-carro",
+      "transito-faixa"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Um ônibus escolar levava 28 crianças. No ponto, subiram mais 9. Quantas crianças ficaram no ônibus?",
+     "linha": true,
+     "resposta": "37 crianças",
+     "fig": "transito-carro"
+    },
+    {
+     "t": "questao",
+     "enunciado": "O semáforo ficou 40 segundos no vermelho e 25 segundos no verde. Quantos segundos a mais ele ficou no vermelho?",
+     "linha": true,
+     "resposta": "15 segundos",
+     "fig": "transito-semaforo"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Cada carro tem 4 rodas. Quantas rodas têm 6 carros?",
+     "alternativas": [
+      "10 rodas",
+      "20 rodas",
+      "24 rodas",
+      "28 rodas"
+     ],
+     "correta": 2,
+     "fig": "transito-carro"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Lia saiu de casa às 7h e a viagem até a escola durou 1 hora. A que horas ela chegou?",
+     "alternativas": [
+      "6h",
+      "8h",
+      "9h",
+      "10h"
+     ],
+     "correta": 1,
+     "fig": "transito-placa"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Uma rua tem 3 faixas de pedestres. Cada faixa tem 9 listras brancas. Quantas listras há ao todo?",
+     "linha": true,
+     "resposta": "27 listras",
+     "fig": "transito-faixa"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Como as crianças vão à escola",
+     "cab": [
+      "Jeito de ir",
+      "Crianças"
+     ],
+     "linhas": [
+      [
+       "A pé",
+       "12"
+      ],
+      [
+       "De carro",
+       "9"
+      ],
+      [
+       "De ônibus",
+       "14"
+      ],
+      [
+       "De bicicleta",
+       "5"
+      ]
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Olhe a tabela. Qual é o jeito mais comum de ir à escola?",
+     "alternativas": [
+      "A pé",
+      "De carro",
+      "De ônibus",
+      "De bicicleta"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantas crianças a tabela mostra ao todo?",
+     "linha": true,
+     "resposta": "40 crianças"
+    },
+    {
+     "t": "colorir",
+     "nome": "transito-capacete",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o capacete com as cores que quiser."
+    }
+   ]
+  }
+ ]
+}

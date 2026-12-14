@@ -1,0 +1,371 @@
+{
+ "id": "folclore",
+ "nome": "Folclore",
+ "mes": "Agosto",
+ "figura": "folclore-gorro",
+ "resumo": "Histórias, lendas e brincadeiras do povo brasileiro, como o Saci, o Curupira e a Iara.",
+ "desenhos": {
+  "folclore-gorro": "<svg viewBox=\"0 0 200 120\"><path d=\"M40 90 C40 40 80 15 120 20 C150 25 165 55 165 90Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"176\" cy=\"30\" r=\"9\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M70 62 Q100 45 130 60\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M30 90 H175 Q180 105 165 108 H40 Q25 105 30 90Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>",
+  "folclore-redemoinho": "<svg viewBox=\"0 0 200 120\"><ellipse cx=\"100\" cy=\"22\" rx=\"82\" ry=\"14\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse cx=\"100\" cy=\"46\" rx=\"64\" ry=\"13\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse cx=\"100\" cy=\"69\" rx=\"46\" ry=\"12\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse cx=\"100\" cy=\"91\" rx=\"28\" ry=\"10\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse cx=\"100\" cy=\"108\" rx=\"11\" ry=\"7\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+  "folclore-fogo": "<svg viewBox=\"0 0 200 120\"><path d=\"M100 8 C120 40 150 55 145 85 C140 108 120 112 100 112 C80 112 60 108 55 85 C52 62 75 55 80 35 C90 45 92 26 100 8Z\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M100 58 C112 75 122 82 118 98 C115 108 85 108 82 98 C80 82 95 78 100 58Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+  "folclore-pegada": "<svg viewBox=\"0 0 200 120\"><g transform=\"translate(10 0)\"><path d=\"M45 55 C35 55 32 85 40 98 C47 108 63 105 64 92 C66 78 58 55 45 55Z\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"36\" cy=\"46\" r=\"6\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"46\" cy=\"40\" r=\"6\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"57\" cy=\"41\" r=\"6\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"66\" cy=\"48\" r=\"5\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></g><g transform=\"translate(85 8)\"><path d=\"M45 55 C35 55 32 85 40 98 C47 108 63 105 64 92 C66 78 58 55 45 55Z\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"36\" cy=\"46\" r=\"6\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"46\" cy=\"40\" r=\"6\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"57\" cy=\"41\" r=\"6\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"66\" cy=\"48\" r=\"5\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></g></svg>",
+  "folclore-lua": "<svg viewBox=\"0 0 200 120\"><path d=\"M130 10 C80 6 40 40 45 78 C50 108 90 115 125 100 C85 95 70 55 100 30 C110 22 120 16 130 10Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M165 30 L170 42 L183 43 L173 51 L177 64 L165 57 L153 64 L157 51 L147 43 L160 42Z\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>"
+ },
+ "fichas": [
+  {
+   "id": "dc-folclore-1",
+   "colecao": "Datas comemorativas",
+   "faixa": "Folclore · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Lendas do nosso Brasil",
+   "resumo": "Ler um texto sobre o folclore e as lendas e responder.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF35LP03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "folclore-gorro",
+      "folclore-pegada",
+      "folclore-redemoinho"
+     ]
+    },
+    {
+     "t": "texto",
+     "titulo": "Leia o texto",
+     "paragrafos": [
+      "O Dia do Folclore é lembrado em 22 de agosto. Folclore é o conjunto de histórias, músicas, brincadeiras e festas que o povo conta e passa de geração em geração.",
+      "No Brasil, muitas lendas falam de seres encantados da natureza. O Saci é um menino de uma perna só que usa gorro vermelho e faz travessuras, como esconder objetos e fazer redemoinhos. O Curupira é o protetor das matas e tem os pés virados para trás, para confundir quem quer machucar a floresta. A Iara é a mãe-d'água, que vive nos rios e encanta com o seu canto.",
+      "Cada região conta essas histórias de um jeito. Ouvir os mais velhos contarem lendas, recitar parlendas e cantar cantigas de roda ajuda a manter vivo o folclore."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Em que dia é lembrado o Dia do Folclore?",
+     "alternativas": [
+      "22 de agosto",
+      "7 de setembro",
+      "12 de outubro",
+      "21 de setembro"
+     ],
+     "correta": 0,
+     "fig": "folclore-gorro"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quem é o protetor das matas, segundo o texto?",
+     "alternativas": [
+      "O Saci",
+      "O Curupira",
+      "A Iara",
+      "O Boitatá"
+     ],
+     "correta": 1,
+     "fig": "folclore-pegada"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva o que o Saci costuma fazer, segundo o texto.",
+     "linha": true,
+     "resposta": "Faz travessuras, como esconder objetos e fazer redemoinhos."
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que é folclore, segundo o texto?",
+     "alternativas": [
+      "Histórias, músicas, brincadeiras e festas passadas de geração em geração",
+      "Apenas histórias de livros",
+      "Uma festa que acontece em uma só cidade",
+      "Uma receita de bolo"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual lenda brasileira você mais conhece? Conte um pouco sobre ela.",
+     "linhas": 3,
+     "resposta": "Resposta pessoal: o aluno conta uma lenda que conhece."
+    },
+    {
+     "t": "colorir",
+     "nome": "folclore-gorro",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o gorro do Saci de vermelho e use as cores que quiser nos detalhes."
+    }
+   ]
+  },
+  {
+   "id": "dc-folclore-2",
+   "colecao": "Datas comemorativas",
+   "faixa": "Folclore · 1º ao 3º ano",
+   "serie": "1º ao 3º ano",
+   "titulo": "Caça-palavras do folclore",
+   "resumo": "Encontrar palavras do folclore e ligar cada lenda à sua característica.",
+   "materia": "Português",
+   "bncc": [
+    "EF12LP01",
+    "EF15AR25"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "folclore-gorro",
+      "folclore-fogo",
+      "folclore-lua"
+     ]
+    },
+    {
+     "t": "cacapalavras",
+     "titulo": "Caça-palavras",
+     "enunciado": "Encontre as palavras escondidas e pinte cada uma.",
+     "palavras": [
+      "SACI",
+      "CURUPIRA",
+      "IARA",
+      "LENDA",
+      "PARLENDA",
+      "BOITATÁ",
+      "FOLCLORE"
+     ],
+     "tamanho": 11
+    },
+    {
+     "t": "ligar",
+     "titulo": "Ligue",
+     "enunciado": "Ligue cada lenda ao que ela é.",
+     "esquerda": [
+      "Saci",
+      "Curupira",
+      "Iara",
+      "Boitatá"
+     ],
+     "direita": [
+      "Mãe-d'água dos rios",
+      "Cobra de fogo",
+      "Gorro vermelho",
+      "Pés virados para trás"
+     ],
+     "pares": [
+      "Gorro vermelho",
+      "Pés virados para trás",
+      "Mãe-d'água dos rios",
+      "Cobra de fogo"
+     ]
+    },
+    {
+     "t": "colorir",
+     "nome": "folclore-fogo",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o fogo do Boitatá com cores quentes."
+    }
+   ]
+  },
+  {
+   "id": "dc-folclore-3",
+   "colecao": "Datas comemorativas",
+   "faixa": "Folclore · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Cruzadinha do folclore",
+   "resumo": "Descobrir palavras do folclore a partir das dicas e brincar com rimas.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF15AR25"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "folclore-redemoinho",
+      "folclore-gorro",
+      "folclore-pegada"
+     ]
+    },
+    {
+     "t": "cruzadinha",
+     "titulo": "Cruzadinha",
+     "enunciado": "Leia a dica e escreva uma letra em cada quadradinho.",
+     "itens": [
+      {
+       "dica": "Menino de uma perna só que usa gorro vermelho",
+       "resposta": "SACI"
+      },
+      {
+       "dica": "Protetor das matas, de pés virados para trás",
+       "resposta": "CURUPIRA"
+      },
+      {
+       "dica": "Mãe-d'água que vive nos rios e canta",
+       "resposta": "IARA"
+      },
+      {
+       "dica": "História antiga contada pelo povo",
+       "resposta": "LENDA"
+      },
+      {
+       "dica": "Versinho rimado para brincar, como “Hoje é domingo, pé de cachimbo”",
+       "resposta": "PARLENDA"
+      },
+      {
+       "dica": "Conjunto de histórias, músicas e festas do povo",
+       "resposta": "FOLCLORE"
+      }
+     ]
+    },
+    {
+     "t": "dica",
+     "titulo": "Você sabia?",
+     "texto": "As cantigas de roda, como “Ciranda, cirandinha” e “Atirei o pau no gato”, fazem parte do folclore e passam de pais para filhos há muitas e muitas gerações."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual palavra rima com “lenda”?",
+     "alternativas": [
+      "fazenda",
+      "festa",
+      "fada",
+      "livro"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Invente um verso curto sobre o Saci, com uma rima.",
+     "linhas": 3,
+     "resposta": "Resposta pessoal, com pelo menos uma rima."
+    },
+    {
+     "t": "colorir",
+     "nome": "folclore-pegada",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte as pegadas do Curupira com as cores que quiser."
+    }
+   ]
+  },
+  {
+   "id": "dc-folclore-4",
+   "colecao": "Datas comemorativas",
+   "faixa": "Folclore · 2º ao 4º ano",
+   "serie": "2º ao 4º ano",
+   "titulo": "Matemática no folclore",
+   "resumo": "Resolver problemas de adição, subtração e multiplicação com o tema do folclore.",
+   "materia": "Matemática",
+   "bncc": [
+    "EF02MA06",
+    "EF03MA06",
+    "EF04MA03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "folclore-gorro",
+      "folclore-fogo",
+      "folclore-lua"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Na roda de histórias da escola havia 34 crianças. Chegaram mais 18. Quantas crianças ficaram na roda?",
+     "linha": true,
+     "resposta": "52 crianças",
+     "fig": "folclore-gorro"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Em uma brincadeira, o Saci escondeu 15 dos 40 lápis da turma. Quantos lápis ficaram à mostra?",
+     "linha": true,
+     "resposta": "25 lápis",
+     "fig": "folclore-redemoinho"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Em uma festa folclórica há 4 mesas e, em cada mesa, 6 pratos de comida típica. Quantos pratos há ao todo?",
+     "alternativas": [
+      "10 pratos",
+      "20 pratos",
+      "24 pratos",
+      "28 pratos"
+     ],
+     "correta": 2,
+     "fig": "folclore-fogo"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Uma contadora de histórias conta 3 lendas por dia. Em 7 dias, quantas lendas ela conta?",
+     "alternativas": [
+      "10 lendas",
+      "18 lendas",
+      "21 lendas",
+      "24 lendas"
+     ],
+     "correta": 2,
+     "fig": "folclore-lua"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Lendas preferidas da turma",
+     "cab": [
+      "Lenda",
+      "Votos"
+     ],
+     "linhas": [
+      [
+       "Saci",
+       "9"
+      ],
+      [
+       "Curupira",
+       "6"
+      ],
+      [
+       "Iara",
+       "5"
+      ],
+      [
+       "Boitatá",
+       "4"
+      ]
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Olhe a tabela. Qual lenda foi a mais escolhida?",
+     "alternativas": [
+      "Saci",
+      "Curupira",
+      "Iara",
+      "Boitatá"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantas crianças votaram ao todo, segundo a tabela?",
+     "linha": true,
+     "resposta": "24 crianças"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantos votos a mais o Saci teve do que o Boitatá?",
+     "linha": true,
+     "resposta": "5 votos"
+    },
+    {
+     "t": "colorir",
+     "nome": "folclore-lua",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte a lua e a estrela da noite das lendas."
+    }
+   ]
+  }
+ ]
+}

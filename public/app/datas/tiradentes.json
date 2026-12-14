@@ -1,0 +1,365 @@
+{
+ "id": "tiradentes",
+ "nome": "Tiradentes",
+ "mes": "Abril",
+ "figura": "tiradentes-bandeira",
+ "resumo": "Dia de lembrar Tiradentes e a Inconfidência Mineira, o sonho de um país mais livre.",
+ "desenhos": {
+  "tiradentes-bandeira": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M40 14 L40 114\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"40\" cy=\"12\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"40\" y=\"22\" width=\"125\" height=\"62\" rx=\"2\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M102 30 L142 78 L62 78 Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /></svg>",
+  "tiradentes-montanha": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"160\" cy=\"28\" r=\"14\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M10 105 L60 35 L95 80 L125 50 L190 105 Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M60 35 L48 55 L60 50 L72 58 Z\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M125 50 L113 66 L125 62 L137 70 Z\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /></svg>",
+  "tiradentes-pena": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"76\" width=\"42\" height=\"34\" rx=\"9\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><rect x=\"30\" y=\"66\" width=\"22\" height=\"14\" rx=\"3\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M168 12 Q190 60 112 86 Q88 60 118 34 Q140 12 168 12 Z\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M112 86 L60 72\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M150 28 Q135 50 120 70\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /></svg>",
+  "tiradentes-igreja": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"55\" y=\"52\" width=\"90\" height=\"60\" rx=\"2\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M45 54 L100 16 L155 54 Z\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M100 16 L100 5 M95 9 L105 9\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"100\" cy=\"62\" r=\"7\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M86 112 L86 88 Q100 72 114 88 L114 112 Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><rect x=\"62\" y=\"70\" width=\"16\" height=\"18\" rx=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><rect x=\"122\" y=\"70\" width=\"16\" height=\"18\" rx=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /></svg>",
+  "tiradentes-ouro": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M25 108 L48 76 L82 70 L100 86 L122 66 L152 72 L178 108 Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M60 90 L80 84 M110 98 L135 88\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M95 38 L95 56 M86 47 L104 47\" fill=\"none\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke=\"#16213f\"/><path d=\"M150 28 L150 40 M144 34 L156 34\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M50 38 L50 48 M45 43 L55 43\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /></svg>"
+ },
+ "fichas": [
+  {
+   "id": "dc-tiradentes-1",
+   "colecao": "Datas comemorativas",
+   "faixa": "Tiradentes · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Quem foi Tiradentes?",
+   "resumo": "Ler um texto curto sobre Tiradentes e responder.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF35LP03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "tiradentes-bandeira",
+      "tiradentes-montanha",
+      "tiradentes-pena"
+     ]
+    },
+    {
+     "t": "texto",
+     "titulo": "Leia o texto",
+     "paragrafos": [
+      "Joaquim José da Silva Xavier ficou conhecido como Tiradentes porque também trabalhava como dentista. Ele viveu em Minas Gerais, no tempo em que o Brasil ainda era colônia de Portugal.",
+      "Naquela época, Portugal cobrava impostos muito altos, principalmente sobre o ouro tirado das montanhas mineiras. Um grupo de pessoas se reuniu para sonhar com um país mais livre. Esse movimento ficou conhecido como Inconfidência Mineira e foi descoberto em 1789.",
+      "Tiradentes morreu no dia 21 de abril de 1792, no Rio de Janeiro. Hoje, o dia 21 de abril é feriado nacional e lembra a luta por liberdade."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Por que Joaquim José da Silva Xavier ficou conhecido como Tiradentes, segundo o texto?",
+     "alternativas": [
+      "Porque também trabalhava como dentista",
+      "Porque era professor",
+      "Porque cuidava de cavalos",
+      "Porque era cantor"
+     ],
+     "correta": 0,
+     "fig": "tiradentes-bandeira"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Em qual estado Tiradentes viveu?",
+     "alternativas": [
+      "Minas Gerais",
+      "Bahia",
+      "Pará",
+      "Rio Grande do Sul"
+     ],
+     "correta": 0,
+     "fig": "tiradentes-montanha"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva o que Portugal cobrava das pessoas, segundo o texto.",
+     "linha": true,
+     "resposta": "Impostos (principalmente sobre o ouro)."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual é a ideia principal do texto?",
+     "alternativas": [
+      "Tiradentes foi um dentista que só viajava",
+      "Tiradentes lutou por um país mais livre e é lembrado em 21 de abril",
+      "O ouro de Minas Gerais acabou",
+      "A Inconfidência Mineira aconteceu no Natal"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Por que é importante lembrar a história do nosso país? Escreva o que você pensa.",
+     "linhas": 3,
+     "resposta": "Resposta pessoal: para entender de onde viemos, valorizar a liberdade e aprender com o passado."
+    },
+    {
+     "t": "colorir",
+     "nome": "tiradentes-bandeira",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que você mais gostar."
+    }
+   ]
+  },
+  {
+   "id": "dc-tiradentes-2",
+   "colecao": "Datas comemorativas",
+   "faixa": "Tiradentes · 1º ao 3º ano",
+   "serie": "1º ao 3º ano",
+   "titulo": "Caça-palavras da Inconfidência",
+   "resumo": "Encontrar palavras de Minas Gerais e ligar cada uma ao que significa.",
+   "materia": "Português",
+   "bncc": [
+    "EF12LP01"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "tiradentes-bandeira",
+      "tiradentes-igreja",
+      "tiradentes-ouro"
+     ]
+    },
+    {
+     "t": "cacapalavras",
+     "titulo": "Caça-palavras",
+     "enunciado": "Encontre as palavras escondidas e pinte cada uma.",
+     "palavras": [
+      "TIRADENTES",
+      "MINAS",
+      "OURO",
+      "LIBERDADE",
+      "BANDEIRA",
+      "MONTANHA",
+      "ABRIL"
+     ],
+     "tamanho": 11
+    },
+    {
+     "t": "ligar",
+     "titulo": "Ligue",
+     "enunciado": "Ligue cada palavra ao que ela quer dizer.",
+     "esquerda": [
+      "Minas Gerais",
+      "Ouro",
+      "Abril",
+      "Bandeira"
+     ],
+     "direita": [
+      "Mês do dia 21",
+      "Pano que representa um lugar",
+      "Estado onde foi a Inconfidência",
+      "Metal amarelo e valioso"
+     ],
+     "pares": [
+      "Estado onde foi a Inconfidência",
+      "Metal amarelo e valioso",
+      "Mês do dia 21",
+      "Pano que representa um lugar"
+     ]
+    },
+    {
+     "t": "colorir",
+     "nome": "tiradentes-igreja",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que você mais gostar."
+    }
+   ]
+  },
+  {
+   "id": "dc-tiradentes-3",
+   "colecao": "Datas comemorativas",
+   "faixa": "Tiradentes · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Cruzadinha de Tiradentes",
+   "resumo": "Descobrir palavras da história a partir das dicas.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF12LP19"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "tiradentes-pena",
+      "tiradentes-ouro",
+      "tiradentes-bandeira"
+     ]
+    },
+    {
+     "t": "cruzadinha",
+     "titulo": "Cruzadinha",
+     "enunciado": "Leia a dica e escreva uma letra em cada quadradinho.",
+     "itens": [
+      {
+       "dica": "Metal amarelo muito procurado em Minas Gerais",
+       "resposta": "OURO"
+      },
+      {
+       "dica": "Primeira palavra do nome do estado da Inconfidência",
+       "resposta": "MINAS"
+      },
+      {
+       "dica": "Dinheiro que o governo cobra das pessoas",
+       "resposta": "IMPOSTO"
+      },
+      {
+       "dica": "Profissional que cuida dos dentes, como Tiradentes",
+       "resposta": "DENTISTA"
+      },
+      {
+       "dica": "O que se quer quando se luta para ser livre",
+       "resposta": "LIBERDADE"
+      },
+      {
+       "dica": "Mês do feriado de Tiradentes",
+       "resposta": "ABRIL"
+      }
+     ]
+    },
+    {
+     "t": "dica",
+     "titulo": "Você sabia?",
+     "texto": "A bandeira de Minas Gerais é branca, tem um triângulo vermelho e uma frase em latim que quer dizer “Liberdade, ainda que tardia”."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva um verso curto sobre liberdade, com uma rima.",
+     "linhas": 3,
+     "resposta": "Resposta pessoal, com pelo menos uma rima."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Para você, o que significa ser livre?",
+     "linhas": 3,
+     "resposta": "Resposta pessoal."
+    },
+    {
+     "t": "colorir",
+     "nome": "tiradentes-montanha",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que você mais gostar."
+    }
+   ]
+  },
+  {
+   "id": "dc-tiradentes-4",
+   "colecao": "Datas comemorativas",
+   "faixa": "Tiradentes · 2º ao 4º ano",
+   "serie": "2º ao 4º ano",
+   "titulo": "Matemática com Tiradentes",
+   "resumo": "Resolver problemas de adição e subtração com o tema da Inconfidência.",
+   "materia": "Matemática",
+   "bncc": [
+    "EF02MA06",
+    "EF03MA06",
+    "EF04MA03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "tiradentes-ouro",
+      "tiradentes-igreja",
+      "tiradentes-bandeira"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Um ônibus levou 45 alunos para visitar Ouro Preto e outro levou 38. Quantos alunos foram ao todo?",
+     "linha": true,
+     "resposta": "83 alunos",
+     "fig": "tiradentes-igreja"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Na brincadeira do tesouro, havia 90 pepitas de ouro de papel escondidas. As crianças acharam 57. Quantas ainda estão escondidas?",
+     "linha": true,
+     "resposta": "33 pepitas",
+     "fig": "tiradentes-ouro"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Cada criança vai pintar 1 bandeira. Em 5 mesas com 6 crianças cada uma, quantas bandeiras serão pintadas?",
+     "alternativas": [
+      "11 bandeiras",
+      "24 bandeiras",
+      "30 bandeiras",
+      "36 bandeiras"
+     ],
+     "correta": 2,
+     "fig": "tiradentes-bandeira"
+    },
+    {
+     "t": "questao",
+     "enunciado": "A Inconfidência foi descoberta em 1789 e Tiradentes morreu em 1792. Quantos anos separam essas datas?",
+     "alternativas": [
+      "2 anos",
+      "3 anos",
+      "4 anos",
+      "13 anos"
+     ],
+     "correta": 1,
+     "fig": "tiradentes-pena"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Desenhos da turma",
+     "cab": [
+      "Desenho",
+      "Quantidade"
+     ],
+     "linhas": [
+      [
+       "Bandeira",
+       "12"
+      ],
+      [
+       "Montanha",
+       "9"
+      ],
+      [
+       "Igreja",
+       "7"
+      ],
+      [
+       "Pena",
+       "5"
+      ]
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Olhe a tabela. Qual desenho foi feito mais vezes?",
+     "alternativas": [
+      "Bandeira",
+      "Montanha",
+      "Igreja",
+      "Pena"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantos desenhos a turma fez ao todo, segundo a tabela?",
+     "linha": true,
+     "resposta": "33 desenhos"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantos desenhos de bandeira a mais que de pena foram feitos?",
+     "linha": true,
+     "resposta": "7 desenhos (12 menos 5)"
+    },
+    {
+     "t": "colorir",
+     "nome": "tiradentes-ouro",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que você mais gostar."
+    }
+   ]
+  }
+ ]
+}
