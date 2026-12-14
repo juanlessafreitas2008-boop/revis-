@@ -2362,6 +2362,13 @@
       .apos-prev { margin: 16px 0; }
       .apos-prev iframe { display: block; width: 100%; height: 380px; border: 0; border-radius: 20px; background: rgba(255, 255, 255, 0.5); }
       @media (min-width: 1000px) { .apos-prev iframe { height: 440px; } }
+      .plan-grade { display: grid; gap: 12px; margin-top: 8px; }
+      @media (min-width: 700px) { .plan-grade { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+      .plan-b h3 { margin: 0 0 4px; font-size: 1.05rem; }
+      .plan-h { font-family: var(--mono); font-size: 0.66rem; opacity: 0.7; margin: 0 0 4px; }
+      .plan-i { display: flex; justify-content: space-between; gap: 10px; width: 100%; text-align: left; padding: 10px 12px; min-height: 44px; margin-top: 6px; border-radius: 16px; background: rgba(255, 255, 255, 0.75); border: 1px solid rgba(61, 52, 82, 0.1); font-size: 0.86rem; color: var(--ink); }
+      .plan-av { background: rgba(201, 168, 255, 0.25); font-weight: 600; }
+      .plan-vazio { font-size: 0.8rem; color: var(--ink2); margin: 4px 0 0; }
     </style>
   </head>
   <body>
@@ -4659,6 +4666,8 @@
           if (V.apostila) return telaApostila(BIB.alunos.find((x) => x.id === V.apostila));
           const abasProf = () => `<h2 class="tit">Aulas e materiais</h2><div class="abas">${abas.map(([k, n]) => `<button class="aba ${k === aba ? "on" : ""}" data-aba="${k}">${n}</button>`).join("")}</div>`;
           if (quem === "prof" && aba === "kit") return abasProf() + telaKit(true);
+          if (quem === "prof" && aba === "plan") return abasProf() + telaPlanejamento();
+          if (quem === "prof" && aba === "aval") return abasProf() + telaAvaliacoes();
           if (quem === "prof" && PACOTES[aba]) {
             const c = PACOTES[aba];
             return `${abasProf()}<div class="painel-cor" style="--c:${c[1]};margin-top:6px"><span class="ic">${c[0]}</span><small class="mono" style="font-size:.68rem;letter-spacing:.08em">PACOTE EXTRA · EM BREVE</small><h3>${c[2]}</h3><p>${c[3]}</p></div><div class="vidro" style="margin-top:12px"><p class="sub" style="margin:0 0 10px">Enquanto isso, monte suas provas com as questões prontas do Kit, com gabarito e o cabeçalho da sua escola.</p><button class="btn" id="ir-banco" style="margin:0">Abrir o banco de questões</button></div>`;
@@ -4748,9 +4757,80 @@
           }
           return `<h2 class="tit">${quem === "prof" ? "Aulas e materiais" : "Biblioteca"}</h2><div class="abas">${abas.map(([k, n]) => `<button class="aba ${k === aba ? "on" : ""}" data-aba="${k}">${n}</button>`).join("")}</div>${corpo}`;
         }
+        /* ===== Planejamento anual e Avaliações prontas (montados por pdf/producao/montar_pacotes.py) ===== */
+        const PLAN = {},
+          AVAL = {};
+        function pacoteSerie(tipo) {
+          if (!KIT) {
+            pegarJSON("atividades/indice.json", (j) => (KIT = j));
+            return { esperar: carregando("Abrindo…") };
+          }
+          if (KIT.erro) {
+            KIT = null;
+            return { esperar: erroCarga("as séries") };
+          }
+          const ss = KIT.series;
+          const ser = ss.find((x) => x.slug === V.pkSerie) || ss.find((x) => x.serie === (S.prof?.serie || "")) || ss[0];
+          V.pkSerie = ser.slug;
+          const guarda = tipo === "plan" ? PLAN : AVAL,
+            pasta = tipo === "plan" ? "planejamentos" : "avaliacoes";
+          const pills = `<div class="turmas-chips" role="group" aria-label="Série">${ss.map((x) => `<button class="chip ${x.slug === ser.slug ? "on" : ""}" data-pkserie="${x.slug}">${esc(x.serie)}</button>`).join("")}</div>`;
+          if (!guarda[ser.slug]) {
+            pegarJSON(`${pasta}/${ser.slug}.json`, (j) => (guarda[ser.slug] = j));
+            return { esperar: pills + carregando("Abrindo o " + ser.serie + "…") };
+          }
+          if (guarda[ser.slug].erro) {
+            delete guarda[ser.slug];
+            delete PEGANDO[`${pasta}/${ser.slug}.json`];
+            return { esperar: pills + erroCarga("este pacote") };
+          }
+          const d = guarda[ser.slug],
+            mats = Object.keys(d.materias || {});
+          const m = mats.includes(V.pkMat) ? V.pkMat : mats[0];
+          const mpills = `<div class="turmas-chips" role="group" aria-label="Matéria">${mats.map((x) => `<button class="chip ${x === m ? "on" : ""}" data-pkmat="${esc(x)}">${esc(x)}</button>`).join("")}</div>`;
+          return { ser, d, m, topo: pills + mpills };
+        }
+        function telaPlanejamento() {
+          const r = pacoteSerie("plan");
+          if (r.esperar) return r.esperar;
+          const bims = r.d.materias[r.m] || [];
+          return `<p class="sub" style="margin:4px 0 12px">Aulas prontas, atividades do Kit e a avaliação de cada bimestre, na ordem da BNCC. Toque para abrir.</p>${r.topo}
+ <div class="plan-grade">${bims
+   .map(
+     (b) => `<div class="vidro plan-b"><h3>${b.bimestre}º bimestre</h3>${b.habilidades.length ? `<p class="plan-h">${b.habilidades.map(esc).join(" · ")}</p>` : ""}
+ <span class="l">Aulas prontas</span>${b.aulas.map((a) => `<button class="plan-i" data-aula="${a.id}"><span>${esc(a.titulo)}</span><span>›</span></button>`).join("") || '<p class="plan-vazio">Ainda sem aula pronta para este bimestre.</p>'}
+ <span class="l">Atividades do Kit</span>${b.atividades.map((a) => `<button class="plan-i" data-pkit="${a.id}"><span>${esc(a.titulo)}</span><span>›</span></button>`).join("") || '<p class="plan-vazio">Sem atividades do Kit nesta matéria.</p>'}
+ ${b.avaliacao ? `<span class="l">Avaliação</span><button class="plan-i plan-av" data-pav="${b.avaliacao.id}"><span>${esc(b.avaliacao.titulo)} · ${b.avaliacao.n} questões</span><span>›</span></button>` : ""}</div>`,
+   )
+   .join("")}</div><p class="mono" style="font-size:.66rem;opacity:.7;margin-top:12px">${esc(r.d.aviso || "")}</p>`;
+        }
+        function telaAvaliacoes() {
+          const r = pacoteSerie("aval");
+          if (r.esperar) return r.esperar;
+          const ps = r.d.materias[r.m] || [];
+          return `<p class="sub" style="margin:4px 0 12px">Diagnóstica de início de ano e uma prova por bimestre, com uma questão por habilidade da BNCC e gabarito. Abra para editar, pôr o seu cabeçalho e baixar.</p>${r.topo}
+ <div class="cartoes">${ps
+   .map(
+     (p, i) => `<button class="cartao2" data-pav="${p.id}"><span class="vai">↗</span><b class="t">${esc(p.nome === "Diagnóstica" ? "Avaliação diagnóstica" : "Prova do " + p.nome)}</b><span class="etiquetas"><span class="etq" style="--c:${["#ff9e8a", "#c9a8ff", "#94dbe3", "#f6c86e", "#ff9ecf"][i % 5]}">${p.questoes.length} questões</span><span class="etq borda">${esc(r.ser.serie)}</span></span><p style="font-size:.78rem;opacity:.75;margin-top:8px">${p.habilidades.map(esc).join(" · ")}</p></button>`,
+   )
+   .join("") || '<div class="vidro vazio"><p>Ainda não há avaliações desta matéria.</p></div>'}</div>`;
+        }
+        function abrirAvaliacao(id) {
+          const d = AVAL[V.pkSerie];
+          let p, mat;
+          Object.entries((d && d.materias) || {}).forEach(([m, ps]) => ps.forEach((x) => x.id === id && ((p = x), (mat = m))));
+          if (!p) return;
+          const doc = { tipo: "Prova", titulo: p.titulo, serie: d.serie, materia: mat, habilidades: p.habilidades, secoes: [], referencias: [], gabarito: true, questoes: p.questoes.map((q) => ({ ...q })) };
+          V.p = { ...(V.p || { n: 10 }), tipo: "Banco de questões", serie: d.serie, materia: mat, doc };
+          V.bq = { serie: d.serie, materia: mat, assunto: "", hab: "", busca: "", resp: true, sel: [] };
+          S.materiais.push({ id: uid(), prof: true, tipo: "Prova", titulo: doc.titulo, doc, criado: HOJE() });
+          salvar();
+          V.aula = null;
+          V.tela = "criar";
+          render();
+          $("saida-doc")?.scrollIntoView();
+        }
         const PACOTES = {
-          plan: ["🗓️", "#94dbe3", "Planejamento anual", "Aulas prontas, atividades do Kit e avaliação de cada bimestre, por série e matéria, na ordem da BNCC."],
-          aval: ["📝", "#c9a8ff", "Avaliações prontas", "Avaliação diagnóstica de início de ano e provas por bimestre, com figuras, o cabeçalho da sua escola e gabarito."],
           datas: ["🗓", "#f6c86e", "Datas comemorativas", "Atividades para as datas do ano letivo, do 1º ao 9º ano, para imprimir e usar em sala."],
         };
         function vazioBusca(quem, tipo) {
@@ -5935,6 +6015,20 @@
               })
               .catch(() => ap.remove());
           all("[data-aposver]", (b) => (b.onclick = () => ((V.aposVer = b.dataset.aposver), render())));
+          /* planejamento e avaliações */
+          all("[data-pkserie]", (b) => (b.onclick = () => ((V.pkSerie = b.dataset.pkserie), render())));
+          all("[data-pkmat]", (b) => (b.onclick = () => ((V.pkMat = b.dataset.pkmat), render())));
+          all("[data-pav]", (b) => (b.onclick = () => abrirAvaliacao(b.dataset.pav)));
+          all("[data-pkit]", (b) =>
+            (b.onclick = () => {
+              V.kitSerie = V.pkSerie;
+              V.kitItem = b.dataset.pkit;
+              V.kitGab = false;
+              V.bAba = "kit";
+              render();
+              scrollTo(0, 0);
+            }),
+          );
           /* banco de questões */
           const bq = V.bq;
           on("bq-serie", () => ((bq.serie = $("bq-serie").value), (bq.assunto = ""), (bq.hab = ""), (bq.sel = []), render()), "onchange");
