@@ -43,7 +43,7 @@ URL: https://gjfycnjiasdozawkcnup.supabase.co
 ## Vendas (Wiapy) · dez/2026
 - Produtos na Wiapy (tipo "Link enviado por E-mail": a Wiapy manda por e-mail o link do app quando o pagamento aprova):
   - **Revisô Essencial · acesso vitalício** — R$ 24,90 — checkout https://pay.wiapy.com/6b1d9717c72f7a6448711fb2
-  - **Revisô Pro · acesso vitalício** — R$ 39,90 — checkout https://pay.wiapy.com/6b1d993ab341cf9c6b3467d0
+  - **Revisô Pro · acesso vitalício** — R$ 34,90 — checkout https://pay.wiapy.com/6b1d993ab341cf9c6b3467d0
   - Os IDs (checkout e entregável) estão na tabela `produtos_wiapy` com o plano de cada um.
 - Webhook: Wiapy → Integrações → Webhook → URL `https://gjfycnjiasdozawkcnup.supabase.co/functions/v1/wiapy`,
   eventos Pagamento aprovado, Pagamento estornado e Chargeback; o "Token para autenticação" é o mesmo valor do segredo
