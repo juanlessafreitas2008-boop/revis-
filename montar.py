@@ -27,6 +27,10 @@ links = '\n    '.join(f'<link rel="stylesheet" href="{u}" media="print" onload="
 html2 = (out/'index.html').read_text().replace('<link rel="stylesheet" href="site.css" />', '<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />\n    <link rel="stylesheet" href="site.css" />\n    ' + links, 1)
 (out/'index.html').write_text(html2)
 (out/'site.css').write_text(fix(css))
+# versão no nome do CSS: o navegador guarda o site.css por horas; com ?v= novo a cada publicação ele baixa o novo junto com o HTML
+import hashlib
+v = hashlib.md5(fix(css).encode()).hexdigest()[:8]
+(out/'index.html').write_text((out/'index.html').read_text().replace('href="site.css"', f'href="site.css?v={v}"'))
 # JS
 (out/'js/motion').mkdir(parents=True)
 m = (src/'src/main.js').read_text().replace("import gsap from 'gsap';", "const gsap = window.gsap;")
