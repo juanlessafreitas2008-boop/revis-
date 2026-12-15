@@ -1516,15 +1516,97 @@
         margin: 6px 0 14px;
       }
       .aba {
-        padding: 9px 14px;
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        min-height: 44px;
+        padding: 6px 15px 6px 7px;
         border-radius: 999px;
         background: var(--vidro);
         border: 1px solid var(--vidro-b);
+        box-shadow: 0 2px 8px rgba(43, 30, 51, 0.06);
         font-size: 0.85rem;
+        font-weight: 600;
+        transition: transform 0.15s, background 0.15s;
+      }
+      .aba .aba-ic {
+        display: grid;
+        place-items: center;
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        background: var(--c, #e8d7f0);
+        flex: none;
+      }
+      .aba .aba-ic .ico {
+        width: 22px;
+        height: 22px;
       }
       .aba.on {
         background: var(--escuro);
         color: var(--escuro-ink);
+        border-color: transparent;
+        box-shadow: 0 6px 16px rgba(43, 30, 51, 0.22);
+      }
+      .aba .aba-lock {
+        display: grid;
+        place-items: center;
+        width: 20px;
+        height: 20px;
+        margin-left: -2px;
+        border-radius: 50%;
+        background: #2b1e33;
+        color: #fff;
+      }
+      .aba.on .aba-lock {
+        background: #f6c86e;
+        color: #2b1e33;
+      }
+      .aba .aba-lock svg {
+        width: 11px;
+        height: 11px;
+      }
+      @media (hover: hover) {
+        .aba:hover {
+          transform: translateY(-1px);
+        }
+      }
+      @media (max-width: 520px) {
+        .abas {
+          flex-wrap: nowrap;
+          overflow-x: auto;
+          scrollbar-width: none;
+          margin-left: -4px;
+          margin-right: -4px;
+          padding: 4px;
+        }
+        .abas::-webkit-scrollbar {
+          display: none;
+        }
+        .aba {
+          flex: none;
+        }
+      }
+      .pac-preco {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 8px;
+        margin: 0 0 4px;
+      }
+      .pac-lista {
+        margin: 0 0 14px;
+        padding: 0;
+        list-style: none;
+        display: grid;
+        gap: 6px;
+        font-size: 0.86rem;
+      }
+      .pac-lista li::before {
+        content: "✓";
+        margin-right: 8px;
+        font-weight: 700;
       }
       .nov {
         display: grid;
@@ -2905,9 +2987,10 @@
         }
         // plano e acesso vêm do servidor (tabela assinaturas); ativo = comprou pela Wiapy
         async function lerPlano(uid) {
-          const { data: ass } = await SB.from("assinaturas").select("plano, ativo").eq("user_id", uid).maybeSingle();
+          const { data: ass } = await SB.from("assinaturas").select("plano, ativo, pacotes").eq("user_id", uid).maybeSingle();
           S.plano = ass && ass.plano === "pro" ? "pro" : "essencial";
           S.ativo = !!(ass && ass.ativo);
+          V.pacotes = (ass && ass.pacotes) || [];
         }
         async function enviarNuvem() {
           if (!naNuvem() || !S.user || !S.user.id) return;
@@ -4695,8 +4778,16 @@
             return telaAula(a);
           }
           if (V.apostila) return telaApostila(BIB.alunos.find((x) => x.id === V.apostila));
-          const abasProf = () => `<h2 class="tit">Aulas e materiais</h2><div class="abas">${abas.map(([k, n]) => `<button class="aba ${k === aba ? "on" : ""}" data-aba="${k}">${n}</button>`).join("")}</div>`;
+          const abasProf = () =>
+            `<h2 class="tit">Aulas e materiais</h2><div class="abas" role="tablist">${abas
+              .map(([k, n]) => {
+                const m = ABA_IC[k] || ["livro", "#e8d7f0"];
+                const tranca = VENDA[k] && !temPacote(k);
+                return `<button class="aba ${k === aba ? "on" : ""}" data-aba="${k}" role="tab" aria-selected="${k === aba}"><span class="aba-ic" style="--c:${m[1]}">${ic(m[0])}</span>${n}${tranca ? `<span class="aba-lock" title="Pacote extra" aria-label="bloqueado">${CADEADO}</span>` : ""}</button>`;
+              })
+              .join("")}</div>`;
           if (quem === "prof" && aba === "kit") return abasProf() + telaKit(true);
+          if (quem === "prof" && ["plan", "aval", "datas"].includes(aba) && !temPacote(aba)) return abasProf() + ofertaPacote(aba);
           if (quem === "prof" && aba === "plan") return abasProf() + telaPlanejamento();
           if (quem === "prof" && aba === "aval") return abasProf() + telaAvaliacoes();
           if (quem === "prof" && aba === "datas") return abasProf() + telaDatas();
@@ -4904,6 +4995,48 @@
         }
         const PACOTES = {
         };
+        /* ===== Pacotes extras vendidos na Wiapy (R$ 9,90, vitalício). O servidor guarda em assinaturas.pacotes ===== */
+        const VENDA = {
+          plan: { chave: "planejamento", cor: "#94dbe3", ic: "🗓️", nome: "Planejamento anual", txt: "O ano inteiro organizado por bimestre, em todas as séries e matérias: aulas prontas, atividades do Kit e a avaliação de cada bimestre, na ordem da BNCC.", link: "https://pay.wiapy.com/SDywjdgQKnW", itens: ["Todas as séries e matérias, por bimestre", "Aulas e atividades já ligadas a cada bimestre", "Habilidades da BNCC em ordem"] },
+          aval: { chave: "avaliacoes", cor: "#c9a8ff", ic: "📝", nome: "Avaliações prontas", txt: "Avaliação diagnóstica e uma prova por bimestre, em cada série e matéria, com uma questão por habilidade da BNCC e gabarito. Edite, ponha o seu cabeçalho e baixe.", link: "https://pay.wiapy.com/urqQdWPmaDG", itens: ["Diagnóstica + 4 provas bimestrais", "Gabarito e habilidade da BNCC em cada questão", "Edite, ponha seu cabeçalho e baixe em Word ou PDF"] },
+          datas: { chave: "datas", cor: "#f6c86e", ic: "🎉", nome: "Datas comemorativas", txt: "21 datas do ano letivo com 84 atividades ilustradas para imprimir, com gabarito e habilidade da BNCC.", link: "https://pay.wiapy.com/ZeMeTWylpcL", itens: ["21 datas do ano letivo", "84 atividades ilustradas para imprimir", "Gabarito e habilidade da BNCC"] },
+        };
+        const ABA_IC = { aulas: ["livro", "#c9a8ff"], alunos: ["pasta", "#94dbe3"], kit: ["lista", "#9fd8b4"], plan: ["cal", "#94dbe3"], aval: ["prova", "#c9a8ff"], datas: ["estrela", "#f6c86e"], novidades: ["bncc", "#ff9ecf"] };
+        const CADEADO = `<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7.5" rx="2" fill="currentColor"/><path d="M5.2 7V5.2a2.8 2.8 0 0 1 5.6 0V7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>`;
+        // voltou da compra (outra aba): relê os pacotes no servidor e abre sozinho
+        let relendoPac = false;
+        async function relerPacotes() {
+          if (relendoPac || !naNuvem() || !SESSAO || !SESSAO.user) return;
+          relendoPac = true;
+          try {
+            const antes = (V.pacotes || []).join();
+            await lerPlano(SESSAO.user.id);
+            if ((V.pacotes || []).join() !== antes) render();
+          } catch (e) {
+          } finally {
+            relendoPac = false;
+          }
+        }
+        document.addEventListener("visibilitychange", () => {
+          if (document.visibilityState === "visible" && V.pacEsperando) relerPacotes();
+        });
+        setInterval(() => {
+          if (V.pacEsperando && Date.now() - V.pacEsperando < 30 * 60e3 && document.visibilityState === "visible") relerPacotes();
+        }, 15000);
+        function temPacote(aba) {
+          return (V.pacotes || []).includes(VENDA[aba].chave);
+        }
+        function ofertaPacote(aba) {
+          const c = VENDA[aba];
+          const conta = naNuvem() && S.user && S.user.id;
+          return `<div class="painel-cor" style="--c:${c.cor};margin-top:6px"><span class="ic">${c.ic}</span><small class="mono" style="font-size:.68rem;letter-spacing:.08em">${CADEADO.replace("<svg", '<svg style="width:11px;height:11px;vertical-align:-1px;margin-right:4px"')}PACOTE EXTRA · ACESSO VITALÍCIO</small><h3>${c.nome}</h3><p>${c.txt}</p></div><div class="vidro" style="margin-top:12px">
+ <p class="pac-preco"><b style="font-size:1.6rem;white-space:nowrap">R$ 9,90</b><small style="opacity:.75">pagamento único, seu para sempre</small></p>
+ <ul class="pac-lista">${c.itens.map((x) => `<li>${x}</li>`).join("")}</ul>
+ <a class="btn" href="${c.link}" target="_blank" rel="noopener" id="pac-comprar" style="margin:0;display:flex;align-items:center;justify-content:center;text-decoration:none">Adquirir agora · R$ 9,90</a>
+ <p class="sub" style="margin:10px 0 0;font-size:.82rem">Use o mesmo e-mail da sua conta${conta ? "" : " (entre com a sua conta para liberar)"}. Depois de pagar, volte para cá: o pacote abre sozinho. Se ainda estiver com o cadeado, atualize a página.</p>
+ ${conta ? `<button class="chip" id="pac-atualizar" style="margin-top:12px;min-height:44px">Já comprei, liberar agora</button><p class="mono" style="font-size:.66rem;opacity:.7;margin-top:8px">Comprou com outro e-mail? Vá em Configurações › Adicionar e-mail da compra.</p>` : ""}</div>`;
+        }
+
         function vazioBusca(quem, tipo) {
           const q = V.bBusca || "";
           const btn =
@@ -6148,6 +6281,15 @@
             salvar();
             render();
             $("saida-doc")?.scrollIntoView({ behavior: "smooth" });
+          });
+          const abaOn = document.querySelector(".abas .aba.on");
+          if (abaOn && abaOn.parentElement.scrollWidth > abaOn.parentElement.clientWidth) abaOn.parentElement.scrollLeft = abaOn.offsetLeft - 16;
+          on("pac-comprar", () => { V.pacEsperando = Date.now(); });
+          on("pac-atualizar", async () => {
+            try {
+              await lerPlano(SESSAO.user.id);
+            } catch (e) {}
+            render();
           });
           on("ir-banco", () => {
             V.p = { ...(V.p || { n: 10, serie: "5º ano", materia: "Matemática" }), tipo: "Banco de questões", doc: null };

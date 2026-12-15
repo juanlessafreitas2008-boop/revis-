@@ -55,3 +55,6 @@ URL: https://gjfycnjiasdozawkcnup.supabase.co
 - Liberar alguém na mão (ex.: as 2 vendas antigas): SQL Editor →
   `select public.registrar_compra('manual-1','email@da.pessoa','Nome','6b1d993ab341cf9c6b3467d0','Revisô Pro','paid',3490);`
   (isso também soma 1 nas vagas; para não somar, ajuste `vagas.vendidas` depois).
+
+## Pacotes extras (14/12/2026)
+Ver `migrations/20261214_pacotes.sql`. Cada produto da venda cujo título tenha "planejamento", "avaliações" ou "datas comemorativas" vira um registro em `compras_pacotes` e entra em `assinaturas.pacotes`. Estorno/chargeback tira o pacote. Para fixar por ID: `update produtos_wiapy` / `insert into produtos_wiapy (produto_id, pacote, nome)`.

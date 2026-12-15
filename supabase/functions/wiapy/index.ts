@@ -62,9 +62,34 @@ Deno.serve(async (req) => {
   if (!email || !pagamento) return json(400, { erro: "faltam_dados" });
 
   const produtos: any[] = Array.isArray(v?.products) ? v.products : [];
+  // pacotes extras do professor (produto próprio ou orderbump): Planejamento, Avaliações e Datas
+  const ePacote = (p: any) => /planejamento|avalia[çc][õo]es|datas comemorativas/i.test(String(p?.title || ""));
+  // sem lista de produtos: vale o próprio checkout
+  if (!produtos.length && v?.checkout) produtos.push({ id: v.checkout.id, title: v.checkout.title, price: v?.payment?.amount });
+  const pacotes = produtos.filter(ePacote);
+  const planos = produtos.filter((p) => !ePacote(p));
+  const extras: unknown[] = [];
+  for (const p of pacotes) {
+    const { data: r, error: e } = await admin.rpc("registrar_pacote", {
+      p_payment: pagamento,
+      p_email: email,
+      p_produto_id: String(p.id || ""),
+      p_produto: String(p.title || ""),
+      p_status: status,
+      p_valor: Number(p?.price ?? p?.amount) || null,
+    });
+    if (e) {
+      console.error("registrar_pacote:", e.message);
+      return json(500, { erro: "banco" }); // a Wiapy tenta de novo
+    }
+    extras.push(r);
+  }
+  // compra só de pacote: não mexe no plano nem nas vagas
+  if (!planos.length && pacotes.length) return json(200, { ok: true, pacotes: extras });
+
   // se vierem vários (produto + orderbump), registra o principal; o plano Pro vence se houver
-  const pro = produtos.find((p) => /\bpro\b/i.test(String(p?.title || "")));
-  const principal = pro || produtos[0] || {};
+  const pro = planos.find((p) => /\bpro\b/i.test(String(p?.title || "")));
+  const principal = pro || planos[0] || {};
 
   const { data, error } = await admin.rpc("registrar_compra", {
     p_payment: pagamento,
@@ -79,5 +104,5 @@ Deno.serve(async (req) => {
     console.error("registrar_compra:", error.message);
     return json(500, { erro: "banco" }); // a Wiapy tenta de novo
   }
-  return json(200, { ok: true, ...data });
+  return json(200, { ok: true, ...data, pacotes: extras });
 });
