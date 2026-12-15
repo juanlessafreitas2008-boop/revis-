@@ -1,0 +1,143 @@
+{
+ "id": "e06-anonovo-01",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Ano Novo",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Detetives do calendário: em que dia cai a data?",
+ "resumo": "As equipes resolvem missões de calendário usando a divisão por 7 com resto e os múltiplos para descobrir dias da semana.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF06MA03",
+  "EF06MA06"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A semana tem 7 dias, por isso os dias da semana se repetem de 7 em 7. Para descobrir o dia da semana daqui a muitos dias, dividimos o número de dias por 7 e olhamos o resto. Exemplo: um ano comum tem 365 dias, e 365 ÷ 7 dá 52 com resto 1. São 52 semanas completas e mais 1 dia. Então, se o 1º de janeiro de um ano comum cair numa segunda-feira, o 1º de janeiro do ano seguinte cairá numa terça-feira."
+  },
+  {
+   "t": "lista",
+   "titulo": "Para lembrar",
+   "itens": [
+    "Ano comum: 365 dias. Ano bissexto: 366 dias, com 29 de fevereiro.",
+    "Em geral, os anos múltiplos de 4 são bissextos. Há exceções nos anos terminados em 00, como 1900, que não foi bissexto.",
+    "Andar 7 dias para a frente leva sempre ao mesmo dia da semana."
+   ]
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Detetives do calendário",
+   "itens": [
+    "Cada equipe recebe uma missão escrita num papel, por exemplo: descobrir em que dia da semana vai cair o aniversário de cada um no próximo ano.",
+    "Usem um calendário do ano atual (de parede, de celular ou desenhado) para achar o dia da semana de partida.",
+    "Contem quantos dias faltam, dividam por 7 e usem o resto para andar no calendário.",
+    "Confiram com uma tabela de 7 colunas (domingo a sábado), contando de 7 em 7.",
+    "Ganha a rodada a equipe que acertar e explicar a conta. Sozinho ou em família, faça as missões com o aniversário de cada pessoa da casa."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Calendário do ano atual",
+    "Papel e lápis",
+    "Régua para traçar a tabela"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto dá 365 ÷ 7? Escreva o quociente e o resto.",
+   "linha": true,
+   "resposta": "Quociente 52 e resto 1."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ano bissexto tem 366 dias. Quantas semanas completas ele tem e quantos dias sobram?",
+   "alternativas": [
+    "52 semanas e 1 dia",
+    "52 semanas e 2 dias",
+    "53 semanas",
+    "51 semanas e 9 dias"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Hoje é sexta-feira. Que dia da semana será daqui a 15 dias?",
+   "alternativas": [
+    "Sexta-feira",
+    "Quinta-feira",
+    "Sábado",
+    "Domingo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Hoje é quarta-feira. Que dia da semana será daqui a 100 dias?",
+   "linha": true,
+   "resposta": "Sexta-feira (100 ÷ 7 dá 14 e resto 2; quarta + 2 dias = sexta)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Suponha que o 1º de janeiro de um ano comum caia num domingo. Em que dia cairá o 1º de janeiro do ano seguinte?",
+   "alternativas": [
+    "Domingo",
+    "Segunda-feira",
+    "Terça-feira",
+    "Sábado"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A contagem regressiva para uma festa começou numa segunda-feira, 50 dias antes dela. Em que dia da semana será a festa?",
+   "alternativas": [
+    "Terça-feira",
+    "Segunda-feira",
+    "Quarta-feira",
+    "Domingo"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais destes anos são múltiplos de 4: 2028, 2030, 2032 e 2034?",
+   "linha": true,
+   "resposta": "2028 e 2032."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num ano comum, o 1º de janeiro e o 31 de dezembro caem no mesmo dia da semana. Explique por quê.",
+   "linhas": 2,
+   "resposta": "Porque do dia 1º de janeiro até o dia 31 de dezembro passam 364 dias, e 364 = 52 × 7, ou seja, semanas completas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um mês de 31 dias começa numa quinta-feira. Quantas quintas-feiras ele tem?",
+   "alternativas": [
+    "4",
+    "6",
+    "3",
+    "5"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Hoje é 14 de dezembro. Quantos dias faltam para o 1º de janeiro?",
+   "linha": true,
+   "resposta": "18 dias (17 dias até 31 de dezembro e mais 1)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Suponha que o dia 14 de dezembro seja uma segunda-feira. Em que dia da semana cairá o 1º de janeiro? Mostre a conta.",
+   "linhas": 2,
+   "resposta": "Sexta-feira. Faltam 18 dias, 18 ÷ 7 dá 2 com resto 4, e segunda + 4 dias = sexta."
+  }
+ ]
+}

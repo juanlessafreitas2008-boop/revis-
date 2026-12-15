@@ -1,0 +1,132 @@
+{
+ "id": "e08-ferias-10",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Oficina de reciclagem: caixas, volume e litros",
+ "resumo": "Transformar caixas de papelão em organizadores, medir suas dimensões e calcular volume e capacidade em litros.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF08MA21",
+  "EF08MA20"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O volume de um bloco retangular, como uma caixa, é o comprimento vezes a largura vezes a altura: V = c × l × a. Se as medidas estão em centímetros, o volume sai em centímetros cúbicos (cm³). Para passar para litros, lembre: 1 litro = 1 dm³ = 1 000 cm³, e 1 m³ = 1 000 litros. Exemplo: uma caixa de 20 cm por 10 cm por 15 cm tem volume 20 × 10 × 15 = 3 000 cm³, o que corresponde a 3 litros."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Oficina de organizadores reciclados",
+   "itens": [
+    "Junte caixas de papelão limpas de vários tamanhos (de sapato, de remédio, de leite lavada e aberta em cima).",
+    "Com uma régua, meça o comprimento, a largura e a altura de cada caixa em centímetros e anote numa tabela.",
+    "Calcule o volume de cada caixa em cm³ e transforme em litros.",
+    "Encape as caixas com papel reaproveitado e monte um organizador para lápis, livros ou brinquedos. Uma caixa de leite pode virar porta-lápis, com ajuda de um adulto para cortar.",
+    "Para conferir, encha uma caixa pequena com arroz ou areia e despeje num copo medidor ou numa garrafa de 1 litro.",
+    "Em grupo: cada equipe monta um organizador para a sala e apresenta as medidas. Sozinho ou em família: organize uma gaveta ou prateleira da casa com as caixas."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Caixas de papelão limpas",
+    "Régua ou fita métrica",
+    "Tesoura (com ajuda de um adulto)",
+    "Cola e papel reaproveitado para encapar",
+    "Arroz ou areia e um copo medidor (opcional)",
+    "Calculadora"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos cm³ há em 1 litro?",
+   "alternativas": [
+    "10 cm³",
+    "100 cm³",
+    "1 000 cm³",
+    "10 000 cm³"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa mede 30 cm de comprimento, 20 cm de largura e 25 cm de altura. Qual é o volume em cm³ e em litros?",
+   "linha": true,
+   "resposta": "15 000 cm³, que correspondem a 15 litros (30 × 20 × 25 = 15 000)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa de remédio mede 8 cm × 5 cm × 20 cm. Qual é o volume dela?",
+   "alternativas": [
+    "33 cm³",
+    "800 cm³",
+    "80 cm³",
+    "8 000 cm³"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um aquário tem 40 cm de comprimento, 20 cm de largura e 30 cm de altura. Quantos litros ele comporta quando cheio?",
+   "alternativas": [
+    "24 litros",
+    "90 litros",
+    "240 litros",
+    "2,4 litros"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa d'água tem a forma de bloco retangular com 2 m de comprimento, 1,5 m de largura e 1 m de altura. Quantos litros cabem nela?",
+   "linha": true,
+   "resposta": "3 000 litros (2 × 1,5 × 1 = 3 m³)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos litros correspondem a 0,5 m³?",
+   "alternativas": [
+    "5 litros",
+    "50 litros",
+    "5 000 litros",
+    "500 litros"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos cubinhos de 1 cm³ cabem numa caixa de 12 cm × 8 cm × 6 cm?",
+   "linha": true,
+   "resposta": "576 cubinhos (12 × 8 × 6 = 576)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa tem fundo de 10 cm por 10 cm. Colocamos nela 2 litros de arroz, bem nivelado. Que altura o arroz vai atingir?",
+   "linhas": 2,
+   "resposta": "20 cm (2 litros = 2 000 cm³; 2 000 ÷ 100 = 20)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se dobrarmos o comprimento, a largura e a altura de uma caixa, o volume fica:",
+   "alternativas": [
+    "2 vezes maior",
+    "4 vezes maior",
+    "8 vezes maior",
+    "6 vezes maior"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Desenhe ou descreva o organizador que você montou: diga as medidas das caixas usadas e o volume de cada uma.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. As contas devem usar V = c × l × a."
+  }
+ ]
+}

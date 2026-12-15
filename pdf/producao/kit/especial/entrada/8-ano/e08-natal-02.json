@@ -1,0 +1,174 @@
+{
+ "id": "e08-natal-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Ceia solidária: orçamento com porcentagens",
+ "resumo": "Em grupos, a turma monta uma ceia solidária com orçamento fixo e calcula descontos, aumentos e a porcentagem do dinheiro usado.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF08MA04"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Porcentagem é uma razão com denominador 100: 15% quer dizer 15 em cada 100. Para calcular uma porcentagem de um valor, transformamos em decimal e multiplicamos: 15% de 80 é 0,15 × 80 = 12. Em um desconto, pagamos o que sobra: com 10% de desconto, pagamos 90% do preço. Exemplo: um pacote de arroz de R$ 20,00 com 10% de desconto sai por 0,90 × 20 = R$ 18,00. Em um aumento de 5%, pagamos 105%, ou seja, multiplicamos por 1,05."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Ceia solidária com orçamento",
+   "itens": [
+    "Formem grupos de 4. Cada grupo tem R$ 200,00 para montar uma ceia solidária, que pode ser dividida entre os participantes ou doada. Sozinho ou em família, monte o orçamento com quem mora com você.",
+    "Usem a tabela do mercado imaginário e escolham os itens, anotando quantidade e preço.",
+    "Calculem o preço de cada item com o desconto indicado e somem o total.",
+    "Descubram quanto sobrou e que porcentagem do orçamento foi usada.",
+    "Apresentem a ceia para a turma e expliquem as escolhas. O grupo que montar a ceia mais completa sem passar do orçamento ganha um aplauso coletivo."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel e lápis",
+    "Calculadora (opcional, só para conferir)",
+    "Tabela de preços do mercado imaginário"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Mercado imaginário (preços inventados)",
+   "cab": [
+    "Item",
+    "Preço",
+    "Promoção"
+   ],
+   "linhas": [
+    [
+     "Arroz, pacote de 5 kg",
+     "R$ 25,00",
+     "10% de desconto"
+    ],
+    [
+     "Feijão, pacote de 1 kg",
+     "R$ 8,00",
+     "Sem desconto"
+    ],
+    [
+     "Frango inteiro",
+     "R$ 30,00",
+     "20% de desconto"
+    ],
+    [
+     "Kit de frutas para salada",
+     "R$ 40,00",
+     "25% de desconto"
+    ],
+    [
+     "Panetone",
+     "R$ 18,00",
+     "15% de desconto"
+    ],
+    [
+     "Suco, 1 litro",
+     "R$ 7,50",
+     "Sem desconto"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 10% de R$ 25,00?",
+   "alternativas": [
+    "R$ 2,50",
+    "R$ 25,00",
+    "R$ 0,25",
+    "R$ 10,00"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o preço do frango com 20% de desconto?",
+   "linha": true,
+   "resposta": "R$ 24,00 (0,80 × 30 = 24)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o preço do kit de frutas com 25% de desconto?",
+   "alternativas": [
+    "R$ 15,00",
+    "R$ 30,00",
+    "R$ 35,00",
+    "R$ 10,00"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o novo preço do panetone com 15% de desconto?",
+   "linha": true,
+   "resposta": "R$ 15,30 (0,85 × 18 = 15,30)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto custam juntos o arroz, o frango e o kit de frutas, todos com desconto?",
+   "linha": true,
+   "resposta": "R$ 76,50 (22,50 + 24,00 + 30,00)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um grupo gastou R$ 150,00 do orçamento de R$ 200,00. Que porcentagem do orçamento foi usada?",
+   "alternativas": [
+    "50%",
+    "25%",
+    "75%",
+    "150%"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em janeiro, o feijão vai subir 5%. Qual será o novo preço?",
+   "alternativas": [
+    "R$ 8,05",
+    "R$ 8,40",
+    "R$ 13,00",
+    "R$ 8,50"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma turma arrecadou 120 kg de alimentos, e 35% eram arroz. Quantos quilos de arroz foram arrecadados?",
+   "alternativas": [
+    "35 kg",
+    "4,2 kg",
+    "85 kg",
+    "42 kg"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma família quer gastar no máximo 30% de R$ 200,00 com sobremesas. Qual é esse limite?",
+   "linha": true,
+   "resposta": "R$ 60,00"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um desconto de 20% seguido de outro de 10% é igual a um desconto de 30%? Teste com o frango, que custa R$ 30,00.",
+   "linhas": 3,
+   "resposta": "Não. 30 × 0,80 = 24 e 24 × 0,90 = 21,60. Com 30% de desconto, seria 30 × 0,70 = 21,00. Os dois descontos seguidos equivalem a 28%."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Monte a sua ceia com pelo menos 4 itens da tabela, calcule o total com os descontos e diga quanto sobra dos R$ 200,00.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: arroz (22,50) + feijão (8,00) + frango (24,00) + panetone (15,30) = R$ 69,80; sobram R$ 130,20."
+  }
+ ]
+}

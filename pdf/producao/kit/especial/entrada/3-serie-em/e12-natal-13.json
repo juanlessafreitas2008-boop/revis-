@@ -1,0 +1,184 @@
+{
+ "id": "e12-natal-13",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Amigo oculto: qual a chance de tirar o próprio nome?",
+ "resumo": "Simular sorteios de amigo oculto e calcular, com permutações e contagem, a probabilidade de ninguém tirar o próprio nome.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EM13MAT310",
+  "EM13MAT311"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Num sorteio de amigo oculto com n pessoas, cada resultado é uma permutação dos n nomes: há n! sorteios possíveis. O sorteio dá certo quando ninguém tira o próprio nome; esses arranjos se chamam permutações caóticas. Exemplo com 3 pessoas, Ana, Bia e Caio: há 3! = 6 sorteios, mas só 2 dão certo. No primeiro, Ana tira Bia, Bia tira Caio e Caio tira Ana. No segundo, Ana tira Caio, Caio tira Bia e Bia tira Ana. A probabilidade de dar certo é 2 ÷ 6 = 1/3."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Amigo oculto dos papeizinhos",
+   "itens": [
+    "Em grupos de 4, escrevam os nomes dos integrantes em 4 papeizinhos iguais e dobrem.",
+    "Façam 20 sorteios: cada pessoa tira um papel, todos abrem juntos e anotam se alguém tirou o próprio nome. Depois, os papéis voltam e são misturados de novo.",
+    "Registrem numa tabela quantos sorteios deram certo (ninguém tirou o próprio nome) e quantos teriam de ser refeitos.",
+    "Juntem os resultados de todos os grupos e calculem a frequência relativa dos sorteios que deram certo. Comparem com a probabilidade teórica, 9/24 = 37,5%.",
+    "Discutam: por que o resultado da turma toda fica mais perto do valor teórico do que o resultado de um único grupo?",
+    "Sozinho ou em família: use 4 cartas numeradas de 1 a 4. Embaralhe, vire uma a uma nas posições 1, 2, 3 e 4 e conte, em 20 tentativas, quantas vezes nenhuma carta caiu na posição do próprio número."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papeizinhos",
+    "Lápis e caderno",
+    "Saquinho ou boné para o sorteio",
+    "4 cartas ou papéis numerados de 1 a 4 (versão em casa)",
+    "Calculadora"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Sorteios possíveis e sorteios que dão certo",
+   "cab": [
+    "Pessoas (n)",
+    "Sorteios possíveis (n!)",
+    "Ninguém tira o próprio nome",
+    "Probabilidade de dar certo"
+   ],
+   "linhas": [
+    [
+     "2",
+     "2",
+     "1",
+     "50%"
+    ],
+    [
+     "3",
+     "6",
+     "2",
+     "Cerca de 33,3%"
+    ],
+    [
+     "4",
+     "24",
+     "9",
+     "37,5%"
+    ],
+    [
+     "5",
+     "120",
+     "44",
+     "Cerca de 36,7%"
+    ],
+    [
+     "6",
+     "720",
+     "265",
+     "Cerca de 36,8%"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "De quantas maneiras diferentes pode sair um sorteio entre 4 pessoas, sem nenhuma restrição?",
+   "alternativas": [
+    "4",
+    "16",
+    "24",
+    "256"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num grupo de 4 pessoas, qual é a probabilidade de uma pessoa específica tirar o próprio nome?",
+   "alternativas": [
+    "1/2",
+    "1/4",
+    "1/3",
+    "1/24"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 4 pessoas, qual é a probabilidade de pelo menos uma pessoa tirar o próprio nome?",
+   "linha": true,
+   "resposta": "15/24 = 5/8 = 62,5% (1 - 9/24)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 3 pessoas, qual é a probabilidade de o sorteio dar certo logo na primeira vez?",
+   "alternativas": [
+    "1/3",
+    "1/2",
+    "2/3",
+    "1/6"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um grupo fez 20 sorteios com 4 pessoas e 8 deram certo. Qual foi a frequência relativa de sorteios certos?",
+   "linha": true,
+   "resposta": "8/20 = 40%."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela, à medida que o número de pessoas aumenta, a probabilidade de o sorteio dar certo:",
+   "alternativas": [
+    "Cai até zero",
+    "Sobe até 100%",
+    "Fica perto de 36,8%",
+    "Fica sempre em 50%"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois sorteios independentes com 4 pessoas são feitos em turmas diferentes. Qual é a probabilidade de os dois darem certo de primeira?",
+   "linha": true,
+   "resposta": "(3/8) × (3/8) = 9/64, cerca de 14,1%."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cada participante vai escolher 3 itens diferentes numa lista de 7 sugestões de presente, sem importar a ordem. Quantas escolhas são possíveis?",
+   "alternativas": [
+    "21",
+    "35",
+    "210",
+    "343"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa turma de 10 pessoas, cada uma cumprimenta todas as outras uma única vez na revelação do amigo oculto. Quantos cumprimentos acontecem?",
+   "alternativas": [
+    "45",
+    "90",
+    "100",
+    "20"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o resultado da turma toda costuma ficar mais perto de 37,5% do que o resultado de um só grupo?",
+   "linhas": 2,
+   "resposta": "Pela lei dos grandes números: quanto mais vezes o experimento é repetido, mais a frequência relativa tende a se aproximar da probabilidade teórica."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 4 pessoas (A, B, C e D), escreva 3 dos 9 sorteios que dão certo, dizendo quem cada um tirou.",
+   "linhas": 3,
+   "resposta": "Exemplos: A tira B, B tira A, C tira D, D tira C; A tira B, B tira C, C tira D, D tira A; A tira C, C tira A, B tira D, D tira B. Há outros: qualquer sorteio em que ninguém tire o próprio nome."
+  }
+ ]
+}

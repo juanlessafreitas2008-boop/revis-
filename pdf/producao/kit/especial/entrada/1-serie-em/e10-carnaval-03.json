@@ -1,0 +1,131 @@
+{
+ "id": "e10-carnaval-03",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Carnaval",
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 1ª série EM",
+ "titulo": "Física: som, frequência e ritmo no batuque de sucata",
+ "resumo": "Construir instrumentos de sucata para um batuque de Carnaval e estudar período, frequência, comprimento de onda e altura do som.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13CNT301"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O som é uma onda mecânica: precisa de um meio, como o ar, para se propagar. Toda onda tem frequência (quantas vibrações por segundo, medida em hertz, Hz) e período (tempo de uma vibração), com T = 1 / f. A frequência define a altura do som: alta frequência é som agudo, baixa frequência é som grave. A velocidade da onda é v = λ · f, em que λ é o comprimento de onda. No ar, o som anda cerca de 340 m/s. Exemplo: um som de 170 Hz tem λ = 340 / 170 = 2 m."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Batuque de sucata",
+   "itens": [
+    "Construam instrumentos: tambor de lata ou balde com bexiga esticada, chocalho de garrafa com grãos, e garrafas de vidro com quantidades diferentes de água.",
+    "Testem a altura do som: soprem na boca de cada garrafa e depois batam nelas de leve com uma colher. Anotem qual fica mais grave e qual fica mais aguda em cada caso.",
+    "Estiquem mais ou menos a bexiga do tambor e comparem o som.",
+    "Em grupo: combinem um ritmo de 120 batidas por minuto (2 por segundo). O tambor grave toca a cada 4 batidas e o chocalho a cada 3. Contem em quantas batidas os dois coincidem.",
+    "Sozinho ou em família: monte 2 instrumentos e convide alguém da casa para tocar o ritmo com você, contando as batidas em voz alta.",
+    "Para terminar, apresentem o batuque com um refrão de Carnaval inventado pela turma."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Latas ou baldes",
+    "Bexigas e elásticos",
+    "Garrafas com tampa e grãos (arroz, feijão)",
+    "Garrafas de vidro iguais e água",
+    "Colher",
+    "Relógio para marcar o tempo"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "No ritmo de 120 batidas por minuto, qual é a frequência das batidas?",
+   "alternativas": [
+    "120 Hz",
+    "60 Hz",
+    "2 Hz",
+    "0,5 Hz"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o período entre duas batidas nesse ritmo?",
+   "linha": true,
+   "resposta": "0,5 s (T = 1 / 2)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O tambor grave toca a cada 4 batidas e o chocalho a cada 3. De quantas em quantas batidas os dois tocam juntos?",
+   "alternativas": [
+    "7",
+    "12",
+    "3",
+    "24"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto tempo, em segundos, separa duas coincidências do tambor e do chocalho, a 120 batidas por minuto?",
+   "linha": true,
+   "resposta": "6 s (12 batidas · 0,5 s)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o comprimento de onda de um som de 680 Hz no ar (v = 340 m/s)?",
+   "alternativas": [
+    "2 m",
+    "0,5 m",
+    "1 m",
+    "340 m"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao esticar mais a bexiga do tambor, o som fica:",
+   "alternativas": [
+    "mais grave, porque a frequência diminui",
+    "mais agudo, porque a frequência aumenta",
+    "igual, porque só muda o volume",
+    "mudo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao soprar na boca das garrafas, a garrafa com mais água (menos ar dentro) dá um som:",
+   "alternativas": [
+    "mais grave",
+    "igual ao das outras",
+    "mais agudo",
+    "sem altura definida"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O som se propaga no vácuo? Justifique.",
+   "linha": true,
+   "resposta": "Não. O som é uma onda mecânica e precisa de um meio material, como o ar, para se propagar."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um eco é ouvido 0,1 s depois da batida no tambor. Qual é a distância até a parede que refletiu o som? (v = 340 m/s)",
+   "linhas": 3,
+   "resposta": "17 m. O som vai e volta: percorre 340 · 0,1 = 34 m, então a parede está a 34 / 2 = 17 m."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique a diferença entre a altura e a intensidade (volume) de um som, usando o batuque como exemplo.",
+   "linhas": 3,
+   "resposta": "A altura depende da frequência (grave ou agudo), como as garrafas com quantidades diferentes de água. A intensidade depende da energia da onda (forte ou fraco), como bater com mais ou menos força no mesmo tambor."
+  }
+ ]
+}

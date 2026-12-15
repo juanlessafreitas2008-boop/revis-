@@ -1,0 +1,138 @@
+{
+ "id": "e12-carnaval-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Carnaval",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Máscaras de Carnaval: simetria, reflexão e homotetia",
+ "resumo": "Criar máscaras de papel usando reflexão, rotação, translação e ampliação, e calcular as mudanças de medida e de área.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13MAT105"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma isometria muda a posição de uma figura sem mudar sua forma nem seu tamanho: translação (deslizar), rotação (girar) e reflexão (espelhar em relação a um eixo). Uma máscara costuma ter simetria de reflexão: o lado esquerdo é o reflexo do direito. Já a homotetia amplia ou reduz a figura numa razão k. Exemplo: ampliando o molde da máscara com k = 2, cada medida dobra e a área fica k² = 4 vezes maior; o buraco de um olho com 3 cm passa a ter 6 cm."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: máscaras com simetria",
+   "itens": [
+    "Dobre uma folha ao meio, desenhe metade da máscara encostada na dobra, recorte com a folha dobrada e abra: a dobra é o eixo de simetria.",
+    "Coloque a máscara sobre papel quadriculado, com o eixo de simetria no eixo y, marque as coordenadas de alguns pontos de um lado e encontre os pontos refletidos.",
+    "Crie enfeites com rotação (uma estrela girada de 90° em 90°) e translação (uma faixa de losangos repetidos).",
+    "Amplie o molde com razão 2 para fazer uma máscara maior ou um cartaz.",
+    "Decore com sucata (tampinhas, papel colorido, retalhos) mantendo a simetria.",
+    "Em grupo, façam um desfile de máscaras em que cada um explica as transformações usadas. Sozinho, apresente para a família."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel-cartão ou caixa de cereal",
+    "Papel quadriculado",
+    "Tesoura sem ponta",
+    "Cola",
+    "Elástico ou palito",
+    "Régua",
+    "Sucata para enfeitar"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na máscara feita com a folha dobrada, a dobra representa:",
+   "alternativas": [
+    "o centro de uma rotação de 45°",
+    "o vetor de uma translação",
+    "o eixo de simetria",
+    "a razão de uma homotetia"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com o eixo y como eixo de simetria, qual é o reflexo do ponto (4, 3)?",
+   "linha": true,
+   "resposta": "(-4, 3)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o reflexo do ponto (-2, 5) em relação ao eixo y?",
+   "alternativas": [
+    "(2, 5)",
+    "(-2, -5)",
+    "(2, -5)",
+    "(5, -2)"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma estrela girada de 90° em 90° volta à posição inicial depois de quantas rotações?",
+   "alternativas": [
+    "2",
+    "3",
+    "4",
+    "90"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa translação pelo vetor (5, 0), para onde vai o ponto (1, 2)?",
+   "linha": true,
+   "resposta": "(6, 2)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ampliando o molde com razão k = 3, a área da máscara fica:",
+   "alternativas": [
+    "3 vezes maior",
+    "6 vezes maior",
+    "27 vezes maior",
+    "9 vezes maior"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O molde original tem 150 cm² de área. Qual é a área do molde ampliado com k = 2?",
+   "linha": true,
+   "resposta": "600 cm² (150 × 4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual transformação NÃO é uma isometria?",
+   "alternativas": [
+    "Translação",
+    "Homotetia de razão 2",
+    "Rotação",
+    "Reflexão"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A máscara ampliada com k = 2 tem 36 cm de largura. Qual era a largura do molde original?",
+   "linha": true,
+   "resposta": "18 cm."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a reflexão é a transformação mais usada no desenho de máscaras?",
+   "linhas": 2,
+   "resposta": "Porque o rosto humano é aproximadamente simétrico em relação a um eixo vertical; a reflexão deixa os dois lados da máscara iguais e ajustados ao rosto."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descreva as transformações que você usou na sua máscara e onde elas aparecem.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal."
+  }
+ ]
+}

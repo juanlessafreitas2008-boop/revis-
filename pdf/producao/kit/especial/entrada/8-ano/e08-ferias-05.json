@@ -1,0 +1,151 @@
+{
+ "id": "e08-ferias-05",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Olimpíada de jogos de rua: média, moda e mediana",
+ "resumo": "Organizar uma olimpíada de jogos de rua, registrar os resultados e calcular média, moda e mediana de cada prova.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EF08MA25"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Média, moda e mediana resumem um conjunto de dados. A média é a soma dos valores dividida pela quantidade de valores. A moda é o valor que mais aparece. A mediana é o valor do meio quando os dados estão em ordem; se a quantidade for par, é a média dos dois valores do meio. Exemplo: saltos de corda 12, 15, 9, 15, 20, 11 e 16. Soma 98, média 98 ÷ 7 = 14. Moda: 15. Em ordem: 9, 11, 12, 15, 15, 16, 20; a mediana é 15."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Olimpíada de jogos de rua",
+   "itens": [
+    "Montem três estações: pular corda por 30 segundos, amarelinha cronometrada e arremesso de tampinhas numa lata (10 tentativas). Escolham um lugar seguro, longe de carros.",
+    "Cada participante passa pelas três estações. Um juiz conta os saltos, outro cronometra a amarelinha e outro conta os acertos na lata.",
+    "Anotem todos os resultados numa tabela, uma coluna para cada prova.",
+    "Coloquem os dados de cada prova em ordem e calculem a média, a moda e a mediana.",
+    "Em grupo: comparem as provas e discutam qual medida representa melhor a turma. Sozinho ou em família: faça cada prova 5 vezes e calcule as medidas dos seus próprios resultados."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Corda",
+    "Giz para desenhar a amarelinha",
+    "Cronômetro ou celular",
+    "Lata vazia e 10 tampinhas",
+    "Papel, lápis e calculadora"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Resultados de uma turma (dados inventados)",
+   "cab": [
+    "Prova",
+    "Resultados"
+   ],
+   "linhas": [
+    [
+     "Saltos de corda em 30 s",
+     "12, 15, 9, 15, 20, 11, 16"
+    ],
+    [
+     "Tempo na amarelinha (segundos)",
+     "18, 22, 20, 26, 19, 21"
+    ],
+    [
+     "Acertos na lata (em 10)",
+     "3, 5, 5, 7, 4, 5, 8, 3"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a média dos saltos de corda da tabela?",
+   "alternativas": [
+    "15",
+    "14",
+    "98",
+    "12"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a moda dos acertos na lata?",
+   "alternativas": [
+    "3",
+    "4",
+    "5",
+    "8"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a média dos tempos na amarelinha?",
+   "linha": true,
+   "resposta": "21 segundos (126 ÷ 6 = 21)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a mediana dos tempos na amarelinha?",
+   "alternativas": [
+    "20 segundos",
+    "21 segundos",
+    "22 segundos",
+    "20,5 segundos"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a média dos acertos na lata?",
+   "linha": true,
+   "resposta": "5 acertos (40 ÷ 8 = 5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a mediana dos acertos na lata?",
+   "linha": true,
+   "resposta": "5 (em ordem: 3, 3, 4, 5, 5, 5, 7, 8; média de 5 e 5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um novo participante deu 50 saltos de corda. Com ele, a média dos saltos passa a ser 18,5 e a mediana fica em 15. Qual das duas medidas representa melhor a maioria da turma? Por quê?",
+   "linhas": 3,
+   "resposta": "A mediana, porque o valor muito alto (50) puxou a média para cima, enquanto a mediana continua mostrando o valor do meio."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na prova de amarelinha, quem faz o menor tempo é o melhor. Uma jogadora fez 19 segundos. Ela ficou:",
+   "alternativas": [
+    "abaixo da média, com um bom resultado",
+    "acima da média, com o pior resultado",
+    "exatamente na média",
+    "na moda"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual situação a moda é a medida mais útil?",
+   "alternativas": [
+    "Para saber a altura média da turma",
+    "Para saber o tamanho de camiseta mais pedido para o uniforme da olimpíada",
+    "Para saber o tempo total gasto",
+    "Para somar os pontos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Registre os seus resultados (ou os da sua equipe) numa prova da olimpíada e calcule a média, a moda e a mediana.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. As contas devem seguir as definições de média, moda e mediana."
+  }
+ ]
+}

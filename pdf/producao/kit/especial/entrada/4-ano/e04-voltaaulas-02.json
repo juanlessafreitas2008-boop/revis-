@@ -1,0 +1,172 @@
+{
+ "id": "e04-voltaaulas-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Volta às aulas",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Detetives da medida no material escolar",
+ "resumo": "Estimar e medir o material escolar com régua e barbante, comparar resultados e calcular perímetros.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF04MA20"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para medir comprimentos usamos o centímetro (cm) e o metro (m). Um metro tem 100 centímetros. Antes de medir, podemos estimar, isto é, dar um palpite. Depois conferimos com a régua, sempre começando no zero. O perímetro é a medida do contorno de uma figura: somamos todos os lados. Exemplo: a capa de um caderno mede 20 cm por 28 cm. O perímetro é 20 + 28 + 20 + 28 = 96 cm."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Detetives da medida",
+   "itens": [
+    "Cada detetive escolhe 5 objetos do material escolar, como lápis, borracha, caderno, régua e estojo.",
+    "Antes de medir, escreva no quadro sua estimativa do comprimento de cada objeto, em centímetros.",
+    "Meça cada objeto com a régua, começando no zero, e anote a medida real.",
+    "Calcule a diferença entre a estimativa e a medida. Quem ficar mais perto ganha 1 ponto em cada objeto.",
+    "Use um barbante para contornar a capa do caderno e o tampo da mesa. Depois estique o barbante na régua ou na fita métrica para achar o perímetro.",
+    "Em grupo, façam rodadas e somem os pontos. Em casa, desafie a família com objetos da cozinha e da sala."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Régua de 30 cm",
+    "Fita métrica (se houver)",
+    "Barbante",
+    "Material escolar",
+    "Lápis e papel para o quadro"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Quadro de um detetive",
+   "cab": [
+    "Objeto",
+    "Estimativa",
+    "Medida real"
+   ],
+   "linhas": [
+    [
+     "Lápis",
+     "15 cm",
+     "18 cm"
+    ],
+    [
+     "Borracha",
+     "4 cm",
+     "5 cm"
+    ],
+    [
+     "Caderno (comprimento)",
+     "25 cm",
+     "28 cm"
+    ],
+    [
+     "Régua",
+     "30 cm",
+     "30 cm"
+    ],
+    [
+     "Estojo",
+     "22 cm",
+     "20 cm"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos centímetros tem 1 metro?",
+   "alternativas": [
+    "10 cm",
+    "1 000 cm",
+    "100 cm",
+    "50 cm"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "No quadro do detetive, qual foi a diferença entre a estimativa e a medida do lápis?",
+   "linha": true,
+   "resposta": "3 cm (18 - 15)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual estimativa ficou exatamente igual à medida real?",
+   "alternativas": [
+    "A da régua",
+    "A do lápis",
+    "A do estojo",
+    "A da borracha"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "A estimativa do estojo ficou maior ou menor que a medida real? Quanto?",
+   "linhas": 2,
+   "resposta": "Ficou maior, 2 cm a mais (22 - 20)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Tirando a régua, qual objeto teve a estimativa mais perto da medida real?",
+   "linha": true,
+   "resposta": "A borracha, com diferença de 1 cm."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao medir com a régua, de onde devemos começar?",
+   "alternativas": [
+    "Do número 1",
+    "Do número 10",
+    "Do meio da régua",
+    "Do zero"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o perímetro de uma capa de caderno que mede 20 cm por 28 cm?",
+   "alternativas": [
+    "48 cm",
+    "96 cm",
+    "56 cm",
+    "560 cm"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O tampo de uma mesa retangular mede 60 cm por 40 cm. Qual é o seu perímetro?",
+   "linha": true,
+   "resposta": "200 cm (60 + 40 + 60 + 40), ou seja, 2 metros."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual unidade é a melhor para medir o comprimento da sala de aula?",
+   "alternativas": [
+    "Metro",
+    "Centímetro",
+    "Quilograma",
+    "Litro"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Três lápis de 18 cm foram colocados em fila, um encostado no outro. Qual é o comprimento total?",
+   "linha": true,
+   "resposta": "54 cm (3 x 18)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o perímetro de um quadrado de papel com lados de 15 cm?",
+   "linha": true,
+   "resposta": "60 cm (4 x 15)."
+  }
+ ]
+}

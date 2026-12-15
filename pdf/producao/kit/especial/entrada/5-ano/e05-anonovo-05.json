@@ -1,0 +1,167 @@
+{
+ "id": "e05-anonovo-05",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Ano Novo",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Sorteio das metas: quais são as chances?",
+ "resumo": "Sortear papeizinhos de metas para o novo ano em um saquinho, listar os resultados possíveis e calcular a chance de cada um.",
+ "tipo": "explicacao",
+ "duracao": "40 min",
+ "bncc": [
+  "EF05MA22",
+  "EF05MA23"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando sorteamos um papel de dentro de um saquinho sem olhar, não sabemos o que vai sair: é um experimento aleatório. Podemos listar todos os resultados possíveis e, quando cada papel tem a mesma chance de sair, calcular a probabilidade. Exemplo: em um saquinho há 10 papeizinhos iguais, 3 com a meta LER e 7 com outras metas. A chance de sortear LER é de 3 em 10, ou 3/10. Se houvesse 5 papeizinhos LER entre os 10, a chance seria 5/10, ou seja, metade."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Sorteio das metas no saquinho",
+   "itens": [
+    "Recorte 12 papeizinhos do mesmo tamanho e escreva as metas conforme a tabela. Dobre todos do mesmo jeito.",
+    "Coloque os papeizinhos em um saquinho ou caixa e misture bem. Antes de sortear, cada pessoa diz qual meta acha que vai sair mais vezes e por quê.",
+    "Sorteie um papel sem olhar, marque a meta com um risquinho em uma tabela de contagem e devolva o papel ao saquinho.",
+    "Repitam até completar 24 sorteios. Em grupo, cada pessoa sorteia na sua vez. Sozinho ou em família, faça os 24 sorteios e anote.",
+    "Comparem: a meta com mais papeizinhos saiu mais vezes? Os resultados ficaram perto do que vocês previram?",
+    "No fim, cada pessoa escolhe uma meta de verdade para o seu ano e escreve em um papel para guardar."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel e tesoura sem ponta",
+    "Lápis",
+    "Saquinho de pano ou caixa",
+    "Folha para a tabela de contagem"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Papeizinhos do saquinho",
+   "cab": [
+    "Meta",
+    "Quantidade de papeizinhos"
+   ],
+   "linhas": [
+    [
+     "Ler um livro por mês",
+     "4"
+    ],
+    [
+     "Praticar um esporte",
+     "3"
+    ],
+    [
+     "Ajudar em casa",
+     "3"
+    ],
+    [
+     "Aprender a cozinhar",
+     "2"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos papeizinhos há no saquinho?",
+   "alternativas": [
+    "10",
+    "12",
+    "4",
+    "9"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são todos os resultados possíveis de um sorteio?",
+   "linhas": 2,
+   "resposta": "Ler um livro por mês, Praticar um esporte, Ajudar em casa e Aprender a cozinhar."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual meta tem mais chance de ser sorteada?",
+   "alternativas": [
+    "Praticar um esporte",
+    "Ajudar em casa",
+    "Ler um livro por mês",
+    "Aprender a cozinhar"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de sortear \"Aprender a cozinhar\"?",
+   "alternativas": [
+    "2/12",
+    "2/10",
+    "1/12",
+    "4/12"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de sortear \"Praticar um esporte\"? Escreva a fração.",
+   "linha": true,
+   "resposta": "3/12 (ou 1/4)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "\"Praticar um esporte\" e \"Ajudar em casa\" têm a mesma chance de sair?",
+   "alternativas": [
+    "Não, Praticar um esporte tem mais chance",
+    "Sim, porque as duas têm 3 papeizinhos",
+    "Não, Ajudar em casa tem mais chance",
+    "Não dá para saber"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "As quatro metas deste saquinho têm a mesma chance de ser sorteadas?",
+   "alternativas": [
+    "Sim, todas as metas têm a mesma chance",
+    "Sim, porque é um sorteio",
+    "Não, porque os papeizinhos são do mesmo tamanho",
+    "Não, porque as metas têm quantidades diferentes de papeizinhos"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de sortear uma meta que NÃO seja \"Ler um livro por mês\"?",
+   "linha": true,
+   "resposta": "8/12 (ou 2/3)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que você mudaria no saquinho para todas as metas terem a mesma chance?",
+   "linhas": 2,
+   "resposta": "Colocar a mesma quantidade de papeizinhos de cada meta, por exemplo, 3 de cada."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na dinâmica, por que devolvemos o papel ao saquinho depois de cada sorteio?",
+   "alternativas": [
+    "Para as chances continuarem as mesmas em todos os sorteios",
+    "Para terminar mais rápido",
+    "Para a meta preferida sair sempre",
+    "Porque o papel acaba"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em 24 sorteios, mais ou menos quantas vezes você espera que saia \"Ler um livro por mês\"? Explique.",
+   "linhas": 3,
+   "resposta": "Cerca de 8 vezes, porque 4 dos 12 papeizinhos são dessa meta, ou seja, 1/3, e 1/3 de 24 é 8. O resultado real pode variar um pouco."
+  }
+ ]
+}

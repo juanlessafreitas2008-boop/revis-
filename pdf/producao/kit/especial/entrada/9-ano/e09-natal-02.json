@@ -1,0 +1,169 @@
+{
+ "id": "e09-natal-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Ceia solidária: orçamento com descontos e aumentos",
+ "resumo": "As equipes montam o orçamento de uma ceia solidária e calculam descontos e aumentos sucessivos com fatores de multiplicação.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF09MA05"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando um preço sofre vários aumentos ou descontos seguidos, cada porcentagem vale sobre o valor que já mudou. O jeito mais rápido é usar fatores: aumento de 10% é multiplicar por 1,10; desconto de 10% é multiplicar por 0,90. Exemplo: um produto de R$ 50,00 sobe 10% e depois tem desconto de 10%. Conta: 50 × 1,10 × 0,90 = 49,50. O preço final é R$ 49,50, e não volta para R$ 50,00, porque o desconto foi calculado sobre um valor maior."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Ceia solidária com orçamento",
+   "itens": [
+    "Formem equipes de quatro pessoas. Cada equipe tem R$ 300,00 de mentirinha para montar uma ceia que seria doada. Em casa, faça com alguém da família.",
+    "Usem o quadro de preços abaixo e escrevam a lista de compras com quantidades e subtotais.",
+    "Cada equipe sorteia dois cartões de imprevisto que vocês mesmos escrevem, como \"o frango subiu 8%\" ou \"compra acima de R$ 200,00 tem 15% de desconto\".",
+    "Recalculem a lista usando fatores (1,08; 0,85 etc.) e confiram com a calculadora.",
+    "Cada equipe apresenta o total final. Vence quem servir mais pessoas sem passar de R$ 300,00 e com as contas certas.",
+    "Se a turma quiser fazer uma doação de verdade, combinem antes com a escola e com as famílias."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Quadro de preços (abaixo)",
+    "Papel para os cartões de imprevisto",
+    "Lápis e borracha",
+    "Calculadora (pode ser a do celular)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Preços inventados para a dinâmica",
+   "cab": [
+    "Produto",
+    "Preço"
+   ],
+   "linhas": [
+    [
+     "Kit de frango assado",
+     "R$ 40,00"
+    ],
+    [
+     "Arroz (pacote de 5 kg)",
+     "R$ 25,00"
+    ],
+    [
+     "Farofa pronta (500 g)",
+     "R$ 8,00"
+    ],
+    [
+     "Salada de frutas (1 kg)",
+     "R$ 12,00"
+    ],
+    [
+     "Panetone",
+     "R$ 18,00"
+    ],
+    [
+     "Suco (1 litro)",
+     "R$ 8,00"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O kit de frango custa R$ 40,00 e sofreu aumento de 8%. Qual é o novo preço?",
+   "linha": true,
+   "resposta": "R$ 43,20 (40 × 1,08 = 43,20)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual fator de multiplicação corresponde a um desconto de 15%?",
+   "alternativas": [
+    "1,15",
+    "0,15",
+    "0,85",
+    "0,815"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O panetone de R$ 18,00 teve aumento de 10% e, na semana seguinte, desconto de 10%. Qual é o preço final?",
+   "alternativas": [
+    "R$ 18,00",
+    "R$ 17,82",
+    "R$ 18,18",
+    "R$ 16,20"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma compra de R$ 240,00 ganhou desconto de 15%. Quanto a equipe pagou?",
+   "linha": true,
+   "resposta": "R$ 204,00 (240 × 0,85 = 204)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois descontos seguidos, de 10% e depois de 20%, equivalem a um único desconto de:",
+   "alternativas": [
+    "30%",
+    "28%",
+    "25%",
+    "72%"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O pacote de arroz passou de R$ 25,00 para R$ 27,00. Qual foi a taxa percentual de aumento?",
+   "linha": true,
+   "resposta": "8% (2 ÷ 25 = 0,08)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O suco de R$ 8,00 teve dois aumentos seguidos de 10%. Qual é o novo preço?",
+   "alternativas": [
+    "R$ 9,60",
+    "R$ 9,68",
+    "R$ 9,80",
+    "R$ 8,20"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma equipe comprou 2 kits de frango, 1 pacote de arroz, 2 farofas, 3 kg de salada de frutas, 2 panetones e 4 litros de suco. A compra passou de R$ 200,00 e ganhou 15% de desconto. Quanto a equipe pagou e quanto sobrou dos R$ 300,00?",
+   "linhas": 2,
+   "resposta": "Total sem desconto: 80 + 25 + 16 + 36 + 36 + 32 = R$ 225,00. Com desconto: 225 × 0,85 = R$ 191,25. Sobraram R$ 108,75."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um produto teve desconto de 20% e depois aumento de 20%. Em relação ao preço inicial, o preço final ficou:",
+   "alternativas": [
+    "igual",
+    "4% mais barato",
+    "4% mais caro",
+    "20% mais barato"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Depois de um desconto de 25%, uma travessa passou a custar R$ 36,00. Qual era o preço original?",
+   "linha": true,
+   "resposta": "R$ 48,00 (36 ÷ 0,75 = 48)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Monte uma lista para uma ceia de 10 pessoas com R$ 150,00, usando o quadro de preços e um imprevisto de aumento de 5% em um dos produtos. Mostre as contas.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se uma lista com quantidades e subtotais, o aumento aplicado com o fator 1,05 e um total de no máximo R$ 150,00."
+  }
+ ]
+}

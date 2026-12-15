@@ -1,0 +1,135 @@
+{
+ "id": "e09-ferias-08",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Feira de trocas com descontos sucessivos",
+ "resumo": "Montar uma feira de faz de conta e calcular aumentos e descontos aplicados um depois do outro.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF09MA05"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando aplicamos porcentagens uma depois da outra, multiplicamos pelos fatores. Desconto de 10% é multiplicar por 0,90; aumento de 20% é multiplicar por 1,20. Exemplo: um jogo usado custa R$ 80,00 e tem dois descontos sucessivos de 10%: 80 × 0,90 × 0,90 = 64,80. O desconto total foi de R$ 15,20, que é 19% de 80, e não 20%, porque o segundo desconto foi calculado sobre um valor que já era menor."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Feira de trocas com dinheiro de papel",
+   "itens": [
+    "Cada participante traz de 2 a 4 objetos que não usa mais (livros, gibis, jogos, brinquedos) ou faz cartões desenhados que representam objetos. A feira é de faz de conta: os objetos voltam para os donos no fim, a não ser que a família autorize a troca.",
+    "A turma faz notas de papel de 5, 10, 20 e 50 e coloca em cada objeto uma etiqueta com o preço.",
+    "Cada banca sorteia um cartão de promoção (\"10% de desconto\", \"mais 10% sobre o novo preço\", \"20% de aumento\" etc.) e refaz a etiqueta mostrando a conta.",
+    "Cada pessoa começa com 200 em dinheiro de papel e compra ou troca. Antes de pagar, quem compra confere o cálculo de quem vende.",
+    "No fim, cada um calcula quanto gastou e que porcentagem dos 200 usou.",
+    "Sozinho ou em família: monte uma lojinha com objetos da casa, sorteie os cartões de promoção e calcule os novos preços com alguém da família."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel para notas, etiquetas e cartões de promoção",
+    "Canetas",
+    "Objetos ou cartões de objetos",
+    "Calculadora (opcional)"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 10% de R$ 80,00?",
+   "alternativas": [
+    "R$ 0,80",
+    "R$ 8,00",
+    "R$ 18,00",
+    "R$ 72,00"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por qual número multiplicamos um preço para dar um desconto de 15%?",
+   "alternativas": [
+    "0,15",
+    "1,15",
+    "0,85",
+    "0,50"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um livro de R$ 45,00 teve aumento de 20%. Qual é o novo preço?",
+   "linha": true,
+   "resposta": "R$ 54,00 (45 × 1,20)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um jogo de R$ 100,00 teve aumento de 20% e, depois, desconto de 20%. Qual é o preço final?",
+   "alternativas": [
+    "R$ 96,00",
+    "R$ 100,00",
+    "R$ 104,00",
+    "R$ 80,00"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O preço de uma bola passou de R$ 50,00 para R$ 60,00. Qual foi a taxa de aumento?",
+   "linha": true,
+   "resposta": "20% (10 ÷ 50 = 0,20)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O preço de um gibi passou de R$ 40,00 para R$ 30,00. Qual foi a taxa de desconto?",
+   "linha": true,
+   "resposta": "25% (10 ÷ 40 = 0,25)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um patinete de R$ 200,00 tem duas ofertas. A: 30% de desconto de uma vez. B: 20% de desconto e, depois, mais 10% sobre o novo preço. Qual é melhor para quem compra?",
+   "alternativas": [
+    "Oferta B, porque dá R$ 144,00",
+    "As duas dão o mesmo preço",
+    "Oferta A, porque dá R$ 140,00",
+    "Nenhuma, as duas aumentam o preço"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um quebra-cabeça de R$ 120,00 está com 25% de desconto. Quanto custa?",
+   "linha": true,
+   "resposta": "R$ 90,00 (120 × 0,75)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois descontos sucessivos de 10% equivalem a um único desconto de:",
+   "alternativas": [
+    "21%",
+    "20%",
+    "10%",
+    "19%"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma família guarda R$ 300,00 numa aplicação que rende 2% ao mês, sempre sobre o valor do mês anterior. Quanto terá depois de 2 meses?",
+   "linha": true,
+   "resposta": "R$ 312,12 (300 × 1,02 × 1,02)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique, com suas palavras, por que um aumento de 20% seguido de um desconto de 20% não faz o preço voltar ao valor inicial.",
+   "linhas": 3,
+   "resposta": "O desconto de 20% é calculado sobre o preço já aumentado, que é maior. Por isso ele tira mais reais do que o aumento colocou, e o preço final fica menor que o inicial."
+  }
+ ]
+}

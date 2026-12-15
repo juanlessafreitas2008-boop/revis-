@@ -1,0 +1,199 @@
+{
+ "id": "e08-natal-14",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "8º ano",
+ "materia": "Português",
+ "faixa": "Português · 8º ano",
+ "titulo": "Jogo de cartas das palavras compostas",
+ "resumo": "A turma joga cartas feitas em casa para formar palavras compostas, classifica-as em justaposição ou aglutinação e decide quando usar hífen.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF08LP05"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Palavras compostas são formadas pela união de duas ou mais palavras. Na justaposição, as palavras se juntam sem perder sons: passatempo, girassol, guarda-chuva, pisca-pisca. Na aglutinação, pelo menos uma delas perde sons ou letras: planalto (plano + alto), aguardente (água + ardente). Sobre o hífen: muitos compostos o mantêm, como guarda-chuva, beija-flor e segunda-feira; outros se escrevem juntos, como girassol e pontapé; e locuções como fim de semana ficam sem hífen. Exemplo: pisca-pisca repete a palavra pisca e leva hífen."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Jogo de cartas feito em casa",
+   "itens": [
+    "Recortem 24 cartas. Em 12, escrevam os primeiros elementos: guarda, pisca, gira, beija, segunda, couve, plano, água, boca, passa, arco e ponta. Nas outras 12, os segundos: chuva, pisca, sol, flor, feira, flor, alto, ardente, aberto, tempo, íris e pé.",
+    "Embaralhem e espalhem as cartas viradas para baixo. Na sua vez, o jogador vira duas cartas; se elas formarem uma palavra composta, ele fica com o par.",
+    "Para valer, o jogador escreve a palavra do jeito certo, junta ou com hífen, e diz se é justaposição ou aglutinação. Se errar, devolve as cartas.",
+    "Ganha quem tiver mais pares. Em grupo, joguem de 3 a 4 pessoas. Sozinho ou em família, jogue contra alguém de casa ou tente formar todas as palavras contra o relógio.",
+    "No fim, cada um escreve uma mensagem de fim de ano usando pelo menos quatro palavras do jogo."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel-cartão ou caixas recicladas para as cartas",
+    "Tesoura",
+    "Canetas",
+    "Relógio (opcional)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Gabarito das cartas",
+   "cab": [
+    "Cartas",
+    "Palavra",
+    "Processo"
+   ],
+   "linhas": [
+    [
+     "guarda + chuva",
+     "guarda-chuva",
+     "justaposição"
+    ],
+    [
+     "pisca + pisca",
+     "pisca-pisca",
+     "justaposição (repetição)"
+    ],
+    [
+     "gira + sol",
+     "girassol",
+     "justaposição"
+    ],
+    [
+     "beija + flor",
+     "beija-flor",
+     "justaposição"
+    ],
+    [
+     "segunda + feira",
+     "segunda-feira",
+     "justaposição"
+    ],
+    [
+     "couve + flor",
+     "couve-flor",
+     "justaposição"
+    ],
+    [
+     "passa + tempo",
+     "passatempo",
+     "justaposição"
+    ],
+    [
+     "arco + íris",
+     "arco-íris",
+     "justaposição"
+    ],
+    [
+     "ponta + pé",
+     "pontapé",
+     "justaposição"
+    ],
+    [
+     "plano + alto",
+     "planalto",
+     "aglutinação"
+    ],
+    [
+     "água + ardente",
+     "aguardente",
+     "aglutinação"
+    ],
+    [
+     "boca + aberto",
+     "boquiaberto",
+     "aglutinação"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra foi formada por aglutinação?",
+   "alternativas": [
+    "girassol",
+    "planalto",
+    "guarda-chuva",
+    "passatempo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra se escreve com hífen?",
+   "alternativas": [
+    "girassol",
+    "pontapé",
+    "beija-flor",
+    "passatempo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "De quais palavras se formou aguardente?",
+   "linha": true,
+   "resposta": "De água e ardente."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em girassol, a letra s foi dobrada porque:",
+   "alternativas": [
+    "é uma regra do plural",
+    "o s caiu na junção das palavras",
+    "é um erro comum de escrita",
+    "um s sozinho entre vogais teria som de z, e o ss mantém o som de s"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva corretamente, com ou sem hífen: gira + sol e couve + flor.",
+   "linha": true,
+   "resposta": "girassol e couve-flor"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A palavra pisca-pisca foi formada:",
+   "alternativas": [
+    "por aglutinação, sem hífen",
+    "pela repetição de uma palavra, com hífen",
+    "pelo acréscimo de um prefixo",
+    "pelo acréscimo de um sufixo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas palavras teve sons alterados na junção: boquiaberto ou passatempo?",
+   "linha": true,
+   "resposta": "boquiaberto (boca + aberto: o a final de boca virou i)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na mensagem \"Que a sua segunda-feira seja leve e o seu fim de semana, divertido\", a palavra composta com hífen é:",
+   "alternativas": [
+    "leve",
+    "divertido",
+    "fim de semana",
+    "segunda-feira"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique a diferença entre justaposição e aglutinação e dê um exemplo de cada.",
+   "linhas": 3,
+   "resposta": "Na justaposição, as palavras se unem sem perder sons (ex.: passatempo, guarda-chuva). Na aglutinação, pelo menos uma perde sons ou letras (ex.: planalto, aguardente)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma mensagem de fim de ano com pelo menos quatro palavras compostas do jogo, com a grafia correta.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se o uso correto de quatro compostos, como girassol, pisca-pisca, arco-íris e passatempo."
+  }
+ ]
+}

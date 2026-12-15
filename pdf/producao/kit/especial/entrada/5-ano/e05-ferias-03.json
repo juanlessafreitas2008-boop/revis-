@@ -1,0 +1,169 @@
+{
+ "id": "e05-ferias-03",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "5º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 5º ano",
+ "titulo": "Copos ao sol: que cor esquenta mais?",
+ "resumo": "Fazer um experimento com copos de água ao sol e descobrir como a cor e o material mudam o aquecimento.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF05CI01"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando ficam ao sol, os objetos esquentam, mas não todos do mesmo jeito. Objetos escuros absorvem mais a luz do sol e esquentam mais; objetos claros refletem boa parte da luz e esquentam menos. Por isso, em dias quentes, roupas claras costumam ser mais frescas. O material também importa: o metal conduz bem o calor, e a madeira conduz pouco. Exemplo: no mesmo sol e pelo mesmo tempo, a lataria de um carro preto fica mais quente que a de um carro branco."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Experimento dos copos ao sol",
+   "itens": [
+    "Pegue dois copos iguais e coloque a mesma quantidade de água da torneira em cada um.",
+    "Embrulhe um copo com papel preto e o outro com papel branco, presos com fita.",
+    "Deixe os dois lado a lado em um lugar com sol, por 30 minutos.",
+    "Com ajuda de um adulto, compare a água dos dois copos: mergulhe um dedo em cada um ou use um termômetro, se tiver.",
+    "Em grupo: cada equipe testa outras cores (verde, amarelo, papel-alumínio) e anota tudo em uma tabela. Em casa: antes de começar, peça para cada pessoa da família adivinhar qual copo vai esquentar mais.",
+    "Registre o resultado e compare com o que você imaginou."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "2 copos iguais",
+    "Água",
+    "Papel preto e papel branco",
+    "Fita adesiva",
+    "Relógio",
+    "Termômetro (se tiver)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Resultado de uma turma (dados inventados para o exercício)",
+   "cab": [
+    "Cor do papel",
+    "Temperatura no começo",
+    "Depois de 30 minutos"
+   ],
+   "linhas": [
+    [
+     "Preto",
+     "25 °C",
+     "33 °C"
+    ],
+    [
+     "Branco",
+     "25 °C",
+     "28 °C"
+    ],
+    [
+     "Verde",
+     "25 °C",
+     "31 °C"
+    ],
+    [
+     "Papel-alumínio",
+     "25 °C",
+     "27 °C"
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Cuidados com o sol nas férias",
+   "paragrafos": [
+    "O sol forte pode queimar a pele e causar desidratação. Use protetor solar, chapéu ou boné, beba água várias vezes ao dia e prefira a sombra nas horas mais quentes, entre 10h e 16h."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "No experimento, qual copo tende a esquentar mais?",
+   "alternativas": [
+    "O do papel branco",
+    "O do papel preto",
+    "Os dois esquentam igual",
+    "Nenhum esquenta"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que as cores escuras esquentam mais ao sol?",
+   "alternativas": [
+    "Porque absorvem mais a luz do sol",
+    "Porque refletem toda a luz",
+    "Porque são mais pesadas",
+    "Porque têm menos água"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela, quantos graus a água do copo preto esquentou?",
+   "linha": true,
+   "resposta": "8 graus (33 - 25 = 8)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos graus a mais o copo preto esquentou em comparação com o branco?",
+   "linha": true,
+   "resposta": "5 graus (o preto esquentou 8 e o branco, 3)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que é importante colocar a mesma quantidade de água nos dois copos?",
+   "alternativas": [
+    "Para o copo ficar mais bonito",
+    "Para a água esquentar mais rápido",
+    "Para que só a cor do papel seja diferente e o teste seja justo",
+    "Porque a água pode acabar"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um dia muito quente, qual camiseta costuma ser mais fresca?",
+   "alternativas": [
+    "Preta",
+    "Azul-marinho",
+    "Marrom",
+    "Branca"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma colher de metal e uma de madeira ficaram dentro de uma tigela com água morna. Qual fica com o cabo mais quente?",
+   "alternativas": [
+    "A de madeira, porque é mais leve",
+    "A de metal, porque o metal conduz bem o calor",
+    "As duas ficam iguais",
+    "Nenhuma esquenta"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite dois cuidados com o sol nas férias.",
+   "linhas": 2,
+   "resposta": "Dois entre: usar protetor solar, usar chapéu ou boné, beber água, ficar na sombra, evitar o sol forte entre 10h e 16h."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Fernanda vai deixar uma garrafa de água no quintal. Para a água ficar menos quente, ela deve embrulhar a garrafa em pano preto ou branco? Explique.",
+   "linhas": 2,
+   "resposta": "Em pano branco, porque a cor clara reflete mais luz e esquenta menos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que outra pergunta você poderia testar com copos ao sol? Escreva a sua ideia.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplos: se o copo de vidro esquenta mais que o de plástico; se a água esquenta mais no sol ou na sombra."
+  }
+ ]
+}

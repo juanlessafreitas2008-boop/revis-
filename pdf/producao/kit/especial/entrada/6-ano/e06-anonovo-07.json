@@ -1,0 +1,162 @@
+{
+ "id": "e06-anonovo-07",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Ano Novo",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Sorteio dos desafios do ano: chances em frações",
+ "resumo": "A turma monta uma caixa de desafios para o novo ano, calcula probabilidades em fração, decimal e porcentagem e compara com os sorteios.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF06MA30"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Probabilidade mede a chance de um evento acontecer. Quando todos os resultados têm a mesma chance, calculamos: probabilidade = resultados favoráveis ÷ resultados possíveis. Ela pode ser escrita como fração, decimal ou porcentagem. Exemplo: numa caixa há 10 papeizinhos de desafios, e 3 são de leitura. A chance de sortear leitura é 3/10, que é 0,3 ou 30%. Quando repetimos o sorteio muitas vezes, a frequência observada costuma ficar perto da probabilidade calculada, mas nem sempre igual."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Papeizinhos da caixa",
+   "cab": [
+    "Tipo de desafio",
+    "Quantidade"
+   ],
+   "linhas": [
+    [
+     "Leitura",
+     "6"
+    ],
+    [
+     "Movimento",
+     "5"
+    ],
+    [
+     "Ajuda em casa",
+     "4"
+    ],
+    [
+     "Arte",
+     "3"
+    ],
+    [
+     "Ciência",
+     "2"
+    ],
+    [
+     "Total",
+     "20"
+    ]
+   ]
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Sorteio dos desafios do ano",
+   "itens": [
+    "Escrevam 20 papeizinhos de desafios para o novo ano, seguindo a tabela. Exemplos: \"Ler um conto\", \"Pular corda 5 minutos\", \"Arrumar a gaveta\", \"Desenhar a rua\", \"Plantar uma semente\".",
+    "Antes de sortear, calculem a probabilidade de cada tipo e anotem em fração, decimal e porcentagem.",
+    "Sorteiem 40 vezes, sempre devolvendo o papel à caixa e misturando. Marquem cada resultado com um risquinho.",
+    "Comparem a frequência de cada tipo com a probabilidade calculada. Ficaram parecidas?",
+    "Em grupo, cada uma de 4 equipes sorteia 10 vezes e a turma junta os resultados. Sozinho ou em família, revezem o sorteio, e cada pessoa cumpre um desafio sorteado na semana."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Caixa ou saquinho",
+    "20 papeizinhos do mesmo tamanho",
+    "Lápis",
+    "Caderno"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de sortear um desafio de leitura? Escreva a fração simplificada.",
+   "linha": true,
+   "resposta": "6/20 = 3/10."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de sortear um desafio de movimento, em porcentagem?",
+   "alternativas": [
+    "5%",
+    "20%",
+    "25%",
+    "50%"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de sortear um desafio de ciência, na forma decimal?",
+   "alternativas": [
+    "0,1",
+    "0,2",
+    "0,02",
+    "1,0"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual tipo de desafio tem a maior chance de ser sorteado?",
+   "linha": true,
+   "resposta": "Leitura."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de sortear arte ou ciência?",
+   "alternativas": [
+    "1/5",
+    "1/4",
+    "3/20",
+    "1/2"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de NÃO sortear um desafio de ajuda em casa? Escreva em fração e em porcentagem.",
+   "linha": true,
+   "resposta": "16/20 = 4/5 = 80%."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes eventos tem probabilidade 0 nesta caixa?",
+   "alternativas": [
+    "Sortear um desafio de leitura",
+    "Sortear um desafio de arte",
+    "Sortear qualquer desafio da caixa",
+    "Sortear um desafio de culinária"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em 40 sorteios com devolução, aproximadamente quantas vezes esperamos sortear leitura? Mostre a conta.",
+   "linhas": 2,
+   "resposta": "Cerca de 12 vezes, porque 3/10 de 40 é 40 ÷ 10 × 3 = 12."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma turma fez 40 sorteios e saiu leitura 14 vezes. Isso quer dizer que:",
+   "alternativas": [
+    "a conta da probabilidade estava errada",
+    "a frequência observada pode ficar um pouco diferente da probabilidade",
+    "a caixa tinha 14 papéis de leitura",
+    "leitura sempre sai mais que o esperado"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos papeizinhos de leitura seria preciso acrescentar à caixa para que a chance de sortear leitura fosse 1/2? Explique.",
+   "linhas": 2,
+   "resposta": "8 papeizinhos. A caixa ficaria com 14 de leitura num total de 28, e 14/28 = 1/2."
+  }
+ ]
+}

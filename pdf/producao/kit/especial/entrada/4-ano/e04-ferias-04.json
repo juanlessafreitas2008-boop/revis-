@@ -1,0 +1,164 @@
+{
+ "id": "e04-ferias-04",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "4º ano",
+ "materia": "Geografia",
+ "faixa": "Geografia · 4º ano",
+ "titulo": "Caça ao tesouro com a rosa dos ventos",
+ "resumo": "Esconder e procurar um tesouro seguindo pistas com os pontos cardeais e colaterais.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF04GE09"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Os pontos cardeais são norte, sul, leste e oeste. Entre eles ficam os pontos colaterais: nordeste (entre norte e leste), noroeste (entre norte e oeste), sudeste (entre sul e leste) e sudoeste (entre sul e oeste). A rosa dos ventos é o desenho que mostra essas direções. Exemplo: se uma pista diz \"Do portão, ande 4 passos para o norte e depois 3 passos para o leste\", você segue primeiro em direção ao norte e depois vira para o leste. Assim, qualquer pessoa chega ao mesmo lugar."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Caça ao tesouro dos pontos cardeais",
+   "itens": [
+    "Desenhem uma rosa dos ventos grande em papelão e coloquem no chão, com o N virado para o norte. Para achar o norte, usem uma bússola ou lembrem que o Sol nasce no leste.",
+    "Um grupo esconde o tesouro: uma caixinha com um bilhete ou uma prenda simples.",
+    "O mesmo grupo escreve de 4 a 6 pistas usando os pontos cardeais e colaterais e o número de passos, por exemplo: \"Ande 5 passos para o sudeste\".",
+    "Outro grupo começa no centro da rosa dos ventos, lê as pistas e tenta encontrar o tesouro. Depois os grupos trocam de papel.",
+    "Sozinho ou em família: um adulto esconde o tesouro em casa ou no quintal e escreve as pistas; você segue e depois inverte os papéis.",
+    "No fim, cada um desenha um mapa simples do caminho do tesouro, com a rosa dos ventos no canto."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papelão e caneta para a rosa dos ventos",
+    "Caixinha para o tesouro",
+    "Papel e lápis para as pistas",
+    "Bússola (se houver)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Mapa da praça do bairro (cada quadradinho é um lugar)",
+   "cab": [
+    "",
+    "Oeste",
+    "Centro",
+    "Leste"
+   ],
+   "linhas": [
+    [
+     "Norte",
+     "Quadra",
+     "Árvore grande",
+     "Banca de frutas"
+    ],
+    [
+     "Centro",
+     "Banheiro",
+     "Chafariz",
+     "Parquinho"
+    ],
+    [
+     "Sul",
+     "Horta",
+     "Banco",
+     "Portão"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são os quatro pontos cardeais?",
+   "alternativas": [
+    "Norte, sul, leste e oeste",
+    "Nordeste, noroeste, sudeste e sudoeste",
+    "Direita, esquerda, frente e trás",
+    "Em cima, embaixo, perto e longe"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mapa da praça, olhando a partir do chafariz, o parquinho fica a:",
+   "alternativas": [
+    "oeste",
+    "leste",
+    "norte",
+    "sul"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A partir do chafariz, para que direção fica a árvore grande?",
+   "linha": true,
+   "resposta": "Para o norte."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A partir do chafariz, a horta fica a:",
+   "alternativas": [
+    "nordeste",
+    "noroeste",
+    "sudeste",
+    "sudoeste"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "A partir do chafariz, qual lugar fica a nordeste?",
+   "linha": true,
+   "resposta": "A banca de frutas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Saindo do banco e andando para o norte, você chega:",
+   "alternativas": [
+    "ao portão",
+    "ao chafariz",
+    "à horta",
+    "à banca de frutas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual ponto colateral fica entre o norte e o oeste?",
+   "alternativas": [
+    "Nordeste",
+    "Sudoeste",
+    "Noroeste",
+    "Sudeste"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se você está de frente para o norte, suas costas estão voltadas para o:",
+   "alternativas": [
+    "sul",
+    "leste",
+    "oeste",
+    "norte"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma pista para ir do portão até a quadra usando pontos cardeais.",
+   "linhas": 2,
+   "resposta": "Exemplo: Do portão, ande para o oeste até a horta e depois para o norte até a quadra. (Também vale: siga para o noroeste, passando pelo chafariz.)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que é melhor usar os pontos cardeais do que \"direita\" e \"esquerda\" em um mapa?",
+   "linhas": 2,
+   "resposta": "Porque direita e esquerda mudam conforme a posição de cada pessoa, e os pontos cardeais são iguais para todos."
+  }
+ ]
+}

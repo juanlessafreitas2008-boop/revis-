@@ -1,0 +1,175 @@
+{
+ "id": "e03-anonovo-04",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Ano Novo",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Bingo dos números de quatro algarismos",
+ "resumo": "Jogar um bingo em que o número é cantado decomposto ou por extenso, para ler, escrever, decompor e comparar números até a unidade de milhar.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF03MA01",
+  "EF03MA02"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Os números com quatro algarismos têm unidade de milhar, centena, dezena e unidade. Exemplo: no número 2 357, o 2 vale 2 000 (duas unidades de milhar), o 3 vale 300, o 5 vale 50 e o 7 vale 7. Podemos decompor assim: 2 357 = 2 000 + 300 + 50 + 7. Lemos: dois mil, trezentos e cinquenta e sete. Os anos do calendário também são números de quatro algarismos: cada ano novo tem o número do ano anterior mais 1."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Bingo dos números grandes",
+   "itens": [
+    "Cada jogador desenha uma cartela com 9 quadradinhos, 3 por 3, e escreve nela 9 números diferentes entre 1 000 e 2 999.",
+    "O cantor do bingo prepara fichas com números entre 1 000 e 2 999. Ele não lê o número direto: lê a decomposição, como 2 000 + 400 + 30 + 5, ou o número por extenso.",
+    "Os jogadores descobrem o número e, se ele estiver na cartela, marcam com uma tampinha ou um grão de feijão.",
+    "Ganha quem completar primeiro uma linha e ler em voz alta os três números, dizendo o valor de cada algarismo.",
+    "Em grupo, troquem o cantor a cada rodada. Em família ou sozinho, cada pessoa sorteia fichas, escreve o número e confere depois com um adulto.",
+    "No fim, coloquem em ordem crescente os números marcados na cartela vencedora."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel e lápis",
+    "Tampinhas ou grãos de feijão",
+    "Saquinho para as fichas",
+    "Papel para as fichas do cantor"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Quadro de ordens",
+   "cab": [
+    "Número",
+    "Unidade de milhar",
+    "Centena",
+    "Dezena",
+    "Unidade"
+   ],
+   "linhas": [
+    [
+     "2 357",
+     "2",
+     "3",
+     "5",
+     "7"
+    ],
+    [
+     "1 904",
+     "1",
+     "9",
+     "0",
+     "4"
+    ],
+    [
+     "2 060",
+     "2",
+     "0",
+     "6",
+     "0"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o número: 1 000 + 600 + 20 + 8 =",
+   "linha": true,
+   "resposta": "1 628"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se lê o número 2 405?",
+   "alternativas": [
+    "Dois mil, quatrocentos e cinco",
+    "Duzentos e quarenta e cinco",
+    "Dois mil e quarenta e cinco",
+    "Vinte e quatro mil e cinco"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "No número 1 739, quanto vale o algarismo 7?",
+   "alternativas": [
+    "7",
+    "70",
+    "700",
+    "7 000"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Decomponha o número 2 916.",
+   "linha": true,
+   "resposta": "2 000 + 900 + 10 + 6"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes números é o maior?",
+   "alternativas": [
+    "1 999",
+    "2 010",
+    "1 890",
+    "2 001"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O cantor disse: dois mil e sessenta. Qual número o jogador deve marcar?",
+   "alternativas": [
+    "2 600",
+    "2 006",
+    "260",
+    "2 060"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Coloque em ordem crescente: 2 103, 1 987, 2 031, 1 899.",
+   "linhas": 2,
+   "resposta": "1 899, 1 987, 2 031, 2 103"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ano tem o número 2 038. Qual é o número do ano seguinte?",
+   "alternativas": [
+    "2 037",
+    "2 039",
+    "2 048",
+    "3 038"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o algarismo das dezenas no número 2 584?",
+   "linha": true,
+   "resposta": "8"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual decomposição representa o número 1 307?",
+   "alternativas": [
+    "1 000 + 300 + 7",
+    "1 000 + 30 + 7",
+    "100 + 300 + 7",
+    "1 000 + 300 + 70"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando os algarismos 2, 9, 0 e 5, sem repetir, escreva o maior e o menor número de quatro algarismos que dá para formar.",
+   "linhas": 2,
+   "resposta": "Maior: 9 520. Menor: 2 059 (o zero não pode ficar na frente)."
+  }
+ ]
+}

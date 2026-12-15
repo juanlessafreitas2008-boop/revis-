@@ -1,0 +1,171 @@
+{
+ "id": "e10-ferias-03",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 1ª série EM",
+ "titulo": "Física: diário de observação do céu nas férias",
+ "resumo": "Observar o céu durante várias noites, registrar as fases e o horário da Lua e entender os movimentos da Terra e da Lua e a velocidade da luz.",
+ "tipo": "explicacao",
+ "duracao": "7 noites + 1 aula",
+ "bncc": [
+  "EM13CNT204",
+  "EM13CNT301"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A Lua não tem luz própria: ela reflete a luz do Sol. Conforme a Lua gira em torno da Terra, vemos partes diferentes da face iluminada, e por isso existem as fases. O ciclo completo de fases dura cerca de 29,5 dias. A Lua também nasce, em média, cerca de 50 minutos mais tarde a cada dia. A luz viaja a cerca de 300 000 km/s: como a Lua está a cerca de 384 000 km, sua luz leva 384 000 / 300 000 = 1,28 s para chegar até nós."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Observação do céu",
+   "itens": [
+    "Escolha um lugar seguro para observar o céu, como o quintal, a janela ou a laje, sempre com um adulto por perto à noite.",
+    "Durante 7 noites, no mesmo horário, desenhe a forma da Lua e anote o horário e a direção em que ela aparece (use o lugar onde o Sol se põe como referência do oeste).",
+    "Procure também o Cruzeiro do Sul e um ponto bem brilhante que quase não cintila, que pode ser um planeta.",
+    "Se a Lua não aparecer numa noite, anote isso também: pode ser nuvem ou pode ser que ela ainda não nasceu naquele horário.",
+    "Em grupo, na volta às aulas: juntem os diários e montem um painel com as fases em ordem. Sozinho ou em família: compare o seu diário com o de alguém da casa.",
+    "Atenção: nunca olhe diretamente para o Sol, nem com binóculo."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Caderno ou folhas para o diário",
+    "Lápis e borracha",
+    "Relógio",
+    "Lanterna com papel celofane vermelho por cima (para ler sem atrapalhar a visão no escuro)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Exemplo de diário (registro inventado)",
+   "cab": [
+    "Noite",
+    "Horário",
+    "Forma da Lua",
+    "Observação"
+   ],
+   "linhas": [
+    [
+     "1",
+     "20h",
+     "Quase metade iluminada",
+     "Alta no céu"
+    ],
+    [
+     "3",
+     "20h",
+     "Mais da metade iluminada",
+     "Mais para o leste que na noite 1"
+    ],
+    [
+     "5",
+     "20h",
+     "Quase cheia",
+     "Nasceu mais tarde"
+    ],
+    [
+     "7",
+     "20h",
+     "Cheia",
+     "Baixa, perto do horizonte leste"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a Lua tem fases?",
+   "alternativas": [
+    "Porque a sombra da Terra cobre uma parte dela todos os dias",
+    "Porque, enquanto ela gira em torno da Terra, vemos partes diferentes da sua face iluminada pelo Sol",
+    "Porque ela produz luz própria em quantidades diferentes",
+    "Porque as nuvens escondem partes dela"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto tempo dura, aproximadamente, o ciclo completo de fases da Lua?",
+   "alternativas": [
+    "7 dias",
+    "15 dias",
+    "29,5 dias",
+    "365 dias"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Hoje é lua cheia. Daqui a aproximadamente quantos dias será lua nova?",
+   "linha": true,
+   "resposta": "Cerca de 15 dias (metade de 29,5 dias)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a Lua nasce cerca de 50 minutos mais tarde a cada dia, quanto mais tarde ela nascerá daqui a 4 dias, aproximadamente?",
+   "alternativas": [
+    "50 min",
+    "1 h 40 min",
+    "2 h 30 min",
+    "3 h 20 min"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "A distância média da Terra ao Sol é de cerca de 150 000 000 km. Quanto tempo a luz do Sol leva para chegar à Terra, a 300 000 km/s?",
+   "linha": true,
+   "resposta": "500 s, ou seja, cerca de 8 min 20 s."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que serve observar sempre no mesmo horário?",
+   "alternativas": [
+    "Para manter uma variável fixa e poder comparar as noites",
+    "Para a Lua aparecer mais bonita",
+    "Porque a Lua só aparece nesse horário",
+    "Não faz diferença o horário"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O Cruzeiro do Sul é usado há muito tempo para indicar qual direção?",
+   "alternativas": [
+    "O norte",
+    "O leste",
+    "O oeste",
+    "O sul"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que vemos sempre a mesma face da Lua?",
+   "alternativas": [
+    "Porque a Lua não gira em torno de si mesma",
+    "Porque ela leva o mesmo tempo para girar em torno de si mesma e para dar uma volta em torno da Terra",
+    "Porque a outra face está sempre no escuro",
+    "Porque a Terra esconde a outra face"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um eclipse lunar só pode acontecer na lua cheia. Explique por quê, pensando nas posições do Sol, da Terra e da Lua.",
+   "linhas": 3,
+   "resposta": "Porque no eclipse lunar a Terra fica entre o Sol e a Lua e faz sombra nela. Essa posição, com a Lua do lado oposto ao Sol, é a da lua cheia."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma hipótese que você poderia testar com o seu diário do céu e diga como testaria.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: \"a Lua nasce mais tarde a cada noite\"; testar anotando o horário em que ela aparece no horizonte em noites seguidas."
+  }
+ ]
+}

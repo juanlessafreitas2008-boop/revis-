@@ -1,0 +1,155 @@
+{
+ "id": "e09-ferias-04",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "9º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 9º ano",
+ "titulo": "Horta em garrafa e as ervilhas de Mendel",
+ "resumo": "Cultivar feijões numa garrafa PET e simular cruzamentos com sementes de duas cores para entender as ideias de Mendel sobre hereditariedade.",
+ "tipo": "explicacao",
+ "duracao": "2 semanas",
+ "bncc": [
+  "EF09CI08",
+  "EF09CI09"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Gregor Mendel, um monge que viveu no século XIX, cruzou pés de ervilha e percebeu que as características passam dos pais para os filhos por fatores, que hoje chamamos de genes. Cada indivíduo tem dois fatores para cada característica, um vindo de cada pai pelos gametas. Exemplo: na ervilha, a semente amarela (V) é dominante sobre a verde (v). Cruzando Vv com Vv, os filhos podem ser VV, Vv, Vv ou vv: em média, 3 amarelas para 1 verde."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Horta em garrafa e sorteio de cruzamentos",
+   "itens": [
+    "Com a ajuda de um adulto, corte uma garrafa PET ao meio e faça furinhos no fundo da parte de baixo para a água escorrer.",
+    "Coloque terra, plante de 4 a 6 sementes de feijão de cozinha (deixadas de molho por uma noite) e regue sem encharcar. Deixe num lugar com luz.",
+    "Durante duas semanas, anote no caderno o dia em que cada semente germinou, a altura das plantas e a cor e o formato das folhas.",
+    "Monte dois saquinhos, cada um com 10 feijões pretos (fator V, dominante) e 10 feijões brancos (fator v, recessivo). Cada saquinho é um pai Vv.",
+    "Sorteie um feijão de cada saquinho, anote o par formado e devolva os feijões. Repita 20 vezes e conte quantos pares têm pelo menos um preto e quantos são só brancos.",
+    "Em grupo: juntem os resultados da turma e comparem com a proporção 3 : 1. Sozinho ou em família: faça os sorteios com alguém de casa e compare com o esperado."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Garrafa PET",
+    "Terra",
+    "Sementes de feijão",
+    "Água",
+    "Régua",
+    "Dois saquinhos",
+    "20 feijões pretos e 20 feijões brancos",
+    "Caderno"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Quadro de cruzamento Vv × Vv",
+   "cab": [
+    "Gametas",
+    "V",
+    "v"
+   ],
+   "linhas": [
+    [
+     "V",
+     "VV (amarela)",
+     "Vv (amarela)"
+    ],
+    [
+     "v",
+     "Vv (amarela)",
+     "vv (verde)"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Mendel fez seus famosos experimentos principalmente com:",
+   "alternativas": [
+    "moscas",
+    "ervilhas",
+    "cachorros",
+    "bactérias"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Hoje, os fatores hereditários de Mendel são chamados de:",
+   "alternativas": [
+    "células",
+    "gametas",
+    "sementes",
+    "genes"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se chamam as células que levam os fatores dos pais para os filhos?",
+   "linha": true,
+   "resposta": "Gametas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No cruzamento Vv × Vv, que fração dos descendentes deve ter semente verde?",
+   "alternativas": [
+    "1/4",
+    "1/2",
+    "3/4",
+    "Nenhum"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "No cruzamento VV × vv, como serão os descendentes?",
+   "linha": true,
+   "resposta": "Todos Vv, com semente amarela."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No cruzamento Vv × vv, qual é a proporção esperada?",
+   "alternativas": [
+    "Todas amarelas",
+    "Metade amarela e metade verde",
+    "3 amarelas para 1 verde",
+    "Todas verdes"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma planta tem semente verde. Qual é o seu par de fatores?",
+   "linha": true,
+   "resposta": "vv."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No sorteio da dinâmica, quantos pares só de feijões brancos você espera obter em 20 sorteios?",
+   "linha": true,
+   "resposta": "Cerca de 5 (1/4 de 20)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na horta em garrafa, feijões do mesmo pacote cresceram com alturas diferentes. Qual é a melhor explicação?",
+   "alternativas": [
+    "Só os genes explicam a diferença",
+    "Só o ambiente explica a diferença",
+    "Diferenças nos genes e também no ambiente, como luz, água e espaço",
+    "Não existe explicação, é pura sorte"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os resultados da turma inteira costumam ficar mais perto de 3 : 1 do que os resultados de uma só pessoa?",
+   "linhas": 3,
+   "resposta": "Porque, com muitos sorteios, os efeitos do acaso se equilibram e a proporção observada se aproxima da esperada."
+  }
+ ]
+}

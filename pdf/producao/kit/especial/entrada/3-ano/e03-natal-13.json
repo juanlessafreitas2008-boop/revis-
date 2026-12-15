@@ -1,0 +1,164 @@
+{
+ "id": "e03-natal-13",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Saquinho da sorte: qual cor tem mais chance?",
+ "resumo": "Fazer sorteios com tampinhas coloridas para descobrir os resultados possíveis, comparar chances e ler uma tabela de dupla entrada.",
+ "tipo": "explicacao",
+ "duracao": "40 min",
+ "bncc": [
+  "EF03MA25",
+  "EF03MA26"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Num sorteio, não sabemos o que vai sair, mas podemos pensar em todos os resultados possíveis e em quais têm mais chance. Exemplo: num saquinho com 6 tampinhas vermelhas e 2 verdes, os resultados possíveis são vermelha ou verde. Como há mais vermelhas, é mais provável tirar vermelha. Tirar verde é possível, mas menos provável. Tirar azul é impossível, porque não há tampinha azul no saquinho."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Experimento do saquinho da sorte",
+   "itens": [
+    "Coloque num saquinho que não deixa ver o que há dentro 6 tampinhas vermelhas e 2 verdes, ou papéis dobrados dessas cores.",
+    "Antes de começar, cada um dá um palpite: em 20 sorteios, vai sair mais vermelha ou mais verde?",
+    "Sorteie uma tampinha sem olhar, anote a cor com um tracinho e devolva a tampinha ao saquinho. Misture e repita até completar 20 sorteios.",
+    "Em grupo, cada equipe faz seus 20 sorteios e a turma junta os resultados numa tabela de dupla entrada. Sozinho ou em família, faça os 20 sorteios e compare com os de outra pessoa.",
+    "Mude o saquinho para 4 vermelhas e 4 verdes e repita. O que mudou?",
+    "Conversem: os palpites acertaram? Qual cor apareceu mais em cada saquinho?"
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Saquinho de pano ou de papel",
+    "Tampinhas de duas cores, ou papéis coloridos",
+    "Papel e lápis"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Resultados de duas equipes (6 vermelhas e 2 verdes)",
+   "cab": [
+    "Equipe",
+    "Vermelha",
+    "Verde",
+    "Total"
+   ],
+   "linhas": [
+    [
+     "Sol",
+     "15",
+     "5",
+     "20"
+    ],
+    [
+     "Lua",
+     "14",
+     "6",
+     "20"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "No saquinho com 6 vermelhas e 2 verdes, qual cor tem mais chance de sair?",
+   "alternativas": [
+    "Verde",
+    "Vermelha",
+    "As duas têm a mesma chance",
+    "Azul"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Tirar uma tampinha azul desse saquinho é:",
+   "alternativas": [
+    "impossível",
+    "muito provável",
+    "certo",
+    "provável"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são os resultados possíveis num sorteio desse saquinho?",
+   "linha": true,
+   "resposta": "Vermelha ou verde."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na tabela, quantas vezes a equipe Sol tirou verde?",
+   "alternativas": [
+    "15",
+    "5",
+    "6",
+    "20"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas vezes saiu vermelha, somando as duas equipes?",
+   "linha": true,
+   "resposta": "29 vezes (15 + 14 = 29)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual equipe tirou verde mais vezes?",
+   "alternativas": [
+    "Sol",
+    "Empataram",
+    "Lua",
+    "Nenhuma tirou verde"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 4 vermelhas e 4 verdes no saquinho, o que podemos dizer?",
+   "alternativas": [
+    "Vermelha tem mais chance",
+    "Verde tem mais chance",
+    "Só pode sair verde",
+    "As duas cores têm a mesma chance"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que devolvemos a tampinha ao saquinho depois de cada sorteio?",
+   "linhas": 2,
+   "resposta": "Para o saquinho ficar sempre com as mesmas tampinhas e as chances não mudarem."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao jogar um dado comum, quais são todos os resultados possíveis?",
+   "linha": true,
+   "resposta": "1, 2, 3, 4, 5 e 6."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No amigo secreto da turma, os nomes estão num pote. Todos têm a mesma chance de ser sorteados quando:",
+   "alternativas": [
+    "os papéis são iguais e bem misturados",
+    "alguns papéis são maiores",
+    "um nome está repetido",
+    "ninguém mistura os papéis"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Monte um saquinho em que seja impossível sair vermelho e mais provável sair amarelo. Diga o que vai dentro.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: 5 tampinhas amarelas e 2 azuis."
+  }
+ ]
+}

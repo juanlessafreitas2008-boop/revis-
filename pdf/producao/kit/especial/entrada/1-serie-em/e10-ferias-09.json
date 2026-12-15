@@ -1,0 +1,173 @@
+{
+ "id": "e10-ferias-09",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 1ª série EM",
+ "titulo": "Química: oficina de reciclagem e densidade dos plásticos",
+ "resumo": "Separar plásticos recicláveis pela densidade em água e em água com sal, entendendo como as usinas de reciclagem separam materiais.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EM13CNT307",
+  "EM13CNT104"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Densidade é a razão entre a massa e o volume de um material: d = m / V. A água tem densidade de cerca de 1 g/cm³. Um material menos denso que o líquido flutua; um mais denso afunda. Exemplo: um pedaço de plástico de 13,8 g com volume de 10 cm³ tem densidade 1,38 g/cm³ e afunda na água. As tampinhas de garrafa, feitas de polipropileno (PP) ou polietileno (PE), são menos densas que a água e flutuam, enquanto o corpo da garrafa de PET afunda."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Oficina de reciclagem: flutua ou afunda?",
+   "itens": [
+    "Juntem plásticos limpos de casa: garrafa PET, tampinhas, potes, sacolas, copinhos. Procurem o símbolo de reciclagem com um número dentro do triângulo.",
+    "Com ajuda de um adulto, cortem pedacinhos de cada plástico, de mais ou menos 2 cm, e anotem o número de cada um.",
+    "Coloquem os pedaços numa bacia com água, mexam e deixem parar. Anotem quais flutuam e quais afundam.",
+    "Retirem os que afundaram e coloquem num pote com água bem salgada (muitas colheres de sal). Observem de novo.",
+    "Em grupo: cada equipe testa um conjunto de plásticos e todos montam juntos uma tabela da turma. Sozinho ou em família: teste os plásticos da sua cozinha e faça a tabela no caderno.",
+    "No fim, levem os plásticos limpos para a coleta seletiva."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Bacia com água",
+    "Pote com água e sal",
+    "Colher",
+    "Pedaços de plásticos limpos de vários tipos",
+    "Tesoura (uso com ajuda de um adulto)",
+    "Caderno para a tabela"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Alguns códigos de identificação dos plásticos",
+   "cab": [
+    "Número",
+    "Sigla",
+    "Exemplo de uso"
+   ],
+   "linhas": [
+    [
+     "1",
+     "PET",
+     "Garrafas de refrigerante e de água"
+    ],
+    [
+     "2",
+     "PEAD",
+     "Frascos de produtos de limpeza"
+    ],
+    [
+     "3",
+     "PVC",
+     "Canos e tubos"
+    ],
+    [
+     "4",
+     "PEBD",
+     "Sacolas e filmes plásticos"
+    ],
+    [
+     "5",
+     "PP",
+     "Tampinhas e potes"
+    ],
+    [
+     "6",
+     "PS",
+     "Copinhos descartáveis"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um objeto tem massa de 20 g e volume de 25 cm³. Qual é a sua densidade?",
+   "alternativas": [
+    "1,25 g/cm³",
+    "0,8 g/cm³",
+    "45 g/cm³",
+    "500 g/cm³"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O objeto da questão anterior, colocado na água, vai:",
+   "alternativas": [
+    "afundar",
+    "ficar no fundo e depois subir só com sal",
+    "flutuar",
+    "se dissolver"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a densidade de um pedaço de PET com massa de 13,8 g e volume de 10 cm³.",
+   "linha": true,
+   "resposta": "1,38 g/cm³"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No experimento, o que acontece com as tampinhas e com o corpo da garrafa PET na água?",
+   "alternativas": [
+    "As duas afundam",
+    "As duas flutuam",
+    "A tampinha afunda e o PET flutua",
+    "A tampinha flutua e o PET afunda"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que, na água bem salgada, alguns plásticos que afundavam passam a flutuar?",
+   "alternativas": [
+    "Porque o sal deixa o plástico mais leve",
+    "Porque a água com sal é mais densa que a água pura",
+    "Porque o sal derrete o plástico",
+    "Porque a água salgada é mais quente"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual propriedade dos materiais foi usada para separá-los nesta oficina?",
+   "linha": true,
+   "resposta": "A densidade."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a principal vantagem de separar os plásticos por tipo antes de reciclar?",
+   "alternativas": [
+    "Cada tipo de plástico tem propriedades diferentes e é reciclado de um jeito próprio",
+    "Os plásticos ficam mais coloridos",
+    "A separação deixa o plástico mais pesado",
+    "Não há vantagem"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma usina recebe garrafas PET trituradas misturadas com as tampinhas. Explique como ela pode separar esses materiais usando um tanque de água.",
+   "linhas": 3,
+   "resposta": "Colocando tudo num tanque com água: os pedaços de tampinha (PP ou PE), menos densos que a água, flutuam e são recolhidos por cima; os pedaços de PET, mais densos, afundam."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite um risco para a saúde ou para o ambiente quando o plástico é descartado de forma errada.",
+   "linhas": 2,
+   "resposta": "Exemplos: entupimento de bueiros e enchentes, poluição de rios e mares, animais que engolem plástico, acúmulo de água parada que favorece mosquitos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Proponha uma ação simples para a sua casa ou escola reduzir o descarte de plástico.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplos: usar garrafa reutilizável, separar o lixo reciclável, evitar copos descartáveis."
+  }
+ ]
+}

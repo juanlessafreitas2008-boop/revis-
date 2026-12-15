@@ -1,0 +1,133 @@
+{
+ "id": "e09-voltaaulas-03",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Volta às aulas",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Organizadores de mesa com sucata e volumes",
+ "resumo": "Construir organizadores para o material escolar com caixas, latas e rolos, calculando volumes de prismas e cilindros.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EF09MA19"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Volume é o espaço que um objeto ocupa. Num prisma reto, como uma caixa, o volume é a área da base vezes a altura: V = comprimento × largura × altura. Num cilindro, como uma lata ou um rolo, a base é um círculo: V = π × r² × h. Exemplo: uma lata com raio 5 cm e altura 12 cm tem V = 3,14 × 5² × 12 = 3,14 × 25 × 12 = 942 cm³. Lembre: 1 000 cm³ = 1 litro."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Organizadores de mesa com sucata",
+   "itens": [
+    "Juntem caixas de papelão, latas limpas e rolos de papelão de papel-toalha ou papel higiênico. Não cortem as latas: usem as latas inteiras, com a borda coberta com fita por um adulto.",
+    "Meçam com a régua cada peça: comprimento, largura e altura das caixas; diâmetro e altura dos cilindros. Anotem tudo numa tabela.",
+    "Calculem o volume de cada peça (use π = 3,14) e decidam qual vai guardar lápis, borrachas, clipes ou papéis.",
+    "Montem o organizador colando as peças numa base de papelão e encapem com papel reaproveitado.",
+    "Em grupo: façam uma exposição com uma etiqueta em cada organizador mostrando o volume de cada parte e o volume total.",
+    "Sozinho ou em família: monte o seu organizador e peça para alguém de casa conferir uma das contas."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Caixas de papelão",
+    "Latas limpas",
+    "Rolos de papelão",
+    "Régua",
+    "Cola e fita adesiva",
+    "Tesoura sem ponta",
+    "Papel reaproveitado para encapar",
+    "Calculadora (opcional)"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o volume de uma caixa com 10 cm de comprimento, 6 cm de largura e 15 cm de altura?",
+   "alternativas": [
+    "31 cm³",
+    "90 cm³",
+    "900 cm³",
+    "9 000 cm³"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um rolo de papelão tem raio 2 cm e altura 10 cm. Qual é o seu volume? (Use π = 3,14.)",
+   "linha": true,
+   "resposta": "125,6 cm³ (3,14 × 4 × 10)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a fórmula do volume de um cilindro?",
+   "alternativas": [
+    "V = π × r × h",
+    "V = π × r² × h",
+    "V = 2 × π × r",
+    "V = r² × h"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa de sapatos mede 30 cm × 18 cm × 12 cm. Qual é o volume em cm³ e em litros?",
+   "linha": true,
+   "resposta": "6 480 cm³, ou seja, 6,48 litros."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o volume de uma caixa em forma de cubo com aresta de 8 cm?",
+   "alternativas": [
+    "24 cm³",
+    "64 cm³",
+    "192 cm³",
+    "512 cm³"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma lata tem 8 cm de diâmetro e 15 cm de altura. Qual é o seu volume? (Use π = 3,14.)",
+   "linha": true,
+   "resposta": "753,6 cm³ (raio 4 cm: 3,14 × 16 × 15)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se dobrarmos a altura de um cilindro e mantivermos o raio, o volume:",
+   "alternativas": [
+    "dobra",
+    "quadruplica",
+    "fica igual",
+    "cai pela metade"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se dobrarmos o raio de um cilindro e mantivermos a altura, o volume:",
+   "alternativas": [
+    "dobra",
+    "quadruplica",
+    "triplica",
+    "fica igual"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa deve ter base de 12 cm por 8 cm e volume de 1 152 cm³. Qual deve ser a altura?",
+   "linha": true,
+   "resposta": "12 cm (1 152 ÷ 96 = 12)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela conta de volume, cabem cerca de 7 rolos de 125,6 cm³ numa caixa de 900 cm³. Explique por que, na prática, cabem bem menos rolos.",
+   "linhas": 3,
+   "resposta": "Porque os rolos são redondos e sobram espaços vazios entre eles e as paredes da caixa. Além disso, cada rolo precisa caber nas medidas da caixa (largura, comprimento e altura), e não só no volume."
+  }
+ ]
+}

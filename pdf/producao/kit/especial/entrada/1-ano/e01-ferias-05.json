@@ -1,0 +1,126 @@
+{
+ "id": "e01-ferias-05",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "1º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1º ano",
+ "titulo": "Tabuleiro corrida até a praia",
+ "resumo": "Criar e jogar um tabuleiro de papel com dado, somando as casas que anda e treinando adição e subtração.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF01MA06",
+  "EF01MA08"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "SOMAR é juntar quantidades. No jogo de tabuleiro, você anda as casas que o dado mostra. Se você está na casa 4 e tira 3 no dado, conta mais 3 a partir do 4: 5, 6, 7. Você vai para a casa 7, porque 4 + 3 = 7. Se o tabuleiro manda VOLTAR, você tira casas: da casa 7, voltar 2 leva para a casa 5, porque 7 - 2 = 5."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Tabuleiro Corrida até a praia",
+   "itens": [
+    "Desenhe um caminho com 20 casas numeradas de 1 a 20 em uma folha grande ou papelão. Na casa 20, desenhe uma praia ou um rio.",
+    "Escreva avisos em algumas casas: casa 6, “Passou protetor solar? Ande 2”; casa 11, “Parou para beber água. Volte 1”; casa 15, “Achou uma concha! Ande 1”.",
+    "Cada jogador usa uma tampinha de cor diferente e começa na casa 1.",
+    "Na sua vez, jogue o dado, diga a conta em voz alta (exemplo: 5 + 2 = 7) e ande com a tampinha.",
+    "Se cair em uma casa com aviso, faça o que ele manda. Ganha quem chegar primeiro à casa 20.",
+    "Em grupo: até 4 jogadores por tabuleiro. Sozinho ou em família: jogue com 2 tampinhas, uma para cada mão, e anote as contas no caderno."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Folha grande ou papelão",
+    "Lápis e lápis de cor",
+    "Régua",
+    "1 dado",
+    "Tampinhas de cores diferentes"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana está na casa 3 e tira 2 no dado. Para qual casa ela vai?",
+   "alternativas": [
+    "4",
+    "5",
+    "6"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Téo está na casa 8 e tira 4 no dado. Para qual casa ele vai?",
+   "alternativas": [
+    "12",
+    "11",
+    "13"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 6 + 3 =",
+   "linha": true,
+   "resposta": "9"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 9 + 5 =",
+   "linha": true,
+   "resposta": "14"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Bia caiu na casa 6, que diz “Ande 2”. Para qual casa ela vai?",
+   "alternativas": [
+    "7",
+    "9",
+    "8"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Davi caiu na casa 11, que diz “Volte 1”. Em qual casa ele fica?",
+   "linha": true,
+   "resposta": "Na casa 10 (11 - 1 = 10)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lia está na casa 17. Quantas casas faltam para chegar à casa 20?",
+   "alternativas": [
+    "2",
+    "3",
+    "4"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Caio está na casa 14. Que número ele precisa tirar no dado para chegar direto à casa 20?",
+   "alternativas": [
+    "4",
+    "5",
+    "6"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Caio tirou 5 e depois 4 no dado. Quantas casas ele andou ao todo?",
+   "linha": true,
+   "resposta": "9 casas (5 + 4 = 9)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente um aviso para uma casa do seu tabuleiro e diga o que acontece com quem cair nela.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: casa 8, “Achou uma pipa! Ande 3”."
+  }
+ ]
+}

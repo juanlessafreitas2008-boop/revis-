@@ -1,0 +1,172 @@
+{
+ "id": "e12-natal-03",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Física do pisca-pisca: circuitos em série e paralelo",
+ "resumo": "Montar circuitos simples com pilhas e lâmpadas pequenas para comparar ligações em série e em paralelo, usando a Lei de Ohm e a potência elétrica.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13CNT107",
+  "EM13CNT308"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Física. Num circuito elétrico, a corrente só circula quando há um caminho fechado entre os polos da fonte. Em série, os componentes ficam um depois do outro: a corrente é a mesma em todos e, se um queimar, todos apagam. Em paralelo, cada componente tem o seu próprio caminho: todos recebem a mesma tensão e funcionam de forma independente. A Lei de Ohm relaciona tensão, resistência e corrente: U = R · i. Exemplo: um resistor de 30 Ω ligado a 3 V é percorrido por i = 3 ÷ 30 = 0,1 A. A potência é P = U · i."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Experimento com luzes e circuitos simples",
+   "itens": [
+    "Atenção: use só pilhas. Nunca use a tomada e nunca abra pisca-pisca ou aparelhos ligados à rede elétrica.",
+    "Em grupo, montem o circuito 1: duas pilhas AA em série (no suporte ou presas com fita) e fios ligando duas lampadinhas de lanterna, uma depois da outra. Observem o brilho.",
+    "Montem o circuito 2: as duas lampadinhas ligadas lado a lado aos mesmos dois pontos das pilhas (paralelo). Comparem o brilho com o do circuito 1.",
+    "Em cada circuito, soltem uma das lampadinhas e anotem o que acontece com a outra.",
+    "Registrem tudo numa tabela e expliquem os resultados usando as ideias de série, paralelo e Lei de Ohm.",
+    "Sozinho ou em família: se não tiver o material, desenhe os dois circuitos com os símbolos da Física e escreva a sua previsão para cada teste. Se usar LED no lugar da lâmpada, ligue a perna mais comprida no polo positivo."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "2 pilhas AA e suporte (ou fita adesiva)",
+    "2 lampadinhas de lanterna com soquete (ou 2 LEDs pequenos)",
+    "Fios finos com as pontas descascadas",
+    "Papel e lápis para a tabela de resultados"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Comparando as ligações",
+   "cab": [
+    "",
+    "Série",
+    "Paralelo"
+   ],
+   "linhas": [
+    [
+     "Caminho da corrente",
+     "Um único caminho",
+     "Vários caminhos"
+    ],
+    [
+     "Corrente",
+     "Igual em todos",
+     "Se divide entre os ramos"
+    ],
+    [
+     "Tensão",
+     "Se divide entre os componentes",
+     "Igual em todos"
+    ],
+    [
+     "Se um queima",
+     "Todos apagam",
+     "Os outros continuam"
+    ],
+    [
+     "Resistência equivalente",
+     "Req = R1 + R2 + ...",
+     "1/Req = 1/R1 + 1/R2 + ..."
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "No circuito em série, o que acontece se uma lâmpada queimar?",
+   "alternativas": [
+    "Só ela apaga",
+    "Todas apagam, porque o caminho da corrente é interrompido",
+    "As outras passam a brilhar mais",
+    "A pilha descarrega na mesma hora"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que as tomadas de uma casa são ligadas em paralelo?",
+   "alternativas": [
+    "Para que todos os aparelhos recebam a mesma tensão e funcionem de forma independente",
+    "Para que a corrente seja a mesma em todos os aparelhos",
+    "Para que desligar um aparelho desligue os outros",
+    "Para que a casa gaste menos energia"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas pilhas de 1,5 V ligadas em série fornecem qual tensão?",
+   "linha": true,
+   "resposta": "3 V (1,5 + 1,5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Três resistores de 10 Ω ligados em série têm resistência equivalente de:",
+   "alternativas": [
+    "3,3 Ω",
+    "10 Ω",
+    "30 Ω",
+    "1 000 Ω"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se os mesmos três resistores de 10 Ω forem ligados em paralelo, qual será a resistência equivalente?",
+   "linha": true,
+   "resposta": "Cerca de 3,33 Ω (1/Req = 3/10, então Req = 10/3 Ω)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ligando os três resistores em série (30 Ω) a uma fonte de 3 V, qual é a corrente?",
+   "linha": true,
+   "resposta": "0,1 A (i = U/R = 3/30)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma lâmpada funciona com 6 V e corrente de 0,5 A. Qual é a sua potência?",
+   "alternativas": [
+    "12 W",
+    "3 W",
+    "0,083 W",
+    "6,5 W"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a resistência dessa lâmpada de 6 V e 0,5 A?",
+   "linha": true,
+   "resposta": "12 Ω (R = U/i = 6/0,5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um pisca-pisca de 8 W fica ligado 6 horas por dia durante 30 dias. Quanta energia ele consome?",
+   "alternativas": [
+    "14,4 kWh",
+    "0,48 kWh",
+    "144 kWh",
+    "1,44 kWh"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a tarifa for de R$ 0,80 por kWh (valor inventado), quanto custa a energia do pisca-pisca no mês?",
+   "linha": true,
+   "resposta": "Cerca de R$ 1,15 (1,44 × 0,80 = 1,152)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na dinâmica, as lâmpadas do circuito em série brilharam menos que as do circuito em paralelo. Explique por quê.",
+   "linhas": 3,
+   "resposta": "Em série, a tensão das pilhas se divide entre as lâmpadas e a resistência total é maior, então a corrente é menor e cada lâmpada recebe menos potência. Em paralelo, cada lâmpada recebe a tensão total das pilhas."
+  }
+ ]
+}

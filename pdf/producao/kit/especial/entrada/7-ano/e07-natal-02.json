@@ -1,0 +1,179 @@
+{
+ "id": "e07-natal-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Ceia solidária com orçamento na ponta do lápis",
+ "resumo": "Montar cestas para uma ceia solidária com orçamento fixo, calculando descontos, acréscimos e troco, e usar proporções para planejar a quantidade.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EF07MA02",
+  "EF07MA17"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Porcentagem é uma parte de 100. Para calcular 10% de um valor, basta dividir por 10; para outras porcentagens, multiplique pelo decimal: 15% = 0,15. Num desconto, tiramos a porcentagem do preço; num acréscimo, somamos. Exemplo: um panetone de R$ 20,00 com 15% de desconto tem desconto de 20 x 0,15 = 3 reais e sai por 17 reais. Duas grandezas são diretamente proporcionais quando uma dobra e a outra também dobra, como o número de cestas e o preço total."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Ceia solidária com orçamento",
+   "itens": [
+    "Forme grupos de 3 ou 4. Cada grupo recebe R$ 300,00 em notas de papel feitas pela turma e a tabela de preços do mercado imaginário abaixo.",
+    "O desafio é montar 3 cestas iguais para uma ceia solidária. Cada cesta leva: 1 arroz, 2 feijões, 3 macarrões, 1 óleo, 1 farinha de mandioca e 1 panetone, e serve uma família de 4 pessoas.",
+    "Calculem o preço de uma cesta, o preço das 3 cestas, o desconto do mercado (10% para compras acima de R$ 200,00) e o troco. Um integrante faz as contas, outro confere com a calculadora e outro anota numa nota fiscal de papel.",
+    "Com o troco, cada grupo decide o que comprar a mais para as cestas, sem passar dos R$ 300,00, e explica a escolha para a turma.",
+    "Sozinho ou em família: use a mesma tabela, ou um folheto de mercado da sua cidade, e monte uma cesta com um orçamento combinado com um adulto.",
+    "No fim, comparem as escolhas dos grupos: quem aproveitou melhor o dinheiro?"
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Tabela de preços (abaixo)",
+    "Notas de papel feitas pela turma",
+    "Lápis, papel e calculadora para conferir"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Mercado imaginário (preços inventados para o exercício)",
+   "cab": [
+    "Produto",
+    "Preço"
+   ],
+   "linhas": [
+    [
+     "Arroz (pacote de 5 kg)",
+     "R$ 24,90"
+    ],
+    [
+     "Feijão (1 kg)",
+     "R$ 8,50"
+    ],
+    [
+     "Macarrão (500 g)",
+     "R$ 4,20"
+    ],
+    [
+     "Óleo (900 mL)",
+     "R$ 7,80"
+    ],
+    [
+     "Farinha de mandioca (1 kg)",
+     "R$ 6,40"
+    ],
+    [
+     "Panetone",
+     "R$ 18,00"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto custam os 3 pacotes de macarrão de uma cesta?",
+   "linha": true,
+   "resposta": "R$ 12,60 (3 x 4,20)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o preço de uma cesta completa?",
+   "alternativas": [
+    "R$ 78,20",
+    "R$ 82,50",
+    "R$ 91,70",
+    "R$ 86,70"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto custam as 3 cestas, antes do desconto?",
+   "linha": true,
+   "resposta": "R$ 260,10 (3 x 86,70)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O mercado dá 10% de desconto nas compras acima de R$ 200,00. De quanto é o desconto nas 3 cestas?",
+   "alternativas": [
+    "R$ 26,01",
+    "R$ 2,60",
+    "R$ 30,00",
+    "R$ 260,10"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto o grupo paga pelas 3 cestas com o desconto? E qual é o troco de R$ 300,00?",
+   "linha": true,
+   "resposta": "Paga R$ 234,09 (260,10 - 26,01) e recebe R$ 65,91 de troco (300,00 - 234,09)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na semana seguinte, o óleo ficou 5% mais caro. Qual é o novo preço?",
+   "alternativas": [
+    "R$ 8,30",
+    "R$ 7,41",
+    "R$ 8,19",
+    "R$ 12,80"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O panetone baixou de R$ 18,00 para R$ 15,30. Qual foi a porcentagem de desconto?",
+   "alternativas": [
+    "10%",
+    "27%",
+    "15%",
+    "2,7%"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cada cesta serve uma família de 4 pessoas. Quantas cestas iguais são necessárias para 20 pessoas?",
+   "alternativas": [
+    "5 cestas",
+    "4 cestas",
+    "6 cestas",
+    "80 cestas"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Três voluntários montam as 3 cestas em 40 minutos. No mesmo ritmo, quanto tempo 6 voluntários levariam?",
+   "alternativas": [
+    "80 minutos",
+    "40 minutos",
+    "10 minutos",
+    "20 minutos"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Outro mercado vende arroz em pacote de 1 kg por R$ 5,50. Comparando o preço por quilo, o que é mais barato?",
+   "alternativas": [
+    "O pacote de 1 kg, porque custa menos",
+    "O pacote de 5 kg, porque sai a R$ 4,98 o quilo",
+    "Os dois custam o mesmo por quilo",
+    "O pacote de 5 kg, porque sai a R$ 5,00 o quilo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O número de voluntários e o tempo para montar as cestas são grandezas direta ou inversamente proporcionais? Explique.",
+   "linhas": 2,
+   "resposta": "Inversamente proporcionais: quando o número de voluntários dobra, o tempo cai pela metade."
+  }
+ ]
+}

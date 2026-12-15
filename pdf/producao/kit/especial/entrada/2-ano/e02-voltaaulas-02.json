@@ -1,0 +1,146 @@
+{
+ "id": "e02-voltaaulas-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Volta às aulas",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2º ano",
+ "titulo": "Pote da estimativa no primeiro dia",
+ "resumo": "Estimar quantas tampinhas há num pote, contar agrupando de 10 em 10 e escrever o número em centenas, dezenas e unidades.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF02MA02",
+  "EF02MA04"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "ESTIMAR é dar um palpite esperto, olhando bem, sem contar um por um. Depois, conferimos contando. Para contar muitas coisas, é mais fácil fazer GRUPOS DE 10. Cada grupo de 10 é uma DEZENA, e 10 dezenas formam uma CENTENA, que vale 100. Exemplo: com 1 grupo de 100, mais 3 grupos de 10 e mais 4 soltas, temos 100 + 30 + 4 = 134 tampinhas."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Pote da estimativa",
+   "itens": [
+    "Encha um pote transparente com tampinhas, botões ou grãos de feijão.",
+    "Cada pessoa olha o pote por um minuto, sem abrir, e escreve o seu palpite num papel com o seu nome.",
+    "Despejem tudo numa mesa e façam montinhos de 10. Juntem 10 montinhos de 10 para formar 100.",
+    "Contem as centenas, as dezenas e as unidades soltas e escrevam o número total.",
+    "Comparem os palpites com o total: quem chegou mais perto?",
+    "Em grupo: cada equipe conta um pote e confere o pote de outra equipe. Sozinho ou em família: cada pessoa da casa faz um palpite e vocês contam juntos."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Pote transparente",
+    "De 100 a 300 tampinhas, botões ou grãos de feijão",
+    "Papel e lápis"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Palpites da turma (o pote tinha 134 tampinhas)",
+   "cab": [
+    "Criança",
+    "Palpite"
+   ],
+   "linhas": [
+    [
+     "Rui",
+     "80"
+    ],
+    [
+     "Sofia",
+     "150"
+    ],
+    [
+     "Téo",
+     "120"
+    ],
+    [
+     "Bela",
+     "200"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas unidades formam uma dezena?",
+   "alternativas": [
+    "5",
+    "100",
+    "10"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem deu o palpite mais perto de 134?",
+   "alternativas": [
+    "Téo",
+    "Sofia",
+    "Bela"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto o palpite de Sofia passou do total de 134?",
+   "linha": true,
+   "resposta": "16 tampinhas (150 - 134 = 16)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem deu o palpite mais longe de 134?",
+   "alternativas": [
+    "Sofia",
+    "Bela",
+    "Téo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 134 = 100 + ___ + 4",
+   "linha": true,
+   "resposta": "30"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto são 3 grupos de 10 tampinhas?",
+   "linha": true,
+   "resposta": "30 tampinhas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número tem 2 centenas, 5 dezenas e 6 unidades?",
+   "alternativas": [
+    "265",
+    "526",
+    "256"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o número que tem 1 centena, 0 dezenas e 7 unidades.",
+   "linha": true,
+   "resposta": "107"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que é mais fácil contar muitas tampinhas fazendo montinhos de 10?",
+   "linhas": 2,
+   "resposta": "Porque fica mais rápido contar os montinhos e é mais difícil se perder ou contar duas vezes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi o seu palpite e quantas tampinhas tinha o pote? Você chegou perto?",
+   "linhas": 2,
+   "resposta": "Resposta pessoal."
+  }
+ ]
+}

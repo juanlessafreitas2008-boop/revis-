@@ -1,0 +1,202 @@
+{
+ "id": "e05-carnaval-05",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Carnaval",
+ "serie": "5º ano",
+ "materia": "Geografia",
+ "faixa": "Geografia · 5º ano",
+ "titulo": "Rotas do Carnaval: a rede de cidades no mapa",
+ "resumo": "Criar o mapa de um estado inventado, com legenda, e entender como cidades pequenas, médias e grandes se ligam.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EF05GE09"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "As cidades não são todas iguais: há cidades pequenas, cidades médias e as metrópoles, que reúnem muitos moradores, empresas e serviços. As cidades se ligam umas às outras por estradas, ferrovias, rios e linhas de avião, formando uma rede. As menores costumam depender das maiores para alguns serviços, como hospitais especializados, universidades e aeroportos. No Carnaval, essa rede fica fácil de ver: muitas pessoas viajam de cidades menores para festas nas maiores, e outras saem das grandes cidades para festas no interior."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Jogo das rotas no mapa inventado",
+   "itens": [
+    "Em uma cartolina, desenhem o mapa de um estado inventado com as 4 cidades da tabela. Usem símbolos de tamanhos diferentes: círculo grande para a metrópole, médio para a cidade média e pequeno para as cidades pequenas. Façam a legenda.",
+    "Liguem as cidades com as estradas e escrevam as distâncias da tabela.",
+    "Escrevam cartões de missão, como \"Levar o bloco de Serra dos Ventos para desfilar em Porto Grande\", \"Uma família de Vila Tamarindo precisa de um hospital regional\" e \"Um turista quer pegar um avião\".",
+    "Cada jogador sorteia uma missão, leva a sua tampinha pelas estradas até a cidade certa e soma os quilômetros. Quem acertar a cidade e a distância marca 1 ponto.",
+    "Em grupo: joguem em equipes. Sozinho ou em família: resolva todas as missões e peça a alguém da casa para conferir as contas.",
+    "Para terminar, desenhem um mapa simples da sua região, com as cidades que vocês conhecem e o que cada uma oferece."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Cartolina",
+    "Lápis de cor e régua",
+    "Cartões de papel",
+    "Tampinhas"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Cidades do estado inventado",
+   "cab": [
+    "Cidade",
+    "Tamanho",
+    "O que oferece"
+   ],
+   "linhas": [
+    [
+     "Porto Grande",
+     "Metrópole",
+     "Aeroporto, universidades, hospitais especializados e grandes desfiles de Carnaval"
+    ],
+    [
+     "Cajueiro Alto",
+     "Cidade média",
+     "Hospital regional, faculdade e rodoviária"
+    ],
+    [
+     "Vila Tamarindo",
+     "Cidade pequena",
+     "Posto de saúde, escola e feira"
+    ],
+    [
+     "Serra dos Ventos",
+     "Cidade pequena",
+     "Posto de saúde, escola e um bloco de rua tradicional"
+    ]
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Estradas do mapa (distâncias inventadas)",
+   "cab": [
+    "De",
+    "Até",
+    "Distância"
+   ],
+   "linhas": [
+    [
+     "Vila Tamarindo",
+     "Cajueiro Alto",
+     "40 km"
+    ],
+    [
+     "Cajueiro Alto",
+     "Porto Grande",
+     "120 km"
+    ],
+    [
+     "Serra dos Ventos",
+     "Cajueiro Alto",
+     "35 km"
+    ],
+    [
+     "Serra dos Ventos",
+     "Porto Grande",
+     "150 km"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual cidade do mapa é a metrópole?",
+   "alternativas": [
+    "Vila Tamarindo",
+    "Porto Grande",
+    "Serra dos Ventos",
+    "Cajueiro Alto"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma moradora de Vila Tamarindo precisa de um hospital regional. Para qual cidade ela deve ir?",
+   "linha": true,
+   "resposta": "Para Cajueiro Alto."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos quilômetros há de Vila Tamarindo até Porto Grande, passando por Cajueiro Alto?",
+   "linha": true,
+   "resposta": "160 km (40 + 120)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para ir de Serra dos Ventos a Porto Grande, qual caminho é mais curto?",
+   "alternativas": [
+    "Pela estrada direta, com 150 km",
+    "Passando por Cajueiro Alto, com 155 km",
+    "Os dois têm a mesma distância",
+    "Não há caminho entre elas"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que as cidades pequenas dependem das maiores?",
+   "alternativas": [
+    "Porque as pequenas não têm moradores",
+    "Porque as maiores produzem todos os alimentos",
+    "Porque nas maiores há serviços que as pequenas não têm, como hospitais especializados e aeroportos",
+    "Porque é proibido construir escolas nas pequenas"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mapa temático, para que serve a legenda?",
+   "alternativas": [
+    "Para enfeitar o mapa",
+    "Para explicar o que significa cada símbolo e cada cor",
+    "Para mostrar a hora",
+    "Para dizer o nome de quem desenhou"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No Carnaval, por que muitas pessoas viajam de uma cidade para outra?",
+   "linhas": 2,
+   "resposta": "Para participar de festas e desfiles em outras cidades, visitar parentes ou descansar. Algumas pessoas também viajam para trabalhar nas festas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que liga as cidades de uma rede?",
+   "alternativas": [
+    "Só as nuvens",
+    "Os muros",
+    "As placas de rua",
+    "Estradas, ferrovias, rios e linhas de avião"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na legenda, que símbolo você usaria para a metrópole: um círculo grande ou pequeno? Por quê?",
+   "linha": true,
+   "resposta": "Um círculo grande, para mostrar que é a maior cidade e a que tem mais serviços."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ônibus do bloco de Serra dos Ventos anda 50 km em 1 hora. Quanto tempo ele leva até Porto Grande pela estrada direta?",
+   "alternativas": [
+    "2 horas",
+    "3 horas",
+    "4 horas",
+    "150 horas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na sua região, para qual cidade maior as pessoas costumam ir quando precisam de hospital, faculdade ou compras?",
+   "linhas": 2,
+   "resposta": "Resposta pessoal."
+  }
+ ]
+}

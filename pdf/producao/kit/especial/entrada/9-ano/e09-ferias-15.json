@@ -1,0 +1,161 @@
+{
+ "id": "e09-ferias-15",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "9º ano",
+ "materia": "Geografia",
+ "faixa": "Geografia · 9º ano",
+ "titulo": "Simulação de feira: o caminho do alimento",
+ "resumo": "Simular a cadeia de um alimento do campo até a mesa para entender a agropecuária, os custos, o desperdício e a desigualdade no acesso à comida.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF09GE13"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A agropecuária produz alimentos e matérias-primas que abastecem as cidades e as indústrias. Entre o campo e a mesa há uma cadeia: produção, transporte, armazenamento, industrialização, comércio e consumo. Cada etapa acrescenta custos e pode gerar desperdício. No mundo, a produção de alimentos é grande, mas o acesso é desigual: muitas pessoas passam fome porque não têm renda para comprar ou porque o alimento não chega até elas. Exemplo: um tomate colhido numa pequena propriedade passa pelo caminhão, pela central de abastecimento e pela feira antes de chegar à salada."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Simulação de feira: do campo à mesa",
+   "itens": [
+    "A turma se divide em papéis: agricultores familiares, grande produtor, transportadores, central de abastecimento, feirantes, mercado e consumidores.",
+    "Os produtores recebem cartões de alimentos feitos de papel (tomate, arroz, feijão, banana, leite), cada um com uma etiqueta de preço inicial em dinheiro de papel.",
+    "Os alimentos passam de mão em mão. Em cada etapa, quem recebe acrescenta um custo (frete, armazenamento, lucro) e anota na etiqueta.",
+    "Sorteiem cartões de imprevisto: \"chuva forte estragou parte da colheita\", \"estrada interditada\", \"frutas machucadas no transporte\". Cada imprevisto muda a quantidade ou o preço.",
+    "No fim, comparem o preço inicial e o final, contem quanto alimento se perdeu e discutam quem conseguiu comprar e quem ficou sem.",
+    "Sozinho ou em família: escolha um alimento da sua casa, leia a embalagem ou pergunte na feira de onde ele veio e desenhe o caminho dele até a sua mesa."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel para cartões e dinheiro de faz de conta",
+    "Canetas",
+    "Etiquetas",
+    "Saquinhos ou caixas"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Caminho de 1 kg de tomate (valores inventados)",
+   "cab": [
+    "Etapa",
+    "Preço do quilo no fim da etapa"
+   ],
+   "linhas": [
+    [
+     "Agricultor",
+     "R$ 2,00"
+    ],
+    [
+     "Transporte",
+     "R$ 2,50"
+    ],
+    [
+     "Central de abastecimento",
+     "R$ 3,20"
+    ],
+    [
+     "Feira",
+     "R$ 5,00"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "A palavra agropecuária reúne:",
+   "alternativas": [
+    "agricultura e pecuária",
+    "indústria e comércio",
+    "pesca e mineração",
+    "transporte e turismo"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite três etapas da cadeia de um alimento, do campo até a mesa.",
+   "linha": true,
+   "resposta": "Três entre: produção, transporte, armazenamento, industrialização, comércio e consumo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na tabela, quantos reais o quilo do tomate aumentou do agricultor até a feira?",
+   "linha": true,
+   "resposta": "R$ 3,00 (5,00 - 2,00)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na tabela, o preço do tomate na feira é quantas vezes o preço pago ao agricultor?",
+   "alternativas": [
+    "1,5 vez",
+    "2 vezes",
+    "2,5 vezes",
+    "5 vezes"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que existe fome no mundo, mesmo com grande produção de alimentos?",
+   "alternativas": [
+    "Porque nenhum país produz alimentos",
+    "Porque todo alimento é exportado para um só país",
+    "Porque as pessoas não gostam de comer",
+    "Porque o acesso é desigual: falta renda ou o alimento não chega a todos"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas situações é um exemplo de desperdício na cadeia do alimento?",
+   "alternativas": [
+    "Comprar só o necessário",
+    "Frutas machucadas no transporte jogadas fora",
+    "Aproveitar talos e cascas",
+    "Doar alimentos próximos do vencimento"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite uma matéria-prima da agropecuária usada pela indústria e o produto feito com ela.",
+   "linha": true,
+   "resposta": "Exemplos: algodão para tecidos; cana-de-açúcar para açúcar ou etanol; leite para queijo; soja para óleo; couro para calçados."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que caracteriza a agricultura familiar?",
+   "alternativas": [
+    "Só usa máquinas, sem nenhum trabalhador",
+    "É feita em propriedades menores, com trabalho principalmente da família",
+    "Produz apenas para exportação",
+    "Acontece apenas dentro das cidades"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como a distância entre o lugar de produção e o consumidor influencia o preço e o desperdício dos alimentos?",
+   "linhas": 3,
+   "resposta": "Quanto maior a distância, mais etapas de transporte e armazenamento, o que aumenta os custos e as chances de o alimento estragar no caminho."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite duas atitudes que ajudam a reduzir o desperdício de alimentos em casa.",
+   "linhas": 2,
+   "resposta": "Duas entre: planejar as compras, guardar os alimentos do jeito certo, aproveitar sobras, talos e cascas, servir porções menores, observar a validade."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descreva o caminho de um alimento da sua casa até a sua mesa, do jeito que você descobriu.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se que cite o lugar de produção e algumas etapas (transporte, comércio)."
+  }
+ ]
+}

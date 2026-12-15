@@ -1,0 +1,163 @@
+{
+ "id": "e06-anonovo-03",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Ano Novo",
+ "serie": "6º ano",
+ "materia": "Geografia",
+ "faixa": "Geografia · 6º ano",
+ "titulo": "A virada dá a volta ao mundo: fusos horários",
+ "resumo": "Com um jogo de cartas feito em casa, a turma relaciona a rotação da Terra aos fusos horários e calcula a hora da virada do ano em diferentes lugares.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF06GE03"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A Terra gira em torno de si mesma, de oeste para leste. É o movimento de rotação, que dura cerca de 24 horas e causa o dia e a noite. Como a Terra gira nesse sentido, o Sol aparece primeiro nos lugares mais a leste. Para organizar as horas, o planeta foi dividido em 24 fusos horários, um para cada hora. Indo para leste, as horas aumentam; indo para oeste, diminuem. Exemplo: em dezembro, quando é meia-noite do dia 1º de janeiro em Lisboa, em Portugal, ainda são 21 horas do dia 31 de dezembro em Brasília."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Diferença de horário para Brasília em dezembro",
+   "cab": [
+    "Lugar",
+    "Diferença"
+   ],
+   "linhas": [
+    [
+     "Tóquio (Japão)",
+     "12 horas a mais"
+    ],
+    [
+     "Lisboa (Portugal)",
+     "3 horas a mais"
+    ],
+    [
+     "Fernando de Noronha (PE)",
+     "1 hora a mais"
+    ],
+    [
+     "Manaus (AM)",
+     "1 hora a menos"
+    ],
+    [
+     "Rio Branco (AC)",
+     "2 horas a menos"
+    ],
+    [
+     "Nova York (Estados Unidos)",
+     "2 horas a menos"
+    ]
+   ]
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Jogo de cartas dos fusos horários",
+   "itens": [
+    "Recortem 7 cartas de papel-cartão. Em cada uma, escrevam um lugar e a sua diferença de horário para Brasília, usando a tabela: Tóquio, Lisboa, Fernando de Noronha, Brasília (0 hora), Manaus, Rio Branco e Nova York.",
+    "Rodada \"Quem comemora primeiro?\": embaralhem, cada jogador vira uma carta, e ganha as cartas da rodada quem tiver o lugar onde a meia-noite chega antes. Se houver empate, como Rio Branco e Nova York, desempatem virando outra carta.",
+    "Rodada do relógio: o líder diz uma hora de Brasília, por exemplo \"20 h do dia 31 de dezembro\". Cada jogador calcula a hora do lugar da sua carta, e quem acertar primeiro marca um ponto.",
+    "Rodada final: juntem as 7 cartas e coloquem-nas em fila, do primeiro ao último lugar a comemorar o Ano Novo.",
+    "Em grupo, joguem em quartetos e troquem o líder a cada rodada. Sozinho ou em família, jogue com alguém de casa ou desafie-se a montar a fila final em menos de 1 minuto."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel-cartão ou caixa de cereal",
+    "Tesoura sem ponta",
+    "Canetinha",
+    "Mapa-múndi ou globo, se houver",
+    "Papel e lápis para as contas"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual movimento da Terra causa o dia e a noite?",
+   "alternativas": [
+    "Translação",
+    "Rotação",
+    "Inclinação",
+    "Eclipse"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em quantos fusos horários o planeta foi dividido?",
+   "alternativas": [
+    "12",
+    "36",
+    "4",
+    "24"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "A Terra tem 360 graus de volta. Quantos graus ocupa cada fuso horário?",
+   "linha": true,
+   "resposta": "15 graus (360 ÷ 24)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando é meia-noite do dia 1º de janeiro em Lisboa, que horas são em Brasília?",
+   "alternativas": [
+    "21 h do dia 31 de dezembro",
+    "3 h do dia 1º de janeiro",
+    "0 h do dia 1º de janeiro",
+    "18 h do dia 31 de dezembro"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando é meia-noite da virada em Tóquio, que horas são em Brasília?",
+   "linha": true,
+   "resposta": "12 h, meio-dia do dia 31 de dezembro."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos fusos horários o Brasil tem?",
+   "alternativas": [
+    "1",
+    "2",
+    "4",
+    "6"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando é meia-noite da virada em Brasília, que horas são em Manaus?",
+   "linha": true,
+   "resposta": "23 h do dia 31 de dezembro."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os lugares mais a leste comemoram o Ano Novo antes?",
+   "linhas": 2,
+   "resposta": "Porque a Terra gira de oeste para leste. Assim, o dia, e também a meia-noite, chega primeiro aos lugares mais a leste, que têm as horas adiantadas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma família de Rio Branco quer ver ao vivo, pela televisão, a virada de Brasília. A que horas, no horário de Rio Branco, precisa ligar a televisão?",
+   "alternativas": [
+    "2 h",
+    "22 h",
+    "23 h",
+    "0 h"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Seu primo mora em Lisboa. A que horas de Brasília você deve mandar uma mensagem para chegar exatamente na virada de lá? Explique.",
+   "linhas": 2,
+   "resposta": "Às 21 h do dia 31 de dezembro, porque em dezembro Lisboa está 3 horas adiantada em relação a Brasília."
+  }
+ ]
+}

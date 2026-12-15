@@ -1,0 +1,181 @@
+{
+ "id": "e04-ferias-13",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Diário do termômetro: máximas e mínimas das férias",
+ "resumo": "Registrar as temperaturas máxima e mínima de cada dia durante uma semana de férias, montar um gráfico de colunas e comparar os dias.",
+ "tipo": "explicacao",
+ "duracao": "1 semana de registro e 1 aula",
+ "bncc": [
+  "EF04MA24",
+  "EF04MA23"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A temperatura mostra se está mais quente ou mais frio e é medida com o termômetro, em graus Celsius (°C). Em cada dia há uma temperatura máxima, a mais alta, geralmente à tarde, e uma mínima, a mais baixa, geralmente de madrugada. A diferença entre elas mostra quanto a temperatura variou no dia. Exemplo: num dia com máxima de 32 °C e mínima de 23 °C, a variação foi de 32 - 23 = 9 graus. Num gráfico de colunas agrupadas, cada dia tem duas colunas: uma para a máxima e outra para a mínima."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Diário do termômetro",
+   "itens": [
+    "Durante 7 dias de férias, com a ajuda de um adulto, descubra a temperatura máxima e a mínima de cada dia: use um termômetro de casa, a previsão do tempo no rádio, na TV, no jornal ou no celular.",
+    "Anote tudo numa tabela com três colunas: dia, máxima e mínima.",
+    "Em papel quadriculado, faça um gráfico de colunas agrupadas: para cada dia, uma coluna vermelha para a máxima e uma azul para a mínima. Cada quadradinho vale 1 grau.",
+    "Calcule a variação de cada dia, subtraindo a mínima da máxima, e circule o dia mais quente e o mais fresco.",
+    "Em sala, comparem os gráficos: as semanas foram parecidas? Em família ou sozinho, escreva uma conclusão e uma lista de cuidados para os dias mais quentes."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Termômetro ou acesso à previsão do tempo com um adulto",
+    "Papel quadriculado",
+    "Lápis de cor vermelho e azul",
+    "Régua e lápis"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Uma semana numa cidade imaginária",
+   "cab": [
+    "Dia",
+    "Máxima",
+    "Mínima"
+   ],
+   "linhas": [
+    [
+     "Domingo",
+     "31 °C",
+     "22 °C"
+    ],
+    [
+     "Segunda",
+     "33 °C",
+     "23 °C"
+    ],
+    [
+     "Terça",
+     "34 °C",
+     "25 °C"
+    ],
+    [
+     "Quarta",
+     "29 °C",
+     "21 °C"
+    ],
+    [
+     "Quinta",
+     "27 °C",
+     "20 °C"
+    ],
+    [
+     "Sexta",
+     "30 °C",
+     "22 °C"
+    ],
+    [
+     "Sábado",
+     "32 °C",
+     "23 °C"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que unidade costumamos medir a temperatura no Brasil?",
+   "alternativas": [
+    "Metro",
+    "Grau Celsius",
+    "Quilograma",
+    "Litro"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na tabela, qual foi a maior temperatura máxima da semana e em que dia?",
+   "linha": true,
+   "resposta": "34 °C, na terça."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual dia aconteceu a menor temperatura mínima?",
+   "alternativas": [
+    "Domingo",
+    "Quarta",
+    "Sexta",
+    "Quinta"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto a temperatura variou na segunda-feira?",
+   "linha": true,
+   "resposta": "10 graus (33 - 23)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual dia teve a MAIOR variação de temperatura?",
+   "alternativas": [
+    "Segunda",
+    "Terça",
+    "Quinta",
+    "Sábado"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi o dia mais fresco, isto é, com a menor máxima?",
+   "alternativas": [
+    "Quarta",
+    "Domingo",
+    "Quinta",
+    "Sexta"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos graus a máxima de terça foi maior que a máxima de quinta?",
+   "linha": true,
+   "resposta": "7 graus (34 - 27)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em quantos dias a temperatura máxima passou de 30 °C?",
+   "alternativas": [
+    "3 dias",
+    "4 dias",
+    "5 dias",
+    "6 dias"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No gráfico de colunas agrupadas, o que mostram as duas colunas de cada dia?",
+   "linha": true,
+   "resposta": "A temperatura máxima e a temperatura mínima do dia."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num dia de inverno, uma cidade imaginária do Sul marcou mínima de 4 °C e outra, do Norte, marcou 23 °C. Qual foi a diferença?",
+   "linha": true,
+   "resposta": "19 graus (23 - 4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que cuidados devemos ter nos dias mais quentes das férias?",
+   "linhas": 2,
+   "resposta": "Beber bastante água, usar protetor solar, chapéu ou boné, ficar na sombra e evitar o sol forte no meio do dia."
+  }
+ ]
+}

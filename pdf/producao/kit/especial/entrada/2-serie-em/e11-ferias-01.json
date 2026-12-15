@@ -1,0 +1,181 @@
+{
+ "id": "e11-ferias-01",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Roteiro de viagem imaginária com escala e orçamento",
+ "resumo": "Planejar uma viagem de faz de conta com escala, calculando velocidade média, tempo e orçamento do grupo.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EM13MAT314",
+  "EM13MAT203"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Velocidade média é a distância percorrida dividida pelo tempo gasto: v = d / t. Ela não diz se o veículo andou sempre no mesmo ritmo, só resume o trajeto. Num roteiro com escala, o tempo parado também entra na conta da viagem inteira. Exemplo: um ônibus percorre 360 km em 4,5 h, então v = 360 / 4,5 = 80 km/h. Se a viagem tivesse mais 1,5 h de escala, o tempo total seria 6 h e a velocidade média da viagem inteira cairia para 360 / 6 = 60 km/h."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Agência de viagens da turma",
+   "itens": [
+    "Ninguém precisa viajar de verdade: a viagem é imaginária, entre as cidades inventadas do quadro abaixo.",
+    "Em grupos de 3 ou 4, cada equipe vira uma agência de viagens e recebe um orçamento de papel (por exemplo, R$ 1 000,00).",
+    "Usando o quadro de horários, a equipe calcula distâncias, tempos, velocidades médias e o custo das passagens para o grupo.",
+    "A agência compara a viagem de ônibus com o aluguel de uma van e decide qual é mais barata para o grupo, mostrando as contas.",
+    "Cada agência apresenta seu roteiro em um cartaz com mapa desenhado, horários e orçamento final, e a turma escolhe o roteiro mais bem justificado.",
+    "Sozinho ou em família: monte o roteiro em uma folha e explique as contas para alguém da casa, que faz o papel de cliente da agência."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Folhas de papel e cartolina",
+    "Lápis, régua e canetinhas",
+    "Calculadora (ou celular) para conferir as contas",
+    "Dinheiro de papel feito em casa (opcional)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Quadro de horários (cidades inventadas)",
+   "cab": [
+    "Trecho",
+    "Distância",
+    "Saída",
+    "Chegada",
+    "Passagem por pessoa"
+   ],
+   "linhas": [
+    [
+     "Vila Aurora até Serra Azul",
+     "240 km",
+     "7h00",
+     "10h00",
+     "R$ 72,00"
+    ],
+    [
+     "Escala em Serra Azul",
+     "",
+     "10h00",
+     "11h30",
+     ""
+    ],
+    [
+     "Serra Azul até Porto Sereno",
+     "180 km",
+     "11h30",
+     "14h00",
+     "R$ 54,00"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi a velocidade média do ônibus no trecho de Vila Aurora até Serra Azul?",
+   "alternativas": [
+    "60 km/h",
+    "72 km/h",
+    "80 km/h",
+    "90 km/h"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a velocidade média no trecho de Serra Azul até Porto Sereno.",
+   "linha": true,
+   "resposta": "72 km/h (180 km em 2,5 h: 180 / 2,5 = 72)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a distância total do roteiro?",
+   "alternativas": [
+    "420 km",
+    "240 km",
+    "360 km",
+    "480 km"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Considerando a viagem inteira, de 7h00 até 14h00, com a escala, qual foi a velocidade média?",
+   "alternativas": [
+    "80 km/h",
+    "72 km/h",
+    "76 km/h",
+    "60 km/h"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a velocidade média da viagem inteira é menor que a de cada trecho?",
+   "linhas": 2,
+   "resposta": "Porque o tempo parado na escala (1h30) entra no tempo total, mas não aumenta a distância percorrida."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto custam as passagens dos dois trechos para um grupo de 4 pessoas?",
+   "linha": true,
+   "resposta": "R$ 504,00 (72 + 54 = 126 por pessoa; 126 x 4 = 504)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na escala, cada pessoa vai gastar R$ 18,00 com lanche. Qual é o gasto total do grupo de 4 pessoas com passagens e lanche?",
+   "alternativas": [
+    "R$ 522,00",
+    "R$ 576,00",
+    "R$ 504,00",
+    "R$ 594,00"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Seja n o número de pessoas. Qual lei dá o custo C, em reais, de passagens e lanche?",
+   "alternativas": [
+    "C(n) = 126n",
+    "C(n) = 144 + n",
+    "C(n) = 144n",
+    "C(n) = 18n + 126"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com orçamento de R$ 1 000,00 para passagens e lanche, quantas pessoas, no máximo, podem ir? Mostre a conta.",
+   "linhas": 2,
+   "resposta": "6 pessoas (144 x 6 = 864 cabe no orçamento; 144 x 7 = 1 008 passa de R$ 1 000,00)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma van custa R$ 300,00 fixos mais R$ 1,20 por km rodado, para até 10 pessoas. Para os 420 km, a van sai mais barata que as passagens de ônibus (R$ 126,00 por pessoa) a partir de quantas pessoas?",
+   "alternativas": [
+    "5 pessoas",
+    "7 pessoas",
+    "6 pessoas",
+    "8 pessoas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a passagem do primeiro trecho subir 10%, qual será o novo preço?",
+   "linha": true,
+   "resposta": "R$ 79,20 (72 x 1,1 = 79,20)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie um roteiro imaginário com uma escala entre duas cidades inventadas, informando distâncias e horários, e calcule a velocidade média da viagem inteira.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se o uso correto de v = d / t, contando o tempo da escala no tempo total."
+  }
+ ]
+}

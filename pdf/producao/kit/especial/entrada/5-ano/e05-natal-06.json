@@ -1,0 +1,175 @@
+{
+ "id": "e05-natal-06",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Robô entregador de presentes no plano cartesiano",
+ "resumo": "Programar um colega robô para entregar presentes de papel em pontos do plano cartesiano, usando coordenadas, direções e giros.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF05MA15",
+  "EF05MA14"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "No plano cartesiano, cada ponto tem um par de números chamado coordenadas. O primeiro número diz quantas casas andamos na horizontal, para a direita. O segundo diz quantas casas subimos na vertical. Os dois partem do ponto (0, 0), a origem. Exemplo: para achar o ponto (3, 5), andamos 3 casas para a direita e subimos 5. Atenção: (3, 5) e (5, 3) são pontos diferentes! Para descrever um caminho, também usamos giros: girar à direita ou à esquerda muda a direção do movimento."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Robô entregador de presentes",
+   "itens": [
+    "No chão da sala ou do quintal, faça um quadriculado com fita crepe ou giz, com os eixos numerados de 0 a 8. Em casa, dá para usar papel quadriculado e uma tampinha como robô.",
+    "Coloque nos pontos da tabela os objetos do mapa, desenhados em papel.",
+    "Uma pessoa é o robô e começa na origem (0, 0), olhando para a direita. Outra é a programadora e escreve os comandos em um papel, por exemplo: ANDE 2, GIRE À ESQUERDA, ANDE 3.",
+    "O robô só obedece aos comandos escritos, sem pensar. Se ele parar no ponto errado, a programadora corrige o programa.",
+    "Cada entrega certa vale 1 ponto: o robô leva o presente até o objeto sorteado e diz as coordenadas do ponto de chegada.",
+    "Troquem os papéis. Sozinho, escreva os programas e teste movendo a tampinha no papel."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Fita crepe ou giz",
+    "Papel quadriculado e uma tampinha (para fazer em casa)",
+    "Papel e lápis para os comandos",
+    "Desenhos dos objetos do mapa"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Mapa do tesouro da turma",
+   "cab": [
+    "Objeto",
+    "Coordenadas"
+   ],
+   "linhas": [
+    [
+     "Árvore",
+     "(2, 3)"
+    ],
+    [
+     "Estrela",
+     "(5, 6)"
+    ],
+    [
+     "Sino",
+     "(7, 1)"
+    ],
+    [
+     "Caixa azul",
+     "(4, 4)"
+    ],
+    [
+     "Vela",
+     "(0, 5)"
+    ],
+    [
+     "Presente vermelho",
+     "(6, 2)"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são as coordenadas da estrela no mapa?",
+   "alternativas": [
+    "(6, 5)",
+    "(5, 6)",
+    "(5, 5)",
+    "(6, 6)"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que objeto está no ponto (7, 1)?",
+   "linha": true,
+   "resposta": "O sino."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para chegar ao ponto (4, 4), saindo da origem, o que fazemos?",
+   "alternativas": [
+    "Andamos 4 casas para a direita e subimos 4",
+    "Subimos 8 casas",
+    "Andamos 4 casas para a direita e descemos 4",
+    "Andamos 8 casas para a direita"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual objeto está sobre o eixo vertical?",
+   "alternativas": [
+    "Árvore",
+    "Sino",
+    "Vela",
+    "Presente vermelho"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Saindo da árvore, você anda 3 casas para a direita e sobe 3 casas. Em que ponto chega e qual objeto está lá?",
+   "linha": true,
+   "resposta": "(5, 6), onde está a estrela."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Saindo da caixa azul (4, 4), que caminho leva ao presente vermelho (6, 2)?",
+   "alternativas": [
+    "2 casas para a direita e 2 para cima",
+    "4 casas para a direita e 2 para baixo",
+    "2 casas para a direita e 2 para baixo",
+    "6 casas para a direita e 2 para baixo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lucas disse (3, 6), mas o presente estava em (6, 3). Qual foi o erro dele?",
+   "linhas": 2,
+   "resposta": "Ele trocou a ordem dos números: o primeiro indica a horizontal e o segundo, a vertical."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O robô está na origem, olhando para a direita, e recebe: ANDE 4, GIRE À ESQUERDA, ANDE 4. Em que ponto ele para?",
+   "alternativas": [
+    "(8, 0), no eixo horizontal",
+    "(4, 4), na caixa azul",
+    "(0, 4), no eixo vertical",
+    "(4, 0), no eixo horizontal"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o caminho para ir da vela (0, 5) até o sino (7, 1).",
+   "linha": true,
+   "resposta": "Andar 7 casas para a direita e descer 4 casas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma criança saiu da origem, andou 2 casas para a direita, subiu 5 e depois andou mais 3 para a direita. Em que ponto parou?",
+   "alternativas": [
+    "(5, 5)",
+    "(2, 8)",
+    "(3, 5)",
+    "(5, 3)"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O robô está na árvore, olhando para a direita. Escreva um programa, com pelo menos um giro, para ele chegar ao presente vermelho.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: ANDE 4 (chega a (6, 3)), GIRE À DIREITA, ANDE 1 (chega a (6, 2))."
+  }
+ ]
+}

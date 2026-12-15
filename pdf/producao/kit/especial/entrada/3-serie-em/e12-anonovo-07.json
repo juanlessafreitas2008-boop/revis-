@@ -1,0 +1,162 @@
+{
+ "id": "e12-anonovo-07",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Ano Novo",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Escape room da contagem regressiva: PA e PG",
+ "resumo": "Abrir os cadeados de um escape room de papel resolvendo problemas de progressões aritméticas e geométricas ligados ao Ano Novo.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EM13MAT507",
+  "EM13MAT508"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma progressão aritmética (PA) cresce somando sempre a mesma razão r: an = a1 + (n - 1) · r, e a soma dos n primeiros termos é Sn = (a1 + an) · n ÷ 2. Uma progressão geométrica (PG) cresce multiplicando sempre pela mesma razão q: an = a1 · q^(n - 1), e a soma é Sn = a1 · (q^n - 1) ÷ (q - 1). Exemplo: na contagem regressiva 10, 9, 8, ..., 1 há uma PA de razão -1, e a soma dos termos é (10 + 1) · 10 ÷ 2 = 55. Já 2, 4, 8, 16 é uma PG de razão 2."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Escape room de papel",
+   "itens": [
+    "A história: um cofre guarda o plano da festa de Ano Novo da turma e só abre com quatro códigos, cada um escondido num desafio de progressões.",
+    "Em grupos, montem quatro envelopes ou caixinhas de sucata, com o desafio do quadro escrito por fora e uma pista da senha final por dentro.",
+    "Os grupos resolvem os desafios na ordem; o professor ou um colega confere cada código antes de liberar o envelope seguinte.",
+    "Com as quatro pistas, cada grupo monta a frase secreta, por exemplo uma mensagem de Ano Novo escolhida pelo professor.",
+    "No final, cada grupo explica para a turma como resolveu um dos cadeados, dizendo se era PA ou PG e por quê.",
+    "Sozinho ou em família: resolva os desafios marcando o tempo e depois crie um cadeado novo para alguém da casa resolver."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Envelopes ou caixinhas de sucata",
+    "Papel, lápis e calculadora",
+    "Fita adesiva",
+    "Relógio para cronometrar"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Desafios dos cadeados",
+   "cab": [
+    "Cadeado",
+    "Desafio"
+   ],
+   "linhas": [
+    [
+     "1",
+     "Na PA 3, 7, 11, ..., o código é o 20º termo."
+    ],
+    [
+     "2",
+     "Um relógio antigo dá 1 badalada à 1 h, 2 badaladas às 2 h, e assim por diante, até 12 badaladas ao meio-dia. O código é o total de badaladas da 1 h ao meio-dia."
+    ],
+    [
+     "3",
+     "Uma pessoa envia uma mensagem de feliz ano novo para 3 amigos; cada um que recebe envia para 3 pessoas novas, e assim por diante. O código é quantas pessoas recebem a mensagem na 5ª rodada de envios."
+    ],
+    [
+     "4",
+     "Uma estudante guarda R$ 10,00 na 1ª semana do ano e, a cada semana, R$ 5,00 a mais que na anterior. O código é o valor guardado na 52ª semana."
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Código do cadeado 1: qual é o 20º termo da PA 3, 7, 11, ...?",
+   "linha": true,
+   "resposta": "79 (3 + 19 × 4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Código do cadeado 2: quantas badaladas o relógio dá da 1 h ao meio-dia?",
+   "alternativas": [
+    "66",
+    "72",
+    "78",
+    "144"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Código do cadeado 3: quantas pessoas recebem a mensagem na 5ª rodada?",
+   "alternativas": [
+    "15",
+    "243",
+    "81",
+    "729"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Somando as 5 rodadas, quantas pessoas receberam a mensagem?",
+   "linha": true,
+   "resposta": "363 (3 + 9 + 27 + 81 + 243)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Código do cadeado 4: quanto a estudante guarda na 52ª semana?",
+   "linha": true,
+   "resposta": "R$ 265,00 (10 + 51 × 5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto a estudante juntou ao todo nas 52 semanas?",
+   "alternativas": [
+    "R$ 3 575,00",
+    "R$ 7 150,00",
+    "R$ 13 780,00",
+    "R$ 6 890,00"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A sequência da contagem regressiva 10, 9, 8, ..., 1 é:",
+   "alternativas": [
+    "Uma PA de razão 1",
+    "Uma PG de razão -1",
+    "Uma PG de razão 1/10",
+    "Uma PA de razão -1"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando marcamos os termos de uma PA num gráfico (posição no eixo x e valor no eixo y), os pontos:",
+   "alternativas": [
+    "Ficam sobre uma reta, como numa função afim",
+    "Formam uma curva exponencial",
+    "Formam uma parábola",
+    "Ficam espalhados sem padrão"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma folha de papel é dobrada ao meio 10 vezes seguidas, e cada dobra dobra o número de camadas. Quantas camadas há no final?",
+   "linha": true,
+   "resposta": "1 024 camadas (2¹⁰)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique a diferença entre o crescimento da poupança da estudante (PA) e o crescimento da mensagem (PG).",
+   "linhas": 3,
+   "resposta": "Na PA, o valor aumenta sempre a mesma quantidade (R$ 5,00 por semana): é um crescimento linear. Na PG, o número é multiplicado sempre pelo mesmo fator (3): é um crescimento exponencial, que logo fica muito maior."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie um quinto cadeado para o escape room usando uma PA ou uma PG e dê a resposta.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se um problema que identifique a razão e use corretamente a fórmula do termo geral ou da soma."
+  }
+ ]
+}

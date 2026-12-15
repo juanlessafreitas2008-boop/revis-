@@ -1,0 +1,177 @@
+{
+ "id": "e05-voltaaulas-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Volta às aulas",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Pesquisa da turma com gráfico de tampinhas",
+ "resumo": "Fazer uma pesquisa com a turma, organizar os dados em tabela de dupla entrada e montar um gráfico de colunas.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EF05MA25",
+  "EF05MA24"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma pesquisa começa com uma pergunta. As respostas são os dados, que organizamos em uma tabela e mostramos em um gráfico. No gráfico de colunas, cada coluna representa uma resposta, e a altura mostra quantas vezes ela apareceu. Exemplo: em uma pesquisa sobre a fruta preferida, 8 alunos escolheram manga, 5 escolheram banana e 3 escolheram uva. A coluna da manga é a mais alta, então a manga foi a fruta mais votada."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Gráfico de tampinhas da turma",
+   "itens": [
+    "Em grupo, escolham uma pergunta para conhecer melhor a turma na volta às aulas, como \"Qual é a sua matéria preferida?\" ou \"Quantos irmãos você tem?\".",
+    "Façam a pergunta a cada colega e marquem as respostas com tracinhos em uma tabela.",
+    "No chão ou em uma cartolina, montem colunas com tampinhas: uma tampinha para cada voto.",
+    "Passem o gráfico para o papel quadriculado, com título, nome de cada coluna e números.",
+    "Escrevam um pequeno texto contando para que serviu a pesquisa e o que vocês descobriram.",
+    "Em família: pergunte a pelo menos 8 pessoas (parentes, vizinhos, amigos da rua) e monte o gráfico na mesa com tampinhas ou grãos de feijão."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Tampinhas ou grãos de feijão",
+    "Cartolina ou papel quadriculado",
+    "Régua",
+    "Lápis de cor"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Matéria preferida de uma turma do 5º ano (dados inventados)",
+   "cab": [
+    "Matéria",
+    "Meninas",
+    "Meninos"
+   ],
+   "linhas": [
+    [
+     "Português",
+     "4",
+     "3"
+    ],
+    [
+     "Matemática",
+     "5",
+     "6"
+    ],
+    [
+     "Ciências",
+     "3",
+     "4"
+    ],
+    [
+     "História",
+     "2",
+     "1"
+    ],
+    [
+     "Geografia",
+     "1",
+     "2"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual matéria teve mais votos no total?",
+   "alternativas": [
+    "Português",
+    "Matemática",
+    "Ciências",
+    "Geografia"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos alunos, ao todo, votaram em Ciências?",
+   "linha": true,
+   "resposta": "7 alunos (3 + 4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos alunos participaram da pesquisa?",
+   "alternativas": [
+    "15",
+    "16",
+    "31",
+    "29"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas meninas votaram?",
+   "linha": true,
+   "resposta": "15 meninas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes pares de matérias teve o mesmo número de votos no total?",
+   "alternativas": [
+    "Português e Ciências",
+    "Matemática e Ciências",
+    "História e Português",
+    "Português e Matemática"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual destas matérias as meninas votaram mais que os meninos?",
+   "alternativas": [
+    "Matemática",
+    "Ciências",
+    "Geografia",
+    "História"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos votos Matemática teve a mais que Português?",
+   "linha": true,
+   "resposta": "4 votos (11 - 7)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um gráfico de colunas, o que a altura de cada coluna mostra?",
+   "alternativas": [
+    "A cor preferida",
+    "A quantidade de votos",
+    "O nome do aluno",
+    "A data da pesquisa"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "As respostas da pergunta \"Quantos irmãos você tem?\" são:",
+   "alternativas": [
+    "números",
+    "cores",
+    "nomes de matérias",
+    "sim ou não"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma frase que resuma o resultado da pesquisa da tabela.",
+   "linhas": 3,
+   "resposta": "Exemplo: Matemática foi a matéria preferida da turma, com 11 votos, e História e Geografia foram as menos votadas, com 3 votos cada."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que pergunta você faria para conhecer melhor a sua turma nesta volta às aulas?",
+   "linhas": 2,
+   "resposta": "Resposta pessoal."
+  }
+ ]
+}

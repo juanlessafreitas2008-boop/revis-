@@ -1,0 +1,171 @@
+{
+ "id": "e09-voltaaulas-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Volta às aulas",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Plano de estudos com horas em partes proporcionais",
+ "resumo": "Organizar um cronograma de estudos dividindo as horas da semana em partes proporcionais e analisando a relação entre semanas e horas estudadas.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF09MA08",
+  "EF09MA06"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Dividir em partes proporcionais é repartir um total de acordo com pesos. Exemplo: Davi tem 12 horas por semana para revisar Matemática, Português e Inglês, com pesos 3, 2 e 1, porque Matemática é a que ele mais precisa reforçar. Somamos os pesos: 3 + 2 + 1 = 6. Cada parte vale 12 ÷ 6 = 2 horas. Então ficam 3 × 2 = 6 h de Matemática, 2 × 2 = 4 h de Português e 1 × 2 = 2 h de Inglês."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Plano de estudos com cronograma da semana",
+   "itens": [
+    "Liste as matérias do 9º ano e dê a cada uma um peso de 1 a 4, conforme o quanto você precisa revisar.",
+    "Decida quantas horas por semana vai estudar fora da aula (por exemplo, 10 horas) e divida esse total em partes proporcionais aos pesos.",
+    "Monte o cronograma numa tabela com os dias da semana, os horários, as pausas e o tempo livre para descansar e brincar.",
+    "Em grupo: troquem os cronogramas, confiram as contas uns dos outros e digam se o plano parece possível de cumprir.",
+    "Durante duas semanas, marque as horas cumpridas e faça um gráfico de linhas com as horas acumuladas.",
+    "Sozinho ou em família: mostre o cronograma para alguém de casa e combinem os horários que funcionam para todos."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Caderno ou folha quadriculada",
+    "Régua",
+    "Lápis de cor",
+    "Calculadora (opcional)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Cronograma de Davi (12 horas por semana)",
+   "cab": [
+    "Dia",
+    "Matéria",
+    "Tempo"
+   ],
+   "linhas": [
+    [
+     "Segunda",
+     "Matemática",
+     "2 h"
+    ],
+    [
+     "Terça",
+     "Português",
+     "2 h"
+    ],
+    [
+     "Quarta",
+     "Matemática",
+     "2 h"
+    ],
+    [
+     "Quinta",
+     "Inglês",
+     "2 h"
+    ],
+    [
+     "Sexta",
+     "Português",
+     "2 h"
+    ],
+    [
+     "Sábado",
+     "Matemática",
+     "2 h"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dividindo 15 horas em partes proporcionais a 2 e 3, obtemos:",
+   "alternativas": [
+    "7,5 h e 7,5 h",
+    "6 h e 9 h",
+    "5 h e 10 h",
+    "2 h e 3 h"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lia tem 15 horas por semana e deu pesos 4 (Matemática), 3 (Ciências), 2 (Português) e 1 (Geografia). Quantas horas vão para cada matéria?",
+   "linha": true,
+   "resposta": "Matemática 6 h, Ciências 4,5 h, Português 3 h e Geografia 1,5 h (15 ÷ 10 = 1,5 h por peso)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se Davi cumprir as 12 horas todas as semanas, quantas horas terá estudado em 5 semanas?",
+   "linha": true,
+   "resposta": "60 horas (12 × 5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual fórmula relaciona o número de semanas (s) com as horas acumuladas (h) no plano de Davi?",
+   "alternativas": [
+    "h = 12s",
+    "h = s + 12",
+    "s = 12h",
+    "h = 12 ÷ s"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O gráfico de h = 12s, para s = 0, 1, 2, 3..., forma pontos sobre:",
+   "alternativas": [
+    "uma curva que desce",
+    "uma reta horizontal",
+    "uma reta que passa pela origem",
+    "um círculo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana leva 12 dias para ler um livro de 240 páginas, lendo 20 páginas por dia. Lendo 30 páginas por dia, em quantos dias termina?",
+   "alternativas": [
+    "18 dias",
+    "8 dias",
+    "10 dias",
+    "6 dias"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No problema do livro de Ana, as grandezas \"páginas por dia\" e \"número de dias\" são direta ou inversamente proporcionais?",
+   "linha": true,
+   "resposta": "Inversamente proporcionais: quando uma aumenta, a outra diminui na mesma proporção."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Três colegas vão resolver 36 exercícios de revisão, divididos em partes proporcionais ao tempo livre de cada um: 2 h, 3 h e 4 h. Quantos exercícios cada um resolve?",
+   "linha": true,
+   "resposta": "8, 12 e 16 exercícios (36 ÷ 9 = 4 por hora)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Davi cumpriu 9 das 12 horas planejadas numa semana. Que porcentagem do plano ele cumpriu?",
+   "alternativas": [
+    "9%",
+    "12%",
+    "90%",
+    "75%"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Monte um cronograma com o seu total de horas e os seus pesos. Mostre a conta da divisão proporcional.",
+   "linhas": 4,
+   "resposta": "Resposta pessoal. Espera-se que as horas sejam proporcionais aos pesos e que a soma bata com o total escolhido."
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "id": "e10-natal-13",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Escape room do cofre: senhas e contagem",
+ "resumo": "Os grupos resolvem desafios de contagem e probabilidade para descobrir a senha de um cofre de papel cheio de enfeites.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EM13MAT310",
+  "EM13MAT311"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Pelo princípio multiplicativo, se uma escolha pode ser feita de m maneiras e outra de n maneiras, as duas juntas podem ser feitas de m × n maneiras. Uma senha de 3 algarismos, podendo repetir, tem 10 × 10 × 10 = 1 000 possibilidades; sem repetir, são 10 × 9 × 8 = 720. Quando a ordem importa, como em filas e senhas, contamos arranjos e permutações. Quando não importa, contamos combinações: escolher 2 cores de fita entre 6 dá 6 × 5 ÷ 2 = 15. Exemplo: 4 enfeites diferentes em fila podem ser organizados de 4! = 24 maneiras."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Escape room de papel: o cofre dos enfeites",
+   "itens": [
+    "O professor ou um familiar prepara uma caixa fechada com um cadeado de papel de 4 algarismos e, dentro, enfeites ou uma mensagem.",
+    "Em grupos, a turma recebe quatro envelopes com desafios de contagem. Cada resposta indica um algarismo da senha, conforme a regra escrita no envelope (por exemplo, o algarismo das unidades da resposta).",
+    "O grupo só abre o envelope seguinte depois de acertar o anterior. Errou? Confira a conta e tente de novo.",
+    "Com os quatro algarismos, o grupo escreve a senha no cadeado de papel, entrega ao professor e abre o cofre.",
+    "Vence quem abrir primeiro, mas todos devem terminar e explicar as contas.",
+    "Sozinho ou em família: alguém da casa esconde os envelopes e você resolve os desafios marcando o tempo."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Caixa de papelão com tampa",
+    "Envelopes com os desafios",
+    "Cadeado de papel (tira com quatro casas para os algarismos)",
+    "Papel e lápis para as contas",
+    "Cronômetro"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas senhas de 3 algarismos (de 0 a 9) existem se os algarismos puderem se repetir?",
+   "linha": true,
+   "resposta": "1 000 senhas (10 × 10 × 10)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "E quantas senhas de 3 algarismos existem sem repetir algarismos?",
+   "alternativas": [
+    "1 000",
+    "720",
+    "504",
+    "30"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "De quantas maneiras podemos pendurar 5 enfeites diferentes em fila em um galho?",
+   "alternativas": [
+    "25",
+    "60",
+    "120",
+    "20"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "De quantas maneiras podemos escolher 2 cores de fita entre 6 cores diferentes, sem importar a ordem?",
+   "linha": true,
+   "resposta": "15 maneiras (6 × 5 ÷ 2)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma ceia tem 3 opções de entrada, 4 de prato principal e 2 de sobremesa. Quantos cardápios diferentes com uma opção de cada são possíveis?",
+   "alternativas": [
+    "9",
+    "12",
+    "24",
+    "48"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de acertar, em uma única tentativa ao acaso, uma senha de 3 algarismos que podem se repetir?",
+   "linha": true,
+   "resposta": "1/1 000, ou 0,1%."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma moeda é lançada 3 vezes. Quantos resultados diferentes (sequências de cara e coroa) são possíveis?",
+   "alternativas": [
+    "8",
+    "6",
+    "9",
+    "3"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos anagramas tem a palavra PRESENTE? (Atenção: a letra E aparece 3 vezes.)",
+   "linha": true,
+   "resposta": "6 720 anagramas (8! ÷ 3! = 40 320 ÷ 6)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quatro amigos fazem um amigo oculto. De quantas maneiras o sorteio pode sair sem que ninguém tire o próprio nome?",
+   "alternativas": [
+    "24",
+    "12",
+    "6",
+    "9"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique a diferença entre escolher 3 alunos para ocupar 1º, 2º e 3º lugares de uma gincana e escolher 3 alunos para formar uma comissão.",
+   "linhas": 2,
+   "resposta": "Nos lugares da gincana a ordem importa (arranjo), porque trocar as posições muda o resultado. Na comissão a ordem não importa (combinação), porque o grupo é o mesmo em qualquer ordem."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie um desafio de contagem para o cofre cuja resposta seja 12 e mostre a solução.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: com 3 cores de papel e 4 formatos de enfeite, quantos enfeites diferentes podemos fazer? 3 × 4 = 12."
+  }
+ ]
+}

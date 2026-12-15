@@ -1,0 +1,175 @@
+{
+ "id": "e07-voltaaulas-07",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Volta às aulas",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Gincana do placar: números positivos e negativos",
+ "resumo": "Fazer uma gincana de revisão com placar de pontos positivos e negativos e treinar a comparação e as operações com números inteiros.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF07MA03",
+  "EF07MA04"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Os NÚMEROS INTEIROS são os positivos (+1, +2, +3...), os negativos (-1, -2, -3...) e o zero. Na reta numérica, quanto mais à direita, maior o número: -2 é maior que -8. Para somar números de sinais diferentes, fazemos a diferença entre eles e usamos o sinal do que está mais longe do zero. Exemplo: um time tem +5 pontos e perde 8: +5 + (-8) = -3. Na multiplicação, sinais iguais dão resultado positivo e sinais diferentes dão negativo: (-4) x 3 = -12."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Gincana do placar",
+   "itens": [
+    "Cada aluno escreve 3 perguntas de revisão do ano anterior (de qualquer matéria) em cartões, com a resposta no verso.",
+    "Dividam a turma em 4 equipes. Desenhem no chão, com giz ou fita, uma reta numérica de -20 a +30, e cada equipe usa um objeto como marcador.",
+    "Regras do placar: acerto vale +10, erro vale -5 e pular a pergunta vale 0.",
+    "A cada rodada, as equipes movem o marcador na reta conforme os pontos e anotam a conta no caderno.",
+    "No fim, ordenem as equipes do menor para o maior placar. Em casa, jogue com a família, ou sozinho, tentando bater o seu próprio placar."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel para os cartões",
+    "Giz ou fita adesiva",
+    "4 objetos como marcadores (tampinhas, borrachas)",
+    "Caderno e lápis"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Placar de uma gincana",
+   "cab": [
+    "Equipe",
+    "Rodada 1",
+    "Rodada 2",
+    "Rodada 3",
+    "Rodada 4",
+    "Rodada 5"
+   ],
+   "linhas": [
+    [
+     "Azul",
+     "+10",
+     "-5",
+     "+10",
+     "-5",
+     "-5"
+    ],
+    [
+     "Verde",
+     "-5",
+     "-5",
+     "+10",
+     "0",
+     "-5"
+    ],
+    [
+     "Amarela",
+     "+10",
+     "+10",
+     "-5",
+     "+10",
+     "-5"
+    ],
+    [
+     "Vermelha",
+     "-5",
+     "-5",
+     "-5",
+     "+10",
+     "-5"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi o placar final da equipe Azul?",
+   "linha": true,
+   "resposta": "+5 (10 - 5 + 10 - 5 - 5 = 5)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a ordem das equipes do menor para o maior placar final?",
+   "alternativas": [
+    "Azul, Verde, Vermelha, Amarela",
+    "Vermelha, Verde, Azul, Amarela",
+    "Verde, Vermelha, Azul, Amarela",
+    "Amarela, Azul, Verde, Vermelha"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença entre o placar da Amarela (+20) e o da Vermelha (-10)?",
+   "alternativas": [
+    "10 pontos",
+    "-30 pontos",
+    "20 pontos",
+    "30 pontos"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule: -7 + 12",
+   "linha": true,
+   "resposta": "5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é -3 - 6?",
+   "alternativas": [
+    "-9",
+    "9",
+    "3",
+    "-3"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número é maior?",
+   "alternativas": [
+    "-8",
+    "-2",
+    "-10",
+    "-5"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A equipe Verde tinha -5 pontos e acertou 3 perguntas seguidas. Qual é o novo placar?",
+   "linha": true,
+   "resposta": "+25 (-5 + 30 = 25)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é (-4) x 3?",
+   "alternativas": [
+    "12",
+    "-7",
+    "-12",
+    "-1"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa manhã de inverno, a temperatura de uma cidade imaginária subiu de -3 °C para 5 °C. Quantos graus ela subiu?",
+   "linha": true,
+   "resposta": "8 graus (5 - (-3) = 8)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma equipe está com -15 pontos. Sem errar nenhuma pergunta, qual é o menor número de acertos para chegar a +10 ou mais? Explique.",
+   "linhas": 2,
+   "resposta": "3 acertos. Com 2 acertos: -15 + 20 = +5, ainda não chega. Com 3 acertos: -15 + 30 = +15."
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "id": "e04-natal-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Oficina de embrulhos: quantas combinações?",
+ "resumo": "A turma combina papéis e fitas de presente para descobrir quantos embrulhos diferentes dá para fazer, usando quadro, árvore e multiplicação.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF04MA08"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando combinamos cada elemento de um grupo com todos os elementos de outro grupo, podemos contar as possibilidades com um quadro, com uma árvore de possibilidades ou com a multiplicação. Exemplo: para embrulhar um presente, temos 3 papéis (azul, verde e dourado) e 2 fitas (vermelha e branca). Cada papel pode ir com cada fita: azul e vermelha, azul e branca, verde e vermelha, verde e branca, dourado e vermelha, dourado e branca. São 3 x 2 = 6 embrulhos diferentes."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Oficina de embrulhos",
+   "itens": [
+    "Recortem retângulos de papel de 3 cores para serem os papéis de presente e tiras de 2 cores para serem as fitas.",
+    "Antes de montar, cada equipe faz uma previsão: quantos embrulhos diferentes vão existir?",
+    "A equipe monta todos os embrulhos diferentes que conseguir, colando uma fita sobre cada papel em um pedaço de papelão.",
+    "Organizem os embrulhos em um quadro de dupla entrada, com os papéis nas linhas e as fitas nas colunas, para ver se algum ficou faltando ou repetido.",
+    "Desafio: acrescentem uma cor de fita nova. Quantos embrulhos aparecem agora?",
+    "Sozinho ou em família, desenhe os embrulhos com lápis de cor em vez de recortar."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel colorido de várias cores",
+    "Tesoura sem ponta",
+    "Cola",
+    "Pedaços de papelão",
+    "Lápis de cor"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Quadro de combinações",
+   "cab": [
+    "Papel e fita",
+    "Fita vermelha",
+    "Fita branca"
+   ],
+   "linhas": [
+    [
+     "Papel azul",
+     "azul e vermelha",
+     "azul e branca"
+    ],
+    [
+     "Papel verde",
+     "verde e vermelha",
+     "verde e branca"
+    ],
+    [
+     "Papel dourado",
+     "dourado e vermelha",
+     "dourado e branca"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 3 papéis e 2 fitas, quantos embrulhos diferentes podemos fazer?",
+   "alternativas": [
+    "5",
+    "6",
+    "8",
+    "9"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva todas as combinações que usam o papel verde.",
+   "linha": true,
+   "resposta": "Verde e vermelha; verde e branca."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se acrescentarmos uma fita amarela, quantos embrulhos diferentes teremos com os 3 papéis?",
+   "alternativas": [
+    "6",
+    "7",
+    "9",
+    "12"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 4 papéis e 3 fitas, quantos embrulhos diferentes são possíveis?",
+   "linha": true,
+   "resposta": "12 embrulhos (4 x 3 = 12)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lia tem 2 tipos de caixa, redonda e quadrada, e 5 cores de papel. Quantas combinações de caixa e papel ela pode fazer?",
+   "alternativas": [
+    "7",
+    "25",
+    "3",
+    "10"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na festa da turma há 3 sabores de suco e 5 tipos de sanduíche. Quantos lanches diferentes, com 1 suco e 1 sanduíche, podem ser montados?",
+   "linha": true,
+   "resposta": "15 lanches (3 x 5 = 15)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual conta ajuda a contar as combinações de 6 cores de papel com 4 cores de fita?",
+   "alternativas": [
+    "6 + 4",
+    "6 x 4",
+    "6 - 4",
+    "6 : 4"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas são essas combinações de 6 papéis com 4 fitas?",
+   "linha": true,
+   "resposta": "24 combinações."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Rafa diz que, com 2 papéis e 2 fitas, há 4 embrulhos. Ele está certo? Mostre todas as combinações, chamando os papéis de A e B e as fitas de 1 e 2.",
+   "linhas": 2,
+   "resposta": "Sim. As combinações são A1, A2, B1 e B2."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma família quer fazer 8 embrulhos diferentes e tem 4 cores de papel. Quantas cores de fita precisa ter?",
+   "alternativas": [
+    "2",
+    "4",
+    "12",
+    "32"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente um problema de combinações com enfeites de fim de ano e resolva.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: 3 cores de bola e 4 cores de laço formam 3 x 4 = 12 enfeites diferentes."
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "id": "e10-voltaaulas-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Volta às aulas",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Plano de estudos em progressão aritmética",
+ "resumo": "Montar um cronograma de estudos que cresce alguns minutos por dia e usar progressão aritmética para prever o tempo de cada dia e o total.",
+ "tipo": "explicacao",
+ "duracao": "45 min",
+ "bncc": [
+  "EM13MAT507"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma progressão aritmética (PA) é uma sequência em que cada termo é o anterior somado a um mesmo número, a razão r. O termo geral é a_n = a_1 + (n - 1)r, e a soma dos n primeiros termos é S_n = (a_1 + a_n) · n / 2. Exemplo: um plano que começa com 20 min de estudo e aumenta 5 min por dia é a PA 20, 25, 30, ... No 10º dia: a_10 = 20 + 9 · 5 = 65 min. Soma dos 10 dias: (20 + 65) · 10 / 2 = 425 min."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Plano de estudos com cronograma",
+   "itens": [
+    "Cada pessoa escolhe um tempo inicial de estudo por dia (entre 15 e 30 min) e um aumento diário (de 2 a 5 min). Esse aumento é a razão da PA.",
+    "Desenhe um cronograma de 14 dias numa folha, em forma de tabela, com o dia, o tempo previsto e uma coluna para marcar se cumpriu.",
+    "Defina um limite máximo de tempo por dia (por exemplo, 60 min). Quando a PA chegar nele, o tempo fica igual daí em diante.",
+    "Em grupo: troquem os cronogramas em duplas e confiram as contas do colega com a fórmula do termo geral e da soma.",
+    "Sozinho ou em família: cole o cronograma na parede de casa e marque um X a cada dia cumprido. No fim, compare o previsto com o realizado."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Folha de papel ou cartolina",
+    "Régua e lápis",
+    "Canetas coloridas",
+    "Calculadora (opcional)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Plano da Luana: começa com 20 min e aumenta 5 min por dia",
+   "cab": [
+    "Dia",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "linhas": [
+    [
+     "Minutos",
+     "20",
+     "25",
+     "30",
+     "35",
+     "40"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a razão da PA do plano da Luana?",
+   "alternativas": [
+    "20",
+    "4",
+    "5",
+    "25"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos minutos a Luana vai estudar no 10º dia?",
+   "alternativas": [
+    "50 min",
+    "65 min",
+    "70 min",
+    "60 min"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o termo geral dessa PA.",
+   "linha": true,
+   "resposta": "a_n = 20 + (n - 1) · 5, ou a_n = 5n + 15."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que dia a Luana estudará exatamente 60 minutos?",
+   "alternativas": [
+    "No 8º dia",
+    "No 9º dia",
+    "No 10º dia",
+    "No 12º dia"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos minutos ela estuda, ao todo, nos 10 primeiros dias?",
+   "alternativas": [
+    "425 min",
+    "650 min",
+    "400 min",
+    "325 min"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Transforme 425 minutos em horas e minutos.",
+   "linha": true,
+   "resposta": "7 h 5 min"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A Luana decidiu não passar de 60 min por dia. Quantos minutos ela estuda, ao todo, em 14 dias?",
+   "linhas": 3,
+   "resposta": "660 min, ou 11 h (dias 1 a 9: (20 + 60) · 9 / 2 = 360 min; dias 10 a 14: 5 · 60 = 300 min)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que uma PA pode ser vista como uma função afim de domínio discreto?",
+   "alternativas": [
+    "Porque seus termos crescem cada vez mais rápido",
+    "Porque seus pontos (n, a_n) ficam sobre uma reta, mas n só assume valores inteiros",
+    "Porque toda PA é decrescente",
+    "Porque o gráfico é uma parábola"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Outro estudante começa com 30 min e aumenta 3 min por dia. Quem estuda mais no 10º dia: ele ou a Luana?",
+   "alternativas": [
+    "Ele, com 60 min",
+    "Os dois estudam o mesmo tempo",
+    "A Luana, com 65 min contra 57 min dele",
+    "Ele, com 63 min"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Monte o seu plano: escolha a_1 e r, calcule o tempo do 14º dia e o total dos 14 dias.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Deve usar a_14 = a_1 + 13r e S_14 = (a_1 + a_14) · 14 / 2."
+  }
+ ]
+}

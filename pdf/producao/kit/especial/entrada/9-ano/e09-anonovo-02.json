@@ -1,0 +1,210 @@
+{
+ "id": "e09-anonovo-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Ano Novo",
+ "serie": "9º ano",
+ "materia": "Geografia",
+ "faixa": "Geografia · 9º ano",
+ "titulo": "Fusos horários da virada: quem chega primeiro?",
+ "resumo": "A turma monta uma linha dos fusos horários e calcula, no horário de Brasília, quando o Ano Novo chega a cidades da Oceania, da Ásia e da Europa.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF09GE05"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A Terra gira 360° em cerca de 24 horas, ou seja, 15° por hora. Por isso, o mundo foi dividido em fusos horários de 15° cada, a partir do meridiano de Greenwich, que é a referência (UTC). Quem está a leste está com o relógio adiantado; quem está a oeste, atrasado. Exemplo: Lisboa usa UTC+0 e Brasília, UTC-3. Quando dá meia-noite em Lisboa, em Brasília são 21 horas de 31 de dezembro. Assim, a virada do ano percorre o planeta durante muitas horas."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Fusos horários da virada",
+   "itens": [
+    "Estiquem um barbante de uma parede à outra e pendurem 24 cartões, um para cada hora do relógio de Brasília em 31 de dezembro e 1º de janeiro.",
+    "Cada pessoa recebe o cartão de uma cidade do quadro e calcula a que horas, no relógio de Brasília, chega a meia-noite naquela cidade.",
+    "Cada pessoa pendura sua cidade no barbante, na hora calculada.",
+    "Uma pessoa faz o papel do relógio de Brasília e caminha ao longo do barbante. Quando passa por uma cidade, quem a representa diz \"feliz ano novo\" numa língua falada lá.",
+    "Em casa, desenhe relógios de papel para algumas cidades e faça a contagem com a família na noite de 31 de dezembro."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Barbante e prendedores",
+    "Cartões de papel",
+    "Lápis e canetinha",
+    "Mapa-múndi com fusos horários (impresso ou no livro)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Fusos em relação a Greenwich (UTC) em 31 de dezembro",
+   "cab": [
+    "Cidade",
+    "País",
+    "Fuso"
+   ],
+   "linhas": [
+    [
+     "Kiritimati",
+     "Kiribati",
+     "UTC+14"
+    ],
+    [
+     "Auckland",
+     "Nova Zelândia",
+     "UTC+13"
+    ],
+    [
+     "Sydney",
+     "Austrália",
+     "UTC+11"
+    ],
+    [
+     "Tóquio",
+     "Japão",
+     "UTC+9"
+    ],
+    [
+     "Pequim",
+     "China",
+     "UTC+8"
+    ],
+    [
+     "Nova Délhi",
+     "Índia",
+     "UTC+5h30"
+    ],
+    [
+     "Moscou",
+     "Rússia",
+     "UTC+3"
+    ],
+    [
+     "Paris",
+     "França",
+     "UTC+1"
+    ],
+    [
+     "Lisboa",
+     "Portugal",
+     "UTC+0"
+    ],
+    [
+     "Brasília",
+     "Brasil",
+     "UTC-3"
+    ],
+    [
+     "Manaus",
+     "Brasil",
+     "UTC-4"
+    ],
+    [
+     "Nova York",
+     "Estados Unidos",
+     "UTC-5"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos graus de longitude a Terra gira, aproximadamente, em uma hora?",
+   "alternativas": [
+    "10°",
+    "15°",
+    "24°",
+    "30°"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Segundo o quadro, qual lugar é o primeiro a chegar ao Ano Novo?",
+   "alternativas": [
+    "Kiritimati, em Kiribati",
+    "Sydney, na Austrália",
+    "Lisboa, em Portugal",
+    "Nova York, nos Estados Unidos"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando dá meia-noite em Tóquio (UTC+9), que horas são em Brasília (UTC-3)?",
+   "linha": true,
+   "resposta": "12 horas (meio-dia) de 31 de dezembro, pois a diferença é de 12 horas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando dá meia-noite em Sydney (UTC+11), que horas são em Brasília?",
+   "linha": true,
+   "resposta": "10 horas da manhã de 31 de dezembro (diferença de 14 horas)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando o Ano Novo chega a Paris (UTC+1), que horas são em Brasília?",
+   "alternativas": [
+    "18 horas",
+    "20 horas",
+    "22 horas",
+    "4 horas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando dá meia-noite em Brasília, que horas são em Manaus (UTC-4)?",
+   "alternativas": [
+    "1 hora de 1º de janeiro",
+    "23 horas de 31 de dezembro",
+    "22 horas de 31 de dezembro",
+    "meia-noite também"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando dá meia-noite em Nova Délhi (UTC+5h30), que horas são em Brasília?",
+   "linha": true,
+   "resposta": "15h30 de 31 de dezembro (diferença de 8 horas e 30 minutos)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando o Ano Novo chega a Nova York (UTC-5), que horas são em Brasília?",
+   "alternativas": [
+    "22 horas de 31 de dezembro",
+    "Meia-noite",
+    "1 hora de 1º de janeiro",
+    "2 horas de 1º de janeiro"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos fusos horários o Brasil tem?",
+   "alternativas": [
+    "Um",
+    "Dois",
+    "Três",
+    "Quatro"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os lugares a leste de Greenwich estão com o relógio adiantado?",
+   "linhas": 2,
+   "resposta": "Porque a Terra gira de oeste para leste; assim, o Sol nasce primeiro nos lugares mais a leste, e o dia começa antes lá."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Milhões de pessoas assistem, ao vivo, pela TV ou pela internet, às festas de virada em outros países. O que isso mostra sobre a integração mundial?",
+   "linhas": 3,
+   "resposta": "Mostra que os meios de comunicação e as redes conectam lugares distantes em tempo real, o que faz parte da globalização e espalha costumes e culturas pelo mundo."
+  }
+ ]
+}

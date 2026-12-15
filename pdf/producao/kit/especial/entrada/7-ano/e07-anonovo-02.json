@@ -1,0 +1,134 @@
+{
+ "id": "e07-anonovo-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Ano Novo",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Metas do ano em gráfico e equação",
+ "resumo": "Transformar metas de ano novo em expressões e equações do 1º grau e acompanhar o progresso mês a mês num gráfico de barras.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF07MA18",
+  "EF07MA13"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma letra pode ter dois papéis. Como variável, ela muda de valor e mostra a relação entre duas grandezas. Exemplo: Ana tem 40 reais e guarda 15 reais por mês. Depois de m meses, ela terá T = 40 + 15m. Aqui m é variável: pode ser 1, 2, 3... Como incógnita, a letra é um valor desconhecido que queremos descobrir numa equação. Quando Ana vai juntar 220 reais? 40 + 15m = 220. Tiramos 40 dos dois lados: 15m = 180. Dividimos os dois lados por 15: m = 12 meses."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Metas do ano em gráfico",
+   "itens": [
+    "Cada pessoa escolhe uma meta que possa ser medida com números: livros lidos, páginas por semana, minutos de alongamento, garrafas recicladas ou, se a família puder, dinheiro guardado.",
+    "Escreva a meta como expressão com uma variável, por exemplo: páginas lidas = 20 + 30s, em que s é o número de semanas.",
+    "Monte uma tabela com os 12 meses (ou 12 semanas) e calcule o valor esperado em cada um. Depois desenhe um gráfico de barras em papel quadriculado.",
+    "Escreva uma equação para descobrir quando a meta será alcançada e resolva usando as propriedades da igualdade.",
+    "Em grupo: colem os gráficos num mural de metas da turma e expliquem as equações uns aos outros. Sozinho ou em família: cole o gráfico na geladeira ou no caderno e pinte a barra real ao lado da esperada, mês a mês."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel quadriculado",
+    "Régua e lápis de cor",
+    "Lápis e borracha",
+    "Cartolina para o mural (opcional)"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando T = 40 + 15m, quanto Ana terá depois de 4 meses?",
+   "linha": true,
+   "resposta": "100 reais (40 + 15 x 4 = 40 + 60)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em quantos meses Ana chega a 220 reais?",
+   "alternativas": [
+    "10 meses",
+    "15 meses",
+    "12 meses",
+    "18 meses"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na fórmula T = 40 + 15m, que papel tem a letra m?",
+   "alternativas": [
+    "Variável, porque pode assumir vários valores",
+    "Incógnita, porque tem um único valor",
+    "Constante, porque nunca muda",
+    "Nenhum, é só um enfeite"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Caio já leu 50 páginas e vai ler 30 páginas por semana. Qual expressão dá o total de páginas depois de s semanas?",
+   "alternativas": [
+    "30 + 50s",
+    "80s",
+    "50 - 30s",
+    "50 + 30s"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Leo já leu 3 livros e quer chegar a 27 livros no ano, lendo a mesma quantidade por mês. Resolva 3 + 12x = 27.",
+   "linha": true,
+   "resposta": "x = 2 livros por mês (12x = 24, x = 24 : 12)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a solução da equação 5x + 10 = 60?",
+   "alternativas": [
+    "x = 14",
+    "x = 10",
+    "x = 50",
+    "x = 12"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Bia faz 10 minutos de alongamento na semana 1 e aumenta 5 minutos a cada semana. Quantos minutos fará na semana 6?",
+   "linha": true,
+   "resposta": "35 minutos (10 + 5 x 5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual equação representa: \"o triplo de um número, mais 4, é igual a 31\"?",
+   "alternativas": [
+    "3x + 4 = 31",
+    "3(x + 4) = 31",
+    "x + 3 + 4 = 31",
+    "4x + 3 = 31"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "No gráfico de barras das economias de Ana, mês a mês, o que se observa?",
+   "alternativas": [
+    "As barras dobram de tamanho a cada mês",
+    "Todas as barras têm a mesma altura",
+    "As barras aumentam sempre a mesma quantidade, 15 reais por mês",
+    "As barras diminuem com o tempo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva sua meta para o ano novo como expressão e como equação, e resolva a equação.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: livros = 2 + 3m; para chegar a 20 livros, 2 + 3m = 20, 3m = 18, m = 6 meses."
+  }
+ ]
+}

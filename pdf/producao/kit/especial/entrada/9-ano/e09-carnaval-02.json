@@ -1,0 +1,157 @@
+{
+ "id": "e09-carnaval-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Carnaval",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Ritmo e frações no batuque de sucata",
+ "resumo": "Tocar um batuque com instrumentos de sucata e usar razões, frações do tempo e proporcionalidade para entender o andamento.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF09MA07",
+  "EF09MA08"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Andamento é a razão entre o número de batidas e o tempo, medido em batidas por minuto (bpm). A 120 bpm há 120 batidas em 60 segundos, ou seja, 2 batidas por segundo, e cada batida dura 60 ÷ 120 = 0,5 segundo. No compasso binário (2/4), muito usado em marchinhas e sambas, cada compasso tem 2 tempos. Se a semínima vale 1 tempo, a colcheia vale 1/2 tempo e a semicolcheia vale 1/4 de tempo."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Batuque de sucata com frações do tempo",
+   "itens": [
+    "Montem os instrumentos: balde ou lata grande virada (surdo), garrafa com grãos (chocalho) e duas tampas ou colheres (tamborim).",
+    "Um regente marca o tempo batendo o pé e contando \"1, 2, 1, 2\". Com um relógio, contem quantas batidas o pé dá em 30 segundos e calculem o andamento em bpm.",
+    "Cada instrumento toca uma fração do tempo: o surdo toca 1 vez a cada compasso (2 tempos), o chocalho toca colcheias (2 por tempo) e o tamborim toca semicolcheias (4 por tempo).",
+    "Toquem juntos por 1 minuto, primeiro devagar e depois mais rápido, e anotem o andamento de cada vez.",
+    "Em grupo, desenhem uma partitura inventada num quadro de 8 tempos, com um símbolo para cada instrumento, e toquem para a turma.",
+    "Sozinho ou em família: use panelas e colheres de pau, convide alguém de casa para tocar outra parte e meça o andamento com o relógio."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Baldes ou latas grandes",
+    "Garrafa PET com arroz ou feijão",
+    "Tampas ou colheres",
+    "Relógio ou cronômetro",
+    "Papel e lápis"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Figuras de tempo no compasso 2/4",
+   "cab": [
+    "Figura",
+    "Fração do tempo",
+    "Quantas cabem em um compasso"
+   ],
+   "linhas": [
+    [
+     "Semínima",
+     "1",
+     "2"
+    ],
+    [
+     "Colcheia",
+     "1/2",
+     "4"
+    ],
+    [
+     "Semicolcheia",
+     "1/4",
+     "8"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O regente bateu o pé 55 vezes em 30 segundos. Qual é o andamento em bpm?",
+   "linha": true,
+   "resposta": "110 bpm (55 × 2)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A 110 bpm, quantas batidas acontecem em 3 minutos?",
+   "alternativas": [
+    "113",
+    "220",
+    "330",
+    "36,7"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A 150 bpm, quanto dura cada batida?",
+   "alternativas": [
+    "0,25 s",
+    "0,4 s",
+    "1,5 s",
+    "2,5 s"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O andamento em bpm e a duração de cada batida são grandezas:",
+   "alternativas": [
+    "diretamente proporcionais",
+    "iguais",
+    "que não se relacionam",
+    "inversamente proporcionais"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas semicolcheias cabem em um compasso 2/4?",
+   "linha": true,
+   "resposta": "8 semicolcheias."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em 8 tempos, quantas vezes toca o surdo e quantas vezes toca o tamborim, seguindo a dinâmica? Qual é a razão entre esses números?",
+   "linhas": 2,
+   "resposta": "O surdo toca 4 vezes e o tamborim 32 vezes. A razão é 4 para 32, ou seja, 1 para 8."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma marchinha tem 96 compassos de 2 tempos e é tocada a 120 bpm. Quanto tempo ela dura?",
+   "alternativas": [
+    "48 s",
+    "1 min 36 s",
+    "2 min",
+    "3 min 12 s"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um bloco de Carnaval percorre 1,2 km em 40 minutos. Qual é a sua velocidade média em km/h?",
+   "linha": true,
+   "resposta": "1,8 km/h (40 min = 2/3 de hora; 1,2 ÷ 2/3 = 1,8)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na mesma velocidade, quanto tempo o bloco leva para percorrer 2,7 km?",
+   "alternativas": [
+    "1 h",
+    "1 h 15 min",
+    "1 h 30 min",
+    "2 h"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie um padrão de ritmo para um compasso 2/4 usando semínimas, colcheias e semicolcheias. Mostre que as frações somam 2 tempos.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: 1 semínima + 2 colcheias = 1 + 1/2 + 1/2 = 2 tempos."
+  }
+ ]
+}

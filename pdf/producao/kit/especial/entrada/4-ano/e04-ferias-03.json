@@ -1,0 +1,176 @@
+{
+ "id": "e04-ferias-03",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "4º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 4º ano",
+ "titulo": "Relógio de sol: a sombra que anda no quintal",
+ "resumo": "Acompanhar a sombra de uma vareta ao longo do dia e usar o Sol e a bússola para achar os pontos cardeais.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EF04CI09",
+  "EF04CI10"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O Sol aparece de manhã do lado leste e se põe à tarde do lado oeste. Por isso, a sombra de uma vareta fincada no chão, chamada gnômon, muda de tamanho e de direção ao longo do dia. De manhã, a sombra aponta para o oeste; à tarde, para o leste. Perto do meio-dia ela fica mais curta, e a linha dessa sombra mais curta mostra a direção norte-sul. Exemplo: se você abrir o braço direito para onde o Sol nasceu, à sua frente estará o norte, atrás o sul e à esquerda o oeste."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Gnômon de cabo de vassoura",
+   "itens": [
+    "Escolha um lugar que pegue sol a manhã e a tarde. Finque um cabo de vassoura ou uma vareta reta na terra ou em um balde com areia, bem em pé.",
+    "A cada hora, das 9h às 15h, marque a ponta da sombra com uma pedrinha ou tampinha e escreva a hora ao lado. Meça o tamanho da sombra com barbante e régua.",
+    "Ache a sombra mais curta do dia e trace no chão, com giz ou barbante, a linha dessa sombra: ela indica a direção norte-sul.",
+    "Use a regra do braço direito apontado para onde o Sol nasceu e descubra onde ficam o norte, o sul, o leste e o oeste. Faça plaquinhas com as letras N, S, L e O.",
+    "Com um adulto, compare suas plaquinhas com uma bússola ou com o aplicativo de bússola de um celular.",
+    "Em sala, cada grupo cuida de uma hora de marcação no pátio. Sozinho ou em família, use um lápis em pé numa bola de massinha sobre uma folha, perto de uma janela com sol.",
+    "Nunca olhe diretamente para o Sol. Use boné, protetor solar e beba água durante as marcações."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Cabo de vassoura ou vareta reta (ou lápis e massinha)",
+    "Pedrinhas ou tampinhas",
+    "Giz ou barbante",
+    "Régua ou fita métrica",
+    "Papel para as plaquinhas N, S, L e O",
+    "Bússola (se houver)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Registro de um grupo (exemplo)",
+   "cab": [
+    "Hora",
+    "Tamanho da sombra"
+   ],
+   "linhas": [
+    [
+     "9h",
+     "80 cm"
+    ],
+    [
+     "10h",
+     "55 cm"
+    ],
+    [
+     "11h",
+     "38 cm"
+    ],
+    [
+     "12h",
+     "30 cm"
+    ],
+    [
+     "13h",
+     "36 cm"
+    ],
+    [
+     "14h",
+     "52 cm"
+    ],
+    [
+     "15h",
+     "76 cm"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "De que lado o Sol aparece de manhã?",
+   "alternativas": [
+    "Oeste",
+    "Leste",
+    "Norte",
+    "Sul"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No registro do grupo, em que hora a sombra ficou mais curta?",
+   "alternativas": [
+    "9h",
+    "15h",
+    "12h",
+    "14h"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a sombra da vareta muda de lugar e de tamanho ao longo do dia?",
+   "linhas": 2,
+   "resposta": "Porque a posição do Sol no céu muda ao longo do dia, por causa do movimento de rotação da Terra."
+  },
+  {
+   "t": "questao",
+   "enunciado": "De manhã, a sombra da vareta aponta para qual lado?",
+   "alternativas": [
+    "Norte",
+    "Sul",
+    "Leste",
+    "Oeste"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que direção é indicada pela linha da sombra mais curta do dia?",
+   "linha": true,
+   "resposta": "A direção norte-sul."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com o braço direito apontado para onde o Sol nasce, o que fica à sua frente?",
+   "alternativas": [
+    "O norte",
+    "O sul",
+    "O oeste",
+    "O leste"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "De que lado o Sol se põe no fim da tarde?",
+   "linha": true,
+   "resposta": "Do lado oeste."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que serve uma bússola?",
+   "alternativas": [
+    "Para medir a temperatura do ar",
+    "Para marcar as horas do dia",
+    "Para medir o tamanho das sombras",
+    "Para indicar direções, pois sua agulha aponta para o norte"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual cuidado é importante durante o experimento?",
+   "alternativas": [
+    "Olhar fixo para o Sol para ver onde ele está",
+    "Ficar no sol forte sem boné e sem água",
+    "Mudar a vareta de lugar a cada marcação",
+    "Nunca olhar diretamente para o Sol e se proteger do calor"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Você comparou as plaquinhas feitas com a sombra e a bússola. As direções ficaram iguais ou parecidas? Conte o que observou.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se que as direções fiquem parecidas, com pequenas diferenças, porque a marcação da sombra não é exata e a agulha da bússola aponta para o norte magnético."
+  }
+ ]
+}

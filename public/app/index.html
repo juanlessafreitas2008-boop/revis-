@@ -4033,7 +4033,7 @@
           return trilho("");
         }
         function trilhoFamilia() {
-          if (V.tela === "ler") return trilho(NUVI && NUVI.colecoes ? (NUVI.kit ? `<button class="av ${V.lerCol === "kit" ? "on" : ""}" data-ler-col="kit" title="Kit de atividades" style="font-size:1.2rem">📋</button>` : "") + NUVI.colecoes.filter((c) => NUVI.itens.some((i) => i.grupo === c.id)).map((c) => `<button class="av ${V.lerCol === c.id ? "on" : ""}" data-ler-col="${c.id}" title="${esc(c.nome)}" style="font-size:1.2rem">${IC_COL[c.id] || "📘"}</button>`).join("") : "");
+          if (V.tela === "ler") return trilho(NUVI && NUVI.colecoes ? (NUVI.kit ? `<button class="av ${V.lerCol === "kit" ? "on" : ""}" data-ler-col="kit" title="Kit de atividades" style="font-size:1.2rem">📋</button>` : "") + (NUVI.especial ? `<button class="av ${V.lerCol === "esp" ? "on" : ""}" data-ler-col="esp" title="Especial de fim de ano e férias" style="font-size:1.2rem">✨</button>` : "") + NUVI.colecoes.filter((c) => NUVI.itens.some((i) => i.grupo === c.id)).map((c) => `<button class="av ${V.lerCol === c.id ? "on" : ""}" data-ler-col="${c.id}" title="${esc(c.nome)}" style="font-size:1.2rem">${IC_COL[c.id] || "📘"}</button>`).join("") : "");
           if (V.tela === "biblio") return trilho(atalhosAbas([["minhas", "📓", "Minhas revisões"], ["alunos", "📚", "Por turma"], ["novidades", "🏛️", "Novidades da BNCC"]]));
           if (!["hoje", "gerar", "ferias"].includes(V.tela)) return trilho("");
           return `<aside class="trilho"><button class="av" data-ir="config" title="${esc(S.user.nome)}" style="background:#fff1d6;color:#2b1e33;font-weight:700">${esc(S.user.nome[0] || "?")}</button><div style="width:30px;height:1px;background:rgba(61,52,82,.18)"></div>
@@ -4597,6 +4597,7 @@
           carregarNuvi();
           if (!NUVI) return carregando("Abrindo os materiais da Nuvi…");
           if (V.lerCol === "kit") return telaKit();
+          if (V.lerCol === "esp") return telaEspecial();
           const iNuvi = V.lerItem && NUVI.itens.find((x) => x.id === V.lerItem);
           if (iNuvi) {
             const id = iNuvi.id;
@@ -4617,7 +4618,7 @@
             V.bBusca = "";
           }
           return `<h2 class="tit">Aprenda com a Nuvi</h2><p class="sub">Fichas para aprender a ler, historinhas para ler junto e projetos para as férias, separados por turma. Leia na tela ou baixe em PDF.</p>
- <div class="colecoes">${cartaoKit()}${NUVI.colecoes
+ <div class="colecoes">${cartaoKit()}${cartaoEspecial()}${NUVI.colecoes
    .filter((c) => NUVI.itens.some((i) => i.grupo === c.id))
    .map((c) => {
      const its = NUVI.itens.filter((i) => i.grupo === c.id);
@@ -4771,6 +4772,90 @@
    .join("")}</div><p class="mono" style="font-size:.66rem;opacity:.7;margin-top:12px">${esc(KIT.aviso || "")}</p></div>`
           );
         }
+        /* ===== Especial de fim de ano e férias: 50 por ano (Natal, Ano Novo, férias, volta às aulas, Carnaval) =====
+           Leve como o Kit: especial/indice.json ao abrir, especial/<série>.json ao escolher o ano,
+           especial/<série>/<tema>.json ao abrir uma atividade. Gerado por pdf/producao/kit/especial/montar_especial.py. */
+        let ESP = null;
+        const ESPS = {},
+          ESPA = {};
+        function cartaoEspecial() {
+          const k = NUVI && NUVI.especial;
+          if (!k || !k.total) return "";
+          return `<button class="vidro colecao colecao-kit" data-ler-col="esp" style="--cor:#ffe1a8"><span class="th">✨</span><b>Fim de ano e férias</b><small>${k.total} atividades · ${esc(k.de)} a ${esc(k.ate)}</small><em>Dinâmicas de Natal, Ano Novo, férias, volta às aulas e Carnaval, com exercícios e gabarito.</em></button>`;
+        }
+        function telaEspecial(emBiblio) {
+          const topo = emBiblio ? "" : `<button class="chip" id="voltar-col">← Aprenda com a Nuvi</button>`;
+          if (!ESP) {
+            pegarJSON("especial/indice.json", (j) => (ESP = j));
+            return carregando("Abrindo o especial de fim de ano…");
+          }
+          if (ESP.erro || !(ESP.series || []).length) {
+            const e = erroCarga("o especial de fim de ano");
+            ESP = null;
+            return `<div class="formulario">${topo}${e}</div>`;
+          }
+          const ss = ESP.series.map((x) => x.slug);
+          if (!ss.includes(V.espSerie)) {
+            const f = ESP.series.find((x) => x.serie === (filho()?.serie || S.prof?.serie));
+            V.espSerie = (f || ESP.series[0]).slug;
+          }
+          const slug = V.espSerie;
+          const ser = ESP.series.find((x) => x.slug === slug);
+          const iEsp = V.espItem && ESPS[slug] && !ESPS[slug].erro && ESPS[slug].itens.find((x) => x.id === V.espItem);
+          if (iEsp) {
+            const id = iEsp.id;
+            if (!ESPA[id]) {
+              pegarJSON(`especial/${slug}/${iEsp.m}.json`, (j) => {
+                if (j.erro) ESPA[id] = j;
+                else (j.itens || []).forEach((x) => (ESPA[x.id] = x));
+                if (!ESPA[id]) ESPA[id] = { erro: true };
+              });
+              return carregando("Abrindo a atividade…");
+            }
+            const a = ESPA[id];
+            if (a.erro) {
+              delete ESPA[id];
+              delete PEGANDO[`especial/${slug}/${iEsp.m}.json`];
+              return `<div class="formulario"><button class="chip" id="voltar-esp">← ${esc(ser.serie)}</button>${erroCarga("esta atividade")}</div>`;
+            }
+            const nq = (a.blocos || []).filter((b) => b.t === "questao").length;
+            return `<div class="formulario"><button class="chip" id="voltar-esp">← ${esc(a.serie)}</button><p class="mono" style="font-size:.7rem;margin-top:14px;opacity:.75">${esc(a.tema)} · ${esc(a.materia)} · ${esc(a.serie)}</p><h2 class="tit" style="margin-top:4px">${esc(a.titulo)}</h2><p class="sub">${esc(a.resumo || "")}</p>
+ <p class="mono" style="font-size:.66rem;opacity:.7;margin:-4px 0 12px">Dinâmica + ${nq} questões${a.duracao ? " · " + esc(a.duracao) : ""}${(a.bncc || []).length ? " · BNCC " + esc(a.bncc.join(", ")) : ""}</p>
+ ${botoesPDF("esp")}<p class="mono" style="font-size:.66rem;opacity:.7;margin-top:4px">O PDF já vem com o gabarito na última página.</p>
+ <button class="btn2" id="esp-gab" aria-pressed="${V.espGab ? "true" : "false"}" style="margin-top:12px">${V.espGab ? "Esconder as respostas" : "Ver as respostas na tela"}</button>
+ <div class="ficha-tela">${htmlFichaTela(a, !!V.espGab)}</div></div>`;
+          }
+          const pills = `<div class="turmas-chips" role="group" aria-label="Ano">${ESP.series.map((x) => `<button class="chip ${x.slug === slug ? "on" : ""}" data-esp-serie="${x.slug}">${esc(x.serie)}</button>`).join("")}</div>`;
+          const cab = `<div class="formulario">${topo}${emBiblio ? "" : '<h2 class="tit" style="margin-top:12px">Fim de ano e férias</h2>'}<p class="sub">${ESP.total} atividades com dinâmica, ${esc(String(Math.round(ESP.total / ESP.series.length)))} por ano: Natal, Ano Novo, férias, volta às aulas e Carnaval. Cada uma traz o passo a passo da dinâmica, os materiais e exercícios com gabarito.</p>${pills}`;
+          if (!ESPS[slug]) {
+            pegarJSON(`especial/${slug}.json`, (j) => (ESPS[slug] = j));
+            return cab + carregando("Abrindo as atividades do " + ser.serie + "…") + "</div>";
+          }
+          if (ESPS[slug].erro) {
+            delete ESPS[slug];
+            return cab + erroCarga("as atividades deste ano") + "</div>";
+          }
+          const its = ESPS[slug].itens;
+          const temas = (ESP.temas || []).map((t) => t.nome).filter((n) => ser.temas[n]);
+          const t = temas.includes(V.espTema) ? V.espTema : "";
+          const lista = t ? its.filter((i) => i.tema === t) : its;
+          if (V.bAbaBusca !== "esp-" + slug) {
+            V.bAbaBusca = "esp-" + slug;
+            V.bBusca = "";
+          }
+          return (
+            cab +
+            `<div class="turmas-chips" role="group" aria-label="Tema"><button class="chip ${t ? "" : "on"}" data-esp-tema="">Todas (${its.length})</button>${temas.map((x) => `<button class="chip ${x === t ? "on" : ""}" data-esp-tema="${esc(x)}">${esc(x)} (${ser.temas[x]})</button>`).join("")}</div>
+ <label class="lupa"><span aria-hidden="true">🔍</span><input id="b-busca" type="search" placeholder="Pesquisar no ${esc(ser.serie)}: amigo secreto, receita…" value="${esc(V.bBusca || "")}" autocomplete="off"></label>
+ <div class="vidro vazio" id="b-vazio" hidden><p>Nada encontrado sobre “<b id="b-q"></b>”.</p></div>
+ <div class="lista-ler">${lista
+   .map(
+     (i) =>
+       `<button class="vidro item-ler" data-esp="${i.id}" data-busca="${esc(nrmB([i.titulo, i.resumo, i.tema, i.materia, i.din, ...(i.bncc || [])].join(" ")))}"><span class="th" style="background:${COR_MAT[i.materia] || "#ffe1a8"}">${IC_MAT[i.materia] || "✨"}</span><span><small>${esc(i.tema)} · ${esc(i.materia)} · ${i.nq} questões</small><b>${esc(i.titulo)}</b><em>${esc(i.resumo || "")}</em></span><span>›</span></button>`,
+   )
+   .join("")}</div><p class="mono" style="font-size:.66rem;opacity:.7;margin-top:12px">${esc(ESP.aviso || "")}</p></div>`
+          );
+        }
         /* biblioteca: só carrega quando a aba abre (site leve) */
         let BIB = null,
           BIBc = null;
@@ -4796,6 +4881,7 @@
                   ["aulas", "Aulas prontas"],
                   ["alunos", "Materiais por turma"],
                   ["kit", "Kit de atividades"],
+                  ["esp", "Fim de ano e férias"],
                   ["plan", "Planejamento anual"],
                   ["aval", "Avaliações prontas"],
                   ["datas", "Datas comemorativas"],
@@ -4825,6 +4911,7 @@
               })
               .join("")}</div>`;
           if (quem === "prof" && aba === "kit") return abasProf() + telaKit(true);
+          if (quem === "prof" && aba === "esp") return abasProf() + telaEspecial(true);
           if (quem === "prof" && ["plan", "aval", "datas"].includes(aba) && !temPacote(aba)) return abasProf() + ofertaPacote(aba);
           if (quem === "prof" && aba === "plan") return abasProf() + telaPlanejamento();
           if (quem === "prof" && aba === "aval") return abasProf() + telaAvaliacoes();
@@ -5040,7 +5127,7 @@
           aval: { chave: "avaliacoes", cor: "#c9a8ff", ic: "📝", nome: "Avaliações prontas", txt: "Avaliação diagnóstica e uma prova por bimestre, em cada série e matéria, com uma questão por habilidade da BNCC e gabarito. Edite, ponha o seu cabeçalho e baixe.", link: "https://pay.wiapy.com/urqQdWPmaDG", itens: ["Diagnóstica + 4 provas bimestrais", "Gabarito e habilidade da BNCC em cada questão", "Edite, ponha seu cabeçalho e baixe em Word ou PDF"] },
           datas: { chave: "datas", cor: "#f6c86e", ic: "🎉", nome: "Datas comemorativas", txt: "21 datas do ano letivo com 84 atividades ilustradas para imprimir, com gabarito e habilidade da BNCC.", link: "https://pay.wiapy.com/ZeMeTWylpcL", itens: ["21 datas do ano letivo", "84 atividades ilustradas para imprimir", "Gabarito e habilidade da BNCC"] },
         };
-        const ABA_IC = { minhas: ["caderno", "#ff9ecf"], aulas: ["livro", "#c9a8ff"], alunos: ["pasta", "#94dbe3"], kit: ["lista", "#9fd8b4"], plan: ["cal", "#94dbe3"], aval: ["prova", "#c9a8ff"], datas: ["estrela", "#f6c86e"], novidades: ["bncc", "#ff9ecf"] };
+        const ABA_IC = { minhas: ["caderno", "#ff9ecf"], aulas: ["livro", "#c9a8ff"], alunos: ["pasta", "#94dbe3"], kit: ["lista", "#9fd8b4"], esp: ["brilho", "#ffe1a8"], plan: ["cal", "#94dbe3"], aval: ["prova", "#c9a8ff"], datas: ["estrela", "#f6c86e"], novidades: ["bncc", "#ff9ecf"] };
         const CADEADO = `<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7.5" rx="2" fill="currentColor"/><path d="M5.2 7V5.2a2.8 2.8 0 0 1 5.6 0V7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>`;
         // voltou da compra (outra aba): relê os pacotes no servidor e abre sozinho
         let relendoPac = false;
@@ -5191,7 +5278,7 @@
         }
         /* ===== PDF: modelo único (pdf/modelo.js), o mesmo do gerador em lote ===== */
         function botoesPDF(de) {
-          const fam = de === "familia" || de === "ler" || de === "apostila" || de === "kit" || de === "data";
+          const fam = de === "familia" || de === "ler" || de === "apostila" || de === "kit" || de === "esp" || de === "data";
           const simples = fam ? "PDF simples" : "PDF simples (ABNT)";
           return `<div class="grade2 pdfs"><button class="btn2" data-pdf="personalizada" data-de="${de}" style="margin:0">PDF personalizado</button><button class="btn2" data-pdf="simples" data-de="${de}" style="margin:0">${simples}</button></div><p class="mono" style="font-size:.68rem;opacity:.7;margin-top:6px">Personalizado: com papel, ondas e a Nuvi. Simples: ${fam ? "papel branco, gasta pouca tinta" : "padrão ABNT"}. Na janela que abrir, escolha "Salvar como PDF".</p>`;
         }
@@ -5221,6 +5308,7 @@
           if (de === "ler") return ["ficha", { ...NUVIF[V.lerItem], nome: filho()?.nome || "" }];
           if (de === "data") return ["ficha", { ...DATAF[V.data].fichas.find((x) => x.id === V.dataFicha), desenhos: DATAF[V.data].desenhos || {}, nome: "" }];
           if (de === "kit") return ["ficha", { ...KITA[V.kitItem], gabarito: true, nome: S.user.papel === "prof" ? "" : filho()?.nome || "" }];
+          if (de === "esp") return ["ficha", { ...ESPA[V.espItem], gabarito: true, nome: S.user.papel === "prof" ? "" : filho()?.nome || "" }];
           if (de === "aula") {
             const i = BIB.aulas.findIndex((x) => x.id === V.aula);
             return ["plano", { ...BIB.aulas[i], numero: i + 1, ...prof }];
@@ -6137,6 +6225,7 @@
                 V.lerTurma = "";
                 V.lerItem = null;
                 V.kitItem = null;
+                V.espItem = null;
                 render();
                 scrollTo(0, 0);
               }),
@@ -6189,6 +6278,12 @@
             V.kitGab = !V.kitGab;
             render();
           });
+          /* especial de fim de ano e férias */
+          all("[data-esp-serie]", (b) => (b.onclick = () => ((V.espSerie = b.dataset.espSerie), (V.espTema = ""), render())));
+          all("[data-esp-tema]", (b) => (b.onclick = () => ((V.espTema = b.dataset.espTema), render())));
+          all("[data-esp]", (b) => (b.onclick = () => ((V.espItem = b.dataset.esp), (V.espGab = false), render(), scrollTo(0, 0))));
+          on("voltar-esp", () => ((V.espItem = null), render()));
+          on("esp-gab", () => ((V.espGab = !V.espGab), render()));
           all(
             "[data-ler]",
             (b) =>

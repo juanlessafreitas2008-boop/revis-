@@ -1,0 +1,192 @@
+{
+ "id": "e09-anonovo-01",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Ano Novo",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Metas do ano em gráfico: média, moda e mediana",
+ "resumo": "A turma faz uma enquete de metas para o novo ano, escolhe o gráfico mais adequado para cada conjunto de dados e calcula média, moda e mediana.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF09MA22"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Cada tipo de gráfico serve melhor para uma situação: o de colunas compara categorias, o de setores mostra as partes de um todo e o de linhas mostra a evolução ao longo do tempo. As medidas de tendência central resumem os dados. Exemplo: um aluno leu 2, 3, 3, 4 e 8 livros em cinco meses. Média: (2 + 3 + 3 + 4 + 8) ÷ 5 = 4. Mediana, o valor do meio com os dados em ordem: 3. Moda, o valor que mais aparece: 3."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Metas do ano em gráfico",
+   "itens": [
+    "Cada pessoa escreve num papel uma meta para o novo ano que possa ser medida, como ler mais páginas, estudar inglês alguns minutos por dia ou ajudar mais em casa.",
+    "A turma agrupa as metas em categorias e conta quantas pessoas escolheram cada uma, montando uma tabela de frequências.",
+    "Em grupos, construam um gráfico de setores com transferidor (cada pessoa vale 360° dividido pelo total) e um de colunas com os mesmos dados. Comparem qual comunica melhor.",
+    "Cada pessoa cria uma tabela para acompanhar a sua meta mês a mês e, ao longo do ano, desenha um gráfico de linhas.",
+    "Em casa, faça a enquete com a família e monte o gráfico na porta da geladeira."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel quadriculado ou folha com régua",
+    "Transferidor e compasso",
+    "Lápis de cor",
+    "Calculadora"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Enquete inventada: meta principal de 30 alunos",
+   "cab": [
+    "Meta",
+    "Número de alunos"
+   ],
+   "linhas": [
+    [
+     "Ler mais",
+     "9"
+    ],
+    [
+     "Praticar um esporte",
+     "6"
+    ],
+    [
+     "Estudar para as provas",
+     "8"
+    ],
+    [
+     "Aprender um instrumento",
+     "3"
+    ],
+    [
+     "Ajudar mais em casa",
+     "4"
+    ],
+    [
+     "Total",
+     "30"
+    ]
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Páginas lidas por Luana nos primeiros seis meses (dados inventados)",
+   "cab": [
+    "Mês",
+    "Jan",
+    "Fev",
+    "Mar",
+    "Abr",
+    "Mai",
+    "Jun"
+   ],
+   "linhas": [
+    [
+     "Páginas",
+     "40",
+     "55",
+     "30",
+     "60",
+     "55",
+     "72"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual gráfico é o mais adequado para mostrar que parte do total da turma escolheu cada meta?",
+   "alternativas": [
+    "Gráfico de linhas",
+    "Gráfico de setores",
+    "Nenhum gráfico",
+    "Tabela de horários"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que porcentagem da turma escolheu \"Ler mais\"?",
+   "linha": true,
+   "resposta": "30% (9 ÷ 30 = 0,3)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num gráfico de setores, qual deve ser o ângulo do setor \"Ler mais\"?",
+   "alternativas": [
+    "30°",
+    "90°",
+    "108°",
+    "120°"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual deve ser o ângulo do setor \"Estudar para as provas\"?",
+   "linha": true,
+   "resposta": "96° (8 ÷ 30 × 360)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a moda das metas da enquete?",
+   "alternativas": [
+    "Ler mais",
+    "Praticar um esporte",
+    "Aprender um instrumento",
+    "Ajudar mais em casa"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi a média de páginas lidas por Luana por mês?",
+   "linha": true,
+   "resposta": "52 páginas (312 ÷ 6)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a mediana das páginas lidas por Luana?",
+   "alternativas": [
+    "52",
+    "55",
+    "57,5",
+    "60"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para mostrar como a leitura de Luana mudou de janeiro a junho, o gráfico mais adequado é o de:",
+   "alternativas": [
+    "setores",
+    "linhas",
+    "pictograma de uma só figura",
+    "nenhum"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a amplitude dos dados de Luana (maior valor menos menor valor)?",
+   "linha": true,
+   "resposta": "42 páginas (72 - 30)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num gráfico de colunas, por que o eixo vertical deve começar no zero?",
+   "linhas": 2,
+   "resposta": "Porque, se começar em outro valor, as diferenças entre as colunas parecem maiores do que são, e o leitor pode se enganar."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma meta sua que possa ser medida, diga como vai registrá-la e que gráfico usaria para acompanhar a evolução.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se uma meta com número ou frequência e a escolha do gráfico de linhas para mostrar a evolução no tempo."
+  }
+ ]
+}

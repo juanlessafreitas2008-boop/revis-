@@ -1,0 +1,180 @@
+{
+ "id": "e07-anonovo-01",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Ano Novo",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Fusos horários da virada na reta numérica",
+ "resumo": "Usar números inteiros positivos e negativos para descobrir em que hora o ano novo chega em várias cidades do mundo e do Brasil.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF07MA03",
+  "EF07MA04"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A Terra foi dividida em fusos horários, contados a partir do horário de referência do meridiano de Greenwich, que chamamos de 0. Lugares a leste têm horário adiantado (+), e lugares a oeste têm horário atrasado (−). Para achar a diferença de horas entre dois lugares, subtraímos os números: diferença = maior − menor. Exemplo: Tóquio está em +9 e Brasília em −3. A diferença é 9 − (−3) = 9 + 3 = 12 horas. Então, quando o ano novo chega em Tóquio, ainda é meio-dia de 31 de dezembro em Brasília."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Fusos horários da virada",
+   "itens": [
+    "Com fita adesiva, faça no chão uma reta numérica de −12 a +14. Cada número vale um passo.",
+    "Cada aluno recebe um cartão com uma cidade do quadro e fica em pé no seu número da reta.",
+    "O professor anda pela reta como se fosse o \"relógio da meia-noite\", começando no +14. Quando ele passa pelo número de uma cidade, quem está ali grita \"Feliz Ano Novo!\" e anota que horas são em Brasília naquele momento.",
+    "Em duplas, conferem as contas de subtração com números inteiros e montam uma lista com a ordem das cidades que festejam primeiro.",
+    "Sozinho ou em família: desenhe a reta numérica numa tira de papel, marque as cidades e use um relógio de papelão para calcular as horas. Na virada, quem quiser pode acompanhar a hora em outras cidades."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Fita adesiva ou giz",
+    "Cartões com as cidades",
+    "Relógio de papelão (opcional)",
+    "Lápis e papel"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Fusos horários de algumas cidades em dezembro",
+   "cab": [
+    "Cidade",
+    "Fuso em relação a Greenwich"
+   ],
+   "linhas": [
+    [
+     "Kiritimati (Kiribati)",
+     "+14"
+    ],
+    [
+     "Sydney (Austrália)",
+     "+11"
+    ],
+    [
+     "Tóquio (Japão)",
+     "+9"
+    ],
+    [
+     "Lisboa (Portugal)",
+     "0"
+    ],
+    [
+     "Fernando de Noronha (PE)",
+     "−2"
+    ],
+    [
+     "Brasília (DF)",
+     "−3"
+    ],
+    [
+     "Manaus (AM)",
+     "−4"
+    ],
+    [
+     "Rio Branco (AC)",
+     "−5"
+    ],
+    [
+     "Nova York (EUA)",
+     "−5"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela, em qual cidade o ano novo chega primeiro?",
+   "alternativas": [
+    "Sydney (Austrália)",
+    "Tóquio (Japão)",
+    "Kiritimati (Kiribati)",
+    "Lisboa (Portugal)"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença de horas entre Tóquio (+9) e Brasília (−3)? Mostre a conta.",
+   "linha": true,
+   "resposta": "12 horas, porque 9 − (−3) = 9 + 3 = 12."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando é meia-noite de 1º de janeiro em Sydney (+11), que horas são em Brasília (−3)?",
+   "alternativas": [
+    "14h de 31 de dezembro",
+    "8h de 1º de janeiro",
+    "10h de 31 de dezembro",
+    "22h de 31 de dezembro"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando é meia-noite de 1º de janeiro em Lisboa, que horas são em Brasília?",
+   "linha": true,
+   "resposta": "21h de 31 de dezembro (diferença de 3 horas)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando é meia-noite em Brasília, que horas são em Rio Branco (−5)?",
+   "alternativas": [
+    "22h de 31 de dezembro",
+    "2h de 1º de janeiro",
+    "23h de 31 de dezembro",
+    "20h de 31 de dezembro"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando o ano novo chega em Nova York (−5), que horas são em Brasília?",
+   "alternativas": [
+    "22h de 31 de dezembro",
+    "5h de 1º de janeiro",
+    "0h de 1º de janeiro",
+    "2h de 1º de janeiro"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando é meia-noite de 1º de janeiro em Fernando de Noronha (−2), que horas são em Brasília?",
+   "alternativas": [
+    "1h de 1º de janeiro",
+    "23h de 31 de dezembro",
+    "21h de 31 de dezembro",
+    "22h de 31 de dezembro"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas horas separam Kiritimati (+14) de Rio Branco (−5)?",
+   "linha": true,
+   "resposta": "19 horas, porque 14 − (−5) = 14 + 5 = 19."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a ordem crescente dos fusos de Manaus, Brasília, Rio Branco e Fernando de Noronha?",
+   "alternativas": [
+    "−5, −4, −3, −2",
+    "−2, −3, −4, −5",
+    "−3, −2, −4, −5",
+    "−4, −5, −2, −3"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente um problema sobre a virada do ano em duas cidades da tabela e resolva-o.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: quando é meia-noite em Kiritimati (+14), que horas são em Brasília (−3)? A diferença é 17 horas, então são 7h de 31 de dezembro."
+  }
+ ]
+}

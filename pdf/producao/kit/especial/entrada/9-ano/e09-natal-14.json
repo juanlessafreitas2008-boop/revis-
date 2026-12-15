@@ -1,0 +1,165 @@
+{
+ "id": "e09-natal-14",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Jogo de cartas das prendas: probabilidade",
+ "resumo": "A turma cria um baralho caseiro de prendas, sorteia cartas com e sem reposição e calcula probabilidades de eventos independentes e dependentes.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF09MA20"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A probabilidade de um evento é o número de casos favoráveis dividido pelo número de casos possíveis. Quando sorteamos duas vezes, há dois jeitos. Com reposição, a carta volta para o monte, e o primeiro sorteio não muda o segundo: os eventos são independentes. Sem reposição, a carta fica fora, e o segundo sorteio depende do primeiro. Exemplo: num monte de 10 cartas com 3 estrelas, tirar duas estrelas com reposição tem probabilidade 3/10 × 3/10 = 9/100. Sem reposição: 3/10 × 2/9 = 6/90 = 1/15."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Jogo de cartas das prendas",
+   "itens": [
+    "Recortem 12 cartas iguais de papelão. Desenhem uma estrela em 5 cartas (ganha uma bala ou um ponto), um sino em 4 (paga uma prenda: contar uma piada, imitar um bicho) e um laço em 3 (troca de lugar com alguém).",
+    "Rodada com reposição: cada jogador tira uma carta, cumpre o que ela manda, devolve a carta e embaralha. Anotem numa tabela o símbolo que saiu em 30 sorteios.",
+    "Rodada sem reposição: as cartas tiradas ficam fora do monte até ele acabar. Anotem a ordem em que os símbolos saíram.",
+    "Calculem as frequências da rodada com reposição (quantas estrelas em 30 sorteios, por exemplo) e comparem com a probabilidade calculada.",
+    "Em sala, joguem em grupos de 4. Em casa, jogue com a família; sozinho, faça os sorteios e anote."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papelão ou cartolina para 12 cartas",
+    "Tesoura sem ponta e canetinhas",
+    "Papel para a tabela de registro",
+    "Balas ou feijões para marcar pontos (opcional)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "O baralho das prendas",
+   "cab": [
+    "Símbolo",
+    "Quantidade",
+    "O que acontece"
+   ],
+   "linhas": [
+    [
+     "Estrela",
+     "5",
+     "Ganha uma bala ou um ponto"
+    ],
+    [
+     "Sino",
+     "4",
+     "Paga uma prenda"
+    ],
+    [
+     "Laço",
+     "3",
+     "Troca de lugar com alguém"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de tirar uma estrela numa única retirada?",
+   "alternativas": [
+    "5/7",
+    "5/12",
+    "1/5",
+    "7/12"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de não tirar um laço numa única retirada? Simplifique.",
+   "linha": true,
+   "resposta": "9/12 = 3/4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com reposição, qual é a probabilidade de tirar estrela duas vezes seguidas?",
+   "alternativas": [
+    "25/144",
+    "10/12",
+    "5/24",
+    "20/132"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sem reposição, qual é a probabilidade de tirar estrela duas vezes seguidas?",
+   "alternativas": [
+    "25/144",
+    "5/33",
+    "1/6",
+    "5/12"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sem reposição, qual é a probabilidade de sair sino na primeira retirada e laço na segunda? Simplifique.",
+   "linha": true,
+   "resposta": "4/12 × 3/11 = 12/132 = 1/11"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando os eventos de dois sorteios são dependentes?",
+   "alternativas": [
+    "Quando a carta sorteada volta para o monte",
+    "Quando a primeira carta sorteada fica fora do monte e muda o segundo sorteio",
+    "Quando se usa um dado",
+    "Quando todas as cartas são iguais"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com reposição, qual é a probabilidade de sair sino na primeira retirada e laço na segunda? Simplifique.",
+   "linha": true,
+   "resposta": "4/12 × 3/12 = 12/144 = 1/12"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na rodada com reposição, em 60 sorteios, quantas estrelas se espera que saiam, aproximadamente?",
+   "linha": true,
+   "resposta": "Cerca de 25 (60 × 5/12)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se tirarmos do baralho as 3 cartas de laço, qual passa a ser a probabilidade de tirar uma estrela?",
+   "alternativas": [
+    "5/12",
+    "5/9",
+    "4/9",
+    "1/2"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sem reposição, já saíram 2 estrelas e 1 sino. Qual é a probabilidade de a próxima carta ser estrela?",
+   "alternativas": [
+    "3/9 = 1/3",
+    "5/12",
+    "3/12 = 1/4",
+    "2/9"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na rodada com reposição, sua equipe tirou 16 estrelas em 30 sorteios, e a probabilidade calculada indicava cerca de 12 ou 13. Isso quer dizer que a conta está errada? Explique.",
+   "linhas": 2,
+   "resposta": "Não. A probabilidade indica o que se espera em média; em poucos sorteios o acaso pode dar resultados diferentes. Com muitos sorteios, a frequência tende a se aproximar de 5/12."
+  }
+ ]
+}

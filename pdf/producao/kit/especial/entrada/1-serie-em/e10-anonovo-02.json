@@ -1,0 +1,166 @@
+{
+ "id": "e10-anonovo-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Ano Novo",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Metas do ano em gráfico de barras e de setores",
+ "resumo": "A turma classifica as metas de Ano Novo de todos, monta uma tabela de frequências e constrói gráficos de barras e de setores, analisando gráficos enganosos.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13MAT406",
+  "EM13MAT102"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma tabela de frequências organiza dados por categoria. A frequência absoluta é a contagem; a frequência relativa é a contagem dividida pelo total, em geral em porcentagem. No gráfico de barras, a altura de cada barra mostra a frequência. No gráfico de setores, cada fatia tem ângulo proporcional à frequência: ângulo = frequência relativa × 360°. Exemplo: se 9 de 30 pessoas escolheram uma categoria, a frequência relativa é 9 ÷ 30 = 30% e o setor tem 0,3 × 360° = 108°. Cuidado: um eixo vertical que não começa no zero pode exagerar diferenças."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Metas do ano em gráfico",
+   "itens": [
+    "Cada pessoa escreve uma meta de Ano Novo em um papel pequeno, sem nome.",
+    "A turma cria categorias juntas (por exemplo: estudos, saúde e esporte, família e amigos, dinheiro, lazer) e cola cada papel na coluna da sua categoria em uma cartolina.",
+    "Contem os papéis de cada coluna e montem a tabela de frequências absolutas e relativas.",
+    "Metade dos grupos desenha o gráfico de barras e a outra metade o gráfico de setores, usando transferidor para os ângulos.",
+    "Comparem os dois gráficos: qual mostra melhor a parte de cada categoria no total? Qual compara melhor as categorias entre si?",
+    "Em família ou sozinho: pergunte as metas de pelo menos 8 pessoas (parentes, vizinhos, amigos por mensagem) e faça os mesmos gráficos."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papéis pequenos e fita adesiva",
+    "Cartolina",
+    "Régua, transferidor e compasso",
+    "Lápis de cor",
+    "Calculadora"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Metas de uma turma de 30 estudantes (dados inventados)",
+   "cab": [
+    "Categoria",
+    "Frequência absoluta"
+   ],
+   "linhas": [
+    [
+     "Estudos",
+     "12"
+    ],
+    [
+     "Saúde e esporte",
+     "6"
+    ],
+    [
+     "Família e amigos",
+     "5"
+    ],
+    [
+     "Dinheiro",
+     "4"
+    ],
+    [
+     "Lazer",
+     "3"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a frequência relativa da categoria Estudos?",
+   "alternativas": [
+    "12%",
+    "40%",
+    "30%",
+    "24%"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a frequência relativa da categoria Família e amigos? (Arredonde para uma casa decimal.)",
+   "linha": true,
+   "resposta": "16,7% (5 ÷ 30 ≈ 0,1667)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No gráfico de setores, qual é o ângulo da fatia Estudos?",
+   "alternativas": [
+    "40°",
+    "120°",
+    "144°",
+    "160°"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o ângulo da fatia Lazer no gráfico de setores?",
+   "linha": true,
+   "resposta": "36° (3 ÷ 30 × 360)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Juntas, as categorias Estudos e Saúde e esporte representam que porcentagem da turma?",
+   "alternativas": [
+    "60%",
+    "18%",
+    "50%",
+    "64%"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas vezes a categoria Estudos é maior que a categoria Lazer?",
+   "alternativas": [
+    "2 vezes",
+    "3 vezes",
+    "9 vezes",
+    "4 vezes"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual gráfico é mais indicado para mostrar a parte de cada categoria em relação ao total da turma?",
+   "alternativas": [
+    "Gráfico de setores",
+    "Gráfico de linhas",
+    "Pictograma sem legenda",
+    "Tabela de dupla entrada"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um colega desenhou o gráfico de barras com o eixo vertical começando em 2, e não em 0. Por que esse gráfico pode enganar o leitor?",
+   "linhas": 2,
+   "resposta": "Porque as barras ficam proporcionalmente diferentes do real: a barra de Lazer (3) parece muito menor que a de Estudos (12), exagerando a diferença entre as categorias."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se mais 10 estudantes de outra turma, todos com metas de Dinheiro, entrassem na pesquisa, qual seria a nova frequência relativa de Dinheiro?",
+   "alternativas": [
+    "14%",
+    "35%",
+    "40%",
+    "25%"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva duas conclusões que a turma pode tirar desses gráficos.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: a maioria das metas está ligada aos estudos (40%); lazer foi a categoria menos escolhida (10%)."
+  }
+ ]
+}

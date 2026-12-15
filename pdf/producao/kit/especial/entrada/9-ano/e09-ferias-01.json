@@ -1,0 +1,179 @@
+{
+ "id": "e09-ferias-01",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Roteiro imaginário: escala, velocidade e orçamento",
+ "resumo": "Planejar uma viagem de faz de conta por cidades inventadas, usando escala de mapa, velocidade média e orçamento.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EF09MA07",
+  "EF09MA08"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Escala é a razão entre a medida no mapa e a medida real. Na escala 1 : 2 000 000, cada 1 cm no mapa vale 2 000 000 cm na realidade, ou seja, 20 km. Velocidade média é a razão entre a distância percorrida e o tempo gasto, duas grandezas de espécies diferentes. Exemplo: um trecho de 6 cm no mapa vale 6 × 20 = 120 km. Se o ônibus leva 2 h para percorrê-lo, a velocidade média é 120 ÷ 2 = 60 km/h."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Roteiro de viagem imaginária com escala e orçamento",
+   "itens": [
+    "Em grupos de 3 ou 4, leiam a tabela da viagem imaginária. As quatro cidades são inventadas: Vila Aurora, Porto Claro, Serra Azul e Lagoa Mansa.",
+    "Transformem cada distância real em centímetros na escala 1 : 2 000 000 (130 km viram 6,5 cm) e desenhem o mapa numa folha, com as estradas retas e a escala no canto.",
+    "Escolham um roteiro que saia de Vila Aurora e chegue a Serra Azul com uma escala (parada) em Porto Claro ou em Lagoa Mansa.",
+    "Calculem o tempo de cada trecho com a velocidade média da tabela e montem o horário: saída às 7h00, parada de 40 minutos e chegada.",
+    "Montem o orçamento de passagens para 4 pessoas, com um limite de 500 reais de dinheiro de faz de conta, e vejam quanto sobra para o lanche.",
+    "Apresentem o roteiro para a turma: qual grupo gastou menos? Qual chegou mais cedo? Vale mudar de escolha depois de ouvir os outros.",
+    "Sozinho ou em família: faça o mapa e os dois roteiros possíveis, compare os resultados e peça para alguém de casa conferir uma das contas."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Folha sem pauta",
+    "Régua",
+    "Lápis e lápis de cor",
+    "Calculadora (opcional)",
+    "Tabela da viagem imaginária"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Tabela da viagem imaginária",
+   "cab": [
+    "Trecho",
+    "Distância real",
+    "Passagem por pessoa",
+    "Velocidade média do ônibus"
+   ],
+   "linhas": [
+    [
+     "Vila Aurora a Porto Claro",
+     "130 km",
+     "R$ 48,00",
+     "65 km/h"
+    ],
+    [
+     "Porto Claro a Serra Azul",
+     "80 km",
+     "R$ 32,00",
+     "64 km/h"
+    ],
+    [
+     "Vila Aurora a Lagoa Mansa",
+     "90 km",
+     "R$ 35,00",
+     "60 km/h"
+    ],
+    [
+     "Lagoa Mansa a Serra Azul",
+     "150 km",
+     "R$ 55,00",
+     "75 km/h"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na escala 1 : 2 000 000, 1 cm no mapa representa:",
+   "alternativas": [
+    "2 km",
+    "20 km",
+    "200 km",
+    "2 000 km"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos centímetros terá, no mapa, a estrada de Vila Aurora a Lagoa Mansa (90 km)?",
+   "linha": true,
+   "resposta": "4,5 cm (90 ÷ 20 = 4,5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o ônibus percorre os 130 km de Vila Aurora a Porto Claro em 2 horas, qual é a sua velocidade média?",
+   "alternativas": [
+    "260 km/h",
+    "60 km/h",
+    "65 km/h",
+    "70 km/h"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto tempo leva o trecho de Porto Claro a Serra Azul (80 km a 64 km/h)?",
+   "linha": true,
+   "resposta": "1,25 h, ou seja, 1 h 15 min (80 ÷ 64 = 1,25)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No roteiro por Porto Claro, o grupo sai às 7h00, viaja 2 h, para 40 min e segue mais 1 h 15 min. A que horas chega a Serra Azul?",
+   "alternativas": [
+    "10h15",
+    "10h35",
+    "10h55",
+    "11h15"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto custam as passagens de 4 pessoas no roteiro por Porto Claro (R$ 48,00 + R$ 32,00 por pessoa)?",
+   "alternativas": [
+    "R$ 80,00",
+    "R$ 240,00",
+    "R$ 360,00",
+    "R$ 320,00"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "E no roteiro por Lagoa Mansa, quanto custam as passagens de 4 pessoas? Quanto a mais que por Porto Claro?",
+   "linha": true,
+   "resposta": "R$ 360,00 (4 × 90), ou seja, R$ 40,00 a mais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sem contar a parada, quanto tempo de ônibus tem o roteiro por Lagoa Mansa?",
+   "linha": true,
+   "resposta": "3 h 30 min (90 ÷ 60 = 1,5 h e 150 ÷ 75 = 2 h)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O limite do orçamento é R$ 500,00 e as passagens por Porto Claro custaram R$ 320,00. Que porcentagem do orçamento foi para as passagens?",
+   "alternativas": [
+    "64%",
+    "32%",
+    "50%",
+    "80%"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para percorrer a mesma distância, quanto maior a velocidade, menor o tempo. Velocidade e tempo, nesse caso, são grandezas:",
+   "alternativas": [
+    "diretamente proporcionais",
+    "inversamente proporcionais",
+    "sempre iguais",
+    "sem nenhuma relação"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um carro faz 12 km com 1 litro de combustível. Quantos litros gasta nos 210 km do roteiro por Porto Claro?",
+   "linha": true,
+   "resposta": "17,5 litros (210 ÷ 12 = 17,5)."
+  }
+ ]
+}

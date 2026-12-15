@@ -1,0 +1,187 @@
+{
+ "id": "e12-natal-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Ceia solidária: orçamento, porcentagem e planilha",
+ "resumo": "Planejar uma ceia coletiva com orçamento fixo, usando planilha, porcentagens e uma função afim de custo.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EM13MAT203",
+  "EM13MAT302"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Planejar uma ceia coletiva é um problema de orçamento: listar os itens, multiplicar quantidade por preço unitário, somar e comparar com o dinheiro disponível. As porcentagens ajudam a analisar a conta. Exemplo: com orçamento de R$ 600,00 e gasto de R$ 450,00, fazemos 450 ÷ 600 = 0,75, ou seja, foram usados 75% do orçamento e sobram R$ 150,00. Se um produto de R$ 20,00 sobe 10%, o novo preço é 20 × 1,10 = R$ 22,00. Com desconto de 10%, paga-se 20 × 0,90 = R$ 18,00."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Ceia solidária com orçamento",
+   "itens": [
+    "Em grupos, imaginem que a turma vai oferecer uma ceia para 40 pessoas de um projeto social, com orçamento de R$ 900,00 vindo de doações.",
+    "Montem no papel uma planilha com as colunas: item, quantidade, preço unitário e total. Usem a tabela de preços abaixo (valores inventados para o exercício).",
+    "Calculem o total de cada linha, o total geral, o custo por pessoa e a porcentagem do orçamento usada.",
+    "Criem três cenários: o preço do frango sobe 12%; o mercado dá 10% de desconto; o número de convidados muda. Recalculem tudo.",
+    "Cada grupo apresenta a planilha e defende uma decisão: trocar um item, aumentar os convidados ou guardar a sobra para outra ação.",
+    "Sozinho ou em família: faça a mesma planilha com os preços de um folheto de mercado da sua cidade e compare com a tabela da atividade."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel quadriculado ou caderno",
+    "Lápis, borracha e régua",
+    "Calculadora (pode ser a do celular)",
+    "Folheto de mercado (opcional)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Preços para a ceia de 40 pessoas (valores inventados)",
+   "cab": [
+    "Item",
+    "Quantidade",
+    "Preço unitário"
+   ],
+   "linhas": [
+    [
+     "Arroz",
+     "4 pacotes de 1 kg",
+     "R$ 6,50 o pacote"
+    ],
+    [
+     "Frango",
+     "12 kg",
+     "R$ 14,90 o kg"
+    ],
+    [
+     "Feijão",
+     "3 kg",
+     "R$ 8,20 o kg"
+    ],
+    [
+     "Farofa pronta",
+     "4 pacotes",
+     "R$ 5,75 o pacote"
+    ],
+    [
+     "Legumes para salada",
+     "1 lote",
+     "R$ 48,00"
+    ],
+    [
+     "Frutas",
+     "1 lote",
+     "R$ 85,00"
+    ],
+    [
+     "Suco concentrado",
+     "6 garrafas",
+     "R$ 9,90 a garrafa"
+    ],
+    [
+     "Pratos, copos e talheres",
+     "1 kit",
+     "R$ 36,40"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto custam os 12 kg de frango?",
+   "alternativas": [
+    "R$ 168,80",
+    "R$ 178,80",
+    "R$ 179,80",
+    "R$ 148,90"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o total geral da ceia?",
+   "linha": true,
+   "resposta": "R$ 481,20 (26,00 + 178,80 + 24,60 + 23,00 + 48,00 + 85,00 + 59,40 + 36,40)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o custo aproximado por pessoa?",
+   "alternativas": [
+    "R$ 12,03",
+    "R$ 10,03",
+    "R$ 14,03",
+    "R$ 22,50"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto sobra do orçamento de R$ 900,00?",
+   "linha": true,
+   "resposta": "R$ 418,80 (900,00 - 481,20)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que porcentagem aproximada do orçamento foi usada?",
+   "alternativas": [
+    "Cerca de 46,5%",
+    "Cerca de 48,1%",
+    "Cerca de 53,5%",
+    "Cerca de 58,5%"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O mercado oferece 10% de desconto em compras acima de R$ 450,00. Quanto a turma pagaria?",
+   "alternativas": [
+    "R$ 471,20",
+    "R$ 438,08",
+    "R$ 432,08",
+    "R$ 433,08"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o quilo do frango subir 12%, qual será o novo preço do quilo?",
+   "linha": true,
+   "resposta": "Cerca de R$ 16,69 (14,90 × 1,12 = 16,688)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cada pessoa come em média 80 g de arroz cru. Quantos quilos de arroz são necessários para 40 pessoas?",
+   "linha": true,
+   "resposta": "3,2 kg (80 × 40 = 3 200 g). Por isso, 4 pacotes de 1 kg bastam."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Outro grupo modelou o custo como C(n) = 60 + 12,50n, em que n é o número de convidados e R$ 60,00 é o custo fixo com decoração e descartáveis. Com R$ 900,00, qual é o maior número possível de convidados?",
+   "alternativas": [
+    "60",
+    "67",
+    "68",
+    "72"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que tipo de função é C(n) = 60 + 12,50n? O que representam os números 60 e 12,50?",
+   "linhas": 3,
+   "resposta": "É uma função polinomial do 1º grau (função afim). O 60 é o valor fixo, que não depende do número de convidados, e o 12,50 é a taxa de variação: o custo aumenta R$ 12,50 a cada convidado a mais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Proponha um destino para a sobra do orçamento e justifique com cálculos.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se o uso dos R$ 418,80 restantes, por exemplo para receber mais convidados ou montar cestas, com contas coerentes."
+  }
+ ]
+}

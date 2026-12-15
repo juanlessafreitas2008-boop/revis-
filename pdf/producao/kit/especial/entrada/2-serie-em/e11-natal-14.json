@@ -1,0 +1,151 @@
+{
+ "id": "e11-natal-14",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "O sorteio do amigo oculto: contagem e probabilidade",
+ "resumo": "Simular sorteios de amigo oculto e usar contagem e probabilidade para descobrir a chance de alguém tirar o próprio nome.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EM13MAT310",
+  "EM13MAT311"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Em um sorteio de amigo oculto, cada pessoa tira um papel com um nome. Cada resultado possível é uma ordem dos papéis, ou seja, uma permutação. Com n pessoas há n! resultados (n! = n x (n - 1) x ... x 1). Exemplo: com 3 pessoas (Ana, Bia e Caio) há 3! = 6 sorteios possíveis. Em apenas 2 deles ninguém tira o próprio nome, então a chance de o sorteio dar certo de primeira é 2/6 = 1/3. A probabilidade é sempre: casos favoráveis divididos pelos casos possíveis."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: amigo oculto de mentira: o laboratório do sorteio",
+   "itens": [
+    "Forme grupos de 4 pessoas. Cada um escreve o próprio nome em um papel, dobra e coloca no saquinho.",
+    "Façam 20 sorteios seguidos. Em cada um, todos tiram um papel, conferem e devolvem. Anotem na tabela se alguém tirou o próprio nome (sorteio ruim) ou não (sorteio bom).",
+    "Calculem a frequência de sorteios bons: número de sorteios bons dividido por 20.",
+    "Juntem os resultados de todos os grupos no quadro e comparem com a probabilidade teórica, calculada nas questões.",
+    "Sozinho ou em família: use 4 cartas de baralho (ou 4 papéis numerados) no lugar das pessoas, embaralhe, distribua em 4 posições e veja se alguma carta caiu na posição do seu próprio número."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papéis pequenos e lápis",
+    "Saquinho, caixa ou boné para o sorteio",
+    "Folha para a tabela de resultados",
+    "Opcional: 4 cartas de baralho"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Sorteios com 4 pessoas (contagem feita por listagem)",
+   "cab": [
+    "Situação",
+    "Quantidade de sorteios"
+   ],
+   "linhas": [
+    [
+     "Todos os sorteios possíveis",
+     "4! = 24"
+    ],
+    [
+     "Ninguém tira o próprio nome",
+     "9"
+    ],
+    [
+     "Pelo menos uma pessoa tira o próprio nome",
+     "15"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "De quantas maneiras diferentes pode sair um sorteio de amigo oculto com 5 pessoas?",
+   "alternativas": [
+    "25",
+    "60",
+    "120",
+    "5"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um sorteio com 5 pessoas, qual é a probabilidade de você tirar o seu próprio nome?",
+   "alternativas": [
+    "1/5",
+    "1/4",
+    "1/2",
+    "1/25"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 4 pessoas, qual é a probabilidade de o sorteio dar certo de primeira, ou seja, ninguém tirar o próprio nome? Dê a fração simplificada.",
+   "linha": true,
+   "resposta": "9/24 = 3/8 (37,5%)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ainda com 4 pessoas, qual é a probabilidade de ser preciso refazer o sorteio?",
+   "alternativas": [
+    "3/8",
+    "5/8",
+    "1/4",
+    "15/16"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 4 pessoas, qual é a probabilidade de Lucas tirar Marina e Marina tirar Lucas (sem considerar a regra de refazer)?",
+   "alternativas": [
+    "1/6",
+    "1/8",
+    "1/16",
+    "1/12"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na dinâmica, um grupo teve 8 sorteios bons em 20. Qual foi a frequência de sorteios bons, em porcentagem? Ela está perto da probabilidade teórica?",
+   "linha": true,
+   "resposta": "40%. Está perto de 37,5%, a probabilidade teórica."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O presente pode ser escolhido entre 8 opções, e cada pessoa vai comprar 3 delas, sem importar a ordem. Quantas escolhas diferentes existem?",
+   "alternativas": [
+    "24",
+    "336",
+    "56",
+    "11"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para embrulhar, há 4 papéis de presente e 3 fitas diferentes. Quantos embrulhos diferentes dá para fazer usando um papel e uma fita?",
+   "linha": true,
+   "resposta": "12 embrulhos (4 x 3)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 5 pessoas, existem 44 sorteios em que ninguém tira o próprio nome. Calcule a probabilidade e compare com o caso de 4 pessoas.",
+   "linhas": 3,
+   "resposta": "É 44/120, cerca de 0,367 (36,7%). É bem parecida com a de 4 pessoas (37,5%); com mais pessoas essa chance fica perto de 37%."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um colega diz: \"Se o grupo tiver muita gente, quase sempre alguém vai tirar o próprio nome\". Os resultados da atividade confirmam essa ideia? Justifique.",
+   "linhas": 3,
+   "resposta": "Não. A chance de ninguém tirar o próprio nome fica perto de 37% e a de alguém tirar o próprio nome fica perto de 63%, mesmo com muita gente; não chega perto de 100%."
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "id": "e06-voltaaulas-01",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Volta às aulas",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Marcador de página em dobradura: um algoritmo",
+ "resumo": "Fazer um marcador de página de canto em dobradura seguindo um algoritmo e reconhecer os polígonos que aparecem em cada passo.",
+ "tipo": "explicacao",
+ "duracao": "40 min",
+ "bncc": [
+  "EF06MA23",
+  "EF06MA18"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Algoritmo é uma sequência ordenada de passos, claros e sem dúvida, para resolver um problema ou fazer uma tarefa. Uma receita e as instruções de uma dobradura são algoritmos. Um fluxograma mostra o algoritmo com desenhos: o retângulo indica uma ação e o losango indica uma pergunta, com caminhos para \"sim\" e \"não\". Na dobradura aparecem polígonos, figuras planas fechadas formadas por segmentos de reta. Exemplo: ao dobrar uma folha quadrada pela diagonal, o quadrado vira um triângulo com um ângulo reto e dois lados iguais."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Marcador de página de canto",
+   "itens": [
+    "Recorte um quadrado de papel de 15 cm de lado. Dobre o quadrado ao meio pela diagonal, formando um triângulo. Deixe o lado maior virado para baixo.",
+    "Pegue só a camada de cima da ponta de cima do triângulo e dobre até encostar no meio do lado de baixo. Pergunta do fluxograma: a ponta encostou no meio? Se não, desdobre e refaça.",
+    "Dobre a ponta da direita do triângulo até a ponta de cima, formando um quadrado com as abas. Faça o mesmo com a ponta da esquerda.",
+    "Desdobre as duas pontas laterais e encaixe cada uma dentro do \"bolso\" formado no passo 2. Pronto: o marcador se encaixa no canto da página.",
+    "Em cada passo, desenhe no caderno o polígono que apareceu e escreva o nome dele. Depois, desenhe o fluxograma da dobradura.",
+    "Em sala, um colega lê o algoritmo em voz alta e os outros só podem fazer o que foi dito: se algo der errado, a turma reescreve o passo para ficar mais claro. Em casa, leia o algoritmo para alguém da família fazer junto com você e decore os marcadores para os cadernos novos."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Folhas de papel colorido ou de revista",
+    "Régua, lápis e tesoura sem ponta",
+    "Canetinhas para decorar",
+    "Caderno para os desenhos e o fluxograma"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Símbolos de um fluxograma simples",
+   "cab": [
+    "Símbolo",
+    "Significado"
+   ],
+   "linhas": [
+    [
+     "Forma oval",
+     "Início ou fim"
+    ],
+    [
+     "Retângulo",
+     "Uma ação (por exemplo, dobrar a ponta)"
+    ],
+    [
+     "Losango",
+     "Uma pergunta com resposta sim ou não"
+    ],
+    [
+     "Seta",
+     "O caminho a seguir"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é um algoritmo?",
+   "alternativas": [
+    "Um tipo de triângulo",
+    "Uma sequência ordenada de passos claros para fazer uma tarefa",
+    "Um número muito grande",
+    "Um desenho sem regras"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao dobrar o quadrado pela diagonal, que polígono se forma?",
+   "alternativas": [
+    "Pentágono",
+    "Retângulo",
+    "Triângulo",
+    "Hexágono"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos lados e quantos vértices tem um triângulo?",
+   "linha": true,
+   "resposta": "3 lados e 3 vértices."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O triângulo formado no passo 1 tem um ângulo reto e dois lados iguais. Como ele se classifica?",
+   "alternativas": [
+    "Triângulo retângulo isósceles",
+    "Triângulo equilátero",
+    "Triângulo escaleno",
+    "Triângulo obtusângulo"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um polígono regular tem todos os lados iguais e todos os ângulos iguais. Qual destes é regular?",
+   "alternativas": [
+    "O triângulo do passo 1",
+    "Um retângulo de 4 cm por 2 cm",
+    "Um triângulo com lados de 3, 4 e 5 cm",
+    "O quadrado de papel do início"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o perímetro do quadrado de papel com 15 cm de lado?",
+   "linha": true,
+   "resposta": "60 cm (4 x 15)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num fluxograma, qual símbolo representa uma pergunta, como \"A ponta encostou no meio?\"",
+   "alternativas": [
+    "Retângulo",
+    "Losango",
+    "Forma oval",
+    "Seta"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que pode acontecer se trocarmos a ordem dos passos do algoritmo?",
+   "alternativas": [
+    "Nada, a ordem não importa",
+    "O papel muda de cor",
+    "O marcador pode não ficar pronto ou ficar diferente",
+    "A dobradura fica maior"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A instrução \"Dobre a ponta\" não está clara. Reescreva-a para que qualquer pessoa entenda.",
+   "linhas": 2,
+   "resposta": "Exemplo: \"Pegue a camada de cima da ponta de cima do triângulo e dobre até encostar no meio do lado de baixo.\""
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos vértices tem um hexágono?",
+   "linha": true,
+   "resposta": "6 vértices."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva um algoritmo de 4 a 6 passos para arrumar a mochila na noite antes da aula.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: 1. Ver o horário do dia seguinte. 2. Separar os cadernos e livros das aulas. 3. Conferir o estojo. 4. Guardar tudo na mochila. 5. Colocar a garrafa de água. 6. Deixar a mochila perto da porta."
+  }
+ ]
+}

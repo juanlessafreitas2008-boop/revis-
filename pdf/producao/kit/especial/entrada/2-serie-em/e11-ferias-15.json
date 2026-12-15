@@ -1,0 +1,153 @@
+{
+ "id": "e11-ferias-15",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Diário da horta: crescimento, progressão aritmética e reta",
+ "resumo": "Medir o crescimento de brotos nas férias, organizar os dados em gráfico e modelar o crescimento com progressão aritmética.",
+ "tipo": "explicacao",
+ "duracao": "15 min por dia, durante 6 dias, e 1 aula",
+ "bncc": [
+  "EM13MAT507",
+  "EM13MAT510"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma progressão aritmética (PA) é uma sequência em que cada termo é o anterior mais um valor fixo, a razão r. O termo geral é a_n = a_1 + (n - 1) r. Os pontos de uma PA no plano cartesiano ficam sobre uma reta, por isso a PA é uma função afim com domínio nos números naturais. Exemplo: um broto mede 2 cm no dia 1 e cresce 0,5 cm por dia. Então a_n = 2 + (n - 1) x 0,5, e no dia 9 ele mede 2 + 8 x 0,5 = 6 cm."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Diário de crescimento da horta em garrafa",
+   "itens": [
+    "Plante sementes de feijão em uma garrafa PET cortada com terra (ou use a horta de outra atividade) e deixe em lugar iluminado.",
+    "Quando o broto aparecer, meça a altura com a régua todos os dias, sempre no mesmo horário, e anote em uma tabela: dia e altura em cm.",
+    "Depois de 6 dias, marque os pontos (dia, altura) em papel quadriculado e trace com a régua a reta que passa mais perto de todos os pontos.",
+    "Calcule o crescimento médio por dia e escreva uma PA que sirva de modelo para o crescimento do seu broto.",
+    "Em grupo, comparem os modelos das equipes. Sozinho ou em família, peça a alguém da casa para conferir as medidas com você."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Garrafa PET, terra e sementes de feijão",
+    "Régua",
+    "Papel quadriculado",
+    "Lápis e calculadora"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Diário de um broto (dados de exemplo)",
+   "cab": [
+    "Dia",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "linhas": [
+    [
+     "Altura (cm)",
+     "1,2",
+     "1,9",
+     "2,7",
+     "3,3",
+     "4,1",
+     "4,8"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi o crescimento médio por dia do broto, do dia 1 ao dia 6?",
+   "alternativas": [
+    "0,60 cm",
+    "0,72 cm",
+    "0,80 cm",
+    "1,20 cm"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os crescimentos diários foram 0,7; 0,8; 0,6; 0,8 e 0,7 cm. Os dados formam exatamente uma PA? Por quê?",
+   "linhas": 2,
+   "resposta": "Não, porque a diferença entre os termos não é sempre a mesma. Mas é parecida, por isso uma PA serve de modelo aproximado."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando o modelo a_n = 1,2 + (n - 1) x 0,7, qual é a altura prevista no dia 10?",
+   "alternativas": [
+    "7,0 cm",
+    "8,2 cm",
+    "7,5 cm",
+    "6,8 cm"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A expressão a_n = 1,2 + (n - 1) x 0,7 também pode ser escrita como:",
+   "alternativas": [
+    "a_n = 0,7n + 0,5",
+    "a_n = 0,7n + 1,2",
+    "a_n = 1,9n",
+    "a_n = 1,2n + 0,7"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo modelo a_n = 0,7n + 0,5, em que dia o broto passaria de 15 cm pela primeira vez?",
+   "linhas": 2,
+   "resposta": "No dia 21 (0,7n + 0,5 > 15 dá n > 20,7)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que esse modelo não serve para prever a altura do feijão daqui a um ano?",
+   "linhas": 2,
+   "resposta": "Porque a planta não cresce sempre no mesmo ritmo nem para sempre: o crescimento depende de luz, água, nutrientes e do próprio ciclo de vida da planta."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os pontos de uma PA, marcados no plano cartesiano, ficam:",
+   "alternativas": [
+    "sobre uma parábola",
+    "espalhados sem padrão",
+    "sobre uma circunferência",
+    "sobre uma reta"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na rega, foram usados 50 mL no dia 1, aumentando 10 mL por dia. Quantos mL serão usados no dia 10?",
+   "alternativas": [
+    "100 mL",
+    "140 mL",
+    "150 mL",
+    "60 mL"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos mL de água foram usados ao todo nos 10 dias de rega? Use S_n = (a_1 + a_n) n / 2.",
+   "linhas": 2,
+   "resposta": "950 mL ((50 + 140) x 10 / 2 = 950)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva a PA que modela o crescimento do seu broto e use-a para prever a altura em 3 dias. Depois, confira na prática.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se um termo geral com a razão igual ao crescimento médio diário medido."
+  }
+ ]
+}

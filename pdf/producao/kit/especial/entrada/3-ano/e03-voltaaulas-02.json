@@ -1,0 +1,180 @@
+{
+ "id": "e03-voltaaulas-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Volta às aulas",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Robô humano: comandos para atravessar a sala",
+ "resumo": "Dar comandos de frente, direita e esquerda para um colega robô chegar a um lugar e desenhar o croqui do caminho.",
+ "tipo": "explicacao",
+ "duracao": "45 min",
+ "bncc": [
+  "EF03MA12"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para descrever um caminho, usamos pontos de referência, como a porta, o quadro e a janela, e comandos de movimento: andar para a frente, virar à direita, virar à esquerda. Virar não é andar: quem vira gira o corpo no lugar e passa a olhar para outro lado. Exemplo: para ir da porta até a mesa da professora, o comando pode ser: ande 4 passos para a frente, vire à direita, ande 2 passos. Um croqui é um desenho simples, visto de cima, que mostra esse caminho com setas."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Robô humano",
+   "itens": [
+    "Desenhem no chão, com giz ou fita, uma grade de 4 por 4 quadrados grandes, ou usem os ladrilhos do piso.",
+    "Uma pessoa é o robô e só se mexe quando recebe um comando: frente (anda 1 quadrado), vire à direita ou vire à esquerda (gira no lugar).",
+    "Outra pessoa é a programadora: escolhe um ponto de chegada e escreve no papel a lista de comandos.",
+    "A programadora lê os comandos um por um e o robô obedece. Se o robô não chegar ao lugar certo, corrijam a programação.",
+    "Desenhem o croqui do caminho, visto de cima, com setas.",
+    "Em grupo: as equipes trocam as programações e testam. Em família: a criança programa um adulto robô para chegar até um objeto escondido na casa."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Giz ou fita adesiva",
+    "Papel e lápis",
+    "Alguns objetos para marcar os pontos de chegada"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Grade da sala (vista de cima). O robô começa na linha 4, coluna 1, olhando para a porta.",
+   "cab": [
+    "",
+    "Coluna 1",
+    "Coluna 2",
+    "Coluna 3",
+    "Coluna 4"
+   ],
+   "linhas": [
+    [
+     "Linha 1",
+     "Porta",
+     "",
+     "",
+     "Janela"
+    ],
+    [
+     "Linha 2",
+     "",
+     "",
+     "Mochila",
+     ""
+    ],
+    [
+     "Linha 3",
+     "",
+     "Lixeira",
+     "",
+     ""
+    ],
+    [
+     "Linha 4",
+     "Robô",
+     "",
+     "",
+     "Estante"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é um ponto de referência?",
+   "alternativas": [
+    "Um lugar ou objeto que ajuda a localizar outro",
+    "Um número de telefone",
+    "Uma conta de mais",
+    "O nome de uma pessoa"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O robô recebe os comandos: frente, frente, frente. Aonde ele chega?",
+   "alternativas": [
+    "Mochila",
+    "Porta",
+    "Janela",
+    "Lixeira"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O robô recebe os comandos: vire à direita, frente, frente, frente. Aonde ele chega?",
+   "alternativas": [
+    "Porta",
+    "Lixeira",
+    "Mochila",
+    "Estante"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O robô recebe os comandos: frente, vire à direita, frente. Aonde ele chega?",
+   "linha": true,
+   "resposta": "Na lixeira."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva os comandos para o robô sair do começo e chegar à mochila.",
+   "linhas": 2,
+   "resposta": "Uma resposta possível: frente, frente, vire à direita, frente, frente."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando o robô recebe o comando vire à direita, ele:",
+   "alternativas": [
+    "anda um quadrado para a direita",
+    "gira no lugar e passa a olhar para a direita",
+    "volta para o começo",
+    "pula um quadrado"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é um croqui?",
+   "alternativas": [
+    "Uma foto tirada de perto",
+    "Uma música",
+    "Um desenho simples do lugar, visto de cima, com o caminho",
+    "Uma lista de compras"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para ir da janela até a estante, andando só pela coluna 4, quantos quadrados o robô anda?",
+   "linha": true,
+   "resposta": "3 quadrados (da linha 1 até a linha 4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual comando tem o mesmo efeito que virar à direita 2 vezes seguidas?",
+   "alternativas": [
+    "Virar à esquerda 2 vezes",
+    "Andar 2 quadrados para a frente",
+    "Ficar parado",
+    "Virar à direita 1 vez"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva os comandos para o robô sair do começo e chegar à janela.",
+   "linhas": 2,
+   "resposta": "Uma resposta possível: frente, frente, frente, vire à direita, frente, frente, frente."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descreva o caminho da porta da sua sala até a sua carteira, usando pontos de referência, direita e esquerda.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se o uso de pontos de referência e das palavras frente, direita e esquerda."
+  }
+ ]
+}

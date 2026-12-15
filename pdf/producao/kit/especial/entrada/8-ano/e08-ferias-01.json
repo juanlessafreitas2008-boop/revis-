@@ -1,0 +1,167 @@
+{
+ "id": "e08-ferias-01",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Roteiro de viagem no papel: escala, distância e tempo",
+ "resumo": "Planejar uma viagem imaginária com uma escala e um orçamento fixo, usando grandezas diretamente e inversamente proporcionais.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF08MA12",
+  "EF08MA13"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Duas grandezas são diretamente proporcionais quando, ao dobrar uma, a outra também dobra: o preço de uma passagem cobrada por quilômetro e a distância, por exemplo. São inversamente proporcionais quando, ao dobrar uma, a outra cai pela metade: a velocidade e o tempo para percorrer a mesma distância. Exemplo: para percorrer 240 km, um ônibus a 60 km/h leva 240 ÷ 60 = 4 horas; a 80 km/h, leva 240 ÷ 80 = 3 horas. Há grandezas que não são proporcionais, como a idade e a altura de uma pessoa."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Agência de viagens da turma",
+   "itens": [
+    "A viagem é imaginária: ninguém precisa viajar de verdade. Cada grupo (ou cada pessoa, em casa) escolhe num mapa uma cidade de partida, uma cidade de escala e um destino final.",
+    "Usem os dados inventados da tabela abaixo, que valem para os trechos do jogo.",
+    "Calculem o preço de cada passagem, o tempo de cada trecho e a duração total da viagem, contando a parada na escala.",
+    "O orçamento é de R$ 500,00 por pessoa. Somem passagens, hospedagem e lanches e vejam quanto sobra.",
+    "Em grupo: cada equipe muda um dado (a velocidade, o número de amigos que dividem a van) e mostra à turma o que acontece com o resultado. Sozinho ou em família: monte dois roteiros diferentes e veja qual é mais rápido e qual é mais barato."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Mapa do Brasil (do livro, do atlas ou impresso)",
+    "Papel e lápis",
+    "Calculadora",
+    "Tabela de dados abaixo"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Dados inventados para o jogo",
+   "cab": [
+    "Item",
+    "Valor"
+   ],
+   "linhas": [
+    [
+     "Trecho 1 (partida até a escala)",
+     "180 km"
+    ],
+    [
+     "Trecho 2 (escala até o destino)",
+     "120 km"
+    ],
+    [
+     "Preço da passagem de ônibus",
+     "R$ 0,50 por quilômetro"
+    ],
+    [
+     "Velocidade média do ônibus",
+     "60 km/h"
+    ],
+    [
+     "Parada na cidade da escala",
+     "1 hora"
+    ],
+    [
+     "Hospedagem, por noite",
+     "R$ 90,00"
+    ],
+    [
+     "Lanche, por dia",
+     "R$ 35,00"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto custa a passagem do trecho 1?",
+   "alternativas": [
+    "R$ 60,00",
+    "R$ 90,00",
+    "R$ 180,00",
+    "R$ 36,00"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto custa a passagem do trecho 2?",
+   "linha": true,
+   "resposta": "R$ 60,00 (120 × 0,50 = 60)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O preço da passagem e a distância percorrida são grandezas:",
+   "alternativas": [
+    "diretamente proporcionais",
+    "inversamente proporcionais",
+    "não proporcionais",
+    "iguais"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "A 60 km/h, quanto tempo o ônibus leva no trecho 1? E se fosse a 90 km/h?",
+   "alternativas": [
+    "3 h e 4 h",
+    "2 h e 3 h",
+    "3 h e 2 h",
+    "6 h e 3 h"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto tempo dura a viagem inteira, da partida ao destino, a 60 km/h e com a parada de 1 hora na escala?",
+   "linha": true,
+   "resposta": "6 horas (3 h no trecho 1 + 1 h de parada + 2 h no trecho 2)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A velocidade e o tempo para percorrer a mesma distância são grandezas:",
+   "alternativas": [
+    "diretamente proporcionais",
+    "não proporcionais",
+    "sempre iguais",
+    "inversamente proporcionais"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O aluguel de uma van para um passeio custa R$ 360,00, dividido igualmente. Quanto paga cada um se forem 4 amigos? E se forem 6?",
+   "linha": true,
+   "resposta": "Com 4 amigos, R$ 90,00 cada; com 6 amigos, R$ 60,00 cada (360 ÷ 4 = 90 e 360 ÷ 6 = 60)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um estudante comprou as duas passagens, 2 noites de hospedagem e lanche para 3 dias. Quanto gastou e quanto sobrou dos R$ 500,00?",
+   "linhas": 2,
+   "resposta": "Gastou R$ 435,00 (90 + 60 + 180 + 105) e sobraram R$ 65,00."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual par de grandezas NÃO é proporcional?",
+   "alternativas": [
+    "Quantidade de pães e preço total, com preço fixo por pão",
+    "Idade e altura de uma pessoa",
+    "Distância e preço da passagem por quilômetro",
+    "Número de torneiras iguais e tempo para encher um tanque"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Monte seu próprio roteiro com os dados da tabela, mudando a velocidade ou incluindo outro trecho. Calcule o preço, o tempo e o total gasto.",
+   "linhas": 4,
+   "resposta": "Resposta pessoal. As contas devem usar a proporcionalidade direta para o preço e a inversa para o tempo, sem passar de R$ 500,00."
+  }
+ ]
+}

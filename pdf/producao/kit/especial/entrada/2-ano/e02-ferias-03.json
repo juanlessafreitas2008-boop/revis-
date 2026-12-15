@@ -1,0 +1,148 @@
+{
+ "id": "e02-ferias-03",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "2º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2º ano",
+ "titulo": "Relógio de sombra no quintal",
+ "resumo": "Montar um relógio de sombra, marcar a sombra em horários diferentes e relacionar a posição do Sol ao tamanho da sombra.",
+ "tipo": "explicacao",
+ "duracao": "1 dia (3 marcações de 10 min)",
+ "bncc": [
+  "EF02CI07"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Ao longo do dia, o Sol parece mudar de lugar no céu. De manhã cedo, ele aparece BAIXO, perto do horizonte. Perto do meio-dia, fica ALTO no céu. No fim da tarde, fica BAIXO de novo, do outro lado. A SOMBRA se forma quando um objeto bloqueia a luz do Sol. Exemplo: com o Sol baixo, de manhã, a sombra de um cabo de vassoura fica COMPRIDA. Perto do meio-dia, com o Sol alto, a sombra fica CURTA."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Relógio de sombra",
+   "itens": [
+    "Prenda um lápis em pé numa bolinha de massinha, bem no meio de um papelão.",
+    "Coloque o papelão no sol, num lugar que não vai ser mexido, e prenda os cantos com pedrinhas.",
+    "Às 9 horas, risque com lápis a sombra do lápis em pé e escreva o horário. Faça o mesmo perto do meio-dia e às 4 horas da tarde.",
+    "Meça cada sombra com a régua e anote no quadro de registro.",
+    "Cuidados: nunca olhe direto para o Sol, use boné e protetor solar, beba água e espere na sombra entre uma marcação e outra.",
+    "Em grupo: cada equipe monta um relógio e no fim todos comparam as medidas. Sozinho ou em família: peça a um adulto para lembrar os horários e ajudar a medir."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Pedaço de papelão",
+    "1 lápis e massinha de modelar",
+    "Pedrinhas para segurar o papelão",
+    "Régua",
+    "Relógio",
+    "Boné e protetor solar"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Registro da Lia",
+   "cab": [
+    "Horário",
+    "Posição do Sol",
+    "Tamanho da sombra"
+   ],
+   "linhas": [
+    [
+     "9 horas",
+     "Baixo no céu",
+     "60 cm"
+    ],
+    [
+     "Meio-dia",
+     "Alto no céu",
+     "10 cm"
+    ],
+    [
+     "4 horas da tarde",
+     "Baixo no céu",
+     "50 cm"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que hora do dia a sombra fica mais CURTA?",
+   "alternativas": [
+    "No começo da manhã",
+    "Perto do meio-dia",
+    "No fim da tarde"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "De manhã cedo, onde o Sol aparece?",
+   "alternativas": [
+    "Alto, bem em cima da nossa cabeça",
+    "Escondido embaixo da terra",
+    "Baixo, perto do horizonte"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando a sombra está bem COMPRIDA, o Sol está alto ou baixo no céu?",
+   "linha": true,
+   "resposta": "Baixo no céu."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a sombra se forma?",
+   "linhas": 2,
+   "resposta": "Porque o objeto bloqueia a luz do Sol e a luz não chega ao chão atrás dele."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Podemos olhar direto para o Sol para ver onde ele está?",
+   "alternativas": [
+    "Não, porque faz mal aos olhos",
+    "Sim, se for bem rápido",
+    "Sim, se estiver de boné"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "No registro da Lia, em que horário a sombra era maior?",
+   "alternativas": [
+    "Meio-dia",
+    "9 horas",
+    "4 horas da tarde"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No registro da Lia, quantos centímetros a sombra das 9 horas era maior que a do meio-dia?",
+   "linha": true,
+   "resposta": "50 cm (60 - 10 = 50)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a sombra do lápis muda de lugar e de tamanho durante o dia?",
+   "linha": true,
+   "resposta": "Porque o Sol muda de posição no céu ao longo do dia."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite dois cuidados para fazer o relógio de sombra no sol.",
+   "linhas": 2,
+   "resposta": "Dois entre: não olhar direto para o Sol, usar boné, passar protetor solar, beber água, esperar na sombra."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se você fizer o relógio de sombra num dia muito nublado, o que deve acontecer com a sombra? Por quê?",
+   "linhas": 2,
+   "resposta": "A sombra fica fraca ou nem aparece, porque as nuvens tapam a luz do Sol."
+  }
+ ]
+}

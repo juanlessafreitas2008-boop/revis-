@@ -1,0 +1,166 @@
+{
+ "id": "e06-natal-14",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Enfeites de palitos: prismas e pirâmides",
+ "resumo": "A turma monta enfeites em forma de prismas e pirâmides e relaciona vértices, faces e arestas ao polígono da base.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF06MA17"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Prismas têm duas bases iguais e paralelas e faces laterais retangulares. Pirâmides têm uma base e faces laterais triangulares que se encontram num ponto, o vértice da pirâmide. Se a base tem n lados, o prisma tem 2n vértices, n + 2 faces e 3n arestas; a pirâmide tem n + 1 vértices, n + 1 faces e 2n arestas. Exemplo: um prisma de base triangular (n = 3) tem 6 vértices, 5 faces e 9 arestas. Na montagem, cada palito é uma aresta e cada bolinha de massinha é um vértice."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Árvore de enfeites geométricos",
+   "itens": [
+    "Façam bolinhas de massinha para os vértices e usem palitos de dente (com cuidado com as pontas) ou pedaços de canudo como arestas.",
+    "Montem primeiro uma pirâmide de base quadrada: ela lembra uma árvore de Natal estilizada.",
+    "Montem também um prisma de base triangular e um cubo.",
+    "Contem vértices, faces e arestas de cada sólido e anotem numa tabela. Confiram se V + F = A + 2.",
+    "Pendurem os sólidos com barbante num galho seco ou num cabide, formando uma árvore de enfeites geométricos.",
+    "Em grupo, cada equipe monta sólidos diferentes e desafia as outras a contar as arestas. Sozinho ou em família, monte pelo menos três sólidos e explique a contagem para alguém."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Palitos de dente ou canudos cortados",
+    "Massinha de modelar",
+    "Barbante",
+    "Galho seco ou cabide",
+    "Lápis e caderno"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Alguns sólidos",
+   "cab": [
+    "Sólido",
+    "Vértices",
+    "Faces",
+    "Arestas"
+   ],
+   "linhas": [
+    [
+     "Prisma de base triangular",
+     "6",
+     "5",
+     "9"
+    ],
+    [
+     "Pirâmide de base quadrada",
+     "5",
+     "5",
+     "8"
+    ],
+    [
+     "Cubo",
+     "8",
+     "6",
+     "12"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos palitos são necessários para montar uma pirâmide de base quadrada?",
+   "alternativas": [
+    "5",
+    "6",
+    "8",
+    "12"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas bolinhas de massinha são necessárias para montar um cubo?",
+   "linha": true,
+   "resposta": "8 bolinhas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas faces tem um prisma de base triangular?",
+   "alternativas": [
+    "5",
+    "6",
+    "9",
+    "3"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos vértices tem uma pirâmide de base hexagonal?",
+   "linha": true,
+   "resposta": "7 vértices (6 + 1)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas arestas tem um prisma de base pentagonal?",
+   "linha": true,
+   "resposta": "15 arestas (3 × 5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um aluno usou 12 palitos para montar uma pirâmide. Qual era o polígono da base?",
+   "alternativas": [
+    "Triângulo",
+    "Quadrado",
+    "Pentágono",
+    "Hexágono"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos palitos são necessários para montar 3 pirâmides de base triangular separadas?",
+   "alternativas": [
+    "12",
+    "18",
+    "24",
+    "9"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Confira a relação V + F = A + 2 no prisma de base triangular.",
+   "linhas": 2,
+   "resposta": "V = 6, F = 5 e A = 9. V + F = 6 + 5 = 11 e A + 2 = 9 + 2 = 11. A relação vale."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A turma tem 60 palitos. Quantos cubos completos consegue montar?",
+   "linha": true,
+   "resposta": "5 cubos (60 ÷ 12 = 5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um sólido tem 10 vértices, 7 faces e 15 arestas. Que sólido é esse?",
+   "alternativas": [
+    "Pirâmide de base pentagonal",
+    "Prisma de base pentagonal",
+    "Cubo",
+    "Pirâmide de base hexagonal"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que uma pirâmide sempre tem o mesmo número de vértices e de faces.",
+   "linhas": 3,
+   "resposta": "Se a base tem n lados, a pirâmide tem n vértices na base mais 1 no topo (n + 1 vértices) e n faces laterais mais a base (n + 1 faces)."
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "id": "e03-ferias-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Boliche de garrafas com placar de pontos",
+ "resumo": "Jogar boliche com garrafas numeradas e somar e subtrair os pontos de cabeça e no papel.",
+ "tipo": "explicacao",
+ "duracao": "40 min",
+ "bncc": [
+  "EF03MA05",
+  "EF03MA06"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para somar e subtrair de cabeça, podemos separar os números em dezenas e unidades. Exemplo: no boliche, Ana derrubou as garrafas de 25 e de 38 pontos. Para calcular 25 + 38, somamos as dezenas, 20 + 30 = 50, depois as unidades, 5 + 8 = 13, e por fim 50 + 13 = 63. Para subtrair, também dá para ir por partes: 63 - 28 é o mesmo que tirar 20 e depois tirar 8. 63 - 20 = 43 e 43 - 8 = 35."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Boliche de garrafas",
+   "itens": [
+    "Junte 6 garrafas plásticas vazias e coloque um pouco de areia ou terra em cada uma, para não caírem à toa. Feche bem.",
+    "Cole em cada garrafa uma etiqueta com os pontos: 10, 15, 20, 25, 30 e 50.",
+    "Arrume as garrafas em triângulo e marque com fita uma linha de lançamento a uns 3 metros.",
+    "Cada jogador lança a bola 2 vezes por rodada, soma os pontos das garrafas derrubadas e anota no placar. Se a bola sair da pista sem derrubar nada, perde 10 pontos.",
+    "Em grupo: as equipes se revezam e um juiz confere as contas. Sozinho ou em família: jogue 5 rodadas e tente bater o seu recorde, com um adulto conferindo o placar.",
+    "Ganha quem tiver mais pontos no fim das rodadas."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "6 garrafas plásticas vazias",
+    "Areia ou terra",
+    "Etiquetas de papel e fita adesiva",
+    "Uma bola leve",
+    "Papel e lápis para o placar"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Primeira rodada",
+   "cab": [
+    "Jogador",
+    "Garrafas derrubadas"
+   ],
+   "linhas": [
+    [
+     "Luna",
+     "25 e 30"
+    ],
+    [
+     "Theo",
+     "50, 15 e 10"
+    ],
+    [
+     "Maria",
+     "Nenhuma (a bola saiu da pista)"
+    ],
+    [
+     "Ravi",
+     "20, 25 e 30"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos pontos Luna fez na primeira rodada?",
+   "alternativas": [
+    "45",
+    "55",
+    "65",
+    "50"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos pontos Theo fez na primeira rodada?",
+   "linha": true,
+   "resposta": "75 pontos (50 + 15 + 10 = 75)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais jogadores empataram na primeira rodada?",
+   "alternativas": [
+    "Luna e Theo",
+    "Maria e Ravi",
+    "Luna e Maria",
+    "Theo e Ravi"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Maria tinha 40 pontos antes dessa rodada. Com quantos pontos ela ficou?",
+   "linha": true,
+   "resposta": "30 pontos (40 - 10 = 30)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule por partes, separando dezenas e unidades: 38 + 45 =",
+   "linha": true,
+   "resposta": "83 (30 + 40 = 70, 8 + 5 = 13, 70 + 13 = 83)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 91 - 25?",
+   "alternativas": [
+    "76",
+    "56",
+    "66",
+    "116"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos pontos faz quem derruba as 6 garrafas de uma vez?",
+   "alternativas": [
+    "150",
+    "120",
+    "140",
+    "160"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Luna tem 55 pontos e quer chegar a 100. Quantos pontos faltam?",
+   "linha": true,
+   "resposta": "45 pontos (100 - 55 = 45)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ravi fez 75 pontos na primeira rodada e 48 na segunda. Quantos pontos ele tem ao todo?",
+   "alternativas": [
+    "113",
+    "123",
+    "133",
+    "27"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Theo tem 75 pontos. Qual garrafa ele precisa derrubar, sozinha, para chegar a exatamente 100 pontos?",
+   "linha": true,
+   "resposta": "A garrafa de 25 pontos (100 - 75 = 25)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais garrafas você derrubaria para fazer exatamente 70 pontos? Mostre a conta.",
+   "linhas": 2,
+   "resposta": "Respostas possíveis: 50 + 20 = 70; 15 + 25 + 30 = 70; 10 + 15 + 20 + 25 = 70."
+  }
+ ]
+}

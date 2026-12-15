@@ -1,0 +1,149 @@
+{
+ "id": "e01-ferias-13",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "1º ano",
+ "materia": "Geografia",
+ "faixa": "Geografia · 1º ano",
+ "titulo": "Jogo do robô no chão quadriculado",
+ "resumo": "Guiar um colega robô com comandos de frente, atrás, direita e esquerda e desenhar o caminho visto de cima.",
+ "tipo": "explicacao",
+ "duracao": "40 min",
+ "bncc": [
+  "EF01GE09"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para dizer onde estamos e para onde vamos, usamos o nosso CORPO como referência: FRENTE e ATRÁS, DIREITA e ESQUERDA, EM CIMA e EMBAIXO, DENTRO e FORA. Exemplo: se o robô está virado para a porta e recebe o comando DOIS PASSOS PARA A FRENTE, ele anda dois quadrados na direção da porta. Se recebe VIRE PARA A DIREITA, ele gira o corpo para o lado da mão direita. No papel, podemos desenhar o caminho visto de cima, como em um mapa."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Jogo do robô",
+   "itens": [
+    "Com fita adesiva ou giz, faça no chão um quadriculado de 4 por 4 quadrados, cada um do tamanho de um passo.",
+    "Coloque um objeto, como uma bola ou uma caixa, em um dos quadrados: é o alvo do robô.",
+    "Uma criança é o robô e fica em um canto do quadriculado. Outra é o comandante e dá ordens: UM PASSO PARA A FRENTE, VIRE PARA A ESQUERDA, DOIS PASSOS PARA TRÁS.",
+    "O robô só se move quando recebe um comando, e sem falar.",
+    "Quando o robô chegar ao alvo, troquem: o robô vira comandante.",
+    "Depois, desenhem no papel o quadriculado visto de cima, com setas mostrando o caminho do robô. Sozinho ou em família: um adulto dá os comandos, ou a criança comanda um adulto robô."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Fita adesiva ou giz",
+    "Um objeto para ser o alvo",
+    "Papel e lápis"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Mapa do quarto de Iara, visto de cima",
+   "cab": [
+    "Lado esquerdo",
+    "Meio",
+    "Lado direito"
+   ],
+   "linhas": [
+    [
+     "Janela",
+     "Planta",
+     "Estante"
+    ],
+    [
+     "Cama",
+     "Tapete",
+     "Mesa"
+    ],
+    [
+     "Porta",
+     "Cadeira",
+     "Baú"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um mapa mostra o lugar visto de:",
+   "alternativas": [
+    "cima",
+    "baixo",
+    "dentro de uma caixa"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O robô recebeu o comando DOIS PASSOS PARA TRÁS. O que ele faz?",
+   "alternativas": [
+    "Anda para o lado",
+    "Anda dois quadrados para trás",
+    "Anda três quadrados para a frente"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mapa de Iara, o que está à direita da cama?",
+   "alternativas": [
+    "A porta",
+    "A janela",
+    "O tapete"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mapa, o que está à esquerda da cadeira?",
+   "linha": true,
+   "resposta": "A porta."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mapa, o que está no meio do quarto?",
+   "linha": true,
+   "resposta": "O tapete."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra é o contrário de FRENTE?",
+   "alternativas": [
+    "Em cima",
+    "Atrás",
+    "Dentro"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O robô estava dentro do quadriculado e deu um passo para fora dele. Onde ele está agora?",
+   "alternativas": [
+    "Fora do quadriculado",
+    "Dentro do quadriculado",
+    "Em cima da mesa"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mapa, o que está entre a janela e a estante?",
+   "linha": true,
+   "resposta": "A planta."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique onde fica a sua cama, usando um ponto de referência.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: minha cama fica perto da janela."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Olhando o mapa de Iara, que comando leva o robô da porta até a cadeira?",
+   "linhas": 2,
+   "resposta": "Andar um quadrado para a direita."
+  }
+ ]
+}

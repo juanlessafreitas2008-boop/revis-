@@ -1,0 +1,177 @@
+{
+ "id": "e10-ferias-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Roteiro de viagem: escalas, tempo e orçamento",
+ "resumo": "Montar um roteiro de viagem imaginário entre cidades fictícias, calculando velocidade média, tempo de cada trecho e custos com funções afins.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13MAT314",
+  "EM13MAT203"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Velocidade média é a razão entre a distância percorrida e o tempo gasto: v = d / t. Se um ônibus percorre 240 km em 4 h, sua velocidade média é 240 / 4 = 60 km/h. Também podemos achar o tempo: t = d / v. Num roteiro com escala, o tempo total soma os trechos e as paradas. Custos que têm uma parte fixa e uma parte que cresce com a distância formam uma função afim, como C(x) = 5 + 2,5x, em que 5 é a taxa fixa e 2,5 é o preço por quilômetro."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Roteiro de viagem com escala e orçamento",
+   "itens": [
+    "Formem grupos de 3 ou 4. Cada grupo será uma agência de turismo que vai planejar uma viagem imaginária de Vila Azul até Lagoa Verde, cidades inventadas para o jogo.",
+    "Copiem a tabela de trechos em cartões de papel, um cartão por trecho, e espalhem os cartões na mesa.",
+    "Escolham uma rota: direta ou com uma escala (em Porto Claro ou em Serra Alta). Calculem o tempo de cada trecho, somem uma escala de 1 h e o custo das passagens.",
+    "O orçamento do grupo é de R$ 200,00 por pessoa. A rota precisa caber nele.",
+    "Montem um cartaz com o roteiro: horário de saída, horário de chegada em cada cidade, tempo total e custo. Apresentem para a turma e defendam a escolha.",
+    "Sozinho ou em família: monte duas rotas diferentes no caderno e compare qual é mais rápida e qual é mais barata."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Cartões de papel ou folhas cortadas",
+    "Lápis, caneta e régua",
+    "Cartolina ou folha grande para o cartaz",
+    "Calculadora (opcional)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Trechos possíveis (cidades fictícias)",
+   "cab": [
+    "Trecho",
+    "Distância",
+    "Velocidade média",
+    "Passagem"
+   ],
+   "linhas": [
+    [
+     "Vila Azul até Porto Claro",
+     "180 km",
+     "60 km/h",
+     "R$ 90,00"
+    ],
+    [
+     "Porto Claro até Lagoa Verde",
+     "150 km",
+     "75 km/h",
+     "R$ 80,00"
+    ],
+    [
+     "Vila Azul até Serra Alta",
+     "120 km",
+     "40 km/h",
+     "R$ 55,00"
+    ],
+    [
+     "Serra Alta até Lagoa Verde",
+     "200 km",
+     "80 km/h",
+     "R$ 110,00"
+    ],
+    [
+     "Vila Azul até Lagoa Verde (direto)",
+     "330 km",
+     "66 km/h",
+     "R$ 190,00"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto tempo dura o trecho de Vila Azul até Porto Claro?",
+   "alternativas": [
+    "2 h",
+    "2 h 30 min",
+    "3 h",
+    "4 h"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto tempo dura a viagem direta de Vila Azul até Lagoa Verde?",
+   "alternativas": [
+    "5 h",
+    "4 h 30 min",
+    "5 h 30 min",
+    "6 h"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na rota com escala em Serra Alta, quanto tempo o ônibus fica em movimento, somando os dois trechos?",
+   "linha": true,
+   "resposta": "5 h 30 min (120 / 40 = 3 h e 200 / 80 = 2,5 h)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o custo das passagens na rota com escala em Porto Claro?",
+   "alternativas": [
+    "R$ 150,00",
+    "R$ 165,00",
+    "R$ 190,00",
+    "R$ 170,00"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na rota por Porto Claro, a viagem tem 330 km e dura 6 h ao todo, contando 1 h de escala. Qual é a velocidade média da viagem inteira?",
+   "alternativas": [
+    "66 km/h",
+    "55 km/h",
+    "60 km/h",
+    "75 km/h"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um grupo sai de Vila Azul às 7h40, vai por Serra Alta e faz 45 min de escala. A que horas chega a Lagoa Verde?",
+   "linha": true,
+   "resposta": "13h55 (7h40 + 3 h + 45 min + 2 h 30 min)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No destino, um táxi cobra C(x) = 5 + 2,5x, em reais, em que x é a distância em km. Quanto custa uma corrida de 8 km?",
+   "alternativas": [
+    "R$ 20,00",
+    "R$ 25,00",
+    "R$ 45,00",
+    "R$ 22,50"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com R$ 30,00, qual é a maior distância que se pode percorrer nesse táxi?",
+   "linha": true,
+   "resposta": "10 km (5 + 2,5x = 30, então x = 10)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ônibus anda a 72 km/h. Qual é essa velocidade em metros por segundo?",
+   "alternativas": [
+    "20 m/s",
+    "72 m/s",
+    "7,2 m/s",
+    "36 m/s"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Compare as três rotas (direta, por Porto Claro e por Serra Alta) quanto a tempo, distância e custo. Qual você escolheria e por quê?",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se a comparação: direta 330 km, 5 h e R$ 190,00; por Porto Claro 330 km, 5 h em movimento (6 h com escala) e R$ 170,00; por Serra Alta 320 km, 5 h 30 min em movimento (6 h 30 min com escala) e R$ 165,00. A escolha deve ser justificada pelo critério (tempo ou preço)."
+  }
+ ]
+}

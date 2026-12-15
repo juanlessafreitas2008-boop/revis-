@@ -1,0 +1,159 @@
+{
+ "id": "e01-ferias-07",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "1º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1º ano",
+ "titulo": "Feirinha de brinquedos com dinheiro de papel",
+ "resumo": "Brincar de comprar e vender com cédulas e moedas de papel, juntando valores e conferindo o troco.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF01MA19"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "No Brasil, o dinheiro se chama REAL. Existem MOEDAS e CÉDULAS, que também chamamos de notas. Algumas cédulas são de 2 reais, 5 reais, 10 reais e 20 reais. Também existe moeda de 1 real. Para pagar, juntamos valores. Exemplo: um brinquedo custa 7 reais. Posso pagar com uma cédula de 5 reais e uma cédula de 2 reais, porque 5 + 2 = 7."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Feirinha de brinquedos",
+   "itens": [
+    "Faça cédulas de papel de 2, 5 e 10 reais e moedas de papelão de 1 real. Escreva o valor bem grande em cada uma.",
+    "Junte brinquedos, livros ou objetos da casa ou da sala e cole em cada um uma etiqueta com o preço, de 1 a 15 reais.",
+    "Escolham quem vai vender e quem vai comprar. Cada comprador começa com 20 reais de papel.",
+    "O comprador escolhe o que quer, junta as cédulas e moedas e paga. O vendedor confere se o valor está certo.",
+    "Troquem de papel a cada rodada. No fim, todos devolvem os objetos aos donos.",
+    "Em família: um adulto pode ser o vendedor e a criança faz as compras, anotando cada conta no papel."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel e papelão",
+    "Tesoura sem ponta",
+    "Canetinha",
+    "Etiquetas de papel",
+    "Brinquedos e objetos da casa ou da sala"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Preços da feirinha",
+   "cab": [
+    "Brinquedo",
+    "Preço"
+   ],
+   "linhas": [
+    [
+     "Peteca",
+     "3 reais"
+    ],
+    [
+     "Bola",
+     "8 reais"
+    ],
+    [
+     "Livro de histórias",
+     "5 reais"
+    ],
+    [
+     "Carrinho",
+     "6 reais"
+    ],
+    [
+     "Ioiô",
+     "2 reais"
+    ],
+    [
+     "Boneca de pano",
+     "10 reais"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o nome do dinheiro do Brasil?",
+   "alternativas": [
+    "Real",
+    "Dólar",
+    "Peso"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto custa a peteca na feirinha?",
+   "alternativas": [
+    "2 reais",
+    "3 reais",
+    "5 reais"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto custam juntos a peteca e o ioiô?",
+   "linha": true,
+   "resposta": "5 reais (3 + 2 = 5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Mila quer comprar o livro de histórias. Qual pagamento dá o valor certo?",
+   "alternativas": [
+    "Uma cédula de 2 reais",
+    "Uma moeda de 1 real",
+    "Duas cédulas de 2 reais e uma moeda de 1 real"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto custam juntos o carrinho e o ioiô?",
+   "linha": true,
+   "resposta": "8 reais (6 + 2 = 8)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é mais caro: a bola ou o carrinho?",
+   "alternativas": [
+    "A bola",
+    "O carrinho",
+    "Os dois custam o mesmo"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Rui tinha 10 reais e comprou o carrinho. Quanto sobrou?",
+   "linha": true,
+   "resposta": "4 reais (10 - 6 = 4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Zeca tem só uma cédula de 10 reais. O que ele consegue comprar?",
+   "alternativas": [
+    "A bola e o carrinho juntos",
+    "A bola",
+    "A boneca de pano e o ioiô juntos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas cédulas de 5 reais valem quanto?",
+   "linha": true,
+   "resposta": "10 reais (5 + 5 = 10)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 20 reais de papel, o que você compraria na feirinha? Escreva a conta.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. A soma dos preços escolhidos deve dar 20 reais ou menos."
+  }
+ ]
+}

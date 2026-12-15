@@ -1,0 +1,137 @@
+{
+ "id": "e12-ferias-09",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Feira da turma: lucro como função do 1º grau",
+ "resumo": "Simular uma feira com produtos de sucata e modelar receita, custo e lucro com funções do 1º grau.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13MAT302",
+  "EM13MAT401"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Numa venda, a receita é o preço vezes a quantidade vendida: R(x) = p·x. O custo tem uma parte fixa, que não depende da quantidade, e uma parte variável: C(x) = Cf + c·x. O lucro é L(x) = R(x) - C(x). Exemplo: chaveiros de tampinha vendidos a R$ 5,00, com custo fixo de R$ 30,00 (cola e tinta) e R$ 2,00 por chaveiro. L(x) = 5x - (30 + 2x) = 3x - 30. O ponto de equilíbrio acontece quando L(x) = 0, ou seja, x = 10 chaveiros."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: simulação de feira",
+   "itens": [
+    "Em grupos, escolham um produto simples de sucata ou papel: chaveiro de tampinha, marcador de livro, porta-lápis de garrafa.",
+    "Listem os gastos fixos e o gasto por unidade, com preços inventados, numa tabela.",
+    "Definam o preço de venda e escrevam as funções R(x), C(x) e L(x).",
+    "Calculem o ponto de equilíbrio e desenhem os gráficos de R(x) e C(x) no mesmo plano cartesiano.",
+    "Simulem a feira com dinheiro de papel: cada grupo compra produtos dos outros e anota quantas unidades vendeu.",
+    "No fim, cada grupo calcula o lucro obtido e compara com a previsão. Em casa, faça a simulação sozinho testando preços diferentes."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel e dinheiro de papel",
+    "Papel quadriculado",
+    "Régua",
+    "Calculadora",
+    "Sucata para os produtos (opcional)"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "No exemplo dos chaveiros, qual é o lucro com a venda de 25 unidades?",
+   "linha": true,
+   "resposta": "R$ 45,00 (3 × 25 - 30)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos chaveiros é preciso vender para ter lucro de R$ 60,00?",
+   "alternativas": [
+    "20",
+    "10",
+    "30",
+    "90"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que acontece se forem vendidos só 6 chaveiros?",
+   "alternativas": [
+    "Lucro de R$ 18,00",
+    "Lucro de R$ 12,00",
+    "Nem lucro nem prejuízo",
+    "Prejuízo de R$ 12,00"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a receita com a venda de 40 chaveiros?",
+   "linha": true,
+   "resposta": "R$ 200,00 (5 × 40)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No gráfico, o ponto de equilíbrio é:",
+   "alternativas": [
+    "o ponto em que a reta do custo corta o eixo y",
+    "o ponto em que as retas da receita e do custo se cruzam",
+    "o maior valor da receita",
+    "o ponto em que o lucro é máximo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na função C(x) = 30 + 2x, o número 30 representa:",
+   "alternativas": [
+    "o preço de venda de cada chaveiro",
+    "o lucro por chaveiro",
+    "o custo fixo, que existe mesmo sem vender nada",
+    "a quantidade vendida"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Outro grupo vende marcadores a R$ 3,00, com custo fixo de R$ 12,00 e R$ 1,50 por unidade. Escreva a função lucro L(x).",
+   "linha": true,
+   "resposta": "L(x) = 3x - (12 + 1,5x) = 1,5x - 12."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o ponto de equilíbrio do grupo dos marcadores?",
+   "linha": true,
+   "resposta": "8 marcadores (12 ÷ 1,5 = 8)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o grupo dos chaveiros passar a vender cada um por R$ 6,00, quantos chaveiros, no mínimo, precisa vender para não ter prejuízo?",
+   "alternativas": [
+    "8 chaveiros (4x - 30 = 0 dá 7,5)",
+    "10 chaveiros",
+    "5 chaveiros",
+    "15 chaveiros"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "A função L(x) = 3x - 30 é crescente ou decrescente? O que isso significa na feira?",
+   "linhas": 2,
+   "resposta": "Crescente, porque o coeficiente de x (3) é positivo: cada chaveiro a mais vendido aumenta o lucro em R$ 3,00."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva as funções do seu grupo e diga se o lucro previsto foi alcançado na simulação.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal."
+  }
+ ]
+}

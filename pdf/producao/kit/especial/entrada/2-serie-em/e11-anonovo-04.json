@@ -1,0 +1,159 @@
+{
+ "id": "e11-anonovo-04",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Ano Novo",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Cofrinho das 52 semanas: progressões no Ano Novo",
+ "resumo": "Simular com tampinhas um plano de economia semanal e usar progressões aritméticas e geométricas para prever o total no fim do ano.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EM13MAT507",
+  "EM13MAT508"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Um ano tem 52 semanas. No desafio do cofrinho, a pessoa guarda 1 real na 1ª semana, 2 na 2ª, 3 na 3ª e assim por diante. Os valores formam uma progressão aritmética (PA) de razão 1: cada termo é o anterior mais 1. A soma de uma PA é (primeiro termo + último termo) x número de termos / 2. Exemplo: nas 10 primeiras semanas, a soma é (1 + 10) x 10 / 2 = 55 reais. Se o valor dobrasse a cada semana (1, 2, 4, 8...), teríamos uma progressão geométrica (PG), que cresce muito mais rápido."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: desafio em equipes: o cofrinho das 52 semanas",
+   "itens": [
+    "Forme equipes. Cada tampinha vale 1 real de mentira. A equipe simula as 10 primeiras semanas colocando no pote 1, depois 2, depois 3 tampinhas, e assim por diante.",
+    "Em uma tabela, anote a semana, o valor guardado naquela semana e o total acumulado. Conte as tampinhas no fim e confira com a fórmula da soma da PA.",
+    "Agora simulem o plano que dobra: 1, 2, 4, 8... Até que semana as tampinhas da turma dão conta?",
+    "Usem as fórmulas para prever o total das 52 semanas nos dois planos e discutam qual é possível na vida real.",
+    "Sozinho ou em família: faça a simulação com grãos de feijão ou clipes e monte um plano de economia que caiba na realidade da casa, mesmo que seja com valores pequenos."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Cerca de 60 tampinhas, grãos de feijão ou clipes por equipe",
+    "Pote ou copo",
+    "Papel e lápis para a tabela",
+    "Calculadora"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Começo do plano em PA (valores fictícios)",
+   "cab": [
+    "Semana",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "linhas": [
+    [
+     "Guardado na semana (R$)",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    [
+     "Total acumulado (R$)",
+     "1",
+     "3",
+     "6",
+     "10",
+     "15"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "No plano em PA, quanto a pessoa guarda na 30ª semana?",
+   "alternativas": [
+    "R$ 29,00",
+    "R$ 31,00",
+    "R$ 60,00",
+    "R$ 30,00"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto foi acumulado ao final das 10 primeiras semanas? Confira com as tampinhas.",
+   "linha": true,
+   "resposta": "R$ 55,00 ((1 + 10) x 10 / 2)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o total guardado ao fim das 52 semanas no plano em PA?",
+   "alternativas": [
+    "R$ 1 378,00",
+    "R$ 2 704,00",
+    "R$ 1 352,00",
+    "R$ 52,00"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em média, quanto foi guardado por semana nesse plano?",
+   "alternativas": [
+    "R$ 25,00",
+    "R$ 26,50",
+    "R$ 27,00",
+    "R$ 52,00"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Outra pessoa começa com R$ 2,00 e aumenta R$ 2,00 por semana. Quanto ela guarda na 52ª semana e quanto acumula no ano?",
+   "linha": true,
+   "resposta": "Guarda R$ 104,00 na última semana e acumula R$ 2 756,00 ((2 + 104) x 52 / 2)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No plano em PA de 1 em 1 real, em que semana o total acumulado passa de R$ 500,00 pela primeira vez?",
+   "alternativas": [
+    "Semana 30",
+    "Semana 31",
+    "Semana 32",
+    "Semana 50"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "No plano que dobra (1, 2, 4, 8...), quanto seria guardado só na 10ª semana?",
+   "alternativas": [
+    "R$ 20,00",
+    "R$ 512,00",
+    "R$ 1 024,00",
+    "R$ 100,00"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto o plano que dobra acumula nas 10 primeiras semanas?",
+   "linha": true,
+   "resposta": "R$ 1 023,00 (1 + 2 + 4 + ... + 512 = 2¹⁰ - 1)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na 20ª semana, o plano que dobra pediria R$ 524 288,00 em uma única semana. O que isso mostra sobre o crescimento de uma PG comparado ao de uma PA?",
+   "linhas": 3,
+   "resposta": "A PG cresce de forma exponencial e muito mais rápido que a PA, que cresce de forma linear. Por isso o plano que dobra fica impossível em poucas semanas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Monte um plano de economia de 52 semanas que seja possível para um estudante (pode usar valores pequenos). Diga o 1º valor, a razão e o total do ano.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: começar com R$ 0,50 e aumentar R$ 0,50 por semana; na última semana guarda R$ 26,00 e no ano acumula (0,50 + 26,00) x 52 / 2 = R$ 689,00."
+  }
+ ]
+}

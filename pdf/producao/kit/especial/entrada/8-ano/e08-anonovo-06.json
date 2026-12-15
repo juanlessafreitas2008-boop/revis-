@@ -1,0 +1,186 @@
+{
+ "id": "e08-anonovo-06",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Ano Novo",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Metas do ano em gráfico: média, moda e mediana",
+ "resumo": "A turma pesquisa metas contáveis para o novo ano, calcula média, moda e mediana e escolhe o gráfico mais adequado para mostrar os dados.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EF08MA27",
+  "EF08MA23"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A média aritmética é a soma dos valores dividida pela quantidade de valores. A moda é o valor que mais aparece. A mediana é o valor do meio, com os dados em ordem; se a quantidade de valores for par, é a média dos dois do meio. Exemplo: cinco colegas querem ler 2, 4, 4, 6 e 9 livros no ano. A média é 25 ÷ 5 = 5, a moda é 4 e a mediana é 4. Um valor muito diferente dos outros puxa a média, mas quase não muda a mediana."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Metas do ano em gráfico",
+   "itens": [
+    "Combinem uma pergunta com resposta em número, por exemplo: \"Quantos livros você quer ler no próximo ano?\".",
+    "Façam a pesquisa: em sala, cada estudante responde; sozinho ou em família, pergunte a pelo menos 5 pessoas da família, vizinhos ou amigos.",
+    "Organizem as respostas numa tabela e coloquem os valores em ordem crescente.",
+    "Calculem a média, a moda e a mediana.",
+    "Façam um gráfico de barras em papel quadriculado e conversem sobre qual tipo de gráfico mostra melhor os dados.",
+    "Colem a tabela e o gráfico num mural. No meio do ano, refaçam a pesquisa para comparar."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel quadriculado",
+    "Régua",
+    "Lápis de cor",
+    "Calculadora (opcional, só para conferir)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Livros que uma turma quer ler no ano (dados inventados)",
+   "cab": [
+    "Estudante",
+    "Livros"
+   ],
+   "linhas": [
+    [
+     "Ana",
+     "4"
+    ],
+    [
+     "Bruno",
+     "5"
+    ],
+    [
+     "Caio",
+     "16"
+    ],
+    [
+     "Davi",
+     "2"
+    ],
+    [
+     "Elisa",
+     "5"
+    ],
+    [
+     "Fábio",
+     "6"
+    ],
+    [
+     "Gabi",
+     "3"
+    ],
+    [
+     "Heitor",
+     "8"
+    ],
+    [
+     "Íris",
+     "5"
+    ],
+    [
+     "Júlia",
+     "6"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva os dados da tabela em ordem crescente.",
+   "linha": true,
+   "resposta": "2, 3, 4, 5, 5, 5, 6, 6, 8, 16"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a média de livros da turma?",
+   "alternativas": [
+    "5",
+    "6",
+    "8",
+    "60"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a moda?",
+   "alternativas": [
+    "6",
+    "16",
+    "5",
+    "2"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a mediana?",
+   "linha": true,
+   "resposta": "5 (média de 5 e 5, os dois valores do meio)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a média ficou maior que a mediana?",
+   "alternativas": [
+    "Porque há muitos zeros nos dados",
+    "Porque o valor 16 é muito maior que os outros e puxa a média para cima",
+    "Porque a mediana é sempre maior que a média",
+    "Porque a moda é 5"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se Caio mudar a meta de 16 para 6 livros, qual será a nova média da turma?",
+   "linha": true,
+   "resposta": "5 livros (50 ÷ 10)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para mostrar quantos estudantes escolheram cada quantidade de livros, o gráfico mais adequado é o:",
+   "alternativas": [
+    "gráfico de linhas",
+    "mapa",
+    "pictograma de uma figura só",
+    "gráfico de barras"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para mostrar como o número de livros lidos mudou mês a mês ao longo do ano, o gráfico mais adequado é o:",
+   "alternativas": [
+    "gráfico de setores",
+    "gráfico de linhas",
+    "mapa",
+    "pictograma de uma figura só"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao longo do ano, Júlia leu por mês: 0, 1, 1, 2, 0, 1, 1, 0, 2, 1, 1 e 2 livros. Quantos livros ela leu no total e qual foi a média por mês?",
+   "linhas": 2,
+   "resposta": "Total: 12 livros. Média: 12 ÷ 12 = 1 livro por mês."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual medida representa melhor a turma da tabela: a média ou a mediana? Justifique.",
+   "linhas": 2,
+   "resposta": "A mediana, 5 livros, porque não é afetada pelo valor muito alto de Caio (16), que puxa a média para 6."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma meta contável sua para o novo ano e explique como vai acompanhar o progresso em um gráfico.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: ler 12 livros e marcar, num gráfico de linhas, quantos livros li em cada mês."
+  }
+ ]
+}

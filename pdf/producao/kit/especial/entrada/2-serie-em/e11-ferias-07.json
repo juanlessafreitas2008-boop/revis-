@@ -1,0 +1,164 @@
+{
+ "id": "e11-ferias-07",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "2ª série EM",
+ "materia": "Geografia",
+ "faixa": "Geografia · 2ª série EM",
+ "titulo": "Pesquisa de campo no bairro: usos do solo em gráfico",
+ "resumo": "Fazer um levantamento dos usos do solo em um trecho do bairro, montar croqui e gráfico e propor melhorias.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13CHS106",
+  "EM13CHS206"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Na pesquisa de campo, o geógrafo observa o lugar, registra o que vê e organiza os dados em mapas, tabelas e gráficos. Um tema comum é o uso do solo: para que serve cada imóvel ou terreno (moradia, comércio, serviços, lazer, área verde). Esses dados mostram como o espaço urbano é produzido e o que falta para quem mora ali. Exemplo: numa rua com 40 imóveis, 28 são casas. Então 28 / 40 = 0,7, ou seja, 70% dos imóveis têm uso residencial. Num gráfico de setores, isso vale 70% de 360°, isto é, 252°."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Pesquisa de campo no bairro",
+   "itens": [
+    "Escolham um trecho perto da escola ou de casa, como um quarteirão ou uma rua. A saída de campo deve ser feita sempre com um adulto responsável.",
+    "Façam uma tabela com as categorias: residencial, comércio, serviços (posto de saúde, escola, oficina), lazer e área verde e terreno vazio.",
+    "Percorram o trecho a pé, contando os imóveis de cada categoria e anotando pontos importantes, como ponto de ônibus, praça e calçadas ruins.",
+    "Desenhem um croqui do trecho, com título, orientação (seta para o norte), escala aproximada e legenda com cores para cada uso.",
+    "Calculem as porcentagens, construam um gráfico de setores ou de barras e escrevam uma conclusão com uma proposta de melhoria para o trecho.",
+    "Em grupo, cada equipe pesquisa um trecho diferente e a turma compara. Sozinho ou em família, pesquise a sua rua junto com alguém da casa."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Prancheta ou caderno",
+    "Lápis de cor e régua",
+    "Transferidor (para o gráfico de setores)",
+    "Calculadora"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Levantamento da Rua das Acácias (dados inventados para o exercício)",
+   "cab": [
+    "Uso do solo",
+    "Quantidade de imóveis"
+   ],
+   "linhas": [
+    [
+     "Residencial",
+     "30"
+    ],
+    [
+     "Comércio",
+     "12"
+    ],
+    [
+     "Serviços",
+     "5"
+    ],
+    [
+     "Lazer e área verde",
+     "2"
+    ],
+    [
+     "Terreno vazio",
+     "1"
+    ],
+    [
+     "Total",
+     "50"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o uso do solo predominante na Rua das Acácias?",
+   "alternativas": [
+    "Comércio",
+    "Serviços",
+    "Residencial",
+    "Lazer e área verde"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que porcentagem dos imóveis é de comércio?",
+   "linha": true,
+   "resposta": "24% (12 / 50 = 0,24)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num gráfico de setores, quantos graus deve ter o setor residencial?",
+   "alternativas": [
+    "180°",
+    "216°",
+    "108°",
+    "252°"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule o ângulo do setor de comércio no gráfico de setores.",
+   "linha": true,
+   "resposta": "86,4° (24% de 360° = 0,24 x 360 = 86,4°)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No croqui, a escala usada foi 1 : 1 000. A rua mede 15 cm no desenho. Qual é o comprimento real aproximado?",
+   "alternativas": [
+    "15 m",
+    "1,5 km",
+    "1 500 m",
+    "150 m"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual elemento do croqui explica o que significa cada cor ou símbolo?",
+   "alternativas": [
+    "Legenda",
+    "Título",
+    "Escala",
+    "Rosa dos ventos"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com base nos dados, o que parece faltar nesse trecho para a qualidade de vida dos moradores? Justifique.",
+   "linhas": 2,
+   "resposta": "Espaços de lazer e áreas verdes, que são só 2 dos 50 imóveis (4%)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a pesquisa de campo é importante para a Geografia?",
+   "alternativas": [
+    "Porque substitui todos os mapas oficiais",
+    "Porque permite observar e registrar diretamente como o espaço é usado e produzido",
+    "Porque serve só para medir distâncias",
+    "Porque dispensa a organização dos dados"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma proposta de melhoria para a Rua das Acácias, dizendo a quem ela poderia ser enviada.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se uma proposta ligada aos dados (por exemplo, transformar o terreno vazio em praça) e um destinatário possível, como a associação de moradores ou a prefeitura."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na sua pesquisa, qual foi o uso do solo predominante e qual a porcentagem dele?",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Espera-se o cálculo correto da porcentagem com os dados coletados."
+  }
+ ]
+}

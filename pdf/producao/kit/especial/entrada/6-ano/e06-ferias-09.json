@@ -1,0 +1,173 @@
+{
+ "id": "e06-ferias-09",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Circuito de estações das medidas",
+ "resumo": "Passar por estações de medida de comprimento, massa, tempo, capacidade e área, registrando e convertendo unidades.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EF06MA24"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Medir é comparar uma grandeza com uma unidade. Comprimento se mede em metros (1 m = 100 cm), massa em quilogramas (1 kg = 1 000 g), capacidade em litros (1 L = 1 000 mL), tempo em horas, minutos e segundos (1 min = 60 s) e temperatura em graus Celsius. A área de um retângulo é base vezes altura, e a de um triângulo é base vezes altura dividido por 2. Exemplo: um tapete de 2 m por 1,5 m tem área 2 x 1,5 = 3 m² e perímetro 2 + 1,5 + 2 + 1,5 = 7 m."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Circuito de estações das medidas",
+   "itens": [
+    "Monte cinco estações com uma ficha em cada: SALTO (comprimento), MERCADINHO (massa), CORDA (tempo), GARRAFAS (capacidade) e TAPETE (área e perímetro).",
+    "SALTO: salte parado com os dois pés e meça a distância em centímetros. MERCADINHO: leia a massa nos rótulos de embalagens e some. CORDA: conte quantos pulos você dá em 1 minuto.",
+    "GARRAFAS: descubra quantos copos de 200 mL enchem uma garrafa de 2 L. TAPETE: meça os lados de um tapete, toalha ou mesa e calcule o perímetro e a área.",
+    "Antes de cada medida, faça uma estimativa e anote. Depois meça e compare.",
+    "Em sala, os grupos passam pelas estações em rodízio, com 8 minutos em cada uma. Em casa, monte as estações em cômodos diferentes e faça o circuito com a família ou sozinho, cronometrando o tempo total.",
+    "No fim, converta as medidas para outra unidade (cm para m, g para kg, s para min) e compare com as estimativas."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Fita métrica ou trena",
+    "Corda de pular",
+    "Relógio ou cronômetro",
+    "Garrafa de 2 L e copo de 200 mL",
+    "Embalagens vazias com a massa no rótulo",
+    "Fichas de papel e lápis"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Unidades e conversões úteis",
+   "cab": [
+    "Grandeza",
+    "Unidade",
+    "Conversão"
+   ],
+   "linhas": [
+    [
+     "Comprimento",
+     "metro (m)",
+     "1 m = 100 cm"
+    ],
+    [
+     "Massa",
+     "quilograma (kg)",
+     "1 kg = 1 000 g"
+    ],
+    [
+     "Capacidade",
+     "litro (L)",
+     "1 L = 1 000 mL"
+    ],
+    [
+     "Tempo",
+     "minuto (min)",
+     "1 min = 60 s"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na estação SALTO, Ana saltou 1,35 m. Quantos centímetros são?",
+   "linha": true,
+   "resposta": "135 cm."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos copos de 200 mL são necessários para encher uma garrafa de 2 L?",
+   "alternativas": [
+    "5",
+    "10",
+    "20",
+    "100"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Leo pulou corda por 3 minutos e 20 segundos. Quantos segundos são ao todo?",
+   "alternativas": [
+    "320 s",
+    "180 s",
+    "200 s",
+    "230 s"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "No MERCADINHO, um pacote tem 1 kg e outro tem 500 g. Quantos gramas os dois têm juntos?",
+   "linha": true,
+   "resposta": "1 500 g (ou 1,5 kg)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Saltos: Ana 1,35 m, Beto 142 cm e Caio 1,4 m. Quem saltou mais longe?",
+   "alternativas": [
+    "Beto",
+    "Ana",
+    "Caio",
+    "Todos saltaram igual"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área de um tapete retangular de 2 m por 1,5 m?",
+   "alternativas": [
+    "3,5 m²",
+    "7 m²",
+    "2,5 m²",
+    "3 m²"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o perímetro desse tapete de 2 m por 1,5 m?",
+   "linha": true,
+   "resposta": "7 m (2 + 1,5 + 2 + 1,5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um canteiro em forma de triângulo tem base de 4 m e altura de 3 m. Qual é a área?",
+   "alternativas": [
+    "12 m²",
+    "6 m²",
+    "7 m²",
+    "3,5 m²"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Bia dá 45 pulos de corda por minuto. Mantendo esse ritmo, quantos pulos ela dá em 3 minutos?",
+   "linha": true,
+   "resposta": "135 pulos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "De manhã o termômetro marcava 32 °C e à noite, 26 °C. Quantos graus a temperatura baixou?",
+   "alternativas": [
+    "8 °C",
+    "58 °C",
+    "6 °C",
+    "5 °C"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escolha uma estação do circuito. Escreva sua estimativa, a medida real e a diferença entre elas.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Espera-se a estimativa, a medida com unidade e a diferença calculada corretamente."
+  }
+ ]
+}

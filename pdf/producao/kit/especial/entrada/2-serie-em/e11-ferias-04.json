@@ -1,0 +1,132 @@
+{
+ "id": "e11-ferias-04",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Biologia: horta em garrafa e o papel da luz",
+ "resumo": "Montar uma horta em garrafa PET e testar, com um experimento controlado, o efeito da luz no crescimento das plantas.",
+ "tipo": "explicacao",
+ "duracao": "40 min para montar e 10 dias de observação",
+ "bncc": [
+  "EM13CNT202",
+  "EM13CNT301"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para germinar, a semente precisa de água, oxigênio e temperatura adequada. Ela usa as reservas que já tem para formar o broto. Depois, a planta passa a produzir o próprio alimento pela fotossíntese: com luz, a clorofila ajuda a transformar gás carbônico e água em glicose, liberando gás oxigênio. Resumindo: 6 CO2 + 6 H2O, com luz, formam C6H12O6 + 6 O2. Exemplo: um broto de feijão mantido no escuro cresce alongado, fino e amarelado, porque não consegue fazer fotossíntese direito. Esse fenômeno se chama estiolamento."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Horta em garrafa com teste da luz",
+   "itens": [
+    "Com ajuda de um adulto, corte duas garrafas PET ao meio e faça furinhos no fundo para a água escorrer.",
+    "Coloque terra nas duas garrafas e plante a mesma quantidade de sementes de feijão em cada uma, na mesma profundidade.",
+    "Deixe uma garrafa em lugar iluminado (garrafa A) e a outra dentro de um armário ou caixa fechada (garrafa B). Regue as duas com a mesma quantidade de água, no mesmo horário.",
+    "Durante 10 dias, meça com a régua a altura do maior broto de cada garrafa e anote também a cor das folhas e do caule.",
+    "Monte uma tabela e um gráfico com os resultados das duas garrafas e escreva uma conclusão.",
+    "Em grupo: cada equipe testa uma semente diferente e a turma compara os resultados. Sozinho ou em família: faça o experimento em casa e mostre a tabela para a família no fim dos 10 dias."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "2 garrafas PET",
+    "Terra (de vaso ou de quintal)",
+    "Sementes de feijão",
+    "Régua",
+    "Copo medidor ou copinho para regar",
+    "Caixa de papelão ou armário escuro"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "No experimento, o que a garrafa A (na luz) e a garrafa B (no escuro) têm de diferente?",
+   "alternativas": [
+    "A quantidade de água",
+    "O tipo de semente",
+    "A presença de luz",
+    "A quantidade de terra"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que as duas garrafas devem receber a mesma quantidade de água, a mesma terra e as mesmas sementes?",
+   "linhas": 2,
+   "resposta": "Para que a única diferença entre elas seja a luz. Assim, qualquer diferença no resultado pode ser atribuída à luz."
+  },
+  {
+   "t": "questao",
+   "enunciado": "As sementes da garrafa B, no escuro, também germinam. Isso acontece porque:",
+   "alternativas": [
+    "a germinação usa as reservas da própria semente e não depende de luz",
+    "a semente faz fotossíntese no escuro",
+    "a terra fornece luz para a semente",
+    "o armário esquenta a semente"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na fotossíntese, quais são os reagentes?",
+   "alternativas": [
+    "Glicose e gás oxigênio",
+    "Gás carbônico e água",
+    "Gás oxigênio e água",
+    "Glicose e gás carbônico"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual gás é liberado pela planta na fotossíntese?",
+   "alternativas": [
+    "Gás carbônico",
+    "Gás nitrogênio",
+    "Gás hidrogênio",
+    "Gás oxigênio"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que nome recebe o crescimento alongado, fino e amarelado da planta mantida no escuro?",
+   "linha": true,
+   "resposta": "Estiolamento."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que as folhas da planta no escuro ficam amareladas?",
+   "linhas": 2,
+   "resposta": "Porque, sem luz, a planta produz pouca clorofila, o pigmento verde que participa da fotossíntese."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas é uma hipótese adequada para o experimento?",
+   "alternativas": [
+    "As plantas gostam de música",
+    "A garrafa B vai quebrar",
+    "Sem luz, as plantas não conseguem se manter verdes e saudáveis por muito tempo",
+    "A terra vira semente"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Depois de 10 dias, a planta do escuro estava mais alta que a da luz, mas fraca e amarelada. Planta mais alta significa planta mais saudável? Explique.",
+   "linhas": 3,
+   "resposta": "Não. Ela cresceu alongada procurando luz (estiolamento), mas está fraca, com pouca clorofila e sem conseguir produzir alimento suficiente."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Proponha outro experimento com a horta em garrafa para testar o efeito da água no crescimento do feijão. Diga o que muda e o que fica igual.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se que só a quantidade de água mude entre as garrafas e que luz, terra, semente e horário fiquem iguais."
+  }
+ ]
+}

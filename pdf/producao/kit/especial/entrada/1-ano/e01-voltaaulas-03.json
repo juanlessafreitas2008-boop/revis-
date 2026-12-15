@@ -1,0 +1,159 @@
+{
+ "id": "e01-voltaaulas-03",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Volta às aulas",
+ "serie": "1º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1º ano",
+ "titulo": "Varal da rotina do dia de aula",
+ "resumo": "Montar um varal com os momentos do dia de aula em ordem, com os horários, e falar o que vem antes e depois.",
+ "tipo": "explicacao",
+ "duracao": "40 min",
+ "bncc": [
+  "EF01MA16"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Um dia de aula tem uma SEQUÊNCIA de acontecimentos: primeiro chegamos, depois fazemos atividades, lanchamos, brincamos no recreio e, no fim, vamos para casa. O RELÓGIO mostra as HORAS em que cada coisa acontece. Exemplo: a aula de Júlia começa às 7 horas, o recreio é às 9 horas e a saída é às 11 horas. O recreio vem DEPOIS da chegada e ANTES da saída."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Varal da rotina",
+   "itens": [
+    "Em cartões, desenhe os momentos do dia de aula: chegada, roda de conversa, atividade no caderno, lanche, recreio, hora da história e saída.",
+    "Ao lado de cada desenho, escreva o horário, com ajuda do professor ou de um adulto.",
+    "Estique um barbante entre duas cadeiras e pendure os cartões com prendedores, na ordem em que acontecem.",
+    "Um colega troca 2 cartões de lugar sem ninguém ver. Quem descobre o que ficou fora de ordem?",
+    "Durante a semana, mude um prendedor colorido de lugar no varal para mostrar em que momento do dia a turma está.",
+    "Em casa: faça o varal da sua rotina das férias ou das aulas, do acordar ao dormir, e pendure no quarto."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Cartões de papel",
+    "Lápis de cor",
+    "Barbante",
+    "Prendedores de roupa",
+    "2 cadeiras"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Rotina da turma de Júlia",
+   "cab": [
+    "Hora",
+    "O que acontece"
+   ],
+   "linhas": [
+    [
+     "7 horas",
+     "Chegada e roda de conversa"
+    ],
+    [
+     "8 horas",
+     "Atividade no caderno"
+    ],
+    [
+     "9 horas",
+     "Lanche e recreio"
+    ],
+    [
+     "10 horas",
+     "Hora da história"
+    ],
+    [
+     "11 horas",
+     "Saída"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "A que horas a turma de Júlia chega?",
+   "alternativas": [
+    "7 horas",
+    "9 horas",
+    "11 horas"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que acontece às 9 horas?",
+   "alternativas": [
+    "Hora da história",
+    "Lanche e recreio",
+    "Saída"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que vem DEPOIS da atividade no caderno?",
+   "alternativas": [
+    "Chegada",
+    "Saída",
+    "Lanche e recreio"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A que horas é a saída?",
+   "linha": true,
+   "resposta": "Às 11 horas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que a turma faz às 10 horas?",
+   "linha": true,
+   "resposta": "Ouve uma história."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que acontece primeiro no dia de aula?",
+   "alternativas": [
+    "O recreio",
+    "A chegada",
+    "A saída"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas horas passam da chegada, às 7 horas, até o recreio, às 9 horas?",
+   "linha": true,
+   "resposta": "2 horas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que período do dia acontece a rotina da turma de Júlia?",
+   "alternativas": [
+    "Manhã",
+    "Noite",
+    "Madrugada"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "No varal, alguém trocou a SAÍDA de lugar com a CHEGADA. O que ficou errado?",
+   "alternativas": [
+    "Nada ficou errado",
+    "O recreio sumiu",
+    "A saída ficou no começo do dia e a chegada no fim"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva 3 coisas que você faz em um dia de aula, na ordem em que acontecem.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal."
+  }
+ ]
+}

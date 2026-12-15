@@ -1,0 +1,178 @@
+{
+ "id": "e12-natal-07",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Árvore de enfeites com sólidos geométricos",
+ "resumo": "Construir enfeites em forma de cone, esfera, cilindro, cubo e pirâmide e calcular a área de papel e o volume de cada um.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13MAT309",
+  "EM13MAT504"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Muitos enfeites lembram sólidos geométricos: a árvore lembra um cone, a bola é uma esfera e as caixas de presente são prismas ou cilindros. Fórmulas úteis: volume do cone V = (1/3)πr²h; área lateral do cone A = πrg, em que g é a geratriz; volume da esfera V = (4/3)πr³; área da esfera A = 4πr². Exemplo: um cone de raio 10 cm e altura 24 cm tem geratriz g = √(10² + 24²) = 26 cm, área lateral 3,14 × 10 × 26 = 816,4 cm² e volume (1/3) × 3,14 × 100 × 24 = 2 512 cm³."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Árvore de enfeites com sólidos geométricos",
+   "itens": [
+    "Em grupos, cada equipe fica responsável por um tipo de sólido: cone (a árvore), esferas (bolas), cilindros e cubos (presentes) ou pirâmides (pingentes).",
+    "Desenhem as planificações em cartolina com as medidas do quadro, recortem e montem os sólidos com cola ou fita.",
+    "Calculem a área de papel de cada peça e o volume que ela ocupa, usando π ≈ 3,14.",
+    "Montem a árvore: o cone grande no centro e os outros sólidos pendurados ou em volta, cada um com uma etiqueta mostrando a área e o volume.",
+    "Comparem: qual peça gastou mais papel? Qual tem maior volume? Ter mais área significa ter mais volume?",
+    "Sozinho ou em família: monte só o cone e uma caixa de presente com papel reaproveitado e faça os cálculos das duas peças."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Cartolina ou papel reaproveitado",
+    "Régua, compasso (ou um copo para traçar círculos), tesoura e cola",
+    "Barbante",
+    "Calculadora",
+    "Bolas de isopor ou de papel amassado para as esferas"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Medidas dos enfeites (use π ≈ 3,14)",
+   "cab": [
+    "Enfeite",
+    "Sólido",
+    "Medidas"
+   ],
+   "linhas": [
+    [
+     "Árvore",
+     "Cone",
+     "Raio 10 cm, altura 24 cm"
+    ],
+    [
+     "Bola",
+     "Esfera",
+     "Raio 3 cm"
+    ],
+    [
+     "Presente redondo",
+     "Cilindro",
+     "Raio 4 cm, altura 10 cm"
+    ],
+    [
+     "Presente quadrado",
+     "Cubo",
+     "Aresta 8 cm"
+    ],
+    [
+     "Pingente",
+     "Pirâmide de base quadrada",
+     "Aresta da base 6 cm, altura 4 cm"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o volume de uma bola de raio 3 cm?",
+   "alternativas": [
+    "113,04 cm³",
+    "28,26 cm³",
+    "339,12 cm³",
+    "37,68 cm³"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto papel cobre a superfície dessa bola?",
+   "linha": true,
+   "resposta": "113,04 cm² (4 × 3,14 × 9)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o volume do presente cilíndrico de raio 4 cm e altura 10 cm?",
+   "alternativas": [
+    "125,6 cm³",
+    "251,2 cm³",
+    "502,4 cm³",
+    "1 004,8 cm³"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área total de papel para cobrir o cilindro, contando a lateral e as duas bases?",
+   "linha": true,
+   "resposta": "351,68 cm² (2 × 3,14 × 4 × 10 + 2 × 3,14 × 16 = 251,2 + 100,48)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto papel é preciso para cobrir a caixa cúbica de aresta 8 cm?",
+   "alternativas": [
+    "512 cm²",
+    "64 cm²",
+    "256 cm²",
+    "384 cm²"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na pirâmide de base quadrada com aresta 6 cm e altura 4 cm, qual é a altura de cada face triangular (apótema da pirâmide)?",
+   "linha": true,
+   "resposta": "5 cm (√(4² + 3²) = 5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área total da pirâmide (base e quatro faces)?",
+   "alternativas": [
+    "60 cm²",
+    "96 cm²",
+    "48 cm²",
+    "120 cm²"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o volume da pirâmide?",
+   "linha": true,
+   "resposta": "48 cm³ ((1/3) × 36 × 4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um cilindro com a mesma base e a mesma altura do cone da árvore teria um volume:",
+   "alternativas": [
+    "Igual ao do cone",
+    "Igual ao dobro do volume do cone",
+    "Igual ao triplo do volume do cone",
+    "Igual à metade do volume do cone"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se dobrarmos o raio da bola, o volume dela fica multiplicado por:",
+   "alternativas": [
+    "2",
+    "4",
+    "6",
+    "8"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ter mais área de papel significa sempre ter mais volume? Compare o cubo de aresta 8 cm com uma caixa achatada de 20 cm × 20 cm × 1 cm e justifique.",
+   "linhas": 3,
+   "resposta": "Não. A caixa achatada tem área de 880 cm² e volume de 400 cm³; o cubo tem área menor (384 cm²) e volume maior (512 cm³). A forma do sólido também influencia a relação entre área e volume."
+  }
+ ]
+}

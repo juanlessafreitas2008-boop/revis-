@@ -1,0 +1,155 @@
+{
+ "id": "e06-carnaval-01",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Carnaval",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Bateria de sucata e os múltiplos do ritmo",
+ "resumo": "Montar instrumentos de sucata e tocar ritmos que se repetem para descobrir múltiplos, divisores e quando os instrumentos batem juntos.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF06MA05",
+  "EF06MA06"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Os múltiplos de um número são os resultados da tabuada dele: os múltiplos de 3 são 3, 6, 9, 12, 15... Um número é divisor de outro quando a divisão é exata: 4 é divisor de 12, porque 12 : 4 = 3, com resto zero. Número primo tem só dois divisores, 1 e ele mesmo, como 7. Na bateria, se o tambor bate a cada 2 tempos e o chocalho a cada 3 tempos, eles batem juntos nos múltiplos comuns de 2 e 3: 6, 12, 18... A primeira vez é no tempo 6."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Bateria de sucata",
+   "itens": [
+    "Monte três instrumentos: tambor (lata ou balde virado, tocado com colher de pau), chocalho (garrafa PET com arroz ou feijão, bem fechada) e pandeiro de tampinhas (tampinhas de metal presas num arame ou num prato de papelão, com ajuda de um adulto).",
+    "Desenhe uma fita com os números de 1 a 24, que são os tempos da música. Pinte de uma cor os tempos do tambor (a cada 2), de outra os do chocalho (a cada 3) e de outra os do pandeiro (a cada 4).",
+    "Uma pessoa conta os tempos em voz alta, devagar, e cada músico só toca nos tempos pintados com a sua cor. Descubram em quais tempos dois ou três instrumentos tocam juntos.",
+    "Em sala, formem baterias de três ou quatro alunos e, depois, a turma toda toca junta, como um bloco. Em casa, toque com a família; sozinho, use uma mão para o tambor, a outra para o chocalho e o pé batendo no chão para o pandeiro.",
+    "No fim, invente um novo ritmo, escolhendo de quantos em quantos tempos cada instrumento toca, e preveja quando todos vão bater juntos."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Lata ou balde e colher de pau",
+    "Garrafa PET pequena com arroz ou feijão",
+    "Tampinhas de metal, arame ou prato de papelão",
+    "Papel e lápis de cor para a fita dos tempos"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Tempos de 1 a 12",
+   "cab": [
+    "Instrumento",
+    "Toca a cada",
+    "Tempos em que toca"
+   ],
+   "linhas": [
+    [
+     "Tambor",
+     "2 tempos",
+     "2, 4, 6, 8, 10, 12"
+    ],
+    [
+     "Chocalho",
+     "3 tempos",
+     "3, 6, 9, 12"
+    ],
+    [
+     "Pandeiro",
+     "4 tempos",
+     "4, 8, 12"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva os múltiplos de 3 de 3 até 15.",
+   "linha": true,
+   "resposta": "3, 6, 9, 12, 15."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O tambor toca a cada 2 tempos e o chocalho a cada 3. Em que tempo eles tocam juntos pela primeira vez?",
+   "alternativas": [
+    "5",
+    "3",
+    "6",
+    "9"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que tempo os três instrumentos (a cada 2, 3 e 4 tempos) tocam juntos pela primeira vez?",
+   "alternativas": [
+    "12",
+    "24",
+    "8",
+    "9"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa música de 24 tempos, quantas vezes toca o pandeiro, que bate a cada 4 tempos?",
+   "linha": true,
+   "resposta": "6 vezes (24 : 4 = 6)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes números é múltiplo de 3 e também de 5?",
+   "alternativas": [
+    "10",
+    "12",
+    "20",
+    "15"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são todos os divisores de 12?",
+   "alternativas": [
+    "2, 3, 4 e 6",
+    "1, 2, 3, 4, 6 e 12",
+    "1, 2, 4 e 8",
+    "12, 24 e 36"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são os números primos entre 10 e 20?",
+   "linha": true,
+   "resposta": "11, 13, 17 e 19."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um surdo toca a cada 7 tempos e um tamborim a cada 2 tempos. Quando eles tocam juntos pela primeira vez?",
+   "alternativas": [
+    "9",
+    "14",
+    "7",
+    "21"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um bloco tem 48 foliões e quer organizá-los em filas com o mesmo número de pessoas, com 4 a 8 pessoas em cada fila. Quais são as possibilidades?",
+   "linhas": 2,
+   "resposta": "Filas de 4 (12 filas), de 6 (8 filas) ou de 8 (6 filas), porque 4, 6 e 8 são divisores de 48 (5 e 7 não são)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente um ritmo com dois instrumentos (diga de quantos em quantos tempos cada um toca) e calcule quando eles tocam juntos pela primeira vez.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: um a cada 4 e outro a cada 6 tempos tocam juntos pela primeira vez no tempo 12."
+  }
+ ]
+}

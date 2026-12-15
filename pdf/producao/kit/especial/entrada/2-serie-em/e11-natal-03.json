@@ -1,0 +1,157 @@
+{
+ "id": "e11-natal-03",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Física: pisca-pisca, circuitos em série e em paralelo",
+ "resumo": "Montar circuitos simples com pilhas e lâmpadas de lanterna para entender série, paralelo, lei de Ohm, potência e consumo das luzes de fim de ano.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13CNT107",
+  "EM13CNT308"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "As luzes de fim de ano são circuitos elétricos. Em um circuito em série, a corrente passa por um único caminho: se uma lâmpada queima, todas apagam. Em paralelo, cada lâmpada tem seu próprio caminho e as outras continuam acesas. A lei de Ohm relaciona tensão (U, em volts), resistência (R, em ohms) e corrente (i, em ampères): U = R x i. A potência é P = U x i. Exemplo: uma lâmpada ligada em 3 V com corrente de 0,3 A tem R = 3 / 0,3 = 10 Ω e potência P = 3 x 0,3 = 0,9 W."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: experimento com luzes e circuitos simples",
+   "itens": [
+    "Atenção: use só pilhas. Nunca faça experimentos na tomada, que tem tensão perigosa.",
+    "Em equipes, encaixe duas pilhas de 1,5 V em série dentro de um tubo de papelão (3 V). Com fios e fita, ligue uma lâmpada de lanterna e observe o brilho.",
+    "Monte duas lâmpadas em série (uma depois da outra). Compare o brilho e depois desenrosque uma delas: o que acontece com a outra?",
+    "Monte as duas lâmpadas em paralelo (cada uma ligada direto aos polos da pilha). Compare o brilho e desenrosque uma delas.",
+    "Teste materiais no lugar de um pedaço de fio (clipe, borracha, papel alumínio, palito, moeda) e separe condutores de isolantes.",
+    "Sozinho ou em família: faça o experimento com um adulto por perto e registre tudo em uma tabela com desenhos dos circuitos."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "2 pilhas de 1,5 V",
+    "2 lâmpadas pequenas de lanterna com soquete (ou LEDs com resistor, com orientação do professor)",
+    "Fios finos com pontas descascadas",
+    "Fita isolante ou adesiva, tubo de papelão",
+    "Objetos para testar: clipe, borracha, papel alumínio, palito, moeda"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "O que observar",
+   "cab": [
+    "Circuito",
+    "Brilho",
+    "Se uma lâmpada sai"
+   ],
+   "linhas": [
+    [
+     "Uma lâmpada",
+     "Normal",
+     "Apaga"
+    ],
+    [
+     "Duas em série",
+     "Mais fraco",
+     "A outra também apaga"
+    ],
+    [
+     "Duas em paralelo",
+     "Normal nas duas",
+     "A outra continua acesa"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um pisca-pisca antigo, quando uma lâmpada queimava, toda a fileira apagava. Como estavam ligadas essas lâmpadas?",
+   "alternativas": [
+    "Em paralelo",
+    "Em série",
+    "Sem fios",
+    "Direto na tomada, cada uma com seu plugue"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas pilhas de 1,5 V colocadas em série fornecem qual tensão?",
+   "alternativas": [
+    "0,75 V",
+    "1,5 V",
+    "3 V",
+    "4,5 V"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma lâmpada ligada em 3 V é percorrida por 0,3 A. Qual é a sua resistência?",
+   "linha": true,
+   "resposta": "10 Ω (R = U / i = 3 / 0,3)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a potência dessa lâmpada?",
+   "linha": true,
+   "resposta": "0,9 W (P = U x i = 3 x 0,3)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas lâmpadas de 10 Ω ligadas em série na pilha de 3 V. Qual é a corrente no circuito?",
+   "alternativas": [
+    "0,3 A",
+    "0,6 A",
+    "0,15 A",
+    "30 A"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "As mesmas duas lâmpadas de 10 Ω ligadas em paralelo têm resistência equivalente de:",
+   "alternativas": [
+    "5 Ω",
+    "10 Ω",
+    "20 Ω",
+    "100 Ω"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Use os resultados das questões anteriores para explicar por que as lâmpadas brilham mais fraco em série.",
+   "linhas": 3,
+   "resposta": "Em série a resistência total aumenta (20 Ω) e a corrente cai para 0,15 A, metade da corrente de uma lâmpada sozinha. Com menos corrente, cada lâmpada recebe menos potência e brilha menos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes materiais é condutor elétrico?",
+   "alternativas": [
+    "Borracha",
+    "Palito de madeira",
+    "Papel",
+    "Clipe de metal"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um pisca-pisca de 7 W fica ligado 5 horas por dia durante 30 dias. Quanta energia ele consome, em kWh?",
+   "linha": true,
+   "resposta": "1,05 kWh (7 x 5 x 30 = 1 050 Wh)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com uma tarifa inventada de R$ 0,80 por kWh, compare o custo desse pisca-pisca de 7 W com o de um de 40 W, usados do mesmo jeito. Qual é a diferença?",
+   "linhas": 3,
+   "resposta": "O de 7 W custa 1,05 x 0,80 = R$ 0,84; o de 40 W consome 6 kWh e custa R$ 4,80. A diferença é R$ 3,96 no mês."
+  }
+ ]
+}

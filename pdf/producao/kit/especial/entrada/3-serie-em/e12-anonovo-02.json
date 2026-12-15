@@ -1,0 +1,190 @@
+{
+ "id": "e12-anonovo-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Ano Novo",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Metas do ano em gráfico: média, mediana e desvio",
+ "resumo": "Pesquisar as metas da turma para o ano novo, montar gráficos e analisar dados com medidas de tendência central e de dispersão.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13MAT316",
+  "EM13MAT406"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A Estatística ajuda a acompanhar metas. Média aritmética: soma dos valores dividida pela quantidade de valores. Mediana: o valor do meio com os dados em ordem (com quantidade par, é a média dos dois do meio). Moda: o valor que mais aparece. A amplitude (maior menos menor) e o desvio padrão medem a dispersão, isto é, o quanto os dados se espalham em torno da média. Exemplo: as notas 6, 8 e 10 têm média (6 + 8 + 10) ÷ 3 = 8. Os desvios são -2, 0 e 2, a variância é (4 + 0 + 4) ÷ 3 ≈ 2,67 e o desvio padrão é √2,67 ≈ 1,63."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Metas do ano em gráfico",
+   "itens": [
+    "Cada estudante escreve num papel uma meta para o ano novo e a classifica numa categoria: estudos, saúde, leitura, dinheiro ou outra.",
+    "A turma monta uma tabela de frequências das categorias e constrói um gráfico de setores, calculando o ângulo de cada setor (frequência ÷ total × 360°).",
+    "Depois, cada um escolhe uma meta que possa ser medida (minutos de estudo por semana, páginas lidas, copos de água por dia) e anota o valor de cada semana durante 8 semanas, ou usa os dados do quadro.",
+    "Com os dados, calculem média, mediana, moda, amplitude e desvio padrão e façam um gráfico de linha, semana a semana.",
+    "Analisem: a meta está sendo cumprida de forma regular ou com muita variação? O que o desvio padrão mostra?",
+    "Sozinho ou em família: faça a pesquisa de metas com as pessoas da casa, monte os gráficos numa folha e acompanhe uma meta sua por algumas semanas."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel quadriculado",
+    "Régua, transferidor e compasso",
+    "Lápis de cor",
+    "Calculadora"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Metas de uma turma de 30 estudantes (dados inventados)",
+   "cab": [
+    "Categoria",
+    "Estudantes"
+   ],
+   "linhas": [
+    [
+     "Estudos",
+     "12"
+    ],
+    [
+     "Saúde",
+     "8"
+    ],
+    [
+     "Leitura",
+     "6"
+    ],
+    [
+     "Dinheiro",
+     "4"
+    ]
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Minutos de estudo por semana de uma estudante (dados inventados)",
+   "cab": [
+    "Semana",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "linhas": [
+    [
+     "Minutos",
+     "120",
+     "150",
+     "90",
+     "180",
+     "150",
+     "210",
+     "150",
+     "160"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que porcentagem da turma escolheu metas de estudos?",
+   "alternativas": [
+    "12%",
+    "30%",
+    "40%",
+    "45%"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o ângulo do setor de saúde no gráfico de setores?",
+   "linha": true,
+   "resposta": "96° (8 ÷ 30 × 360)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a média de minutos de estudo por semana?",
+   "alternativas": [
+    "150 min",
+    "151,25 min",
+    "160 min",
+    "1 210 min"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a mediana dos minutos de estudo?",
+   "linha": true,
+   "resposta": "150 min (em ordem: 90, 120, 150, 150, 150, 160, 180, 210; a média dos dois do meio é 150)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a moda dos minutos de estudo?",
+   "alternativas": [
+    "90 min",
+    "180 min",
+    "210 min",
+    "150 min"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a amplitude dos dados?",
+   "linha": true,
+   "resposta": "120 min (210 - 90)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O desvio padrão desses dados (considerando as 8 semanas como população) é aproximadamente:",
+   "alternativas": [
+    "120 min",
+    "3,4 min",
+    "33,7 min",
+    "1 135,9 min"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que tipo de gráfico é mais adequado para mostrar a evolução dos minutos de estudo ao longo das semanas?",
+   "alternativas": [
+    "Gráfico de linha",
+    "Gráfico de setores",
+    "Pictograma sem escala",
+    "Nenhum, só a tabela"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Outra estudante estudou 150 minutos em todas as 8 semanas. Qual é o desvio padrão dos dados dela e o que isso significa?",
+   "linhas": 2,
+   "resposta": "O desvio padrão é zero, porque os dados não variam. Isso mostra que ela foi totalmente regular, enquanto a primeira estudante teve semanas com muito mais e muito menos estudo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a meta da primeira estudante era estudar pelo menos 150 minutos por semana, em quantas semanas ela cumpriu a meta? Que porcentagem isso representa?",
+   "linha": true,
+   "resposta": "Em 6 das 8 semanas, ou seja, 75%."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escolha uma meta mensurável para o seu ano e explique como vai registrar os dados e que gráfico vai usar.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se uma meta com unidade de medida clara, um registro periódico e um gráfico adequado, como o de linha para a evolução no tempo."
+  }
+ ]
+}

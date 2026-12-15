@@ -1,0 +1,157 @@
+{
+ "id": "e12-ferias-05",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Olimpíada de jogos de rua: média, mediana e desvio",
+ "resumo": "Organizar provas de jogos de rua, registrar resultados e comparar equipes com média, mediana, moda e desvio padrão.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13MAT316"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Média é a soma dos valores dividida pela quantidade de valores. Mediana é o valor do meio, com os dados em ordem. Moda é o valor que mais aparece. O desvio padrão mede o quanto os valores se espalham em torno da média: quanto menor, mais regular é o grupo. Exemplo: pulos de corda de uma equipe: 10, 12, 12, 14, 17. Média = 65 ÷ 5 = 13; mediana = 12; moda = 12. Duas equipes podem ter a mesma média e desvios bem diferentes."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: olimpíada de jogos de rua",
+   "itens": [
+    "Escolham 3 provas seguras de jogos de rua: pular corda (pulos seguidos), amarelinha (tempo de ida e volta) e tampinha no alvo de giz (pontos em 5 lançamentos).",
+    "Formem equipes de 5. Cada integrante faz cada prova uma vez e um juiz anota os resultados numa tabela.",
+    "Calculem, para cada equipe e cada prova, a média, a mediana, a moda e a amplitude.",
+    "Calculem o desvio padrão de uma das provas e descubram qual equipe foi mais regular.",
+    "Montem um pódio com medalhas de papel: uma para a maior média e outra para a equipe mais regular.",
+    "Em casa, jogue com a família ou repita a mesma prova 5 vezes sozinho e compare os resultados."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Corda",
+    "Giz",
+    "Tampinhas",
+    "Cronômetro do celular",
+    "Papel e calculadora"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Pulos de corda",
+   "cab": [
+    "Equipe",
+    "Resultados",
+    "Média"
+   ],
+   "linhas": [
+    [
+     "A",
+     "10, 12, 12, 14, 17",
+     "13"
+    ],
+    [
+     "B",
+     "13, 13, 12, 14, 13",
+     "13"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a mediana dos resultados da equipe B?",
+   "linha": true,
+   "resposta": "13 (em ordem: 12, 13, 13, 13, 14)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a moda dos resultados da equipe B?",
+   "alternativas": [
+    "12",
+    "14",
+    "13",
+    "Não há moda"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a amplitude dos resultados da equipe A?",
+   "alternativas": [
+    "7",
+    "5",
+    "13",
+    "17"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a variância da equipe A, dividindo a soma dos quadrados dos desvios por 5.",
+   "linha": true,
+   "resposta": "5,6 (desvios -3, -1, -1, 1 e 4; quadrados somam 28; 28 ÷ 5 = 5,6)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O desvio padrão da equipe A é aproximadamente:",
+   "alternativas": [
+    "5,6",
+    "2,37",
+    "1,4",
+    "28"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A variância da equipe B é 0,4. Qual equipe foi mais regular?",
+   "alternativas": [
+    "A equipe A, porque teve o maior resultado",
+    "As duas, porque têm a mesma média",
+    "Nenhuma, porque as modas são diferentes",
+    "A equipe B, porque tem desvio padrão menor"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na amarelinha, os tempos de uma equipe foram 8, 9, 9, 11 e 13 segundos. Qual é a média?",
+   "linha": true,
+   "resposta": "10 s (50 ÷ 5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um juiz anotou 31 s em vez de 13 s. Qual medida NÃO muda com esse erro?",
+   "alternativas": [
+    "Média",
+    "Amplitude",
+    "Mediana",
+    "Soma"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com o erro (8, 9, 9, 11 e 31), qual passa a ser a média?",
+   "linha": true,
+   "resposta": "13,6 s (68 ÷ 5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que, numa competição, só a média pode não bastar para comparar equipes?",
+   "linhas": 2,
+   "resposta": "Porque equipes com a mesma média podem ter regularidades muito diferentes; o desvio padrão mostra o espalhamento, e valores extremos podem distorcer a média."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Registre os resultados reais da sua equipe numa prova e diga qual medida descreve melhor o desempenho dela.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se o cálculo correto das medidas e uma justificativa."
+  }
+ ]
+}

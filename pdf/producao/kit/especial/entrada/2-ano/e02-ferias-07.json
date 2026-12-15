@@ -1,0 +1,145 @@
+{
+ "id": "e02-ferias-07",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2º ano",
+ "titulo": "Saquinho do sorteio das brincadeiras",
+ "resumo": "Sortear tampinhas coloridas para escolher brincadeiras de férias e classificar acontecimentos como muito prováveis, pouco prováveis, improváveis ou impossíveis.",
+ "tipo": "explicacao",
+ "duracao": "40 min",
+ "bncc": [
+  "EF02MA21"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Alguns acontecimentos têm muita chance de acontecer e outros têm pouca. Dizemos que um acontecimento é MUITO PROVÁVEL, POUCO PROVÁVEL, IMPROVÁVEL ou IMPOSSÍVEL. Exemplo: num saquinho há 6 tampinhas azuis, 3 verdes e 1 vermelha. Tirar sem olhar uma tampinha azul é muito provável, porque há muitas azuis. Tirar a vermelha é pouco provável, porque só há uma. Tirar uma tampinha amarela é impossível, porque não há nenhuma amarela no saquinho."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Sorteio das brincadeiras",
+   "itens": [
+    "Coloque num saquinho 6 tampinhas azuis, 3 verdes e 1 vermelha.",
+    "Combine uma brincadeira para cada cor: azul é brincar de bola, verde é desenhar e vermelha é contar uma história.",
+    "Antes de sortear, cada pessoa diz qual cor acha que vai sair mais e por quê.",
+    "Tire uma tampinha sem olhar, marque a cor numa tabela e devolva a tampinha ao saquinho. Faça isso 10 vezes.",
+    "Contem as marcas de cada cor e comparem com o que cada um tinha imaginado. Depois, façam a brincadeira sorteada.",
+    "Em grupo: cada equipe faz 10 sorteios e a turma junta os resultados num quadro. Sozinho ou em família: faça os 10 sorteios e escolha a brincadeira do dia pela cor que saiu mais."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Um saquinho de pano ou papel",
+    "10 tampinhas: 6 azuis, 3 verdes e 1 vermelha (ou papéis pintados)",
+    "Papel e lápis para a tabela"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "10 sorteios da família de Nina",
+   "cab": [
+    "Cor",
+    "Quantas vezes saiu"
+   ],
+   "linhas": [
+    [
+     "Azul",
+     "6"
+    ],
+    [
+     "Verde",
+     "3"
+    ],
+    [
+     "Vermelha",
+     "1"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas tampinhas há no saquinho ao todo?",
+   "linha": true,
+   "resposta": "10 tampinhas (6 + 3 + 1 = 10)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual cor é MUITO PROVÁVEL de sair?",
+   "alternativas": [
+    "Vermelha",
+    "Azul",
+    "Verde"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Tirar uma tampinha AMARELA desse saquinho é:",
+   "alternativas": [
+    "impossível",
+    "muito provável",
+    "pouco provável"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Tirar a tampinha VERMELHA é:",
+   "alternativas": [
+    "impossível",
+    "muito provável",
+    "pouco provável"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nos sorteios da família de Nina, quantas vezes a azul saiu a mais que a verde?",
+   "linha": true,
+   "resposta": "3 vezes (6 - 3 = 3)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num dia de céu escuro e cheio de nuvens carregadas, chover é:",
+   "alternativas": [
+    "impossível",
+    "muito provável",
+    "improvável"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um peixe sair andando da praia e entrar na padaria é:",
+   "alternativas": [
+    "impossível",
+    "muito provável",
+    "pouco provável"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cair neve no quintal de uma cidade bem quente do Brasil, no verão, é muito provável ou improvável? Explique.",
+   "linhas": 2,
+   "resposta": "Improvável, porque neve só cai em lugares muito frios."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que você mudaria no saquinho para a brincadeira de contar história ficar MUITO PROVÁVEL?",
+   "linhas": 2,
+   "resposta": "Colocar muitas tampinhas vermelhas no saquinho, mais que as outras cores."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente um acontecimento das férias que seja impossível.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: a pipa voar até a Lua."
+  }
+ ]
+}

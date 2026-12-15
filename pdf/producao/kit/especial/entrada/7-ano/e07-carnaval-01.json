@@ -1,0 +1,167 @@
+{
+ "id": "e07-carnaval-01",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Carnaval",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Máscaras de Carnaval com simetria",
+ "resumo": "Criar máscaras de Carnaval simétricas e representar no plano cartesiano o simétrico de figuras em relação aos eixos e à origem.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF07MA21",
+  "EF07MA20"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma figura tem SIMETRIA DE REFLEXÃO quando um eixo a divide em duas partes iguais, como num espelho: cada ponto tem um par do outro lado, à mesma distância do eixo. Numa máscara, o eixo passa no meio do nariz. No plano cartesiano, o simétrico de um ponto em relação ao eixo y troca o sinal do x: (3, 2) vira (-3, 2). Em relação ao eixo x, troca o sinal do y: (3, 2) vira (3, -2). Em relação à origem, trocam os dois: (-3, -2). Também há simetria de translação (deslizar a figura) e de rotação (girar)."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Máscaras com simetria",
+   "itens": [
+    "Dobre uma folha de papel-cartão ao meio. Junto à dobra, desenhe a METADE de uma máscara, com metade dos olhos.",
+    "Recorte com a folha ainda dobrada (peça ajuda a um adulto para recortar os olhos) e abra: a máscara sai simétrica.",
+    "Num papel quadriculado, desenhe os eixos x e y. Marque os pontos A, B, C, D e E da tabela, ligue-os e desenhe o simétrico de cada ponto em relação ao eixo y para formar a máscara inteira.",
+    "Decore a máscara com um padrão que se repete deslizando (translação) e uma flor ou estrela que se repete girando (rotação), usando papel colorido reaproveitado.",
+    "Em sala, façam um desfile e cada um mostra onde está o eixo de simetria da sua máscara. Em casa, faça máscaras para a família e desfilem juntos."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel-cartão ou papelão fino",
+    "Papel quadriculado",
+    "Lápis, régua e borracha",
+    "Tesoura sem ponta",
+    "Elástico ou palito para segurar a máscara",
+    "Papéis coloridos reaproveitados e cola"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Pontos da metade direita da máscara",
+   "cab": [
+    "Ponto",
+    "Coordenadas"
+   ],
+   "linhas": [
+    [
+     "A",
+     "(1, 4)"
+    ],
+    [
+     "B",
+     "(4, 5)"
+    ],
+    [
+     "C",
+     "(6, 3)"
+    ],
+    [
+     "D",
+     "(4, 1)"
+    ],
+    [
+     "E",
+     "(1, 2)"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o simétrico de A(1, 4) em relação ao eixo y?",
+   "alternativas": [
+    "(-1, 4)",
+    "(1, -4)",
+    "(-1, -4)",
+    "(4, 1)"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o simétrico de C(6, 3) em relação ao eixo y?",
+   "linha": true,
+   "resposta": "(-6, 3)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o simétrico de B(4, 5) em relação ao eixo x?",
+   "alternativas": [
+    "(-4, 5)",
+    "(5, 4)",
+    "(4, -5)",
+    "(-4, -5)"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o simétrico do ponto (2, -3) em relação à origem?",
+   "alternativas": [
+    "(2, 3)",
+    "(-2, 3)",
+    "(-2, -3)",
+    "(3, -2)"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos eixos de simetria tem um quadrado?",
+   "alternativas": [
+    "1",
+    "2",
+    "8",
+    "4"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva três letras maiúsculas que tenham eixo de simetria vertical.",
+   "linha": true,
+   "resposta": "Três entre: A, H, I, M, O, T, U, V, W, X, Y."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na decoração da máscara, uma fileira de lantejoulas iguais, deslocadas sem girar, é um exemplo de:",
+   "alternativas": [
+    "rotação",
+    "translação",
+    "reflexão",
+    "ampliação"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que recortar a máscara com o papel dobrado ao meio garante que ela fique simétrica?",
+   "linhas": 2,
+   "resposta": "Porque as duas metades são recortadas juntas, uma sobre a outra, e a dobra funciona como eixo de simetria: cada ponto de um lado tem o seu par do outro."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ponto (5, 2) e o seu simétrico em relação ao eixo y estão a que distância um do outro?",
+   "linha": true,
+   "resposta": "10 unidades (cada um está a 5 unidades do eixo y)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma estrela de 5 pontas iguais, ao girar em torno do centro, volta a ficar igual depois de qual menor ângulo?",
+   "linha": true,
+   "resposta": "72 graus (360 : 5 = 72)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descreva a sua máscara: onde fica o eixo de simetria e que padrões você usou na decoração?",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se que o aluno indique o eixo vertical no meio da máscara e cite translações ou rotações."
+  }
+ ]
+}

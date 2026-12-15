@@ -1,0 +1,175 @@
+{
+ "id": "e04-ferias-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Relógio de prato e a agenda das férias",
+ "resumo": "Montar um relógio de papel, organizar um dia de férias em uma agenda e calcular a duração de cada atividade.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF04MA22"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma hora tem 60 minutos, e um minuto tem 60 segundos. Para saber quanto tempo dura uma atividade, olhamos o horário em que ela começa e o horário em que termina. Exemplo: um passeio começou às 9h15 e terminou às 10h40. De 9h15 até 10h15 passou 1 hora. De 10h15 até 10h40 passaram mais 25 minutos. O passeio durou 1 hora e 25 minutos. No relógio de ponteiros, o ponteiro pequeno mostra as horas e o grande mostra os minutos."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Relógio de prato e agenda do dia",
+   "itens": [
+    "Faça um relógio com um prato de papel: escreva os números de 1 a 12 e prenda dois ponteiros de papelão no centro com um colchete de papel ou um palito com massinha.",
+    "Copie numa folha um quadro com três colunas: atividade, começa e termina. Planeje um dia de férias com pelo menos 5 atividades, incluindo brincar, ler e descansar.",
+    "Em duplas: um coloca os ponteiros no horário de início de uma atividade e o outro diz a hora. Depois, mostrem o horário do fim e calculem juntos a duração.",
+    "Sozinho ou em família: monte a agenda de um dia de verdade com alguém de casa e confira os horários no relógio da casa ou do celular de um adulto.",
+    "No fim do dia, some quanto tempo você passou brincando e quanto tempo passou lendo. Compare com a agenda que você planejou."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Prato de papel ou círculo de papelão",
+    "Papelão para os ponteiros",
+    "Colchete de papel, ou palito e massinha",
+    "Lápis, régua e folha para a agenda"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "A agenda do Caio em um dia de férias",
+   "cab": [
+    "Atividade",
+    "Começa",
+    "Termina"
+   ],
+   "linhas": [
+    [
+     "Café da manhã",
+     "8h00",
+     "8h30"
+    ],
+    [
+     "Leitura",
+     "9h15",
+     "10h00"
+    ],
+    [
+     "Brincar na praça",
+     "10h20",
+     "11h50"
+    ],
+    [
+     "Almoço",
+     "12h00",
+     "12h45"
+    ],
+    [
+     "Desenhar",
+     "14h30",
+     "15h15"
+    ],
+    [
+     "Jogo de tabuleiro",
+     "16h00",
+     "17h20"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos minutos tem 1 hora?",
+   "alternativas": [
+    "30 minutos",
+    "60 minutos",
+    "100 minutos",
+    "24 minutos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na agenda do Caio, quanto tempo durou a leitura?",
+   "linha": true,
+   "resposta": "45 minutos (de 9h15 a 10h00)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto tempo o Caio ficou brincando na praça?",
+   "alternativas": [
+    "1 hora e 30 minutos",
+    "1 hora e 50 minutos",
+    "1 hora e 20 minutos",
+    "2 horas e 30 minutos"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos minutos durou o jogo de tabuleiro?",
+   "linha": true,
+   "resposta": "80 minutos, ou seja, 1 hora e 20 minutos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual atividade do Caio durou MENOS tempo?",
+   "alternativas": [
+    "Leitura",
+    "Almoço",
+    "Café da manhã",
+    "Desenhar"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto tempo passou entre o fim do almoço e o começo do desenho?",
+   "linha": true,
+   "resposta": "1 hora e 45 minutos (de 12h45 a 14h30)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos minutos há em 2 horas?",
+   "alternativas": [
+    "100 minutos",
+    "60 minutos",
+    "200 minutos",
+    "120 minutos"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um filme de 95 minutos começou às 15h10. A que horas ele terminou?",
+   "linha": true,
+   "resposta": "Às 16h45."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No relógio digital aparece 08:05 de manhã. Como lemos esse horário?",
+   "alternativas": [
+    "Cinco e oito da manhã",
+    "Oito e meia da manhã",
+    "Oito e cinco da manhã",
+    "Oito e cinco da noite"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Somando a leitura e o desenho, quanto tempo o Caio passou nessas duas atividades?",
+   "linha": true,
+   "resposta": "90 minutos, ou seja, 1 hora e 30 minutos (45 + 45)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva duas atividades da sua agenda de férias, com horário de início, de fim e a duração de cada uma.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se que a duração esteja calculada corretamente a partir dos horários."
+  }
+ ]
+}

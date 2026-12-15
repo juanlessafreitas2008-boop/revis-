@@ -1,0 +1,145 @@
+{
+ "id": "e02-voltaaulas-07",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Volta às aulas",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2º ano",
+ "titulo": "Gráfico de tampinhas das brincadeiras do recreio",
+ "resumo": "Fazer uma pesquisa na turma, montar um gráfico de colunas com tampinhas e ler tabelas simples e de dupla entrada.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF02MA23",
+  "EF02MA22"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Numa PESQUISA, fazemos uma pergunta a várias pessoas e anotamos as respostas. Depois, organizamos os dados numa TABELA e num GRÁFICO DE COLUNAS. No gráfico, cada coluna mostra uma resposta: quanto mais alta a coluna, mais votos ela teve. Exemplo: se 9 crianças escolheram bola e 3 escolheram amarelinha, a coluna da bola fica mais alta. A bola teve 9 - 3 = 6 votos a mais."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Gráfico de tampinhas",
+   "itens": [
+    "Escolham a pergunta da pesquisa: qual é a sua brincadeira preferida no recreio? Ofereçam 4 opções.",
+    "Desenhem no chão ou numa cartolina uma linha com 4 espaços, um para cada brincadeira.",
+    "Cada criança coloca 1 tampinha em cima da sua brincadeira preferida, empilhando ou fazendo uma fila.",
+    "Contem as tampinhas de cada coluna e copiem os números numa tabela.",
+    "Comparem: qual teve mais votos? Qual teve menos? Quantos a mais?",
+    "Em grupo: a turma toda vota e cada equipe faz perguntas sobre o gráfico para outra responder. Sozinho ou em família: pergunte a pelo menos 10 pessoas (família, vizinhos, amigos) e monte o gráfico em casa."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Tampinhas (uma por pessoa)",
+    "Cartolina ou giz para riscar o chão",
+    "Papel e lápis para a tabela"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Brincadeira preferida no recreio (votos)",
+   "cab": [
+    "Brincadeira",
+    "Turma A",
+    "Turma B"
+   ],
+   "linhas": [
+    [
+     "Pega-pega",
+     "8",
+     "6"
+    ],
+    [
+     "Pular corda",
+     "5",
+     "7"
+    ],
+    [
+     "Amarelinha",
+     "3",
+     "4"
+    ],
+    [
+     "Bola",
+     "9",
+     "8"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na Turma A, qual brincadeira teve MAIS votos?",
+   "alternativas": [
+    "Pega-pega",
+    "Bola",
+    "Pular corda"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na Turma A, qual brincadeira teve MENOS votos?",
+   "alternativas": [
+    "Amarelinha",
+    "Pular corda",
+    "Bola"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na Turma A, quantos votos a bola teve a mais que a amarelinha?",
+   "linha": true,
+   "resposta": "6 votos (9 - 3 = 6)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas crianças votaram na Turma A?",
+   "linha": true,
+   "resposta": "25 crianças (8 + 5 + 3 + 9 = 25)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Somando as duas turmas, quantos votos teve pular corda?",
+   "alternativas": [
+    "11",
+    "13",
+    "12"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na Turma A, quantos votos tiveram pega-pega e pular corda juntos?",
+   "linha": true,
+   "resposta": "13 votos (8 + 5 = 13)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual turma pular corda teve mais votos?",
+   "alternativas": [
+    "Turma A",
+    "Turma B",
+    "Teve o mesmo número nas duas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No gráfico de tampinhas da Turma A, qual coluna fica mais alta? Por quê?",
+   "linhas": 2,
+   "resposta": "A coluna da bola, porque ela teve mais votos, 9 tampinhas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente uma pergunta para uma nova pesquisa na sua turma, com 3 opções de resposta.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: Qual é a sua fruta preferida? Banana, maçã ou manga."
+  }
+ ]
+}

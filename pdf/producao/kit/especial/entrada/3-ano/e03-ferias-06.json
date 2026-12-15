@@ -1,0 +1,161 @@
+{
+ "id": "e03-ferias-06",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Olimpíada do quintal: medir saltos e arremessos",
+ "resumo": "Medir saltos e arremessos com palmos, passos e fita métrica e comparar resultados em centímetros e metros.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF03MA19",
+  "EF03MA17"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para medir comprimentos, podemos usar partes do corpo, como o palmo e o passo, ou instrumentos como a régua, a fita métrica e a trena. Palmos e passos mudam de pessoa para pessoa, por isso o resultado depende de quem mede. O metro e o centímetro são unidades padronizadas: são iguais para todos. 1 metro tem 100 centímetros. Exemplo: um salto de 1 metro e 20 centímetros é o mesmo que 120 centímetros. Para comparar saltos, todos medem do mesmo jeito, da linha de partida até o calcanhar."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Olimpíada do quintal",
+   "itens": [
+    "Marquem no chão uma linha de partida com fita ou giz.",
+    "Prova do salto: cada atleta salta com os dois pés juntos, e outra pessoa marca onde ficou o calcanhar de trás.",
+    "Meçam o salto primeiro com palmos e depois com fita métrica ou trena, em centímetros. Anotem as duas medidas.",
+    "Prova do arremesso: joguem uma bolinha de meia o mais longe possível e meçam com passos e com a fita.",
+    "Em grupo: cada equipe tem um juiz que mede e anota, e no fim todos comparam. Sozinho ou em família: faça 3 tentativas em cada prova e descubra a sua melhor marca, com um adulto ajudando a medir.",
+    "Organizem os resultados do maior para o menor."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Fita adesiva ou giz",
+    "Fita métrica ou trena",
+    "Bolinha de meia",
+    "Papel e lápis"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Resultados do salto (cada juiz mediu os palmos com a própria mão)",
+   "cab": [
+    "Atleta",
+    "Palmos",
+    "Centímetros"
+   ],
+   "linhas": [
+    [
+     "Duda",
+     "8",
+     "112"
+    ],
+    [
+     "Kauã",
+     "9",
+     "105"
+    ],
+    [
+     "Lia",
+     "7",
+     "98"
+    ],
+    [
+     "Ícaro",
+     "8",
+     "120"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem saltou mais longe, pela medida em centímetros?",
+   "alternativas": [
+    "Duda",
+    "Kauã",
+    "Lia",
+    "Ícaro"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Kauã teve mais palmos que Duda, mas saltou menos centímetros. Como isso pode acontecer?",
+   "linhas": 2,
+   "resposta": "Porque os palmos dos juízes têm tamanhos diferentes; o palmo não é uma medida padronizada."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos centímetros tem 1 metro?",
+   "alternativas": [
+    "10",
+    "100",
+    "1 000",
+    "12"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ícaro saltou 120 centímetros. Escreva essa medida em metros e centímetros.",
+   "linha": true,
+   "resposta": "1 metro e 20 centímetros."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos centímetros Ícaro saltou a mais que Lia?",
+   "alternativas": [
+    "22",
+    "12",
+    "32",
+    "28"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva os nomes dos atletas do salto mais longo para o mais curto.",
+   "linha": true,
+   "resposta": "Ícaro (120), Duda (112), Kauã (105) e Lia (98)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual instrumento é o mais adequado para medir o comprimento de um salto?",
+   "alternativas": [
+    "Balança",
+    "Relógio",
+    "Fita métrica",
+    "Copo medidor"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual unidade é a mais adequada para medir o comprimento de um lápis?",
+   "alternativas": [
+    "Metro",
+    "Quilômetro",
+    "Litro",
+    "Centímetro"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos centímetros faltaram para Lia saltar 1 metro?",
+   "linha": true,
+   "resposta": "2 centímetros (100 - 98 = 2)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Estime quantos centímetros mede um passo seu. Depois meça com a fita e compare.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Espera-se a estimativa, a medida real e a comparação entre as duas."
+  }
+ ]
+}

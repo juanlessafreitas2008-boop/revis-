@@ -1,0 +1,172 @@
+{
+ "id": "e06-ferias-03",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "6º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 6º ano",
+ "titulo": "Relógio de sombra no quintal ou no pátio",
+ "resumo": "Montar um gnômon com uma vara, medir a sombra em vários horários e relacionar as mudanças ao movimento da Terra.",
+ "tipo": "explicacao",
+ "duracao": "1 dia (5 medições curtas)",
+ "bncc": [
+  "EF06CI14"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Gnômon é uma vara fincada em pé no chão. Ao longo do dia, a sombra dela muda de tamanho e de direção. Isso acontece porque a Terra gira em torno de si mesma (movimento de rotação), e por isso vemos o Sol \"andar\" no céu, nascendo do lado leste e se pondo do lado oeste. A sombra fica sempre do lado oposto ao Sol. Exemplo: de manhã o Sol está a leste, então a sombra aponta para oeste. Perto do meio-dia o Sol está mais alto e a sombra fica mais curta. No fim da tarde, ela volta a crescer."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Relógio de sombra",
+   "itens": [
+    "Num lugar ensolarado e plano (quintal, pátio, calçada ou laje), fixe uma vara bem reta e em pé, usando um vaso com terra, uma garrafa com areia ou massinha.",
+    "Meça a altura da vara com a fita métrica e anote.",
+    "Em cinco horários do dia (por exemplo, 8h, 10h, 12h, 14h e 16h), marque a ponta da sombra no chão com giz ou com uma pedrinha e escreva a hora ao lado. Meça o comprimento da sombra e anote numa tabela.",
+    "Nunca olhe diretamente para o Sol. Use boné, beba água e fique no sol só o tempo de fazer a marca.",
+    "Em sala, cada grupo cuida de uma vara e um colega fica responsável por cada horário. Sozinho ou em família, peça ajuda a alguém da casa para lembrar dos horários.",
+    "No fim do dia, ligue as marcas e observe o desenho que as pontas da sombra formaram. Compare a sombra mais curta com a mais comprida."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Uma vara reta (cabo de vassoura, ripa ou cano fino)",
+    "Vaso com terra, garrafa com areia ou massinha para firmar a vara",
+    "Giz ou pedrinhas",
+    "Fita métrica ou régua",
+    "Relógio",
+    "Caderno para a tabela"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Exemplo inventado de registro (vara de 40 cm)",
+   "cab": [
+    "Horário",
+    "Comprimento da sombra",
+    "Para onde aponta"
+   ],
+   "linhas": [
+    [
+     "8h",
+     "60 cm",
+     "Oeste"
+    ],
+    [
+     "10h",
+     "30 cm",
+     "Oeste"
+    ],
+    [
+     "12h",
+     "10 cm",
+     "Quase embaixo da vara"
+    ],
+    [
+     "14h",
+     "28 cm",
+     "Leste"
+    ],
+    [
+     "16h",
+     "55 cm",
+     "Leste"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é um gnômon?",
+   "alternativas": [
+    "Um relógio de pulso antigo",
+    "Uma vara em pé cuja sombra é observada ao longo do dia",
+    "Um aparelho para medir a chuva",
+    "Um tipo de bússola"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na tabela do exemplo, em que horário a sombra ficou mais curta?",
+   "alternativas": [
+    "8h",
+    "10h",
+    "16h",
+    "12h"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "No exemplo, quantos centímetros a sombra diminuiu das 8h para as 10h?",
+   "linha": true,
+   "resposta": "30 cm (60 - 30 = 30)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "De manhã, o Sol está do lado leste do céu. Para que lado aponta a sombra da vara?",
+   "alternativas": [
+    "Oeste",
+    "Leste",
+    "Para cima",
+    "Para o mesmo lado do Sol"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a posição da sombra muda ao longo do dia?",
+   "alternativas": [
+    "Porque a vara entorta com o calor",
+    "Porque o Sol gira em volta da Terra todo dia",
+    "Porque a Terra gira em torno de si mesma (rotação)",
+    "Porque o vento empurra a sombra"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a sombra é mais comprida no começo da manhã e no fim da tarde?",
+   "linhas": 2,
+   "resposta": "Porque nesses horários o Sol está mais baixo no céu, perto do horizonte, e a luz chega inclinada, formando uma sombra mais longa."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se você medir a sombra da mesma vara, sempre ao meio-dia, em vários meses do ano, verá que o tamanho muda. Isso é uma evidência de qual movimento da Terra?",
+   "alternativas": [
+    "Translação, junto com a inclinação do eixo da Terra",
+    "Só da rotação",
+    "Do movimento das nuvens",
+    "Do movimento da Lua"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que nunca se deve olhar diretamente para o Sol durante o experimento?",
+   "linha": true,
+   "resposta": "Porque a luz forte do Sol pode machucar os olhos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas varas, uma de 40 cm e outra de 80 cm, estão lado a lado no mesmo horário. A sombra da vara de 40 cm mede 30 cm. Quanto deve medir, aproximadamente, a sombra da vara de 80 cm?",
+   "alternativas": [
+    "30 cm",
+    "40 cm",
+    "60 cm",
+    "120 cm"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Registre as medidas que você fez no seu relógio de sombra e escreva uma conclusão sobre o que observou.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se que a sombra seja mais curta perto do meio-dia e mude de lado entre a manhã e a tarde."
+  }
+ ]
+}

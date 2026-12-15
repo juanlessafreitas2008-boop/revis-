@@ -1,0 +1,183 @@
+{
+ "id": "e11-natal-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Ceia solidária: planejar o cardápio com orçamento",
+ "resumo": "Planejar em equipe uma ceia solidária com orçamento fechado, usando planilha, porcentagens, proporção e custo por pessoa.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13MAT203"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Planejar uma ceia solidária pede organização: listar o que comprar, somar os custos e comparar com o dinheiro disponível. Uma planilha simples ajuda: em cada linha vai um item, com quantidade, preço unitário e total (quantidade vezes preço). Exemplo: 3 kg de feijão a R$ 8,00 o quilo custam 3 x 8,00 = R$ 24,00. Depois somamos todos os totais e calculamos quanto sobra ou falta. Porcentagens ajudam a ver o peso de cada item: se o frango custa R$ 84,00 de um orçamento de R$ 300,00, ele ocupa 84 / 300 = 0,28 = 28% do dinheiro."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: ceia solidária com orçamento",
+   "itens": [
+    "Forme equipes de 3 ou 4 pessoas. Cada equipe recebe um orçamento fictício de R$ 300,00 para uma ceia de 25 pessoas, que será doada a uma instituição imaginada pela turma.",
+    "Desenhe no papel uma planilha com as colunas: item, quantidade, preço unitário e total. Use os preços inventados da tabela abaixo.",
+    "Monte o cardápio: escolha os itens, calcule cada total com a calculadora e some tudo. Se passar do orçamento, troque ou corte itens.",
+    "Calcule o custo por pessoa e a porcentagem do orçamento gasta com cada item. Marque o item mais caro.",
+    "Cada equipe apresenta sua planilha em 2 minutos. A turma compara: qual cardápio alimentou bem e ainda deixou sobra?",
+    "Sozinho ou em família: faça a planilha com os preços de um encarte de mercado e compare com o cardápio que a família costuma fazer no fim de ano."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel quadriculado ou folha com régua para fazer a planilha",
+    "Lápis e borracha",
+    "Calculadora (pode ser a do celular)",
+    "Encartes de mercado (opcional)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Lista de compras da ceia (preços inventados para o exercício)",
+   "cab": [
+    "Item",
+    "Quantidade",
+    "Preço unitário",
+    "Total"
+   ],
+   "linhas": [
+    [
+     "Arroz",
+     "4 pacotes de 1 kg",
+     "R$ 6,50",
+     "R$ 26,00"
+    ],
+    [
+     "Feijão",
+     "3 kg",
+     "R$ 8,00",
+     "R$ 24,00"
+    ],
+    [
+     "Frango",
+     "6 kg",
+     "R$ 14,00",
+     "R$ 84,00"
+    ],
+    [
+     "Legumes",
+     "5 kg",
+     "R$ 7,00",
+     "R$ 35,00"
+    ],
+    [
+     "Frutas",
+     "6 kg",
+     "R$ 9,00",
+     "R$ 54,00"
+    ],
+    [
+     "Suco concentrado",
+     "5 garrafas",
+     "R$ 8,40",
+     "R$ 42,00"
+    ],
+    [
+     "Total",
+     "",
+     "",
+     "R$ 265,00"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Doze famílias doaram R$ 25,00 cada uma para a ceia. Qual é o orçamento total?",
+   "alternativas": [
+    "R$ 250,00",
+    "R$ 275,00",
+    "R$ 300,00",
+    "R$ 325,00"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com o orçamento de R$ 300,00 e a lista da tabela, quanto dinheiro sobra?",
+   "linha": true,
+   "resposta": "R$ 35,00 (300,00 - 265,00 = 35,00)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A ceia vai servir 25 pessoas. Qual é o custo por pessoa, considerando o total da tabela?",
+   "alternativas": [
+    "R$ 10,60",
+    "R$ 12,00",
+    "R$ 9,40",
+    "R$ 11,25"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que porcentagem do orçamento de R$ 300,00 é gasta com o frango?",
+   "alternativas": [
+    "14%",
+    "28%",
+    "32%",
+    "84%"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O mercado ofereceu 15% de desconto no frango. Qual será o novo preço total do frango?",
+   "linha": true,
+   "resposta": "R$ 71,40 (84,00 x 0,85 = 71,40)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com esse desconto no frango, qual passa a ser a sobra do orçamento?",
+   "linha": true,
+   "resposta": "R$ 47,60 (o total cai para 265,00 - 12,60 = 252,40, e 300,00 - 252,40 = 47,60)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se todos os preços da tabela subirem 5%, qual será o novo total da compra?",
+   "alternativas": [
+    "R$ 270,00",
+    "R$ 278,25",
+    "R$ 280,50",
+    "R$ 291,50"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma receita de salpicão para 8 pessoas usa 600 g de frango. Mantendo a proporção, quanto frango é preciso para 20 pessoas?",
+   "alternativas": [
+    "1 200 g",
+    "1 400 g",
+    "1 600 g",
+    "1 500 g"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na planilha, por que é útil ter uma coluna de total para cada item, além do total geral?",
+   "linhas": 2,
+   "resposta": "Porque mostra quanto cada item pesa no gasto, ajuda a encontrar onde economizar e facilita conferir as contas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sua equipe precisa cortar R$ 40,00 do total para comprar sobremesa. Proponha uma mudança na lista e mostre a conta.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: comprar 4 kg de frutas em vez de 6 kg economiza 2 x 9,00 = R$ 18,00, e comprar 2 garrafas de suco em vez de 5 economiza 3 x 8,40 = R$ 25,20; ao todo, R$ 43,20. É preciso mostrar a conta e chegar a pelo menos R$ 40,00."
+  }
+ ]
+}

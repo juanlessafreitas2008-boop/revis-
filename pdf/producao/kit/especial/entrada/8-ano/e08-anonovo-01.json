@@ -1,0 +1,134 @@
+{
+ "id": "e08-anonovo-01",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Ano Novo",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Tabuleiro da contagem regressiva com potências de 10",
+ "resumo": "A turma joga um tabuleiro de papel com desafios de potências e notação científica até chegar à virada do ano.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF08MA01"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Potência é uma multiplicação de fatores iguais: 10³ = 10 × 10 × 10 = 1 000. Com expoente negativo, temos números menores que 1: 10⁻² = 1/100 = 0,01. Na notação científica, escrevemos um número como a × 10ⁿ, com a maior ou igual a 1 e menor que 10. Ao multiplicar potências de mesma base, somamos os expoentes; ao dividir, subtraímos. Exemplo: um ano de 365 dias tem 365 × 24 × 60 × 60 = 31 536 000 segundos, que é aproximadamente 3,15 × 10⁷ segundos."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Tabuleiro da contagem regressiva",
+   "itens": [
+    "Desenhem numa folha ou num papelão uma trilha com 11 casas numeradas de 10 até 0. Na casa 0, escrevam \"Feliz Ano Novo!\".",
+    "Façam 20 cartas com desafios de potências e notação científica, usando as questões desta ficha e outras criadas por vocês, com a resposta no verso.",
+    "Na sua vez, o jogador tira uma carta e responde. Acertou, anda 1 casa; acertou e explicou a regra usada, anda 2 casas.",
+    "Quem chegar primeiro à casa 0 faz a virada e puxa a contagem regressiva dos últimos 10 segundos com todos.",
+    "Em grupo, joguem de 2 a 4 pessoas, com tampinhas como peões. Sozinho ou em família, jogue contra o relógio: quantas cartas você acerta em 5 minutos?"
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Folha ou papelão para o tabuleiro",
+    "Tampinhas para os peões",
+    "Papel para as cartas",
+    "Lápis e calculadora para conferir"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 10³?",
+   "alternativas": [
+    "30",
+    "100",
+    "1 000",
+    "10 000"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva 10⁻² como número decimal.",
+   "linha": true,
+   "resposta": "0,01"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um dia tem 86 400 segundos. Como fica esse número em notação científica?",
+   "alternativas": [
+    "86,4 × 10³",
+    "8,64 × 10⁴",
+    "8,64 × 10³",
+    "0,864 × 10⁵"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos segundos tem um ano de 365 dias?",
+   "linha": true,
+   "resposta": "31 536 000 segundos (365 × 24 × 60 × 60)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a notação científica aproximada de 31 536 000, com duas casas decimais?",
+   "alternativas": [
+    "31,5 × 10⁶",
+    "3,15 × 10⁶",
+    "3,15 × 10⁸",
+    "3,15 × 10⁷"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 10⁴ × 10³ e dê a resposta como potência de 10.",
+   "linha": true,
+   "resposta": "10⁷"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 10⁸ ÷ 10⁵?",
+   "alternativas": [
+    "10¹³",
+    "10⁴⁰",
+    "10³",
+    "3"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 2⁵?",
+   "linha": true,
+   "resposta": "32 (2 × 2 × 2 × 2 × 2)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ano bissexto tem 366 dias. Quantos segundos ele tem a mais que um ano de 365 dias?",
+   "alternativas": [
+    "3 600",
+    "86 400",
+    "1 440",
+    "60"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva 0,0005 em notação científica.",
+   "linha": true,
+   "resposta": "5 × 10⁻⁴"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule aproximadamente quantos segundos você já viveu, usando 3,15 × 10⁷ segundos por ano e a sua idade em anos completos. Mostre a conta.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo para 13 anos: 13 × 3,15 × 10⁷ = 40,95 × 10⁷ = 4,095 × 10⁸ segundos."
+  }
+ ]
+}

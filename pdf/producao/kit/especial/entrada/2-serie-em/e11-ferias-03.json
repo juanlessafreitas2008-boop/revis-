@@ -1,0 +1,171 @@
+{
+ "id": "e11-ferias-03",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Física: diário de observação do céu nas noites de férias",
+ "resumo": "Observar a Lua e as estrelas por duas semanas e explicar as fases da Lua e o movimento aparente do céu.",
+ "tipo": "explicacao",
+ "duracao": "20 min por noite, durante 2 semanas",
+ "bncc": [
+  "EM13CNT204"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A Terra gira em torno do próprio eixo, de oeste para leste, e completa uma volta em cerca de 24 horas. Por isso, o Sol, a Lua e as estrelas parecem se mover no céu de leste para oeste. A Lua não tem luz própria: ela reflete a luz do Sol. Conforme a Lua gira ao redor da Terra, vemos partes diferentes da sua face iluminada, e são essas as fases. Exemplo: de uma lua cheia até a próxima passam cerca de 29,5 dias. Como uma volta tem 360°, o céu parece girar 360 / 24 = 15° por hora."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Diário de observação do céu",
+   "itens": [
+    "Escolha um lugar seguro de onde se veja bem o céu, como um quintal, uma laje com proteção ou uma janela, sempre com um adulto por perto.",
+    "Escolha uma referência fixa no horizonte, como uma árvore, um poste ou um prédio, e observe sempre no mesmo horário.",
+    "Todas as noites, durante duas semanas, desenhe no diário o formato da Lua, a posição dela em relação à referência e o horário da observação.",
+    "Em uma das noites, escolha uma estrela brilhante, desenhe a posição dela e observe de novo depois de 1 hora e depois de 2 horas.",
+    "Nunca olhe diretamente para o Sol, nem com binóculo, óculos escuros ou chapa de raio X.",
+    "Em grupo: na volta às aulas, juntem os desenhos de todos em ordem de data e montem um painel das fases. Sozinho ou em família: monte o painel na porta da geladeira e explique as fases para alguém da casa."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Caderno ou folhas para o diário",
+    "Lápis e borracha",
+    "Relógio ou celular para marcar o horário",
+    "Lanterna com papel celofane vermelho por cima (ilumina o caderno sem atrapalhar a visão do céu)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "As principais fases da Lua",
+   "cab": [
+    "Fase",
+    "Dias depois da lua nova (aprox.)",
+    "Quando costuma ser vista"
+   ],
+   "linhas": [
+    [
+     "Nova",
+     "0",
+     "Quase não é vista, pois a face iluminada está voltada para o lado oposto ao nosso"
+    ],
+    [
+     "Quarto crescente",
+     "7",
+     "Alta no céu ao entardecer e se põe por volta da meia-noite"
+    ],
+    [
+     "Cheia",
+     "15",
+     "Nasce perto do pôr do sol e fica no céu a noite toda"
+    ],
+    [
+     "Quarto minguante",
+     "22",
+     "Nasce por volta da meia-noite e é vista de madrugada e de manhã"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que as estrelas parecem se mover no céu durante a noite?",
+   "alternativas": [
+    "Porque as estrelas giram ao redor da Terra",
+    "Por causa da rotação da Terra em torno do próprio eixo",
+    "Por causa do vento nas camadas altas da atmosfera",
+    "Porque a Lua empurra as estrelas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que sentido os astros parecem se mover no céu?",
+   "alternativas": [
+    "De oeste para leste",
+    "De norte para sul",
+    "De leste para oeste",
+    "De sul para norte"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos graus o céu parece girar em 3 horas? Mostre a conta.",
+   "linha": true,
+   "resposta": "45° (15° por hora x 3 h = 45°)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A Lua brilha no céu porque:",
+   "alternativas": [
+    "reflete a luz do Sol",
+    "tem luz própria, como as estrelas",
+    "reflete a luz da Terra durante o dia todo",
+    "queima gases na sua superfície"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique, com suas palavras, por que a Lua tem fases.",
+   "linhas": 3,
+   "resposta": "Porque, conforme a Lua gira ao redor da Terra, muda a posição dela em relação ao Sol e à Terra, e vemos partes diferentes da sua face iluminada."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Hoje é lua cheia. Daqui a aproximadamente quantos dias haverá a próxima lua cheia?",
+   "alternativas": [
+    "7 dias",
+    "15 dias",
+    "22 dias",
+    "29,5 dias"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa viu a Lua alta no céu logo ao entardecer, com metade do disco iluminada. Pela tabela, que fase provavelmente era?",
+   "alternativas": [
+    "Quarto minguante",
+    "Quarto crescente",
+    "Lua nova",
+    "Lua cheia"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Você vai acordar de madrugada para ver a Lua. Pela tabela, em que fase é mais provável vê-la nesse horário: crescente ou minguante?",
+   "linha": true,
+   "resposta": "Minguante, pois ela nasce por volta da meia-noite e é vista de madrugada e de manhã."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que é importante observar sempre no mesmo horário e com a mesma referência fixa?",
+   "alternativas": [
+    "Para a Lua aparecer mais brilhante",
+    "Porque o céu só se move em horários marcados",
+    "Para poder comparar as observações de um dia com as de outro",
+    "Para não precisar desenhar a Lua"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que nunca se deve olhar diretamente para o Sol, nem com óculos escuros?",
+   "linhas": 2,
+   "resposta": "Porque a luz intensa do Sol pode causar lesões graves e permanentes nos olhos, e óculos escuros comuns não protegem o suficiente."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Olhando o seu diário, descreva como mudou o formato da Lua ao longo das duas semanas.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se a descrição da sequência de fases observadas, de acordo com as datas."
+  }
+ ]
+}

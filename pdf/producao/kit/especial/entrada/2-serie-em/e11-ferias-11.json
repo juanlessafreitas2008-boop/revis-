@@ -1,0 +1,162 @@
+{
+ "id": "e11-ferias-11",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "2ª série EM",
+ "materia": "Inglês",
+ "faixa": "Inglês · 2ª série EM",
+ "titulo": "Roteiro em inglês: horários, escalas e conexões",
+ "resumo": "Ler um quadro de horários em inglês, encenar um balcão de informações e escrever um roteiro de viagem imaginária.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EM13LGG403",
+  "EM13LGG104"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Em rodoviárias e aeroportos do mundo todo, as informações aparecem em inglês. Algumas palavras importantes: departure (partida), arrival (chegada), platform ou gate (plataforma ou portão), connection ou layover (conexão ou escala), delayed (atrasado), on time (no horário) e cancelled (cancelado). Para perguntar, usamos frases como \"What time does the bus leave?\" (A que horas o ônibus sai?). Para falar de planos, usamos \"going to\": \"I am going to take the 8:30 bus.\" Exemplo: \"The bus to Blue Harbor leaves at 8:30 from platform 3.\""
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Balcão de informações em inglês",
+   "itens": [
+    "Em duplas, uma pessoa é o viajante e a outra é o atendente do balcão de informações de uma rodoviária imaginária.",
+    "O atendente usa o quadro de horários abaixo. O viajante precisa descobrir, em inglês, como ir de Maple Town até Pine Valley.",
+    "Usem perguntas como \"What time does the bus leave?\", \"Which platform?\" e \"Is it on time?\". O atendente responde com frases completas.",
+    "Depois, troquem os papéis e escrevam juntos, em inglês, o roteiro final da viagem, com horários, plataformas e a escala.",
+    "Sozinho ou em família: faça os dois papéis em voz alta, ou ensine as perguntas a alguém da casa e encenem juntos."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Cópia do quadro de horários",
+    "Fichas de papel com perguntas em inglês",
+    "Lápis e caderno"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Bus timetable (cidades inventadas)",
+   "cab": [
+    "Route",
+    "Departure",
+    "Arrival",
+    "Platform",
+    "Status"
+   ],
+   "linhas": [
+    [
+     "Maple Town to Blue Harbor",
+     "08:30",
+     "11:45",
+     "3",
+     "On time"
+    ],
+    [
+     "Blue Harbor to Pine Valley",
+     "12:40",
+     "15:10",
+     "7",
+     "Delayed 20 minutes"
+    ],
+    [
+     "Maple Town to Pine Valley (direct)",
+     "09:00",
+     "14:30",
+     "1",
+     "Cancelled"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que significa a palavra \"departure\"?",
+   "alternativas": [
+    "Chegada",
+    "Partida",
+    "Plataforma",
+    "Passagem"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Segundo o quadro, por que o viajante não pode pegar o ônibus direto para Pine Valley? Escolha a resposta em inglês.",
+   "alternativas": [
+    "Because it is delayed",
+    "Because it is full",
+    "Because it is cancelled",
+    "Because it leaves from platform 7"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto tempo dura a escala (layover) em Blue Harbor, segundo o quadro? Responda em inglês.",
+   "linha": true,
+   "resposta": "55 minutes (from 11:45 to 12:40)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ônibus que sai de Blue Harbor está 20 minutos atrasado. A que horas ele vai sair?",
+   "alternativas": [
+    "12:20",
+    "12:40",
+    "13:20",
+    "13:00"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com o atraso, a que horas o viajante vai chegar a Pine Valley? Responda em inglês.",
+   "linha": true,
+   "resposta": "At 15:30 (15:10 + 20 minutes). Ou seja, às 15h30."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual pergunta está correta para perguntar de qual plataforma o ônibus sai?",
+   "alternativas": [
+    "Which platform does the bus leave from?",
+    "Which platform the bus leave from?",
+    "Which platform do the bus leaves from?",
+    "Which platform is leave the bus?"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Traduza para o português: \"The bus to Blue Harbor is on time.\"",
+   "linha": true,
+   "resposta": "O ônibus para Blue Harbor está no horário."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com a forma correta de \"going to\": \"Tomorrow I ____ take the 8:30 bus.\"",
+   "alternativas": [
+    "going to",
+    "am going to",
+    "is going",
+    "go to"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva em inglês o roteiro completo de Maple Town até Pine Valley, com horários e plataformas.",
+   "linhas": 4,
+   "resposta": "Por exemplo: I am going to take the 8:30 bus from platform 3 to Blue Harbor. I am going to arrive at 11:45. Then I am going to take the bus to Pine Valley from platform 7. It is delayed, so it is going to leave at 13:00 and arrive at 15:30."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva duas perguntas em inglês que você faria num balcão de informações.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplos: What time does the bus leave? Is it on time? Where is platform 7?"
+  }
+ ]
+}

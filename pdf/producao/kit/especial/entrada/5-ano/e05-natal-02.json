@@ -1,0 +1,177 @@
+{
+ "id": "e05-natal-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Lojinha de enfeites: compras com troco",
+ "resumo": "A turma monta uma lojinha de enfeites de faz de conta e resolve problemas de adição, subtração, multiplicação e divisão com dinheiro.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF05MA07",
+  "EF05MA08"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para somar ou subtrair valores em reais, armamos a conta com vírgula embaixo de vírgula: reais embaixo de reais e centavos embaixo de centavos. Exemplo: Davi comprou uma estrela de R$ 4,75 e uma fita de R$ 2,50. Total: 4,75 + 2,50 = 7,25, ou seja, R$ 7,25. Ele pagou com R$ 10,00. Troco: 10,00 - 7,25 = 2,75, ou seja, R$ 2,75. Para comprar várias unidades iguais, multiplicamos: 3 bolas de R$ 1,20 custam 3 x 1,20 = R$ 3,60."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Lojinha de enfeites com dinheiro de papel",
+   "itens": [
+    "Recortem notas e moedas de papel (de R$ 0,05 a R$ 20,00) e etiquetem os enfeites com os preços da tabela.",
+    "Dividam a turma em vendedores e clientes. Cada cliente recebe R$ 20,00 em dinheiro de papel.",
+    "O cliente escolhe pelo menos dois itens, calcula o total no caderno e paga.",
+    "O vendedor calcula o troco e confere com o cliente. Se as contas forem diferentes, os dois refazem juntos.",
+    "Depois de três compras, troquem os papéis.",
+    "Em casa, uma pessoa da família faz o papel de vendedor, ou você faz as duas partes e confere as contas com a calculadora."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel para fazer notas e moedas",
+    "Tesoura sem ponta",
+    "Enfeites ou desenhos de enfeites",
+    "Etiquetas ou pedacinhos de papel",
+    "Lápis e caderno",
+    "Calculadora (opcional)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Preços da lojinha",
+   "cab": [
+    "Item",
+    "Preço"
+   ],
+   "linhas": [
+    [
+     "Bola colorida",
+     "R$ 1,20"
+    ],
+    [
+     "Estrela de papel",
+     "R$ 4,75"
+    ],
+    [
+     "Fita (1 metro)",
+     "R$ 2,50"
+    ],
+    [
+     "Guirlanda de sucata",
+     "R$ 8,90"
+    ],
+    [
+     "Sino de papel",
+     "R$ 0,85"
+    ],
+    [
+     "Cartão",
+     "R$ 3,40"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto custam uma estrela de papel e um cartão juntos?",
+   "alternativas": [
+    "R$ 7,15",
+    "R$ 8,15",
+    "R$ 8,05",
+    "R$ 7,95"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto custam 4 sinos de papel?",
+   "linha": true,
+   "resposta": "R$ 3,40 (4 x 0,85 = 3,40)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lívia pagou uma guirlanda com uma nota de R$ 10,00. Qual foi o troco?",
+   "alternativas": [
+    "R$ 2,10",
+    "R$ 1,90",
+    "R$ 1,10",
+    "R$ 0,10"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto custam 5 bolas coloridas?",
+   "linha": true,
+   "resposta": "R$ 6,00 (5 x 1,20 = 6,00)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Caio comprou 2 metros de fita e 1 estrela. Quanto gastou?",
+   "alternativas": [
+    "R$ 9,75",
+    "R$ 7,25",
+    "R$ 9,25",
+    "R$ 10,75"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com R$ 20,00, quantos cartões dá para comprar, no máximo? Quanto sobra?",
+   "linhas": 2,
+   "resposta": "5 cartões, e sobram R$ 3,00 (5 x 3,40 = 17,00 e 20,00 - 17,00 = 3,00)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas compras custa mais?",
+   "alternativas": [
+    "1 cartão",
+    "1 metro de fita e 1 sino",
+    "4 sinos",
+    "3 bolas coloridas"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Rafa tem R$ 15,00 e quer comprar 1 guirlanda e 2 cartões. O dinheiro é suficiente? Explique.",
+   "linhas": 2,
+   "resposta": "Não. A compra custa R$ 15,70 (8,90 + 2 x 3,40 = 15,70). Faltam R$ 0,70."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Três grupos dividiram igualmente uma conta de R$ 12,60 na lojinha. Quanto cada grupo pagou?",
+   "alternativas": [
+    "R$ 4,02",
+    "R$ 4,20",
+    "R$ 4,60",
+    "R$ 3,20"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Bia quer 1 guirlanda, 1 estrela e 1 cartão. Fazendo uma estimativa, quanto ela vai gastar, mais ou menos?",
+   "alternativas": [
+    "Cerca de R$ 12",
+    "Cerca de R$ 22",
+    "Cerca de R$ 17",
+    "Cerca de R$ 27"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie um problema de compra na lojinha que tenha troco e resolva.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se um problema com os preços da tabela, a soma do total e a subtração do troco corretas."
+  }
+ ]
+}

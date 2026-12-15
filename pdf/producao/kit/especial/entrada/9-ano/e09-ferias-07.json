@@ -1,0 +1,174 @@
+{
+ "id": "e09-ferias-07",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Pesquisa no bairro: lazer de férias em gráfico",
+ "resumo": "Planejar e fazer uma pesquisa amostral sobre o lazer de férias no bairro, com porcentagens, gráfico de setores e medidas de tendência central.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EF09MA23",
+  "EF09MA22"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Numa pesquisa amostral, não perguntamos a todo mundo (a população): escolhemos uma parte (a amostra) que represente bem o grupo. Depois organizamos as respostas numa tabela, calculamos porcentagens e escolhemos o gráfico certo: setores para mostrar partes de um todo, colunas para comparar categorias e linhas para mostrar mudanças ao longo do tempo. Exemplo: se 14 de 40 pessoas preferem a praça, isso é 14 ÷ 40 = 0,35 = 35%, e o setor no gráfico mede 35% de 360°, ou seja, 126°."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Pesquisa de campo no bairro com gráfico",
+   "itens": [
+    "Em grupos, combinem a pergunta da pesquisa: \"Qual é o seu lazer preferido nas férias aqui no bairro?\", com 4 opções e a opção \"outro\".",
+    "Decidam quantas pessoas vão entrevistar (por exemplo, 40) e misturem idades e ruas para a amostra ficar variada. Entrevistem só pessoas conhecidas da família ou da escola, sempre com um adulto por perto.",
+    "Anotem cada resposta numa tabela de contagem e a idade de quem respondeu.",
+    "Calculem a porcentagem de cada opção e o ângulo de cada setor, e desenhem o gráfico de setores com compasso e transferidor.",
+    "Calculem a média, a mediana, a moda e a amplitude das idades.",
+    "Escrevam um relatório curto (pergunta, amostra, tabela, gráfico e conclusão) e exponham no mural.",
+    "Sozinho ou em família: entreviste parentes e vizinhos conhecidos. A amostra pode ser menor, como 10 pessoas, e o relatório pode ser feito no caderno."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Caderno ou prancheta",
+    "Lápis e borracha",
+    "Régua, compasso e transferidor",
+    "Lápis de cor",
+    "Calculadora (opcional)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Resultado de um grupo (40 pessoas entrevistadas)",
+   "cab": [
+    "Lazer preferido",
+    "Pessoas",
+    "Porcentagem",
+    "Ângulo do setor"
+   ],
+   "linhas": [
+    [
+     "Praça ou parque",
+     "14",
+     "35%",
+     "126°"
+    ],
+    [
+     "Rio, lagoa ou praia",
+     "8",
+     "20%",
+     "72°"
+    ],
+    [
+     "Leitura",
+     "6",
+     "?",
+     "?"
+    ],
+    [
+     "Jogos em casa",
+     "12",
+     "?",
+     "?"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nessa pesquisa, as 40 pessoas entrevistadas são:",
+   "alternativas": [
+    "a população",
+    "a amostra",
+    "a moda",
+    "a amplitude"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que porcentagem das 40 pessoas prefere a leitura?",
+   "linha": true,
+   "resposta": "15% (6 ÷ 40 = 0,15)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o ângulo do setor \"Jogos em casa\" (12 de 40 pessoas)?",
+   "alternativas": [
+    "30°",
+    "90°",
+    "108°",
+    "120°"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual gráfico é o mais adequado para mostrar como o número de visitantes da praça mudou mês a mês durante o ano?",
+   "alternativas": [
+    "Gráfico de setores",
+    "Gráfico de linhas",
+    "Tabela de contagem",
+    "Nenhum gráfico serve"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nove entrevistados tinham estas idades: 12, 15, 34, 41, 15, 67, 28, 15 e 52. Qual é a média das idades?",
+   "linha": true,
+   "resposta": "31 anos (279 ÷ 9 = 31)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a mediana dessas idades?",
+   "linha": true,
+   "resposta": "28 anos (em ordem: 12, 15, 15, 15, 28, 34, 41, 52, 67; o termo do meio é 28)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a moda dessas idades?",
+   "alternativas": [
+    "15 anos",
+    "28 anos",
+    "31 anos",
+    "55 anos"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a amplitude dessas idades?",
+   "linha": true,
+   "resposta": "55 anos (67 - 12 = 55)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um grupo entrevistou 40 pessoas, todas dentro do campo de futebol do bairro, num domingo de jogo. Qual é o problema dessa pesquisa?",
+   "alternativas": [
+    "A amostra é grande demais",
+    "Não dá para calcular porcentagem",
+    "Faltou usar o transferidor",
+    "A amostra pode favorecer quem gosta de futebol"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num bairro inventado com 2 000 moradores, a amostra mostrou 35% preferindo a praça. Quantos moradores, aproximadamente, devem preferir a praça?",
+   "linha": true,
+   "resposta": "Cerca de 700 moradores (35% de 2 000)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva a conclusão do relatório do grupo da tabela, citando a opção mais escolhida e uma sugestão para o bairro.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se que cite que praça ou parque foi a opção mais escolhida (35%) e sugira, por exemplo, cuidar melhor da praça."
+  }
+ ]
+}

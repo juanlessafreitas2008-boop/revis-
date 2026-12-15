@@ -1,0 +1,168 @@
+{
+ "id": "e12-ferias-04",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Biologia: horta em garrafa e o ciclo da matéria",
+ "resumo": "Montar um pequeno ecossistema numa garrafa PET e acompanhar fotossíntese, respiração e ciclo da água.",
+ "tipo": "explicacao",
+ "duracao": "3 semanas de observação e 1 aula",
+ "bncc": [
+  "EM13CNT202",
+  "EM13CNT105"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Na fotossíntese, a planta usa luz, gás carbônico e água para produzir glicose e liberar oxigênio: 6 CO2 + 6 H2O → C6H12O6 + 6 O2. Na respiração celular, que acontece dia e noite, a glicose é usada com oxigênio e libera de novo gás carbônico e água. Numa garrafa fechada, a água evapora, condensa nas paredes e escorre de volta para a terra: é um ciclo da água em miniatura. Exemplo: as gotinhas na parede da garrafa pela manhã mostram a condensação."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: horta em garrafa",
+   "itens": [
+    "Com ajuda de um adulto, corte duas garrafas PET de 2 L ao meio.",
+    "No fundo de cada uma, coloque uma camada de pedrinhas, depois terra, e plante sementes de crescimento rápido (feijão, alface, cebolinha).",
+    "Regue pouco, encaixe a parte de cima e feche com a tampa. Deixe uma garrafa num lugar claro, sem sol forte o dia todo, e a outra num lugar escuro, para comparar.",
+    "Durante 3 semanas, registre a cada 2 dias: altura da planta, cor das folhas e presença de gotinhas nas paredes.",
+    "Em grupo, cada integrante cuida de um registro; sozinho, faça a tabela no caderno.",
+    "No fim, compare as duas garrafas e explique as diferenças usando fotossíntese e respiração."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "2 garrafas PET de 2 L",
+    "Terra e pedrinhas",
+    "Sementes ou mudas",
+    "Água",
+    "Régua",
+    "Fita adesiva e caneta"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Registro de exemplo (dados inventados)",
+   "cab": [
+    "Dia",
+    "Garrafa no claro",
+    "Garrafa no escuro",
+    "Gotinhas?"
+   ],
+   "linhas": [
+    [
+     "2",
+     "0 cm",
+     "0 cm",
+     "sim"
+    ],
+    [
+     "6",
+     "3 cm, verde",
+     "4 cm, amarelada",
+     "sim"
+    ],
+    [
+     "10",
+     "7 cm, verde",
+     "9 cm, fina e amarela",
+     "sim"
+    ],
+    [
+     "14",
+     "10 cm, verde",
+     "10 cm, fina e amarela",
+     "sim"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais substâncias a planta usa na fotossíntese?",
+   "alternativas": [
+    "Oxigênio e glicose",
+    "Somente água",
+    "Gás carbônico e água, com energia da luz",
+    "Nitrogênio e oxigênio"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual gás a planta libera na fotossíntese?",
+   "alternativas": [
+    "Oxigênio",
+    "Gás carbônico",
+    "Nitrogênio",
+    "Metano"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "A respiração celular das plantas acontece só à noite? Explique.",
+   "linha": true,
+   "resposta": "Não. Acontece dia e noite; de dia, com luz, a fotossíntese costuma superar a respiração."
+  },
+  {
+   "t": "questao",
+   "enunciado": "As gotinhas nas paredes da garrafa resultam de:",
+   "alternativas": [
+    "vazamento da tampa",
+    "fotossíntese da água",
+    "evaporação e depois condensação da água",
+    "respiração das pedrinhas"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "No registro de exemplo, a planta no escuro ficou fina e amarelada. Por quê?",
+   "alternativas": [
+    "Ela recebeu água demais",
+    "A garrafa escura tinha mais oxigênio",
+    "No escuro a planta faz mais fotossíntese",
+    "Sem luz, ela produz pouca clorofila e gasta as reservas da semente crescendo em busca de luz"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na garrafa fechada, de onde vem o gás carbônico usado na fotossíntese?",
+   "linha": true,
+   "resposta": "Da respiração da própria planta e dos microrganismos do solo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os microrganismos que decompõem restos de folhas no solo devolvem ao ambiente:",
+   "alternativas": [
+    "apenas oxigênio",
+    "sais minerais e gás carbônico",
+    "luz",
+    "glicose pronta para a planta"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Segundo a equação da fotossíntese, quantas moléculas de O2 são liberadas na produção de 1 molécula de glicose?",
+   "linha": true,
+   "resposta": "6 moléculas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a garrafa é um modelo dos ciclos da água e do carbono, e não uma cópia perfeita do planeta?",
+   "linhas": 3,
+   "resposta": "Porque reproduz em pequena escala evaporação, condensação, fotossíntese, respiração e decomposição, mas é muito simplificada: tem poucos seres vivos e não tem ventos, chuvas de verdade nem variedade de ambientes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que hipótese você testaria num novo experimento com a garrafa? Diga o que mudaria e o que espera observar.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se que o estudante mude uma só condição (luz, água, tipo de semente) e faça uma previsão."
+  }
+ ]
+}

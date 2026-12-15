@@ -1,0 +1,163 @@
+{
+ "id": "e11-voltaaulas-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Volta às aulas",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Plano de estudos com cronograma, porcentagens e setores",
+ "resumo": "Montar um plano semanal de estudos, representar a divisão do tempo em porcentagens e gráfico de setores e avaliar o cumprimento.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EM13MAT203",
+  "EM13MAT406"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Um plano de estudos é um orçamento do tempo: há uma quantidade de horas disponíveis, e ela é dividida entre as matérias. Para comparar as partes, usamos porcentagens e o gráfico de setores, em que o círculo inteiro (360°) representa 100% do tempo. Exemplo: em 10 horas semanais, se Matemática ocupa 2,5 h, a porcentagem é 2,5 / 10 = 0,25 = 25%, e o setor vale 25% de 360°, ou seja, 90°. Lembre: 0,5 h são 30 minutos."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Plano de estudos da volta às aulas",
+   "itens": [
+    "Liste, em uma tabela, os horários livres da sua semana e some quantas horas você pode estudar fora da escola.",
+    "Distribua essas horas entre as matérias, dando mais tempo às que você acha mais difíceis, e calcule a porcentagem de cada uma.",
+    "Desenhe um gráfico de setores com transferidor e monte um cronograma semanal, com dias, horários e matérias. Use blocos de 25 minutos de estudo com 5 minutos de pausa.",
+    "Durante uma semana, marque no cronograma o que foi cumprido. No fim, calcule a porcentagem do plano que você realizou e ajuste o que for preciso.",
+    "Em grupo, troquem os planos e deem sugestões uns aos outros. Em família, mostre o cronograma para alguém da casa e combinem horários sem barulho ou tarefas para os estudos."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Folhas e papel quadriculado",
+    "Régua, compasso ou objeto redondo e transferidor",
+    "Lápis de cor",
+    "Calculadora"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Plano semanal da Lívia (12 horas)",
+   "cab": [
+    "Matéria",
+    "Horas por semana"
+   ],
+   "linhas": [
+    [
+     "Matemática",
+     "3 h"
+    ],
+    [
+     "Português",
+     "3 h"
+    ],
+    [
+     "Ciências",
+     "2 h"
+    ],
+    [
+     "História",
+     "1,5 h"
+    ],
+    [
+     "Geografia",
+     "1,5 h"
+    ],
+    [
+     "Inglês",
+     "1 h"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que porcentagem do plano da Lívia é dedicada à Matemática?",
+   "alternativas": [
+    "20%",
+    "25%",
+    "30%",
+    "3%"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos graus deve ter o setor de Ciências no gráfico?",
+   "linha": true,
+   "resposta": "60° (2 / 12 de 360° = 60°)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto tempo, em horas e minutos, a Lívia dedica a História?",
+   "alternativas": [
+    "1 h 50 min",
+    "1 h 05 min",
+    "1 h 30 min",
+    "1 h 15 min"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é, aproximadamente, a porcentagem do tempo dedicada ao Inglês?",
+   "alternativas": [
+    "8,3%",
+    "10%",
+    "12%",
+    "1%"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual matéria terá o setor de 45° no gráfico? Explique.",
+   "linhas": 2,
+   "resposta": "História e Geografia, pois cada uma tem 1,5 h de 12 h, isto é, 12,5%, e 12,5% de 360° é 45°."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma semana, a Lívia cumpriu 9 das 12 horas planejadas. Que porcentagem do plano ela cumpriu?",
+   "alternativas": [
+    "70%",
+    "80%",
+    "90%",
+    "75%"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cada bloco de estudo tem 25 minutos de estudo e 5 de pausa. Quantos blocos completos cabem em 2 horas e quantos minutos de estudo eles somam?",
+   "linhas": 2,
+   "resposta": "4 blocos (120 / 30 = 4), com 100 minutos de estudo (4 x 25)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A Lívia começa a estudar às 14h10 e faz 3 blocos seguidos de 30 minutos. A que horas ela termina?",
+   "linha": true,
+   "resposta": "Às 15h40 (3 x 30 = 90 minutos)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a Lívia aumentar o total de horas semanais em 20%, quanto tempo ela passará a estudar por semana?",
+   "alternativas": [
+    "13 h 20 min",
+    "14 h 24 min",
+    "14 h 20 min",
+    "15 h"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Monte o seu plano semanal: informe o total de horas, a divisão entre as matérias e a porcentagem de uma delas.",
+   "linhas": 4,
+   "resposta": "Resposta pessoal. Espera-se que a soma das partes seja igual ao total e que a porcentagem esteja correta."
+  }
+ ]
+}

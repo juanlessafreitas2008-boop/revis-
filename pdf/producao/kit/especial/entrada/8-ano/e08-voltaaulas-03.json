@@ -1,0 +1,178 @@
+{
+ "id": "e08-voltaaulas-03",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Volta às aulas",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Plano de estudos com cronograma e gráfico de setores",
+ "resumo": "Montar um plano de estudos semanal, calcular a porcentagem de tempo de cada matéria e escolher o gráfico mais adequado para cada informação.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF08MA23",
+  "EF08MA04"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Cada tipo de gráfico mostra melhor um tipo de informação. O gráfico de setores (pizza) mostra as partes de um total. O de barras compara quantidades entre categorias. O de linhas mostra como algo muda ao longo do tempo. Para desenhar um setor, transformamos a porcentagem em ângulo: o círculo inteiro tem 360°. Exemplo: num plano de 10 horas semanais, 3 horas de Matemática correspondem a 3 ÷ 10 = 30% do tempo, e o setor tem 30% de 360° = 108°."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Cronograma da turma",
+   "itens": [
+    "Faça uma tabela com os dias da semana e os horários livres depois da aula. Combine com a família um horário que caiba na rotina da casa.",
+    "Distribua as matérias pela semana, com pausas. Dê mais tempo às matérias em que você sente mais dificuldade.",
+    "Some as horas de cada matéria e calcule a porcentagem do total.",
+    "Transforme cada porcentagem em ângulo e desenhe o gráfico de setores com compasso e transferidor (ou contornando um prato).",
+    "Durante 4 semanas, anote quantas horas você realmente estudou e faça um gráfico de linhas.",
+    "Em grupo: comparem os planos e discutam se estão equilibrados. Sozinho ou em família: cole o cronograma num lugar visível e marque cada estudo feito."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Folha quadriculada ou sulfite",
+    "Régua, compasso e transferidor",
+    "Lápis de cor",
+    "Calculadora"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Plano semanal de Beatriz (10 horas)",
+   "cab": [
+    "Matéria",
+    "Horas",
+    "Porcentagem",
+    "Ângulo no setor"
+   ],
+   "linhas": [
+    [
+     "Matemática",
+     "3",
+     "30%",
+     "108°"
+    ],
+    [
+     "Português",
+     "2,5",
+     "25%",
+     "?"
+    ],
+    [
+     "Ciências",
+     "1,5",
+     "?",
+     "54°"
+    ],
+    [
+     "História",
+     "1",
+     "10%",
+     "36°"
+    ],
+    [
+     "Geografia",
+     "1",
+     "10%",
+     "36°"
+    ],
+    [
+     "Inglês",
+     "1",
+     "10%",
+     "36°"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que porcentagem do plano de Beatriz é dedicada a Ciências?",
+   "alternativas": [
+    "10%",
+    "15%",
+    "20%",
+    "1,5%"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o ângulo do setor de Português no gráfico?",
+   "linha": true,
+   "resposta": "90° (25% de 360° = 90°)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual gráfico é mais adequado para mostrar como o tempo total de estudo se divide entre as matérias?",
+   "alternativas": [
+    "Gráfico de setores",
+    "Gráfico de linhas",
+    "Nenhum gráfico",
+    "Tabela de horários de ônibus"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para mostrar as horas estudadas em cada uma das 4 semanas e ver se aumentaram, o melhor é o gráfico de:",
+   "alternativas": [
+    "setores",
+    "pizza",
+    "linhas",
+    "pictograma de frutas"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Somando todos os ângulos do gráfico de setores, quanto deve dar?",
+   "linha": true,
+   "resposta": "360°."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Beatriz estudou 8 horas numa semana e 10 horas na seguinte. Qual foi o aumento percentual?",
+   "alternativas": [
+    "2%",
+    "20%",
+    "80%",
+    "25%"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se Beatriz estudar 45 minutos por dia, de segunda a sexta, quantas horas estudará na semana?",
+   "linha": true,
+   "resposta": "3 horas e 45 minutos, ou 3,75 horas (5 × 45 = 225 minutos)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Juntas, História, Geografia e Inglês ocupam que porcentagem do plano?",
+   "alternativas": [
+    "10%",
+    "30%",
+    "3%",
+    "33%"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um colega fez um gráfico de setores com as notas de cada bimestre. Por que esse não é o gráfico mais adequado? Qual você sugeriria?",
+   "linhas": 3,
+   "resposta": "Porque as notas dos bimestres não são partes de um total e mudam ao longo do tempo. O mais adequado seria o gráfico de linhas (ou de barras)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Monte o seu plano semanal: diga quantas horas terá cada matéria e a porcentagem de cada uma.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. As porcentagens devem somar 100%."
+  }
+ ]
+}

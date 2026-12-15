@@ -1,0 +1,168 @@
+{
+ "id": "e09-natal-09",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Escape room de papel na oficina de enfeites",
+ "resumo": "Em equipes, a turma resolve enigmas de produtos notáveis, fatoração e equações do 2º grau para abrir os envelopes de uma oficina de enfeites.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF09MA09"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Produtos notáveis são multiplicações que aparecem tanto que vale a pena conhecer de cor: (a + b)² = a² + 2ab + b², (a - b)² = a² - 2ab + b² e (a + b)(a - b) = a² - b². Fatorar é fazer o caminho inverso: transformar uma soma num produto. A fatoração ajuda a resolver equações do 2º grau. Exemplo: x² - 9 = 0. Como x² - 9 = (x + 3)(x - 3), temos (x + 3)(x - 3) = 0. Um produto é zero quando um dos fatores é zero, então x = -3 ou x = 3."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Escape room de papel",
+   "itens": [
+    "Antes da aula, a pessoa organizadora coloca as questões em envelopes numerados e esconde cada envelope num lugar da sala. Em casa, um adulto esconde os envelopes pelos cômodos.",
+    "As equipes recebem o primeiro envelope. A resposta certa traz a pista do esconderijo do próximo (por exemplo: \"a resposta é 5, procure na prateleira 5\").",
+    "Para abrir cada envelope, a equipe mostra a resolução à pessoa organizadora, que confere antes de dar a pista.",
+    "O último desafio dá o código do \"cadeado final\": a soma das respostas positivas dos envelopes 6, 7 e 10.",
+    "Vence a equipe que \"escapar\" primeiro, com todas as resoluções escritas. Sozinho, cronometre o seu tempo e tente melhorar numa segunda rodada."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Envelopes ou folhas dobradas",
+    "Questões impressas ou copiadas",
+    "Lápis, borracha e folhas de rascunho",
+    "Relógio ou cronômetro",
+    "Uma caixa com um prêmio simbólico (opcional)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Produtos notáveis",
+   "cab": [
+    "Produto",
+    "Resultado"
+   ],
+   "linhas": [
+    [
+     "(a + b)²",
+     "a² + 2ab + b²"
+    ],
+    [
+     "(a - b)²",
+     "a² - 2ab + b²"
+    ],
+    [
+     "(a + b)(a - b)",
+     "a² - b²"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Envelope 1. Desenvolva (x + 5)².",
+   "alternativas": [
+    "x² + 25",
+    "x² + 10x + 25",
+    "x² + 5x + 25",
+    "2x + 10"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Envelope 2. Desenvolva (2x - 3)².",
+   "linha": true,
+   "resposta": "4x² - 12x + 9"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Envelope 3. Qual é o resultado de (x + 7)(x - 7)?",
+   "alternativas": [
+    "x² - 49",
+    "x² + 49",
+    "x² - 14x + 49",
+    "x² - 7"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Envelope 4. Fatore x² - 16.",
+   "linha": true,
+   "resposta": "(x + 4)(x - 4)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Envelope 5. Qual é a forma fatorada de x² + 8x + 16?",
+   "alternativas": [
+    "(x + 8)²",
+    "(x + 4)(x - 4)",
+    "(x + 4)²",
+    "(x + 2)(x + 8)"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Envelope 6. Quais são as soluções de x² - 25 = 0?",
+   "alternativas": [
+    "Só 5",
+    "5 e -5",
+    "25 e -25",
+    "0 e 5"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Envelope 7. Resolva x² - 10x + 25 = 0 usando fatoração.",
+   "linha": true,
+   "resposta": "x = 5, porque x² - 10x + 25 = (x - 5)² = 0."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Envelope 8. Usando (100 + 1)², calcule 101².",
+   "alternativas": [
+    "10 101",
+    "10 201",
+    "1 021",
+    "10 200"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Envelope 9. Use (50 - 1)(50 + 1) para calcular 49 × 51 de cabeça.",
+   "linha": true,
+   "resposta": "2 499 (2 500 - 1)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Envelope 10. Um cartão quadrado tem lado x cm. Aumentando 2 cm em cada lado, a área passa a ser 64 cm². Qual é o valor de x?",
+   "linha": true,
+   "resposta": "x = 6 cm, porque (x + 2)² = 64 dá x + 2 = 8 (a solução x + 2 = -8 não serve para medida)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Envelope 11. Quais são as soluções de x(x - 4) = 0?",
+   "alternativas": [
+    "Só 4",
+    "0 e -4",
+    "0 e 4",
+    "Só 0"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cadeado final. Qual é o código, isto é, a soma das respostas positivas dos envelopes 6, 7 e 10?",
+   "linha": true,
+   "resposta": "16 (5 + 5 + 6)"
+  }
+ ]
+}

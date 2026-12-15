@@ -1,0 +1,171 @@
+{
+ "id": "e06-ferias-07",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Batalha naval no plano cartesiano",
+ "resumo": "Jogar batalha naval em papel quadriculado localizando barcos por pares ordenados no 1º quadrante do plano cartesiano.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF06MA16"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O plano cartesiano é formado por duas retas numeradas que se cruzam: o eixo horizontal (eixo x) e o eixo vertical (eixo y). O ponto onde elas se cruzam é a origem, (0, 0). Cada ponto é indicado por um par ordenado (x, y): o primeiro número diz quanto andar na horizontal e o segundo, quanto subir na vertical. A ordem importa! Exemplo: para marcar (3, 5), saímos da origem, andamos 3 para a direita e subimos 5. Já (5, 3) é outro ponto. No 1º quadrante, x e y são positivos ou zero."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Batalha naval do lago",
+   "itens": [
+    "Cada jogador desenha dois planos cartesianos em papel quadriculado, com os eixos numerados de 0 a 8: um é o \"meu lago\" e o outro é o \"lago do adversário\".",
+    "No \"meu lago\", sem mostrar ao outro, marque os barcos nos pontos de cruzamento das linhas: 1 jangada (2 pontos seguidos), 2 canoas (3 pontos seguidos) e 1 barco (4 pontos seguidos), na horizontal ou na vertical.",
+    "Na sua vez, diga um par ordenado, como \"(2, 6)\". O outro jogador responde \"água\" ou \"acertou\". Marque o resultado no \"lago do adversário\".",
+    "Quando todos os pontos de um barco forem atingidos, o dono diz \"afundou\". Vence quem afundar primeiro todos os barcos do outro.",
+    "Em sala, jogue em duplas ou em dois times, com um colega conferindo os pares ditos. Em casa, jogue com alguém da família; sozinho, peça a alguém que esconda os barcos e conte quantas tentativas você precisou.",
+    "No fim, escreva os pares ordenados de cada barco seu e desenhe um polígono ligando quatro pontos do seu lago."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel quadriculado (ou folha com quadradinhos feitos com régua)",
+    "Lápis, borracha e régua",
+    "Lápis de cor",
+    "Um livro ou caderno para esconder o seu lago"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Exemplo: o barco de 4 pontos de Lia",
+   "cab": [
+    "Ponto",
+    "Par ordenado",
+    "Como chegar"
+   ],
+   "linhas": [
+    [
+     "1º",
+     "(2, 3)",
+     "2 para a direita e 3 para cima"
+    ],
+    [
+     "2º",
+     "(3, 3)",
+     "3 para a direita e 3 para cima"
+    ],
+    [
+     "3º",
+     "(4, 3)",
+     "4 para a direita e 3 para cima"
+    ],
+    [
+     "4º",
+     "(5, 3)",
+     "5 para a direita e 3 para cima"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "No par ordenado (4, 2), o que indica o número 4?",
+   "alternativas": [
+    "Quanto subir na vertical",
+    "Quanto andar na horizontal (eixo x)",
+    "O número de barcos",
+    "O quadrante"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são as coordenadas da origem do plano cartesiano?",
+   "linha": true,
+   "resposta": "(0, 0)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ponto fica 3 casas para a direita e 6 para cima da origem. Qual é o seu par ordenado?",
+   "alternativas": [
+    "(6, 3)",
+    "(3, 3)",
+    "(3, 6)",
+    "(6, 6)"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os pares (2, 5) e (5, 2) indicam o mesmo ponto?",
+   "alternativas": [
+    "Não, porque a ordem dos números muda o ponto",
+    "Sim, porque têm os mesmos números",
+    "Sim, porque estão no mesmo quadrante",
+    "Depende do jogador"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "No exemplo da tabela, qual número se repete em todos os pontos do barco de Lia? O que isso mostra?",
+   "linha": true,
+   "resposta": "O 3, que é o valor de y. Mostra que o barco está na horizontal, todos os pontos na mesma altura."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes pontos está sobre o eixo horizontal (eixo x)?",
+   "alternativas": [
+    "(0, 6)",
+    "(3, 3)",
+    "(1, 7)",
+    "(6, 0)"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ligando os pontos (1, 1), (5, 1), (5, 4) e (1, 4), que polígono se forma?",
+   "alternativas": [
+    "Um triângulo",
+    "Um retângulo",
+    "Um pentágono",
+    "Um losango sem ângulos retos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área do retângulo com vértices (1, 1), (5, 1), (5, 4) e (1, 4), considerando cada lado de quadradinho igual a 1?",
+   "linha": true,
+   "resposta": "12 (base 4 x altura 3)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "E qual é o perímetro desse retângulo?",
+   "linha": true,
+   "resposta": "14 (4 + 3 + 4 + 3)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo tem vértices em (0, 0), (4, 0) e (0, 3). Qual é a sua área?",
+   "alternativas": [
+    "12",
+    "7",
+    "6",
+    "3,5"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Você acertou um barco no ponto (4, 4), mas ele ainda não afundou. Quais pontos você tentaria em seguida? Explique.",
+   "linhas": 2,
+   "resposta": "(3, 4), (5, 4), (4, 3) e (4, 5), porque os barcos ficam em pontos seguidos na horizontal ou na vertical."
+  }
+ ]
+}

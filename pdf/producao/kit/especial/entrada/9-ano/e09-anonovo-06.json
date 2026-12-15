@@ -1,0 +1,157 @@
+{
+ "id": "e09-anonovo-06",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Ano Novo",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Contagem regressiva em notação científica",
+ "resumo": "Em um quiz em equipes com placar, a turma usa notação científica para contar o tempo até a virada e medir distâncias muito grandes e muito pequenas.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF09MA04",
+  "EF09MA18"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Notação científica é escrever um número na forma a × 10ⁿ, com a maior ou igual a 1 e menor que 10. Ela facilita escrever números muito grandes ou muito pequenos. Exemplo: um ano com 365 dias tem 365 × 24 × 60 × 60 = 31 536 000 segundos, que escrevemos como 3,1536 × 10⁷ s. Para números pequenos, o expoente é negativo: 0,000 001 = 1 × 10⁻⁶. Na multiplicação, multiplicamos os números e somamos os expoentes; na divisão, dividimos os números e subtraímos os expoentes."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Quiz da contagem regressiva",
+   "itens": [
+    "Formem equipes de três ou quatro e desenhem no quadro um placar com a contagem regressiva de 10 a 0.",
+    "A pessoa que apresenta lê uma pergunta desta atividade. As equipes têm 2 minutos para resolver numa folha.",
+    "Cada resposta certa vale 1 ponto, e a equipe que acerta primeiro ganha 1 ponto extra. A cada pergunta, a contagem do placar desce um número.",
+    "Quando a contagem chega a zero, todos gritam \"feliz ano novo\" e a equipe com mais pontos vence.",
+    "Em família ou sozinho, use um cronômetro de 2 minutos por pergunta e marque quantas você acertou."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Quadro ou cartolina para o placar",
+    "Folhas de rascunho e lápis",
+    "Calculadora (opcional, para conferir)",
+    "Cronômetro ou relógio"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Valores aproximados usados nas perguntas",
+   "cab": [
+    "Grandeza",
+    "Valor"
+   ],
+   "linhas": [
+    [
+     "Velocidade da luz no vácuo",
+     "cerca de 3 × 10⁵ km por segundo"
+    ],
+    [
+     "Distância média da Terra ao Sol",
+     "cerca de 1,5 × 10⁸ km"
+    ],
+    [
+     "Um ano-luz",
+     "cerca de 9,46 × 10¹² km"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos segundos tem um dia? Escreva em notação científica.",
+   "linha": true,
+   "resposta": "86 400 s = 8,64 × 10⁴ s"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos segundos tem um ano de 365 dias, em notação científica?",
+   "alternativas": [
+    "3,1536 × 10⁶",
+    "3,1536 × 10⁷",
+    "31,536 × 10⁶",
+    "3,1536 × 10⁸"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se escreve 0,000 001 segundo (um microssegundo) em notação científica?",
+   "alternativas": [
+    "1 × 10⁶",
+    "1 × 10⁻⁵",
+    "1 × 10⁻⁶",
+    "10 × 10⁻⁷"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A luz percorre cerca de 3 × 10⁵ km por segundo. Quantos quilômetros ela percorre em 1 minuto?",
+   "linha": true,
+   "resposta": "1,8 × 10⁷ km (3 × 10⁵ × 60 = 18 × 10⁶)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A luz do Sol percorre cerca de 1,5 × 10⁸ km até a Terra. Quanto tempo ela leva, aproximadamente?",
+   "alternativas": [
+    "5 segundos",
+    "50 segundos",
+    "500 segundos, cerca de 8 minutos e 20 segundos",
+    "5 000 segundos"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule (2,5 × 10³) × (4 × 10²) e dê a resposta em notação científica.",
+   "linha": true,
+   "resposta": "1 × 10⁶ (2,5 × 4 = 10 e 10 × 10⁵ = 10⁶)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é (6 × 10⁸) ÷ (3 × 10²)?",
+   "alternativas": [
+    "2 × 10⁶",
+    "2 × 10¹⁰",
+    "3 × 10⁶",
+    "2 × 10⁴"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva 9 460 000 000 000 km (um ano-luz, aproximadamente) em notação científica.",
+   "linha": true,
+   "resposta": "9,46 × 10¹² km"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ano bissexto tem quantos segundos a mais que um ano comum?",
+   "alternativas": [
+    "3,6 × 10³",
+    "8,64 × 10⁴",
+    "2,4 × 10¹",
+    "1,44 × 10³"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Faltam 2,16 × 10⁵ segundos para a virada do ano. Quantos dias faltam?",
+   "linha": true,
+   "resposta": "2,5 dias (216 000 ÷ 86 400)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a notação científica é útil para cientistas que estudam o espaço ou as células?",
+   "linhas": 2,
+   "resposta": "Porque esses números são muito grandes ou muito pequenos, e a notação científica deixa a escrita mais curta, facilita comparar ordens de grandeza e fazer contas."
+  }
+ ]
+}

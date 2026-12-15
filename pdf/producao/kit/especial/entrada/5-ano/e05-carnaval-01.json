@@ -1,0 +1,166 @@
+{
+ "id": "e05-carnaval-01",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Carnaval",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Desfile de fantasias combinadas",
+ "resumo": "Montar fantasias com peças de sucata e contar todas as combinações com tabela e árvore de possibilidades.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF05MA09"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando combinamos cada elemento de um grupo com todos os elementos de outro, podemos contar as possibilidades multiplicando. Exemplo: com 3 máscaras (azul, verde e amarela) e 2 chapéus (de palha e de jornal), cada máscara pode ir com cada chapéu: 3 × 2 = 6 fantasias diferentes. Para não esquecer nenhuma, usamos uma tabela ou uma árvore de possibilidades, em que cada máscara se divide em galhos, um para cada chapéu."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Desfile de fantasias combinadas",
+   "itens": [
+    "Façam peças de fantasia com papel e sucata: 3 máscaras de cores diferentes e 4 acessórios (chapéu de jornal, colar de tampinhas, capa de papel crepom e coroa de papelão).",
+    "Antes de montar, cada equipe desenha a árvore de possibilidades e calcula quantas fantasias diferentes dá para formar com 1 máscara e 1 acessório.",
+    "Marquem uma avenida no chão com fita crepe. Cada pessoa monta uma combinação e desfila, enquanto a turma confere se aquela combinação já apareceu.",
+    "Sozinho ou em família: desenhe e recorte um boneco de papel e as peças da fantasia, troque as peças no boneco e registre cada combinação.",
+    "Desafio final: a turma acrescenta mais um tipo de peça, como 2 cores de sapato, e calcula de novo o total de fantasias."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel colorido e papel crepom",
+    "Papelão e jornal",
+    "Tampinhas e barbante",
+    "Tesoura sem ponta e cola",
+    "Fita crepe"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Combinações de máscara e chapéu",
+   "cab": [
+    "Máscara",
+    "Chapéu de palha",
+    "Chapéu de jornal"
+   ],
+   "linhas": [
+    [
+     "Azul",
+     "azul com chapéu de palha",
+     "azul com chapéu de jornal"
+    ],
+    [
+     "Verde",
+     "verde com chapéu de palha",
+     "verde com chapéu de jornal"
+    ],
+    [
+     "Amarela",
+     "amarela com chapéu de palha",
+     "amarela com chapéu de jornal"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 3 máscaras e 2 chapéus, quantas fantasias diferentes podem ser formadas?",
+   "alternativas": [
+    "5",
+    "6",
+    "8",
+    "9"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 3 máscaras e 4 acessórios, usando 1 de cada, quantas fantasias diferentes podem ser formadas?",
+   "linha": true,
+   "resposta": "12 fantasias (3 × 4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lara tem 2 saias e 5 blusas de fantasia. Quantos conjuntos diferentes de 1 saia e 1 blusa ela pode formar?",
+   "alternativas": [
+    "7",
+    "12",
+    "25",
+    "10"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um bloco tem confete de 4 cores e serpentina de 3 cores. Escolhendo 1 confete e 1 serpentina, quantas duplas de cores são possíveis?",
+   "linha": true,
+   "resposta": "12 duplas (4 × 3)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na tabela, quantas fantasias usam a máscara verde?",
+   "alternativas": [
+    "1",
+    "2",
+    "3",
+    "6"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 3 máscaras, 2 chapéus e 2 colares, usando uma peça de cada tipo, quantas fantasias podem ser formadas?",
+   "alternativas": [
+    "7",
+    "10",
+    "12",
+    "6"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um bloco quer combinar 1 instrumento entre 5 (surdo, tamborim, chocalho, pandeiro e agogô) com 1 ritmo entre 2 (marchinha e frevo). Quantas combinações são possíveis?",
+   "linha": true,
+   "resposta": "10 combinações (5 × 2)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para formar 15 fantasias diferentes com 5 máscaras, quantos chapéus são necessários?",
+   "alternativas": [
+    "3",
+    "5",
+    "10",
+    "20"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique como a árvore de possibilidades ajuda a contar as fantasias sem esquecer nenhuma.",
+   "linhas": 2,
+   "resposta": "Cada máscara vira um galho que se divide em um galho para cada chapéu. No fim, contamos as pontas dos galhos, e cada ponta é uma fantasia."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a turma tiver 4 máscaras e só 1 chapéu, quantas fantasias podem ser formadas?",
+   "alternativas": [
+    "1",
+    "4",
+    "5",
+    "8"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente um desfile: diga quantas máscaras e quantos acessórios você teria e calcule o total de fantasias.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. O total é a quantidade de máscaras vezes a quantidade de acessórios."
+  }
+ ]
+}

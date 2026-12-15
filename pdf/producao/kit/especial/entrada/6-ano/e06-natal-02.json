@@ -1,0 +1,163 @@
+{
+ "id": "e06-natal-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Etiquetas de presente: ampliar quadrados e desenhos",
+ "resumo": "A turma faz etiquetas quadradas de presente em vários tamanhos, amplia desenhos na malha quadriculada e compara o que acontece com o perímetro e a área.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF06MA29",
+  "EF06MA21"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Num quadrado de lado L, o perímetro é 4 × L e a área é L × L. Quando ampliamos o lado, o perímetro cresce na mesma proporção, mas a área cresce muito mais. Exemplo: uma etiqueta quadrada de 2 cm de lado tem perímetro de 8 cm e área de 4 cm². Se dobramos o lado para 4 cm, o perímetro dobra (16 cm), mas a área fica 4 vezes maior (16 cm²). Na malha quadriculada, para ampliar um desenho ao dobro, cada quadradinho do original vira 2 quadradinhos de largura e 2 de altura."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Fábrica de etiquetas de presente",
+   "itens": [
+    "Recortem etiquetas quadradas de papel-cartão com 2 cm, 4 cm e 6 cm de lado, usando a régua.",
+    "Meçam e anotem numa tabela o perímetro e a área de cada etiqueta. Para conferir a área, desenhem a malha de quadradinhos de 1 cm dentro dela.",
+    "Numa malha quadriculada pequena, desenhem uma estrela, um sino ou uma árvore. Depois, ampliem o desenho ao dobro numa malha maior, contando os quadradinhos.",
+    "Colem o desenho ampliado na etiqueta maior e escrevam o nome de quem vai receber o presente.",
+    "Em grupo, cada equipe fabrica um tamanho e depois todos comparam as tabelas. Sozinho ou em família, faça os três tamanhos e explique a alguém de casa por que a área cresce mais que o perímetro."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel-cartão ou caixa de cereal",
+    "Régua e lápis",
+    "Tesoura sem ponta",
+    "Folhas quadriculadas",
+    "Lápis de cor",
+    "Barbante para amarrar as etiquetas"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Etiquetas da fábrica",
+   "cab": [
+    "Lado",
+    "Perímetro",
+    "Área"
+   ],
+   "linhas": [
+    [
+     "2 cm",
+     "8 cm",
+     "4 cm²"
+    ],
+    [
+     "4 cm",
+     "16 cm",
+     "16 cm²"
+    ],
+    [
+     "6 cm",
+     "24 cm",
+     "36 cm²"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o perímetro de uma etiqueta quadrada de 3 cm de lado?",
+   "linha": true,
+   "resposta": "12 cm (4 × 3)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área de uma etiqueta quadrada de 5 cm de lado?",
+   "alternativas": [
+    "20 cm²",
+    "10 cm²",
+    "25 cm²",
+    "15 cm²"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma etiqueta de 4 cm de lado foi ampliada para 8 cm de lado. O que aconteceu com o perímetro?",
+   "alternativas": [
+    "Dobrou",
+    "Ficou igual",
+    "Ficou 4 vezes maior",
+    "Ficou 8 vezes maior"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "E o que aconteceu com a área dessa etiqueta, que passou de 4 cm para 8 cm de lado?",
+   "alternativas": [
+    "Dobrou",
+    "Ficou 3 vezes maior",
+    "Ficou igual",
+    "Ficou 4 vezes maior"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela, quando o lado passa de 2 cm para 6 cm (o triplo), a área fica quantas vezes maior?",
+   "linha": true,
+   "resposta": "9 vezes maior (de 4 cm² para 36 cm²)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma etiqueta quadrada tem 28 cm de perímetro. Qual é a medida do lado e qual é a área?",
+   "linha": true,
+   "resposta": "O lado mede 7 cm (28 ÷ 4) e a área é 49 cm² (7 × 7)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma etiqueta de 10 cm de lado foi reduzida para 5 cm de lado. A área nova é que fração da área antiga?",
+   "alternativas": [
+    "1/2",
+    "1/4",
+    "1/5",
+    "1/10"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na malha pequena, uma árvore ocupa 3 quadradinhos de largura e 5 de altura. Quantos quadradinhos de largura e de altura ela terá ampliada ao dobro?",
+   "linhas": 2,
+   "resposta": "6 quadradinhos de largura e 10 de altura."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos centímetros de fita são necessários para contornar 5 etiquetas de 6 cm de lado?",
+   "alternativas": [
+    "120 cm",
+    "180 cm",
+    "24 cm",
+    "150 cm"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma folha quadrada de papel-cartão tem 30 cm de lado. Quantas etiquetas de 6 cm de lado cabem nela, sem sobra?",
+   "linha": true,
+   "resposta": "25 etiquetas (5 por linha e 5 linhas)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique com suas palavras por que, ao ampliar o lado de um quadrado, a área cresce mais do que o perímetro.",
+   "linhas": 3,
+   "resposta": "O perímetro depende só do lado (4 × lado), então cresce na mesma proporção. A área é lado × lado: os dois lados aumentam ao mesmo tempo, então ela cresce muito mais."
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "id": "e05-voltaaulas-06",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Volta às aulas",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Desafio dos tapetes: área e perímetro",
+ "resumo": "Montar tapetes de papel para o cantinho de leitura e descobrir que perímetros iguais podem ter áreas diferentes.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF05MA20"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Perímetro é a medida do contorno de uma figura: somamos as medidas de todos os lados. Área é a medida da superfície, o espaço de dentro: podemos contar quantos quadradinhos cabem nela. Exemplo: um tapete de 4 quadradinhos de comprimento por 2 de largura tem perímetro 4 + 2 + 4 + 2 = 12 e área 4 × 2 = 8 quadradinhos. Figuras com o mesmo perímetro podem ter áreas diferentes, e figuras com a mesma área podem ter perímetros diferentes."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Desafio dos tapetes da sala de leitura",
+   "itens": [
+    "A turma vai planejar tapetes de papel para o cantinho de leitura da sala. Cada equipe recebe papel quadriculado e 12 palitos de picolé do mesmo tamanho; cada palito vale o lado de um quadradinho.",
+    "Desafio 1: com os 12 palitos, formem o contorno de retângulos diferentes. Desenhem cada um no papel quadriculado e contem a área.",
+    "Desafio 2: recortem 12 quadradinhos de papel e montem retângulos diferentes usando sempre os 12. Calculem o perímetro de cada um.",
+    "Cada equipe escolhe o tapete de maior área do desafio 1 para o cantinho de leitura e explica a escolha.",
+    "Sozinho ou em família: façam os desafios na mesa, com palitos de picolé ou canudos cortados do mesmo tamanho e quadradinhos de papel."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel quadriculado",
+    "12 palitos de picolé ou canudos cortados do mesmo tamanho",
+    "Papel colorido",
+    "Tesoura sem ponta",
+    "Lápis"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Tapetes feitos com 12 palitos de contorno",
+   "cab": [
+    "Tapete",
+    "Comprimento",
+    "Largura",
+    "Perímetro",
+    "Área"
+   ],
+   "linhas": [
+    [
+     "A",
+     "5",
+     "1",
+     "12",
+     "5"
+    ],
+    [
+     "B",
+     "4",
+     "2",
+     "12",
+     "8"
+    ],
+    [
+     "C",
+     "3",
+     "3",
+     "12",
+     "9"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é o perímetro de uma figura?",
+   "alternativas": [
+    "A medida do contorno",
+    "O espaço de dentro",
+    "A cor da figura",
+    "O número de cantos"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o perímetro de um tapete de 5 por 3 quadradinhos?",
+   "linha": true,
+   "resposta": "16 (5 + 3 + 5 + 3)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área desse tapete de 5 por 3?",
+   "linha": true,
+   "resposta": "15 quadradinhos (5 × 3)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na tabela, qual tapete tem a maior área?",
+   "alternativas": [
+    "A",
+    "B",
+    "C",
+    "Todos têm a mesma"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que os tapetes A, B e C têm em comum?",
+   "alternativas": [
+    "A mesma área",
+    "O mesmo perímetro",
+    "A mesma largura",
+    "O mesmo comprimento"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 12 quadradinhos, Léo montou um tapete de 6 por 2. Qual é o perímetro?",
+   "alternativas": [
+    "12",
+    "14",
+    "16",
+    "24"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com os mesmos 12 quadradinhos, Bia montou um tapete de 4 por 3. Qual é o perímetro?",
+   "linha": true,
+   "resposta": "14 (4 + 3 + 4 + 3)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os tapetes de Léo e de Bia têm:",
+   "alternativas": [
+    "o mesmo perímetro e áreas diferentes",
+    "a mesma área e o mesmo perímetro",
+    "áreas e perímetros diferentes",
+    "a mesma área e perímetros diferentes"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para colar uma fita colorida em volta do tapete, precisamos saber:",
+   "alternativas": [
+    "a área",
+    "o perímetro",
+    "o volume",
+    "a massa"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um tapete de 12 por 1 tem a mesma área de um tapete de 4 por 3. Qual precisa de mais fita no contorno? Explique.",
+   "linhas": 2,
+   "resposta": "O de 12 por 1, porque o perímetro dele é 26, e o do tapete de 4 por 3 é 14."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva as medidas de um tapete com perímetro 16 e calcule a área dele.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplos: 4 por 4 (área 16), 5 por 3 (área 15), 6 por 2 (área 12) ou 7 por 1 (área 7)."
+  }
+ ]
+}

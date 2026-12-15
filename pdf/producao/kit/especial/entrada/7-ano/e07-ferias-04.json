@@ -1,0 +1,173 @@
+{
+ "id": "e07-ferias-04",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Olimpíada de jogos de rua: média e amplitude",
+ "resumo": "Organizar uma olimpíada de brincadeiras de rua e usar média e amplitude para comparar os resultados de cada participante.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EF07MA35"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A MÉDIA de um conjunto de valores é a soma de todos eles dividida pela quantidade de valores. Ela mostra um valor típico do grupo. A AMPLITUDE é a diferença entre o maior e o menor valor e mostra se os resultados ficaram parecidos ou muito espalhados. Exemplo: três saltos de 120 cm, 135 cm e 150 cm. Soma: 405. Média: 405 dividido por 3 = 135 cm. Amplitude: 150 - 120 = 30 cm. Quanto menor a amplitude, mais regular foi o desempenho."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Olimpíada de jogos de rua",
+   "itens": [
+    "Escolham 3 provas simples e seguras: salto em distância com os pés juntos (marcado com giz), arremesso de tampinha o mais longe possível e pulos de corda em 30 segundos.",
+    "Cada participante faz 3 tentativas em cada prova. Um colega mede com trena ou régua e anota tudo numa tabela.",
+    "Ao final, cada um calcula a sua média e a sua amplitude em cada prova.",
+    "A medalha de ouro de cada prova vai para a maior média. Criem também a medalha da regularidade, para a menor amplitude.",
+    "Em sala, façam equipes de 4, com um juiz e um anotador por vez. Em casa, faça as provas com a família, ou sozinho em dias diferentes, e compare as suas médias.",
+    "Desenhem medalhas de papelão e façam uma cerimônia de premiação."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Giz ou fita adesiva para marcar o chão",
+    "Trena ou régua",
+    "Tampinhas de garrafa",
+    "Corda",
+    "Relógio ou celular para marcar 30 segundos",
+    "Papel, lápis e papelão para as medalhas"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Saltos em distância de uma equipe (em centímetros)",
+   "cab": [
+    "Participante",
+    "1ª tentativa",
+    "2ª tentativa",
+    "3ª tentativa"
+   ],
+   "linhas": [
+    [
+     "Ana",
+     "115",
+     "125",
+     "135"
+    ],
+    [
+     "Breno",
+     "140",
+     "100",
+     "120"
+    ],
+    [
+     "Caio",
+     "118",
+     "122",
+     "120"
+    ],
+    [
+     "Duda",
+     "150",
+     "96",
+     "135"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi a média dos saltos de Ana?",
+   "linha": true,
+   "resposta": "125 cm (115 + 125 + 135 = 375; 375 : 3 = 125)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi a amplitude dos saltos de Breno?",
+   "alternativas": [
+    "20 cm",
+    "120 cm",
+    "40 cm",
+    "100 cm"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem teve a maior média nos saltos?",
+   "alternativas": [
+    "Duda",
+    "Ana",
+    "Breno",
+    "Caio"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Breno e Caio tiveram a mesma média. Quem foi mais regular? Use a amplitude para explicar.",
+   "linhas": 2,
+   "resposta": "Caio. Os dois têm média 120 cm, mas a amplitude de Caio é 4 cm e a de Breno é 40 cm. Os saltos de Caio ficaram mais parecidos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nos pulos de corda, Lucas fez 28, 35, 31, 30 e 26 pulos. Qual foi a média?",
+   "alternativas": [
+    "31",
+    "30",
+    "29",
+    "35"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a amplitude dos pulos de Lucas?",
+   "linha": true,
+   "resposta": "9 pulos (35 - 26 = 9)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No arremesso de tampinha, Iara conseguiu 2,5 m, 3 m, 3,5 m e 4 m. Qual foi a média?",
+   "alternativas": [
+    "3 m",
+    "3,5 m",
+    "13 m",
+    "3,25 m"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Rafa saltou 130 cm e 140 cm. Quanto precisa saltar na 3ª tentativa para ficar com média 140 cm?",
+   "linha": true,
+   "resposta": "150 cm (3 x 140 = 420; 420 - 130 - 140 = 150)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se todos os saltos de Ana aumentassem 10 cm, o que aconteceria?",
+   "alternativas": [
+    "A média e a amplitude aumentariam 10 cm",
+    "A média aumentaria 10 cm e a amplitude continuaria igual",
+    "A média continuaria igual e a amplitude aumentaria",
+    "Nada mudaria"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duda tem média 127 cm e Ana tem média 125 cm. Para uma prova decisiva com um só salto, quem você escolheria? Justifique usando a amplitude.",
+   "linhas": 2,
+   "resposta": "Espera-se a escolha de Ana: a média dela é quase igual, mas a amplitude é 20 cm contra 54 cm de Duda, então ela é mais regular. Também se aceita Duda, se o aluno justificar que ela tem o maior salto e a maior média."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Registre os seus resultados em uma das provas da olimpíada e calcule a sua média e a sua amplitude.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Confira se a média é a soma dividida pelo número de tentativas e a amplitude é o maior menos o menor."
+  }
+ ]
+}

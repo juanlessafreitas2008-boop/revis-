@@ -1,0 +1,163 @@
+{
+ "id": "e11-ferias-08",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Feira de sucata: custo, receita e lucro com função afim",
+ "resumo": "Simular uma feira de brinquedos de sucata e modelar custo, receita e lucro com funções do 1º grau.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13MAT302",
+  "EM13MAT401"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Numa barraca, o custo total tem uma parte fixa e uma parte que depende da quantidade produzida: C(x) = custo fixo + custo por unidade vezes x. A receita é R(x) = preço vezes x. O lucro é L(x) = R(x) - C(x). Todas são funções afins, cujo gráfico é uma reta. Exemplo: material fixo de R$ 20,00, custo de R$ 1,50 por brinquedo e preço de venda de R$ 4,00. Então L(x) = 4x - (20 + 1,5x) = 2,5x - 20. O lucro é zero quando x = 8: esse é o ponto de equilíbrio."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Feira de sucata da turma",
+   "itens": [
+    "Em grupos, cada equipe monta uma barraca de brinquedos feitos com sucata, como vai e vem de garrafa, bilboquê de copo ou porta-lápis de lata.",
+    "A equipe define o custo fixo (cola, tinta, fita), o custo de cada unidade e o preço de venda, e escreve as funções C(x), R(x) e L(x).",
+    "Com dinheiro de papel, as equipes compram umas das outras durante 15 minutos, e cada barraca anota quantas unidades vendeu.",
+    "Cada equipe calcula o lucro da feira e o ponto de equilíbrio e desenha os gráficos de receita e custo no mesmo plano cartesiano.",
+    "As equipes comparam: qual barraca lucrou mais e por quê? Mudar o preço ajudaria?",
+    "Sozinho ou em família: invente a sua barraca, monte as funções e simule vendas de 0 a 20 unidades em uma tabela."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Sucata limpa (garrafas, tampinhas, latas sem rebarba, copos)",
+    "Cola, fita e tinta",
+    "Dinheiro de papel",
+    "Papel quadriculado, régua e lápis"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Barraca do vai e vem",
+   "cab": [
+    "Item",
+    "Valor"
+   ],
+   "linhas": [
+    [
+     "Custo fixo (material comum)",
+     "R$ 20,00"
+    ],
+    [
+     "Custo por brinquedo",
+     "R$ 1,50"
+    ],
+    [
+     "Preço de venda",
+     "R$ 4,00"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o custo total para produzir 10 brinquedos na barraca do vai e vem?",
+   "alternativas": [
+    "R$ 15,00",
+    "R$ 30,00",
+    "R$ 35,00",
+    "R$ 40,00"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a receita com a venda de 10 brinquedos?",
+   "linha": true,
+   "resposta": "R$ 40,00 (4 x 10)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o lucro com a venda de 10 brinquedos?",
+   "alternativas": [
+    "R$ 5,00",
+    "R$ 40,00",
+    "R$ 25,00",
+    "-R$ 5,00"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual lei representa o lucro L(x) dessa barraca?",
+   "alternativas": [
+    "L(x) = 4x - 20",
+    "L(x) = 2,5x - 20",
+    "L(x) = 5,5x + 20",
+    "L(x) = 2,5x + 20"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos brinquedos a barraca precisa vender para não ter prejuízo nem lucro? Mostre a conta.",
+   "linhas": 2,
+   "resposta": "8 brinquedos (2,5x - 20 = 0, então x = 8)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No gráfico de L(x) = 2,5x - 20, o número 2,5 indica:",
+   "alternativas": [
+    "o lucro quando não se vende nada",
+    "o custo fixo da barraca",
+    "quanto o lucro aumenta a cada brinquedo vendido",
+    "o preço de venda"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Onde a reta de L(x) = 2,5x - 20 corta o eixo y?",
+   "alternativas": [
+    "No ponto (0, 20)",
+    "No ponto (8, 0)",
+    "No ponto (0, 2,5)",
+    "No ponto (0, -20)"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos brinquedos são necessários para ter um lucro de R$ 50,00?",
+   "linha": true,
+   "resposta": "28 brinquedos (2,5x - 20 = 50, então 2,5x = 70 e x = 28)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o preço subir para R$ 5,00, qual será a nova lei do lucro e qual o menor número de brinquedos para não ter prejuízo?",
+   "linhas": 3,
+   "resposta": "L(x) = 3,5x - 20. Como 20 / 3,5 é aproximadamente 5,7, são necessários 6 brinquedos (com 6, o lucro é R$ 1,00)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa promoção, o preço de R$ 4,00 teve 20% de desconto. Qual é o novo preço?",
+   "alternativas": [
+    "R$ 3,80",
+    "R$ 3,20",
+    "R$ 3,00",
+    "R$ 2,00"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Monte as funções de custo, receita e lucro da barraca que a sua equipe criou e calcule o ponto de equilíbrio.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se L(x) = (preço - custo por unidade) x - custo fixo e o cálculo do x que zera o lucro."
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "id": "e04-natal-07",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Balança de cabide: igualdades equilibradas",
+ "resumo": "A turma constrói uma balança de cabide e descobre números escondidos em igualdades, vendo que somar ou tirar o mesmo dos dois lados mantém o equilíbrio.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF04MA14",
+  "EF04MA15"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma igualdade é como uma balança em equilíbrio: o que está de um lado vale o mesmo que o outro. Exemplo: 8 + 4 = 12. Se colocarmos mais 3 dos dois lados, a igualdade continua: 8 + 4 + 3 = 12 + 3, porque os dois lados passam a valer 15. Se tirarmos o mesmo valor dos dois lados, ela também continua. Assim descobrimos números escondidos: em 9 + ? = 16, pensamos que número somado a 9 dá 16. A resposta é 7, porque 16 - 9 = 7."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Balança de cabide",
+   "itens": [
+    "Pendure um cabide em uma maçaneta ou varal e prenda um copinho plástico em cada ponta com barbante. Um adulto ajuda a fazer os furinhos nos copos.",
+    "Use objetos iguais como peso, por exemplo tampinhas do mesmo tamanho ou balas iguais embrulhadas. Confira: com 5 em cada copo, o cabide fica reto?",
+    "Uma pessoa coloca, escondido, alguns objetos em um saquinho e põe o saquinho em um copo com mais 3 objetos soltos. No outro copo, coloca 10 objetos.",
+    "A equipe descobre quantos objetos há no saquinho sem abrir: se a balança ficou reta, saquinho + 3 = 10. Depois, abram e confiram.",
+    "Testem a regra: com a balança reta, coloquem 2 objetos a mais em cada copo. Ela continua reta? E se tirarem 1 de cada lado?",
+    "Em grupo, cada equipe cria um desafio para a outra. Em família, revezem quem esconde os objetos."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Cabide",
+    "2 copinhos plásticos",
+    "Barbante",
+    "Tampinhas do mesmo tamanho ou balas iguais",
+    "Saquinho plástico pequeno",
+    "Caderno e lápis"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Desafios da balança reta",
+   "cab": [
+    "Desafio",
+    "Copo da esquerda",
+    "Copo da direita"
+   ],
+   "linhas": [
+    [
+     "A",
+     "saquinho + 3 objetos",
+     "10 objetos"
+    ],
+    [
+     "B",
+     "saquinho + 6 objetos",
+     "14 objetos"
+    ],
+    [
+     "C",
+     "2 saquinhos iguais",
+     "12 objetos"
+    ],
+    [
+     "D",
+     "7 objetos + 5 objetos",
+     "saquinho + 4 objetos"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos objetos há no saquinho do desafio A?",
+   "linha": true,
+   "resposta": "7 objetos (10 - 3 = 7)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No desafio B, quantos objetos há no saquinho?",
+   "alternativas": [
+    "6",
+    "8",
+    "20",
+    "14"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No desafio C, os dois saquinhos têm a mesma quantidade. Quantos objetos há em cada um?",
+   "alternativas": [
+    "6",
+    "12",
+    "24",
+    "10"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "No desafio D, quantos objetos há no saquinho?",
+   "linha": true,
+   "resposta": "8 objetos (7 + 5 = 12 e 12 - 4 = 8)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A balança está reta com 6 tampinhas de cada lado. Se colocarmos 4 tampinhas a mais em cada copo, o que acontece?",
+   "alternativas": [
+    "Pende para a esquerda",
+    "Pende para a direita",
+    "Continua reta",
+    "Cai do varal"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sabendo que 15 + 5 = 20, qual igualdade também é verdadeira?",
+   "alternativas": [
+    "15 + 5 + 3 = 20",
+    "15 + 5 = 20 + 3",
+    "15 + 3 = 20 + 5",
+    "15 + 5 + 3 = 20 + 3"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descubra o número que falta: 25 + ___ = 40",
+   "linha": true,
+   "resposta": "15"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descubra o número que falta: ___ - 12 = 30",
+   "linha": true,
+   "resposta": "42"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descubra o número que falta: 6 x ___ = 54",
+   "linha": true,
+   "resposta": "9"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número torna verdadeira a igualdade 48 : ___ = 8?",
+   "alternativas": [
+    "4",
+    "6",
+    "40",
+    "56"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A balança está reta com 9 tampinhas de cada lado. Lucas tirou 4 de um lado só. O que aconteceu? Como deixar a balança reta de novo sem colocar tampinhas?",
+   "linhas": 2,
+   "resposta": "A balança pendeu para o lado que ficou com 9. Para equilibrar, basta tirar 4 do outro lado também, deixando 5 e 5."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie um desafio de balança para um colega, com um saquinho escondido, e escreva a resposta.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: saquinho + 5 = 13, então o saquinho tem 8 objetos."
+  }
+ ]
+}

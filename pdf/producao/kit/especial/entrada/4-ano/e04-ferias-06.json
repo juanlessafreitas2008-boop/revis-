@@ -1,0 +1,156 @@
+{
+ "id": "e04-ferias-06",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "4º ano",
+ "materia": "Português",
+ "faixa": "Português · 4º ano",
+ "titulo": "Corrida ao dicionário: palavras das férias",
+ "resumo": "Procurar palavras das férias no dicionário em uma corrida entre equipes e escolher o sentido que combina com cada frase.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF04LP03",
+  "EF35LP12"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "No dicionário, as palavras estão em ordem alfabética. Primeiro olhamos a primeira letra; se ela for igual, olhamos a segunda, e assim por diante. No alto de cada página ficam as palavras-guia, que mostram a primeira e a última palavra daquela página. Os verbos aparecem no infinitivo: para achar \"mergulhei\", procuramos \"mergulhar\". Muitas palavras têm mais de um sentido, e escolhemos o que combina com a frase. Exemplo: em \"Comi uma manga madura\", manga é a fruta; em \"A manga da camisa rasgou\", é a parte da roupa que cobre o braço."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Corrida ao dicionário",
+   "itens": [
+    "Formem equipes de 3 ou 4, cada uma com um dicionário. Em casa, use o dicionário da família ou um dicionário digital com a ajuda de um adulto.",
+    "Quem coordena lê uma frase sobre as férias com uma palavra destacada, por exemplo: \"Deitei na rede para ler\".",
+    "Ao sinal, as equipes procuram a palavra. Ganha 1 ponto a equipe que achar primeiro e ler em voz alta o sentido que combina com a frase.",
+    "Rodada da ordem alfabética: cada equipe recebe cartões com palavras das férias e precisa colocá-los em ordem antes das outras.",
+    "Sozinho, escolha 10 palavras de um livro ou gibi, procure cada uma no dicionário e marque o tempo. No dia seguinte, tente ser mais rápido.",
+    "Para terminar, cada um escreve um minidicionário das férias com 5 palavras, o sentido de cada uma e um desenho."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Dicionários (um por equipe)",
+    "Cartões de papel com palavras",
+    "Relógio para marcar o tempo",
+    "Folhas para o minidicionário"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Alguns verbetes resumidos",
+   "cab": [
+    "Palavra",
+    "Sentido 1",
+    "Sentido 2"
+   ],
+   "linhas": [
+    [
+     "manga",
+     "Fruta de polpa amarela e caroço grande",
+     "Parte da roupa que cobre o braço"
+    ],
+    [
+     "rede",
+     "Tecido de malha pendurado pelas pontas, usado para deitar",
+     "Malha de fios usada para pescar"
+    ],
+    [
+     "banco",
+     "Assento para uma ou mais pessoas",
+     "Lugar onde as pessoas guardam e movimentam dinheiro"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas palavras aparece primeiro no dicionário?",
+   "alternativas": [
+    "praia",
+    "bola",
+    "sol",
+    "areia"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Coloque em ordem alfabética: pipa, peteca, picolé, piscina.",
+   "linha": true,
+   "resposta": "Peteca, picolé, pipa, piscina."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para encontrar a palavra \"mergulhei\" no dicionário, procuramos:",
+   "alternativas": [
+    "mergulho",
+    "mergulhar",
+    "mergulhou",
+    "mergulhado"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "E para encontrar \"corremos\", que palavra procuramos?",
+   "linha": true,
+   "resposta": "Correr."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em \"Deitei na rede para ler\", qual é o sentido de rede?",
+   "alternativas": [
+    "Malha de fios usada para pescar",
+    "Lugar onde se guarda dinheiro",
+    "Tecido de malha pendurado pelas pontas, usado para deitar",
+    "Parte da roupa"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em \"A manga da minha blusa molhou na piscina\", manga quer dizer o quê?",
+   "linha": true,
+   "resposta": "A parte da roupa que cobre o braço."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em \"Sentamos no banco da praça para tomar sorvete\", banco é:",
+   "alternativas": [
+    "um assento",
+    "um lugar que guarda dinheiro",
+    "uma fruta",
+    "um tipo de rede"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma frase em que a palavra \"banco\" tenha o sentido de lugar onde se guarda dinheiro.",
+   "linhas": 2,
+   "resposta": "Exemplo: Minha tia foi ao banco pagar uma conta."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que servem as palavras-guia no alto da página do dicionário?",
+   "alternativas": [
+    "Para enfeitar a página",
+    "Para mostrar o significado das palavras",
+    "Para indicar quantas páginas o livro tem",
+    "Para mostrar a primeira e a última palavra daquela página"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Você ficou em dúvida se escreve \"pescina\" ou \"piscina\". Como o dicionário pode ajudar?",
+   "linhas": 2,
+   "resposta": "Procurando a palavra no dicionário: só a forma certa, piscina, vai aparecer."
+  }
+ ]
+}

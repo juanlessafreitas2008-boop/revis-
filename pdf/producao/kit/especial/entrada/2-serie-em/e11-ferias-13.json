@@ -1,0 +1,152 @@
+{
+ "id": "e11-ferias-13",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Física: corrida, queda e o teste do reflexo com régua",
+ "resumo": "Medir velocidades em corridas curtas e calcular o tempo de reação com a queda de uma régua, usando a física dos movimentos.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EM13CNT204",
+  "EM13CNT301"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A velocidade média é v = distância / tempo. Para passar de m/s para km/h, multiplica-se por 3,6. Exemplo: correr 20 m em 4 s dá 5 m/s, isto é, 18 km/h. Na queda livre, desprezando a resistência do ar, todos os corpos caem com a mesma aceleração, a da gravidade, g, perto de 10 m/s². A distância percorrida a partir do repouso é d = g t² / 2. Por isso dá para medir o tempo de reação de alguém pelo quanto uma régua cai antes de ser agarrada: t = raiz quadrada de 2d / g. Se a régua caiu 20 cm (0,2 m), t = 0,2 s."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Olimpíada da física em movimento",
+   "itens": [
+    "Façam as provas em pátio, quadra ou rua de lazer fechada, longe de carros. Marquem no chão uma pista de 20 m com giz ou barbante.",
+    "Prova 1, corrida: cada participante corre os 20 m enquanto um colega cronometra. Anotem o tempo e calculem a velocidade em m/s e em km/h.",
+    "Prova 2, reflexo: uma pessoa segura uma régua de 30 cm pela ponta, na vertical. A outra deixa os dedos abertos na marca do zero, sem encostar.",
+    "Sem avisar, a primeira pessoa solta a régua, e a outra fecha os dedos para pegá-la. Anotem quantos centímetros a régua caiu e calculem o tempo de reação.",
+    "Cada pessoa faz 3 tentativas de cada prova e usa a média. Em grupo, montem um quadro com os resultados de todos. Sozinho ou em família, faça as provas com alguém da casa."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Régua de 30 cm",
+    "Relógio ou celular com cronômetro",
+    "Giz ou barbante para marcar a pista",
+    "Fita métrica ou trena",
+    "Papel e calculadora"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Tempo de reação pela queda da régua (g = 10 m/s²)",
+   "cab": [
+    "Distância que a régua caiu",
+    "Tempo de reação"
+   ],
+   "linhas": [
+    [
+     "5 cm",
+     "0,1 s"
+    ],
+    [
+     "20 cm",
+     "0,2 s"
+    ],
+    [
+     "45 cm",
+     "0,3 s"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa correu 20 m em 4 s. Qual foi a velocidade média?",
+   "alternativas": [
+    "4 m/s",
+    "5 m/s",
+    "20 m/s",
+    "80 m/s"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Converta 5 m/s para km/h.",
+   "linha": true,
+   "resposta": "18 km/h (5 x 3,6)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Outra pessoa correu os 20 m em 5 s. Qual a velocidade em m/s e em km/h?",
+   "linhas": 2,
+   "resposta": "4 m/s e 14,4 km/h (20 / 5 = 4; 4 x 3,6 = 14,4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na queda livre, desprezando a resistência do ar, uma bola pesada e uma bola leve soltas da mesma altura:",
+   "alternativas": [
+    "a pesada chega bem antes",
+    "a leve chega bem antes",
+    "chegam juntas ao chão",
+    "nenhuma das duas acelera"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A régua caiu 45 cm antes de ser agarrada. Pela tabela, qual foi o tempo de reação?",
+   "alternativas": [
+    "0,1 s",
+    "0,2 s",
+    "0,45 s",
+    "0,3 s"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando d = g t² / 2 com g = 10 m/s², calcule o tempo para uma bolinha cair 1,25 m a partir do repouso.",
+   "linhas": 2,
+   "resposta": "0,5 s (1,25 = 5 t², então t² = 0,25 e t = 0,5 s)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a distância de queda da régua não cresce na mesma proporção que o tempo?",
+   "alternativas": [
+    "Porque a régua cai com velocidade constante",
+    "Porque a régua acelera: a distância cresce com o quadrado do tempo",
+    "Porque a régua fica mais leve durante a queda",
+    "Porque o ar empurra a régua para cima com força cada vez maior"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que cada pessoa deve fazer 3 tentativas e usar a média?",
+   "alternativas": [
+    "Para diminuir o efeito de erros e variações em uma única medida",
+    "Para cansar os participantes",
+    "Porque a régua só funciona na terceira vez",
+    "Para aumentar a velocidade da régua"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um motorista leva 0,3 s para reagir. Se o carro está a 20 m/s, quantos metros ele anda antes de começar a frear?",
+   "linhas": 2,
+   "resposta": "6 metros (20 m/s x 0,3 s = 6 m)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Compare os seus resultados com os de um colega ou familiar e explique quais fatores podem ter influenciado o tempo de reação.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se citar atenção, cansaço, distração, prática e posição dos dedos."
+  }
+ ]
+}

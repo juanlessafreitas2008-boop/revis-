@@ -1,0 +1,163 @@
+{
+ "id": "e03-carnaval-01",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Carnaval",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Batucada dos padrões: ritmo e sequências",
+ "resumo": "Criar padrões de ritmo com palmas e instrumentos simples e descobrir a regra de sequências numéricas.",
+ "tipo": "explicacao",
+ "duracao": "40 min",
+ "bncc": [
+  "EF03MA10"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma sequência tem um padrão quando algo se repete ou muda sempre do mesmo jeito. No ritmo, podemos repetir palmas e batidas: palma, palma, tambor, palma, palma, tambor. Nos números, a regra pode ser somar ou tirar sempre o mesmo valor. Exemplo: 3, 6, 9, 12, 15. A regra é somar 3, então o próximo número é 18. Outro exemplo: 50, 45, 40, 35. A regra é tirar 5, e o próximo é 30. Para descobrir a regra, olhe a diferença entre um número e o seguinte."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Batucada dos padrões",
+   "itens": [
+    "Façam instrumentos simples: uma caixa ou um pote grande vira tambor, e um pote com tampa e grãos de arroz vira chocalho. Palmas e pés também valem.",
+    "Um mestre de bateria inventa um padrão curto com palmas, tambor e chocalho e toca 3 vezes.",
+    "Todos repetem o padrão e depois tentam continuar sem ajuda.",
+    "Registrem o padrão no papel com letras: P para palma, T para tambor e C para chocalho.",
+    "Agora a batucada conta: a turma fala uma sequência no ritmo (5, 10, 15, 20...), com uma palma a cada número. Quem errar vira o próximo mestre de bateria.",
+    "Em grupo: cada equipe cria um padrão e as outras descobrem a regra. Em família: cada pessoa inventa um padrão e os outros repetem. Sozinho: registre 3 padrões no papel e continue cada um."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Caixas ou potes grandes para os tambores",
+    "Pote com tampa e grãos de arroz ou feijão",
+    "Fita adesiva",
+    "Papel e lápis"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Padrão da batucada",
+   "cab": [
+    "Batida",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "linhas": [
+    [
+     "Som",
+     "P",
+     "P",
+     "T",
+     "P",
+     "P",
+     "T",
+     "P",
+     "P"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Continuando o padrão do quadro, qual será a 9ª batida?",
+   "alternativas": [
+    "P (palma)",
+    "T (tambor)",
+    "C (chocalho)",
+    "Silêncio"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas palmas há nas 9 primeiras batidas desse padrão?",
+   "linha": true,
+   "resposta": "6 palmas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Continue a sequência: 4, 8, 12, 16, ___, ___",
+   "linha": true,
+   "resposta": "20 e 24 (a regra é somar 4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a regra da sequência 10, 20, 30, 40?",
+   "alternativas": [
+    "Somar 10",
+    "Somar 1",
+    "Tirar 10",
+    "Somar 20"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número falta na sequência 35, 30, ___, 20, 15?",
+   "alternativas": [
+    "22",
+    "25",
+    "27",
+    "40"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na sequência 7, 10, 13, 16, qual é a regra e qual é o próximo número?",
+   "linha": true,
+   "resposta": "A regra é somar 3. O próximo número é 19."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num bloco, um folião com bandeira aparece nas posições 5, 10, 15, 20, e assim por diante. Em que posição está o 6º folião com bandeira?",
+   "alternativas": [
+    "25",
+    "35",
+    "60",
+    "30"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num colar de carnaval, as contas seguem o padrão: azul, amarela, amarela, azul, amarela, amarela... Qual é a cor da 10ª conta?",
+   "alternativas": [
+    "Azul",
+    "Amarela",
+    "Verde",
+    "Vermelha"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descubra o número errado na sequência 2, 4, 6, 9, 10, 12 e corrija.",
+   "linha": true,
+   "resposta": "O 9 está errado. Deveria ser 8, porque a regra é somar 2."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na sequência 100, 90, 80, 70..., qual é o 6º número?",
+   "linha": true,
+   "resposta": "50 (100, 90, 80, 70, 60, 50)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie um padrão de batucada com P, T e C e escreva as 9 primeiras batidas.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. As batidas devem repetir sempre o mesmo grupo de sons."
+  }
+ ]
+}

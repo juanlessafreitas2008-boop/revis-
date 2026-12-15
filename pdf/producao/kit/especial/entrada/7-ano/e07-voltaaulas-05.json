@@ -1,0 +1,158 @@
+{
+ "id": "e07-voltaaulas-05",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Volta às aulas",
+ "serie": "7º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 7º ano",
+ "titulo": "Jogo de cartas do contágio: vacina em dia",
+ "resumo": "Simular com cartas como uma doença se espalha numa turma e entender por que a vacinação protege cada pessoa e a comunidade.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF07CI10"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A VACINA contém o causador de uma doença enfraquecido ou inativado, ou apenas partes dele. Em contato com a vacina, o sistema imunitário produz anticorpos e guarda uma \"memória\" de defesa. Se a pessoa encontrar o causador da doença depois, o corpo reage rápido. Quando muitas pessoas estão vacinadas, a doença circula menos e protege também quem não pode tomar certas vacinas, como bebês muito pequenos. Isso se chama imunidade coletiva. Exemplo: a varíola foi eliminada do mundo graças à vacinação."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Jogo de cartas do contágio",
+   "itens": [
+    "Recortem 20 cartões. Escrevam V (vacinado) em alguns e N (não vacinado) nos outros. Num deles, desenhem um círculo vermelho: é a pessoa que começa doente.",
+    "Rodada 1: usem só 4 cartões V. Os jogadores sentam em roda e cada um tira um cartão sem mostrar.",
+    "A pessoa doente se revela. A doença passa para os vizinhos dos dois lados que forem N. Cada novo doente também passa para os seus vizinhos N, até não haver mais para quem passar. Contem quantos adoeceram.",
+    "Rodada 2: repitam com 16 cartões V e comparem os resultados.",
+    "Em casa, faça o jogo sozinho ou com a família, espalhando os cartões virados numa fileira sobre a mesa e usando feijões para marcar quem adoeceu.",
+    "Conversem sobre o que mudou entre as rodadas."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel para 20 cartões",
+    "Lápis e caneta vermelha",
+    "Feijões ou tampinhas para marcar",
+    "Caderno para anotar os resultados"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Resultado de uma turma (exemplo)",
+   "cab": [
+    "Rodada",
+    "Vacinados",
+    "Adoeceram"
+   ],
+   "linhas": [
+    [
+     "1",
+     "4 de 20",
+     "14"
+    ],
+    [
+     "2",
+     "16 de 20",
+     "2"
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Um pouco de história",
+   "paragrafos": [
+    "Em 1796, o médico inglês Edward Jenner desenvolveu a primeira vacina, contra a varíola. Depois de muitas campanhas de vacinação pelo mundo, a varíola foi declarada erradicada em 1980.",
+    "No Brasil, o Programa Nacional de Imunizações (PNI), criado em 1973, organiza a vacinação gratuita pelo SUS. As vacinas tomadas ficam registradas na caderneta de vacinação."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que a vacina estimula no organismo?",
+   "alternativas": [
+    "A produção de defesas, como os anticorpos",
+    "O aumento da febre por vários dias",
+    "A eliminação de todos os micróbios do corpo",
+    "O crescimento dos ossos"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem desenvolveu a primeira vacina, contra a varíola, em 1796?",
+   "alternativas": [
+    "Louis Pasteur",
+    "Oswaldo Cruz",
+    "Edward Jenner",
+    "Isaac Newton"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual doença foi erradicada do mundo graças à vacinação?",
+   "linha": true,
+   "resposta": "A varíola."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na rodada 2 da tabela, que porcentagem da turma estava vacinada?",
+   "linha": true,
+   "resposta": "80% (16 de 20)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual rodada menos pessoas adoeceram?",
+   "alternativas": [
+    "Na rodada 1, com 4 vacinados",
+    "Nas duas, igualmente",
+    "Na rodada 2, com 16 vacinados",
+    "Em nenhuma"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique, com suas palavras, o que é imunidade coletiva.",
+   "linhas": 2,
+   "resposta": "Quando a maioria das pessoas está vacinada, a doença tem poucos caminhos para se espalhar e acaba protegendo também quem não está vacinado."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem é protegido indiretamente quando a maioria da turma está vacinada?",
+   "alternativas": [
+    "Ninguém além dos vacinados",
+    "Só os professores",
+    "Só quem já teve a doença",
+    "Pessoas que não podem tomar certas vacinas, como bebês muito pequenos"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Onde ficam registradas as vacinas que uma pessoa tomou?",
+   "alternativas": [
+    "Na caderneta de vacinação",
+    "No boletim escolar",
+    "Na certidão de nascimento",
+    "No documento de identidade"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que é bom conferir a caderneta de vacinação na volta às aulas?",
+   "linha": true,
+   "resposta": "Para ver se alguma vacina está atrasada e tomá-la, protegendo a si e aos colegas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva um aviso curto para o mural da escola lembrando as famílias de conferir a vacinação.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: Volta às aulas é hora de conferir a caderneta! Vacina em dia protege você e a turma toda."
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "id": "e03-anonovo-01",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Ano Novo",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Reta numérica no chão: contagem regressiva aos pulos",
+ "resumo": "Pular numa reta numérica desenhada no chão para fazer contagens regressivas, descobrir regras de sequências e somar e subtrair com deslocamentos.",
+ "tipo": "explicacao",
+ "duracao": "40 min",
+ "bncc": [
+  "EF03MA04",
+  "EF03MA10"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A reta numérica é uma linha com os números em ordem, sempre com a mesma distância entre eles. Andar para a direita aumenta o número, como numa adição. Andar para a esquerda diminui o número, como numa subtração. Exemplo: estou no 10 e pulo 3 casas para a esquerda: chego ao 7, porque 10 - 3 = 7. Na contagem regressiva do Ano Novo, voltamos de 1 em 1: 10, 9, 8... até 0. Também dá para voltar de 2 em 2: 20, 18, 16, 14..."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Contagem regressiva aos pulos",
+   "itens": [
+    "Com fita crepe ou giz, faça no chão uma reta com os números de 0 a 20, com um passo de distância entre eles. Em casa, pode ser numa tira longa de papel, com uma tampinha andando.",
+    "Uma criança começa no 20. A turma sorteia uma regra: voltar de 1 em 1, de 2 em 2 ou de 5 em 5.",
+    "A criança pula para trás seguindo a regra, e todos falam os números em voz alta até chegar ao zero. Na chegada, todos dizem juntos: Feliz Ano Novo!",
+    "Em grupo, as equipes inventam sequências com números faltando para a outra equipe completar, pulando na reta. Sozinho ou em família, escreva as sequências no caderno e confira andando com a tampinha.",
+    "Registrem cada sequência e a regra usada."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Fita crepe ou giz",
+    "Tira de papel longa (para fazer em casa)",
+    "Tampinha",
+    "Papel e lápis"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Sequências da contagem regressiva",
+   "cab": [
+    "Regra",
+    "Sequência"
+   ],
+   "linhas": [
+    [
+     "Voltar de 1 em 1",
+     "10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0"
+    ],
+    [
+     "Voltar de 2 em 2",
+     "20, 18, 16, 14, 12, 10, 8, 6, 4, 2, 0"
+    ],
+    [
+     "Voltar de 5 em 5",
+     "20, 15, 10, 5, 0"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 20, 18, 16, ___, ___, 10",
+   "linha": true,
+   "resposta": "14 e 12"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a regra da sequência 30, 25, 20, 15?",
+   "alternativas": [
+    "Voltar de 2 em 2",
+    "Voltar de 5 em 5",
+    "Avançar de 5 em 5",
+    "Voltar de 10 em 10"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na reta, estou no 12 e pulo 4 casas para a esquerda. Onde chego?",
+   "alternativas": [
+    "16",
+    "4",
+    "8",
+    "7"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Estou no 6 e ando 7 casas para a direita. Onde chego?",
+   "linha": true,
+   "resposta": "13 (6 + 7 = 13)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número vem depois na sequência 50, 40, 30, ___?",
+   "alternativas": [
+    "20",
+    "25",
+    "35",
+    "10"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa contagem regressiva de 3 em 3, começando no 15, quais números são falados?",
+   "alternativas": [
+    "15, 13, 11, 9, 7",
+    "15, 10, 5, 0",
+    "15, 14, 13, 12, 11",
+    "15, 12, 9, 6, 3, 0"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que andar para a esquerda na reta numérica é como fazer uma subtração.",
+   "linhas": 2,
+   "resposta": "Porque os números ficam menores: cada casa para a esquerda tira 1 do número."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete a sequência com a regra avançar de 4 em 4: 0, 4, 8, ___, ___",
+   "linha": true,
+   "resposta": "12 e 16"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual conta tem o mesmo resultado que 10 - 3?",
+   "alternativas": [
+    "9 - 3",
+    "12 - 5",
+    "15 - 10",
+    "4 + 4"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma contagem regressiva começa no 60 e volta de 10 em 10 até o 0. Quantos números são falados, contando o 60 e o 0?",
+   "linha": true,
+   "resposta": "7 números: 60, 50, 40, 30, 20, 10 e 0."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente uma contagem regressiva com uma regra diferente das da tabela. Escreva a regra e a sequência.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: voltar de 4 em 4: 20, 16, 12, 8, 4, 0."
+  }
+ ]
+}

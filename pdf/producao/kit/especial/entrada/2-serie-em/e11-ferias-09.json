@@ -1,0 +1,185 @@
+{
+ "id": "e11-ferias-09",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Química: oficina de reciclagem e o teste da densidade",
+ "resumo": "Identificar tipos de plástico pelos símbolos de reciclagem e separar amostras com um teste de densidade na água.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EM13CNT307",
+  "EM13CNT104"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Plásticos são polímeros: moléculas enormes formadas pela repetição de muitas unidades menores, os monômeros. Existem vários tipos, e cada um é reciclado de um jeito. Por isso, as embalagens trazem um triângulo com um número de 1 a 7 que identifica o plástico. Uma propriedade que ajuda a separar os tipos é a densidade, d = m / V. Materiais menos densos que a água (cerca de 1 g/cm³) flutuam, e os mais densos afundam. Exemplo: uma amostra de 4,5 g e 5 cm³ tem d = 4,5 / 5 = 0,9 g/cm³ e flutua."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Oficina de reciclagem dos plásticos",
+   "itens": [
+    "Juntem embalagens plásticas limpas e secas de casa: garrafas, potes, tampas, sacolas e copos descartáveis.",
+    "Procurem o triângulo de reciclagem com o número em cada embalagem e organizem as peças por número em uma tabela.",
+    "Com ajuda de um adulto, cortem um pedaço pequeno de cada embalagem, sem tinta nem rótulo.",
+    "Coloquem cada pedaço em um pote com água, empurrem para o fundo com um palito para soltar bolhas de ar e anotem se ele flutua ou afunda.",
+    "Comparem os resultados com o quadro abaixo e, no fim, usem as embalagens para criar um objeto útil, como vaso, porta-lápis ou organizador.",
+    "Em grupo, cada equipe testa um conjunto de embalagens e a turma monta um painel único. Sozinho ou em família, faça o teste na pia da cozinha."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Embalagens plásticas limpas",
+    "Tesoura (uso com adulto)",
+    "Pote transparente com água",
+    "Palito de churrasco sem ponta ou colher",
+    "Papel e lápis para a tabela"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Códigos de identificação dos plásticos",
+   "cab": [
+    "Código",
+    "Sigla e nome",
+    "Exemplo de uso",
+    "Na água"
+   ],
+   "linhas": [
+    [
+     "1",
+     "PET, poli(tereftalato de etileno)",
+     "Garrafas de bebidas",
+     "Afunda"
+    ],
+    [
+     "2",
+     "PEAD, polietileno de alta densidade",
+     "Frascos de produtos de limpeza",
+     "Flutua"
+    ],
+    [
+     "3",
+     "PVC, poli(cloreto de vinila)",
+     "Canos e tubos",
+     "Afunda"
+    ],
+    [
+     "4",
+     "PEBD, polietileno de baixa densidade",
+     "Sacolas e filmes plásticos",
+     "Flutua"
+    ],
+    [
+     "5",
+     "PP, polipropileno",
+     "Potes e tampas",
+     "Flutua"
+    ],
+    [
+     "6",
+     "PS, poliestireno",
+     "Copos descartáveis rígidos",
+     "Afunda (o isopor, que tem ar dentro, flutua)"
+    ],
+    [
+     "7",
+     "Outros",
+     "Misturas de plásticos",
+     "Varia"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que são os polímeros?",
+   "alternativas": [
+    "Moléculas pequenas formadas por um só átomo",
+    "Moléculas enormes formadas pela repetição de unidades menores",
+    "Misturas de água e sal",
+    "Metais leves usados em embalagens"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que serve o número dentro do triângulo de reciclagem?",
+   "alternativas": [
+    "Para indicar o preço da embalagem",
+    "Para indicar quantas vezes a embalagem já foi reciclada",
+    "Para identificar o tipo de plástico",
+    "Para mostrar a validade do produto"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma amostra de plástico tem massa de 2,76 g e volume de 2,0 cm³. Calcule a densidade e diga se ela flutua ou afunda na água.",
+   "linhas": 2,
+   "resposta": "1,38 g/cm³ (2,76 / 2,0). Afunda, pois é mais densa que a água."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma amostra tem 1,8 g e 2,0 cm³. Qual a densidade? Pelo quadro, ela pode ser de PET ou de PP?",
+   "linhas": 2,
+   "resposta": "0,9 g/cm³ (1,8 / 2,0). Como flutua, pode ser de PP, e não de PET, que afunda."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma tampa e uma garrafa PET foram para a água. A tampa flutuou e o pedaço da garrafa afundou. Isso mostra que:",
+   "alternativas": [
+    "os dois materiais têm a mesma densidade",
+    "a tampa é mais densa que a água",
+    "o PET é menos denso que a água",
+    "a tampa e a garrafa são de plásticos diferentes, com densidades diferentes"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que se deve empurrar a amostra para o fundo e soltar as bolhas de ar antes de observar?",
+   "alternativas": [
+    "Porque bolhas de ar presas podem fazer uma amostra densa flutuar",
+    "Para o plástico derreter",
+    "Para a água ficar mais densa",
+    "Para mudar o tipo do plástico"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O isopor é feito de poliestireno, que afunda na água quando é rígido. Por que o isopor flutua?",
+   "linhas": 2,
+   "resposta": "Porque o isopor tem muito ar preso dentro dele, o que deixa a densidade do objeto como um todo menor que a da água."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que é importante separar os tipos de plástico antes da reciclagem?",
+   "linhas": 2,
+   "resposta": "Porque cada tipo tem propriedades diferentes e é reciclado de forma diferente. Misturados, eles dão um material de pior qualidade."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual atitude ajuda mais a reduzir o lixo plástico?",
+   "alternativas": [
+    "Queimar o lixo no quintal",
+    "Jogar as embalagens em terrenos vazios",
+    "Reduzir o uso de descartáveis e separar o que for reciclável",
+    "Misturar o plástico com restos de comida"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descreva o objeto útil que você criaria com as embalagens testadas e diga quais plásticos usaria.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se a relação entre o objeto e as propriedades do plástico escolhido (rigidez, transparência, flutuação)."
+  }
+ ]
+}

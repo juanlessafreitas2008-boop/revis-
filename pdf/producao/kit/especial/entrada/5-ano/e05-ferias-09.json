@@ -1,0 +1,177 @@
+{
+ "id": "e05-ferias-09",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Feira de trocas com descontos em porcentagem",
+ "resumo": "Montar uma feira de trocas com dinheiro de papel e calcular descontos de 10%, 25%, 50% e 75%.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EF05MA06"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Porcentagem é uma forma de mostrar partes de 100. 100% é o inteiro, 50% é a metade, 25% é a quarta parte, 75% são três quartos e 10% é a décima parte. Exemplo: um jogo usado custa 40 reais na feira. Com 25% de desconto, tiramos a quarta parte do preço: 40 ÷ 4 = 10. O desconto é de 10 reais, e o jogo passa a custar 30 reais."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Feira de trocas da turma",
+   "itens": [
+    "Cada pessoa traz um brinquedo, livro ou jogo de que não precisa mais, ou desenha um objeto em um cartão. Ninguém é obrigado a trazer objeto de verdade.",
+    "Façam dinheiro de papel: cada jogador recebe 100 reais de brincadeira, em notas de 10, 20 e 50.",
+    "Cada vendedor escreve uma etiqueta com o preço e um desconto: 10%, 25%, 50% ou 75%.",
+    "Para comprar, o comprador calcula o preço com desconto de cabeça ou no papel. O vendedor confere. Se a conta estiver errada, tenta de novo.",
+    "Em grupo: metade da turma vende e metade compra, depois troca. Em família: montem uma lojinha de mentira na mesa com objetos da casa, e cada pessoa calcula um desconto.",
+    "No fim, cada um conta quanto dinheiro de papel sobrou."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel para as notas e as etiquetas",
+    "Tesoura sem ponta",
+    "Lápis",
+    "Objetos para a feira ou cartões desenhados",
+    "Calculadora para conferir (opcional)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Etiquetas da feira",
+   "cab": [
+    "Objeto",
+    "Preço",
+    "Desconto"
+   ],
+   "linhas": [
+    [
+     "Quebra-cabeça",
+     "20 reais",
+     "50%"
+    ],
+    [
+     "Livro de histórias",
+     "16 reais",
+     "25%"
+    ],
+    [
+     "Bola",
+     "30 reais",
+     "10%"
+    ],
+    [
+     "Jogo de cartas",
+     "12 reais",
+     "75%"
+    ],
+    [
+     "Carrinho",
+     "40 reais",
+     "25%"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "50% é o mesmo que:",
+   "alternativas": [
+    "a décima parte",
+    "a quarta parte",
+    "a metade",
+    "o inteiro"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto custa o quebra-cabeça com o desconto?",
+   "linha": true,
+   "resposta": "10 reais (metade de 20)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o preço do livro de histórias com 25% de desconto?",
+   "alternativas": [
+    "4 reais",
+    "12 reais",
+    "14 reais",
+    "20 reais"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 10% de 30 reais? Qual é o preço da bola com o desconto?",
+   "linha": true,
+   "resposta": "10% de 30 reais são 3 reais. A bola custa 27 reais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o preço do jogo de cartas com 75% de desconto?",
+   "alternativas": [
+    "3 reais",
+    "9 reais",
+    "6 reais",
+    "4 reais"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "25% corresponde a qual fração?",
+   "alternativas": [
+    "1/2",
+    "1/10",
+    "3/4",
+    "1/4"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Rafa tinha 100 reais de papel e comprou o carrinho e o livro de histórias com desconto. Quanto sobrou?",
+   "linha": true,
+   "resposta": "58 reais (100 - 30 - 12 = 58)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma turma de 40 alunos, 75% levaram algo para a feira. Quantos alunos levaram?",
+   "alternativas": [
+    "10",
+    "20",
+    "30",
+    "35"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Gabi disse que 10% de desconto em um objeto de 50 reais é um desconto de 10 reais. Ela acertou? Explique.",
+   "linhas": 2,
+   "resposta": "Não. 10% é a décima parte: 50 ÷ 10 = 5. O desconto é de 5 reais, e o objeto passa a custar 45 reais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um objeto de 60 reais com 100% de desconto custa:",
+   "alternativas": [
+    "60 reais",
+    "nada, fica de graça",
+    "30 reais",
+    "6 reais"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie uma etiqueta para um objeto da feira, com preço e desconto, e calcule o novo preço.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: pião, 8 reais, 50% de desconto: novo preço 4 reais."
+  }
+ ]
+}

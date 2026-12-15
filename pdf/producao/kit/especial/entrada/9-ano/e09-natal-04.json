@@ -1,0 +1,168 @@
+{
+ "id": "e09-natal-04",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Árvore de enfeites com prismas e cilindros",
+ "resumo": "A turma monta uma árvore de Natal com caixas e rolos de sucata, calcula o volume de prismas e cilindros e desenha as vistas dos enfeites.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EF09MA19",
+  "EF09MA17"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O volume de um prisma é a área da base vezes a altura. No cilindro, a base é um círculo, então o volume é V = π × r² × h. Exemplo: uma caixinha em forma de cubo com aresta de 6 cm tem volume 6 × 6 × 6 = 216 cm³. Um rolo de papel com raio de 3 cm e altura de 10 cm tem volume 3,14 × 9 × 10 = 282,6 cm³ (usando π = 3,14). As vistas ortogonais mostram um objeto visto de frente, de cima e de lado: o cilindro em pé, visto de cima, é um círculo."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Árvore de enfeites com sólidos geométricos",
+   "itens": [
+    "Juntem caixas de remédio, de creme dental e de leite (prismas) e rolos de papel (cilindros). Em casa, procure essas embalagens vazias com a família.",
+    "Meçam cada embalagem com régua (comprimento, largura, altura ou raio e altura) e calculem o volume. Escrevam o valor numa etiqueta presa ao enfeite.",
+    "Encapem as embalagens com papel colorido ou jornal pintado para virarem enfeites.",
+    "Montem a árvore: empilhem as caixas em degraus, com mais caixas embaixo e menos em cima, ou pendurem os enfeites num galho seco preso num vaso com areia.",
+    "Cada pessoa escolhe um enfeite e desenha suas vistas de frente, de cima e de lado numa folha. Exponham os desenhos ao lado da árvore."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Caixas e rolos de papel vazios",
+    "Régua",
+    "Papel colorido, jornal ou revista",
+    "Cola, fita adesiva e barbante",
+    "Lápis e calculadora",
+    "Galho seco e vaso com areia (opcional)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Fórmulas de volume",
+   "cab": [
+    "Sólido",
+    "Volume"
+   ],
+   "linhas": [
+    [
+     "Paralelepípedo",
+     "comprimento × largura × altura"
+    ],
+    [
+     "Cubo",
+     "aresta × aresta × aresta"
+    ],
+    [
+     "Prisma qualquer",
+     "área da base × altura"
+    ],
+    [
+     "Cilindro",
+     "π × raio² × altura"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa de remédio tem 8 cm de comprimento, 5 cm de largura e 3 cm de altura. Qual é o seu volume?",
+   "linha": true,
+   "resposta": "120 cm³ (8 × 5 × 3)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixinha em forma de cubo tem aresta de 4 cm. Qual é o volume?",
+   "alternativas": [
+    "16 cm³",
+    "48 cm³",
+    "64 cm³",
+    "12 cm³"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um rolo de papel tem raio de 2 cm e altura de 10 cm. Usando π = 3,14, qual é o volume?",
+   "alternativas": [
+    "62,8 cm³",
+    "125,6 cm³",
+    "251,2 cm³",
+    "40 cm³"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um enfeite é um prisma de base triangular. A base é um triângulo retângulo com catetos de 6 cm e 8 cm, e a altura do prisma é 10 cm. Qual é o volume?",
+   "linha": true,
+   "resposta": "240 cm³ (área da base: 6 × 8 ÷ 2 = 24 cm²; 24 × 10 = 240)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma lata cilíndrica tem raio de 5 cm e altura de 12 cm. Usando π = 3,14, quantos litros ela comporta, aproximadamente? (1 litro = 1 000 cm³)",
+   "alternativas": [
+    "0,942 litro",
+    "9,42 litros",
+    "94,2 litros",
+    "0,0942 litro"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um rolo de papel em pé, visto de cima, aparece como:",
+   "alternativas": [
+    "um retângulo",
+    "um triângulo",
+    "um círculo",
+    "um quadrado"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O mesmo rolo em pé, visto de frente, aparece como:",
+   "alternativas": [
+    "um círculo",
+    "um retângulo",
+    "um triângulo",
+    "um losango"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A árvore tem 4 andares de cubos com 5 cm de aresta: 4 cubos embaixo, depois 3, depois 2 e 1 no topo. Qual é o volume total da árvore?",
+   "linha": true,
+   "resposta": "1 250 cm³ (10 cubos × 125 cm³)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se dobrarmos o raio de um cilindro e mantivermos a altura, o volume fica:",
+   "alternativas": [
+    "2 vezes maior",
+    "3 vezes maior",
+    "4 vezes maior",
+    "igual"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa de presente tem base quadrada de 10 cm de lado e deve ter volume de 1 500 cm³. Qual deve ser a altura?",
+   "linha": true,
+   "resposta": "15 cm (1 500 ÷ 100)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente um enfeite formado por dois sólidos (um prisma e um cilindro), dê medidas a eles e calcule o volume total.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se o volume de cada sólido calculado com a fórmula correta e somado."
+  }
+ ]
+}

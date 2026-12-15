@@ -1,0 +1,165 @@
+{
+ "id": "e03-ferias-08",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Saquinho surpresa: qual cor tem mais chance?",
+ "resumo": "Fazer sorteios com tampinhas coloridas, listar os resultados possíveis e descobrir quais têm mais ou menos chance de sair.",
+ "tipo": "explicacao",
+ "duracao": "40 min",
+ "bncc": [
+  "EF03MA25"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Alguns acontecimentos dependem do acaso: não dá para saber o resultado antes. Mas dá para listar todos os resultados possíveis e pensar quais têm mais chance. Exemplo: num saquinho há 6 tampinhas vermelhas e 2 azuis. Sem olhar, tiramos uma. Os resultados possíveis são vermelha ou azul. A vermelha tem mais chance de sair, porque há mais tampinhas vermelhas. Tirar uma tampinha verde é impossível, porque não há nenhuma verde no saquinho. Se todas fossem vermelhas, tirar vermelha seria certo."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Saquinho surpresa",
+   "itens": [
+    "Coloque num saquinho que não deixe ver dentro 6 tampinhas vermelhas, 3 amarelas e 1 azul. Se não tiver tampinhas coloridas, use papeizinhos pintados.",
+    "Antes de começar, cada jogador aposta qual cor vai sair mais vezes e explica por quê.",
+    "Sem olhar, tire uma tampinha, marque um tracinho na cor que saiu, devolva a tampinha e sacuda o saquinho.",
+    "Repitam 20 vezes.",
+    "Contem os tracinhos de cada cor e confiram quem acertou a aposta.",
+    "Em grupo: cada equipe faz seus sorteios e depois somam os resultados da turma toda. Sozinho ou em família: faça os 20 sorteios e depois mude as quantidades de cada cor para ver o que acontece."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Saquinho de pano ou de papel",
+    "10 tampinhas: 6 vermelhas, 3 amarelas e 1 azul (ou papeizinhos coloridos)",
+    "Papel e lápis"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Os 20 sorteios de Gabi",
+   "cab": [
+    "Cor",
+    "Tampinhas no saquinho",
+    "Vezes que saiu"
+   ],
+   "linhas": [
+    [
+     "Vermelha",
+     "6",
+     "11"
+    ],
+    [
+     "Amarela",
+     "3",
+     "7"
+    ],
+    [
+     "Azul",
+     "1",
+     "2"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais cores podem sair no saquinho surpresa?",
+   "linha": true,
+   "resposta": "Vermelha, amarela ou azul."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual cor tem mais chance de sair?",
+   "alternativas": [
+    "Azul",
+    "Amarela",
+    "Vermelha",
+    "Todas têm a mesma chance"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual cor tem menos chance de sair?",
+   "alternativas": [
+    "Azul",
+    "Amarela",
+    "Vermelha",
+    "Todas têm a mesma chance"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Tirar uma tampinha verde desse saquinho é:",
+   "alternativas": [
+    "provável",
+    "certo",
+    "muito provável",
+    "impossível"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nos sorteios de Gabi, quantas vezes a vermelha saiu a mais que a amarela?",
+   "linha": true,
+   "resposta": "4 vezes (11 - 7 = 4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a azul saiu poucas vezes?",
+   "linhas": 2,
+   "resposta": "Porque só havia 1 tampinha azul entre 10; ela tinha menos chance de sair."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas tampinhas há no saquinho?",
+   "alternativas": [
+    "9",
+    "10",
+    "11",
+    "6"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se Gabi tirasse do saquinho as amarelas e a azul, deixando só as vermelhas, tirar uma vermelha seria:",
+   "alternativas": [
+    "impossível",
+    "pouco provável",
+    "certo",
+    "igual a tirar azul"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que Gabi pode fazer para a vermelha e a amarela terem a mesma chance de sair?",
+   "linhas": 2,
+   "resposta": "Deixar a mesma quantidade das duas cores, por exemplo, colocando mais 3 amarelas (6 de cada) ou tirando 3 vermelhas (3 de cada)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao jogar um dado comum, quais são os resultados possíveis?",
+   "alternativas": [
+    "1, 2, 3, 4, 5 ou 6",
+    "Só 1 ou 6",
+    "De 0 a 10",
+    "Só números pares"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente um saquinho em que a amarela tenha mais chance de sair que a vermelha. Diga quantas tampinhas de cada cor.",
+   "linha": true,
+   "resposta": "Resposta pessoal. Deve haver mais tampinhas amarelas que vermelhas."
+  }
+ ]
+}

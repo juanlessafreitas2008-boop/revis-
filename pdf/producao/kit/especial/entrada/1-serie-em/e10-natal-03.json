@@ -1,0 +1,173 @@
+{
+ "id": "e10-natal-03",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 1ª série EM",
+ "titulo": "Física: o pisca-pisca e os circuitos em série e paralelo",
+ "resumo": "A turma monta circuitos simples com pilhas e lâmpadas pequenas, compara ligações em série e em paralelo e calcula resistência, potência e consumo de energia.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13CNT107",
+  "EM13CNT308"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Um circuito elétrico é um caminho fechado por onde passa a corrente. Na ligação em série, os componentes ficam um depois do outro: a corrente é a mesma em todos, a tensão da fonte se divide entre eles e, se um deles queima, o circuito abre e tudo apaga. Na ligação em paralelo, cada componente fica ligado diretamente à fonte e recebe a mesma tensão; se um queima, os outros continuam acesos. A Lei de Ohm relaciona tensão, resistência e corrente: U = R · i. Exemplo: um resistor de 150 Ω percorrido por 0,02 A tem tensão U = 150 × 0,02 = 3 V."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Experimento com luzes e circuitos simples",
+   "itens": [
+    "Combinem as regras de segurança: usem só pilhas, nunca a tomada, não abram pilhas e desmontem o circuito se algum fio esquentar.",
+    "Montem um circuito com duas pilhas, fios e uma lâmpada pequena de lanterna e observem o brilho.",
+    "Liguem duas lâmpadas em série, uma depois da outra. Observem o brilho e depois retirem uma delas.",
+    "Liguem as duas lâmpadas em paralelo, cada uma com seus próprios fios até as pilhas. Observem o brilho e retirem uma delas.",
+    "Registrem tudo em uma tabela: tipo de ligação, brilho das lâmpadas e o que acontece quando uma é retirada.",
+    "Em grupo, cada pessoa cuida de uma etapa (montar, observar, anotar). Sozinho ou em família, faça as montagens em sequência com a ajuda de alguém para segurar os fios."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "2 pilhas AA de 1,5 V e um suporte para pilhas (ou fita adesiva)",
+    "2 lâmpadas pequenas de lanterna com soquete, ou 2 LEDs com resistor",
+    "4 pedaços de fio com as pontas descascadas, ou tiras de papel-alumínio dobradas",
+    "Fita adesiva",
+    "Caderno para registro"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Série e paralelo lado a lado",
+   "cab": [
+    "",
+    "Em série",
+    "Em paralelo"
+   ],
+   "linhas": [
+    [
+     "Caminho da corrente",
+     "Um único caminho",
+     "Vários caminhos"
+    ],
+    [
+     "Tensão em cada lâmpada",
+     "A tensão da fonte se divide",
+     "Cada uma recebe a tensão da fonte"
+    ],
+    [
+     "Se uma lâmpada queimar",
+     "Todas apagam",
+     "As outras continuam acesas"
+    ],
+    [
+     "Exemplo do dia a dia",
+     "Pisca-piscas antigos",
+     "Tomadas e lâmpadas de uma casa"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas pilhas de 1,5 V são ligadas em série. Qual é a tensão total?",
+   "alternativas": [
+    "1,5 V",
+    "3,0 V",
+    "0,75 V",
+    "2,25 V"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um circuito com duas lâmpadas em série, o que acontece quando uma delas é retirada?",
+   "alternativas": [
+    "A outra apaga",
+    "A outra brilha mais",
+    "A outra continua igual",
+    "A outra começa a piscar"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um circuito com duas lâmpadas em paralelo, o que acontece quando uma delas é retirada?",
+   "alternativas": [
+    "As duas apagam",
+    "A outra continua acesa",
+    "As pilhas descarregam na hora",
+    "A corrente muda de sentido"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um pisca-pisca antigo tem 50 lâmpadas iguais em série, ligado em 127 V. Qual é a tensão em cada lâmpada?",
+   "linha": true,
+   "resposta": "2,54 V (127 ÷ 50 = 2,54)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma lâmpada de lanterna funciona com 3 V e corrente de 0,3 A. Qual é a sua resistência?",
+   "linha": true,
+   "resposta": "10 Ω (R = U ÷ i = 3 ÷ 0,3)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a potência dessa lâmpada de 3 V e 0,3 A? (Use P = U · i.)",
+   "alternativas": [
+    "9 W",
+    "10 W",
+    "0,9 W",
+    "0,1 W"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um pisca-pisca de LED de 6 W fica ligado 5 horas por noite durante 30 noites. Quanta energia ele consome, em kWh?",
+   "linha": true,
+   "resposta": "0,9 kWh (6 × 5 × 30 = 900 Wh)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o kWh custar R$ 0,90 (valor inventado para o exercício), quanto custará esse consumo?",
+   "alternativas": [
+    "R$ 8,10",
+    "R$ 0,90",
+    "R$ 81,00",
+    "R$ 0,81"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que uma lâmpada LED gasta menos energia que uma incandescente de brilho parecido?",
+   "alternativas": [
+    "Porque transforma a maior parte da energia em luz e pouca em calor",
+    "Porque funciona sem corrente elétrica",
+    "Porque só funciona com pilhas",
+    "Porque usa uma tensão maior"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "No experimento, compare o brilho de uma lâmpada sozinha com o brilho de cada lâmpada ligada em série. Explique a diferença.",
+   "linhas": 2,
+   "resposta": "Em série, cada lâmpada brilha menos, porque a tensão das pilhas se divide entre as duas e a corrente no circuito diminui."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que as tomadas e as lâmpadas de uma casa são ligadas em paralelo?",
+   "linhas": 2,
+   "resposta": "Para que cada aparelho receba a mesma tensão da rede e funcione de forma independente: se um for desligado ou queimar, os outros continuam funcionando."
+  }
+ ]
+}

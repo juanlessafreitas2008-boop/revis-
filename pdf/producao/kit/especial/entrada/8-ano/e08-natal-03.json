@@ -1,0 +1,156 @@
+{
+ "id": "e08-natal-03",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "8º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 8º ano",
+ "titulo": "Pisca-pisca de pilha: circuitos em série e paralelo",
+ "resumo": "A turma monta circuitos com pilhas e lâmpadas pequenas, compara ligações em série e em paralelo e relaciona com a instalação elétrica de casa.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EF08CI02"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Circuito elétrico é um caminho fechado por onde a corrente elétrica passa. Ele tem uma fonte de energia (a pilha), fios condutores e aparelhos que usam a energia, como lâmpadas. O interruptor abre ou fecha o caminho. Na ligação em série, as lâmpadas ficam uma depois da outra, em um único caminho: se uma queima, todas apagam. Na ligação em paralelo, cada lâmpada tem o seu próprio caminho: se uma queima, as outras continuam acesas. Exemplo: as casas usam ligação em paralelo, por isso apagar a luz da sala não apaga a da cozinha."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Experimento do pisca-pisca de pilha",
+   "itens": [
+    "Segurança em primeiro lugar: usem só pilhas. Nunca façam testes com tomadas ou com fios da instalação da casa.",
+    "Montem um circuito simples: polo positivo da pilha, fio, lâmpada, fio e polo negativo. Observem a lâmpada acender.",
+    "Montem duas lâmpadas em série, uma depois da outra no mesmo caminho. Observem o brilho e depois desrosqueiem uma das lâmpadas.",
+    "Montem duas lâmpadas em paralelo, cada uma com seus fios ligados aos dois polos. Observem o brilho e retirem uma das lâmpadas.",
+    "Façam um interruptor com um clipe e dois percevejos presos num papelão e coloquem no circuito.",
+    "Em grupo, cada equipe monta um tipo de ligação e depois todos comparam. Sozinho ou em família, monte os dois tipos, um de cada vez, com a ajuda de um adulto para descascar as pontas dos fios."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "2 pilhas AA e um suporte para pilhas",
+    "2 lâmpadas pequenas de lanterna com soquete",
+    "Fios com as pontas descascadas",
+    "Fita isolante",
+    "Clipe, 2 percevejos e um pedaço de papelão"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Série ou paralelo?",
+   "cab": [
+    "Ligação",
+    "Caminhos da corrente",
+    "Se uma lâmpada apagar..."
+   ],
+   "linhas": [
+    [
+     "Em série",
+     "Um único caminho para todas",
+     "Todas apagam"
+    ],
+    [
+     "Em paralelo",
+     "Um caminho para cada lâmpada",
+     "As outras continuam acesas"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para a corrente elétrica circular, o circuito precisa estar:",
+   "alternativas": [
+    "aberto",
+    "fechado",
+    "molhado",
+    "sem pilha"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual parte do circuito fornece a energia?",
+   "alternativas": [
+    "O fio",
+    "A lâmpada",
+    "A pilha",
+    "O interruptor"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um pisca-pisca ligado em série, uma lâmpada queimou. O que acontece?",
+   "alternativas": [
+    "Só ela apaga",
+    "Todas apagam",
+    "As outras brilham mais",
+    "Nada muda"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a função do interruptor?",
+   "linha": true,
+   "resposta": "Abrir e fechar o circuito, desligando e ligando a passagem da corrente."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a instalação elétrica das casas é feita em paralelo?",
+   "alternativas": [
+    "Para que cada aparelho funcione de forma independente",
+    "Para gastar mais fio",
+    "Para que todas as lâmpadas acendam sempre juntas",
+    "Porque assim o choque é mais forte"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "No experimento, o que você observou sobre o brilho de duas lâmpadas em série comparado ao de duas lâmpadas em paralelo?",
+   "linhas": 2,
+   "resposta": "Em série, as lâmpadas brilham mais fraco. Em paralelo, cada uma brilha mais forte, quase como se estivesse sozinha no circuito."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual material é bom condutor e poderia substituir um fio no experimento?",
+   "alternativas": [
+    "Borracha",
+    "Plástico",
+    "Papel sulfite",
+    "Papel alumínio"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que é perigoso fazer esses testes na tomada?",
+   "linhas": 2,
+   "resposta": "Porque a tomada tem tensão muito maior que a da pilha e pode causar choque elétrico grave, queimaduras e incêndio."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um enfeite tem 3 lâmpadas, e cada uma deve poder apagar sem desligar as outras. Que ligação usar?",
+   "alternativas": [
+    "Em série",
+    "Em paralelo",
+    "Sem pilha",
+    "Com um fio só"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descreva um circuito para um enfeite com 2 lâmpadas em paralelo e um interruptor que desliga as duas ao mesmo tempo.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se: a pilha ligada ao interruptor; depois dele, o fio se divide em dois caminhos, um para cada lâmpada, que voltam juntos para o outro polo da pilha."
+  }
+ ]
+}

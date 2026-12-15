@@ -1,0 +1,171 @@
+{
+ "id": "e07-natal-08",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Árvore-mosaico de polígonos regulares",
+ "resumo": "Montar uma árvore de enfeites com triângulos, quadrados e hexágonos regulares e descobrir os ângulos internos que fazem as peças se encaixarem.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EF07MA27",
+  "EF07MA28"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Polígono regular tem todos os lados e todos os ângulos iguais. Para achar o ângulo interno sem fórmula, divida o polígono em triângulos a partir de um vértice: cada triângulo soma 180°. Exemplo: o hexágono regular se divide em 4 triângulos, então seus ângulos somam 4 x 180° = 720°. Como são 6 ângulos iguais, cada um mede 720° : 6 = 120°. O ângulo externo é o que falta para 180°: 180° - 120° = 60°. Peças se encaixam sem buracos em volta de um ponto quando os ângulos somam 360°."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Árvore-mosaico de polígonos regulares",
+   "itens": [
+    "Em grupos, recortem moldes de papelão: triângulo equilátero, quadrado, pentágono e hexágono regulares, todos com lado de 4 cm. Use régua e compasso para traçar os moldes.",
+    "Copiem muitas peças em papel colorido. Escrevam dentro de cada peça a medida do seu ângulo interno.",
+    "Montem na cartolina o desenho de uma árvore e preencham com as peças, encaixando lado a lado sem sobrepor. Em cada ponto onde as peças se encontram, confiram se os ângulos somam 360°. Onde sobrar espaço, troquem as peças até fechar.",
+    "Testem o pentágono: tentem encaixar três ou quatro em volta de um ponto e anotem o que acontece.",
+    "Sozinho ou em família: monte uma estrela ou uma guirlanda com as peças numa folha e pendure como enfeite. Quem não comemora o Natal pode montar um mosaico de boas-vindas ao ano novo."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papelão para os moldes",
+    "Papel colorido",
+    "Régua, compasso e transferidor",
+    "Tesoura sem ponta e cola",
+    "Cartolina"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Ângulos dos polígonos regulares",
+   "cab": [
+    "Polígono",
+    "Triângulos dentro",
+    "Soma dos ângulos",
+    "Cada ângulo interno"
+   ],
+   "linhas": [
+    [
+     "Triângulo equilátero",
+     "1",
+     "180°",
+     "60°"
+    ],
+    [
+     "Quadrado",
+     "2",
+     "360°",
+     "90°"
+    ],
+    [
+     "Pentágono regular",
+     "3",
+     "540°",
+     "?"
+    ],
+    [
+     "Hexágono regular",
+     "4",
+     "720°",
+     "120°"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede cada ângulo interno do pentágono regular? Mostre a conta.",
+   "linha": true,
+   "resposta": "108° (540° : 5 = 108°)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede cada ângulo interno de um quadrado?",
+   "alternativas": [
+    "60°",
+    "90°",
+    "108°",
+    "120°"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede o ângulo externo do hexágono regular?",
+   "alternativas": [
+    "60°",
+    "120°",
+    "30°",
+    "90°"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos triângulos equiláteros cabem em volta de um ponto, sem buracos?",
+   "linha": true,
+   "resposta": "6 triângulos (6 x 60° = 360°)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos hexágonos regulares se encaixam em volta de um ponto?",
+   "alternativas": [
+    "2",
+    "4",
+    "3",
+    "6"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que pentágonos regulares sozinhos não formam um mosaico sem buracos?",
+   "alternativas": [
+    "Porque o pentágono não tem ângulos iguais",
+    "Porque 3 x 108° = 324° sobra espaço e 4 x 108° = 432° passa de 360°",
+    "Porque 3 x 108° dá exatamente 360°",
+    "Porque o pentágono tem 6 lados"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um octógono regular pode ser dividido em 6 triângulos. Quanto mede cada ângulo interno?",
+   "alternativas": [
+    "120°",
+    "140°",
+    "1080°",
+    "135°"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual combinação de polígonos regulares fecha exatamente 360° em volta de um ponto?",
+   "alternativas": [
+    "3 pentágonos",
+    "2 octógonos e 1 quadrado",
+    "2 hexágonos e 1 quadrado",
+    "1 hexágono e 3 quadrados"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto vale a soma dos ângulos externos de um hexágono regular?",
+   "linha": true,
+   "resposta": "360° (6 x 60°)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva, em passos numerados, como construir um triângulo equilátero de lado 4 cm com régua e compasso.",
+   "linhas": 4,
+   "resposta": "1. Trace um segmento AB de 4 cm. 2. Com a ponta seca em A e abertura de 4 cm, trace um arco. 3. Com a ponta seca em B e a mesma abertura, trace outro arco que cruze o primeiro. 4. Marque o ponto C onde os arcos se cruzam. 5. Ligue A a C e B a C."
+  }
+ ]
+}

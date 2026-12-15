@@ -1,0 +1,178 @@
+{
+ "id": "e05-ferias-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Trilha da praia: o número escondido",
+ "resumo": "Jogar uma trilha de tabuleiro feita em papel e descobrir números escondidos em igualdades.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF05MA11",
+  "EF05MA10"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma igualdade é como uma balança equilibrada: o que está de um lado do sinal de igual vale o mesmo que o outro lado. Às vezes, um número está escondido, e descobrimos qual é usando a operação inversa. Exemplo: ? + 15 = 40. Para achar o número escondido, fazemos 40 - 15 = 25. Também podemos fazer a mesma operação dos dois lados, e a igualdade continua verdadeira: se 10 + 5 = 15, então 10 + 5 + 3 = 15 + 3."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Trilha da praia do número escondido",
+   "itens": [
+    "Desenhe em uma folha grande uma trilha com 30 casas, do \"Guarda-sol\" (saída) até o \"Mar\" (chegada). Pinte 8 casas de azul: são as casas-desafio.",
+    "Faça 16 cartas-desafio, cada uma com uma igualdade com um número escondido, como as da tabela. Escreva a resposta no verso.",
+    "Cada jogador usa uma tampinha como peão e joga o dado na sua vez.",
+    "Quem cai em uma casa azul tira uma carta e descobre o número escondido. Se acertar, anda mais 2 casas; se errar, volta 1. Confiram a resposta no verso.",
+    "Em grupo: joguem de 2 a 4 pessoas. Sozinho ou em família: um adulto lê as cartas para você, ou você resolve todas e confere no verso, marcando quanto tempo levou.",
+    "Ganha quem chegar primeiro ao Mar."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Folha grande ou papelão",
+    "Lápis de cor",
+    "16 cartas de papel",
+    "1 dado",
+    "Tampinhas para servir de peão"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Algumas cartas-desafio",
+   "cab": [
+    "Carta",
+    "Igualdade"
+   ],
+   "linhas": [
+    [
+     "1",
+     "? + 18 = 50"
+    ],
+    [
+     "2",
+     "? × 4 = 36"
+    ],
+    [
+     "3",
+     "60 - ? = 25"
+    ],
+    [
+     "4",
+     "? ÷ 3 = 7"
+    ],
+    [
+     "5",
+     "45 + ? = 100"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descubra o número escondido da carta 1: ? + 18 = 50.",
+   "linha": true,
+   "resposta": "32 (50 - 18 = 32)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o número escondido da carta 2: ? × 4 = 36?",
+   "alternativas": [
+    "8",
+    "9",
+    "32",
+    "40"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descubra o número escondido da carta 3: 60 - ? = 25.",
+   "linha": true,
+   "resposta": "35 (60 - 25 = 35)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o número escondido da carta 4: ? ÷ 3 = 7?",
+   "alternativas": [
+    "21",
+    "10",
+    "4",
+    "24"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descubra o número escondido da carta 5: 45 + ? = 100.",
+   "linha": true,
+   "resposta": "55 (100 - 45 = 55)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se 12 + 8 = 20, qual igualdade também é verdadeira?",
+   "alternativas": [
+    "12 + 8 + 5 = 20",
+    "12 + 8 + 5 = 20 + 5",
+    "12 + 8 = 20 + 5",
+    "12 + 8 - 5 = 20"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se 3 × 5 = 15, o que acontece quando multiplicamos os dois lados por 2?",
+   "alternativas": [
+    "3 × 5 × 2 = 15",
+    "3 × 5 = 30",
+    "3 × 5 × 2 = 15 × 2",
+    "6 × 10 = 15"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na trilha, Rafa está na casa 13 e quer chegar à casa 30. Escreva uma igualdade com número escondido e descubra quantas casas faltam.",
+   "linhas": 2,
+   "resposta": "13 + ? = 30. Faltam 17 casas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Bia tinha algumas conchas, ganhou 14 e ficou com 31. Qual igualdade representa essa situação?",
+   "alternativas": [
+    "? - 14 = 31",
+    "14 - ? = 31",
+    "31 + 14 = ?",
+    "? + 14 = 31"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas conchas Bia tinha no começo?",
+   "linha": true,
+   "resposta": "17 conchas (31 - 14 = 17)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "4 picolés iguais custam 12 reais (preço inventado). Qual igualdade e qual resposta mostram o preço de um picolé?",
+   "alternativas": [
+    "? × 4 = 12, e o picolé custa 3 reais",
+    "? + 4 = 12, e o picolé custa 8 reais",
+    "? × 12 = 4, e o picolé custa 3 reais",
+    "? - 4 = 12, e o picolé custa 16 reais"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie uma carta-desafio nova com um número escondido e escreva a resposta.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: ? × 5 = 45, resposta 9."
+  }
+ ]
+}

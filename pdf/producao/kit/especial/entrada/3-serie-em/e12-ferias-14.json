@@ -1,0 +1,132 @@
+{
+ "id": "e12-ferias-14",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Física: barcos de sucata e o empuxo",
+ "resumo": "Construir barquinhos de sucata, testar quanta carga aguentam e explicar a flutuação com o princípio de Arquimedes.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EM13CNT301",
+  "EM13CNT306"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Um corpo na água recebe uma força vertical para cima, o empuxo, igual ao peso do líquido que ele desloca (princípio de Arquimedes): E = d·V·g. Um barco flutua quando o empuxo equilibra o seu peso. Exemplo: um barco de garrafa que desloca 0,5 L de água (0,0005 m³), com d = 1 000 kg/m³ e g = 10 m/s², recebe E = 1 000 × 0,0005 × 10 = 5 N; ele aguenta até 0,5 kg no total, contando o próprio barco."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: construção de barcos com sucata",
+   "itens": [
+    "Em equipes, construam barquinhos com sucata: bandeja de isopor, garrafa PET cortada, caixinha de leite, papel-alumínio.",
+    "Antes do teste, meçam comprimento, largura e altura do casco e calculem o volume máximo de água que ele pode deslocar.",
+    "Coloquem o barco numa bacia com água e acrescentem carga (moedas ou arruelas) uma a uma, até quase afundar.",
+    "Anotem quantas moedas cada barco aguentou e comparem com a previsão feita pelo empuxo.",
+    "Testem a mesma folha de alumínio amassada em bolinha e aberta em formato de barco, e expliquem a diferença.",
+    "Sozinho, faça o teste na pia ou numa bacia em casa, usando moedas ou feijões como carga."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Bacia com água",
+    "Sucata (isopor, PET, caixinha de leite)",
+    "Papel-alumínio",
+    "Moedas ou arruelas",
+    "Régua",
+    "Balança de cozinha (opcional)"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O empuxo é:",
+   "alternativas": [
+    "uma força vertical para cima feita pelo líquido sobre o corpo",
+    "o peso do barco",
+    "uma força para baixo feita pela água",
+    "o atrito entre o barco e o ar"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O casco de uma caixinha de leite cortada mede 20 cm × 7 cm × 5 cm. Qual é o volume máximo de água que ele pode deslocar, em litros?",
+   "linha": true,
+   "resposta": "0,7 L (20 × 7 × 5 = 700 cm³)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com d = 1 000 kg/m³ e g = 10 m/s², qual é o empuxo máximo sobre essa caixinha?",
+   "alternativas": [
+    "0,7 N",
+    "70 N",
+    "7 N",
+    "700 N"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a caixinha tem massa de 20 g, qual é a carga máxima que ela aguenta sem afundar, em teoria?",
+   "linha": true,
+   "resposta": "680 g (700 g - 20 g)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A bolinha de alumínio afunda e o barquinho feito com o mesmo alumínio flutua porque:",
+   "alternativas": [
+    "aberto, o alumínio fica mais leve",
+    "a bolinha tem mais massa que o barquinho",
+    "a água embaixo do barco é diferente",
+    "aberto em forma de barco, o alumínio desloca mais água e recebe mais empuxo"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na água do mar, que é mais densa que a água doce, o mesmo barco:",
+   "alternativas": [
+    "afunda mais",
+    "afunda um pouco menos",
+    "fica exatamente igual",
+    "perde todo o empuxo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um objeto de 2 kg, totalmente submerso, desloca 1,5 L de água. Ele afunda ou sobe? Justifique com números (g = 10 m/s²).",
+   "linha": true,
+   "resposta": "Afunda: o peso é 20 N e o empuxo é 15 N (1 000 × 0,0015 × 10)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o colete salva-vidas ajuda uma pessoa a flutuar?",
+   "alternativas": [
+    "Porque deixa a água mais densa",
+    "Porque diminui a gravidade",
+    "Porque tem grande volume e baixa densidade, aumentando o empuxo total sem aumentar muito o peso",
+    "Porque faz a pessoa pesar zero"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite dois cuidados de segurança na água nas férias e explique um deles com Física.",
+   "linhas": 3,
+   "resposta": "Exemplos: usar colete em barcos e em águas fundas, porque aumenta o empuxo; não nadar sozinho nem em lugares desconhecidos; respeitar avisos de correnteza; vigiar crianças."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Compare a carga prevista para o seu barco com o resultado do teste e explique as diferenças.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal."
+  }
+ ]
+}

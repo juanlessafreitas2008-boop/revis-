@@ -1,0 +1,136 @@
+{
+ "id": "e10-ferias-13",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 1ª série EM",
+ "titulo": "Física: cores, calor e cuidados com o sol",
+ "resumo": "Fazer um experimento com gelo sobre papéis de cores diferentes para estudar absorção da radiação, calor específico e proteção contra o sol.",
+ "tipo": "explicacao",
+ "duracao": "40 min",
+ "bncc": [
+  "EM13CNT103",
+  "EM13CNT306"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A luz do Sol é radiação eletromagnética e transporta energia. Superfícies escuras absorvem mais radiação e esquentam mais; superfícies claras refletem mais. O Sol também emite radiação ultravioleta (UV), que não vemos, mas pode queimar a pele e prejudicar os olhos. Outro conceito importante é o calor específico: a quantidade de calor para aquecer 1 g de um material em 1 °C. A água tem calor específico 1 cal/g°C e a areia cerca de 0,2 cal/g°C. Por isso, ao sol, a areia esquenta bem mais rápido que a água: Q = m · c · ΔT."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Experimento: corrida do gelo ao sol",
+   "itens": [
+    "Separe 3 quadrados de papel do mesmo tamanho: um preto, um branco e um colorido (ou pinte folhas brancas com lápis).",
+    "Coloque os papéis lado a lado num lugar ensolarado e ponha sobre cada um uma pedra de gelo do mesmo tamanho, ao mesmo tempo.",
+    "Marque no relógio quanto tempo cada pedra leva para derreter por completo e anote.",
+    "Repita o teste com dois potes: um com água e outro com areia, ao sol por 20 minutos. Toque com cuidado a superfície de cada um e compare.",
+    "Em grupo: cada equipe testa uma cor diferente e a turma junta os tempos numa tabela. Sozinho ou em família: faça as duas partes em casa e peça a alguém para conferir o relógio.",
+    "Faça o experimento antes das 10h ou depois das 16h e use boné e protetor solar enquanto estiver ao sol."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papéis preto, branco e colorido",
+    "3 pedras de gelo iguais",
+    "Relógio",
+    "2 potes, água e areia",
+    "Boné e protetor solar"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual papel o gelo deve derreter mais rápido?",
+   "alternativas": [
+    "No branco",
+    "No preto",
+    "No colorido claro",
+    "Em todos ao mesmo tempo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o papel preto esquenta mais?",
+   "alternativas": [
+    "Porque reflete mais radiação",
+    "Porque absorve mais radiação",
+    "Porque é mais pesado",
+    "Porque produz calor sozinho"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que as pedras de gelo precisam ter o mesmo tamanho?",
+   "linha": true,
+   "resposta": "Para que a cor do papel seja a única diferença e a comparação seja justa."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que tipo de radiação do Sol pode causar queimaduras na pele, mesmo sem ser visível?",
+   "alternativas": [
+    "Ultravioleta",
+    "Luz verde",
+    "Ondas de rádio",
+    "Som"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas calorias são necessárias para aquecer 100 g de água em 5 °C? (c = 1 cal/g°C)",
+   "linha": true,
+   "resposta": "500 cal (Q = 100 · 1 · 5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com as mesmas 500 cal, quanto 100 g de areia (c = 0,2 cal/g°C) esquentam?",
+   "alternativas": [
+    "5 °C",
+    "10 °C",
+    "25 °C",
+    "100 °C"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por isso, num dia de sol na praia, ao meio-dia, normalmente:",
+   "alternativas": [
+    "A água do mar fica mais quente que a areia",
+    "A areia fica mais quente que a água",
+    "As duas ficam com a mesma temperatura",
+    "Nenhuma das duas esquenta"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual atitude NÃO ajuda a se proteger do sol nas férias?",
+   "alternativas": [
+    "Usar protetor solar e reaplicar depois de entrar na água",
+    "Usar boné, chapéu e roupas leves",
+    "Ficar muito tempo ao sol entre 10h e 16h sem proteção",
+    "Beber água ao longo do dia"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que em lugares muito quentes é comum pintar as casas de branco.",
+   "linhas": 3,
+   "resposta": "Porque superfícies brancas refletem mais a radiação do Sol e absorvem menos, então a casa esquenta menos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie uma dica curta, com base no experimento, para uma campanha de cuidados com o sol nas férias.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: \"Roupa clara e sombra: absorva menos sol e aproveite mais as férias.\""
+  }
+ ]
+}

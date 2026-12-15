@@ -1,0 +1,169 @@
+{
+ "id": "e05-anonovo-01",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Ano Novo",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Contagem regressiva: horas, minutos e segundos",
+ "resumo": "Brincar de estimar o tempo com contagem regressiva e resolver problemas transformando dias, horas, minutos e segundos.",
+ "tipo": "explicacao",
+ "duracao": "40 min",
+ "bncc": [
+  "EF05MA19"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para medir o tempo usamos várias unidades: 1 minuto tem 60 segundos, 1 hora tem 60 minutos e 1 dia tem 24 horas. Para transformar horas em minutos, multiplicamos por 60. Exemplo: faltam 3 horas para a meia-noite do Ano Novo, o que dá 3 x 60 = 180 minutos. E 2 minutos são 2 x 60 = 120 segundos. Para saber quanto tempo falta, fazemos uma subtração: se agora são 21h15, faltam 2 horas e 45 minutos para a meia-noite."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Desafio do minuto secreto",
+   "itens": [
+    "Uma pessoa fica com o relógio ou cronômetro e é o cronometrista. As outras fecham os olhos.",
+    "Quando o cronometrista disser JÁ, cada um conta o tempo mentalmente e levanta a mão quando achar que passou 1 minuto.",
+    "O cronometrista anota o tempo de cada pessoa. Quem chegar mais perto de 60 segundos ganha a rodada.",
+    "Façam outras rodadas com 30 segundos e com 2 minutos. No fim, façam juntos uma contagem regressiva em voz alta, de 10 até 0, como na virada do ano.",
+    "Em grupo, a turma monta uma tabela com os tempos. Sozinho, use o cronômetro você mesmo, sem olhar para ele, e compare as suas tentativas.",
+    "Calculem a diferença entre o tempo de cada pessoa e o tempo certo."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Relógio com ponteiro dos segundos ou cronômetro",
+    "Papel e lápis"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Tempos de uma rodada de 1 minuto",
+   "cab": [
+    "Nome",
+    "Tempo marcado",
+    "Diferença para 60 segundos"
+   ],
+   "linhas": [
+    [
+     "Júlia",
+     "52 segundos",
+     "8 segundos"
+    ],
+    [
+     "Henrique",
+     "67 segundos",
+     "7 segundos"
+    ],
+    [
+     "Amanda",
+     "59 segundos",
+     "1 segundos"
+    ],
+    [
+     "Kauã",
+     "75 segundos",
+     "15 segundos"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos segundos tem 1 minuto?",
+   "alternativas": [
+    "30",
+    "60",
+    "100",
+    "24"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos minutos há em 4 horas?",
+   "linha": true,
+   "resposta": "240 minutos (4 x 60 = 240)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos segundos há em 3 minutos?",
+   "alternativas": [
+    "120",
+    "160",
+    "180",
+    "300"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na tabela, quem chegou mais perto de 1 minuto?",
+   "alternativas": [
+    "Amanda",
+    "Júlia",
+    "Henrique",
+    "Kauã"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença, em segundos, entre o tempo de Kauã e o tempo de Júlia?",
+   "linha": true,
+   "resposta": "23 segundos (75 - 52 = 23)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Faltam 90 minutos para a meia-noite. Isso é o mesmo que:",
+   "alternativas": [
+    "1 hora e 9 minutos",
+    "9 horas",
+    "1 hora e 50 minutos",
+    "1 hora e 30 minutos"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Agora são 22h40. Quanto tempo falta para a meia-noite?",
+   "linha": true,
+   "resposta": "1 hora e 20 minutos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas horas há em 3 dias?",
+   "alternativas": [
+    "36",
+    "48",
+    "72",
+    "84"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A festa da rua começou às 19h30 e terminou à 0h30 do dia seguinte. Quanto tempo durou?",
+   "linhas": 2,
+   "resposta": "5 horas (de 19h30 até 0h30)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Faltam 2 dias inteiros para o Ano Novo. Quantos minutos há em 2 dias?",
+   "alternativas": [
+    "2 880",
+    "288",
+    "1 440",
+    "48"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente um problema sobre a contagem regressiva para o Ano Novo que use horas e minutos, e resolva.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se um problema com transformação ou subtração de horas e minutos resolvido corretamente."
+  }
+ ]
+}

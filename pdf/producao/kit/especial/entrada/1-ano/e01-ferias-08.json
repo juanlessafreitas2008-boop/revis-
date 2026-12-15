@@ -1,0 +1,151 @@
+{
+ "id": "e01-ferias-08",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "1º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1º ano",
+ "titulo": "Gráfico de tampinhas da brincadeira preferida",
+ "resumo": "Fazer uma pesquisa sobre brincadeiras de férias, organizar as respostas com tampinhas e ler tabela e gráfico de colunas.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF01MA21",
+  "EF01MA22"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Fazer uma PESQUISA é perguntar a várias pessoas e anotar as respostas. Depois, organizamos tudo em uma TABELA ou em um GRÁFICO DE COLUNAS. No gráfico, cada coluna mostra uma resposta, e a coluna mais alta é a resposta mais escolhida. Exemplo: se 4 pessoas escolheram pipa e 2 escolheram peteca, a coluna da pipa fica mais alta, porque 4 é mais que 2."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Gráfico de tampinhas da brincadeira preferida",
+   "itens": [
+    "Escolha 4 brincadeiras: pipa, pega-pega, pular corda e esconde-esconde. Desenhe cada uma em um papel e coloque os papéis lado a lado no chão.",
+    "Pergunte a cada pessoa: qual destas brincadeiras você prefere? Cada pessoa escolhe só uma.",
+    "Para cada resposta, coloque uma tampinha em fila acima do desenho escolhido. As filas de tampinhas formam as colunas do gráfico.",
+    "Conte as tampinhas de cada coluna e anote os números em uma tabela.",
+    "Em sala: perguntem a todos os colegas da turma. Em casa: perguntem à família e aos vizinhos, com ajuda de um adulto.",
+    "Descubra qual brincadeira foi a mais escolhida e qual foi a menos escolhida."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Tampinhas",
+    "Folhas de papel",
+    "Lápis e lápis de cor",
+    "Folha para a tabela"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Pesquisa da turma de Nina",
+   "cab": [
+    "Brincadeira",
+    "Votos"
+   ],
+   "linhas": [
+    [
+     "Pipa",
+     "7"
+    ],
+    [
+     "Pega-pega",
+     "5"
+    ],
+    [
+     "Pular corda",
+     "4"
+    ],
+    [
+     "Esconde-esconde",
+     "8"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual brincadeira teve mais votos na turma de Nina?",
+   "alternativas": [
+    "Pipa",
+    "Esconde-esconde",
+    "Pega-pega"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual brincadeira teve menos votos?",
+   "alternativas": [
+    "Pular corda",
+    "Pipa",
+    "Pega-pega"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos votos teve a pipa?",
+   "linha": true,
+   "resposta": "7"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos votos o esconde-esconde teve a mais que a pipa?",
+   "alternativas": [
+    "2",
+    "3",
+    "1"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos votos tiveram juntos o pega-pega e o pular corda?",
+   "linha": true,
+   "resposta": "9 votos (5 + 4 = 9)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas crianças votaram ao todo?",
+   "linha": true,
+   "resposta": "24 crianças (7 + 5 + 4 + 8 = 24)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se mais 3 crianças votarem em pular corda, quantos votos ele vai ter?",
+   "alternativas": [
+    "6",
+    "7",
+    "8"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que cada pessoa só pode escolher uma brincadeira?",
+   "alternativas": [
+    "Porque as tampinhas são bonitas",
+    "Para a contagem ficar justa e certa",
+    "Para o jogo acabar logo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Entre pega-pega e pipa, qual teve mais votos?",
+   "linha": true,
+   "resposta": "A pipa, com 7 votos contra 5."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na sua pesquisa, qual brincadeira ganhou? Com quantos votos?",
+   "linhas": 2,
+   "resposta": "Resposta pessoal."
+  }
+ ]
+}

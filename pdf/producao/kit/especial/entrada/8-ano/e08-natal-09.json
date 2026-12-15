@@ -1,0 +1,172 @@
+{
+ "id": "e08-natal-09",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "8º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 8º ano",
+ "titulo": "Júri simulado das usinas de energia",
+ "resumo": "A turma faz um júri simulado para escolher a usina que vai abastecer uma cidade imaginária no fim de ano, comparando fontes renováveis e não renováveis e seus impactos.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EF08CI01",
+  "EF08CI06"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Fontes de energia renováveis se renovam na natureza em pouco tempo, como a água dos rios, o vento, a luz do Sol e o bagaço de cana. Fontes não renováveis se esgotam ou levam milhões de anos para se formar, como o petróleo, o carvão mineral, o gás natural e o urânio. As usinas transformam essas fontes em energia elétrica, e todas causam algum impacto. Exemplo: as luzes de fim de ano de uma cidade podem ser acesas com energia de uma hidrelétrica, que alaga grandes áreas, ou de uma termelétrica a gás, que libera gás carbônico."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Júri simulado das usinas",
+   "itens": [
+    "A cidade imaginária de Vila Serena precisa de uma nova usina para abastecer as casas e a iluminação de fim de ano. Formem quatro grupos de defesa (hidrelétrica, termelétrica a gás, eólica e solar) e um grupo de jurados.",
+    "Cada grupo de defesa estuda a ficha da sua usina e prepara: como ela funciona, se a fonte é renovável, as vantagens e também os impactos, com honestidade.",
+    "No júri, cada defesa tem 2 minutos para falar, e os jurados fazem uma pergunta a cada grupo.",
+    "Os jurados dão nota de 1 a 5 em três critérios: impacto no ambiente, fonte renovável ou não, e se a usina gera energia a qualquer hora. Somam os pontos e anunciam o veredito com uma justificativa.",
+    "Sozinho ou em família: escreva a defesa de duas usinas e peça a alguém de casa para ser o jurado.",
+    "Conversem: dá para combinar mais de um tipo de usina? Por que isso ajuda?"
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel para as fichas de defesa",
+    "Cartolina para o placar dos jurados",
+    "Lápis e canetas",
+    "Relógio ou cronômetro"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Ficha das usinas",
+   "cab": [
+    "Usina",
+    "Fonte",
+    "Renovável?",
+    "Um impacto"
+   ],
+   "linhas": [
+    [
+     "Hidrelétrica",
+     "Água dos rios",
+     "Sim",
+     "Alaga grandes áreas e muda a vida de pessoas e animais da região"
+    ],
+    [
+     "Termelétrica a gás natural",
+     "Gás natural",
+     "Não",
+     "Queima combustível e libera gás carbônico, que agrava o aquecimento global"
+    ],
+    [
+     "Eólica",
+     "Vento",
+     "Sim",
+     "Muda a paisagem, faz ruído e pode atingir aves"
+    ],
+    [
+     "Solar fotovoltaica",
+     "Luz do Sol",
+     "Sim",
+     "Ocupa grandes áreas e só gera energia com luz do dia"
+    ],
+    [
+     "Nuclear",
+     "Urânio",
+     "Não",
+     "Produz lixo radioativo, que precisa ser guardado com segurança por muito tempo"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas fontes de energia é renovável?",
+   "alternativas": [
+    "Petróleo",
+    "Carvão mineral",
+    "Vento",
+    "Gás natural"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas fontes de energia é não renovável?",
+   "alternativas": [
+    "Luz do Sol",
+    "Urânio",
+    "Água dos rios",
+    "Vento"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que significa dizer que uma fonte de energia é renovável?",
+   "linha": true,
+   "resposta": "Que ela se renova na natureza em pouco tempo e não se esgota com o uso."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual usina transforma a energia do movimento da água em eletricidade?",
+   "alternativas": [
+    "Eólica",
+    "Solar",
+    "Termelétrica",
+    "Hidrelétrica"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é um impacto da construção de uma grande hidrelétrica?",
+   "alternativas": [
+    "Alagamento de grandes áreas",
+    "Produção de lixo radioativo",
+    "Falta de energia durante a noite",
+    "Queima de carvão"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a usina solar não produz energia durante a noite?",
+   "linha": true,
+   "resposta": "Porque depende da luz do Sol."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual usina libera gás carbônico ao queimar combustível?",
+   "alternativas": [
+    "Eólica",
+    "Termelétrica a gás natural",
+    "Solar",
+    "Hidrelétrica"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "De que tipo de usina vem a maior parte da eletricidade usada no Brasil? Cite uma vantagem e uma desvantagem dela.",
+   "linhas": 2,
+   "resposta": "Das usinas hidrelétricas. Vantagem: usam uma fonte renovável e não queimam combustível. Desvantagem: alagam grandes áreas e afetam pessoas e animais da região."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que é bom uma cidade combinar usinas de tipos diferentes?",
+   "linhas": 2,
+   "resposta": "Porque, quando uma fonte falha (pouca chuva, pouco vento ou noite), outra pode continuar gerando energia, e os impactos ficam divididos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o veredito do seu júri: qual usina vocês escolheriam para Vila Serena e por quê?",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se uma escolha justificada pelos critérios do júri, citando se a fonte é renovável e os impactos da usina."
+  }
+ ]
+}

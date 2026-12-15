@@ -1,0 +1,147 @@
+{
+ "id": "e01-carnaval-03",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Carnaval",
+ "serie": "1º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1º ano",
+ "titulo": "Desafio do pote de confete",
+ "resumo": "Estimar quantos confetes há em um pote, contar em grupos de 10 para conferir e comparar quantidades.",
+ "tipo": "explicacao",
+ "duracao": "40 min",
+ "bncc": [
+  "EF01MA02",
+  "EF01MA04"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "ESTIMAR é dar um palpite pensado sobre uma quantidade, sem contar tudo. Depois, CONTAMOS para conferir. Para contar mais rápido, podemos formar grupos de 10. Exemplo: em um pote há 2 grupos de 10 confetes e mais 3 soltos. Então, são 10 + 10 + 3 = 23 confetes. Quem deu o palpite mais perto do número certo fez a melhor estimativa."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Desafio do pote de confete",
+   "itens": [
+    "Faça confetes grandes recortando quadradinhos de papel colorido, ou use um furador de papel.",
+    "Coloque entre 20 e 50 confetes em um pote transparente.",
+    "Cada equipe olha o pote, sem tocar, e escreve um palpite em um papel.",
+    "Despejem os confetes na mesa e contem, fazendo montinhos de 10.",
+    "A equipe com o palpite mais perto do número certo ganha 1 ponto. Joguem 3 rodadas, com quantidades diferentes.",
+    "Sozinho ou em família: cada pessoa dá um palpite, e a criança conta os montinhos para conferir."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel colorido",
+    "Tesoura sem ponta ou furador de papel",
+    "Pote transparente",
+    "Papel e lápis para os palpites"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Palpites da rodada 1 (havia 36 confetes)",
+   "cab": [
+    "Equipe",
+    "Palpite"
+   ],
+   "linhas": [
+    [
+     "Equipe Frevo",
+     "30"
+    ],
+    [
+     "Equipe Samba",
+     "45"
+    ],
+    [
+     "Equipe Maracatu",
+     "38"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na rodada 1, havia 36 confetes. Qual equipe deu o palpite mais perto?",
+   "alternativas": [
+    "Equipe Frevo",
+    "Equipe Samba",
+    "Equipe Maracatu"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos são 3 montinhos de 10 confetes?",
+   "alternativas": [
+    "13",
+    "30",
+    "40"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos são 2 montinhos de 10 e mais 5 confetes soltos?",
+   "linha": true,
+   "resposta": "25 confetes (10 + 10 + 5 = 25)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 36 confetes, quantos montinhos de 10 dá para fazer? Quantos sobram soltos?",
+   "linha": true,
+   "resposta": "3 montinhos de 10 e 6 soltos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi o MAIOR palpite da rodada 1?",
+   "alternativas": [
+    "45",
+    "30",
+    "38"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O pote azul tem 18 confetes e o pote rosa tem 23. Qual tem MAIS confetes?",
+   "alternativas": [
+    "O pote azul",
+    "O pote rosa",
+    "Os dois têm a mesma quantidade"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos confetes faltam para 36 chegar a 40?",
+   "linha": true,
+   "resposta": "4 confetes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é ESTIMAR?",
+   "alternativas": [
+    "Contar de 2 em 2",
+    "Apagar os números",
+    "Dar um palpite pensado, sem contar tudo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o número: 4 montinhos de 10 e mais 2 confetes soltos.",
+   "linha": true,
+   "resposta": "42"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na sua rodada, qual foi o seu palpite e quantos confetes havia de verdade?",
+   "linhas": 2,
+   "resposta": "Resposta pessoal."
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "id": "e12-voltaaulas-06",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Volta às aulas",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Biologia: sono, rotina e o teste da régua",
+ "resumo": "Registrar a rotina de sono na volta às aulas e medir o tempo de reação com uma régua para discutir os efeitos do cansaço.",
+ "tipo": "explicacao",
+ "duracao": "1 semana de registro e 1 aula",
+ "bncc": [
+  "EM13CNT207",
+  "EM13CNT301"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Durante o sono, o corpo consolida memórias, regula hormônios e recupera o sistema nervoso. O ciclo de sono e vigília segue um ritmo de cerca de 24 horas, o ritmo circadiano; no escuro, o corpo libera mais melatonina, hormônio ligado ao sono, e a luz de telas à noite pode atrasar esse processo. Especialistas costumam recomendar de 8 a 10 horas de sono por noite para adolescentes. Exemplo: uma régua que cai d metros antes de ser pega indica o tempo de reação t = √(2d ÷ g)."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: diário do sono e teste da régua",
+   "itens": [
+    "Durante uma semana de aulas, preencha um diário do sono: hora de deitar, hora de acordar, uso de tela antes de dormir e como se sentiu de manhã.",
+    "Teste da régua: um colega segura uma régua de 30 cm na vertical, com o zero entre o seu polegar e o indicador abertos, sem encostar. Ele solta sem avisar e você pega o mais rápido possível.",
+    "Anote em que marca (cm) você pegou a régua. Façam 5 tentativas e calculem a média.",
+    "Repitam o teste num dia depois de dormir bem e num dia depois de dormir pouco, e comparem.",
+    "Convertam a distância em tempo com t = √(2d ÷ g), usando g = 10 m/s² e d em metros.",
+    "Sozinho, peça para alguém da família soltar a régua. Em grupo, montem uma tabela da turma sem expor quem dormiu pouco."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Régua de 30 cm",
+    "Caderno para o diário do sono",
+    "Calculadora"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Distância de queda e tempo de reação (g = 10 m/s²)",
+   "cab": [
+    "Distância (cm)",
+    "Tempo (s)"
+   ],
+   "linhas": [
+    [
+     "5",
+     "0,10"
+    ],
+    [
+     "10",
+     "0,14"
+    ],
+    [
+     "20",
+     "0,20"
+    ],
+    [
+     "30",
+     "0,24"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual hormônio, liberado principalmente no escuro, está ligado ao sono?",
+   "alternativas": [
+    "Insulina",
+    "Adrenalina",
+    "Glucagon",
+    "Melatonina"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ritmo circadiano tem período de aproximadamente:",
+   "alternativas": [
+    "24 horas",
+    "1 hora",
+    "12 dias",
+    "1 semana"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um estudante pegou a régua na marca de 20 cm. Qual foi o tempo de reação? (g = 10 m/s²)",
+   "linha": true,
+   "resposta": "0,2 s (t = √(2 × 0,20 ÷ 10) = √0,04)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 5 cm de queda, o tempo de reação é:",
+   "alternativas": [
+    "0,5 s",
+    "0,01 s",
+    "0,1 s",
+    "1 s"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nas 5 tentativas, uma pessoa pegou a régua em 12, 15, 14, 18 e 16 cm. Qual é a média?",
+   "linha": true,
+   "resposta": "15 cm (75 ÷ 5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a distância de queda fica 4 vezes maior, o tempo de reação:",
+   "alternativas": [
+    "dobra",
+    "fica 4 vezes maior",
+    "fica 16 vezes maior",
+    "não muda"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que usar telas logo antes de dormir pode atrapalhar o sono?",
+   "linhas": 2,
+   "resposta": "Porque a luz das telas pode reduzir ou atrasar a liberação de melatonina, como se ainda fosse dia, e o conteúdo mantém o cérebro estimulado."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual hábito ajuda a regular o sono na volta às aulas?",
+   "alternativas": [
+    "Dormir muito tarde nos dias de aula e compensar no fim de semana",
+    "Tomar café à noite",
+    "Deitar e acordar em horários parecidos todos os dias",
+    "Usar o celular na cama até pegar no sono"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o teste da régua precisa de várias tentativas e da comparação entre dias diferentes?",
+   "linhas": 2,
+   "resposta": "Porque cada medida tem variação e erro; a média de várias tentativas é mais confiável, e comparar dias mostra se o sono influenciou o resultado."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Analise o seu diário do sono: quantas horas você dormiu, em média, e que mudança pode fazer na rotina?",
+   "linhas": 3,
+   "resposta": "Resposta pessoal."
+  }
+ ]
+}

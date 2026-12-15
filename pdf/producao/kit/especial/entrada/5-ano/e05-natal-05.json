@@ -1,0 +1,176 @@
+{
+ "id": "e05-natal-05",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "5º ano",
+ "materia": "Geografia",
+ "faixa": "Geografia · 5º ano",
+ "titulo": "Trilha da ceia: do campo até a cidade",
+ "resumo": "Jogar uma trilha de tabuleiro que mostra o caminho dos alimentos do campo até a mesa e entender a ligação entre o campo e a cidade.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF05GE04",
+  "EF05GE05"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Os alimentos de uma ceia, ou de qualquer refeição, percorrem um longo caminho. No campo, agricultores plantam e colhem frutas, verduras, arroz e feijão, e criadores cuidam de animais. Depois, caminhões levam os produtos até indústrias, que embalam ou transformam os alimentos, e até mercados e feiras na cidade. A cidade, por sua vez, envia ao campo máquinas, adubo, roupas e remédios. Exemplo: o milho colhido no campo pode virar fubá na indústria e chegar ao mercado do bairro."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Jogo de tabuleiro Trilha da ceia",
+   "itens": [
+    "Desenhe em uma folha grande uma trilha com 20 casas. A casa 1 é a PLANTAÇÃO e a casa 20 é a MESA DA FAMÍLIA.",
+    "Marque as casas especiais da tabela e desenhe pelo caminho: campo, estrada, indústria, mercado e feira.",
+    "Cada jogador escolhe um alimento (arroz, mandioca, manga, frango ou milho) e usa uma tampinha como peão.",
+    "Na sua vez, jogue o dado e ande. Se cair em uma casa especial, leia em voz alta e faça o que ela manda.",
+    "Ganha quem chegar primeiro à mesa. Em grupo, joguem de 2 a 4 pessoas. Sozinho, jogue com dois peões e veja qual alimento chega antes.",
+    "No fim, cada jogador conta o caminho que o seu alimento fez."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Folha grande ou papelão",
+    "Lápis, régua e canetinhas",
+    "Tampinhas de garrafa",
+    "Um dado (pode ser feito de papel)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Casas especiais da trilha",
+   "cab": [
+    "Casa",
+    "O que acontece",
+    "Movimento"
+   ],
+   "linhas": [
+    [
+     "3",
+     "Chuva na hora certa: a plantação cresceu bem.",
+     "Avance 2 casas"
+    ],
+    [
+     "6",
+     "Estrada com buracos atrasou o caminhão.",
+     "Volte 1 casa"
+    ],
+    [
+     "9",
+     "O trator ajudou na colheita.",
+     "Avance 3 casas"
+    ],
+    [
+     "12",
+     "A indústria embalou os alimentos.",
+     "Avance 1 casa"
+    ],
+    [
+     "15",
+     "A refrigeração do caminhão quebrou e as frutas precisam de cuidado.",
+     "Fique uma rodada sem jogar"
+    ],
+    [
+     "18",
+     "A feira do bairro abriu cedo.",
+     "Avance 2 casas"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Onde começa o caminho do arroz da ceia?",
+   "alternativas": [
+    "No mercado",
+    "No campo",
+    "Na indústria",
+    "No caminhão"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No jogo, qual meio de transporte leva os alimentos do campo até a cidade?",
+   "alternativas": [
+    "Avião",
+    "Navio",
+    "Caminhão",
+    "Bicicleta"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite um produto que a cidade envia para o campo.",
+   "linha": true,
+   "resposta": "Um entre: máquinas, adubo, roupas ou remédios."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O milho que vira fubá passa por qual etapa?",
+   "alternativas": [
+    "Transformação na indústria",
+    "Pesca no rio",
+    "Mineração",
+    "Tratamento de esgoto"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "No jogo, a casa 6 fala de uma estrada com buracos. Por que estradas ruins também atrapalham quem mora na cidade?",
+   "linhas": 2,
+   "resposta": "Porque os alimentos demoram mais para chegar, podem estragar no caminho e ficar mais caros."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais trabalhadores fazem parte do caminho do alimento até a mesa?",
+   "alternativas": [
+    "Somente o cozinheiro",
+    "Somente o dono do mercado",
+    "Ninguém, o alimento chega sozinho",
+    "Agricultor, motorista de caminhão e feirante"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na casa 9, o trator ajudou na colheita. O que essa casa mostra?",
+   "alternativas": [
+    "Que a tecnologia mudou o trabalho no campo",
+    "Que no campo não se usam máquinas",
+    "Que o trator leva os alimentos para outros países",
+    "Que a colheita é feita na cidade"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o campo e a cidade dependem um do outro?",
+   "linhas": 2,
+   "resposta": "Porque o campo produz alimentos e matérias-primas para a cidade, e a cidade produz máquinas, ferramentas e serviços usados no campo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes alimentos precisa viajar refrigerado para não estragar?",
+   "alternativas": [
+    "Arroz",
+    "Feijão",
+    "Frango",
+    "Farinha"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escolha um alimento da sua casa e escreva o caminho que ele fez, do lugar onde foi produzido até a sua mesa.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se a sequência produção no campo, transporte, indústria ou comércio e consumo."
+  }
+ ]
+}

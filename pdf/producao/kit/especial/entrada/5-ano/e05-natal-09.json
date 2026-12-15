@@ -1,0 +1,172 @@
+{
+ "id": "e05-natal-09",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Móbile de enfeites: sólidos e planificações",
+ "resumo": "Montar sólidos geométricos a partir de planificações para fazer um móbile de enfeites e contar faces, vértices e arestas.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF05MA16"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Muitos enfeites e caixas têm forma de figuras geométricas espaciais. Um cubo tem 6 faces, 8 vértices e 12 arestas. Se abrirmos um sólido e colocarmos todas as suas faces lado a lado, no plano, obtemos a sua planificação. Exemplo: a planificação de um cubo tem 6 quadrados iguais, e a de uma pirâmide de base quadrada tem 1 quadrado e 4 triângulos. Já o cilindro, que lembra um rolo de papel-toalha, tem duas bases circulares e uma superfície curva."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Móbile de sólidos geométricos",
+   "itens": [
+    "Desenhe em papel-cartão as planificações de um cubo, de uma pirâmide de base quadrada e de um prisma de base triangular, deixando abas pequenas para colar.",
+    "Antes de montar, conte as faces de cada planificação e anote.",
+    "Recorte, dobre nas linhas e cole as abas para montar cada sólido. Enfeite as faces com cores.",
+    "Prenda um barbante em cada sólido e amarre-os em um cabide ou em dois palitos cruzados, formando o móbile.",
+    "Em grupo, cada pessoa monta um sólido diferente e o grupo junta todos no mesmo móbile. Sozinho ou em família, monte pelo menos três sólidos.",
+    "Pendure o móbile e, olhando para ele, conte os vértices e as arestas de cada peça."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel-cartão ou caixas de cereal",
+    "Régua e lápis",
+    "Tesoura sem ponta e cola",
+    "Lápis de cor",
+    "Barbante",
+    "Cabide ou palitos de churrasco sem ponta"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Figuras e seus elementos",
+   "cab": [
+    "Figura",
+    "Faces",
+    "Vértices",
+    "Arestas"
+   ],
+   "linhas": [
+    [
+     "Cubo",
+     "6",
+     "8",
+     "12"
+    ],
+    [
+     "Paralelepípedo",
+     "6",
+     "8",
+     "12"
+    ],
+    [
+     "Prisma de base triangular",
+     "5",
+     "6",
+     "9"
+    ],
+    [
+     "Pirâmide de base quadrada",
+     "5",
+     "5",
+     "8"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas faces tem uma caixa de sapato?",
+   "alternativas": [
+    "4",
+    "6",
+    "8",
+    "12"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas arestas tem um cubo?",
+   "linha": true,
+   "resposta": "12"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A planificação de um cubo é formada por:",
+   "alternativas": [
+    "6 quadrados iguais",
+    "4 triângulos e 1 quadrado",
+    "2 círculos e 1 retângulo",
+    "6 triângulos"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que figura espacial lembra o rolo de papel-toalha?",
+   "alternativas": [
+    "Cone",
+    "Pirâmide",
+    "Cilindro",
+    "Cubo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos vértices tem uma pirâmide de base quadrada?",
+   "linha": true,
+   "resposta": "5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma planificação tem 2 círculos e 1 retângulo. Que figura ela forma quando montada?",
+   "alternativas": [
+    "Cone",
+    "Cilindro",
+    "Prisma de base triangular",
+    "Pirâmide"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma planificação tem 2 triângulos e 3 retângulos. Que figura ela forma quando montada?",
+   "alternativas": [
+    "Pirâmide de base quadrada",
+    "Cubo",
+    "Cilindro",
+    "Prisma de base triangular"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa de leite e um cubo têm o mesmo número de faces, vértices e arestas. Qual é, então, a diferença entre eles?",
+   "linhas": 2,
+   "resposta": "No cubo, as 6 faces são quadrados iguais. Na caixa de leite, há faces retangulares, e nem todas são iguais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Some as arestas de um cubo com as arestas de uma pirâmide de base quadrada. Quanto dá?",
+   "linha": true,
+   "resposta": "20 (12 + 8 = 20)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na planificação do móbile, para que servem as abas pequenas?",
+   "alternativas": [
+    "Para colar as faces e fechar o sólido",
+    "Para aumentar o número de faces",
+    "Para o sólido virar um cilindro",
+    "Para contar as arestas"
+   ],
+   "correta": 0
+  }
+ ]
+}

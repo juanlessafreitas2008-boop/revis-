@@ -1,0 +1,139 @@
+{
+ "id": "e02-natal-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2º ano",
+ "titulo": "Cordão de enfeites: descubra o padrão",
+ "resumo": "Montar um cordão de enfeites com padrão, continuar sequências e descobrir o que falta.",
+ "tipo": "explicacao",
+ "duracao": "40 min",
+ "bncc": [
+  "EF02MA10",
+  "EF02MA11"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma SEQUÊNCIA REPETITIVA tem um grupo de elementos que se repete sempre na mesma ordem. Esse grupo é o PADRÃO. Exemplo: ESTRELA, SINO, SINO, ESTRELA, SINO, SINO. O padrão é ESTRELA, SINO, SINO. Descobrindo o padrão, sabemos qual enfeite vem depois e qual falta no meio. Com números também há sequências que seguem uma regra: 2, 4, 6, 8 vai de 2 em 2."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Cordão de enfeites com padrão",
+   "itens": [
+    "Recorte enfeites de papel: estrelas, sinos e bolas. Se preferir, use tampinhas de cores diferentes.",
+    "Em dupla, uma criança inventa um PADRÃO e começa o cordão repetindo o padrão duas vezes.",
+    "A outra criança descobre o padrão e continua o cordão, prendendo os enfeites no barbante com fita adesiva.",
+    "Troquem de papel: agora a outra criança inventa o padrão.",
+    "Desafio: tire um enfeite do meio sem o colega ver. Ele precisa descobrir qual falta.",
+    "Sozinho ou em família: monte o cordão e peça para alguém de casa adivinhar o padrão. Depois pendure o cordão como enfeite."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Barbante",
+    "Papel colorido",
+    "Tesoura sem ponta",
+    "Fita adesiva",
+    "Tampinhas coloridas (se quiser)"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "ESTRELA, SINO, ESTRELA, SINO, ESTRELA, ... Qual enfeite vem depois?",
+   "alternativas": [
+    "ESTRELA",
+    "SINO",
+    "BOLA"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "BOLA, BOLA, LAÇO, BOLA, BOLA, LAÇO. Qual é o padrão?",
+   "alternativas": [
+    "BOLA, BOLA, LAÇO",
+    "BOLA, LAÇO",
+    "LAÇO, LAÇO, BOLA"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "VERDE, VERMELHO, AMARELO, VERDE, VERMELHO, ______, VERDE. Qual cor falta?",
+   "linha": true,
+   "resposta": "AMARELO."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um cordão segue o padrão AZUL, AZUL, BRANCA. Ele tem 12 tampinhas. Quantas tampinhas são BRANCAS?",
+   "linha": true,
+   "resposta": "4 tampinhas brancas (a cada 3 tampinhas, 1 é branca)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Continue a contagem: 5, 10, 15, 20, ____, ____",
+   "linha": true,
+   "resposta": "25 e 30."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número falta? 3, 6, ____, 12, 15",
+   "alternativas": [
+    "8",
+    "10",
+    "9",
+    "7"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Laura pendura 2 estrelas por dia: 2, 4, 6, 8... Quantas estrelas terá no 6º dia?",
+   "alternativas": [
+    "10",
+    "12",
+    "14",
+    "6"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número vem depois? 30, 28, 26, 24, ____",
+   "alternativas": [
+    "20",
+    "23",
+    "25",
+    "22"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique o padrão com suas palavras: SINO, ESTRELA, ESTRELA, SINO, ESTRELA, ESTRELA.",
+   "linhas": 2,
+   "resposta": "Um sino e duas estrelas se repetem sempre nessa ordem."
+  },
+  {
+   "t": "questao",
+   "enunciado": "BOLA, LAÇO, SINO, BOLA, LAÇO, SINO... Qual é o 10º enfeite?",
+   "alternativas": [
+    "BOLA",
+    "LAÇO",
+    "SINO"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente um padrão com 3 enfeites e escreva o padrão repetido duas vezes.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: SINO, BOLA, BOLA, SINO, BOLA, BOLA."
+  }
+ ]
+}

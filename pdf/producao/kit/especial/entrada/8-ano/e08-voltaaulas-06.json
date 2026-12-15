@@ -1,0 +1,160 @@
+{
+ "id": "e08-voltaaulas-06",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Volta às aulas",
+ "serie": "8º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 8º ano",
+ "titulo": "Detetives da energia: auditoria na sala de aula",
+ "resumo": "Investigar os aparelhos elétricos da sala, calcular o consumo de energia em kWh e propor ações para economizar.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EF08CI04",
+  "EF08CI05"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O consumo de energia elétrica de um aparelho depende da potência e do tempo de uso: E = P × t. A potência é dada em watts (W) e vem escrita no aparelho ou na etiqueta. A conta de luz mede a energia em quilowatt-hora (kWh): 1 kWh = 1 000 Wh. Exemplo: uma lâmpada de 10 W ligada 5 horas por dia, durante 30 dias, consome 10 × 5 × 30 = 1 500 Wh, ou seja, 1,5 kWh. Aparelhos mais potentes ou ligados por mais tempo gastam mais energia."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Gincana dos detetives da energia",
+   "itens": [
+    "Divida a turma em equipes. Cada equipe recebe uma ficha e investiga uma parte da escola: sala de aula, sala de informática, cozinha, secretaria (com autorização).",
+    "Listem os aparelhos elétricos, anotem a potência escrita na etiqueta ou no manual e perguntem a funcionários quantas horas por dia eles ficam ligados.",
+    "Calculem o consumo de cada aparelho em kWh por mês (use 20 dias de aula).",
+    "Procurem desperdícios: luz acesa com sol, ventilador ligado em sala vazia, aparelho ligado sem uso.",
+    "Cada equipe propõe duas ações de economia e a turma escreve uma carta à direção com as melhores propostas.",
+    "Sozinho ou em família: faça a auditoria em casa com a ajuda de um adulto e compare com o consumo da conta de luz."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Ficha de investigação (papel e lápis)",
+    "Calculadora",
+    "Prancheta ou caderno",
+    "Etiquetas ou manuais dos aparelhos"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Aparelhos de uma sala (valores de exemplo)",
+   "cab": [
+    "Aparelho",
+    "Potência",
+    "Quantidade",
+    "Uso por dia"
+   ],
+   "linhas": [
+    [
+     "Ventilador",
+     "100 W",
+     "4",
+     "5 h"
+    ],
+    [
+     "Lâmpada de LED",
+     "10 W",
+     "8",
+     "5 h"
+    ],
+    [
+     "Computador",
+     "200 W",
+     "1",
+     "2 h"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a unidade usada na conta de luz para medir a energia consumida?",
+   "alternativas": [
+    "Volt",
+    "Quilowatt-hora (kWh)",
+    "Metro",
+    "Litro"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto consomem os 4 ventiladores da tabela em 20 dias de aula, em kWh?",
+   "linha": true,
+   "resposta": "40 kWh (100 × 4 × 5 × 20 = 40 000 Wh)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto consomem as 8 lâmpadas de LED em 20 dias de aula?",
+   "alternativas": [
+    "8 kWh",
+    "80 kWh",
+    "0,8 kWh",
+    "800 kWh"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto consome o computador em 20 dias de aula?",
+   "linha": true,
+   "resposta": "8 kWh (200 × 2 × 20 = 8 000 Wh)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a energia custasse R$ 0,80 por kWh (valor inventado), quanto custariam os 40 kWh dos ventiladores?",
+   "alternativas": [
+    "R$ 3,20",
+    "R$ 40,00",
+    "R$ 50,00",
+    "R$ 32,00"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se as 8 lâmpadas fossem fluorescentes de 40 W em vez de LED de 10 W, quanto a mais seria gasto em 20 dias, com 5 horas por dia?",
+   "linhas": 3,
+   "resposta": "24 kWh a mais ((40 - 10) × 8 × 5 × 20 = 24 000 Wh)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Entre os aparelhos da tabela, qual tem o maior consumo total no mês?",
+   "alternativas": [
+    "O computador",
+    "As lâmpadas de LED",
+    "Os ventiladores",
+    "Todos gastam igual"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas ações economiza energia na sala?",
+   "alternativas": [
+    "Deixar o ventilador ligado no intervalo",
+    "Apagar as luzes quando a luz do sol for suficiente",
+    "Deixar o computador ligado de um dia para o outro",
+    "Abrir a geladeira várias vezes"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que é melhor que as propostas de economia sejam feitas e combinadas por toda a turma?",
+   "linhas": 2,
+   "resposta": "Porque todos usam os aparelhos, e as ações só dão resultado se todos participarem; combinando juntos, há mais compromisso."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva duas ações de economia de energia que você proporia para a sua escola ou para a sua casa.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplos: aproveitar a luz natural, desligar aparelhos sem uso, trocar lâmpadas por LED, tirar da tomada aparelhos em modo de espera."
+  }
+ ]
+}

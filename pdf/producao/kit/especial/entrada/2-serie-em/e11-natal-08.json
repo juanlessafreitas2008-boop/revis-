@@ -1,0 +1,177 @@
+{
+ "id": "e11-natal-08",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Árvore de enfeites com sólidos geométricos",
+ "resumo": "Construir enfeites com forma de cone, esfera, cubo, cilindro e pirâmide e calcular a área de papel e o volume de cada sólido.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13MAT309",
+  "EM13MAT504"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Muitos enfeites de fim de ano têm forma de sólidos geométricos: a árvore lembra um cone, as bolinhas são esferas e os presentes lembram cubos ou prismas. Para saber quanto papel gastar, calculamos a área da superfície; para saber quanto cabe dentro, o volume. No cone, a geratriz g liga o vértice à borda da base: g² = r² + h². Exemplo: um cone de papel com raio 9 cm e altura 12 cm tem g = 15 cm, e a área lateral é π x r x g = 3,14 x 9 x 15 = 423,9 cm²."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: árvore de enfeites com sólidos geométricos",
+   "itens": [
+    "Em equipes, cada grupo fica com um sólido: cone (a árvore), esfera (bolinha), cubo (presente), cilindro (vela de enfeite) ou pirâmide (estrela de base quadrada).",
+    "Meça e anote raio, altura ou aresta do seu sólido. Desenhe a planificação no papel (a lateral do cone é um setor circular; a do cilindro é um retângulo).",
+    "Recorte, monte com fita e calcule a área de papel usada e o volume do sólido. Use π = 3,14.",
+    "Monte a árvore coletiva: o cone grande no centro e os outros sólidos pendurados com barbante, cada um com uma etiqueta mostrando a área e o volume.",
+    "Sozinho ou em família: faça um enfeite de cada sólido com papel reaproveitado e compare quanto papel cada um gastou."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Cartolina, papel de revista ou caixas de papelão usadas",
+    "Régua, compasso (ou um copo para traçar círculos) e transferidor",
+    "Tesoura e fita adesiva",
+    "Barbante",
+    "Calculadora"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Fórmulas úteis (use π = 3,14)",
+   "cab": [
+    "Sólido",
+    "Área da superfície",
+    "Volume"
+   ],
+   "linhas": [
+    [
+     "Cone (lateral)",
+     "π x r x g",
+     "π x r² x h / 3"
+    ],
+    [
+     "Esfera",
+     "4 x π x r²",
+     "4 x π x r³ / 3"
+    ],
+    [
+     "Cubo de aresta a",
+     "6 x a²",
+     "a³"
+    ],
+    [
+     "Cilindro (lateral)",
+     "2 x π x r x h",
+     "π x r² x h"
+    ],
+    [
+     "Pirâmide",
+     "base + 4 triângulos laterais",
+     "área da base x h / 3"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um cone de papel tem raio 9 cm e altura 12 cm. Quanto mede a geratriz?",
+   "alternativas": [
+    "15 cm",
+    "21 cm",
+    "13 cm",
+    "108 cm"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o volume desse cone de raio 9 cm e altura 12 cm? Use π = 3,14.",
+   "linha": true,
+   "resposta": "1 017,36 cm³ (3,14 x 81 x 12 / 3)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um enfeite em forma de cubo tem aresta de 5 cm. Quanto papel é preciso para cobri-lo inteiro?",
+   "alternativas": [
+    "25 cm²",
+    "125 cm²",
+    "150 cm²",
+    "100 cm²"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área da superfície de uma bolinha esférica de raio 3 cm? Use π = 3,14.",
+   "alternativas": [
+    "28,26 cm²",
+    "113,04 cm²",
+    "37,68 cm²",
+    "339,12 cm²"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule também o volume dessa bolinha de raio 3 cm. O que você percebe ao comparar com a área?",
+   "linha": true,
+   "resposta": "113,04 cm³ (4 x 3,14 x 27 / 3). O número é igual ao da área, mas as unidades são diferentes (cm³ e cm²)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma vela de enfeite é um cilindro de papel sem tampas, com raio 2 cm e altura 10 cm. Quanto papel forma a lateral?",
+   "alternativas": [
+    "62,8 cm²",
+    "125,6 cm²",
+    "251,2 cm²",
+    "40 cm²"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma estrela é uma pirâmide de base quadrada com lado 6 cm e altura 4 cm. A altura de cada triângulo lateral (apótema) mede:",
+   "alternativas": [
+    "4 cm",
+    "6 cm",
+    "7 cm",
+    "5 cm"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área total de papel dessa pirâmide (base e 4 triângulos)?",
+   "linha": true,
+   "resposta": "96 cm² (base 36 cm² e 4 triângulos de 6 x 5 / 2 = 15 cm², somando 60 cm²)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o volume dessa pirâmide?",
+   "alternativas": [
+    "144 cm³",
+    "72 cm³",
+    "48 cm³",
+    "24 cm³"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se dobrarmos o raio de uma bolinha, a área de papel dobra? Explique.",
+   "linhas": 2,
+   "resposta": "Não. A área depende de r², então dobrar o raio multiplica a área por 4 (e o volume por 8)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A turma quer 10 bolinhas de raio 3 cm e tem uma folha de 1 000 cm². O papel basta? Mostre a conta.",
+   "linhas": 2,
+   "resposta": "Não basta. São 10 x 113,04 = 1 130,4 cm², mais que 1 000 cm² (sem contar as sobras dos recortes)."
+  }
+ ]
+}

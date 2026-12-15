@@ -1,0 +1,168 @@
+{
+ "id": "e10-natal-07",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Árvore de enfeites com sólidos geométricos",
+ "resumo": "A turma constrói enfeites a partir de planificações de cubos, pirâmides, cilindros e cones e calcula a área de papel e o volume de cada um.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13MAT309",
+  "EM13MAT504"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A área total de um sólido é a soma das áreas de todas as faces, que aparecem lado a lado na planificação. O volume mede o espaço que o sólido ocupa. Fórmulas úteis: cubo de aresta a tem área 6a² e volume a³; pirâmide tem volume igual a um terço da área da base vezes a altura; cilindro de raio r e altura h tem área lateral 2πrh e volume πr²h; cone tem área lateral πrg, em que g é a geratriz, e volume πr²h ÷ 3. Exemplo: um cubo de aresta 4 cm gasta 6 × 16 = 96 cm² de papel e tem volume 4³ = 64 cm³."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Árvore de enfeites geométricos",
+   "itens": [
+    "Em grupos, dividam os sólidos: cada pessoa fica com um cubo, uma pirâmide de base quadrada, um cilindro ou um cone.",
+    "Desenhem a planificação no papel-cartão com as medidas da tabela, deixando pequenas abas para colar.",
+    "Antes de recortar, calculem a área de papel de cada peça (sem contar as abas) e anotem.",
+    "Recortem, dobrem e colem os sólidos. Prendam um pedaço de barbante em cada um.",
+    "Pendurem os enfeites em um galho seco, em um varal ou em uma árvore desenhada na parede, com uma etiqueta com o nome do sólido e a área calculada.",
+    "Sozinho ou em família: monte pelo menos dois sólidos diferentes com caixas e rolos de papel reaproveitados e meça as peças com régua."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel-cartão, cartolina ou caixas de papelão finas",
+    "Régua, compasso e lápis",
+    "Tesoura com ponta arredondada e cola",
+    "Barbante",
+    "Galho seco ou varal"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Medidas dos enfeites",
+   "cab": [
+    "Sólido",
+    "Medidas"
+   ],
+   "linhas": [
+    [
+     "Cubo",
+     "Aresta de 4 cm"
+    ],
+    [
+     "Pirâmide de base quadrada",
+     "Aresta da base de 6 cm e altura de cada face triangular de 5 cm"
+    ],
+    [
+     "Cilindro",
+     "Raio de 3 cm e altura de 5 cm"
+    ],
+    [
+     "Cone",
+     "Raio de 3 cm e altura de 4 cm"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área total do cubo de aresta 4 cm?",
+   "linha": true,
+   "resposta": "96 cm² (6 × 4² = 96)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o volume desse cubo?",
+   "alternativas": [
+    "16 cm³",
+    "48 cm³",
+    "64 cm³",
+    "96 cm³"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área total da pirâmide (base quadrada de 6 cm e faces triangulares com altura de 5 cm)?",
+   "alternativas": [
+    "66 cm²",
+    "96 cm²",
+    "126 cm²",
+    "180 cm²"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A altura de cada face da pirâmide mede 5 cm e metade da aresta da base mede 3 cm. Use o teorema de Pitágoras para achar a altura da pirâmide.",
+   "linha": true,
+   "resposta": "4 cm (5² = h² + 3², então h² = 16)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o volume da pirâmide?",
+   "alternativas": [
+    "144 cm³",
+    "72 cm³",
+    "36 cm³",
+    "48 cm³"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando π = 3,14, calcule a área lateral do cilindro de raio 3 cm e altura 5 cm.",
+   "linha": true,
+   "resposta": "94,2 cm² (2 × 3,14 × 3 × 5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando π = 3,14, qual é a área total do cilindro, somando as duas bases?",
+   "alternativas": [
+    "94,2 cm²",
+    "122,46 cm²",
+    "150,72 cm²",
+    "141,3 cm²"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O cone tem raio 3 cm e altura 4 cm. Quanto mede a sua geratriz?",
+   "linha": true,
+   "resposta": "5 cm (g² = 3² + 4² = 25)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando π = 3,14, qual é a área lateral do cone?",
+   "alternativas": [
+    "47,1 cm²",
+    "37,68 cm²",
+    "28,26 cm²",
+    "94,2 cm²"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se dobrarmos a aresta do cubo, de 4 cm para 8 cm, o volume fica multiplicado por:",
+   "alternativas": [
+    "2",
+    "4",
+    "6",
+    "8"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "A turma quer fazer 10 cubos de aresta 4 cm. Quanto papel será gasto, sem contar as abas? Uma folha A4 tem 21 cm por 29,7 cm. Considerando só a área, quantas folhas são necessárias no mínimo?",
+   "linhas": 3,
+   "resposta": "960 cm² de papel. Cada folha tem 623,7 cm², então são necessárias pelo menos 2 folhas (960 ÷ 623,7 ≈ 1,54). Na prática podem ser mais, por causa do encaixe das planificações e das abas."
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "id": "e12-anonovo-01",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Ano Novo",
+ "serie": "3ª série EM",
+ "materia": "Geografia",
+ "faixa": "Geografia · 3ª série EM",
+ "titulo": "Fusos horários da virada: quem chega primeiro?",
+ "resumo": "Calcular, com os fusos horários, em que hora de Brasília cada cidade do mundo entra no ano novo e entender a Linha Internacional de Data.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EM13CHS106",
+  "EM13CHS206"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A Terra gira 360° em cerca de 24 horas, ou seja, 15° por hora. Por isso, o planeta foi dividido em fusos horários de cerca de 15° cada, a partir do Meridiano de Greenwich (0°), que serve de referência (UTC). Os lugares a leste de Greenwich têm as horas adiantadas; os lugares a oeste, atrasadas. Brasília fica no fuso UTC-3. Exemplo: quando é meia-noite do dia 1º de janeiro em Londres (UTC+0), em Brasília ainda são 21 h do dia 31 de dezembro, porque Brasília está 3 horas atrás."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Fusos horários da virada",
+   "itens": [
+    "Desenhem uma faixa comprida de papel dividida nos fusos de UTC-12 a UTC+14, como um mapa simplificado.",
+    "Em grupos, cada equipe recebe cartões com as cidades do quadro e cola cada uma no seu fuso.",
+    "Cada grupo monta um relógio de papel com ponteiros móveis. O mediador anuncia \"meia-noite em Kiritimati!\" e os grupos calculam que horas são em Brasília, girando os ponteiros.",
+    "Façam a corrida da meia-noite: de leste para oeste, cada grupo anuncia quando a virada chega à sua cidade e diz a hora correspondente em Brasília. Cada acerto vale um ponto.",
+    "Para fechar, localizem no mapa a Linha Internacional de Data e expliquem por que, ao atravessá-la, o calendário muda um dia.",
+    "Sozinho ou em família: monte a faixa numa folha, escolha 5 cidades e faça uma tabela com a hora de Brasília em que cada uma entra no ano novo; depois confira as contas com alguém da casa."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Tiras de papel ou cartolina",
+    "Prato de papel e colchete para o relógio",
+    "Lápis de cor",
+    "Atlas ou mapa-múndi"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Fusos horários na passagem de ano (horário em vigor nessa época)",
+   "cab": [
+    "Cidade",
+    "Fuso"
+   ],
+   "linhas": [
+    [
+     "Kiritimati (Kiribati)",
+     "UTC+14"
+    ],
+    [
+     "Tóquio (Japão)",
+     "UTC+9"
+    ],
+    [
+     "Moscou (Rússia)",
+     "UTC+3"
+    ],
+    [
+     "Paris (França)",
+     "UTC+1"
+    ],
+    [
+     "Londres (Reino Unido)",
+     "UTC+0"
+    ],
+    [
+     "Fernando de Noronha (Brasil)",
+     "UTC-2"
+    ],
+    [
+     "Brasília (Brasil)",
+     "UTC-3"
+    ],
+    [
+     "Manaus (Brasil)",
+     "UTC-4"
+    ],
+    [
+     "Rio Branco (Brasil)",
+     "UTC-5"
+    ],
+    [
+     "Nova York (Estados Unidos)",
+     "UTC-5"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos graus de longitude correspondem, em média, a 1 hora de diferença?",
+   "alternativas": [
+    "10°",
+    "15°",
+    "24°",
+    "30°"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando é meia-noite da virada em Tóquio (UTC+9), que horas são em Brasília (UTC-3)?",
+   "alternativas": [
+    "12 h do dia 31 de dezembro",
+    "21 h do dia 31 de dezembro",
+    "3 h do dia 1º de janeiro",
+    "9 h do dia 31 de dezembro"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando chega a virada em Paris (UTC+1), que horas são em Brasília?",
+   "linha": true,
+   "resposta": "20 h do dia 31 de dezembro."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes lugares do quadro é o primeiro a entrar no ano novo?",
+   "alternativas": [
+    "Londres",
+    "Tóquio",
+    "Nova York",
+    "Kiritimati"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na virada em Brasília, que horas são em Manaus (UTC-4)?",
+   "linha": true,
+   "resposta": "23 h do dia 31 de dezembro: Manaus ainda espera 1 hora."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando é meia-noite em Brasília, que horas são em Fernando de Noronha (UTC-2)?",
+   "alternativas": [
+    "23 h do dia 31 de dezembro",
+    "1 h do dia 1º de janeiro",
+    "2 h do dia 1º de janeiro",
+    "Também meia-noite"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas horas separam a virada em Kiritimati (UTC+14) da virada em Brasília (UTC-3)?",
+   "linha": true,
+   "resposta": "17 horas (14 - (-3) = 17)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os lugares a leste de Greenwich têm as horas adiantadas?",
+   "alternativas": [
+    "Porque a Terra gira de oeste para leste, e o Sol aparece antes nos lugares mais a leste",
+    "Porque ficam mais perto do Sol",
+    "Porque são mais frios",
+    "Porque estão no Hemisfério Sul"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é a Linha Internacional de Data e o que acontece com o calendário quando alguém a atravessa?",
+   "linhas": 3,
+   "resposta": "É uma linha imaginária, aproximadamente sobre o meridiano de 180°, onde muda a data. Quem a atravessa indo para oeste avança um dia no calendário; quem a atravessa indo para leste volta um dia."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma família em Rio Branco (UTC-5) vai fazer uma chamada de vídeo com parentes em Brasília no momento da virada de Brasília. Que horas serão em Rio Branco? E por que os fusos do Brasil não seguem linhas retas no mapa?",
+   "linhas": 3,
+   "resposta": "Serão 22 h do dia 31 de dezembro em Rio Branco. Os limites dos fusos acompanham, em geral, as fronteiras dos estados e decisões políticas e administrativas, e não exatamente os meridianos."
+  }
+ ]
+}

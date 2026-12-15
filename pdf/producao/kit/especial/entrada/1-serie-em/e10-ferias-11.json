@@ -1,0 +1,158 @@
+{
+ "id": "e10-ferias-11",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Feirinha de férias: custo, receita e lucro",
+ "resumo": "Simular uma feira de artesanato de férias com dinheiro de papel e usar funções afins para calcular custo, receita, lucro e ponto de equilíbrio.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EM13MAT302",
+  "EM13MAT203"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quem vende algo tem um custo fixo (que não depende da quantidade) e um custo por unidade. Se o material de pulseiras custa R$ 30,00 de base e R$ 1,50 por pulseira, o custo é C(x) = 30 + 1,5x. Vendendo cada uma por R$ 4,00, a receita é R(x) = 4x. O lucro é L(x) = R(x) - C(x) = 2,5x - 30. O ponto de equilíbrio é quando o lucro é zero: 2,5x = 30, ou seja, x = 12 pulseiras."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Simulação de feira com dinheiro de papel",
+   "itens": [
+    "Façam notas de papel de R$ 1, R$ 2, R$ 5 e R$ 10. Cada participante recebe R$ 30,00 em notas para comprar.",
+    "Em grupo: cada equipe monta uma barraca imaginária (pulseiras, marcadores de página, chaveiros de sucata) e define custo fixo, custo por unidade e preço de venda.",
+    "Escrevam no cartaz da barraca a função custo C(x), a função receita R(x) e calculem quantas unidades precisam vender para não ter prejuízo.",
+    "Abram a feira por 15 minutos: as equipes se revezam entre vender e comprar, anotando cada venda.",
+    "No fim, cada barraca calcula receita, custo e lucro com as quantidades reais e compara com a previsão.",
+    "Sozinho ou em família: invente uma barraca, simule vendas de 5, 10, 15 e 20 unidades e faça uma tabela do lucro."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Folhas de papel para as notas e os cartazes",
+    "Tesoura",
+    "Canetas coloridas",
+    "Objetos de sucata para representar produtos",
+    "Caderno para anotar as vendas"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Barraca de pulseiras",
+   "cab": [
+    "Item",
+    "Valor"
+   ],
+   "linhas": [
+    [
+     "Custo fixo (fios e fechos)",
+     "R$ 30,00"
+    ],
+    [
+     "Custo por pulseira",
+     "R$ 1,50"
+    ],
+    [
+     "Preço de venda",
+     "R$ 4,00"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o custo para produzir 20 pulseiras?",
+   "alternativas": [
+    "R$ 30,00",
+    "R$ 50,00",
+    "R$ 60,00",
+    "R$ 80,00"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a receita com a venda de 20 pulseiras?",
+   "alternativas": [
+    "R$ 80,00",
+    "R$ 60,00",
+    "R$ 20,00",
+    "R$ 50,00"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o lucro com 20 pulseiras vendidas?",
+   "linha": true,
+   "resposta": "R$ 20,00 (80 - 60)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas pulseiras precisam ser vendidas para o lucro ser de R$ 45,00?",
+   "alternativas": [
+    "18",
+    "24",
+    "30",
+    "45"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que acontece com a barraca se vender só 8 pulseiras?",
+   "alternativas": [
+    "Tem lucro de R$ 20,00",
+    "Tem prejuízo de R$ 10,00",
+    "Não tem lucro nem prejuízo",
+    "Tem lucro de R$ 2,00"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o preço cair para R$ 3,50, qual passa a ser o ponto de equilíbrio?",
+   "linha": true,
+   "resposta": "15 pulseiras (L(x) = 2x - 30 = 0, então x = 15)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um desconto de 25% sobre o preço de R$ 4,00 deixa a pulseira por quanto?",
+   "alternativas": [
+    "R$ 1,00",
+    "R$ 3,75",
+    "R$ 3,25",
+    "R$ 3,00"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "No gráfico de L(x) = 2,5x - 30, o que representa o número 2,5?",
+   "alternativas": [
+    "O lucro de cada pulseira vendida",
+    "O custo fixo",
+    "O número de pulseiras",
+    "O ponto de equilíbrio"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o gráfico do lucro começa abaixo do eixo x quando nenhuma pulseira é vendida?",
+   "linhas": 2,
+   "resposta": "Porque com 0 pulseiras vendidas não há receita, mas o custo fixo de R$ 30,00 já foi pago. Então L(0) = -30, um prejuízo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie sua própria barraca: escreva C(x), R(x), L(x) e calcule o ponto de equilíbrio.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. A função lucro deve ser R(x) - C(x) e o ponto de equilíbrio é o valor de x em que L(x) = 0."
+  }
+ ]
+}

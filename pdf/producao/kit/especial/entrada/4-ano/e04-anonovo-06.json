@@ -1,0 +1,182 @@
+{
+ "id": "e04-anonovo-06",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Ano Novo",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Boletim do tempo da primeira semana do ano",
+ "resumo": "A turma registra as temperaturas máxima e mínima da primeira semana do ano, faz um gráfico de colunas e apresenta um boletim do tempo.",
+ "tipo": "explicacao",
+ "duracao": "1 semana (registro e 1 aula)",
+ "bncc": [
+  "EF04MA24",
+  "EF04MA23"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Temperatura indica quanto algo está quente ou frio e é medida em graus Celsius (°C) com um termômetro. Em um dia, a temperatura máxima é a mais alta e a mínima é a mais baixa. A diferença entre elas mostra quanto a temperatura variou. Exemplo: em um dia de janeiro, a mínima foi 22 °C e a máxima foi 31 °C. A variação foi 31 - 22 = 9 graus. Um gráfico de colunas ajuda a comparar as temperaturas de vários dias."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Boletim do tempo",
+   "itens": [
+    "Durante a primeira semana do ano, anote todo dia a temperatura máxima e a mínima da sua cidade, usando um termômetro ou a previsão do tempo no rádio, na TV ou na internet, com ajuda de um adulto.",
+    "Organize os dados em uma tabela de dupla entrada: os dias nas linhas, a máxima e a mínima nas colunas.",
+    "Em papel quadriculado, faça um gráfico de colunas duplas: uma cor para a máxima e outra para a mínima de cada dia.",
+    "Em equipes, preparem um boletim do tempo como os da TV: um apresentador mostra o gráfico e conta qual foi o dia mais quente e o mais fresco.",
+    "Apresentem o boletim para a turma. Em família, apresente para quem mora com você.",
+    "No fim, comparem: a semana foi quente ou fresca? A temperatura variou muito ao longo de cada dia?"
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Termômetro (se tiver) ou previsão do tempo",
+    "Caderno",
+    "Papel quadriculado",
+    "Lápis de cor e régua"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Temperaturas de uma cidade inventada",
+   "cab": [
+    "Dia",
+    "Mínima (°C)",
+    "Máxima (°C)"
+   ],
+   "linhas": [
+    [
+     "Segunda-feira",
+     "21",
+     "29"
+    ],
+    [
+     "Terça-feira",
+     "22",
+     "31"
+    ],
+    [
+     "Quarta-feira",
+     "23",
+     "33"
+    ],
+    [
+     "Quinta-feira",
+     "20",
+     "27"
+    ],
+    [
+     "Sexta-feira",
+     "22",
+     "30"
+    ],
+    [
+     "Sábado",
+     "24",
+     "34"
+    ],
+    [
+     "Domingo",
+     "23",
+     "32"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a unidade usada no Brasil para medir a temperatura?",
+   "alternativas": [
+    "Metro",
+    "Quilograma",
+    "Grau Celsius",
+    "Litro"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que dia a temperatura máxima foi a mais alta?",
+   "alternativas": [
+    "Quarta-feira",
+    "Sábado",
+    "Domingo",
+    "Terça-feira"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi a menor temperatura mínima da semana e em que dia?",
+   "linha": true,
+   "resposta": "20 °C, na quinta-feira."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi a variação de temperatura na terça-feira?",
+   "linha": true,
+   "resposta": "9 graus (31 - 22 = 9)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que dia a variação entre a máxima e a mínima foi a menor?",
+   "alternativas": [
+    "Segunda-feira",
+    "Sexta-feira",
+    "Domingo",
+    "Quinta-feira"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos graus a máxima de sábado foi maior que a máxima de segunda-feira?",
+   "alternativas": [
+    "5",
+    "3",
+    "7",
+    "13"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi a variação de temperatura na quarta-feira?",
+   "linha": true,
+   "resposta": "10 graus (33 - 23 = 10)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No gráfico de colunas duplas, que dia terá a coluna da máxima mais alta? E que dia terá a coluna da mínima mais baixa?",
+   "linhas": 2,
+   "resposta": "Sábado, com 34 °C, e quinta-feira, com 20 °C."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa diz: \"Nesta semana, todos os dias tiveram máxima acima de 30 °C.\" Ela está certa?",
+   "alternativas": [
+    "Sim, porque fez calor",
+    "Não, porque segunda, quinta e sexta não passaram de 30 °C",
+    "Não, porque nenhum dia passou de 30 °C",
+    "Sim, porque o sábado teve 34 °C"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em lugares de serra no Sul do Brasil, no inverno, a temperatura pode chegar perto de 0 °C. O que pode acontecer com a água nessa temperatura?",
+   "linhas": 2,
+   "resposta": "A 0 °C a água pode congelar e virar gelo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o texto do seu boletim do tempo, contando como foi a semana.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: A semana foi quente. O dia mais quente foi sábado, com 34 °C, e a menor mínima foi na quinta-feira, com 20 °C."
+  }
+ ]
+}

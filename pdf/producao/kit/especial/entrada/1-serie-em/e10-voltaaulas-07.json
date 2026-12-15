@@ -1,0 +1,160 @@
+{
+ "id": "e10-voltaaulas-07",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Volta às aulas",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Desafio do kit escolar mais econômico",
+ "resumo": "Comparar preços de material escolar em equipes, usando preço por unidade, porcentagem, descontos e reajustes.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EM13MAT203",
+  "EM13MAT104"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para comparar ofertas, calculamos o preço por unidade: divida o preço pela quantidade. Um caderno de 200 folhas por R$ 24,00 custa 24 / 200 = R$ 0,12 por folha. Para descontos e aumentos usamos porcentagem: 15% de desconto em R$ 80,00 é 80 · 0,85 = R$ 68,00. Atenção: dois descontos seguidos de 10% não dão 20%, porque o segundo incide sobre o valor já reduzido: 100 · 0,9 · 0,9 = 81, ou seja, 19% de desconto."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Desafio em equipes: o kit mais econômico",
+   "itens": [
+    "O professor (ou alguém da família) prepara cartões com ofertas inventadas de material escolar, como os da tabela abaixo.",
+    "Em grupo: cada equipe recebe uma lista do que precisa comprar e um orçamento fictício de R$ 120,00.",
+    "As equipes calculam o preço por unidade de cada oferta e escolhem as mais vantajosas, anotando cada conta.",
+    "Vence a equipe que comprar a lista inteira gastando menos, desde que todas as contas estejam certas.",
+    "Sozinho ou em família: faça a lista do seu próprio material e compare duas ofertas de cada item com o preço por unidade.",
+    "Para terminar, cada um escreve uma dica de consumo consciente: reaproveitar material do ano anterior também economiza."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Cartões de papel com as ofertas",
+    "Lápis e caderno",
+    "Calculadora (opcional)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Ofertas inventadas para o desafio",
+   "cab": [
+    "Produto",
+    "Oferta 1",
+    "Oferta 2"
+   ],
+   "linhas": [
+    [
+     "Caderno",
+     "200 folhas por R$ 24,00",
+     "96 folhas por R$ 10,56"
+    ],
+    [
+     "Caneta",
+     "Pacote com 4 por R$ 7,20",
+     "Unidade por R$ 2,10"
+    ],
+    [
+     "Mochila",
+     "R$ 80,00 com 15% de desconto",
+     "R$ 70,00 sem desconto"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o preço por folha do caderno de 96 folhas?",
+   "alternativas": [
+    "R$ 0,12",
+    "R$ 0,10",
+    "R$ 0,11",
+    "R$ 0,09"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual caderno tem a folha mais barata?",
+   "alternativas": [
+    "O de 96 folhas",
+    "O de 200 folhas",
+    "Os dois têm o mesmo preço por folha",
+    "Não dá para comparar"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto custa cada caneta no pacote com 4?",
+   "linha": true,
+   "resposta": "R$ 1,80"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto se economiza comprando 4 canetas no pacote em vez de 4 avulsas?",
+   "alternativas": [
+    "R$ 0,30",
+    "R$ 1,20",
+    "R$ 2,10",
+    "R$ 1,80"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o preço da mochila de R$ 80,00 com 15% de desconto?",
+   "alternativas": [
+    "R$ 65,00",
+    "R$ 72,00",
+    "R$ 68,00",
+    "R$ 70,00"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual mochila sai mais barata e por quanto?",
+   "linha": true,
+   "resposta": "A mochila de R$ 80,00 com 15% de desconto, que sai por R$ 68,00: R$ 2,00 a menos que a de R$ 70,00."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma régua custava R$ 20,00 e passou a custar R$ 23,00. Qual foi o reajuste percentual?",
+   "alternativas": [
+    "3%",
+    "23%",
+    "30%",
+    "15%"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma loja dá 10% de desconto e depois mais 10% sobre o novo preço. Qual é o desconto total?",
+   "alternativas": [
+    "20%",
+    "19%",
+    "21%",
+    "10%"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um item custa R$ 50,00. Ele recebe um aumento de 10% e depois um desconto de 10%. O preço final volta a ser R$ 50,00? Mostre a conta.",
+   "linhas": 3,
+   "resposta": "Não. 50 · 1,1 = 55 e 55 · 0,9 = 49,50. O preço final é R$ 49,50, porque o desconto incide sobre o valor já aumentado."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Além do preço, que outros critérios você usaria para escolher o material escolar? Cite dois.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplos: durabilidade, qualidade, reaproveitamento de material do ano anterior, necessidade real do item."
+  }
+ ]
+}

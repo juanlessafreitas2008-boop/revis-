@@ -1,0 +1,165 @@
+{
+ "id": "e07-voltaaulas-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Volta às aulas",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Plano de estudos: o cronograma da semana",
+ "resumo": "Montar um cronograma semanal de estudos, transformando horas em minutos e usando frações e decimais de hora.",
+ "tipo": "explicacao",
+ "duracao": "40 min",
+ "bncc": [
+  "EF07MA12",
+  "EF07MA29"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma hora tem 60 minutos. Por isso, 1/2 hora = 30 min, 1/4 de hora = 15 min e 3/4 de hora = 45 min. Com decimais: 0,5 h = 30 min e 1,5 h = 1 h 30 min. Para transformar horas em minutos, multiplicamos por 60. Para transformar minutos em horas, dividimos por 60. Exemplo: 3 sessões de 40 minutos dão 3 x 40 = 120 minutos, que são 120 : 60 = 2 horas. Num cronograma, somamos os tempos para saber quanto estudamos na semana."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Plano de estudos com cronograma",
+   "itens": [
+    "Liste as matérias e os assuntos que você quer revisar no começo do ano.",
+    "Veja em que horários você tem tempo livre em cada dia da semana, sem esquecer do descanso e da brincadeira.",
+    "Monte um quadro com os dias da semana e escreva o que vai estudar e por quanto tempo em cada dia.",
+    "Some o tempo da semana e confira se ficou equilibrado entre as matérias.",
+    "Em sala, compare o seu cronograma com o de um colega e troquem dicas. Em casa, cole o cronograma num lugar visível e marque com um X cada dia cumprido.",
+    "No fim da semana, veja o que deu certo e ajuste o plano."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Folha de papel ou caderno",
+    "Régua, lápis e lápis de cor",
+    "Relógio ou celular para marcar o tempo"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Cronograma de Júlia",
+   "cab": [
+    "Dia",
+    "Matéria",
+    "Tempo"
+   ],
+   "linhas": [
+    [
+     "Segunda",
+     "Matemática",
+     "45 min"
+    ],
+    [
+     "Terça",
+     "Português",
+     "30 min"
+    ],
+    [
+     "Quarta",
+     "Ciências",
+     "40 min"
+    ],
+    [
+     "Quinta",
+     "Inglês",
+     "25 min"
+    ],
+    [
+     "Sexta",
+     "Revisão geral",
+     "1 h"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto tempo Júlia estuda na semana? Dê a resposta em minutos e em horas e minutos.",
+   "linha": true,
+   "resposta": "200 minutos, ou 3 h 20 min (45 + 30 + 40 + 25 + 60)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos minutos há em 3/4 de hora?",
+   "alternativas": [
+    "34 min",
+    "40 min",
+    "45 min",
+    "75 min"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos minutos há em 1,5 hora?",
+   "alternativas": [
+    "90 min",
+    "150 min",
+    "65 min",
+    "105 min"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que fração do tempo total da semana de Júlia é dedicada à revisão geral?",
+   "alternativas": [
+    "1/5",
+    "3/10",
+    "1/3",
+    "3/20"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marcos estuda 25 minutos por dia, durante 6 dias. Quanto tempo ele estuda? Responda em minutos e em horas.",
+   "linha": true,
+   "resposta": "150 minutos, que são 2,5 horas (2 h 30 min)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lívia começa a estudar às 14h15. Ela faz 3 blocos de 25 minutos, com 5 minutos de pausa entre um bloco e outro. A que horas ela termina?",
+   "linha": true,
+   "resposta": "Às 15h40 (75 min de estudo + 10 min de pausa = 85 min)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos minutos há em 0,4 hora?",
+   "alternativas": [
+    "40 min",
+    "4 min",
+    "24 min",
+    "20 min"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Júlia quer dividir 2 horas igualmente entre 5 matérias. Quanto tempo fica para cada uma?",
+   "alternativas": [
+    "20 min",
+    "30 min",
+    "25 min",
+    "24 min"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual tempo é maior: 2/5 de hora, 0,3 hora ou 20 minutos? Mostre as contas.",
+   "linhas": 2,
+   "resposta": "2/5 de hora. 2/5 de 60 = 24 min; 0,3 x 60 = 18 min; e 20 min. O maior é 24 min."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Monte um cronograma com 5 dias de estudo que some exatamente 4 horas na semana. Mostre a soma.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: 60 + 45 + 45 + 30 + 60 = 240 min = 4 h."
+  }
+ ]
+}

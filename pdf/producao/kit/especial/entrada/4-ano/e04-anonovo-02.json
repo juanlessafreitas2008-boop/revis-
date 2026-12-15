@@ -1,0 +1,196 @@
+{
+ "id": "e04-anonovo-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Ano Novo",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Segredos do calendário: múltiplos e restos",
+ "resumo": "A turma joga um bingo de pistas no calendário de janeiro e descobre regularidades com múltiplos e restos da divisão por 7.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF04MA11",
+  "EF04MA12"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "No calendário, os dias da semana se repetem de 7 em 7. Imagine um janeiro em que o dia 1º cai numa quinta-feira: os dias 8, 15, 22 e 29 também serão quinta-feira. Repare que 1, 8, 15, 22 e 29 deixam resto 1 quando divididos por 7. Dentro do mês, os números que deixam o mesmo resto na divisão por 7 caem no mesmo dia da semana. Os dias 7, 14, 21 e 28 são múltiplos de 7 e deixam resto 0."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Bingo do calendário",
+   "itens": [
+    "Cada pessoa desenha uma cartela de bingo com 9 quadradinhos e escreve nela números de 1 a 31, à escolha, sem repetir.",
+    "Copiem no quadro ou numa folha o calendário desta atividade, de um janeiro que começa numa quinta-feira.",
+    "Quem canta o bingo sorteia cartões com pistas em vez de números, por exemplo: um dia que cai num sábado, um múltiplo de 5, um número que deixa resto 2 na divisão por 7.",
+    "Cada jogador marca um só número da cartela que obedeça à pista e explica por quê, se alguém pedir.",
+    "Ganha quem completar uma linha. Em grupo, as equipes conferem as marcações umas das outras. Em família, um adulto sorteia as pistas e a criança joga com duas cartelas.",
+    "No fim, descubram juntos a regra: que dias caem sempre no mesmo dia da semana?"
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Folhas e lápis",
+    "Tampinhas ou feijões para marcar",
+    "Cartões com pistas",
+    "Saquinho para o sorteio"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Janeiro que começa numa quinta-feira",
+   "cab": [
+    "Dom",
+    "Seg",
+    "Ter",
+    "Qua",
+    "Qui",
+    "Sex",
+    "Sáb"
+   ],
+   "linhas": [
+    [
+     "",
+     "",
+     "",
+     "",
+     "1",
+     "2",
+     "3"
+    ],
+    [
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    [
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "17"
+    ],
+    [
+     "18",
+     "19",
+     "20",
+     "21",
+     "22",
+     "23",
+     "24"
+    ],
+    [
+     "25",
+     "26",
+     "27",
+     "28",
+     "29",
+     "30",
+     "31"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nesse calendário, em que dia da semana cai o dia 15?",
+   "alternativas": [
+    "Quarta-feira",
+    "Quinta-feira",
+    "Sexta-feira",
+    "Sábado"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva todos os sábados desse mês.",
+   "linha": true,
+   "resposta": "3, 10, 17, 24 e 31."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os dias 2, 9, 16, 23 e 30 são todos:",
+   "alternativas": [
+    "sextas-feiras",
+    "domingos",
+    "múltiplos de 2",
+    "múltiplos de 9"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Continue a sequência dos múltiplos de 7: 7, 14, 21, ___",
+   "linha": true,
+   "resposta": "28"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o resto da divisão de 24 por 7?",
+   "alternativas": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os dias 3 e 24 caem no mesmo dia da semana. Que resto eles deixam na divisão por 7?",
+   "linha": true,
+   "resposta": "Resto 3."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes números deixa resto 1 na divisão por 7, como o dia 1?",
+   "alternativas": [
+    "22",
+    "14",
+    "20",
+    "27"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pista do bingo diz: marque um múltiplo de 5. Quais números de 1 a 31 servem?",
+   "linhas": 2,
+   "resposta": "5, 10, 15, 20, 25 e 30."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o dia 1º cai numa quinta-feira, em que dia da semana cai o dia 29?",
+   "alternativas": [
+    "Segunda-feira",
+    "Terça-feira",
+    "Sexta-feira",
+    "Quinta-feira"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Fevereiro começa no dia seguinte a 31 de janeiro. Em que dia da semana cai 1º de fevereiro nesse calendário? Explique.",
+   "linhas": 2,
+   "resposta": "Domingo, porque 31 de janeiro é sábado."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie uma pista nova para o bingo usando múltiplos ou restos e diga dois números que a obedecem.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: um múltiplo de 4, como 8 e 12."
+  }
+ ]
+}

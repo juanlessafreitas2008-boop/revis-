@@ -1,0 +1,178 @@
+{
+ "id": "e07-natal-09",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Guirlandas de papelão e o número pi",
+ "resumo": "Medir objetos redondos com barbante, descobrir o número pi e usá-lo para calcular quanto de fita cabe em uma guirlanda.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EF07MA33",
+  "EF07MA22"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Circunferência é o conjunto de pontos que ficam à mesma distância de um ponto chamado centro. Essa distância é o raio, e o diâmetro vale dois raios. Em qualquer circunferência, se dividirmos o comprimento pelo diâmetro, o resultado é sempre o mesmo número, chamado pi (π), que vale aproximadamente 3,14. Por isso, comprimento = π x diâmetro. Exemplo: uma guirlanda com 30 cm de diâmetro tem contorno de aproximadamente 3,14 x 30 = 94,2 cm. Essa é a fita necessária para dar uma volta nela."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Oficina das guirlandas e caça ao pi",
+   "itens": [
+    "Em duplas, escolham 4 objetos redondos: tampa, prato, lata, copo, rolo de fita adesiva.",
+    "Contornem cada objeto com barbante, marquem com caneta onde o barbante se encontra e meçam esse comprimento na régua. Depois meçam o diâmetro, passando a régua pelo centro.",
+    "Anotem tudo numa tabela e dividam o comprimento pelo diâmetro com a calculadora. Comparem os resultados de todas as duplas.",
+    "Agora construam a guirlanda: com compasso, ou com barbante preso a um lápis, tracem no papelão duas circunferências de mesmo centro, uma de raio 15 cm e outra de raio 11 cm, e recortem o anel.",
+    "Calculem quanto de fita ou de papel crepom precisam para contornar a guirlanda por fora e conferam medindo com barbante.",
+    "Sozinho ou em família: faça as medições com objetos da cozinha e monte uma guirlanda pequena com um prato como molde. Peça ajuda de um adulto para recortar o papelão."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Barbante e régua",
+    "Objetos redondos (tampa, prato, lata, copo)",
+    "Calculadora",
+    "Papelão e compasso (ou barbante e lápis)",
+    "Tesoura sem ponta, cola, fita ou papel crepom"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Medições de uma dupla (dados do exercício)",
+   "cab": [
+    "Objeto",
+    "Comprimento (cm)",
+    "Diâmetro (cm)",
+    "Comprimento : diâmetro"
+   ],
+   "linhas": [
+    [
+     "Tampa de pote",
+     "25,1",
+     "8",
+     "≈ 3,14"
+    ],
+    [
+     "Prato",
+     "69,1",
+     "22",
+     "≈ 3,14"
+    ],
+    [
+     "Lata",
+     "31,4",
+     "10",
+     "?"
+    ],
+    [
+     "Copo",
+     "22,0",
+     "7",
+     "≈ 3,14"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O raio de uma circunferência é:",
+   "alternativas": [
+    "a distância do centro até qualquer ponto da circunferência",
+    "o contorno inteiro da circunferência",
+    "a medida de um lado ao outro passando fora do centro",
+    "sempre igual ao dobro do diâmetro"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na tabela, quanto dá o comprimento da lata dividido pelo seu diâmetro?",
+   "linha": true,
+   "resposta": "3,14 (31,4 : 10)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A guirlanda da dinâmica tem raio externo de 15 cm. Qual é o seu diâmetro externo?",
+   "linha": true,
+   "resposta": "30 cm (2 x 15)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando π = 3,14, quanto mede o contorno externo dessa guirlanda?",
+   "alternativas": [
+    "47,1 cm",
+    "45 cm",
+    "94,2 cm",
+    "188,4 cm"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para dar 3 voltas de fita no contorno externo da guirlanda, quantos centímetros de fita são necessários?",
+   "linha": true,
+   "resposta": "282,6 cm (3 x 94,2)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma bandeja redonda tem 20 cm de diâmetro. Qual é o comprimento do seu contorno (π = 3,14)?",
+   "alternativas": [
+    "31,4 cm",
+    "62,8 cm",
+    "60 cm",
+    "125,6 cm"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O contorno de uma lata mede 47,1 cm. Qual é o seu diâmetro (π = 3,14)?",
+   "alternativas": [
+    "14 cm",
+    "23,55 cm",
+    "150 cm",
+    "15 cm"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma guirlanda tem raio de 12 cm. Qual é o comprimento do seu contorno (π = 3,14)?",
+   "alternativas": [
+    "37,68 cm",
+    "75,36 cm",
+    "72 cm",
+    "452,16 cm"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na guirlanda de contorno 94,2 cm, você quer colar um enfeite a cada 15,7 cm. Quantos enfeites vai colar?",
+   "linha": true,
+   "resposta": "6 enfeites (94,2 : 15,7 = 6)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que todas as divisões de comprimento por diâmetro da tabela deram perto de 3,14?",
+   "alternativas": [
+    "Porque todos os objetos tinham o mesmo tamanho",
+    "Porque a régua estava com defeito",
+    "Porque só objetos de cozinha dão esse resultado",
+    "Porque essa razão é a mesma em qualquer circunferência: é o número π"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Arquimedes, matemático grego da Antiguidade, mostrou que π fica entre 3 10/71 e 3 1/7. Escreva 3 1/7 como número decimal, com duas casas, e compare com 3,14.",
+   "linhas": 2,
+   "resposta": "3 1/7 = 22/7 ≈ 3,14. É praticamente o mesmo valor que usamos para π."
+  }
+ ]
+}

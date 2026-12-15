@@ -1,0 +1,177 @@
+{
+ "id": "e03-natal-07",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3º ano",
+ "titulo": "Enfeites em fileiras: desafio da multiplicação",
+ "resumo": "Desafio em equipes para arrumar enfeites em fileiras iguais e escrever as multiplicações por 2, 3, 4, 5 e 10.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF03MA07",
+  "EF03MA03"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Multiplicar é somar parcelas iguais de um jeito mais rápido. Exemplo: 4 caixas com 5 bolinhas em cada uma são 5 + 5 + 5 + 5 = 20, ou 4 x 5 = 20. A multiplicação também aparece em arrumações em fileiras iguais: um painel com 3 fileiras de 4 enfeites tem 3 x 4 = 12 enfeites. Saber as tabuadas do 2, 3, 4, 5 e 10 ajuda a fazer contas de cabeça."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Desafio das arrumações",
+   "itens": [
+    "Cada equipe recebe uma quantidade de tampinhas, como 12, 15, 20 ou 24. Elas representam enfeites para pendurar num painel.",
+    "O desafio é arrumar todas as tampinhas em fileiras iguais, formando um retângulo, do maior número possível de jeitos.",
+    "Para cada arrumação, a equipe escreve a multiplicação. Exemplo: 3 fileiras de 4 tampinhas é 3 x 4 = 12.",
+    "Cada arrumação nova vale 1 ponto. Uma arrumação que nenhuma outra equipe achou vale 1 ponto extra.",
+    "Em casa ou sozinho, faça o desafio com feijões ou botões e peça a alguém da família para conferir as contas.",
+    "No fim, colem as tampinhas num painel de papelão com a arrumação preferida, formando um enfeite."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Tampinhas, feijões ou botões",
+    "Papel e lápis",
+    "Papelão",
+    "Cola"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Arrumações de 12 enfeites",
+   "cab": [
+    "Fileiras",
+    "Enfeites em cada fileira",
+    "Multiplicação"
+   ],
+   "linhas": [
+    [
+     "1",
+     "12",
+     "1 x 12 = 12"
+    ],
+    [
+     "2",
+     "6",
+     "2 x 6 = 12"
+    ],
+    [
+     "3",
+     "4",
+     "3 x 4 = 12"
+    ],
+    [
+     "4",
+     "3",
+     "4 x 3 = 12"
+    ],
+    [
+     "6",
+     "2",
+     "6 x 2 = 12"
+    ],
+    [
+     "12",
+     "1",
+     "12 x 1 = 12"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 3 x 5 =",
+   "linha": true,
+   "resposta": "15"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva: 4 x 4 =",
+   "linha": true,
+   "resposta": "16"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual multiplicação representa 2 + 2 + 2 + 2 + 2?",
+   "alternativas": [
+    "2 x 2",
+    "5 x 2",
+    "2 + 5",
+    "10 x 2"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um painel tem 4 fileiras com 3 enfeites em cada uma. Quantos enfeites há no painel?",
+   "alternativas": [
+    "7",
+    "14",
+    "12",
+    "43"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma equipe arrumou 20 tampinhas em 4 fileiras iguais. Quantas tampinhas ficaram em cada fileira?",
+   "alternativas": [
+    "4",
+    "5",
+    "16",
+    "24"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em cada caixa de presente há 5 bombons. Quantos bombons há em 7 caixas?",
+   "linha": true,
+   "resposta": "35 bombons (7 x 5 = 35)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas arrumações NÃO usa exatamente 15 tampinhas?",
+   "alternativas": [
+    "3 fileiras de 5",
+    "5 fileiras de 3",
+    "1 fileira de 15",
+    "2 fileiras de 7"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 24 tampinhas, escreva duas arrumações diferentes em fileiras iguais e as multiplicações.",
+   "linhas": 2,
+   "resposta": "Duas entre: 2 x 12, 3 x 8, 4 x 6, 6 x 4, 8 x 3, 12 x 2, 1 x 24, 24 x 1 (todas dão 24)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas multiplicações dá 20?",
+   "alternativas": [
+    "4 x 5",
+    "3 x 6",
+    "2 x 9",
+    "10 x 3"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 3 x ___ = 24",
+   "linha": true,
+   "resposta": "8"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente um problema de multiplicação por 4 com enfeites e resolva.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: 4 janelas com 6 estrelas em cada uma: 4 x 6 = 24 estrelas."
+  }
+ ]
+}

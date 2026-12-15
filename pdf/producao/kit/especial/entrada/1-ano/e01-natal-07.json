@@ -1,0 +1,158 @@
+{
+ "id": "e01-natal-07",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "1º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1º ano",
+ "titulo": "Saquinho da sorte: certeza, talvez ou impossível",
+ "resumo": "Sortear bolinhas coloridas de saquinhos e classificar o que vai acontecer com certeza, o que talvez aconteça e o que é impossível.",
+ "tipo": "explicacao",
+ "duracao": "40 min",
+ "bncc": [
+  "EF01MA20",
+  "EF01MA03"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Algumas coisas vão acontecer COM CERTEZA, outras TALVEZ aconteçam e outras são IMPOSSÍVEIS. Exemplo: num saquinho há só bolinhas vermelhas. Se eu tirar uma sem olhar, com certeza ela será VERMELHA, e tirar uma azul é impossível. Se o saquinho tiver bolinhas vermelhas e azuis, TALVEZ saia azul. Quando há mais bolinhas de uma cor, fica mais fácil sair essa cor."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Saquinho da sorte",
+   "itens": [
+    "Faça bolinhas de papel amassado de 3 cores, ou use tampinhas coloridas, e arrume 2 saquinhos que não deixem ver o que tem dentro.",
+    "Monte o SAQUINHO 1 com 10 bolinhas vermelhas. Monte o SAQUINHO 2 com 8 vermelhas e 2 verdes.",
+    "Antes de cada sorteio, todos dizem: sair VERMELHA é certeza, talvez ou impossível? E VERDE? E AMARELA?",
+    "Sorteie uma bolinha sem olhar, mostre e devolva ao saquinho. Anote a cor com um tracinho numa tabela.",
+    "Em grupo: cada criança faz um sorteio, e a turma registra 10 sorteios de cada saquinho. Sozinho ou em família: faça 10 sorteios com um adulto e anotem juntos.",
+    "No final, contem os tracinhos: que cor saiu mais vezes no saquinho 2? Por quê?"
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel colorido ou tampinhas de 3 cores",
+    "2 saquinhos ou meias",
+    "Papel e lápis"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "O que tem nos saquinhos",
+   "cab": [
+    "Saquinho",
+    "Vermelhas",
+    "Verdes",
+    "Amarelas"
+   ],
+   "linhas": [
+    [
+     "1",
+     "10",
+     "0",
+     "0"
+    ],
+    [
+     "2",
+     "8",
+     "2",
+     "0"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "No saquinho 1 só há bolinhas vermelhas. Sair VERMELHA é:",
+   "alternativas": [
+    "Certeza",
+    "Talvez",
+    "Impossível"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "No saquinho 1, sair VERDE é:",
+   "alternativas": [
+    "Certeza",
+    "Talvez",
+    "Impossível"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "No saquinho 2, sair VERDE é:",
+   "alternativas": [
+    "Certeza",
+    "Talvez",
+    "Impossível"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No saquinho 2, de que cor há MAIS bolinhas?",
+   "linha": true,
+   "resposta": "Vermelha (8 vermelhas e 2 verdes)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No saquinho 2, que cor é mais fácil de sair?",
+   "alternativas": [
+    "Verde",
+    "Vermelha",
+    "Amarela"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas bolinhas há no saquinho 2 ao todo?",
+   "linha": true,
+   "resposta": "10 (8 + 2 = 10)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Amanhã vai ter manhã, tarde e noite. Isso vai acontecer:",
+   "alternativas": [
+    "Com certeza",
+    "Talvez",
+    "É impossível"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um gato vai voar até a Lua. Isso:",
+   "alternativas": [
+    "Vai acontecer com certeza",
+    "Talvez aconteça",
+    "É impossível"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Vai chover amanhã: é certeza, talvez ou impossível?",
+   "linha": true,
+   "resposta": "Talvez."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Monte um saquinho em que sair AMARELA seja impossível. Que cores você colocaria?",
+   "linhas": 2,
+   "resposta": "Qualquer saquinho sem bolinhas amarelas. Exemplo: só vermelhas e verdes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Diga uma coisa que vai acontecer com certeza no ano novo.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: depois de dezembro vem janeiro."
+  }
+ ]
+}

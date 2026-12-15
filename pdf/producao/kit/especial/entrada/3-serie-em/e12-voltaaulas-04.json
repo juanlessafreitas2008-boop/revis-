@@ -1,0 +1,168 @@
+{
+ "id": "e12-voltaaulas-04",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Volta às aulas",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Pesquisa de campo: como a turma chega à escola",
+ "resumo": "Planejar e aplicar uma pesquisa amostral sobre o trajeto até a escola e comunicar os resultados com tabelas e gráficos.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13MAT202",
+  "EM13MAT406"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma pesquisa amostral começa com uma pergunta clara, a escolha de quem vai responder (a amostra) e um registro organizado. Depois, montamos a tabela de frequências: a frequência absoluta diz quantos, e a relativa diz que parte do total. Num gráfico de setores, o ângulo de cada setor é a frequência relativa vezes 360°. Exemplo: se 12 de 40 estudantes vêm a pé, a frequência relativa é 12 ÷ 40 = 0,30 = 30%, e o setor tem 0,30 × 360° = 108°."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: pesquisa de campo com gráfico",
+   "itens": [
+    "Em grupo, escrevam a pergunta da pesquisa e as opções de resposta (a pé, ônibus, bicicleta, carro ou moto, outro). Incluam também o tempo de trajeto, em minutos.",
+    "Definam a amostra, por exemplo 40 estudantes de turmas e turnos diferentes, e expliquem como evitar uma amostra viciada.",
+    "Apliquem a pesquisa no intervalo ou no bairro, com respeito, anotando as respostas numa tabela.",
+    "Calculem frequências, porcentagens e ângulos do gráfico de setores. Para o tempo de trajeto, calculem a média e a mediana.",
+    "Desenhem um gráfico de setores (com transferidor) e um de barras, e escrevam um relatório curto com as conclusões.",
+    "Sozinho, pesquise com a família e com vizinhos (pelo menos 15 pessoas) e faça o mesmo tratamento dos dados."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Prancheta ou caderno",
+    "Caneta",
+    "Transferidor e compasso",
+    "Régua",
+    "Lápis de cor",
+    "Calculadora"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Resultados de exemplo (40 estudantes)",
+   "cab": [
+    "Meio de transporte",
+    "Frequência absoluta"
+   ],
+   "linhas": [
+    [
+     "A pé",
+     "12"
+    ],
+    [
+     "Ônibus",
+     "16"
+    ],
+    [
+     "Bicicleta",
+     "4"
+    ],
+    [
+     "Carro ou moto",
+     "6"
+    ],
+    [
+     "Outro",
+     "2"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a frequência relativa de quem vem de ônibus, em porcentagem?",
+   "linha": true,
+   "resposta": "40% (16 ÷ 40)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o ângulo do setor 'Bicicleta' no gráfico de setores?",
+   "alternativas": [
+    "36°",
+    "4°",
+    "10°",
+    "40°"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a moda dessa pesquisa?",
+   "alternativas": [
+    "A pé",
+    "Carro ou moto",
+    "Ônibus",
+    "Bicicleta"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que porcentagem dos estudantes NÃO vem a pé?",
+   "linha": true,
+   "resposta": "70%."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A soma dos ângulos de todos os setores deve ser:",
+   "alternativas": [
+    "100°",
+    "180°",
+    "40°",
+    "360°"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os tempos de trajeto de 7 estudantes foram 5, 10, 10, 15, 20, 25 e 45 minutos. Calcule a média.",
+   "linha": true,
+   "resposta": "Cerca de 18,6 min (130 ÷ 7)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a mediana desses tempos?",
+   "alternativas": [
+    "10 min",
+    "15 min",
+    "20 min",
+    "18,6 min"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual amostra é mais adequada para saber como os estudantes da escola chegam até ela?",
+   "alternativas": [
+    "Só os amigos do grupo",
+    "Só quem chega de carro à porta da escola",
+    "Estudantes sorteados de todas as turmas e turnos",
+    "Só uma turma do turno da manhã"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o gráfico de setores é bom para esta pesquisa? Quando o de barras seria melhor?",
+   "linhas": 2,
+   "resposta": "O de setores mostra bem as partes de um todo, com porcentagens que somam 100%; o de barras é melhor para comparar muitas categorias, valores próximos ou dados que não formam um todo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma conclusão de relatório com base na tabela de exemplo.",
+   "linhas": 2,
+   "resposta": "Exemplo: O ônibus é o meio mais usado (40%), seguido da caminhada (30%); só 10% usam bicicleta, o que pode indicar falta de ciclovias ou de bicicletários."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Apresente os resultados da sua pesquisa: pergunta, amostra, tabela e principal conclusão.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal."
+  }
+ ]
+}

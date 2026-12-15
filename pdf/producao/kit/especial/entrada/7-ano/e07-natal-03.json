@@ -1,0 +1,174 @@
+{
+ "id": "e07-natal-03",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "7º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 7º ano",
+ "titulo": "Desafio da caixa térmica para a sobremesa gelada",
+ "resumo": "Construir caixas térmicas com sucata para conservar um cubo de gelo e entender condução, convecção, irradiação e materiais isolantes.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EF07CI03",
+  "EF07CI02"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Calor é energia térmica que passa de um corpo mais quente para um mais frio, até os dois ficarem com a mesma temperatura (equilíbrio térmico). Temperatura indica o grau de agitação das partículas de um corpo. O calor se propaga de três formas: condução, por contato; convecção, pelo movimento de líquidos e gases; e irradiação, por ondas, como a luz do Sol. Materiais isolantes, como isopor, lã e cortiça, dificultam a passagem do calor. Exemplo: o isopor tem muito ar preso e por isso conserva o gelo da sobremesa por mais tempo."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Desafio da caixa térmica",
+   "itens": [
+    "Em equipes de 3 ou 4, planejem uma caixa que conserve um cubo de gelo pelo maior tempo possível, usando só sucata: caixa de leite ou de sapato, jornal, pano, papel-alumínio, retalhos de isopor, lã.",
+    "Construam a caixa. Anotem quais materiais usaram e em que ordem (de dentro para fora).",
+    "Todas as equipes recebem cubos de gelo do mesmo tamanho ao mesmo tempo. Deixem um cubo a mais num prato descoberto: ele é o controle, que serve para comparar.",
+    "Depois de 60 minutos, abram as caixas e meçam a água derretida com uma seringa sem agulha ou um copinho medidor. Vence quem tiver menos água derretida.",
+    "Sozinho ou em família: faça duas caixas diferentes e compare com o cubo do prato. Peça ajuda de um adulto para tirar o gelo do congelador.",
+    "Registrem os resultados numa tabela e expliquem, com as palavras condução, convecção e irradiação, por que a caixa vencedora funcionou melhor."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Cubos de gelo do mesmo tamanho",
+    "Caixas de leite, de sapato ou potes",
+    "Jornal, pano, lã, papel-alumínio, retalhos de isopor",
+    "Fita adesiva e tesoura sem ponta",
+    "Seringa sem agulha ou copinho medidor",
+    "Relógio para marcar o tempo"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Exemplo de resultado de uma turma (dados inventados)",
+   "cab": [
+    "Equipe",
+    "Materiais",
+    "Água derretida em 60 min"
+   ],
+   "linhas": [
+    [
+     "A",
+     "Caixa de sapato e jornal",
+     "18 mL"
+    ],
+    [
+     "B",
+     "Caixa de leite, isopor e alumínio por fora",
+     "7 mL"
+    ],
+    [
+     "C",
+     "Pote com pano de prato",
+     "15 mL"
+    ],
+    [
+     "Controle",
+     "Prato descoberto",
+     "30 mL"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que sentido o calor passa espontaneamente?",
+   "alternativas": [
+    "Do corpo mais quente para o corpo mais frio",
+    "Do corpo mais frio para o corpo mais quente",
+    "Sempre de cima para baixo",
+    "Do corpo menor para o corpo maior"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes materiais é o melhor isolante térmico?",
+   "alternativas": [
+    "Alumínio",
+    "Cobre",
+    "Isopor",
+    "Ferro"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela, qual equipe venceu o desafio?",
+   "linha": true,
+   "resposta": "A equipe B, com apenas 7 mL de água derretida."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando você encosta a mão numa panela quente, o calor chega à sua pele principalmente por:",
+   "alternativas": [
+    "convecção",
+    "irradiação",
+    "condução",
+    "evaporação"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O calor do Sol chega até a Terra atravessando o espaço, onde quase não há matéria. Essa forma de propagação é a:",
+   "alternativas": [
+    "irradiação",
+    "condução",
+    "convecção",
+    "fusão"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o cubo de gelo do prato descoberto derreteu mais que os outros?",
+   "linhas": 2,
+   "resposta": "Porque recebeu calor do ar e da mesa sem nenhuma barreira isolante, por condução e convecção, além da irradiação do ambiente."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique a diferença entre temperatura e calor.",
+   "linhas": 2,
+   "resposta": "Temperatura indica o grau de agitação das partículas de um corpo. Calor é a energia térmica que passa de um corpo mais quente para um mais frio."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na caixa da equipe B, o papel-alumínio brilhante por fora ajudou porque:",
+   "alternativas": [
+    "esquenta o gelo mais devagar por ser metal pesado",
+    "produz frio quando é dobrado",
+    "deixa o ar entrar mais rápido na caixa",
+    "reflete parte da irradiação que vem do ambiente"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O piso de cerâmica e o tapete estão na mesma temperatura, mas o piso parece mais frio ao pisar descalço. Por quê?",
+   "alternativas": [
+    "A cerâmica está sempre a uma temperatura menor que o tapete",
+    "A cerâmica conduz melhor o calor e retira calor do pé mais depressa",
+    "O tapete produz calor próprio",
+    "O pé fica mais quente sobre a cerâmica"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A garrafa térmica tem paredes duplas com vácuo entre elas e superfícies espelhadas. Explique como isso ajuda a manter o café quente.",
+   "linhas": 3,
+   "resposta": "O vácuo quase não tem matéria, então dificulta a condução e a convecção. As superfícies espelhadas refletem a irradiação de volta. Assim o calor demora a sair."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se você fosse repetir o desafio, que mudança faria na caixa para conservar ainda mais o gelo? Explique.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Espera-se uma mudança que aumente o isolamento, como camadas com ar preso, menos aberturas ou alumínio refletindo por fora."
+  }
+ ]
+}

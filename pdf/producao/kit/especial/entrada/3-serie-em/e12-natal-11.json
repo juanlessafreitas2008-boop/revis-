@@ -1,0 +1,162 @@
+{
+ "id": "e12-natal-11",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Química das soluções no escape room da ceia",
+ "resumo": "Resolver desafios de concentração, diluição e massa molar para abrir os cadeados de um escape room de papel ambientado na cozinha.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EM13CNT301",
+  "EM13CNT307"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Química. Uma solução é uma mistura homogênea de soluto (o que se dissolve) e solvente (em geral, a água). A concentração comum é C = m ÷ V, a massa de soluto pelo volume da solução, em g/L. A concentração em quantidade de matéria é M = n ÷ V, em mol/L, com n = massa ÷ massa molar. Na diluição, acrescenta-se solvente e a massa de soluto não muda: C1 · V1 = C2 · V2. Exemplo: 200 g de açúcar em 0,5 L de calda dão C = 200 ÷ 0,5 = 400 g/L. Diluindo essa calda até 2 L, C2 = 400 × 0,5 ÷ 2 = 100 g/L."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Escape room de papel",
+   "itens": [
+    "A história: a receita da ceia ficou trancada num baú com quatro cadeados de números, e cada código sai de um desafio de Química.",
+    "Em grupos, preparem um envelope ou uma caixinha de sucata para cada cadeado, com o desafio escrito por fora e a pista seguinte por dentro.",
+    "Os grupos resolvem os desafios do quadro na ordem. O professor ou um colega confere o código: se estiver certo, o grupo abre o envelope seguinte.",
+    "Vence quem abrir os quatro cadeados primeiro, mas todos terminam e cada grupo explica para a turma os cálculos de um dos desafios.",
+    "Sozinho ou em família: resolva os desafios marcando o tempo e peça a alguém da casa para conferir os códigos com o gabarito.",
+    "Experiência extra, com ajuda de um adulto: dissolva colheres de açúcar num copo de água fria e num copo de água morna da torneira e compare quanto dissolve em cada um."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Envelopes ou caixinhas de sucata",
+    "Papel, caneta e calculadora",
+    "Tabela periódica ou as massas atômicas do quadro",
+    "Copos, água e açúcar para a experiência extra"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Desafios dos cadeados (massas atômicas: H = 1, C = 12, O = 16, Na = 23, Cl = 35,5)",
+   "cab": [
+    "Cadeado",
+    "Desafio"
+   ],
+   "linhas": [
+    [
+     "1",
+     "Uma calda tem 200 g de açúcar em 0,5 L de solução. Código: a concentração, em g/L."
+    ],
+    [
+     "2",
+     "Um suco concentrado deve ser diluído na proporção de 1 parte de suco para 4 partes de água. Código: o volume final, em mL, usando 300 mL de suco."
+    ],
+    [
+     "3",
+     "34,2 g de sacarose (C12H22O11) são dissolvidos em água até completar 0,5 L. Código: a concentração em mol/L multiplicada por 10."
+    ],
+    [
+     "4",
+     "20 g de sal são dissolvidos em 180 g de água. Código: a porcentagem em massa do sal na solução."
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na calda de açúcar, qual é o soluto e qual é o solvente?",
+   "alternativas": [
+    "Soluto: água; solvente: açúcar",
+    "Soluto: açúcar; solvente: água",
+    "Os dois são solventes",
+    "Os dois são solutos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Código do cadeado 1: qual é a concentração da calda em g/L?",
+   "linha": true,
+   "resposta": "400 g/L (200 ÷ 0,5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Código do cadeado 2: qual é o volume final do suco, em mL?",
+   "linha": true,
+   "resposta": "1 500 mL (300 mL de suco + 1 200 mL de água)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o suco concentrado tem 50 g/L de açúcar, qual é a concentração depois da diluição do cadeado 2?",
+   "alternativas": [
+    "10 g/L",
+    "12,5 g/L",
+    "40 g/L",
+    "250 g/L"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a massa molar da sacarose, C12H22O11.",
+   "linha": true,
+   "resposta": "342 g/mol (12 × 12 + 22 × 1 + 11 × 16)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a concentração da solução do cadeado 3, em mol/L?",
+   "alternativas": [
+    "0,1 mol/L",
+    "0,2 mol/L",
+    "0,05 mol/L",
+    "2 mol/L"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No cadeado 4, qual é a porcentagem em massa do sal na solução?",
+   "alternativas": [
+    "11,1%",
+    "9%",
+    "20%",
+    "10%"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao acrescentar água a uma solução, o que acontece?",
+   "alternativas": [
+    "A massa de soluto aumenta",
+    "A concentração aumenta",
+    "A concentração diminui, mas a massa de soluto continua a mesma",
+    "O soluto desaparece"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos gramas de NaCl (massa molar 58,5 g/mol) são necessários para preparar 1 L de solução 0,2 mol/L?",
+   "linha": true,
+   "resposta": "11,7 g (0,2 × 58,5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Suponha que, a 20 °C, no máximo 200 g de açúcar se dissolvam em 100 g de água. O que acontece se colocarmos 250 g de açúcar em 100 g de água nessa temperatura?",
+   "linhas": 3,
+   "resposta": "Dissolvem-se 200 g e a solução fica saturada; os outros 50 g não se dissolvem e ficam no fundo, formando o corpo de fundo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na experiência extra, por que se dissolve mais açúcar na água morna?",
+   "linhas": 2,
+   "resposta": "Porque a solubilidade do açúcar aumenta com a temperatura: na água morna as partículas têm mais energia, e a água consegue dissolver mais soluto."
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "id": "e08-ferias-13",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "8º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 8º ano",
+ "titulo": "Estação meteorológica de sucata no quintal",
+ "resumo": "Construir um pluviômetro e uma biruta com sucata, registrar o tempo por uma semana e conhecer as variáveis da previsão do tempo.",
+ "tipo": "explicacao",
+ "duracao": "1 semana de registros",
+ "bncc": [
+  "EF08CI15"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A previsão do tempo usa medidas de várias variáveis: temperatura, umidade do ar, pressão atmosférica, direção e velocidade do vento e quantidade de chuva. Cada uma é medida por um instrumento: termômetro, higrômetro, barômetro, biruta ou cata-vento, anemômetro e pluviômetro. A chuva é medida em milímetros: 1 mm de chuva significa 1 litro de água em cada metro quadrado. Exemplo: se o pluviômetro marcou 10 mm, caíram 10 litros de água em cada metro quadrado do chão."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Estação meteorológica de sucata",
+   "itens": [
+    "Pluviômetro: com ajuda de um adulto, corte a parte de cima de uma garrafa PET lisa, encaixe-a de boca para baixo como um funil e cole uma régua por fora, com o zero no fundo.",
+    "Biruta: prenda um saco plástico aberto ou fitas leves na ponta de um cabo de vassoura. Ela mostra para que lado o vento sopra.",
+    "Coloque o pluviômetro num lugar aberto, longe de telhados e árvores. Use uma bússola de celular ou a posição do nascer do Sol para marcar os pontos cardeais perto da biruta.",
+    "Durante uma semana, sempre no mesmo horário, anote: chuva em mm (esvazie a garrafa depois de medir), direção do vento, tipo de céu (limpo, nublado, chuvoso) e, se tiver termômetro, a temperatura.",
+    "Compare seus registros com a previsão do tempo do rádio, da TV ou da internet.",
+    "Em grupo: a turma divide os instrumentos e monta um quadro coletivo no mural. Sozinho ou em família: faça os registros em casa e mostre a tabela da semana para alguém da família."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Garrafa PET lisa",
+    "Régua",
+    "Fita adesiva",
+    "Tesoura (com ajuda de um adulto)",
+    "Cabo de vassoura e saco plástico ou fitas",
+    "Caderno para os registros",
+    "Termômetro (opcional)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Registro de chuva de uma semana (dados inventados)",
+   "cab": [
+    "Dia",
+    "1º",
+    "2º",
+    "3º",
+    "4º",
+    "5º",
+    "6º",
+    "7º"
+   ],
+   "linhas": [
+    [
+     "Chuva (mm)",
+     "5",
+     "0",
+     "12",
+     "8",
+     "0",
+     "3",
+     "7"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual instrumento mede a quantidade de chuva?",
+   "alternativas": [
+    "Barômetro",
+    "Termômetro",
+    "Pluviômetro",
+    "Higrômetro"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que a biruta indica?",
+   "alternativas": [
+    "A direção do vento",
+    "A temperatura do ar",
+    "A umidade do ar",
+    "A pressão atmosférica"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto choveu ao todo na semana da tabela?",
+   "linha": true,
+   "resposta": "35 mm (5 + 0 + 12 + 8 + 0 + 3 + 7 = 35)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi a média diária de chuva nessa semana?",
+   "alternativas": [
+    "3 mm",
+    "5 mm",
+    "7 mm",
+    "12 mm"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa chuva de 25 mm, quantos litros de água caem sobre um quintal de 2 m²?",
+   "linha": true,
+   "resposta": "50 litros (25 litros por metro quadrado × 2 = 50)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que instrumento mede a pressão atmosférica?",
+   "alternativas": [
+    "Pluviômetro",
+    "Anemômetro",
+    "Biruta",
+    "Barômetro"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o pluviômetro deve ficar longe de telhados e árvores?",
+   "linhas": 2,
+   "resposta": "Porque telhados e árvores podem desviar a chuva ou fazer cair mais água (das goteiras e folhas), e a medida ficaria errada."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a régua do pluviômetro deve ser usada numa garrafa de paredes retas?",
+   "alternativas": [
+    "Porque assim a garrafa fica mais bonita",
+    "Porque, com paredes retas, a altura da água corresponde corretamente à chuva que caiu",
+    "Porque a água evapora mais rápido",
+    "Porque a garrafa fica mais pesada"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No verão, a previsão do tempo também informa o índice de radiação ultravioleta (UV). Cite dois cuidados para quem vai brincar ao sol nas férias.",
+   "linhas": 2,
+   "resposta": "Dois entre: usar protetor solar, chapéu ou boné, óculos de sol, roupas leves, beber bastante água, evitar o sol forte no meio do dia."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Compare os seus registros com a previsão do tempo divulgada. Ela acertou na maioria dos dias? Dê um exemplo.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal, com base nos registros feitos."
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "id": "e12-ferias-03",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Física: observação do céu e as fases da Lua",
+ "resumo": "Observar a Lua por várias noites, registrar suas fases e explicar o que se vê com a luz e a gravitação.",
+ "tipo": "explicacao",
+ "duracao": "2 semanas de observação e 1 aula",
+ "bncc": [
+  "EM13CNT204"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A Lua não tem luz própria: vemos a parte dela iluminada pelo Sol. Conforme a Lua gira em torno da Terra, muda a porção iluminada voltada para nós, e assim surgem as fases. O ciclo completo de fases dura cerca de 29,5 dias. A luz também leva tempo para chegar: do Sol até a Terra são cerca de 150 milhões de km, que a luz percorre a 300 000 km/s em uns 500 segundos, ou 8 minutos e 20 segundos. Exemplo: na lua cheia, vemos toda a face iluminada."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: observação do céu",
+   "itens": [
+    "Escolha um horário fixo à noite ou ao entardecer e um lugar seguro para observar, de preferência com um adulto por perto.",
+    "Durante 10 a 14 noites, desenhe a Lua num quadro com data e hora, mostrando a parte iluminada e uma referência do horizonte (uma árvore, um prédio).",
+    "Anote também se a Lua apareceu ao entardecer ou só mais tarde, e em que lado do céu.",
+    "Em sala, montem um modelo: uma lanterna é o Sol, uma bola de isopor é a Lua e a cabeça de um colega é a Terra. Girem a bola em volta da cabeça e observem as fases.",
+    "Comparem os desenhos com o modelo e identifiquem as fases nova, crescente, cheia e minguante.",
+    "Sozinho em casa, use uma luminária e uma bola espetada num palito, girando-a em volta da sua cabeça. Nunca olhe diretamente para o Sol."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Folha com um quadro de datas",
+    "Lápis",
+    "Lanterna ou luminária",
+    "Bola de isopor ou laranja",
+    "Palito de churrasco"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Algumas medidas do céu (valores aproximados)",
+   "cab": [
+    "Grandeza",
+    "Valor"
+   ],
+   "linhas": [
+    [
+     "Distância média da Terra à Lua",
+     "384 000 km"
+    ],
+    [
+     "Distância média da Terra ao Sol",
+     "150 milhões de km"
+    ],
+    [
+     "Velocidade da luz no vácuo",
+     "300 000 km/s"
+    ],
+    [
+     "Ciclo das fases da Lua",
+     "29,5 dias"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que vemos a Lua brilhar?",
+   "alternativas": [
+    "Porque ela produz luz própria, como o Sol",
+    "Porque ela reflete as luzes das cidades da Terra",
+    "Porque ela é feita de um material que brilha no escuro",
+    "Porque ela reflete a luz do Sol"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto tempo dura, aproximadamente, o ciclo completo das fases da Lua?",
+   "alternativas": [
+    "7 dias",
+    "15 dias",
+    "29,5 dias",
+    "365 dias"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto tempo a luz refletida pela Lua leva para chegar à Terra? Use 384 000 km e 300 000 km/s.",
+   "linha": true,
+   "resposta": "Cerca de 1,28 s (384 000 ÷ 300 000 = 1,28)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na lua nova, quase não vemos a Lua porque:",
+   "alternativas": [
+    "a sombra da Terra cobre a Lua",
+    "a face iluminada pelo Sol está voltada para o lado oposto ao da Terra",
+    "ela fica atrás do Sol",
+    "ela se afasta muito da Terra"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é um eclipse lunar?",
+   "alternativas": [
+    "A Lua passa entre o Sol e a Terra",
+    "A Lua está na fase nova",
+    "A Lua some atrás das nuvens",
+    "A Lua entra na sombra da Terra"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que fase da Lua pode acontecer um eclipse lunar?",
+   "linha": true,
+   "resposta": "Na lua cheia."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual força mantém a Lua em órbita ao redor da Terra?",
+   "alternativas": [
+    "A força gravitacional",
+    "A força magnética",
+    "O atrito com o ar",
+    "A força elétrica"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela lei da gravitação de Newton, F = G·m1·m2 ÷ d². Se a distância entre dois corpos dobrasse, o que aconteceria com a força?",
+   "linha": true,
+   "resposta": "Ficaria 4 vezes menor (dividida por 2² = 4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num registro, um estudante desenhou a Lua cada noite mais iluminada, com a parte clara aumentando. Em que fase a Lua estava e o que deve acontecer nas noites seguintes?",
+   "linhas": 2,
+   "resposta": "Estava na fase crescente; nas noites seguintes chega à lua cheia e depois começa a minguar."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Compare seus desenhos com o modelo da lanterna: o que o modelo explicou bem e o que foi difícil de reproduzir?",
+   "linhas": 3,
+   "resposta": "Resposta pessoal."
+  }
+ ]
+}

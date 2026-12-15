@@ -1,0 +1,146 @@
+{
+ "id": "e11-carnaval-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Carnaval",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Máscaras de Carnaval com simetria e isometrias",
+ "resumo": "Criar máscaras de Carnaval no plano cartesiano usando reflexão, rotação, translação e homotetia.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13MAT105"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Isometrias são transformações que mudam a posição de uma figura sem mudar sua forma nem seu tamanho: reflexão (espelhamento em um eixo), translação (deslizamento) e rotação (giro em torno de um ponto). A homotetia amplia ou reduz a figura, mantendo a forma. No plano cartesiano, a reflexão em relação ao eixo y troca o sinal do x: o ponto (3, 2) vai para (-3, 2). A rotação de 180° em torno da origem troca os dois sinais: (3, 2) vai para (-3, -2). A homotetia de razão 2 com centro na origem dobra as coordenadas: (3, 2) vai para (6, 4)."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Oficina de máscaras simétricas",
+   "itens": [
+    "Em papel quadriculado, desenhe um plano cartesiano. O eixo y será o eixo de simetria da máscara.",
+    "Desenhe só a metade direita da máscara (com x positivo), incluindo o olho em forma de triângulo com vértices A(1, 1), B(3, 1) e C(2, 3).",
+    "Encontre os pontos refletidos em relação ao eixo y e complete a metade esquerda. Confira dobrando o papel no eixo y: as duas metades devem coincidir.",
+    "Decore a borda com um enfeite que se repete por translação e acrescente um adorno feito por rotação.",
+    "Amplie a máscara com homotetia de razão 2 para fazer a versão de usar, recorte e prenda um elástico ou palito.",
+    "Em grupo, façam um desfile de máscaras e expliquem as transformações usadas. Sozinho ou em família, faça uma máscara para cada pessoa da casa."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel quadriculado e cartolina",
+    "Lápis, régua e borracha",
+    "Tesoura sem ponta e cola",
+    "Elástico ou palito de churrasco sem ponta",
+    "Retalhos, lantejoulas ou papel colorido"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o ponto obtido ao refletir A(1, 1) em relação ao eixo y?",
+   "alternativas": [
+    "(1, -1)",
+    "(-1, 1)",
+    "(-1, -1)",
+    "(1, 1)"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva as coordenadas de B' e C', reflexos de B(3, 1) e C(2, 3) em relação ao eixo y.",
+   "linha": true,
+   "resposta": "B'(-3, 1) e C'(-2, 3)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual transformação mantém a forma e o tamanho da figura?",
+   "alternativas": [
+    "Somente a homotetia",
+    "Nenhuma transformação",
+    "Reflexão, translação e rotação",
+    "Somente a ampliação"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A rotação de 180° do ponto B(3, 1) em torno da origem resulta em:",
+   "alternativas": [
+    "(-3, -1)",
+    "(3, -1)",
+    "(-1, -3)",
+    "(1, 3)"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Translade o ponto C(2, 3) pelo vetor (4, -1). Qual é o novo ponto?",
+   "linha": true,
+   "resposta": "(6, 2)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a área do triângulo ABC, o olho da máscara, em unidades de área.",
+   "linhas": 2,
+   "resposta": "2 unidades de área (base AB = 2, altura = 2; 2 x 2 / 2 = 2)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Depois da homotetia de razão 2, a área do olho da máscara passa a ser:",
+   "alternativas": [
+    "4",
+    "2",
+    "6",
+    "8"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que acontece com o perímetro do olho depois da homotetia de razão 2?",
+   "alternativas": [
+    "fica igual",
+    "dobra",
+    "quadruplica",
+    "cai pela metade"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos eixos de simetria tem um hexágono regular, usado como adorno na testa da máscara?",
+   "alternativas": [
+    "2",
+    "3",
+    "6",
+    "12"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas letras tem eixo de simetria vertical?",
+   "alternativas": [
+    "F",
+    "A",
+    "R",
+    "J"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descreva a sua máscara: quais transformações você usou e onde aparecem.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se a citação de pelo menos duas transformações e da parte da máscara em que aparecem."
+  }
+ ]
+}

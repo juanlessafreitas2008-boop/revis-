@@ -1,0 +1,189 @@
+{
+ "id": "e10-natal-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Ceia solidária: orçamento em planilha",
+ "resumo": "A turma planeja uma ceia comunitária com verba limitada, monta uma planilha de custos e usa porcentagem e função afim para tomar decisões.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13MAT203",
+  "EM13MAT302"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Fazer um orçamento é comparar o dinheiro disponível com os gastos previstos. Em uma planilha, cada linha tem quantidade, preço unitário e subtotal, e o subtotal é quantidade vezes preço. O total é a soma dos subtotais. Descontos e aumentos aparecem como porcentagem: um desconto de 10% sobre R$ 80,00 deixa o valor em 80 × 0,9 = R$ 72,00. Quando há um custo fixo e um custo por pessoa, o gasto é uma função afim: C(n) = 12n + 30, por exemplo, para R$ 12,00 por convidado e R$ 30,00 fixos."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Ceia solidária com orçamento",
+   "itens": [
+    "Formem grupos de quatro. Cada grupo recebe uma verba fictícia de R$ 300,00 para uma ceia comunitária de 20 pessoas.",
+    "Desenhem no caderno uma planilha com as colunas: item, quantidade, preço unitário e subtotal.",
+    "Usem os preços da tabela de apoio ou pesquisem preços em um encarte de mercado do bairro.",
+    "Calculem os subtotais e o total. Se o total passar da verba, troquem itens ou quantidades até caber.",
+    "Calculem quanto custa a ceia por pessoa e apresentem o orçamento final para a turma, explicando as escolhas.",
+    "Em família ou sozinho: monte a planilha de uma refeição de fim de ano real ou imaginada da sua casa e compare com o orçamento da tabela."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Caderno ou folha quadriculada",
+    "Lápis, borracha e régua",
+    "Calculadora ou celular",
+    "Encarte de mercado (opcional)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Orçamento da ceia (preços inventados para o exercício)",
+   "cab": [
+    "Item",
+    "Quantidade",
+    "Preço unitário (R$)",
+    "Subtotal (R$)"
+   ],
+   "linhas": [
+    [
+     "Arroz (pacote de 5 kg)",
+     "2",
+     "25,00",
+     "50,00"
+    ],
+    [
+     "Frango (kg)",
+     "6",
+     "14,50",
+     "87,00"
+    ],
+    [
+     "Farofa pronta (pacote)",
+     "4",
+     "6,25",
+     "25,00"
+    ],
+    [
+     "Kit de legumes para salada",
+     "3",
+     "12,00",
+     "36,00"
+    ],
+    [
+     "Frutas (kg)",
+     "5",
+     "8,40",
+     "42,00"
+    ],
+    [
+     "Suco (litro)",
+     "8",
+     "5,50",
+     "44,00"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o total do orçamento da tabela?",
+   "alternativas": [
+    "R$ 274,00",
+    "R$ 284,00",
+    "R$ 294,00",
+    "R$ 300,00"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com a verba de R$ 300,00, quanto sobra depois de comprar tudo?",
+   "linha": true,
+   "resposta": "R$ 16,00 (300 - 284 = 16)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A ceia vai servir 20 pessoas. Qual é o custo por pessoa?",
+   "alternativas": [
+    "R$ 14,20",
+    "R$ 15,00",
+    "R$ 12,40",
+    "R$ 14,02"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O mercado oferece 10% de desconto no frango. Qual é o novo subtotal do frango?",
+   "linha": true,
+   "resposta": "R$ 78,30 (87 × 0,9 = 78,30)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com esse desconto no frango, qual passa a ser o total da ceia?",
+   "alternativas": [
+    "R$ 276,30",
+    "R$ 255,60",
+    "R$ 275,30",
+    "R$ 283,13"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na planilha, a quantidade está na célula B2 e o preço unitário na célula C2. Que fórmula calcula o subtotal em D2?",
+   "linha": true,
+   "resposta": "=B2*C2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os subtotais estão nas células D2 a D7. Qual fórmula calcula o total?",
+   "alternativas": [
+    "=D2+D7",
+    "=MÉDIA(D2:D7)",
+    "=SOMA(D2:D7)",
+    "=D2*D7"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O grupo descobriu que o gasto é C(n) = 14,20n + 20, em que n é o número de convidados e R$ 20,00 são de descartáveis. Quanto custa a ceia para 30 pessoas?",
+   "alternativas": [
+    "R$ 426,00",
+    "R$ 446,00",
+    "R$ 466,00",
+    "R$ 614,00"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando C(n) = 14,20n + 20, qual é o maior número de convidados possível com R$ 500,00?",
+   "linha": true,
+   "resposta": "33 pessoas (14,20n + 20 ≤ 500 dá n ≤ 33,8)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma família doou mais 15% sobre a verba de R$ 300,00. Qual é a nova verba?",
+   "alternativas": [
+    "R$ 315,00",
+    "R$ 330,00",
+    "R$ 450,00",
+    "R$ 345,00"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Proponha uma mudança na lista que economize pelo menos R$ 20,00 sem deixar ninguém sem comer. Mostre a conta.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: reduzir as frutas de 5 kg para 3 kg (economia de R$ 16,80) e o suco de 8 para 7 litros (R$ 5,50), total de R$ 22,30 economizados."
+  }
+ ]
+}

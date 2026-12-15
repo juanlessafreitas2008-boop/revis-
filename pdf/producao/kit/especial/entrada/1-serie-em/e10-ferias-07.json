@@ -1,0 +1,149 @@
+{
+ "id": "e10-ferias-07",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Olimpíada de jogos de rua: média, mediana e dispersão",
+ "resumo": "Organizar uma olimpíada de brincadeiras de rua, registrar os resultados e analisá-los com média, mediana, moda, amplitude e desvio padrão.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13MAT316"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para resumir um conjunto de dados usamos medidas de tendência central: média (soma dividida pela quantidade), mediana (valor do meio dos dados em ordem) e moda (valor que mais aparece). Para saber se os dados estão espalhados, usamos medidas de dispersão, como a amplitude (maior menos menor) e o desvio padrão. Exemplo: nos lançamentos 4, 6 e 8 m, a média é 6 m, a mediana é 6 m e a amplitude é 8 - 4 = 4 m. Duas equipes podem ter a mesma média e dispersões bem diferentes."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Olimpíada de jogos de rua",
+   "itens": [
+    "Escolham três provas simples: arremesso de tampinha (distância em cm), pular corda (saltos seguidos sem errar) e amarelinha cronometrada (segundos).",
+    "Marquem no chão uma linha de partida com giz ou fita e usem uma trena ou barbante com nós a cada 10 cm para medir.",
+    "Em grupo: formem equipes de 5 a 8 pessoas. Cada pessoa faz cada prova uma vez e um juiz anota tudo numa tabela.",
+    "Sozinho ou em família: cada pessoa da casa faz 5 tentativas de cada prova e você registra os resultados.",
+    "Calculem média, mediana, moda e amplitude de cada prova. Quem souber, calcule também o desvio padrão.",
+    "Decidam juntos: a equipe campeã é a de maior média ou a mais regular? Escrevam a regra antes de ver o resultado final."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Tampinhas de garrafa",
+    "Corda",
+    "Giz ou fita adesiva",
+    "Trena, fita métrica ou barbante marcado",
+    "Relógio ou cronômetro do celular",
+    "Papel e lápis para a tabela"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Arremesso de tampinha (em cm)",
+   "cab": [
+    "Equipe",
+    "Resultados dos 8 participantes"
+   ],
+   "linhas": [
+    [
+     "Equipe A",
+     "120, 90, 150, 90, 110, 130, 90, 100"
+    ],
+    [
+     "Equipe B",
+     "105, 110, 115, 110, 110, 115, 105, 110"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a média da equipe A no arremesso?",
+   "alternativas": [
+    "105 cm",
+    "110 cm",
+    "115 cm",
+    "90 cm"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a mediana da equipe A?",
+   "alternativas": [
+    "105 cm",
+    "110 cm",
+    "100 cm",
+    "90 cm"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a moda da equipe A?",
+   "linha": true,
+   "resposta": "90 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a média da equipe B?",
+   "alternativas": [
+    "105 cm",
+    "115 cm",
+    "112 cm",
+    "110 cm"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a amplitude dos resultados das equipes A e B, respectivamente?",
+   "alternativas": [
+    "60 cm e 10 cm",
+    "30 cm e 5 cm",
+    "150 cm e 115 cm",
+    "50 cm e 15 cm"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O desvio padrão da equipe A é cerca de 20,6 cm e o da equipe B é cerca de 3,5 cm. O que isso indica?",
+   "alternativas": [
+    "A equipe A arremessou mais longe em média",
+    "Os resultados da equipe B são mais regulares, mais próximos da média",
+    "As duas equipes são igualmente regulares",
+    "A equipe B tem a maior moda"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na prova de pular corda, cinco participantes deram 32, 45, 28, 45 e 50 saltos. Qual é a média de saltos?",
+   "linha": true,
+   "resposta": "40 saltos (200 / 5 = 40)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ainda no pular corda, qual é a mediana dos saltos?",
+   "linha": true,
+   "resposta": "45 saltos (em ordem: 28, 32, 45, 45, 50)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se um nono participante da equipe B arremessasse 200 cm, o que mudaria mais: a média ou a mediana? Explique.",
+   "linhas": 3,
+   "resposta": "A média, porque ela usa todos os valores e é puxada por um valor muito alto (passaria de 110 para cerca de 120 cm). A mediana quase não muda (passaria a ser 110 cm, igual antes)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na sua opinião, qual critério é mais justo para escolher a equipe campeã: maior média ou menor dispersão? Justifique.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se que o aluno use as medidas: a média mostra o desempenho geral e o desvio padrão mostra a regularidade."
+  }
+ ]
+}

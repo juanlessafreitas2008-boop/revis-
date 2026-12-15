@@ -1,0 +1,154 @@
+{
+ "id": "e11-voltaaulas-04",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Volta às aulas",
+ "serie": "2ª série EM",
+ "materia": "Geografia",
+ "faixa": "Geografia · 2ª série EM",
+ "titulo": "Cartografia afetiva do caminho até a escola",
+ "resumo": "Criar um mapa afetivo do trajeto de casa até a escola e compará-lo com os elementos de um mapa cartográfico.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13CHS106",
+  "EM13CHS206"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para a Geografia, lugar é o espaço vivido, cheio de memórias e sentimentos. A cartografia afetiva representa esse espaço do jeito que a pessoa o vive: destaca o que é importante para ela, mesmo sem medidas exatas. Já o mapa cartográfico segue regras: título, orientação, legenda, escala e fonte. A escala mostra quantas vezes o real foi reduzido. Exemplo: na escala 1 : 10 000, 1 cm no mapa vale 10 000 cm, ou seja, 100 m no terreno. Assim, 5 cm no mapa representam 500 m."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Mapa afetivo do caminho",
+   "itens": [
+    "Lembre-se do caminho de casa até a escola e anote os lugares que marcam esse trajeto: a padaria, a praça, a casa de um amigo, um ponto de ônibus, uma árvore.",
+    "Desenhe o caminho em uma folha grande, destacando esses lugares com cores e símbolos. Crie uma legenda para lugares de que você gosta, lugares importantes no dia a dia e lugares que precisam de melhorias.",
+    "Coloque título e uma seta indicando o norte, se souber. Escreva, ao lado de alguns lugares, uma lembrança ligada a ele.",
+    "Se tiver acesso a um mapa impresso ou a imagem de satélite do bairro, compare: o que aparece no seu mapa e não aparece no oficial? E o contrário?",
+    "Em grupo, juntem os mapas de quem mora perto e montem um mapa afetivo coletivo do bairro. Sozinho ou em família, faça o mapa com alguém da casa, que pode lembrar outros lugares."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Folha grande ou cartolina",
+    "Lápis de cor e canetinhas",
+    "Régua",
+    "Mapa impresso ou imagem de satélite do bairro (opcional)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Mapa afetivo e mapa cartográfico",
+   "cab": [
+    "Característica",
+    "Mapa afetivo",
+    "Mapa cartográfico"
+   ],
+   "linhas": [
+    [
+     "Objetivo",
+     "Mostrar o espaço vivido e os sentimentos",
+     "Representar o espaço com precisão"
+    ],
+    [
+     "Escala",
+     "Geralmente não exata",
+     "Obrigatória"
+    ],
+    [
+     "O que aparece",
+     "O que é importante para a pessoa",
+     "Elementos escolhidos com critérios técnicos"
+    ],
+    [
+     "Legenda",
+     "Criada livremente",
+     "Segue convenções cartográficas"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para a Geografia, o conceito de lugar está ligado:",
+   "alternativas": [
+    "apenas às coordenadas geográficas",
+    "ao espaço vivido, com memórias e afetos",
+    "somente às grandes cidades",
+    "aos limites entre países"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num mapa na escala 1 : 5 000, a distância entre a casa e a escola mede 8 cm. Qual é a distância real?",
+   "alternativas": [
+    "40 m",
+    "4 km",
+    "400 m",
+    "80 m"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique o que significa a escala 1 : 5 000.",
+   "linhas": 2,
+   "resposta": "Que 1 cm no mapa corresponde a 5 000 cm (50 m) no terreno real."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual elemento do mapa explica o significado das cores e símbolos?",
+   "alternativas": [
+    "Legenda",
+    "Escala",
+    "Título",
+    "Fonte"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a principal diferença entre o mapa afetivo e o cartográfico?",
+   "alternativas": [
+    "O mapa afetivo é sempre mais preciso",
+    "O cartográfico não tem legenda",
+    "O afetivo só pode ser feito por cartógrafos",
+    "O afetivo representa o espaço como a pessoa o vive, sem exigir medidas exatas"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O caminho até a escola tem 1,2 km. Caminhando a 4 km/h, quanto tempo leva?",
+   "linha": true,
+   "resposta": "18 minutos (1,2 / 4 = 0,3 h; 0,3 x 60 = 18)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o mapa afetivo de duas pessoas que fazem o mesmo caminho pode ser diferente?",
+   "alternativas": [
+    "Porque um deles errou o caminho",
+    "Porque cada pessoa vive e valoriza o espaço de um jeito diferente",
+    "Porque mapas afetivos são proibidos de serem iguais",
+    "Porque a escala é diferente por lei"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escolha um lugar do seu mapa que precisa de melhorias e proponha uma ação para melhorá-lo.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se uma proposta possível, ligada ao problema apontado (iluminação, calçada, lixo, sinalização)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual lugar do seu caminho é mais importante para você? Por quê?",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Espera-se relação entre o lugar e uma vivência ou sentimento."
+  }
+ ]
+}

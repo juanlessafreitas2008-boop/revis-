@@ -1,0 +1,176 @@
+{
+ "id": "e12-anonovo-05",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Ano Novo",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Química das cores nos fogos de artifício",
+ "resumo": "Relacionar as cores dos fogos de Ano Novo ao modelo atômico de Bohr, calcular frequência e energia da luz e discutir segurança, num quiz em equipes.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EM13CNT103",
+  "EM13CNT306"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "As cores dos fogos vêm de sais de diferentes elementos químicos. Pelo modelo atômico de Bohr, os elétrons ocupam níveis de energia. Quando recebem energia, no calor da queima, saltam para um nível mais alto; ao voltar, liberam essa energia como luz de cor característica de cada elemento. Cor e energia se relacionam pelas equações E = h · f e c = λ · f, em que λ é o comprimento de onda. Exemplo: a luz amarela do sódio tem λ ≈ 589 nm; então f = 3 × 10⁸ ÷ (589 × 10⁻⁹) ≈ 5,1 × 10¹⁴ Hz."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Quiz das cores em equipes com placar",
+   "itens": [
+    "Façam 14 cartões: 7 com os nomes dos elementos do quadro e 7 com as cores correspondentes, pintadas com lápis de cor. Nesta atividade não se usa fogo.",
+    "Dividam a turma em equipes e desenhem um placar no quadro ou numa cartolina.",
+    "Rodada 1, memória: os cartões ficam virados para baixo; cada equipe vira dois por vez e ganha 1 ponto quando forma o par elemento e cor.",
+    "Rodada 2, perguntas: o mediador lê perguntas sobre o modelo de Bohr e os cálculos de energia; o acerto vale 2 pontos, se a equipe explicar o raciocínio.",
+    "Rodada final: cada equipe planeja no papel um espetáculo de fogos silenciosos para o Ano Novo, com a sequência de cores e os elementos usados, e apresenta em 1 minuto.",
+    "Sozinho ou em família: jogue a memória com alguém da casa e explique a essa pessoa por que cada elemento produz uma cor diferente."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "14 cartões de papel",
+    "Lápis de cor",
+    "Cartolina ou quadro para o placar",
+    "Calculadora"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Elementos e cores nos fogos",
+   "cab": [
+    "Elemento",
+    "Cor da luz"
+   ],
+   "linhas": [
+    [
+     "Sódio",
+     "Amarelo"
+    ],
+    [
+     "Estrôncio",
+     "Vermelho"
+    ],
+    [
+     "Lítio",
+     "Vermelho-carmim"
+    ],
+    [
+     "Cálcio",
+     "Laranja"
+    ],
+    [
+     "Bário",
+     "Verde"
+    ],
+    [
+     "Cobre",
+     "Azul"
+    ],
+    [
+     "Potássio",
+     "Violeta"
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Segurança em primeiro lugar",
+   "paragrafos": [
+    "Fogos de artifício contêm substâncias inflamáveis e explosivas e só devem ser manuseados por profissionais habilitados.",
+    "O estampido dos fogos assusta muitos animais, que podem se ferir ao tentar fugir, e incomoda pessoas sensíveis a sons fortes. Por isso, algumas cidades brasileiras têm leis que restringem os fogos com estampido, e cresce o uso de fogos de baixo ruído."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Segundo o modelo de Bohr, a luz colorida dos fogos é emitida quando:",
+   "alternativas": [
+    "O elétron ganha energia e sai do átomo para sempre",
+    "O elétron volta de um nível de energia mais alto para um mais baixo",
+    "O núcleo do átomo se divide",
+    "Os prótons mudam de lugar no núcleo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que elemento dá a cor verde aos fogos?",
+   "alternativas": [
+    "Sódio",
+    "Estrôncio",
+    "Bário",
+    "Cálcio"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que elemento produz a luz amarela intensa, a mesma das antigas lâmpadas de rua de vapor de sódio?",
+   "linha": true,
+   "resposta": "Sódio."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que cada elemento emite uma cor diferente?",
+   "alternativas": [
+    "Porque cada elemento tem níveis de energia próprios, e os saltos dos elétrons liberam energias diferentes",
+    "Porque os fogos são pintados por dentro",
+    "Porque a cor depende só da temperatura da noite",
+    "Porque todos os elementos têm o mesmo número de elétrons"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a frequência da luz amarela do sódio (λ = 589 nm), usando c = 3 × 10⁸ m/s.",
+   "linha": true,
+   "resposta": "f = c ÷ λ = 3 × 10⁸ ÷ (5,89 × 10⁻⁷) ≈ 5,09 × 10¹⁴ Hz."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com h = 6,63 × 10⁻³⁴ J·s, qual é a energia de um fóton dessa luz amarela?",
+   "linha": true,
+   "resposta": "E = h · f ≈ 6,63 × 10⁻³⁴ × 5,09 × 10¹⁴ ≈ 3,4 × 10⁻¹⁹ J."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Compare a luz vermelha (λ ≈ 650 nm) com a luz azul (λ ≈ 450 nm). É correto afirmar que:",
+   "alternativas": [
+    "A luz vermelha tem maior frequência e maior energia por fóton",
+    "As duas têm a mesma energia por fóton",
+    "A luz vermelha não é uma onda eletromagnética",
+    "A luz azul tem maior frequência e maior energia por fóton"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que fogos de artifício devem ser manuseados apenas por profissionais habilitados?",
+   "alternativas": [
+    "Porque contêm substâncias inflamáveis e explosivas que podem causar queimaduras e ferimentos graves",
+    "Porque a cor pode manchar a roupa",
+    "Porque são muito caros",
+    "Porque só funcionam em lugares fechados"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que algumas cidades restringem os fogos com estampido? Que alternativa existe?",
+   "linhas": 2,
+   "resposta": "Porque o barulho forte assusta animais, que podem se ferir ao fugir, e incomoda pessoas sensíveis a sons altos. A alternativa são os fogos de baixo ruído, que mantêm as cores sem o estampido."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que sequência de cores você usaria num espetáculo de fogos e quais elementos produziriam cada cor?",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: vermelho (estrôncio), verde (bário), azul (cobre) e amarelo (sódio)."
+  }
+ ]
+}

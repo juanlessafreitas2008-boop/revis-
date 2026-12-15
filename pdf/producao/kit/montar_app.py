@@ -142,6 +142,11 @@ def montar_nuvi(kit=None):
                       for i in itens]}
     if kit:
         leve['kit'] = kit  # o cartão do Kit na aba Ler mostra o total sem baixar nada a mais
+    esp = APP / 'especial' / 'indice.json'
+    if esp.exists():  # cartão do Especial de fim de ano e férias (pdf/producao/kit/especial/montar_especial.py)
+        e = json.loads(esp.read_text(encoding='utf-8'))
+        if e.get('series'):
+            leve['especial'] = {'total': e['total'], 'de': e['series'][0]['serie'], 'ate': e['series'][-1]['serie']}
     gravar(APP / 'nuvi-indice.json', leve)
     pasta = APP / 'nuvi'
     pacotes = {}
@@ -161,4 +166,6 @@ def montar_nuvi(kit=None):
 
 
 if __name__ == '__main__':
+    import subprocess
+    subprocess.run([sys.executable, str(AQUI / 'especial' / 'montar_especial.py')], check=True)
     montar_nuvi(montar_kit())

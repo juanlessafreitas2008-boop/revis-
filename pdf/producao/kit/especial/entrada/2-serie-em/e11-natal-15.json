@@ -1,0 +1,180 @@
+{
+ "id": "e11-natal-15",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Química: a salada de frutas que não escurece",
+ "resumo": "Testar maneiras de evitar o escurecimento de frutas cortadas e entender a oxidação, o papel do oxigênio e do ácido.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EM13CNT301",
+  "EM13CNT104"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Na ceia de fim de ano é comum servir salada de frutas. Mas maçã, pera e banana cortadas escurecem depois de um tempo. Isso é uma reação química: substâncias da fruta reagem com o oxigênio do ar, com a ajuda de uma enzima da própria fruta, e formam compostos escuros. A reação é uma oxidação. Para diminuir o escurecimento, podemos reduzir o contato com o ar (cobrir), baixar a temperatura (geladeira) ou deixar o meio mais ácido. Exemplo: pingar suco de limão na maçã cortada faz ela demorar mais para escurecer."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: experimento: a fruta que não escurece",
+   "itens": [
+    "Com a ajuda de um adulto para usar a faca, corte uma maçã em 5 fatias parecidas e coloque cada uma em um prato numerado.",
+    "Trate cada fatia de um jeito: 1 sem nada; 2 com suco de limão; 3 mergulhada em água; 4 embrulhada em filme plástico; 5 na geladeira, sem nada.",
+    "Antes de começar, cada equipe escreve sua hipótese: qual fatia vai escurecer mais e qual vai escurecer menos?",
+    "Observe e fotografe ou desenhe as fatias a cada 15 minutos, por 1 hora. Dê uma nota de 0 (sem escurecer) a 3 (muito escura).",
+    "Compare os resultados com a hipótese e com outras equipes. Em casa, faça o mesmo com a família e use as fatias depois em uma salada de frutas, para não desperdiçar."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "1 maçã (ou pera ou banana)",
+    "Meio limão",
+    "Copo com água",
+    "Filme plástico ou pote com tampa",
+    "5 pratos pequenos e etiquetas",
+    "Faca (usada por um adulto)",
+    "Relógio ou celular"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Registro do escurecimento (nota de 0 a 3)",
+   "cab": [
+    "Fatia",
+    "15 min",
+    "30 min",
+    "45 min",
+    "60 min"
+   ],
+   "linhas": [
+    [
+     "1 Sem nada",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "2 Limão",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "3 Água",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "4 Filme plástico",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "5 Geladeira",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual gás do ar participa do escurecimento das frutas cortadas?",
+   "alternativas": [
+    "Gás carbônico",
+    "Nitrogênio",
+    "Oxigênio",
+    "Hidrogênio"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O escurecimento da maçã cortada é um exemplo de:",
+   "alternativas": [
+    "Transformação física, porque só muda a cor",
+    "Reação química de oxidação",
+    "Evaporação da água da fruta",
+    "Fusão do açúcar"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a variável que muda de uma fatia para outra no experimento?",
+   "alternativas": [
+    "O tipo de tratamento dado à fatia",
+    "O tipo de fruta",
+    "O tamanho do prato",
+    "A hora em que a maçã foi comprada"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a fatia 1, sem nada, é importante no experimento?",
+   "linha": true,
+   "resposta": "Ela é o controle: serve para comparar e ver se os tratamentos realmente fazem diferença."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que embrulhar a fatia em filme plástico ou deixá-la na água diminui o escurecimento.",
+   "linhas": 2,
+   "resposta": "Porque diminui o contato da fruta com o oxigênio do ar, que é necessário para a oxidação."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a fatia na geladeira escurece mais devagar?",
+   "alternativas": [
+    "Porque o frio aumenta o oxigênio",
+    "Porque o frio deixa a fruta ácida",
+    "Porque a luz da geladeira protege a fruta",
+    "Porque em temperatura baixa as reações químicas ficam mais lentas"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma receita de calda usa 2 colheres de suco de limão para cada litro de água. Quantas colheres são precisas para 3 litros?",
+   "linha": true,
+   "resposta": "6 colheres (2 x 3)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O suco de limão ajuda porque:",
+   "alternativas": [
+    "Deixa o meio mais ácido, o que atrapalha a ação da enzima",
+    "Aumenta a temperatura da fruta",
+    "Tem muito oxigênio",
+    "Dissolve a casca"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma equipe concluiu, com uma única fatia em cada prato, que \"o limão sempre funciona melhor que a água\". O que ela deveria fazer para ter mais segurança na conclusão?",
+   "linhas": 3,
+   "resposta": "Repetir o experimento mais vezes ou com mais fatias em cada tratamento, mantendo as outras condições iguais, e comparar os resultados."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com base no experimento, escreva uma dica para quem vai preparar a salada de frutas da ceia com antecedência.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: misturar suco de limão ou laranja, cobrir o pote e guardar na geladeira até a hora de servir."
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "id": "e07-ferias-01",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Roteiro de viagem no mapa: escala e proporção",
+ "resumo": "Planejar uma viagem imaginária com escala num mapa inventado, usando proporcionalidade direta e inversa para calcular distâncias, tempos e custos.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF07MA17",
+  "EF07MA29"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Duas grandezas são DIRETAMENTE PROPORCIONAIS quando uma dobra e a outra também dobra: a distância no mapa e a distância real, ou a distância percorrida e o preço da passagem por quilômetro. São INVERSAMENTE PROPORCIONAIS quando uma dobra e a outra cai pela metade: para a mesma distância, quanto maior a velocidade, menor o tempo. Exemplo: num mapa de escala 1 : 1 000 000, 1 cm vale 10 km. Uma estrada de 12 cm tem 120 km. A 60 km/h, a viagem leva 2 horas; a 120 km/h, levaria 1 hora."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Roteiro de viagem imaginária com escala",
+   "itens": [
+    "Em grupos de 3 ou 4, desenhem numa folha um mapa de uma região inventada com três cidades: Vila Serena, Porto Azul e Campo Alto. Usem as medidas da tabela e escrevam a escala 1 : 1 000 000. Em casa, faça o mapa com alguém da família ou sozinho. A viagem é de faz de conta.",
+    "Meçam com a régua cada trecho do mapa e transformem em quilômetros.",
+    "Comparem dois roteiros: a estrada direta e a viagem de ônibus com escala em Porto Azul.",
+    "Calculem o tempo de cada roteiro para velocidades diferentes e a hora de chegada, incluindo a parada na escala.",
+    "Calculem o preço das passagens, sabendo que custam R$ 0,40 por quilômetro.",
+    "Cada grupo apresenta o seu roteiro num cartaz com o mapa, as contas e a hora de chegada. A turma escolhe o roteiro mais rápido e o mais barato."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Folha grande de papel",
+    "Régua",
+    "Lápis e lápis de cor",
+    "Calculadora (opcional, para conferir)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Trechos no mapa (escala 1 : 1 000 000, ou seja, 1 cm = 10 km)",
+   "cab": [
+    "Trecho",
+    "Medida no mapa",
+    "Distância real"
+   ],
+   "linhas": [
+    [
+     "Vila Serena até Porto Azul",
+     "6 cm",
+     "?"
+    ],
+    [
+     "Porto Azul até Campo Alto",
+     "9 cm",
+     "?"
+    ],
+    [
+     "Vila Serena até Campo Alto (estrada direta)",
+     "12 cm",
+     "?"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos quilômetros tem o trecho de Vila Serena até Porto Azul?",
+   "linha": true,
+   "resposta": "60 km (6 x 10 km)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a distância total do roteiro com escala em Porto Azul?",
+   "alternativas": [
+    "120 km",
+    "150 km",
+    "15 km",
+    "90 km"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos quilômetros a mais tem o roteiro com escala em relação à estrada direta?",
+   "linha": true,
+   "resposta": "30 km (150 - 120)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ônibus anda a 60 km/h nos dois trechos do roteiro com escala. Quanto tempo ele fica andando?",
+   "alternativas": [
+    "2 horas",
+    "3 horas",
+    "2 horas e meia",
+    "1 hora e meia"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ônibus sai de Vila Serena às 8h, anda 2 horas e meia e faz uma parada de 30 minutos em Porto Azul. A que horas chega a Campo Alto?",
+   "linha": true,
+   "resposta": "Às 11h (8h + 2 h 30 min + 30 min)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um carro faz a estrada direta de 120 km a 80 km/h. Quanto tempo leva?",
+   "alternativas": [
+    "1 hora e meia",
+    "2 horas",
+    "1 hora",
+    "40 minutos"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para percorrer a mesma distância, se a velocidade dobra, o tempo de viagem:",
+   "alternativas": [
+    "também dobra",
+    "fica igual",
+    "cai pela metade",
+    "aumenta 2 horas"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A passagem custa R$ 0,40 por quilômetro. Quanto custa a viagem de 150 km com escala?",
+   "linha": true,
+   "resposta": "R$ 60,00 (150 x 0,40)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na tabela de preços, 50 km custam R$ 20,00, 100 km custam R$ 40,00 e 200 km custam R$ 80,00. Essas grandezas são:",
+   "alternativas": [
+    "inversamente proporcionais",
+    "não proporcionais",
+    "proporcionais só até 100 km",
+    "diretamente proporcionais"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ciclista adulto percorre o trecho de 60 km a 15 km/h. Quanto tempo leva?",
+   "linha": true,
+   "resposta": "4 horas (60 : 15)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o mapa fosse desenhado na escala 1 : 500 000 (1 cm = 5 km), quantos centímetros teria a estrada direta de 120 km? Por que a medida mudou?",
+   "linhas": 2,
+   "resposta": "24 cm (120 : 5). Mudou porque, nessa escala, cada centímetro vale menos quilômetros, então o mapa fica maior."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente uma quarta cidade no mapa, meça a distância até Vila Serena e calcule os quilômetros, o tempo a 60 km/h e o preço da passagem.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: 3 cm = 30 km, meia hora de viagem e R$ 12,00 de passagem."
+  }
+ ]
+}

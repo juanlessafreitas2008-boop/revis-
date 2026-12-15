@@ -1,0 +1,192 @@
+{
+ "id": "e11-anonovo-03",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Ano Novo",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Metas do ano em gráfico: pesquisa e estatística",
+ "resumo": "Fazer uma pesquisa amostral sobre as metas de Ano Novo da turma, montar tabela e gráficos e calcular média, mediana, moda e amplitude.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13MAT406",
+  "EM13MAT316"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para conhecer as metas de Ano Novo da turma, podemos fazer uma pesquisa e organizar as respostas em uma tabela de frequências. A frequência relativa é a parte do total: se 14 de 40 pessoas querem estudar mais, isso é 14 / 40 = 0,35 = 35%. Em um gráfico de setores, cada setor tem ângulo proporcional: 35% de 360° = 126°. Para acompanhar uma meta ao longo do tempo, usamos medidas como média (soma dividida pela quantidade), mediana (valor do meio dos dados em ordem), moda (o mais frequente) e amplitude (maior menos menor)."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: metas do ano em gráfico",
+   "itens": [
+    "Cada pessoa escreve em um papel a sua principal meta para o ano, sem nome. A turma junta os papéis e agrupa as metas em 4 ou 5 categorias.",
+    "Em equipes, montem a tabela de frequências: categoria, frequência absoluta, porcentagem e ângulo do setor.",
+    "Cada equipe desenha um gráfico: uma faz o de barras, outra o de setores (com transferidor), outra um pictograma. Comparem qual mostra melhor os dados.",
+    "Escolha uma meta que dá para medir (minutos de leitura, de exercício ou de estudo por semana) e registre durante 8 semanas. Depois calcule média, mediana, moda e amplitude.",
+    "Sozinho ou em família: faça a pesquisa com familiares e vizinhos e monte os mesmos gráficos."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papéis pequenos e caixa para recolher as respostas",
+    "Papel quadriculado",
+    "Régua, transferidor e compasso",
+    "Lápis de cor",
+    "Calculadora"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Pesquisa de uma turma (dados inventados para o exercício)",
+   "cab": [
+    "Meta principal",
+    "Frequência"
+   ],
+   "linhas": [
+    [
+     "Estudar mais",
+     "14"
+    ],
+    [
+     "Praticar esporte",
+     "10"
+    ],
+    [
+     "Ler mais livros",
+     "8"
+    ],
+    [
+     "Economizar",
+     "5"
+    ],
+    [
+     "Outras metas",
+     "3"
+    ],
+    [
+     "Total",
+     "40"
+    ]
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Minutos de exercício por semana de um estudante (dados inventados)",
+   "cab": [
+    "Semana",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "linhas": [
+    [
+     "Minutos",
+     "90",
+     "120",
+     "60",
+     "150",
+     "120",
+     "180",
+     "120",
+     "100"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que porcentagem da turma escolheu \"Estudar mais\"?",
+   "alternativas": [
+    "14%",
+    "28%",
+    "35%",
+    "40%"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "No gráfico de setores, qual deve ser o ângulo do setor \"Praticar esporte\"?",
+   "alternativas": [
+    "90°",
+    "100°",
+    "25°",
+    "120°"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o ângulo do setor \"Economizar\"?",
+   "linha": true,
+   "resposta": "45° (5 / 40 x 360°)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a média de minutos de exercício por semana do estudante?",
+   "alternativas": [
+    "120 min",
+    "117,5 min",
+    "115 min",
+    "940 min"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a mediana dos minutos de exercício? Mostre os dados em ordem.",
+   "linha": true,
+   "resposta": "120 min. Em ordem: 60, 90, 100, 120, 120, 120, 150, 180; os dois do meio são 120 e 120."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a moda e qual é a amplitude desses dados?",
+   "alternativas": [
+    "Moda 150 e amplitude 90",
+    "Moda 120 e amplitude 180",
+    "Moda 120 e amplitude 120",
+    "Moda 60 e amplitude 120"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O estudante fez mais duas semanas com 150 minutos cada. Qual é a nova média das 10 semanas?",
+   "linha": true,
+   "resposta": "124 min ((940 + 300) / 10 = 1 240 / 10)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para comparar as categorias de metas da turma, qual gráfico é mais adequado?",
+   "alternativas": [
+    "Gráfico de linhas",
+    "Gráfico de barras ou de setores",
+    "Gráfico de dispersão",
+    "Nenhum, só tabela"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma reportagem diz: \"Ninguém quer economizar, só 5 pessoas falaram disso\". Por que essa frase é uma leitura enganosa dos dados?",
+   "linhas": 2,
+   "resposta": "Porque 5 pessoas não é \"ninguém\": são 12,5% da turma. A frase exagera e distorce o dado."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escolha uma meta sua que possa ser medida e explique como você vai registrar os dados e qual medida (média, mediana ou moda) vai usar para avaliar o progresso.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se uma meta mensurável, um modo de registro (tabela semanal, por exemplo) e a escolha justificada de uma medida."
+  }
+ ]
+}

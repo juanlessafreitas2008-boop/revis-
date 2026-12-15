@@ -1,0 +1,160 @@
+{
+ "id": "e05-ferias-11",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "5º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 5º ano",
+ "titulo": "Desafio do coração acelerado nas brincadeiras",
+ "resumo": "Medir a pulsação antes e depois de brincar e entender como coração, pulmões e digestão trabalham juntos.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF05CI07"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O coração é um músculo que bombeia o sangue pelo corpo, através dos vasos sanguíneos. O sangue leva o gás oxigênio, que entra pelos pulmões, e os nutrientes, que vêm da digestão dos alimentos, para todas as partes do corpo. Ele também recolhe resíduos, como o gás carbônico, que sai pela respiração. Quando corremos ou pulamos, os músculos precisam de mais oxigênio, por isso o coração bate mais rápido e respiramos mais depressa. Os batimentos podem ser sentidos no pulso: é a pulsação."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Desafio do coração acelerado",
+   "itens": [
+    "Sentado e calmo, encontre a pulsação: encoste de leve dois dedos (indicador e médio) no pulso, do lado do polegar.",
+    "Conte os batimentos durante 15 segundos e multiplique por 4 para saber quantos são em 1 minuto. Anote.",
+    "Faça 1 minuto de uma brincadeira animada: pular corda, polichinelo ou dançar.",
+    "Logo depois, conte de novo a pulsação e anote. Observe também a sua respiração.",
+    "Descanse 3 minutos e conte mais uma vez.",
+    "Em grupo: um colega marca o tempo e outro anota na tabela da equipe. Em família: cada pessoa faz o desafio, e vocês comparam os resultados. Quem tiver algum problema de saúde faz só a contagem em repouso."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Relógio ou cronômetro",
+    "Papel e lápis",
+    "Corda (opcional)",
+    "Espaço livre para pular"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Pulsação de Sofia",
+   "cab": [
+    "Momento",
+    "Batimentos em 15 segundos",
+    "Batimentos por minuto"
+   ],
+   "linhas": [
+    [
+     "Em repouso",
+     "22",
+     "?"
+    ],
+    [
+     "Depois de pular corda por 1 minuto",
+     "32",
+     "128"
+    ],
+    [
+     "Depois de 3 minutos de descanso",
+     "24",
+     "96"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a função do coração?",
+   "alternativas": [
+    "Digerir os alimentos",
+    "Bombear o sangue pelo corpo",
+    "Filtrar o ar",
+    "Produzir a saliva"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O gás oxigênio entra no corpo pelo sistema:",
+   "alternativas": [
+    "digestório",
+    "urinário",
+    "nervoso",
+    "respiratório"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sofia contou 22 batimentos em 15 segundos, em repouso. Quantos batimentos são em 1 minuto?",
+   "linha": true,
+   "resposta": "88 batimentos (22 × 4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos batimentos por minuto a pulsação de Sofia aumentou depois de pular corda, em comparação com o repouso?",
+   "linha": true,
+   "resposta": "40 batimentos (128 - 88)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o coração bate mais rápido quando pulamos corda?",
+   "alternativas": [
+    "Porque os músculos precisam de mais oxigênio e nutrientes",
+    "Porque o coração fica com frio",
+    "Porque o sangue fica parado",
+    "Porque paramos de respirar"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Depois do descanso, a pulsação de Sofia:",
+   "alternativas": [
+    "subiu ainda mais",
+    "voltou a diminuir, chegando perto do repouso",
+    "chegou a zero",
+    "ficou igual à de depois do pulo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique como o alimento que comemos chega até os músculos das pernas.",
+   "linhas": 2,
+   "resposta": "O sistema digestório transforma o alimento em nutrientes, que passam para o sangue. O sistema circulatório leva o sangue com os nutrientes até os músculos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que resíduo o sangue recolhe pelo corpo e que sai pela respiração?",
+   "alternativas": [
+    "Oxigênio",
+    "Vitamina",
+    "Gás carbônico",
+    "Açúcar"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que contar 15 segundos e multiplicar por 4 dá os batimentos de 1 minuto?",
+   "alternativas": [
+    "Porque 4 vezes 15 segundos são 60 segundos, ou seja, 1 minuto",
+    "Porque o coração tem 4 partes",
+    "Porque usamos 4 dedos",
+    "Porque 15 é o número de batimentos"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Anote a sua pulsação em repouso e depois de 1 minuto de brincadeira. O que mudou?",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Espera-se que a pulsação aumente depois da brincadeira e volte a diminuir com o descanso."
+  }
+ ]
+}

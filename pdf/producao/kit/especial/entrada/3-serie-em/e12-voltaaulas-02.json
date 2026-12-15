@@ -1,0 +1,166 @@
+{
+ "id": "e12-voltaaulas-02",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Volta às aulas",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Plano de estudos com cronograma: progressão aritmética",
+ "resumo": "Montar um cronograma de estudos para o ano e usar progressões aritméticas para planejar o tempo semana a semana.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EM13MAT507"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma progressão aritmética (PA) é uma sequência em que cada termo é o anterior mais uma razão fixa r. O termo geral é an = a1 + (n - 1)·r, e a soma dos n primeiros termos é Sn = (a1 + an)·n ÷ 2. Exemplo: um plano começa com 60 minutos de estudo extra na 1ª semana e aumenta 15 minutos por semana. Na 8ª semana, a8 = 60 + 7·15 = 165 min. Nas 8 semanas, S8 = (60 + 165)·8 ÷ 2 = 900 min, ou seja, 15 horas."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: plano de estudos com cronograma",
+   "itens": [
+    "Liste as matérias do ano e dê uma nota de 1 a 3 para o quanto cada uma precisa de reforço.",
+    "Escolha com quanto tempo de estudo extra por semana dá para começar, sem exagero, e uma razão de aumento pequena.",
+    "Monte o cronograma numa tabela (papel ou planilha): semana, minutos planejados, matérias e minutos cumpridos.",
+    "Calcule o tempo de cada semana com a fórmula do termo geral e o total acumulado até o fim do bimestre.",
+    "Em duplas, troquem os planos e confiram as contas e se sobra tempo para descanso, sono e lazer.",
+    "A cada semana, registre o que cumpriu e ajuste o plano. Sozinho ou em família, cole o cronograma num lugar visível."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel quadriculado ou planilha",
+    "Calendário",
+    "Lápis de cor",
+    "Calculadora"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Começo do plano de exemplo",
+   "cab": [
+    "Semana",
+    "Minutos planejados",
+    "Total acumulado"
+   ],
+   "linhas": [
+    [
+     "1",
+     "60",
+     "60"
+    ],
+    [
+     "2",
+     "75",
+     "135"
+    ],
+    [
+     "3",
+     "90",
+     "225"
+    ],
+    [
+     "4",
+     "105",
+     "330"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a razão da PA do plano de exemplo?",
+   "linha": true,
+   "resposta": "15 minutos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos minutos estão planejados para a 10ª semana?",
+   "alternativas": [
+    "210",
+    "195",
+    "150",
+    "180"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o total acumulado nas 10 primeiras semanas?",
+   "alternativas": [
+    "1 950 min",
+    "1 200 min",
+    "1 275 min",
+    "2 550 min"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que semana o plano chega a 240 minutos?",
+   "linha": true,
+   "resposta": "Na 13ª semana (60 + 12 × 15 = 240)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A sequência de minutos pode ser vista como uma função afim de domínio discreto. Qual é ela?",
+   "alternativas": [
+    "f(n) = 15n + 45",
+    "f(n) = 60n + 15",
+    "f(n) = 15n + 60",
+    "f(n) = 15n"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Converta 1 275 minutos em horas e minutos.",
+   "linha": true,
+   "resposta": "21 h 15 min."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um estudante quer estudar no máximo 180 minutos extras por semana. Até que semana o plano pode seguir sem passar desse limite?",
+   "alternativas": [
+    "Até a 8ª semana",
+    "Até a 9ª semana",
+    "Até a 10ª semana",
+    "Até a 12ª semana"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Outro plano começa com 90 min e aumenta 10 min por semana. Quantos minutos terá na 6ª semana?",
+   "linha": true,
+   "resposta": "140 min (90 + 5 × 10)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes cronogramas forma uma PA?",
+   "alternativas": [
+    "30, 60, 120, 240 minutos",
+    "30, 40, 60, 90 minutos",
+    "30, 30, 45, 45 minutos",
+    "30, 45, 60, 75 minutos"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que um plano que aumenta sempre, sem limite, pode não ser uma boa ideia? Use a PA na explicação.",
+   "linhas": 2,
+   "resposta": "Numa PA de razão positiva os termos crescem sem parar; em algum momento o tempo de estudo ficaria grande demais e tiraria horas de sono, descanso e lazer. O ideal é definir um teto."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva os quatro primeiros termos do seu plano, a razão escolhida e o total previsto para 8 semanas.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se o uso correto de an = a1 + (n - 1)·r e de Sn."
+  }
+ ]
+}

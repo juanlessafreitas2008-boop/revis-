@@ -1,0 +1,183 @@
+{
+ "id": "e08-natal-10",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Amigo oculto de perguntas: contagem e probabilidade",
+ "resumo": "A turma faz um amigo oculto em que o presente é um envelope de desafios e calcula possibilidades e probabilidades do próprio sorteio.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF08MA03",
+  "EF08MA22"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Pelo princípio multiplicativo, se uma escolha pode ser feita de m modos e outra de n modos, as duas juntas podem ser feitas de m × n modos. Exemplo: com 3 papéis de presente e 2 fitas, há 3 × 2 = 6 embrulhos diferentes. A probabilidade de um evento é o número de casos favoráveis dividido pelo número de casos possíveis. Num sorteio com 5 nomes, a chance de sair um nome específico é 1/5, ou 20%. A soma das probabilidades de todos os resultados possíveis é sempre 1, ou 100%."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Amigo oculto de perguntas",
+   "itens": [
+    "Cada pessoa escreve o próprio nome num papel, dobra e coloca numa caixa.",
+    "Antes do sorteio, calculem: qual é a chance de uma pessoa tirar o próprio nome na primeira retirada?",
+    "Sorteiem. Quem tirar o próprio nome devolve o papel e sorteia de novo.",
+    "Cada pessoa prepara para o seu amigo oculto um envelope com 3 perguntas de contagem ou probabilidade, com as respostas no verso, e um enfeite de papel.",
+    "Na revelação, cada um dá pistas sobre quem tirou e entrega o envelope. O amigo responde e confere as respostas.",
+    "Sozinho ou em família: façam o sorteio com 3 ou 4 pessoas da casa e escrevam todas as ordens possíveis do sorteio, como na tabela."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papéis pequenos e uma caixa ou saco",
+    "Envelopes ou folhas dobradas",
+    "Lápis e canetinhas"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Todas as ordens possíveis com 3 pessoas",
+   "cab": [
+    "Ana tira",
+    "Bia tira",
+    "Caio tira",
+    "Alguém tirou o próprio nome?"
+   ],
+   "linhas": [
+    [
+     "Ana",
+     "Bia",
+     "Caio",
+     "Sim"
+    ],
+    [
+     "Ana",
+     "Caio",
+     "Bia",
+     "Sim"
+    ],
+    [
+     "Bia",
+     "Ana",
+     "Caio",
+     "Sim"
+    ],
+    [
+     "Bia",
+     "Caio",
+     "Ana",
+     "Não"
+    ],
+    [
+     "Caio",
+     "Ana",
+     "Bia",
+     "Não"
+    ],
+    [
+     "Caio",
+     "Bia",
+     "Ana",
+     "Sim"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa caixa com 10 nomes, qual é a chance de uma pessoa tirar o próprio nome na primeira retirada?",
+   "alternativas": [
+    "1/2",
+    "1/10",
+    "1/9",
+    "9/10"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva essa probabilidade em porcentagem.",
+   "linha": true,
+   "resposta": "10%"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 3 pessoas, quantas ordens de sorteio são possíveis?",
+   "alternativas": [
+    "9",
+    "3",
+    "27",
+    "6"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela, em quantas dessas ordens ninguém tira o próprio nome?",
+   "linha": true,
+   "resposta": "2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Então, com 3 pessoas, qual é a probabilidade de ninguém tirar o próprio nome num único sorteio?",
+   "alternativas": [
+    "2/3",
+    "1/6",
+    "1/3",
+    "1/2"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 4 pessoas, quantas ordens de sorteio existem?",
+   "linha": true,
+   "resposta": "24 (4 × 3 × 2 × 1)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cada pessoa embrulha o presente com 1 de 3 papéis e 1 de 4 fitas. Quantos embrulhos diferentes são possíveis?",
+   "alternativas": [
+    "7",
+    "12",
+    "34",
+    "3"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um envelope pode ter 2 cores, 5 adesivos diferentes e 3 tipos de fita para fechar. Quantos envelopes diferentes podem ser feitos?",
+   "linha": true,
+   "resposta": "30 (2 × 5 × 3)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa caixa com 8 nomes, os 3 primeiros papéis sorteados não tinham o seu nome e não voltaram para a caixa. Qual é a chance de o próximo ser o seu?",
+   "alternativas": [
+    "1/8",
+    "3/8",
+    "1/3",
+    "1/5"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 3 pessoas, quanto dá a soma das probabilidades de \"alguém tira o próprio nome\" e de \"ninguém tira o próprio nome\"? Por quê?",
+   "linhas": 2,
+   "resposta": "Dá 1, ou 100% (4/6 + 2/6 = 6/6), porque esses dois eventos cobrem todos os resultados possíveis e não acontecem ao mesmo tempo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie uma pergunta de contagem ou de probabilidade para o envelope do seu amigo oculto e escreva a resposta.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: Tenho 4 blusas e 3 bermudas. Quantas combinações posso fazer? Resposta: 12."
+  }
+ ]
+}

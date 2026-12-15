@@ -1,0 +1,167 @@
+{
+ "id": "e06-natal-08",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Bazar de enfeites: preços, trocos e descontos",
+ "resumo": "A turma monta um bazar solidário de faz de conta e resolve problemas com números decimais e porcentagens.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF06MA11",
+  "EF06MA13"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para calcular porcentagens sem regra de três, use partes fáceis: 50% é a metade, 25% é a quarta parte e 10% é dividir por 10. Para 20%, calcule 10% e dobre. Exemplo: um enfeite custa R$ 12,00 e tem 25% de desconto. 25% de 12 é 12 ÷ 4 = 3. Então ele sai por 12 - 3 = R$ 9,00. Nas contas com números decimais, arme vírgula embaixo de vírgula: 9,00 + 4,50 = 13,50."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Bazar solidário de faz de conta",
+   "itens": [
+    "Façam cédulas e moedas de papel (de R$ 0,05 a R$ 20,00) e etiquetas de preço com os valores da tabela.",
+    "Montem a lojinha com enfeites de sucata ou desenhos de enfeites.",
+    "Cada comprador começa com R$ 30,00 de papel e faz uma lista de compras sem passar desse valor.",
+    "O vendedor calcula o total e o troco no papel, e o comprador confere a conta. Depois trocam de papel.",
+    "No fim, a lojinha sorteia uma promoção de 10%, 25% ou 50% de desconto, e todos calculam os novos preços.",
+    "Em grupo, uma equipe vende e as outras compram. Em família, uma pessoa é a vendedora e as outras são compradoras."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel para cédulas, moedas e etiquetas",
+    "Tesoura sem ponta e canetinha",
+    "Enfeites de sucata ou desenhos de enfeites",
+    "Caderno",
+    "Calculadora (opcional, para conferir)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Preços do bazar",
+   "cab": [
+    "Enfeite",
+    "Preço"
+   ],
+   "linhas": [
+    [
+     "Estrela de papel",
+     "R$ 2,50"
+    ],
+    [
+     "Guirlanda de jornal",
+     "R$ 8,00"
+    ],
+    [
+     "Bola de garrafa PET",
+     "R$ 3,75"
+    ],
+    [
+     "Cartão feito à mão",
+     "R$ 1,50"
+    ],
+    [
+     "Sino de lata",
+     "R$ 6,40"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto custam juntos uma estrela de papel e uma guirlanda de jornal?",
+   "linha": true,
+   "resposta": "R$ 10,50 (2,50 + 8,00)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto custam três cartões feitos à mão?",
+   "alternativas": [
+    "R$ 3,50",
+    "R$ 4,50",
+    "R$ 4,05",
+    "R$ 5,50"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana comprou 2 bolas de garrafa PET e pagou com R$ 10,00. Quanto recebeu de troco?",
+   "alternativas": [
+    "R$ 2,50",
+    "R$ 3,25",
+    "R$ 6,25",
+    "R$ 7,50"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 10% de R$ 6,40?",
+   "linha": true,
+   "resposta": "R$ 0,64 (6,40 ÷ 10)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 25% de desconto, por quanto sai a guirlanda de jornal?",
+   "alternativas": [
+    "R$ 2,00",
+    "R$ 7,75",
+    "R$ 5,00",
+    "R$ 6,00"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 50% de desconto, quanto passa a custar o sino de lata?",
+   "linha": true,
+   "resposta": "R$ 3,20 (metade de 6,40)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas compras passa de R$ 30,00?",
+   "alternativas": [
+    "2 guirlandas e 4 estrelas",
+    "4 sinos de lata",
+    "3 guirlandas e 2 sinos de lata",
+    "10 cartões e 1 guirlanda"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num dia, o bazar vendeu 12 estrelas de papel. Quanto arrecadou com elas?",
+   "linha": true,
+   "resposta": "R$ 30,00 (12 × 2,50)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um comprador levou uma guirlanda e um sino de lata e pagou com uma cédula de R$ 20,00. Quanto recebeu de troco? Mostre a conta.",
+   "linhas": 2,
+   "resposta": "R$ 5,60. Total: 8,00 + 6,40 = 14,40. Troco: 20,00 - 14,40 = 5,60."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um desconto de 20% sobre R$ 15,00 vale:",
+   "alternativas": [
+    "R$ 1,50",
+    "R$ 3,00",
+    "R$ 5,00",
+    "R$ 12,00"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O bazar arrecadou R$ 240,00 e vai doar 75% para uma instituição do bairro. Quanto vai doar? Explique como calculou.",
+   "linhas": 2,
+   "resposta": "R$ 180,00. 25% de 240 é 240 ÷ 4 = 60, e 75% é 3 × 60 = 180."
+  }
+ ]
+}

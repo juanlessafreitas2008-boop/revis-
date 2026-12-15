@@ -1,0 +1,150 @@
+{
+ "id": "e04-ferias-07",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Guarda-roupa de papel: quantas combinações?",
+ "resumo": "Recortar roupas de papel, montar todas as combinações possíveis e descobrir quando a multiplicação ajuda a contar.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF04MA08"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando combinamos cada elemento de um grupo com todos os elementos de outro grupo, podemos contar as possibilidades com uma multiplicação. Exemplo: com 3 camisetas e 2 bermudas, cada camiseta pode ser usada com cada bermuda. Para a camiseta azul há 2 jeitos, para a vermelha mais 2 e para a amarela mais 2: 2 + 2 + 2 = 6, ou 3 x 2 = 6 combinações. Uma tabela ou um desenho de todas as possibilidades ajuda a não esquecer nenhuma e a não repetir."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Guarda-roupa de papel",
+   "itens": [
+    "Desenhe e recorte 3 camisetas de cores diferentes e 2 bermudas de cores diferentes em papel.",
+    "Antes de montar, dê um palpite: quantas roupas diferentes dá para formar com uma camiseta e uma bermuda?",
+    "Monte as combinações uma por uma num boneco de papel e anote cada uma numa tabela, como a de baixo.",
+    "Confira o total e compare com o seu palpite. Depois, recorte 2 chapéus e descubra quantas combinações aparecem com camiseta, bermuda e chapéu.",
+    "Em grupo, cada grupo usa quantidades diferentes de roupas e apresenta a conta que resolve. Sozinho ou em família, faça o mesmo com sabores de picolé e tipos de cobertura desenhados.",
+    "Terminem com um desfile das combinações preferidas de cada um."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel colorido ou folha branca e lápis de cor",
+    "Tesoura sem ponta",
+    "Cola",
+    "Um boneco de papel para vestir"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Tabela das combinações",
+   "cab": [
+    "",
+    "Bermuda preta",
+    "Bermuda jeans"
+   ],
+   "linhas": [
+    [
+     "Camiseta azul",
+     "azul com preta",
+     "azul com jeans"
+    ],
+    [
+     "Camiseta vermelha",
+     "vermelha com preta",
+     "vermelha com jeans"
+    ],
+    [
+     "Camiseta amarela",
+     "amarela com preta",
+     "amarela com jeans"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 3 camisetas e 2 bermudas, quantas combinações diferentes podemos formar?",
+   "alternativas": [
+    "5",
+    "6",
+    "9",
+    "3"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na tabela, qual combinação fica no cruzamento da camiseta vermelha com a bermuda jeans?",
+   "linha": true,
+   "resposta": "Camiseta vermelha com bermuda jeans."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se acrescentarmos 2 chapéus às 6 combinações de camiseta e bermuda, quantas combinações teremos?",
+   "alternativas": [
+    "8",
+    "10",
+    "24",
+    "12"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma sorveteria tem 4 sabores e 2 tipos de casquinha. Quantos sorvetes diferentes de uma bola dá para montar?",
+   "linha": true,
+   "resposta": "8 sorvetes (4 x 2 = 8)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para um lanche, há 3 tipos de pão e 4 recheios. Qual conta mostra quantos sanduíches diferentes dá para fazer?",
+   "alternativas": [
+    "3 + 4",
+    "4 - 3",
+    "3 x 4",
+    "4 + 4"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos sanduíches diferentes são, no total?",
+   "linha": true,
+   "resposta": "12 sanduíches."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para cada dia de férias, Nina escolhe 1 brincadeira de manhã entre 3 e 1 brincadeira à tarde entre outras 3. De quantos jeitos ela pode organizar o dia?",
+   "alternativas": [
+    "9",
+    "6",
+    "3",
+    "12"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com 2 bermudas, Caio conseguiu 12 combinações. Quantas camisetas ele tem?",
+   "linha": true,
+   "resposta": "6 camisetas (12 : 2 = 6)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lia disse que, com 3 camisetas e 4 bermudas, dá para formar 7 combinações. Ela acertou? Explique.",
+   "linhas": 2,
+   "resposta": "Não. Ela somou em vez de multiplicar. São 3 x 4 = 12 combinações, porque cada camiseta combina com as 4 bermudas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente um problema de combinações com dois grupos de objetos das férias e resolva.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Espera-se um problema em que cada elemento de um grupo combine com todos do outro, resolvido por multiplicação."
+  }
+ ]
+}

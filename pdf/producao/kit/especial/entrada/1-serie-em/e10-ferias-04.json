@@ -1,0 +1,169 @@
+{
+ "id": "e10-ferias-04",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 1ª série EM",
+ "titulo": "Biologia: horta em garrafa e fotossíntese",
+ "resumo": "Montar uma pequena horta em garrafa PET, comparar plantas no claro e no escuro e estudar germinação, fotossíntese e fatores limitantes.",
+ "tipo": "explicacao",
+ "duracao": "3 semanas + 1 aula",
+ "bncc": [
+  "EM13CNT202",
+  "EM13CNT301"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para germinar, a semente precisa de água, oxigênio e temperatura adequada; a maioria das sementes, como o feijão, germina até no escuro, usando a reserva que traz dentro dela. Depois, a planta precisa de luz para fazer fotossíntese: com a clorofila, ela transforma gás carbônico e água em glicose e libera gás oxigênio. A equação resumida é 6 CO2 + 6 H2O → C6H12O6 + 6 O2, na presença de luz. Quando falta um recurso, como luz ou água, ele vira um fator limitante do crescimento."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Horta em garrafa com experimento controlado",
+   "itens": [
+    "Com ajuda de um adulto, corte duas garrafas PET ao meio e faça furinhos no fundo para a água escorrer.",
+    "Coloque terra nas duas garrafas e plante 4 sementes de feijão em cada uma, na mesma profundidade.",
+    "Deixe uma garrafa num lugar claro (garrafa A) e a outra dentro de uma caixa fechada (garrafa B). Regue as duas com a mesma quantidade de água, todo dia.",
+    "Durante 3 semanas, meça a altura dos brotos com a régua a cada 3 dias, observe a cor das folhas e anote numa tabela.",
+    "Em grupo: cada equipe cuida de um par de garrafas e no fim comparam as médias. Sozinho ou em família: faça o experimento em casa e mostre os resultados.",
+    "No fim, transplante as plantas para um vaso maior ou para a horta da escola, se houver."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "2 garrafas PET",
+    "Tesoura (uso com ajuda de um adulto)",
+    "Terra",
+    "Sementes de feijão",
+    "Uma caixa de papelão",
+    "Régua",
+    "Copo para medir a água"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Resultado esperado depois de 2 semanas",
+   "cab": [
+    "",
+    "Garrafa A (no claro)",
+    "Garrafa B (no escuro)"
+   ],
+   "linhas": [
+    [
+     "Germinou?",
+     "Sim",
+     "Sim"
+    ],
+    [
+     "Caule",
+     "Mais curto e firme",
+     "Mais comprido e fino"
+    ],
+    [
+     "Cor das folhas",
+     "Verde",
+     "Amarelada"
+    ],
+    [
+     "Vai sobreviver por muito tempo?",
+     "Sim, se tiver água",
+     "Não, quando acabar a reserva da semente"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a variável que muda entre as garrafas A e B?",
+   "alternativas": [
+    "A quantidade de água",
+    "O tipo de semente",
+    "A presença de luz",
+    "A quantidade de terra"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que as duas garrafas recebem a mesma quantidade de água?",
+   "alternativas": [
+    "Para economizar água",
+    "Para que a luz seja a única diferença entre elas",
+    "Porque o feijão não precisa de água",
+    "Para as plantas crescerem iguais"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O feijão germinou também no escuro. De onde veio a energia para isso?",
+   "alternativas": [
+    "Da reserva de alimento da própria semente",
+    "Da fotossíntese",
+    "Da terra, que tem glicose",
+    "Da água da rega"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual gás a planta absorve do ar na fotossíntese?",
+   "linha": true,
+   "resposta": "Gás carbônico (CO2)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual substância produzida na fotossíntese serve de alimento para a planta?",
+   "alternativas": [
+    "Gás oxigênio",
+    "Glicose",
+    "Clorofila",
+    "Água"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que as folhas da garrafa B ficam amareladas?",
+   "linha": true,
+   "resposta": "Porque, sem luz, a planta produz pouca clorofila, o pigmento verde."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é um fator limitante?",
+   "alternativas": [
+    "Um recurso que, quando falta, restringe o crescimento do ser vivo",
+    "Um tipo de adubo",
+    "A planta mais alta do experimento",
+    "Uma praga da horta"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na garrafa B, o caule ficou mais comprido e fino. Explique por que essa resposta pode ajudar a planta na natureza.",
+   "linhas": 3,
+   "resposta": "Crescendo depressa para cima, a planta aumenta a chance de alcançar a luz, por exemplo quando a semente está debaixo da terra ou de outras plantas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para ter um resultado mais confiável, o que seria melhor fazer?",
+   "alternativas": [
+    "Usar só uma semente em cada garrafa",
+    "Usar várias sementes e calcular a média das alturas",
+    "Mudar a quantidade de água todo dia",
+    "Medir só no último dia"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Proponha outro experimento com a horta em garrafa, dizendo qual variável você mudaria e qual manteria igual.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: mudar a quantidade de água e manter a luz, a terra e o tipo de semente iguais."
+  }
+ ]
+}

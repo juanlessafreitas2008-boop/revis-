@@ -1,0 +1,176 @@
+{
+ "id": "e04-natal-12",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Sacolinhas solidárias: dividir em partes iguais",
+ "resumo": "A turma reparte grãos em sacolinhas de faz de conta para resolver divisões, com e sem resto, e confere com a multiplicação.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF04MA07",
+  "EF04MA13"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Dividir é repartir em partes iguais ou descobrir quantas vezes uma quantidade cabe em outra. Exemplo: 84 bombons repartidos igualmente em 4 caixas. Fazemos 84 : 4 = 21, então cada caixa fica com 21 bombons. Para conferir, usamos a multiplicação: 21 x 4 = 84. Quando a divisão não é exata, sobra um resto: 23 : 5 = 4 e sobram 3, porque 4 x 5 = 20 e 20 + 3 = 23."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Sacolinhas solidárias",
+   "itens": [
+    "Separem grãos de feijão ou de milho para representar os alimentos doados e alguns copinhos ou saquinhos para serem as sacolinhas.",
+    "Cada equipe sorteia um cartão de partilha da tabela, como 45 grãos em 5 sacolinhas.",
+    "Antes de repartir, a equipe estima quantos grãos vão em cada sacolinha e faz a conta no caderno.",
+    "Depois, repartem os grãos de verdade, um por um ou de 5 em 5, até não dar mais para colocar a mesma quantidade em todas. O que sobrar é o resto.",
+    "Conferem com a multiplicação: grãos em cada sacolinha x número de sacolinhas + resto = total.",
+    "Sozinho ou em família, reparta usando tampinhas ou bolinhas de papel e registre cada partilha."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Grãos de feijão ou milho, ou tampinhas",
+    "Copinhos ou saquinhos",
+    "Cartões de partilha",
+    "Caderno e lápis"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Cartões de partilha",
+   "cab": [
+    "Cartão",
+    "Partilha"
+   ],
+   "linhas": [
+    [
+     "A",
+     "45 grãos em 5 sacolinhas (45 : 5)"
+    ],
+    [
+     "B",
+     "96 grãos em 8 sacolinhas (96 : 8)"
+    ],
+    [
+     "C",
+     "72 grãos em 6 sacolinhas (72 : 6)"
+    ],
+    [
+     "D",
+     "58 grãos em 7 sacolinhas (58 : 7)"
+    ],
+    [
+     "E",
+     "125 grãos em 5 sacolinhas (125 : 5)"
+    ],
+    [
+     "F",
+     "144 grãos em 12 sacolinhas (144 : 12)"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva a partilha A.",
+   "linha": true,
+   "resposta": "9"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos grãos vão em cada sacolinha na partilha B?",
+   "alternativas": [
+    "11",
+    "12",
+    "14",
+    "16"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva a partilha C e confira com uma multiplicação.",
+   "linha": true,
+   "resposta": "12, porque 12 x 6 = 72."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na partilha D, quantos grãos ficam em cada sacolinha e quantos sobram?",
+   "alternativas": [
+    "7 grãos e sobram 9",
+    "8 grãos e não sobra nada",
+    "9 grãos e sobra 1",
+    "8 grãos e sobram 2"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva a partilha E.",
+   "linha": true,
+   "resposta": "25"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na partilha F, o divisor tem dois algarismos. Quanto é 144 : 12?",
+   "alternativas": [
+    "10",
+    "11",
+    "12",
+    "13"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para conferir a partilha D, qual conta a equipe deve fazer?",
+   "alternativas": [
+    "8 + 7 + 2",
+    "8 x 7 + 2",
+    "58 x 7",
+    "7 x 2 + 8"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A turma tem 96 doces para repartir igualmente em 8 cestas de presente para uma campanha solidária. Quantos doces vão em cada cesta?",
+   "linhas": 2,
+   "resposta": "12 doces (96 : 8 = 12)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma loja vai guardar 150 enfeites em caixas com 10 enfeites cada. Quantas caixas são necessárias?",
+   "alternativas": [
+    "15",
+    "16",
+    "140",
+    "1 500"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na festa, 63 crianças vão se sentar em mesas de 6 lugares. Quantas mesas ficam completas? Quantas crianças sobram? Quantas mesas são necessárias para todas se sentarem?",
+   "linhas": 3,
+   "resposta": "63 : 6 = 10 e resto 3. Ficam 10 mesas completas, sobram 3 crianças e são necessárias 11 mesas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: ___ : 7 = 9",
+   "linha": true,
+   "resposta": "63"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie um cartão de partilha novo, com uma divisão que tenha resto, e escreva a resposta.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: 50 : 6 = 8 e resto 2."
+  }
+ ]
+}

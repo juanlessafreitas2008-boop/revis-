@@ -1,0 +1,173 @@
+{
+ "id": "e11-natal-09",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Biologia: campanha de doação de sangue nas festas",
+ "resumo": "Estudar o sistema ABO e o fator Rh e criar uma campanha de incentivo à doação de sangue para os adultos da comunidade.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13CNT310",
+  "EM13CNT302"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "No fim do ano, muitos hemocentros fazem campanhas porque as doações costumam cair nas festas e nas férias. Para doar e receber sangue com segurança, é preciso conhecer os grupos sanguíneos. No sistema ABO, as hemácias podem ter o antígeno A, o B, os dois (AB) ou nenhum (O). O plasma tem anticorpos contra o antígeno que a pessoa não tem. Exemplo: quem é do tipo A tem anticorpos anti-B, por isso não pode receber hemácias do tipo B. O tipo O é chamado de doador universal de hemácias."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: campanha de doação",
+   "itens": [
+    "Em equipes, estudem a tabela de compatibilidade e os requisitos básicos para doar sangue.",
+    "Cada equipe cria uma peça da campanha: cartaz, folheto, roteiro de áudio curto ou mensagem para grupo da família. A peça deve ter uma informação científica correta e um convite.",
+    "Antes de divulgar, outra equipe confere as informações (revisão em pares). Corrijam o que estiver errado.",
+    "Montem um mural com as peças e combinem com a escola como divulgar para os adultos da comunidade, indicando que procurem o hemocentro da região.",
+    "Sozinho ou em família: converse com os adultos da casa sobre doação de sangue, explique quem pode doar e faça um cartaz para a porta da geladeira."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Cartolina ou papel reaproveitado",
+    "Canetas e lápis de cor",
+    "Fita adesiva para o mural",
+    "Celular para gravar áudio (opcional)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Compatibilidade de hemácias no sistema ABO",
+   "cab": [
+    "Tipo",
+    "Antígeno nas hemácias",
+    "Anticorpos no plasma",
+    "Pode receber de"
+   ],
+   "linhas": [
+    [
+     "A",
+     "A",
+     "anti-B",
+     "A e O"
+    ],
+    [
+     "B",
+     "B",
+     "anti-A",
+     "B e O"
+    ],
+    [
+     "AB",
+     "A e B",
+     "nenhum",
+     "A, B, AB e O"
+    ],
+    [
+     "O",
+     "nenhum",
+     "anti-A e anti-B",
+     "só O"
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Fator Rh e quem pode doar",
+   "paragrafos": [
+    "Além do sistema ABO, existe o fator Rh. Quem tem o antígeno Rh é Rh positivo; quem não tem é Rh negativo. Em geral, pessoas Rh negativo devem receber sangue Rh negativo.",
+    "No Brasil, podem doar pessoas de 16 a 69 anos (com autorização dos responsáveis entre 16 e 17 anos), com pelo menos 50 kg e em boas condições de saúde. Cada doação é separada em componentes, como hemácias, plaquetas e plasma, que podem ajudar mais de um paciente."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que antígeno existe nas hemácias de uma pessoa do tipo B?",
+   "alternativas": [
+    "Antígeno A",
+    "Antígeno B",
+    "Antígenos A e B",
+    "Nenhum antígeno"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que uma pessoa do tipo A não pode receber hemácias do tipo B?",
+   "alternativas": [
+    "Porque o plasma dela tem anticorpos anti-B",
+    "Porque o sangue B é mais grosso",
+    "Porque o tipo A não tem plasma",
+    "Porque o tipo B não tem hemácias"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o tipo O é chamado de doador universal de hemácias?",
+   "alternativas": [
+    "Porque tem todos os antígenos",
+    "Porque tem mais hemácias",
+    "Porque suas hemácias não têm antígenos A nem B",
+    "Porque não tem plasma"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "De quais tipos do sistema ABO uma pessoa AB pode receber hemácias?",
+   "linha": true,
+   "resposta": "De A, B, AB e O (é receptora universal no sistema ABO)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa O negativo precisa de transfusão. Qual sangue é o indicado para ela?",
+   "alternativas": [
+    "A positivo",
+    "AB negativo",
+    "O positivo",
+    "O negativo"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um casal tem genótipos IAi e IBi. Qual é a probabilidade de um filho ser do tipo O (ii)?",
+   "alternativas": [
+    "1/4",
+    "1/2",
+    "0",
+    "3/4"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Seu primo tem 17 anos e pesa 62 kg. Segundo o texto, o que ele precisa para doar sangue?",
+   "linha": true,
+   "resposta": "Autorização dos responsáveis e estar em boas condições de saúde."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que uma única bolsa de sangue doado pode ajudar mais de uma pessoa.",
+   "linhas": 2,
+   "resposta": "Porque o sangue é separado em componentes (hemácias, plaquetas, plasma), e cada um pode ir para um paciente diferente."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que uma campanha de saúde precisa ter as informações conferidas antes de ser divulgada?",
+   "linhas": 2,
+   "resposta": "Porque informação errada pode afastar doadores ou causar riscos; a revisão garante que a mensagem é correta e confiável."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o texto principal da peça da sua equipe para a campanha (até 3 frases), com uma informação científica e um convite.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se uma informação correta (por exemplo, sobre tipos sanguíneos ou requisitos para doar) e um convite claro para procurar o hemocentro."
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "id": "e11-anonovo-01",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Ano Novo",
+ "serie": "2ª série EM",
+ "materia": "Geografia",
+ "faixa": "Geografia · 2ª série EM",
+ "titulo": "Fusos horários da virada: o Ano Novo dá a volta ao mundo",
+ "resumo": "Calcular, com mapa e relógios de papel, a hora da virada do ano em diferentes lugares do mundo e do Brasil.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13CHS106"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A Terra gira 360° em cerca de 24 horas, ou seja, 15° por hora. Por isso o planeta foi dividido em fusos horários, contados a partir do meridiano de Greenwich (UTC 0). A leste, as horas estão adiantadas; a oeste, atrasadas. Assim, o Ano Novo chega primeiro a lugares do Pacífico e só depois ao Brasil. Exemplo: Tóquio está em UTC+9 e Brasília em UTC-3, uma diferença de 12 horas. Quando é meia-noite do dia 1º em Tóquio, em Brasília ainda é meio-dia do dia 31 de dezembro."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: fusos horários da virada",
+   "itens": [
+    "Em equipes, cada grupo faz um relógio de papel (prato descartável com ponteiros presos por um colchete) e fica responsável por uma cidade do quadro abaixo.",
+    "Em um mapa-múndi (pode ser desenhado no chão com giz ou em papel pardo), marquem as cidades e escrevam o fuso de cada uma.",
+    "O professor anuncia a \"hora UTC\" e cada equipe ajusta o relógio da sua cidade. Quando um relógio marcar meia-noite, a equipe grita \"Feliz Ano Novo!\" e diz que horas são em Brasília naquele momento.",
+    "Repitam até o Ano Novo passar por todas as cidades e montem no quadro a ordem de chegada da virada.",
+    "Sozinho ou em família: faça a tabela da virada para 5 cidades e, na noite de 31 de dezembro, acompanhe pela TV ou rádio, se puder, quando a virada acontece em cada lugar."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Pratos descartáveis ou papelão, colchetes de papelaria para os ponteiros",
+    "Mapa-múndi (impresso, do livro ou desenhado)",
+    "Giz ou papel pardo",
+    "Lápis e canetas"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Fusos no período da virada do ano",
+   "cab": [
+    "Lugar",
+    "Fuso"
+   ],
+   "linhas": [
+    [
+     "Kiritimati (Kiribati)",
+     "UTC+14"
+    ],
+    [
+     "Sydney (Austrália, horário de verão)",
+     "UTC+11"
+    ],
+    [
+     "Tóquio (Japão)",
+     "UTC+9"
+    ],
+    [
+     "Londres (Reino Unido)",
+     "UTC+0"
+    ],
+    [
+     "Fernando de Noronha",
+     "UTC-2"
+    ],
+    [
+     "Brasília",
+     "UTC-3"
+    ],
+    [
+     "Manaus",
+     "UTC-4"
+    ],
+    [
+     "Rio Branco",
+     "UTC-5"
+    ],
+    [
+     "Nova York (Estados Unidos)",
+     "UTC-5"
+    ],
+    [
+     "Samoa Americana",
+     "UTC-11"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos graus de longitude corresponde, em média, cada fuso horário?",
+   "alternativas": [
+    "10°",
+    "15°",
+    "24°",
+    "30°"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando é meia-noite do dia 1º de janeiro em Kiritimati (UTC+14), que horas são em Brasília?",
+   "alternativas": [
+    "7 h do dia 31 de dezembro",
+    "14 h do dia 31 de dezembro",
+    "17 h do dia 1º de janeiro",
+    "21 h do dia 31 de dezembro"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando o Ano Novo chega a Londres (UTC+0), que horas são em Brasília?",
+   "linha": true,
+   "resposta": "21 h do dia 31 de dezembro (3 horas a menos)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando o Ano Novo chega a Sydney (UTC+11), que horas são em Brasília?",
+   "alternativas": [
+    "13 h do dia 31",
+    "8 h do dia 31",
+    "10 h do dia 31",
+    "14 h do dia 1º"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando é meia-noite em Brasília, que horas são em Tóquio, e em que dia?",
+   "linha": true,
+   "resposta": "12 h (meio-dia) do dia 1º de janeiro."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas horas depois de Brasília o Ano Novo chega a Rio Branco (UTC-5)?",
+   "alternativas": [
+    "1 hora",
+    "2 horas",
+    "3 horas",
+    "5 horas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual lugar do Brasil o Ano Novo chega primeiro?",
+   "alternativas": [
+    "Manaus",
+    "Rio Branco",
+    "Brasília",
+    "Fernando de Noronha"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas horas se passam entre a chegada do Ano Novo em Kiritimati (UTC+14) e em Samoa Americana (UTC-11)?",
+   "linha": true,
+   "resposta": "25 horas (14 - (-11) = 25)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os lugares a leste de Greenwich têm horas adiantadas e os lugares a oeste têm horas atrasadas?",
+   "linhas": 3,
+   "resposta": "Porque a Terra gira de oeste para leste: os lugares a leste recebem a luz do Sol antes, e o dia começa primeiro lá."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma amiga em Manaus quer fazer uma chamada de vídeo com um primo em Londres exatamente na virada de Londres. Que horas serão em Manaus?",
+   "linhas": 2,
+   "resposta": "20 h do dia 31 de dezembro (Manaus está em UTC-4, 4 horas atrás de Londres)."
+  }
+ ]
+}

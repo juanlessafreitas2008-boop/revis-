@@ -1,0 +1,171 @@
+{
+ "id": "e11-ferias-05",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Olimpíada de jogos de rua com média, mediana e desvio",
+ "resumo": "Organizar uma olimpíada de brincadeiras e analisar os resultados das equipes com medidas de tendência central e de dispersão.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13MAT316"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A média soma os valores e divide pela quantidade. A mediana é o valor do meio, com os dados em ordem. A moda é o valor que mais aparece. Já a amplitude (maior menos menor) e o desvio padrão mostram o quanto os dados se espalham. O desvio padrão é a raiz quadrada da variância, que é a média dos quadrados das diferenças em relação à média. Exemplo: 4, 6 e 8 têm média 6; diferenças: -2, 0 e 2; quadrados: 4, 0 e 4; variância 8 / 3 = 2,67; desvio padrão perto de 1,63."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Olimpíada de jogos de rua",
+   "itens": [
+    "Organizem as provas em um pátio, quadra ou rua de lazer fechada, longe de carros: pular corda por 30 segundos, arremesso de tampinha em um alvo desenhado no chão e amarelinha cronometrada.",
+    "Formem equipes de 5 pessoas. Cada participante faz cada prova uma vez, e um juiz de cada equipe anota os resultados em uma tabela.",
+    "Depois das provas, cada equipe calcula média, mediana, moda e amplitude dos seus resultados em cada prova.",
+    "Calculem também o desvio padrão de uma das provas, com ajuda da calculadora, para descobrir qual equipe foi mais regular.",
+    "Montem um quadro de medalhas: ouro para a maior média, e um prêmio extra de regularidade para o menor desvio padrão.",
+    "Sozinho ou em família: faça cada prova 5 vezes, anote seus próprios resultados e calcule as mesmas medidas para ver o quanto você variou."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Corda",
+    "Tampinhas de garrafa",
+    "Giz para desenhar o alvo e a amarelinha",
+    "Relógio ou celular para cronometrar",
+    "Papel, lápis e calculadora"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Pulos de corda em 30 segundos",
+   "cab": [
+    "Equipe",
+    "Atleta 1",
+    "Atleta 2",
+    "Atleta 3",
+    "Atleta 4",
+    "Atleta 5"
+   ],
+   "linhas": [
+    [
+     "A",
+     "42",
+     "38",
+     "45",
+     "40",
+     "35"
+    ],
+    [
+     "B",
+     "50",
+     "30",
+     "41",
+     "44",
+     "35"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a média de pulos da equipe A?",
+   "alternativas": [
+    "38",
+    "40",
+    "42",
+    "45"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a média de pulos da equipe B.",
+   "linha": true,
+   "resposta": "40 pulos (50 + 30 + 41 + 44 + 35 = 200; 200 / 5 = 40)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a mediana dos pulos da equipe B?",
+   "alternativas": [
+    "41",
+    "40",
+    "44",
+    "35"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a amplitude dos resultados da equipe B?",
+   "alternativas": [
+    "10",
+    "15",
+    "30",
+    "20"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "A variância da equipe A é 11,6. Qual é, aproximadamente, o desvio padrão? Use uma casa decimal.",
+   "linha": true,
+   "resposta": "Aproximadamente 3,4 (raiz quadrada de 11,6)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A equipe B tem variância 48,4 e desvio padrão próximo de 7,0. Comparando com a equipe A, podemos dizer que:",
+   "alternativas": [
+    "a equipe B foi mais regular",
+    "as duas equipes tiveram a mesma regularidade",
+    "a equipe A foi mais regular, pois tem desvio padrão menor",
+    "não é possível comparar equipes com a mesma média"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "As duas equipes tiveram a mesma média. Por que, mesmo assim, só a média não basta para comparar as equipes?",
+   "linhas": 3,
+   "resposta": "Porque a média não mostra como os resultados se espalham. A equipe B tem resultados mais distantes da média (maior desvio padrão), então é menos regular."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No arremesso de tampinha, um atleta fez estes pontos: 3, 5, 5, 2, 5, 4 e 3. Qual é a moda?",
+   "alternativas": [
+    "3",
+    "4",
+    "2",
+    "5"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para os mesmos pontos (3, 5, 5, 2, 5, 4 e 3), calcule a mediana e a média, com duas casas decimais.",
+   "linhas": 2,
+   "resposta": "Mediana 4 (em ordem: 2, 3, 3, 4, 5, 5, 5). Média aproximada de 3,86 (27 / 7)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se todos os atletas da equipe A fizessem 2 pulos a mais, o que aconteceria?",
+   "alternativas": [
+    "A média e o desvio padrão aumentariam 2",
+    "A média aumentaria 2 e o desvio padrão continuaria o mesmo",
+    "A média continuaria a mesma e o desvio padrão aumentaria",
+    "Nada mudaria"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie uma regra de pontuação para a sua olimpíada que valorize tanto a média alta quanto a regularidade das equipes.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se uma regra que combine média e desvio padrão (ou amplitude), por exemplo, pontos pela média menos uma penalidade pelo desvio padrão."
+  }
+ ]
+}

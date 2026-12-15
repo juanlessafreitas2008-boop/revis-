@@ -1,0 +1,143 @@
+{
+ "id": "e11-anonovo-07",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Ano Novo",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Física: a luz e o som dos fogos da virada",
+ "resumo": "Comparar a velocidade da luz e a do som com uma gincana ao ar livre e calcular distâncias, tempos e comprimentos de onda.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13CNT301",
+  "EM13CNT306"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Na virada do ano, quem vê fogos ao longe percebe primeiro o clarão e só depois ouve o estouro. Isso acontece porque a luz é muito mais rápida que o som. No ar, o som viaja a cerca de 340 m/s, enquanto a luz percorre cerca de 300 000 km/s. Para distâncias na Terra, o tempo da luz é praticamente zero. Assim, a distância é d = v x t, usando a velocidade do som e o tempo entre ver e ouvir. Exemplo: se o estouro chega 3 s depois do clarão, os fogos estão a cerca de 340 x 3 = 1 020 m."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: gincana do clarão e do estrondo",
+   "itens": [
+    "A gincana acontece em uma quadra, campo ou rua sem carros, com o professor ou um adulto acompanhando. A turma se divide em equipes.",
+    "Estação 1: um colega se afasta cerca de 100 m, levanta o braço e bate duas tampas de panela no mesmo instante. Os outros observam: dá para perceber o atraso entre ver e ouvir?",
+    "Estação 2: com um telefone de lata (duas latas ou copos ligados por barbante esticado), testem se o som passa pelo barbante e comparem com o som pelo ar.",
+    "Estação 3: cada equipe resolve as cartas-desafio de cálculo (as questões abaixo). Cada acerto vale 1 ponto no placar.",
+    "Fechamento: a turma discute como os fogos afetam pessoas e animais sensíveis a barulho e lista cuidados de segurança. Sozinho ou em família, observe um relâmpago de longe, conte os segundos até o trovão e estime a distância."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "2 tampas de panela",
+    "Trena ou passos contados para medir cerca de 100 m",
+    "Cronômetro (celular)",
+    "2 latas ou copos descartáveis e 5 m de barbante",
+    "Papel para as cartas-desafio e o placar"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Velocidades aproximadas",
+   "cab": [
+    "Onda",
+    "Velocidade aproximada"
+   ],
+   "linhas": [
+    [
+     "Luz (no ar ou no vácuo)",
+     "300 000 km/s"
+    ],
+    [
+     "Som no ar",
+     "340 m/s"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que vemos o clarão dos fogos antes de ouvir o estouro?",
+   "alternativas": [
+    "Porque o som sai depois da luz",
+    "Porque a luz viaja muito mais rápido que o som",
+    "Porque o som é absorvido pelos olhos",
+    "Porque a luz é mais forte que o som"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O estouro chegou 5 s depois do clarão. A que distância estavam os fogos?",
+   "linha": true,
+   "resposta": "Cerca de 1 700 m (340 x 5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na estação 1, o colega estava a 100 m. Quanto tempo o som levou para chegar?",
+   "alternativas": [
+    "Cerca de 3,4 s",
+    "Cerca de 0,03 s",
+    "Cerca de 0,3 s",
+    "Cerca de 34 s"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto tempo a luz leva para percorrer 1 700 m?",
+   "alternativas": [
+    "Cerca de 5 s",
+    "Cerca de 0,5 s",
+    "Cerca de 0,05 s",
+    "Alguns milionésimos de segundo"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um som de 170 Hz se propaga no ar a 340 m/s. Qual é o seu comprimento de onda?",
+   "linha": true,
+   "resposta": "2 m (λ = v / f = 340 / 170)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um som mais agudo, de 680 Hz, no mesmo ar, tem comprimento de onda de:",
+   "alternativas": [
+    "0,5 m",
+    "2 m",
+    "4 m",
+    "1 020 m"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O telefone de lata funciona. O que isso mostra sobre o som?",
+   "linhas": 2,
+   "resposta": "Que o som é uma onda mecânica que precisa de um meio material para se propagar e pode passar por sólidos, como o barbante esticado."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa bate palmas a 85 m de um muro alto. Depois de quanto tempo ela ouve o eco?",
+   "linha": true,
+   "resposta": "Cerca de 0,5 s (o som vai e volta: 170 m / 340 m/s)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite dois cuidados de segurança relacionados aos fogos da virada, usando o que você aprendeu.",
+   "linhas": 2,
+   "resposta": "Exemplos: manter distância e não manusear fogos (risco de queimaduras); proteger os ouvidos do barulho forte; cuidar de animais e pessoas sensíveis a barulho, deixando-os em local tranquilo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Durante uma tempestade, você contou 6 s entre o relâmpago e o trovão. Calcule a distância e diga se ela é segura para ficar ao ar livre.",
+   "linhas": 3,
+   "resposta": "Cerca de 2 040 m (340 x 6). Mesmo a 2 km, o recomendado é procurar abrigo, porque raios podem cair a vários quilômetros da tempestade."
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "id": "e12-ferias-01",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Roteiro de viagem imaginária: tempo, escala e orçamento",
+ "resumo": "Planejar em grupo uma viagem de faz de conta com escala, calculando velocidade média, horários e orçamento em planilha.",
+ "tipo": "explicacao",
+ "duracao": "2 aulas",
+ "bncc": [
+  "EM13MAT314",
+  "EM13MAT203"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Velocidade média é a razão entre a distância total e o tempo total gasto, incluindo as paradas. Exemplo: um ônibus percorre 360 km em 4,5 h, então v = 360 ÷ 4,5 = 80 km/h. Se depois ele fica 1,5 h parado numa escala e roda mais 210 km em 3 h, a velocidade média da viagem inteira é 570 ÷ 9 ≈ 63,3 km/h, menor do que a de cada trecho, porque o tempo parado também conta. Num orçamento, organizamos os custos numa planilha para comparar opções."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: roteiro de viagem com escala e orçamento",
+   "itens": [
+    "Formem grupos de 3 ou 4 (ou faça sozinho ou com a família). Escolham duas cidades imaginárias e uma cidade de escala no meio do caminho. A viagem é de faz de conta: ninguém precisa viajar de verdade.",
+    "Inventem a distância e o tempo de cada trecho. Desenhem o roteiro numa folha, com setas e os horários de saída, escala e chegada.",
+    "Montem uma planilha (no papel ou no computador) com as colunas: item, quantidade, preço unitário e total. Coloquem passagens, lanche na escala e outros gastos.",
+    "Comparem duas formas de ir: ônibus e carro com o custo dividido entre as pessoas. Calculem o custo por pessoa de cada uma.",
+    "Calculem a velocidade média de cada trecho e da viagem inteira, contando o tempo da escala.",
+    "Cada grupo apresenta o roteiro em 2 minutos e explica qual opção escolheu e por quê. Em casa, apresente o plano para alguém da família."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Folhas de papel e canetas coloridas",
+    "Régua",
+    "Calculadora ou celular",
+    "Papel quadriculado (opcional)"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Roteiro de exemplo",
+   "cab": [
+    "Trecho",
+    "Distância",
+    "Tempo",
+    "Velocidade média"
+   ],
+   "linhas": [
+    [
+     "Cidade Aurora até Vila Serena",
+     "360 km",
+     "4,5 h",
+     "80 km/h"
+    ],
+    [
+     "Escala em Vila Serena",
+     "0 km",
+     "1,5 h",
+     "parado"
+    ],
+    [
+     "Vila Serena até Porto Lindo",
+     "210 km",
+     "3 h",
+     "70 km/h"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "No exemplo, o ônibus sai de Cidade Aurora às 7h. A que horas chega a Porto Lindo?",
+   "alternativas": [
+    "14h30",
+    "16h",
+    "15h",
+    "17h"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a velocidade média da viagem inteira (570 km em 9 h), contando a escala?",
+   "alternativas": [
+    "75 km/h",
+    "76 km/h",
+    "80 km/h",
+    "Cerca de 63,3 km/h"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se não houvesse escala, qual seria a velocidade média da viagem (570 km em 7,5 h)?",
+   "linha": true,
+   "resposta": "76 km/h (570 ÷ 7,5 = 76)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "As passagens custam R$ 120,00 no 1º trecho e R$ 85,00 no 2º, e o lanche na escala, R$ 18,00. Quanto cada pessoa gasta indo de ônibus?",
+   "alternativas": [
+    "R$ 223,00",
+    "R$ 205,00",
+    "R$ 213,00",
+    "R$ 230,00"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um carro faz 12 km por litro e o litro de combustível custa R$ 6,00 (valores do exercício). Quantos litros ele gasta nos 570 km?",
+   "linha": true,
+   "resposta": "47,5 litros (570 ÷ 12 = 47,5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto custa o combustível dessa viagem de carro?",
+   "alternativas": [
+    "R$ 247,50",
+    "R$ 342,00",
+    "R$ 285,00",
+    "R$ 300,00"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Somando R$ 45,00 de pedágio, o custo total do carro é dividido por 4 pessoas. Quanto cada uma paga?",
+   "linha": true,
+   "resposta": "R$ 82,50 por pessoa ((285 + 45) ÷ 4 = 82,50)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com só 2 pessoas no carro (custo total de R$ 330,00), qual opção sai mais barata por pessoa?",
+   "alternativas": [
+    "O carro, que sai a R$ 165,00 por pessoa",
+    "O ônibus, que sai a R$ 223,00 por pessoa",
+    "As duas custam o mesmo",
+    "O carro, que sai a R$ 82,50 por pessoa"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva a função C(n) que dá o custo por pessoa da viagem de carro com n pessoas (custo total de R$ 330,00) e diga a partir de quantas pessoas o carro fica mais barato que o ônibus.",
+   "linhas": 3,
+   "resposta": "C(n) = 330 ÷ n. Com 1 pessoa custa R$ 330,00, mais caro que o ônibus; a partir de 2 pessoas fica mais barato (330 ÷ 2 = 165 < 223)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um grupo tem orçamento de R$ 600,00 e gastou 35% com transporte. Quanto sobrou para os outros gastos?",
+   "alternativas": [
+    "R$ 210,00",
+    "R$ 565,00",
+    "R$ 390,00",
+    "R$ 350,00"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descreva o roteiro que seu grupo criou: trechos, horários, velocidade média total e custo por pessoa.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se que a velocidade média total inclua o tempo da escala."
+  }
+ ]
+}

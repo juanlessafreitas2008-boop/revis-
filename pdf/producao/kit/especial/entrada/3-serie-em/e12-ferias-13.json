@@ -1,0 +1,135 @@
+{
+ "id": "e12-ferias-13",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Baralho caseiro: probabilidade em retiradas sucessivas",
+ "resumo": "Construir um baralho de papelão e calcular probabilidades de retiradas com e sem reposição, comparando com os resultados do jogo.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EM13MAT311",
+  "EM13MAT312"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A probabilidade de um evento é o número de casos favoráveis dividido pelo número de casos possíveis, quando todos são igualmente prováveis. Em retiradas sucessivas, multiplicamos as probabilidades, observando se a carta volta ao monte (com reposição) ou não (sem reposição). Exemplo: num baralho caseiro de 20 cartas (números de 1 a 5 em quatro cores), a chance de tirar um 5 é 4/20 = 1/5. Tirando duas cartas sem devolver, a chance de sair 5 nas duas é 4/20 × 3/19 = 3/95."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: jogo de cartas feito em casa",
+   "itens": [
+    "Recortem 20 cartas iguais de papelão e escrevam os números de 1 a 5 em quatro cores: vermelho, azul, verde e preto.",
+    "Antes de jogar, cada equipe calcula a probabilidade de alguns eventos: tirar um 5, tirar uma carta vermelha, tirar duas cartas da mesma cor.",
+    "Joguem o 'Aposta certa': em cada rodada, a equipe escolhe um evento, tira as cartas (com ou sem reposição, conforme a regra sorteada) e marca ponto se o evento acontecer.",
+    "Anotem quantas vezes cada evento aconteceu em 30 rodadas e comparem a frequência com a probabilidade calculada.",
+    "Sozinho ou em família, faça 30 retiradas e registre os resultados numa tabela."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papelão (caixa de cereal)",
+    "Tesoura",
+    "Canetas de 4 cores",
+    "Papel para o registro"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de tirar uma carta vermelha?",
+   "alternativas": [
+    "1/5",
+    "1/20",
+    "1/4",
+    "1/2"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de tirar o 5 vermelho?",
+   "linha": true,
+   "resposta": "1/20."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de tirar um número par?",
+   "alternativas": [
+    "1/2",
+    "2/5",
+    "1/5",
+    "3/5"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Tirando uma carta, devolvendo-a e tirando outra, qual é a chance de sair 5 nas duas?",
+   "linha": true,
+   "resposta": "1/25 (1/5 × 1/5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sem reposição, qual é a chance de tirar duas cartas azuis seguidas?",
+   "alternativas": [
+    "1/16",
+    "1/4",
+    "1/20",
+    "1/19"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a probabilidade muda quando não há reposição?",
+   "alternativas": [
+    "Porque diminuem o número de cartas no monte e o de casos favoráveis",
+    "Porque as cartas ficam mais leves",
+    "Porque a sorte muda a cada rodada",
+    "Porque a probabilidade não depende das cartas"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de NÃO tirar um 1 numa retirada?",
+   "linha": true,
+   "resposta": "4/5 (16/20)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em 30 rodadas, uma equipe tirou carta vermelha 9 vezes. Qual foi a frequência relativa?",
+   "alternativas": [
+    "25%",
+    "9%",
+    "30%",
+    "90%"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A probabilidade de carta vermelha é 25%, mas a equipe obteve 30%. Isso prova que a conta está errada? Explique.",
+   "linhas": 2,
+   "resposta": "Não. Em poucas rodadas a frequência varia; com muitas repetições, ela tende a se aproximar de 25%."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos pares ordenados (primeira carta, segunda carta) são possíveis tirando duas cartas sem reposição?",
+   "linha": true,
+   "resposta": "380 (20 × 19)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente um evento do jogo com probabilidade 1/10 e mostre o cálculo.",
+   "linhas": 2,
+   "resposta": "Exemplo: tirar o 5 vermelho ou o 5 azul: 2/20 = 1/10."
+  }
+ ]
+}

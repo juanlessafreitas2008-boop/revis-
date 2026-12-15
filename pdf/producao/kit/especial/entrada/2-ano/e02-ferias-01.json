@@ -1,0 +1,152 @@
+{
+ "id": "e02-ferias-01",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "2º ano",
+ "materia": "Português",
+ "faixa": "Português · 2º ano",
+ "titulo": "Trilha do til, do M e do N",
+ "resumo": "Jogar uma trilha de papel com palavras das férias e completar as que têm som nasal com til, M ou N.",
+ "tipo": "explicacao",
+ "duracao": "40 min",
+ "bncc": [
+  "EF02LP05"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Algumas palavras têm um som que sai um pouco pelo nariz: é o SOM NASAL. Na escrita, marcamos esse som de três jeitos. Com o TIL (~) em cima do A ou do O: PIÃO, BALÃO, MAMÃO. Com M antes de P e de B: CAMPO, TAMPA, TAMBOR. Com N antes das outras consoantes: PONTE, BRINCAR, SANDÁLIA. Exemplo: em TAMBOR usamos M porque depois vem a letra B."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Trilha do som nasal",
+   "itens": [
+    "Desenhe numa folha grande uma trilha com 20 casas, do INÍCIO até a CHEGADA.",
+    "Em cada casa, escreva uma palavra das férias com uma letra faltando: CA_PO, PO_TE, TA_BOR, BRI_CAR, BAL_O, LIM_O, SA_DÁLIA.",
+    "Cada jogador joga o dado e anda com sua tampinha. Na casa onde parar, diz qual marca falta: til, M ou N, e escreve a palavra completa num papel.",
+    "Se acertar, fica na casa. Se errar, volta 2 casas. Um jogador confere as respostas no quadro de palavras.",
+    "Vence quem chegar primeiro à CHEGADA.",
+    "Em grupo: jogue com 2 a 4 colegas e troquem quem confere a cada rodada. Sozinho ou em família: jogue com um adulto ou complete todas as casas e depois confira sozinho no quadro."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Folha grande ou papelão",
+    "Lápis e canetinhas",
+    "1 dado",
+    "Tampinhas como peões",
+    "Papel para escrever as respostas"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Quadro de palavras para conferir",
+   "cab": [
+    "Com til",
+    "Com M",
+    "Com N"
+   ],
+   "linhas": [
+    [
+     "PIÃO",
+     "CAMPO",
+     "PONTE"
+    ],
+    [
+     "BALÃO",
+     "TAMBOR",
+     "BRINCAR"
+    ],
+    [
+     "LIMÃO",
+     "TAMPA",
+     "SANDÁLIA"
+    ],
+    [
+     "MAMÃO",
+     "POMBA",
+     "CANTO"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas palavras tem TIL?",
+   "alternativas": [
+    "BALA",
+    "BOLA",
+    "BALÃO"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com M ou N: CA_PO",
+   "linha": true,
+   "resposta": "CAMPO (com M, porque vem antes do P)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com M ou N: PO_TE",
+   "linha": true,
+   "resposta": "PONTE (com N)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palavra está escrita do jeito certo?",
+   "alternativas": [
+    "CAMPO",
+    "CANPO",
+    "CAPO"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com M ou N: BRI_CAR",
+   "linha": true,
+   "resposta": "BRINCAR (com N)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que TAMBOR se escreve com M?",
+   "alternativas": [
+    "Porque é uma palavra grande",
+    "Porque o M vem antes do B",
+    "Porque termina com R"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com o til: LIMAO",
+   "linha": true,
+   "resposta": "LIMÃO"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual palavra o N marca o som nasal?",
+   "alternativas": [
+    "NAVIO",
+    "SANDÁLIA",
+    "BONECA"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva duas palavras das férias que tenham til.",
+   "linhas": 2,
+   "resposta": "Duas entre: pião, balão, mamão, limão, feijão, melão, sabão, verão."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma frase sobre as suas férias usando uma palavra com M antes de P ou B.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: Eu brinquei no campo com meu primo."
+  }
+ ]
+}

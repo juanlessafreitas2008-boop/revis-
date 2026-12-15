@@ -1,0 +1,162 @@
+{
+ "id": "e07-ferias-11",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Férias",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Oficina de reciclagem: quanto cabe na caixa?",
+ "resumo": "Construir um organizador com caixas de papelão reaproveitadas e calcular o volume de blocos retangulares em centímetros cúbicos e litros.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF07MA30"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O VOLUME de um bloco retangular (como uma caixa de sapato) é o espaço que ele ocupa. Calculamos multiplicando comprimento x largura x altura. A unidade é o centímetro cúbico (cm³), que é um cubinho de 1 cm de aresta. Exemplo: uma caixa de 20 cm por 10 cm por 5 cm tem volume 20 x 10 x 5 = 1 000 cm³. Como 1 000 cm³ = 1 dm³ = 1 litro, essa caixa tem capacidade de 1 litro. E 1 m³ equivale a 1 000 litros."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Oficina de reciclagem: organizador de caixas",
+   "itens": [
+    "Junte caixas de papelão limpas que iriam para o lixo: de sapato, de creme dental, de remédio ou de cereal.",
+    "Meça com a régua o comprimento, a largura e a altura de cada caixa e calcule o volume. Anote numa tabela.",
+    "Escolha 3 caixas e monte um organizador de mesa (porta-lápis, porta-cadernos e porta-objetos), colando uma ao lado da outra.",
+    "Antes de usar, preveja qual caixa guarda mais coisas. Confira enchendo as caixas menores de arroz ou feijão e despejando na maior.",
+    "Em sala, cada grupo monta um organizador para a turma e compara os volumes com os outros grupos. Em casa, faça o seu organizador com a família e decore com papel reaproveitado."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Caixas de papelão vazias",
+    "Régua",
+    "Cola e fita adesiva",
+    "Tesoura sem ponta",
+    "Arroz ou feijão para conferir (depois volta para o pote)",
+    "Papel reaproveitado para decorar"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Caixas do organizador",
+   "cab": [
+    "Caixa",
+    "Medidas (cm)",
+    "Volume"
+   ],
+   "linhas": [
+    [
+     "A",
+     "10 x 6 x 5",
+     "?"
+    ],
+    [
+     "B",
+     "20 x 15 x 8",
+     "?"
+    ],
+    [
+     "C",
+     "25 x 20 x 12",
+     "?"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o volume da caixa A (10 cm x 6 cm x 5 cm)?",
+   "linha": true,
+   "resposta": "300 cm³"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o volume da caixa B (20 cm x 15 cm x 8 cm)?",
+   "alternativas": [
+    "43 cm³",
+    "2 400 cm³",
+    "240 cm³",
+    "1 200 cm³"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A caixa C tem 6 000 cm³. Quantos litros cabem nela?",
+   "alternativas": [
+    "60 litros",
+    "0,6 litro",
+    "600 litros",
+    "6 litros"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o volume de um cubo de papelão com 4 cm de aresta?",
+   "linha": true,
+   "resposta": "64 cm³ (4 x 4 x 4)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos cubinhos de 1 cm³ cabem numa caixa de 5 cm por 4 cm por 3 cm?",
+   "alternativas": [
+    "12",
+    "60",
+    "20",
+    "35"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa de sapato mede 30 cm por 18 cm por 10 cm. Qual é o volume em cm³ e em litros?",
+   "linha": true,
+   "resposta": "5 400 cm³, que são 5,4 litros"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se dobrarmos só a altura de uma caixa, o volume:",
+   "alternativas": [
+    "dobra",
+    "fica igual",
+    "quadruplica",
+    "cai pela metade"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa tem volume de 1 200 cm³ e a base mede 15 cm por 10 cm. Qual é a altura?",
+   "linha": true,
+   "resposta": "8 cm (15 x 10 = 150 e 1 200 : 150 = 8)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o volume total do organizador feito com as caixas A, B e C? Dê a resposta em cm³ e em litros.",
+   "linha": true,
+   "resposta": "8 700 cm³, ou 8,7 litros (300 + 2 400 + 6 000)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa-d'água tem 1 m de comprimento, 1 m de largura e 0,5 m de altura. Quantos litros cabem nela?",
+   "alternativas": [
+    "50 litros",
+    "5 000 litros",
+    "500 litros",
+    "1 500 litros"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas caixas podem ter o mesmo volume e formatos diferentes? Dê um exemplo com medidas.",
+   "linhas": 2,
+   "resposta": "Sim. Exemplo: uma caixa de 2 x 3 x 10 e outra de 5 x 6 x 2 têm, as duas, 60 cm³."
+  }
+ ]
+}

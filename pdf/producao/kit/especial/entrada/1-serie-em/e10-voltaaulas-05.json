@@ -1,0 +1,135 @@
+{
+ "id": "e10-voltaaulas-05",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Volta às aulas",
+ "serie": "1ª série EM",
+ "materia": "Geografia",
+ "faixa": "Geografia · 1ª série EM",
+ "titulo": "Caça ao tesouro com mapa e escala na escola",
+ "resumo": "Explorar a escola numa caça ao tesouro guiada por mapa, usando escala, coordenadas e pontos cardeais.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EM13CHS106"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para nos orientar, usamos os pontos cardeais (norte, sul, leste e oeste) e os colaterais (nordeste, sudeste, sudoeste e noroeste). Uma forma simples é pelo Sol: ele nasce aproximadamente no lado leste. Se você estender o braço direito para o lado onde o Sol nasce, terá o norte à frente, o sul atrás e o oeste à esquerda. Nos mapas, a escala mostra a relação entre o desenho e o real. Exemplo: em 1:500, 1 cm no mapa representa 500 cm, ou 5 m. Coordenadas como B3 cruzam uma coluna (letra) e uma linha (número)."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Caça ao tesouro com mapa da escola",
+   "itens": [
+    "Antes da atividade, o professor ou a turma desenha uma planta da escola em papel quadriculado, na escala 1:500, com colunas A a F e linhas 1 a 6, e uma rosa dos ventos.",
+    "Escondam 5 envelopes com tarefas em lugares seguros (biblioteca, pátio, quadra, secretaria, horta).",
+    "Cada equipe recebe a primeira pista com coordenada, direção e distância, por exemplo: \"Do portão, ande 40 m para o norte até a célula C2\".",
+    "Em cada envelope há uma pergunta de Geografia e a pista para o próximo ponto. A equipe só avança se acertar.",
+    "Vence quem chegar ao \"tesouro\" final com todas as respostas certas.",
+    "Sozinho ou em família: desenhe a planta da sua casa ou do quarteirão, esconda um objeto e crie pistas com direções e distâncias para alguém encontrar."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Papel quadriculado",
+    "Régua",
+    "Lápis de cor",
+    "Envelopes ou papéis dobrados",
+    "Trena ou passos medidos (um passo tem cerca de 0,7 m)"
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o Sol nasce aproximadamente a leste e você aponta o braço direito para ele, para que direção está olhando?",
+   "alternativas": [
+    "Sul",
+    "Oeste",
+    "Norte",
+    "Leste"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na escala 1:500, quanto representa 1 cm no mapa?",
+   "alternativas": [
+    "5 m",
+    "50 m",
+    "500 m",
+    "0,5 m"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na planta 1:500, a quadra está a 8 cm do portão. Qual é a distância real?",
+   "linha": true,
+   "resposta": "40 m (8 · 5 m)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual ponto colateral fica entre o sul e o oeste?",
+   "alternativas": [
+    "Noroeste",
+    "Sudeste",
+    "Nordeste",
+    "Sudoeste"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que indica a coordenada B3 na planta da escola?",
+   "alternativas": [
+    "O cruzamento da coluna B com a linha 3",
+    "A terceira sala do bloco B",
+    "Três metros na direção B",
+    "A escala do mapa"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o seu passo mede cerca de 0,7 m, quantos passos você dá, aproximadamente, para andar 14 m?",
+   "linha": true,
+   "resposta": "20 passos (14 / 0,7)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que serve a rosa dos ventos num mapa?",
+   "alternativas": [
+    "Para mostrar a velocidade do vento",
+    "Para indicar as direções",
+    "Para mostrar a escala",
+    "Para enfeitar o título"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma planta da escola na escala 1:200 e outra na escala 1:1 000. Qual mostra mais detalhes?",
+   "alternativas": [
+    "A de 1:1 000",
+    "As duas mostram os mesmos detalhes",
+    "A de 1:200",
+    "Nenhuma tem detalhes"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que o Sol só serve para indicar o leste de forma aproximada.",
+   "linhas": 3,
+   "resposta": "Porque o ponto onde o Sol nasce muda um pouco ao longo do ano: em parte do ano ele nasce mais para o nordeste e em outra parte mais para o sudeste."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma pista para a caça ao tesouro com direção, distância e coordenada.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: \"Da biblioteca, ande 15 m para o leste até a célula E4, perto da horta.\""
+  }
+ ]
+}

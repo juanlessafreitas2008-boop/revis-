@@ -1,0 +1,153 @@
+{
+ "id": "e09-voltaaulas-04",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Volta às aulas",
+ "serie": "9º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 9º ano",
+ "titulo": "Primeiro experimento do ano: a massa se conserva?",
+ "resumo": "Começar o ano no laboratório com um experimento de bexiga e comprimido efervescente para investigar a conservação da massa e as proporções nas reações.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF09CI02"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Numa transformação química, os átomos dos reagentes se reorganizam e formam produtos novos, mas não somem nem aparecem do nada. Por isso, num sistema fechado, a massa total dos reagentes é igual à massa total dos produtos: é a lei de Lavoisier. Além disso, as substâncias reagem sempre numa proporção fixa de massas (lei de Proust). Exemplo: 2 g de hidrogênio reagem com 16 g de oxigênio e formam 18 g de água. Com 4 g de hidrogênio, são necessários 32 g de oxigênio, e formam-se 36 g de água."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Laboratório de volta às aulas: a bexiga que pesa",
+   "itens": [
+    "Combinem as regras de segurança do ano: proteger os olhos, não provar nada, avisar o professor em caso de acidente e deixar a mesa limpa no fim.",
+    "Coloquem 100 mL de água numa garrafa PET pequena. Ponham um comprimido efervescente partido dentro de uma bexiga e prendam a bexiga na boca da garrafa, sem deixar o comprimido cair.",
+    "Pesem o conjunto fechado numa balança de cozinha e anotem a massa.",
+    "Levantem a bexiga para o comprimido cair na água e observem a bexiga encher de gás carbônico. Pesem de novo e comparem.",
+    "Repitam com uma garrafa aberta, sem bexiga: pesem antes e depois da reação e comparem.",
+    "Se a balança mostrar uma pequena diferença no sistema fechado, lembrem que a bexiga cheia é empurrada para cima pelo ar (empuxo), como um barco na água, e isso muda um pouco a leitura.",
+    "Em grupo: cada equipe apresenta seus números. Sozinho ou em família: faça com um adulto em casa; sem balança, observe a bexiga e use os números da tabela para discutir."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Garrafa PET pequena",
+    "Água",
+    "Comprimido efervescente",
+    "Bexiga",
+    "Balança de cozinha",
+    "Caderno"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Resultados de uma equipe",
+   "cab": [
+    "Situação",
+    "Massa antes",
+    "Massa depois"
+   ],
+   "linhas": [
+    [
+     "Garrafa fechada com bexiga",
+     "152 g",
+     "152 g"
+    ],
+    [
+     "Garrafa aberta",
+     "150 g",
+     "149 g"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "No sistema fechado com bexiga, a massa do conjunto:",
+   "alternativas": [
+    "aumentou muito",
+    "diminuiu muito",
+    "ficou igual ou quase igual",
+    "virou zero"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a massa diminuiu na garrafa aberta?",
+   "linha": true,
+   "resposta": "Porque o gás carbônico produzido escapou para o ar."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que gás encheu a bexiga?",
+   "alternativas": [
+    "Oxigênio",
+    "Gás carbônico",
+    "Hidrogênio",
+    "Nitrogênio"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que diz a lei de Lavoisier?",
+   "alternativas": [
+    "Num sistema fechado, a massa total se conserva numa transformação química",
+    "As substâncias sempre ganham massa quando reagem",
+    "Todo gás é mais leve que o ar",
+    "A água sempre ferve a 100 °C"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos gramas de água se formam quando 2 g de hidrogênio reagem com 16 g de oxigênio?",
+   "linha": true,
+   "resposta": "18 g."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos gramas de oxigênio são necessários para reagir com 10 g de hidrogênio? Quanta água se forma?",
+   "linha": true,
+   "resposta": "80 g de oxigênio, formando 90 g de água (proporção 1 : 8)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "12 g de carbono reagem com 32 g de oxigênio e formam 44 g de gás carbônico. Com 36 g de carbono, quanto gás carbônico se forma?",
+   "alternativas": [
+    "44 g",
+    "88 g",
+    "96 g",
+    "132 g"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a proporção entre as massas de carbono e de oxigênio que reagem para formar gás carbônico?",
+   "alternativas": [
+    "1 : 2",
+    "3 : 8",
+    "12 : 44",
+    "8 : 3"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma vela queimando parece sumir aos poucos. A massa dela desaparece? Explique.",
+   "linhas": 3,
+   "resposta": "Não. A parafina reage com o oxigênio e se transforma em gases, como gás carbônico e vapor de água, que vão para o ar. A massa total se conserva."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a bexiga cheia pode mudar um pouco a leitura da balança no sistema fechado?",
+   "linhas": 3,
+   "resposta": "Porque o ar empurra a bexiga cheia para cima (empuxo). Essa força deixa a leitura da balança um pouco menor, mesmo sem perda de massa."
+  }
+ ]
+}

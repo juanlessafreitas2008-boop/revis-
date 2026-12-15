@@ -1,0 +1,149 @@
+{
+ "id": "e08-natal-15",
+ "colecao": "Especial de fim de ano e férias",
+ "tema": "Natal e fim de ano",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Escape room dos presentes: sistemas de equações",
+ "resumo": "Em equipes, a turma resolve enigmas de fim de ano com sistemas de equações de 1º grau para abrir envelopes trancados de um escape room de papel.",
+ "tipo": "explicacao",
+ "duracao": "50 min",
+ "bncc": [
+  "EF08MA08"
+ ],
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Um sistema de equações do 1º grau com duas incógnitas tem duas equações com x e y. A solução é o par de valores que torna as duas equações verdadeiras ao mesmo tempo. Pelo método da adição, somamos as equações para sumir uma incógnita. Exemplo: x + y = 10 e x - y = 2. Somando, 2x = 12, então x = 6. Substituindo na primeira, 6 + y = 10, então y = 4. A solução é (6, 4). Para conferir, testamos: 6 + 4 = 10 e 6 - 4 = 2."
+  },
+  {
+   "t": "passos",
+   "titulo": "Dinâmica: Escape room de papel",
+   "itens": [
+    "Quem organiza (professor ou alguém da família) prepara 4 envelopes numerados, cada um com um enigma do quadro, e guarda a lista de códigos.",
+    "Formem equipes de 3 ou 4. Cada equipe recebe o envelope 1; ao resolver o sistema, fala o código para quem organiza e, se acertar, recebe o envelope seguinte.",
+    "O código é formado pelos valores de x e y escritos lado a lado. Exemplo: x = 6 e y = 4 dá o código 64.",
+    "A equipe que abrir os 4 envelopes encontra a saída: um cartão com uma mensagem de fim de ano escrita pela turma.",
+    "O tempo é de 30 minutos. Sozinho ou em família, resolva os enigmas em ordem, cronometrando, e peça a alguém de casa para conferir os códigos.",
+    "No final, cada equipe cria um enigma novo para outra equipe resolver."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Materiais",
+   "itens": [
+    "Envelopes ou folhas dobradas e grampeadas",
+    "Papel e lápis",
+    "Relógio ou cronômetro"
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Enigmas dos envelopes",
+   "cab": [
+    "Envelope",
+    "Enigma"
+   ],
+   "linhas": [
+    [
+     "1",
+     "Um embrulho tem laços vermelhos e dourados, 9 ao todo. Há 3 laços vermelhos a mais que dourados. (x = vermelhos, y = dourados)"
+    ],
+    [
+     "2",
+     "Duas caixas de bombom e uma de biscoito custam R$ 23. Uma de bombom e uma de biscoito custam R$ 15. (x = preço da caixa de bombom, y = preço da de biscoito)"
+    ],
+    [
+     "3",
+     "Numa gincana, cada estrela de papel vale 2 pontos e cada sino vale 5. Uma equipe fez 7 enfeites e 26 pontos. (x = estrelas, y = sinos)"
+    ],
+    [
+     "4",
+     "Cartões custam R$ 3 e envelopes custam R$ 1. Lia comprou 9 itens e gastou R$ 19. (x = cartões, y = envelopes)"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual par (x, y) resolve o sistema x + y = 10 e x - y = 2?",
+   "alternativas": [
+    "(5, 5)",
+    "(6, 4)",
+    "(4, 6)",
+    "(8, 2)"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva o enigma do envelope 1 e escreva o código.",
+   "linha": true,
+   "resposta": "x = 6 e y = 3; código 63."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva o enigma do envelope 2 e escreva o código.",
+   "linha": true,
+   "resposta": "2x + y = 23 e x + y = 15; x = 8 e y = 7; código 87."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva o enigma do envelope 3 e escreva o código.",
+   "linha": true,
+   "resposta": "x + y = 7 e 2x + 5y = 26; x = 3 e y = 4; código 34."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva o enigma do envelope 4 e escreva o código.",
+   "linha": true,
+   "resposta": "x + y = 9 e 3x + y = 19; x = 5 e y = 4; código 54."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No envelope 2, qual equação representa \"uma de bombom e uma de biscoito custam R$ 15\"?",
+   "alternativas": [
+    "2x + y = 15",
+    "xy = 15",
+    "x + y = 15",
+    "x - y = 15"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para conferir se (3, 4) é a solução do envelope 3, devemos:",
+   "alternativas": [
+    "testar só a primeira equação",
+    "somar 3 + 4",
+    "multiplicar 3 × 4",
+    "substituir x = 3 e y = 4 nas duas equações e ver se as duas ficam verdadeiras"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "No sistema x + y = 12 e x = 2y, qual é o valor de y?",
+   "alternativas": [
+    "4",
+    "6",
+    "8",
+    "2"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa loja de enfeites, 3 bolas e 2 estrelas custam R$ 16, e 1 bola e 2 estrelas custam R$ 8. Quanto custa cada bola e cada estrela?",
+   "linhas": 3,
+   "resposta": "Subtraindo as equações: 2 bolas custam R$ 8, então cada bola custa R$ 4. Daí, 4 + 2 estrelas = 8, e cada estrela custa R$ 2."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie um enigma de fim de ano que vire um sistema de equações, escreva o sistema e a solução.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: Comprei 6 enfeites entre velas e laços, com 2 laços a mais que velas. Sistema: x + y = 6 e y - x = 2. Solução: x = 2 velas e y = 4 laços."
+  }
+ ]
+}
