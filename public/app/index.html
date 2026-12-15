@@ -191,11 +191,12 @@
       .d.feito::after {
         content: "";
         position: absolute;
-        bottom: 6px;
-        width: 6px;
-        height: 6px;
-        border-radius: 50%;
-        background: var(--rosa);
+        top: -7px;
+        right: -9px;
+        width: 26px;
+        height: 18px;
+        background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 28'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23c9a8ff'/%3E%3Cstop offset='1' stop-color='%23ff9ecf'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M10 26a8 8 0 0 1-1-15.9A10 10 0 0 1 28 8.5 8.8 8.8 0 1 1 31 26z' fill='url(%23g)' stroke='%232b1e33' stroke-width='2.4'/%3E%3Ccircle cx='15.5' cy='17' r='1.6' fill='%232b1e33'/%3E%3Ccircle cx='24.5' cy='17' r='1.6' fill='%232b1e33'/%3E%3Cpath d='M17.5 20.5q2.5 2 5 0' fill='none' stroke='%232b1e33' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
+        filter: drop-shadow(0 2px 3px rgba(43, 30, 51, 0.18));
       }
       /* cartão do arco (ref: imsak/iftar) */
       .arco {
@@ -1574,19 +1575,56 @@
       }
       @media (max-width: 520px) {
         .abas {
-          flex-wrap: nowrap;
-          overflow-x: auto;
-          scrollbar-width: none;
-          margin-left: -4px;
-          margin-right: -4px;
-          padding: 4px;
-        }
-        .abas::-webkit-scrollbar {
-          display: none;
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 8px;
         }
         .aba {
-          flex: none;
+          min-width: 0;
+          flex-direction: column;
+          justify-content: flex-start;
+          gap: 6px;
+          padding: 10px 4px 9px;
+          border-radius: 22px;
+          font-size: 0.7rem;
+          line-height: 1.15;
+          text-align: center;
+          min-height: 92px;
         }
+        .aba .aba-ic {
+          width: 44px;
+          height: 44px;
+          border-radius: 15px;
+        }
+        .aba .aba-ic .ico {
+          width: 32px;
+          height: 32px;
+        }
+        .aba .aba-lock {
+          position: absolute;
+          top: 5px;
+          right: 5px;
+          margin: 0;
+        }
+      }
+      .filtros2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        margin: 4px 0 14px;
+      }
+      .filtros2 label {
+        display: grid;
+        gap: 4px;
+        min-width: 0;
+      }
+      .filtros2 .rotulo {
+        margin: 0;
+      }
+      .filtros2 select {
+        width: 100%;
+        min-height: 48px;
+        margin: 0;
       }
       .pac-preco {
         display: flex;
@@ -1647,7 +1685,7 @@
       .bloco-w { position: relative; }
       .bloco-w .seta { position: absolute; top: 2px; right: 2px; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--escuro); color: var(--escuro-ink); font-size: 1rem; z-index: 2; }
       .bloco svg.risco { position: absolute; inset: auto 0 0 auto; width: 70%; opacity: 0.35; pointer-events: none; }
-      .pilulas { display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 8px; margin: 0 -2px 6px; scrollbar-width: none; }
+      .pilulas { display: flex; flex-wrap: wrap; gap: 8px; padding: 2px 2px 8px; margin: 0 -2px 6px; }
       .pilulas::-webkit-scrollbar { display: none; }
       .pil { flex: none; display: inline-flex; align-items: center; gap: 6px; padding: 10px 16px; border-radius: 999px; background: rgba(255, 255, 255, 0.6); border: 1px solid var(--vidro-b); font-size: 0.84rem; font-weight: 600; color: var(--ink); white-space: nowrap; }
       .pil.on { background: var(--escuro); color: var(--escuro-ink); border-color: var(--escuro); }
@@ -4818,8 +4856,9 @@
             const lista = BIB.aulas.filter((a) => (!sf || a.serie === sf) && (!mf || a.materia === mf));
             const series = SERIES.filter((s) => BIB.aulas.some((a) => a.serie === s));
             const corMat = (m) => ({ Matemática: "#f6c86e", Ciências: "#94dbe3", Português: "#c9a8ff", História: "#f5b47c", Geografia: "#9fd8b4", Computação: "#ff9ecf" })[m] || "#e8d7f0";
-            corpo = `${lupa("Pesquisar aula: tema, matéria, BNCC…")}<div class="rotulo">Série</div><div class="pilulas"><button class="pil ${sf ? "" : "on"}" data-fserie="">Todas <em>${BIB.aulas.length}</em></button>${series.map((x) => `<button class="pil ${x === sf ? "on" : ""}" data-fserie="${x}">${x.replace(" série EM", " EM")} <em>${BIB.aulas.filter((a) => a.serie === x).length}</em></button>`).join("")}</div>
- <div class="rotulo">Matéria</div><div class="pilulas"><button class="pil ${mf ? "" : "on"}" data-fmat="">Todas</button>${mats.map((x) => `<button class="pil ${x === mf ? "on" : ""}" data-fmat="${esc(x)}">${esc(x)} <em>${BIB.aulas.filter((a) => a.materia === x && (!sf || a.serie === sf)).length}</em></button>`).join("")}</div>
+            corpo = `${lupa("Pesquisar aula: tema, matéria, BNCC…")}<div class="filtros2"><label><span class="rotulo">Série</span><select class="inp" id="f-serie-b"><option value="">Todas as séries (${BIB.aulas.length})</option>${series.map((x) => `<option value="${x}" ${x === sf ? "selected" : ""}>${x} (${BIB.aulas.filter((a) => a.serie === x).length})</option>`).join("")}</select></label>
+ <label><span class="rotulo">Matéria</span><select class="inp" id="f-mat-b"><option value="">Todas as matérias</option>${mats.map((x) => `<option value="${esc(x)}" ${x === mf ? "selected" : ""}>${esc(x)} (${BIB.aulas.filter((a) => a.materia === x && (!sf || a.serie === sf)).length})</option>`).join("")}</select></label></div>
+
  <div class="grupo-t"><span>${lista.length}</span>${lista.length === 1 ? "Aula pronta" : "Aulas prontas"}</div><div class="aulas cartoes">${lista.map((a) => `<button class="cartao2 aula" data-aula="${a.id}" data-busca="${esc(nrm([a.titulo, a.serie, a.materia, (a.bncc || []).join(" "), (a.objetivos || []).join(" "), (a.materiais || []).join(" ")].join(" ")))}"><span class="vai">↗</span><b class="t">${esc(a.titulo)}</b><span class="etiquetas"><span class="etq" style="--c:${corMat(a.materia)}">${esc(a.materia)}</span><span class="etq borda">${esc(a.serie)}</span><span class="etq borda">⏱ ${esc(a.duracao)}</span></span></button>`).join("") || '<div class="aviso">Nenhuma aula com esses filtros ainda.</div>'}</div><p class="sub" style="margin-top:12px">${BIB.aulas.length} aulas prontas nesta versão. ${esc(BIB.aviso || "")}</p>`;
           }
           if (aba === "alunos") {
@@ -4878,7 +4917,7 @@
             const c = COLS[aba];
             return `<div class="formulario"><button class="chip" id="voltar-bcol">← Biblioteca</button><h2 class="tit" style="margin-top:12px">${c[2]}</h2><p class="sub">${c[4]}</p></div>${corpo.replace('<p class="sub" style="margin:4px 0 12px">Todas as revisões que você gerou ficam guardadas aqui.</p>', "").replace('<p class="sub" style="margin:4px 0 12px">Conteúdos pela BNCC, separados por turma. Toque na turma para ver os materiais.</p>', "")}`;
           }
-          return `<h2 class="tit">${quem === "prof" ? "Aulas e materiais" : "Biblioteca"}</h2><div class="abas">${abas.map(([k, n]) => `<button class="aba ${k === aba ? "on" : ""}" data-aba="${k}">${n}</button>`).join("")}</div>${corpo}`;
+          return `${abasProf().replace("Aulas e materiais", quem === "prof" ? "Aulas e materiais" : "Biblioteca")}${corpo}`;
         }
         /* ===== Planejamento anual e Avaliações prontas (montados por pdf/producao/montar_pacotes.py) ===== */
         const PLAN = {},
@@ -5001,7 +5040,7 @@
           aval: { chave: "avaliacoes", cor: "#c9a8ff", ic: "📝", nome: "Avaliações prontas", txt: "Avaliação diagnóstica e uma prova por bimestre, em cada série e matéria, com uma questão por habilidade da BNCC e gabarito. Edite, ponha o seu cabeçalho e baixe.", link: "https://pay.wiapy.com/urqQdWPmaDG", itens: ["Diagnóstica + 4 provas bimestrais", "Gabarito e habilidade da BNCC em cada questão", "Edite, ponha seu cabeçalho e baixe em Word ou PDF"] },
           datas: { chave: "datas", cor: "#f6c86e", ic: "🎉", nome: "Datas comemorativas", txt: "21 datas do ano letivo com 84 atividades ilustradas para imprimir, com gabarito e habilidade da BNCC.", link: "https://pay.wiapy.com/ZeMeTWylpcL", itens: ["21 datas do ano letivo", "84 atividades ilustradas para imprimir", "Gabarito e habilidade da BNCC"] },
         };
-        const ABA_IC = { aulas: ["livro", "#c9a8ff"], alunos: ["pasta", "#94dbe3"], kit: ["lista", "#9fd8b4"], plan: ["cal", "#94dbe3"], aval: ["prova", "#c9a8ff"], datas: ["estrela", "#f6c86e"], novidades: ["bncc", "#ff9ecf"] };
+        const ABA_IC = { minhas: ["caderno", "#ff9ecf"], aulas: ["livro", "#c9a8ff"], alunos: ["pasta", "#94dbe3"], kit: ["lista", "#9fd8b4"], plan: ["cal", "#94dbe3"], aval: ["prova", "#c9a8ff"], datas: ["estrela", "#f6c86e"], novidades: ["bncc", "#ff9ecf"] };
         const CADEADO = `<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7.5" rx="2" fill="currentColor"/><path d="M5.2 7V5.2a2.8 2.8 0 0 1 5.6 0V7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>`;
         // voltou da compra (outra aba): relê os pacotes no servidor e abre sozinho
         let relendoPac = false;
@@ -5332,6 +5371,8 @@
             render();
           });
           all("[data-fserie]", (b) => (b.onclick = () => ((V.bSerie = b.dataset.fserie), render())));
+          on("f-serie-b", (e) => ((V.bSerie = e.target.value), render()), "onchange");
+          on("f-mat-b", (e) => ((V.bMateria = e.target.value), render()), "onchange");
           all("[data-fmat]", (b) => (b.onclick = () => ((V.bMateria = b.dataset.fmat), render())));
           all("[data-mtipo]", (b) => (b.onclick = () => ((V.mTipo = b.dataset.mtipo), render())));
           all("[data-mdata]", (b) => (b.onclick = () => ((V.mData = b.dataset.mdata), render())));
@@ -6282,8 +6323,6 @@
             render();
             $("saida-doc")?.scrollIntoView({ behavior: "smooth" });
           });
-          const abaOn = document.querySelector(".abas .aba.on");
-          if (abaOn && abaOn.parentElement.scrollWidth > abaOn.parentElement.clientWidth) abaOn.parentElement.scrollLeft = abaOn.offsetLeft - 16;
           on("pac-comprar", () => { V.pacEsperando = Date.now(); });
           on("pac-atualizar", async () => {
             try {
