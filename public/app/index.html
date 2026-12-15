@@ -2905,9 +2905,10 @@
         }
         // plano e acesso vêm do servidor (tabela assinaturas); ativo = comprou pela Wiapy
         async function lerPlano(uid) {
-          const { data: ass } = await SB.from("assinaturas").select("plano, ativo").eq("user_id", uid).maybeSingle();
+          const { data: ass } = await SB.from("assinaturas").select("plano, ativo, pacotes").eq("user_id", uid).maybeSingle();
           S.plano = ass && ass.plano === "pro" ? "pro" : "essencial";
           S.ativo = !!(ass && ass.ativo);
+          V.pacotes = (ass && ass.pacotes) || [];
         }
         async function enviarNuvem() {
           if (!naNuvem() || !S.user || !S.user.id) return;
@@ -4697,6 +4698,7 @@
           if (V.apostila) return telaApostila(BIB.alunos.find((x) => x.id === V.apostila));
           const abasProf = () => `<h2 class="tit">Aulas e materiais</h2><div class="abas">${abas.map(([k, n]) => `<button class="aba ${k === aba ? "on" : ""}" data-aba="${k}">${n}</button>`).join("")}</div>`;
           if (quem === "prof" && aba === "kit") return abasProf() + telaKit(true);
+          if (quem === "prof" && ["plan", "aval", "datas"].includes(aba) && !temPacote(aba)) return abasProf() + ofertaPacote(aba);
           if (quem === "prof" && aba === "plan") return abasProf() + telaPlanejamento();
           if (quem === "prof" && aba === "aval") return abasProf() + telaAvaliacoes();
           if (quem === "prof" && aba === "datas") return abasProf() + telaDatas();
@@ -4904,6 +4906,24 @@
         }
         const PACOTES = {
         };
+        /* ===== Pacotes extras vendidos na Wiapy (R$ 9,90, vitalício). O servidor guarda em assinaturas.pacotes ===== */
+        const VENDA = {
+          plan: { chave: "planejamento", cor: "#94dbe3", ic: "🗓️", nome: "Planejamento anual", txt: "O ano inteiro organizado por bimestre, em todas as séries e matérias: aulas prontas, atividades do Kit e a avaliação de cada bimestre, na ordem da BNCC.", link: "https://pay.wiapy.com/SDywjdgQKnW" },
+          aval: { chave: "avaliacoes", cor: "#c9a8ff", ic: "📝", nome: "Avaliações prontas", txt: "Avaliação diagnóstica e uma prova por bimestre, em cada série e matéria, com uma questão por habilidade da BNCC e gabarito. Edite, ponha o seu cabeçalho e baixe.", link: "https://pay.wiapy.com/urqQdWPmaDG" },
+          datas: { chave: "datas", cor: "#f6c86e", ic: "🎉", nome: "Datas comemorativas", txt: "21 datas do ano letivo com 84 atividades ilustradas para imprimir, com gabarito e habilidade da BNCC.", link: "https://pay.wiapy.com/ZeMeTWylpcL" },
+        };
+        function temPacote(aba) {
+          return (V.pacotes || []).includes(VENDA[aba].chave);
+        }
+        function ofertaPacote(aba) {
+          const c = VENDA[aba];
+          const conta = naNuvem() && S.user && S.user.id;
+          return `<div class="painel-cor" style="--c:${c.cor};margin-top:6px"><span class="ic">${c.ic}</span><small class="mono" style="font-size:.68rem;letter-spacing:.08em">PACOTE EXTRA · ACESSO VITALÍCIO</small><h3>${c.nome}</h3><p>${c.txt}</p></div><div class="vidro" style="margin-top:12px">
+ <p style="margin:0 0 4px;font-size:1.5rem;font-weight:700">R$ 9,90 <small style="font-size:.8rem;font-weight:400;opacity:.75">pagamento único</small></p>
+ <p class="sub" style="margin:0 0 12px">Compre com o mesmo e-mail da sua conta: o pacote aparece aqui sozinho, em poucos minutos.${conta ? "" : " Para liberar, entre com a sua conta."}</p>
+ <a class="btn" href="${c.link}" target="_blank" rel="noopener" style="margin:0;display:inline-flex;align-items:center;justify-content:center;text-decoration:none">Comprar ${c.nome}</a>
+ ${conta ? `<button class="chip" id="pac-atualizar" style="margin-top:12px;min-height:44px">Já comprei, atualizar</button><p class="mono" style="font-size:.66rem;opacity:.7;margin-top:8px">Comprou com outro e-mail? Vá em Configurações › Adicionar e-mail da compra.</p>` : ""}</div>`;
+        }
         function vazioBusca(quem, tipo) {
           const q = V.bBusca || "";
           const btn =
@@ -6148,6 +6168,12 @@
             salvar();
             render();
             $("saida-doc")?.scrollIntoView({ behavior: "smooth" });
+          });
+          on("pac-atualizar", async () => {
+            try {
+              await lerPlano(SESSAO.user.id);
+            } catch (e) {}
+            render();
           });
           on("ir-banco", () => {
             V.p = { ...(V.p || { n: 10, serie: "5º ano", materia: "Matemática" }), tipo: "Banco de questões", doc: null };
