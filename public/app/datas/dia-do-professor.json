@@ -1,0 +1,354 @@
+{
+ "id": "dia-do-professor",
+ "nome": "Dia do Professor",
+ "mes": "Outubro",
+ "figura": "professor-lousa",
+ "resumo": "Dia de agradecer a quem ensina e cuida da turma.",
+ "desenhos": {
+  "professor-maca": "<svg viewBox=\"0 0 200 120\"><path d=\"M100 30 C70 15 40 35 45 70 C50 100 80 112 100 104 C120 112 150 100 155 70 C160 35 130 15 100 30Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 30 C100 20 102 12 108 6\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M108 14 C122 4 140 8 142 18 C128 24 114 22 108 14Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M62 52 Q66 42 76 40\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "professor-lousa": "<svg viewBox=\"0 0 200 120\"><rect x=\"20\" y=\"10\" width=\"160\" height=\"88\" rx=\"6\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"30\" y=\"20\" width=\"140\" height=\"68\" rx=\"3\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M45 40 Q60 30 75 40 T105 40\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M45 58 H120\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M45 72 H90\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"145\" cy=\"60\" r=\"10\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"30\" y=\"98\" width=\"140\" height=\"10\" rx=\"3\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"120\" y=\"92\" width=\"22\" height=\"8\" rx=\"2\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+  "professor-lapis": "<svg viewBox=\"0 0 200 120\"><g transform=\"rotate(-20 100 60)\"><rect x=\"40\" y=\"45\" width=\"100\" height=\"30\" rx=\"0\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M40 45 H28 Q18 45 18 60 Q18 75 28 75 H40Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M140 45 L182 60 L140 75Z\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M170 55.5 L182 60 L170 64.5Z\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M40 60 H140\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"40\" y=\"45\" width=\"12\" height=\"30\" rx=\"0\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>",
+  "professor-livro": "<svg viewBox=\"0 0 200 120\"><path d=\"M12 34 V104 C38 94 75 92 100 106 C125 92 162 94 188 104 V34\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 30 C75 15 40 18 20 28 V96 C40 86 75 83 100 98 C125 83 160 86 180 96 V28 C160 18 125 15 100 30Z\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 30 V98\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M35 42 Q60 38 85 46 M35 58 Q60 54 85 62 M115 46 Q140 38 165 42 M115 62 Q140 54 165 58\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "professor-coracao": "<svg viewBox=\"0 0 200 120\"><path d=\"M100 105 C30 62 30 18 66 18 C84 18 96 30 100 42 C104 30 116 18 134 18 C170 18 170 62 100 105Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 36 Q52 40 52 52\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"160\" cy=\"25\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"40\" cy=\"95\" r=\"5\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+ },
+ "fichas": [
+  {
+   "id": "dc-dia-do-professor-1",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia do Professor · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Quem ensina também aprende",
+   "resumo": "Ler um texto curto sobre o Dia do Professor e responder.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF35LP03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "professor-maca",
+      "professor-lousa",
+      "professor-lapis"
+     ]
+    },
+    {
+     "t": "texto",
+     "titulo": "Leia o texto",
+     "paragrafos": [
+      "O Dia do Professor é comemorado no dia 15 de outubro. Nessa data, as crianças agradecem a quem ensina, e as escolas fazem festinhas, cartões e homenagens.",
+      "Professoras e professores fazem muito mais do que dar aula. Eles planejam atividades, corrigem cadernos, ouvem as crianças e ajudam cada uma a aprender no seu ritmo.",
+      "Uma forma bonita de agradecer é escrever um cartão ou fazer um desenho. Um “muito obrigado” dito com carinho também vale muito."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Em que dia se comemora o Dia do Professor?",
+     "alternativas": [
+      "1º de maio",
+      "15 de outubro",
+      "7 de setembro",
+      "25 de dezembro"
+     ],
+     "correta": 1,
+     "fig": "professor-lousa"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Segundo o texto, o que os professores fazem além de dar aula?",
+     "alternativas": [
+      "Só passam lição de casa",
+      "Planejam atividades, corrigem cadernos e ouvem as crianças",
+      "Cuidam apenas da limpeza",
+      "Trabalham só aos sábados"
+     ],
+     "correta": 1,
+     "fig": "professor-lapis"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva duas formas de agradecer a um professor.",
+     "linha": true,
+     "resposta": "Escrever um cartão, fazer um desenho ou dizer muito obrigado."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual é a ideia principal do texto?",
+     "alternativas": [
+      "Professores só trabalham dentro da sala",
+      "O Dia do Professor é uma data para agradecer a quem ensina",
+      "As crianças não devem agradecer",
+      "A escola fecha em outubro"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva uma coisa que um professor já ensinou a você e que foi importante.",
+     "linhas": 3,
+     "resposta": "Resposta pessoal."
+    },
+    {
+     "t": "colorir",
+     "nome": "professor-maca",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte a maçã do professor com as cores que quiser."
+    }
+   ]
+  },
+  {
+   "id": "dc-dia-do-professor-2",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia do Professor · 1º ao 3º ano",
+   "serie": "1º ao 3º ano",
+   "titulo": "Caça-palavras da escola",
+   "resumo": "Encontrar palavras da escola e ligar cada coisa ao seu uso.",
+   "materia": "Português",
+   "bncc": [
+    "EF12LP01",
+    "EF15AR24"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "professor-lapis",
+      "professor-livro",
+      "professor-maca"
+     ]
+    },
+    {
+     "t": "cacapalavras",
+     "titulo": "Caça-palavras",
+     "enunciado": "Encontre as palavras escondidas e pinte cada uma.",
+     "palavras": [
+      "PROFESSOR",
+      "LOUSA",
+      "LIVRO",
+      "CADERNO",
+      "ENSINAR",
+      "ESCOLA",
+      "CARINHO"
+     ],
+     "tamanho": 11
+    },
+    {
+     "t": "ligar",
+     "titulo": "Ligue",
+     "enunciado": "Ligue cada palavra ao que ela é.",
+     "esquerda": [
+      "Lousa",
+      "Lápis",
+      "Livro",
+      "Caderno"
+     ],
+     "direita": [
+      "Serve para escrever e desenhar",
+      "Onde o professor escreve para a turma",
+      "Tem histórias para ler",
+      "Tem folhas para fazer a lição"
+     ],
+     "pares": [
+      "Onde o professor escreve para a turma",
+      "Serve para escrever e desenhar",
+      "Tem histórias para ler",
+      "Tem folhas para fazer a lição"
+     ]
+    },
+    {
+     "t": "colorir",
+     "nome": "professor-lapis",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que quiser."
+    }
+   ]
+  },
+  {
+   "id": "dc-dia-do-professor-3",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia do Professor · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Cruzadinha do professor",
+   "resumo": "Descobrir palavras da escola a partir das dicas.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF15AR25"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "professor-livro",
+      "professor-lousa",
+      "professor-coracao"
+     ]
+    },
+    {
+     "t": "cruzadinha",
+     "titulo": "Cruzadinha",
+     "enunciado": "Leia a dica e escreva uma letra em cada quadradinho.",
+     "itens": [
+      {
+       "dica": "Onde o professor escreve com giz",
+       "resposta": "LOUSA"
+      },
+      {
+       "dica": "Onde a criança faz a lição",
+       "resposta": "CADERNO"
+      },
+      {
+       "dica": "Lugar onde as crianças estudam",
+       "resposta": "ESCOLA"
+      },
+      {
+       "dica": "Usamos para escrever e apagar",
+       "resposta": "LÁPIS"
+      },
+      {
+       "dica": "Pessoa que ensina na sala de aula",
+       "resposta": "PROFESSOR"
+      },
+      {
+       "dica": "Tem páginas com histórias e informações",
+       "resposta": "LIVRO"
+      }
+     ]
+    },
+    {
+     "t": "dica",
+     "titulo": "Você sabia?",
+     "texto": "O Dia do Professor lembra um decreto de 15 de outubro de 1827, que mandou criar escolas de primeiras letras nas cidades e vilas do Brasil."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva um verso curto de agradecimento ao seu professor, com uma rima.",
+     "linhas": 4,
+     "resposta": "Resposta pessoal, com pelo menos uma rima."
+    },
+    {
+     "t": "colorir",
+     "nome": "professor-coracao",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o coração com as cores que mais combinam com a palavra obrigado."
+    }
+   ]
+  },
+  {
+   "id": "dc-dia-do-professor-4",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia do Professor · 2º ao 4º ano",
+   "serie": "2º ao 4º ano",
+   "titulo": "Matemática na sala de aula",
+   "resumo": "Resolver problemas de adição e subtração com o tema da escola.",
+   "materia": "Matemática",
+   "bncc": [
+    "EF02MA06",
+    "EF03MA06",
+    "EF04MA03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "professor-lapis",
+      "professor-maca",
+      "professor-livro"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "A turma tem 28 crianças. Dessas, 19 já fizeram o cartão para o professor. Quantas ainda faltam?",
+     "linha": true,
+     "resposta": "9 crianças",
+     "fig": "professor-coracao"
+    },
+    {
+     "t": "questao",
+     "enunciado": "De manhã, a professora corrigiu 15 cadernos. À tarde, corrigiu 18. Quantos cadernos corrigiu ao todo?",
+     "linha": true,
+     "resposta": "33 cadernos",
+     "fig": "professor-livro"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Cada criança trouxe 2 flores para a professora. Quantas flores trouxeram 12 crianças?",
+     "alternativas": [
+      "14 flores",
+      "20 flores",
+      "24 flores",
+      "26 flores"
+     ],
+     "correta": 2,
+     "fig": "professor-maca"
+    },
+    {
+     "t": "questao",
+     "enunciado": "A aula da tarde começa às 13h e dura 4 horas. A que horas termina?",
+     "alternativas": [
+      "16h",
+      "17h",
+      "18h",
+      "15h"
+     ],
+     "correta": 1,
+     "fig": "professor-lousa"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Presentes para a professora",
+     "cab": [
+      "Presente",
+      "Quantidade"
+     ],
+     "linhas": [
+      [
+       "Cartões",
+       "12"
+      ],
+      [
+       "Flores",
+       "9"
+      ],
+      [
+       "Desenhos",
+       "7"
+      ],
+      [
+       "Maçãs",
+       "5"
+      ]
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Olhe a tabela. Qual presente apareceu mais vezes?",
+     "alternativas": [
+      "Cartões",
+      "Flores",
+      "Desenhos",
+      "Maçãs"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantos presentes a professora recebeu ao todo, segundo a tabela?",
+     "linha": true,
+     "resposta": "33 presentes (12 + 9 + 7 + 5)"
+    },
+    {
+     "t": "colorir",
+     "nome": "professor-lousa",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que quiser."
+    }
+   ]
+  }
+ ]
+}

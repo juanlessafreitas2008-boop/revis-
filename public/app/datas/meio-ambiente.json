@@ -1,0 +1,365 @@
+{
+ "id": "meio-ambiente",
+ "nome": "Dia do Meio Ambiente",
+ "mes": "Junho",
+ "figura": "ambiente-arvore",
+ "resumo": "Dia de cuidar da natureza, reciclar e não desperdiçar.",
+ "desenhos": {
+  "ambiente-arvore": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"88\" y=\"70\" width=\"24\" height=\"46\" rx=\"3\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"100\" cy=\"40\" r=\"30\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"70\" cy=\"58\" r=\"24\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"58\" r=\"24\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"40\" r=\"28.5\" fill=\"#a8e0a0\"/><circle cx=\"70\" cy=\"58\" r=\"22.5\" fill=\"#a8e0a0\"/><circle cx=\"130\" cy=\"58\" r=\"22.5\" fill=\"#a8e0a0\"/><circle cx=\"88\" cy=\"34\" r=\"4\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"118\" cy=\"50\" r=\"4\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"66\" cy=\"62\" r=\"4\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"138\" cy=\"66\" r=\"4\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+  "ambiente-lixeira": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M62 42 L70 110 L130 110 L138 42 Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><rect x=\"52\" y=\"28\" width=\"96\" height=\"15\" rx=\"5\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><rect x=\"86\" y=\"16\" width=\"28\" height=\"12\" rx=\"4\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M100 58 L118 90 L82 90 Z\" fill=\"none\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke=\"#fff\"/></svg>",
+  "ambiente-folha": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M28 100 Q18 30 100 20 Q176 14 176 26 Q182 100 102 100 Q62 106 28 100 Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M22 108 Q90 72 166 34\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M70 82 L64 64 M100 68 L98 46 M128 54 L136 38 M96 86 L120 90 M60 98 L82 92\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /></svg>",
+  "ambiente-planeta": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"100\" cy=\"60\" r=\"48\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M70 35 Q90 25 100 40 Q95 55 80 55 Q65 55 70 35 Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M110 66 Q132 56 140 76 Q136 92 118 90 Q104 80 110 66 Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M62 74 Q70 70 78 76 Q74 88 66 86 Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /></svg>",
+  "ambiente-garrafa": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"88\" y=\"6\" width=\"24\" height=\"12\" rx=\"3\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><rect x=\"90\" y=\"18\" width=\"20\" height=\"16\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M90 34 Q60 46 60 66 L60 104 Q60 112 68 112 L132 112 Q140 112 140 104 L140 66 Q140 46 110 34 Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><rect x=\"60\" y=\"66\" width=\"80\" height=\"26\" rx=\"0\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M100 70 L110 86 L90 86 Z\" fill=\"none\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke=\"#fff\"/></svg>"
+ },
+ "fichas": [
+  {
+   "id": "dc-meio-ambiente-1",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia do Meio Ambiente · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Cuidar do planeta",
+   "resumo": "Ler um texto curto sobre o meio ambiente e responder.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF35LP03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "ambiente-arvore",
+      "ambiente-planeta",
+      "ambiente-lixeira"
+     ]
+    },
+    {
+     "t": "texto",
+     "titulo": "Leia o texto",
+     "paragrafos": [
+      "O dia 5 de junho é o Dia Mundial do Meio Ambiente. Meio ambiente é tudo o que está ao nosso redor: a água, o ar, o solo, as plantas e os animais. Nós também fazemos parte dele.",
+      "Todos podem ajudar. Dá para fechar a torneira enquanto escovamos os dentes, apagar a luz ao sair do quarto e jogar o lixo na lixeira. Também é bom separar o lixo, porque papel, plástico, vidro e metal podem ser reciclados e virar coisas novas.",
+      "Uma ação pequena, repetida por muita gente, ajuda muito. Plantar uma árvore, reutilizar uma garrafa e evitar o desperdício são jeitos simples de cuidar do nosso planeta."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Em que dia se comemora o Dia Mundial do Meio Ambiente?",
+     "alternativas": [
+      "5 de junho",
+      "21 de abril",
+      "1º de maio",
+      "7 de setembro"
+     ],
+     "correta": 0,
+     "fig": "ambiente-planeta"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Segundo o texto, quais materiais podem ser reciclados?",
+     "alternativas": [
+      "Papel, plástico, vidro e metal",
+      "Só papel",
+      "Somente restos de comida",
+      "Nenhum material"
+     ],
+     "correta": 0,
+     "fig": "ambiente-lixeira"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva duas atitudes que ajudam a cuidar da natureza.",
+     "linha": true,
+     "resposta": "Fechar a torneira, apagar a luz, jogar o lixo na lixeira, separar o lixo, plantar uma árvore ou reutilizar uma garrafa."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual é a ideia principal do texto?",
+     "alternativas": [
+      "Só os adultos podem cuidar do meio ambiente",
+      "Pequenas ações de todos ajudam a cuidar do planeta",
+      "Reciclar é proibido",
+      "O meio ambiente é só a floresta"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que você pode fazer em casa ou na escola para cuidar do meio ambiente?",
+     "linhas": 3,
+     "resposta": "Resposta pessoal, com uma ou mais atitudes."
+    },
+    {
+     "t": "colorir",
+     "nome": "ambiente-planeta",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que você mais gostar."
+    }
+   ]
+  },
+  {
+   "id": "dc-meio-ambiente-2",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia do Meio Ambiente · 1º ao 3º ano",
+   "serie": "1º ao 3º ano",
+   "titulo": "Caça-palavras da natureza",
+   "resumo": "Encontrar palavras do meio ambiente e ligar cada lixeira ao que se joga nela.",
+   "materia": "Português",
+   "bncc": [
+    "EF12LP01"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "ambiente-lixeira",
+      "ambiente-garrafa",
+      "ambiente-folha"
+     ]
+    },
+    {
+     "t": "cacapalavras",
+     "titulo": "Caça-palavras",
+     "enunciado": "Encontre as palavras escondidas e pinte cada uma.",
+     "palavras": [
+      "RECICLAR",
+      "NATUREZA",
+      "PLANETA",
+      "ÁRVORE",
+      "LIXEIRA",
+      "ÁGUA",
+      "PLÁSTICO"
+     ],
+     "tamanho": 11
+    },
+    {
+     "t": "ligar",
+     "titulo": "Ligue",
+     "enunciado": "Ligue cada palavra ao que ela quer dizer.",
+     "esquerda": [
+      "Lixeira azul",
+      "Lixeira vermelha",
+      "Lixeira verde",
+      "Lixeira amarela"
+     ],
+     "direita": [
+      "Metal",
+      "Papel",
+      "Vidro",
+      "Plástico"
+     ],
+     "pares": [
+      "Papel",
+      "Plástico",
+      "Vidro",
+      "Metal"
+     ]
+    },
+    {
+     "t": "colorir",
+     "nome": "ambiente-lixeira",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que você mais gostar."
+    }
+   ]
+  },
+  {
+   "id": "dc-meio-ambiente-3",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia do Meio Ambiente · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Cruzadinha do meio ambiente",
+   "resumo": "Descobrir palavras da natureza a partir das dicas.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF12LP19"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "ambiente-arvore",
+      "ambiente-folha",
+      "ambiente-planeta"
+     ]
+    },
+    {
+     "t": "cruzadinha",
+     "titulo": "Cruzadinha",
+     "enunciado": "Leia a dica e escreva uma letra em cada quadradinho.",
+     "itens": [
+      {
+       "dica": "Planta grande, com tronco e copa, que dá sombra",
+       "resposta": "ÁRVORE"
+      },
+      {
+       "dica": "Líquido que bebemos e que é essencial para a vida",
+       "resposta": "ÁGUA"
+      },
+      {
+       "dica": "Onde jogamos o lixo",
+       "resposta": "LIXEIRA"
+      },
+      {
+       "dica": "Transformar o que seria lixo em algo novo",
+       "resposta": "RECICLAR"
+      },
+      {
+       "dica": "Nosso lar: a Terra é um ...",
+       "resposta": "PLANETA"
+      },
+      {
+       "dica": "Parte verde da planta, que cresce no galho",
+       "resposta": "FOLHA"
+      }
+     ]
+    },
+    {
+     "t": "dica",
+     "titulo": "Você sabia?",
+     "texto": "O Dia Mundial do Meio Ambiente foi criado pela ONU, uma organização que reúne vários países, e é lembrado em 5 de junho."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva um verso curto sobre a natureza, com uma rima.",
+     "linhas": 3,
+     "resposta": "Resposta pessoal, com pelo menos uma rima."
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que você gosta de ver na natureza? Por quê?",
+     "linhas": 3,
+     "resposta": "Resposta pessoal."
+    },
+    {
+     "t": "colorir",
+     "nome": "ambiente-arvore",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que você mais gostar."
+    }
+   ]
+  },
+  {
+   "id": "dc-meio-ambiente-4",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia do Meio Ambiente · 2º ao 4º ano",
+   "serie": "2º ao 4º ano",
+   "titulo": "Matemática do meio ambiente",
+   "resumo": "Resolver problemas de adição e subtração com o tema da natureza.",
+   "materia": "Matemática",
+   "bncc": [
+    "EF02MA06",
+    "EF03MA06",
+    "EF04MA03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "ambiente-garrafa",
+      "ambiente-arvore",
+      "ambiente-lixeira"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Na escola foram recolhidas 58 garrafas de plástico na segunda e 36 na terça. Quantas garrafas foram recolhidas ao todo?",
+     "linha": true,
+     "resposta": "94 garrafas",
+     "fig": "ambiente-garrafa"
+    },
+    {
+     "t": "questao",
+     "enunciado": "A turma tinha 120 mudas de árvore para plantar e já plantou 75. Quantas mudas faltam plantar?",
+     "linha": true,
+     "resposta": "45 mudas",
+     "fig": "ambiente-arvore"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Cada criança trouxe 4 tampinhas para reciclar. Com 9 crianças, quantas tampinhas foram trazidas?",
+     "alternativas": [
+      "13 tampinhas",
+      "32 tampinhas",
+      "36 tampinhas",
+      "40 tampinhas"
+     ],
+     "correta": 2,
+     "fig": "ambiente-lixeira"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Uma família economizou 3 baldes de água por dia. Em 7 dias, quantos baldes economizou?",
+     "alternativas": [
+      "10 baldes",
+      "18 baldes",
+      "21 baldes",
+      "24 baldes"
+     ],
+     "correta": 2,
+     "fig": "ambiente-folha"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Lixo separado pela turma (em sacos)",
+     "cab": [
+      "Material",
+      "Sacos"
+     ],
+     "linhas": [
+      [
+       "Papel",
+       "12"
+      ],
+      [
+       "Plástico",
+       "15"
+      ],
+      [
+       "Vidro",
+       "5"
+      ],
+      [
+       "Metal",
+       "8"
+      ]
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Olhe a tabela. Qual material teve mais sacos?",
+     "alternativas": [
+      "Papel",
+      "Plástico",
+      "Vidro",
+      "Metal"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantos sacos a turma separou ao todo, segundo a tabela?",
+     "linha": true,
+     "resposta": "40 sacos"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantos sacos de plástico a mais que de vidro foram separados?",
+     "linha": true,
+     "resposta": "10 sacos (15 menos 5)"
+    },
+    {
+     "t": "colorir",
+     "nome": "ambiente-folha",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que você mais gostar."
+    }
+   ]
+  }
+ ]
+}

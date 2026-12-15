@@ -1,0 +1,371 @@
+{
+ "id": "independencia",
+ "nome": "Independência do Brasil",
+ "mes": "Setembro",
+ "figura": "independencia-bandeira",
+ "resumo": "O dia 7 de setembro de 1822, o Grito do Ipiranga e os símbolos do Brasil.",
+ "desenhos": {
+  "independencia-bandeira": "<svg viewBox=\"0 0 200 120\"><path d=\"M25 20 H175 V100 H25Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M100 27 L165 60 L100 93 L35 60Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"100\" cy=\"60\" r=\"20\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M82 55 Q100 50 118 62\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M25 8 V114\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "independencia-pergaminho": "<svg viewBox=\"0 0 200 120\"><path d=\"M50 22 H150 V98 H50Z\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M62 45 H138 M62 60 H138 M62 75 H110\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M30 22 Q30 12 40 12 Q50 12 50 22 V98 Q50 108 40 108 Q30 108 30 98Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M150 22 Q150 12 160 12 Q170 12 170 22 V98 Q170 108 160 108 Q150 108 150 98Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"128\" cy=\"84\" r=\"8\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+  "independencia-sol": "<svg viewBox=\"0 0 200 120\"><circle cx=\"100\" cy=\"60\" r=\"28\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M100 10 V22 M100 98 V110 M50 60 H38 M150 60 H162 M65 25 L57 17 M135 25 L143 17 M65 95 L57 103 M135 95 L143 103\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "independencia-colina": "<svg viewBox=\"0 0 200 120\"><circle cx=\"155\" cy=\"28\" r=\"14\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M-5 92 Q50 42 100 70 Q150 95 205 60 V125 H-5Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M-5 105 Q50 92 100 104 Q150 116 205 100 V125 H-5Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>",
+  "independencia-tambor": "<svg viewBox=\"0 0 200 120\"><path d=\"M45 40 H155 V90 Q155 105 100 105 Q45 105 45 90Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M45 40 Q45 26 100 26 Q155 26 155 40 Q155 54 100 54 Q45 54 45 40Z\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M52 62 L72 98 L92 62 L110 100 L130 62 L148 92\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M20 8 L85 38 M180 8 L115 38\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+ },
+ "fichas": [
+  {
+   "id": "dc-independencia-1",
+   "colecao": "Datas comemorativas",
+   "faixa": "Independência do Brasil · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "O Sete de Setembro",
+   "resumo": "Ler um texto sobre a Independência do Brasil e responder.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF35LP03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "independencia-bandeira",
+      "independencia-pergaminho",
+      "independencia-sol"
+     ]
+    },
+    {
+     "t": "texto",
+     "titulo": "Leia o texto",
+     "paragrafos": [
+      "Há muito tempo, o Brasil era uma colônia de Portugal, ou seja, era governado por esse país da Europa. Muitas pessoas queriam que o Brasil tomasse as suas próprias decisões.",
+      "No dia 7 de setembro de 1822, perto do rio Ipiranga, em São Paulo, Dom Pedro declarou que o Brasil seria um país independente. Esse momento ficou conhecido como o Grito do Ipiranga.",
+      "Hoje, no dia 7 de setembro, escolas e cidades fazem desfiles com bandas. As pessoas lembram a história do país e usam as cores da bandeira: verde, amarelo, azul e branco."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Em que ano o Brasil declarou a sua independência?",
+     "alternativas": [
+      "1500",
+      "1822",
+      "1889",
+      "1922"
+     ],
+     "correta": 1,
+     "fig": "independencia-pergaminho"
+    },
+    {
+     "t": "questao",
+     "enunciado": "De qual país o Brasil se tornou independente?",
+     "alternativas": [
+      "Portugal",
+      "Espanha",
+      "Argentina",
+      "França"
+     ],
+     "correta": 0,
+     "fig": "independencia-bandeira"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Como ficou conhecido o momento em que Dom Pedro declarou a independência?",
+     "linha": true,
+     "resposta": "O Grito do Ipiranga."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Onde aconteceu o Grito do Ipiranga?",
+     "alternativas": [
+      "Em São Paulo, perto do rio Ipiranga",
+      "No Rio de Janeiro, na praia",
+      "Em Salvador, no porto",
+      "Em Brasília, na praça"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Por que é importante lembrar o 7 de setembro? Escreva com as suas palavras.",
+     "linhas": 3,
+     "resposta": "Resposta pessoal: porque é a data em que o Brasil se tornou um país independente."
+    },
+    {
+     "t": "colorir",
+     "nome": "independencia-bandeira",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte a bandeira do Brasil com verde, amarelo, azul e branco."
+    }
+   ]
+  },
+  {
+   "id": "dc-independencia-2",
+   "colecao": "Datas comemorativas",
+   "faixa": "Independência do Brasil · 1º ao 3º ano",
+   "serie": "1º ao 3º ano",
+   "titulo": "Caça-palavras do Sete de Setembro",
+   "resumo": "Encontrar palavras da Independência e ligar cada item ao seu significado.",
+   "materia": "Português",
+   "bncc": [
+    "EF12LP01",
+    "EF15AR25"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "independencia-bandeira",
+      "independencia-sol",
+      "independencia-tambor"
+     ]
+    },
+    {
+     "t": "cacapalavras",
+     "titulo": "Caça-palavras",
+     "enunciado": "Encontre as palavras escondidas e pinte cada uma.",
+     "palavras": [
+      "BANDEIRA",
+      "BRASIL",
+      "PORTUGAL",
+      "IPIRANGA",
+      "DESFILE",
+      "LIBERDADE",
+      "HINO"
+     ],
+     "tamanho": 11
+    },
+    {
+     "t": "ligar",
+     "titulo": "Ligue",
+     "enunciado": "Ligue cada item ao que ele é.",
+     "esquerda": [
+      "1822",
+      "7 de setembro",
+      "Ipiranga",
+      "Dom Pedro"
+     ],
+     "direita": [
+      "Primeiro imperador do Brasil",
+      "Ano da Independência",
+      "Rio do Grito da Independência",
+      "Dia da Independência"
+     ],
+     "pares": [
+      "Ano da Independência",
+      "Dia da Independência",
+      "Rio do Grito da Independência",
+      "Primeiro imperador do Brasil"
+     ]
+    },
+    {
+     "t": "colorir",
+     "nome": "independencia-tambor",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o tambor do desfile com as cores que quiser."
+    }
+   ]
+  },
+  {
+   "id": "dc-independencia-3",
+   "colecao": "Datas comemorativas",
+   "faixa": "Independência do Brasil · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Cruzadinha da Independência",
+   "resumo": "Descobrir palavras do Sete de Setembro a partir das dicas.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF15AR25"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "independencia-tambor",
+      "independencia-bandeira",
+      "independencia-pergaminho"
+     ]
+    },
+    {
+     "t": "cruzadinha",
+     "titulo": "Cruzadinha",
+     "enunciado": "Leia a dica e escreva uma letra em cada quadradinho.",
+     "itens": [
+      {
+       "dica": "Símbolo do país, com verde, amarelo, azul e branco",
+       "resposta": "BANDEIRA"
+      },
+      {
+       "dica": "Rio onde foi dado o Grito da Independência",
+       "resposta": "IPIRANGA"
+      },
+      {
+       "dica": "País de onde o Brasil se tornou independente",
+       "resposta": "PORTUGAL"
+      },
+      {
+       "dica": "Marcha de bandas e alunos pelas ruas no Sete de Setembro",
+       "resposta": "DESFILE"
+      },
+      {
+       "dica": "Música que representa o país",
+       "resposta": "HINO"
+      },
+      {
+       "dica": "País onde você mora",
+       "resposta": "BRASIL"
+      }
+     ]
+    },
+    {
+     "t": "dica",
+     "titulo": "Você sabia?",
+     "texto": "A bandeira do Brasil tem 27 estrelas: uma para cada estado e uma para o Distrito Federal."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual palavra rima com “bandeira”?",
+     "alternativas": [
+      "brincadeira",
+      "bola",
+      "festa",
+      "rio"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Complete a frase: “Eu gosto de morar no Brasil porque…”",
+     "linhas": 3,
+     "resposta": "Resposta pessoal."
+    },
+    {
+     "t": "colorir",
+     "nome": "independencia-sol",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o sol com cores bem alegres."
+    }
+   ]
+  },
+  {
+   "id": "dc-independencia-4",
+   "colecao": "Datas comemorativas",
+   "faixa": "Independência do Brasil · 2º ao 4º ano",
+   "serie": "2º ao 4º ano",
+   "titulo": "Matemática no Sete de Setembro",
+   "resumo": "Resolver problemas com o tema do desfile e da Independência.",
+   "materia": "Matemática",
+   "bncc": [
+    "EF02MA06",
+    "EF03MA06",
+    "EF04MA03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "independencia-tambor",
+      "independencia-bandeira",
+      "independencia-sol"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "O Brasil declarou a independência em 1822. Quantos anos se passaram de 1822 até 1900?",
+     "linha": true,
+     "resposta": "78 anos",
+     "fig": "independencia-pergaminho"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Para o desfile, a escola colocou 8 fileiras com 5 alunos em cada uma. Quantos alunos desfilaram?",
+     "linha": true,
+     "resposta": "40 alunos",
+     "fig": "independencia-tambor"
+    },
+    {
+     "t": "questao",
+     "enunciado": "A banda tinha 56 músicos. Depois do desfile, 19 foram embora. Quantos músicos ficaram?",
+     "linha": true,
+     "resposta": "37 músicos",
+     "fig": "independencia-bandeira"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Cada bandeirinha usa 2 metros de fita. Quantos metros são precisos para 9 bandeirinhas?",
+     "alternativas": [
+      "11 metros",
+      "16 metros",
+      "18 metros",
+      "20 metros"
+     ],
+     "correta": 2,
+     "fig": "independencia-sol"
+    },
+    {
+     "t": "questao",
+     "enunciado": "O desfile começou às 9h e durou 3 horas. A que horas terminou?",
+     "alternativas": [
+      "11h",
+      "12h",
+      "13h",
+      "14h"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "tabela",
+     "titulo": "Balões do desfile da escola",
+     "cab": [
+      "Cor",
+      "Balões"
+     ],
+     "linhas": [
+      [
+       "Verde",
+       "12"
+      ],
+      [
+       "Amarelo",
+       "9"
+      ],
+      [
+       "Azul",
+       "7"
+      ],
+      [
+       "Branco",
+       "5"
+      ]
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Olhe a tabela. Qual cor teve mais balões?",
+     "alternativas": [
+      "Verde",
+      "Amarelo",
+      "Azul",
+      "Branco"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantos balões havia ao todo?",
+     "linha": true,
+     "resposta": "33 balões"
+    },
+    {
+     "t": "colorir",
+     "nome": "independencia-colina",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte a colina, o rio e o sol da paisagem do Ipiranga."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,371 @@
+{
+ "id": "dia-da-arvore",
+ "nome": "Dia da Árvore",
+ "mes": "Setembro",
+ "figura": "dia-da-arvore-arvore",
+ "resumo": "Por que as árvores são importantes e como podemos cuidar delas.",
+ "desenhos": {
+  "dia-da-arvore-arvore": "<svg viewBox=\"0 0 200 120\"><path d=\"M88 112 L94 68 H106 L112 112Z\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M60 82 C30 82 28 47 55 44 C55 17 95 10 105 27 C125 12 160 27 150 52 C175 57 172 87 140 84 C125 94 75 94 60 82Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"82\" cy=\"56\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"122\" cy=\"62\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"100\" cy=\"78\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>",
+  "dia-da-arvore-folha": "<svg viewBox=\"0 0 200 120\"><path d=\"M25 95 C25 40 80 15 175 20 C180 80 130 110 60 100 C45 98 35 97 25 95Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M25 95 Q90 65 165 28\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M65 80 L70 52 M65 80 L100 90 M100 64 L108 40 M100 64 L135 74 M130 46 L135 28 M25 95 L8 110\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></svg>",
+  "dia-da-arvore-broto": "<svg viewBox=\"0 0 200 120\"><path d=\"M96 98 V58 H104 V98Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M96 62 C70 62 55 45 55 30 C80 30 96 42 96 62Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M104 55 C130 55 148 38 148 22 C122 22 104 36 104 55Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M35 114 Q100 82 165 114Z\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>",
+  "dia-da-arvore-ninho": "<svg viewBox=\"0 0 200 120\"><ellipse cx=\"80\" cy=\"56\" rx=\"12\" ry=\"15\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse cx=\"106\" cy=\"52\" rx=\"12\" ry=\"15\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse cx=\"130\" cy=\"58\" rx=\"12\" ry=\"15\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M35 65 Q100 78 165 65 Q165 108 100 110 Q35 108 35 65Z\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M48 82 Q100 96 152 80 M55 95 Q100 104 145 93\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "dia-da-arvore-laranja": "<svg viewBox=\"0 0 200 120\"><circle cx=\"100\" cy=\"66\" r=\"42\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M100 26 C110 8 135 8 142 15 C132 30 112 33 100 26Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M72 52 Q78 42 88 40\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+ },
+ "fichas": [
+  {
+   "id": "dc-dia-da-arvore-1",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia da Árvore · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Por que as árvores são importantes?",
+   "resumo": "Ler um texto sobre a importância das árvores e responder.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF35LP03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "dia-da-arvore-arvore",
+      "dia-da-arvore-folha",
+      "dia-da-arvore-ninho"
+     ]
+    },
+    {
+     "t": "texto",
+     "titulo": "Leia o texto",
+     "paragrafos": [
+      "O Dia da Árvore é comemorado em 21 de setembro, quando a primavera está chegando. É um dia para lembrar como as árvores são importantes para a vida.",
+      "As árvores dão sombra, frutos, madeira e abrigo para pássaros e outros bichos. Elas também ajudam a limpar o ar: pelas folhas, absorvem gás carbônico e soltam oxigênio, que nós respiramos. As raízes seguram a terra e ajudam a evitar que ela escorregue quando chove forte.",
+      "Para cuidar das árvores, podemos plantar mudas, regar as plantas e respeitar a natureza, sem arrancar folhas e galhos à toa."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Em que dia é comemorado o Dia da Árvore?",
+     "alternativas": [
+      "21 de setembro",
+      "22 de agosto",
+      "12 de outubro",
+      "7 de setembro"
+     ],
+     "correta": 0,
+     "fig": "dia-da-arvore-arvore"
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que as árvores soltam e nós respiramos?",
+     "alternativas": [
+      "Oxigênio",
+      "Fumaça",
+      "Poeira",
+      "Areia"
+     ],
+     "correta": 0,
+     "fig": "dia-da-arvore-folha"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva duas coisas que as árvores nos dão, segundo o texto.",
+     "linha": true,
+     "resposta": "Sombra, frutos, madeira ou abrigo para os animais."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual é a função das raízes, segundo o texto?",
+     "alternativas": [
+      "Segurar a terra",
+      "Dar frutos",
+      "Fazer sombra",
+      "Soltar oxigênio"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Como você pode ajudar a cuidar das árvores do seu bairro? Escreva uma ideia.",
+     "linhas": 3,
+     "resposta": "Resposta pessoal: por exemplo, plantar uma muda, regar ou não arrancar folhas e galhos."
+    },
+    {
+     "t": "colorir",
+     "nome": "dia-da-arvore-arvore",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte a árvore de verde e use as cores que quiser nos frutos."
+    }
+   ]
+  },
+  {
+   "id": "dc-dia-da-arvore-2",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia da Árvore · 1º ao 3º ano",
+   "serie": "1º ao 3º ano",
+   "titulo": "Caça-palavras da árvore",
+   "resumo": "Encontrar palavras sobre as árvores e ligar cada parte à sua função.",
+   "materia": "Português",
+   "bncc": [
+    "EF12LP01",
+    "EF15AR25"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "dia-da-arvore-folha",
+      "dia-da-arvore-ninho",
+      "dia-da-arvore-laranja"
+     ]
+    },
+    {
+     "t": "cacapalavras",
+     "titulo": "Caça-palavras",
+     "enunciado": "Encontre as palavras escondidas e pinte cada uma.",
+     "palavras": [
+      "ÁRVORE",
+      "RAIZ",
+      "TRONCO",
+      "GALHO",
+      "FOLHA",
+      "FRUTO",
+      "SOMBRA"
+     ],
+     "tamanho": 11
+    },
+    {
+     "t": "ligar",
+     "titulo": "Ligue",
+     "enunciado": "Ligue cada parte da árvore ao que ela é.",
+     "esquerda": [
+      "Raiz",
+      "Tronco",
+      "Folha",
+      "Fruto"
+     ],
+     "direita": [
+      "Fica nos galhos e é verde",
+      "Guarda as sementes",
+      "Fica embaixo da terra",
+      "Parte grossa que sustenta a árvore"
+     ],
+     "pares": [
+      "Fica embaixo da terra",
+      "Parte grossa que sustenta a árvore",
+      "Fica nos galhos e é verde",
+      "Guarda as sementes"
+     ]
+    },
+    {
+     "t": "colorir",
+     "nome": "dia-da-arvore-broto",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o broto que está nascendo da terra."
+    }
+   ]
+  },
+  {
+   "id": "dc-dia-da-arvore-3",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia da Árvore · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Cruzadinha da natureza",
+   "resumo": "Descobrir palavras sobre as árvores a partir das dicas e brincar com rimas.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF15AR25"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "dia-da-arvore-broto",
+      "dia-da-arvore-arvore",
+      "dia-da-arvore-folha"
+     ]
+    },
+    {
+     "t": "cruzadinha",
+     "titulo": "Cruzadinha",
+     "enunciado": "Leia a dica e escreva uma letra em cada quadradinho.",
+     "itens": [
+      {
+       "dica": "Fica dentro do fruto e pode virar uma nova planta",
+       "resposta": "SEMENTE"
+      },
+      {
+       "dica": "Parte da árvore que fica embaixo da terra",
+       "resposta": "RAIZ"
+      },
+      {
+       "dica": "É verde, fica nos galhos e solta oxigênio",
+       "resposta": "FOLHA"
+      },
+      {
+       "dica": "Parte que sai do tronco e segura as folhas",
+       "resposta": "GALHO"
+      },
+      {
+       "dica": "Lugar fresquinho que a árvore faz no chão",
+       "resposta": "SOMBRA"
+      },
+      {
+       "dica": "Lugar com muitas e muitas árvores",
+       "resposta": "FLORESTA"
+      }
+     ]
+    },
+    {
+     "t": "dica",
+     "titulo": "Você sabia?",
+     "texto": "O pau-brasil é a árvore nacional do Brasil e deu o nome ao nosso país."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual palavra rima com “semente”?",
+     "alternativas": [
+      "gente",
+      "folha",
+      "raiz",
+      "terra"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Se você pudesse plantar uma árvore, qual escolheria e onde a plantaria? Explique.",
+     "linhas": 3,
+     "resposta": "Resposta pessoal."
+    },
+    {
+     "t": "colorir",
+     "nome": "dia-da-arvore-laranja",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte a laranja e a folhinha com as cores que quiser."
+    }
+   ]
+  },
+  {
+   "id": "dc-dia-da-arvore-4",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia da Árvore · 2º ao 4º ano",
+   "serie": "2º ao 4º ano",
+   "titulo": "Matemática na natureza",
+   "resumo": "Resolver problemas com árvores, mudas e frutos.",
+   "materia": "Matemática",
+   "bncc": [
+    "EF02MA06",
+    "EF03MA06",
+    "EF04MA03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "dia-da-arvore-arvore",
+      "dia-da-arvore-broto",
+      "dia-da-arvore-laranja"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "A turma plantou 3 fileiras de mudas, com 8 mudas em cada fileira. Quantas mudas foram plantadas?",
+     "linha": true,
+     "resposta": "24 mudas",
+     "fig": "dia-da-arvore-broto"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Em uma laranjeira havia 72 laranjas. Caíram 25 no chão. Quantas laranjas ficaram na árvore?",
+     "linha": true,
+     "resposta": "47 laranjas",
+     "fig": "dia-da-arvore-laranja"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Cada ninho tem 4 ovos. Em 6 ninhos iguais, quantos ovos há?",
+     "alternativas": [
+      "10 ovos",
+      "20 ovos",
+      "24 ovos",
+      "30 ovos"
+     ],
+     "correta": 2,
+     "fig": "dia-da-arvore-ninho"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Uma árvore tinha 120 folhas verdes e 35 folhas amarelas. Quantas folhas ela tinha ao todo?",
+     "linha": true,
+     "resposta": "155 folhas",
+     "fig": "dia-da-arvore-folha"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Lia plantou uma muda às 8h e regou 2 horas depois. A que horas ela regou?",
+     "alternativas": [
+      "9h",
+      "10h",
+      "11h",
+      "12h"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "tabela",
+     "titulo": "Mudas plantadas pelas turmas",
+     "cab": [
+      "Turma",
+      "Mudas"
+     ],
+     "linhas": [
+      [
+       "2º ano A",
+       "18"
+      ],
+      [
+       "2º ano B",
+       "22"
+      ],
+      [
+       "3º ano",
+       "25"
+      ],
+      [
+       "4º ano",
+       "15"
+      ]
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Olhe a tabela. Qual turma plantou mais mudas?",
+     "alternativas": [
+      "2º ano A",
+      "2º ano B",
+      "3º ano",
+      "4º ano"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantas mudas foram plantadas ao todo?",
+     "linha": true,
+     "resposta": "80 mudas"
+    },
+    {
+     "t": "colorir",
+     "nome": "dia-da-arvore-arvore",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte a árvore com as cores que quiser."
+    }
+   ]
+  }
+ ]
+}

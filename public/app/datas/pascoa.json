@@ -1,0 +1,360 @@
+{
+ "id": "pascoa",
+ "nome": "Páscoa",
+ "mes": "Abril",
+ "figura": "pascoa-coelho",
+ "resumo": "Festa de família, com coelhos, ovos e muita partilha.",
+ "desenhos": {
+  "pascoa-coelho": "<svg viewBox=\"0 0 200 120\"><ellipse cx=\"80\" cy=\"32\" rx=\"13\" ry=\"28\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><ellipse cx=\"120\" cy=\"32\" rx=\"13\" ry=\"28\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><ellipse cx=\"80\" cy=\"34\" rx=\"5\" ry=\"18\" fill=\"#e0708c\"/><ellipse cx=\"120\" cy=\"34\" rx=\"5\" ry=\"18\" fill=\"#e0708c\"/><ellipse cx=\"100\" cy=\"82\" rx=\"40\" ry=\"32\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"86\" cy=\"76\" r=\"4.5\" fill=\"#16213f\"/><circle cx=\"114\" cy=\"76\" r=\"4.5\" fill=\"#16213f\"/><ellipse cx=\"100\" cy=\"88\" rx=\"6\" ry=\"4.5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2.5\"/><path d=\"M100 92 V98 M92 100 Q100 106 108 100\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><path d=\"M60 88 L44 84 M60 96 L44 100 M140 88 L156 84 M140 96 L156 100\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "pascoa-ovo": "<svg viewBox=\"0 0 200 120\"><path d=\"M100 8 C142 8 160 68 160 84 C160 108 134 114 100 114 C66 114 40 108 40 84 C40 68 58 8 100 8Z\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M45 66 L65 54 L85 66 L105 54 L125 66 L145 54 L156 62\" fill=\"none\" stroke=\"#f6c86e\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"72\" cy=\"90\" r=\"5\" fill=\"#e0708c\"/><circle cx=\"100\" cy=\"94\" r=\"5\" fill=\"#94dbe3\"/><circle cx=\"128\" cy=\"90\" r=\"5\" fill=\"#fff\"/></svg>",
+  "pascoa-cesta": "<svg viewBox=\"0 0 200 120\"><circle cx=\"80\" cy=\"52\" r=\"15\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3.5\"/><circle cx=\"108\" cy=\"46\" r=\"15\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3.5\"/><circle cx=\"132\" cy=\"54\" r=\"14\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3.5\"/><path d=\"M52 20 C52 -2 148 -2 148 20\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M42 58 H158 L142 110 H58Z\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M48 76 H152 M54 94 H146 M80 58 L76 110 M100 58 V110 M120 58 L124 110\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\"/></svg>",
+  "pascoa-cenoura": "<svg viewBox=\"0 0 200 120\"><path d=\"M30 100 L120 44 Q148 52 140 78 Z\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M60 82 L72 88 M84 66 L92 76 M104 54 L108 64\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M138 52 C150 30 160 22 172 22 C170 38 160 48 146 58Z M138 58 C160 56 176 62 182 72 C166 78 150 74 140 64Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>"
+ },
+ "fichas": [
+  {
+   "id": "dc-pascoa-1",
+   "colecao": "Datas comemorativas",
+   "faixa": "Páscoa · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "A Páscoa e suas tradições",
+   "resumo": "Ler um texto curto sobre a Páscoa e responder.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF35LP03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "pascoa-coelho",
+      "pascoa-ovo",
+      "pascoa-cesta"
+     ]
+    },
+    {
+     "t": "texto",
+     "titulo": "Leia o texto",
+     "paragrafos": [
+      "A Páscoa é uma festa que acontece todo ano, entre março e abril. Em muitos lugares, as famílias se reúnem para almoçar juntas e trocar presentes.",
+      "No Brasil, é comum dar ovos de chocolate e enfeitar a casa com coelhos e cestinhas. O coelho e o ovo são símbolos de vida nova, porque os coelhos têm muitos filhotes e dos ovos nascem bichinhos.",
+      "A Páscoa também é um tempo de partilha. Muitas pessoas aproveitam para dividir o chocolate, preparar uma refeição para os vizinhos ou doar alimentos a quem precisa."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quando acontece a Páscoa, segundo o texto?",
+     "alternativas": [
+      "Entre março e abril",
+      "Em dezembro",
+      "Em julho",
+      "Em setembro"
+     ],
+     "correta": 0,
+     "fig": "pascoa-cesta"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quais são os símbolos de vida nova citados?",
+     "alternativas": [
+      "A cenoura e o chocolate",
+      "O coelho e o ovo",
+      "A cesta e o laço",
+      "O sol e a chuva"
+     ],
+     "correta": 1,
+     "fig": "pascoa-coelho"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva duas coisas comuns na Páscoa, segundo o texto.",
+     "linha": true,
+     "resposta": "Ovos de chocolate, coelhos, cestinhas, almoço em família (duas delas)."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Por que o ovo é símbolo de vida nova?",
+     "alternativas": [
+      "Porque é redondo",
+      "Porque dos ovos nascem bichinhos",
+      "Porque é doce",
+      "Porque é caro"
+     ],
+     "correta": 1,
+     "fig": "pascoa-ovo"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Como você pode partilhar com alguém na Páscoa?",
+     "linhas": 3,
+     "resposta": "Resposta pessoal: por exemplo, dividir o chocolate ou doar um alimento."
+    },
+    {
+     "t": "colorir",
+     "nome": "pascoa-coelho",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o coelho e deixe a Páscoa bem colorida."
+    }
+   ]
+  },
+  {
+   "id": "dc-pascoa-2",
+   "colecao": "Datas comemorativas",
+   "faixa": "Páscoa · 1º ao 3º ano",
+   "serie": "1º ao 3º ano",
+   "titulo": "Caça-palavras da Páscoa",
+   "resumo": "Encontrar palavras da Páscoa e ligar cada uma ao que ela é.",
+   "materia": "Português",
+   "bncc": [
+    "EF12LP01",
+    "EF15AR24"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "pascoa-ovo",
+      "pascoa-coelho",
+      "pascoa-cenoura"
+     ]
+    },
+    {
+     "t": "cacapalavras",
+     "titulo": "Caça-palavras",
+     "enunciado": "Encontre as palavras escondidas e pinte cada uma.",
+     "palavras": [
+      "COELHO",
+      "OVO",
+      "CESTA",
+      "CENOURA",
+      "CHOCOLATE",
+      "PARTILHA",
+      "FAMÍLIA"
+     ],
+     "tamanho": 11
+    },
+    {
+     "t": "ligar",
+     "titulo": "Ligue",
+     "enunciado": "Ligue cada palavra ao que ela é.",
+     "esquerda": [
+      "Coelho",
+      "Cenoura",
+      "Cesta",
+      "Chocolate"
+     ],
+     "direita": [
+      "Legume laranja que os coelhos gostam",
+      "Doce feito de cacau",
+      "Tem orelhas compridas e pula",
+      "Guarda os ovos coloridos"
+     ],
+     "pares": [
+      "Tem orelhas compridas e pula",
+      "Legume laranja que os coelhos gostam",
+      "Guarda os ovos coloridos",
+      "Doce feito de cacau"
+     ]
+    },
+    {
+     "t": "colorir",
+     "nome": "pascoa-ovo",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que quiser."
+    }
+   ]
+  },
+  {
+   "id": "dc-pascoa-3",
+   "colecao": "Datas comemorativas",
+   "faixa": "Páscoa · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Cruzadinha da Páscoa",
+   "resumo": "Descobrir palavras da Páscoa a partir das dicas.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF15AR25"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "pascoa-cesta",
+      "pascoa-cenoura",
+      "pascoa-ovo"
+     ]
+    },
+    {
+     "t": "cruzadinha",
+     "titulo": "Cruzadinha",
+     "enunciado": "Leia a dica e escreva uma letra em cada quadradinho.",
+     "itens": [
+      {
+       "dica": "Animal de orelhas compridas, símbolo da Páscoa",
+       "resposta": "COELHO"
+      },
+      {
+       "dica": "De dentro dele nascem bichinhos",
+       "resposta": "OVO"
+      },
+      {
+       "dica": "Recipiente de palha para guardar os ovos",
+       "resposta": "CESTA"
+      },
+      {
+       "dica": "Doce que faz sucesso na Páscoa",
+       "resposta": "CHOCOLATE"
+      },
+      {
+       "dica": "Dividir com os outros",
+       "resposta": "PARTILHA"
+      },
+      {
+       "dica": "Pessoas que almoçam juntas na festa",
+       "resposta": "FAMÍLIA"
+      }
+     ]
+    },
+    {
+     "t": "dica",
+     "titulo": "Você sabia?",
+     "texto": "O chocolate é feito com as sementes do cacau, uma árvore que cresce em lugares quentes e úmidos, como na Bahia e no Pará."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva um verso com rima sobre o coelhinho.",
+     "linhas": 4,
+     "resposta": "Resposta pessoal, com pelo menos uma rima."
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que você mais gosta de fazer na Páscoa com a sua família?",
+     "linhas": 3,
+     "resposta": "Resposta pessoal."
+    },
+    {
+     "t": "colorir",
+     "nome": "pascoa-cenoura",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que quiser."
+    }
+   ]
+  },
+  {
+   "id": "dc-pascoa-4",
+   "colecao": "Datas comemorativas",
+   "faixa": "Páscoa · 2º ao 4º ano",
+   "serie": "2º ao 4º ano",
+   "titulo": "Matemática da Páscoa",
+   "resumo": "Resolver problemas de adição, subtração, multiplicação e divisão.",
+   "materia": "Matemática",
+   "bncc": [
+    "EF02MA06",
+    "EF03MA06",
+    "EF04MA03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "pascoa-ovo",
+      "pascoa-cesta",
+      "pascoa-coelho"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Luísa pintou 14 ovos de manhã e 17 ovos à tarde. Quantos ovos ela pintou ao todo?",
+     "linha": true,
+     "resposta": "31 ovos",
+     "fig": "pascoa-ovo"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Cada cesta tem 3 ovos. Quantos ovos há em 7 cestas?",
+     "alternativas": [
+      "10 ovos",
+      "18 ovos",
+      "21 ovos",
+      "24 ovos"
+     ],
+     "correta": 2,
+     "fig": "pascoa-cesta"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Uma caixa tinha 60 bombons e a família comeu 24. Quantos bombons sobraram?",
+     "linha": true,
+     "resposta": "36 bombons",
+     "fig": "pascoa-coelho"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Para dividir 20 chocolates igualmente entre 4 crianças, quantos cada uma recebe?",
+     "alternativas": [
+      "4 chocolates",
+      "5 chocolates",
+      "6 chocolates",
+      "16 chocolates"
+     ],
+     "correta": 1,
+     "fig": "pascoa-cenoura"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Ovos decorados pela turma",
+     "cab": [
+      "Cor",
+      "Ovos"
+     ],
+     "linhas": [
+      [
+       "Azul",
+       "9"
+      ],
+      [
+       "Rosa",
+       "12"
+      ],
+      [
+       "Amarelo",
+       "7"
+      ],
+      [
+       "Verde",
+       "8"
+      ]
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Olhe a tabela. Qual cor foi a mais usada?",
+     "alternativas": [
+      "Azul",
+      "Rosa",
+      "Amarelo",
+      "Verde"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantos ovos a turma decorou ao todo?",
+     "linha": true,
+     "resposta": "36 ovos"
+    },
+    {
+     "t": "colorir",
+     "nome": "pascoa-cesta",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que quiser."
+    }
+   ]
+  }
+ ]
+}

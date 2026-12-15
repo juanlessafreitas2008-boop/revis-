@@ -1,0 +1,359 @@
+{
+ "id": "dia-da-mulher",
+ "nome": "Dia Internacional da Mulher",
+ "mes": "Março",
+ "figura": "mulher-flor",
+ "resumo": "Dia 8 de março: valorizar as mulheres, seus direitos e suas conquistas.",
+ "desenhos": {
+  "mulher-flor": "<svg viewBox=\"0 0 200 120\"><circle cx=\"100\" cy=\"22\" r=\"19\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"125\" cy=\"40\" r=\"19\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"115\" cy=\"69\" r=\"19\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"85\" cy=\"69\" r=\"19\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"75\" cy=\"40\" r=\"19\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"100\" cy=\"48\" r=\"14\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M100 90 V116\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M100 104 C120 94 130 100 134 104 C120 114 108 112 100 104Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/></svg>",
+  "mulher-coracao": "<svg viewBox=\"0 0 200 120\"><path d=\"M100 108 C20 64 36 12 100 42 C164 12 180 64 100 108Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M60 40 C50 44 48 54 52 60\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+  "mulher-laco": "<svg viewBox=\"0 0 200 120\"><path d=\"M100 60 L38 26 Q28 60 38 94Z\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M100 60 L162 26 Q172 60 162 94Z\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M92 60 L70 108 L92 98Z M108 60 L130 108 L108 98Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"100\" cy=\"60\" r=\"14\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>",
+  "mulher-balao": "<svg viewBox=\"0 0 200 120\"><ellipse cx=\"100\" cy=\"50\" rx=\"36\" ry=\"42\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M92 92 L100 100 L108 92Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M100 100 C90 108 112 112 100 118\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M80 30 C74 36 72 44 74 50\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+ },
+ "fichas": [
+  {
+   "id": "dc-dia-da-mulher-1",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia da Mulher · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "O Dia Internacional da Mulher",
+   "resumo": "Ler um texto curto sobre a data e responder.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF35LP03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "mulher-flor",
+      "mulher-coracao",
+      "mulher-laco"
+     ]
+    },
+    {
+     "t": "texto",
+     "titulo": "Leia o texto",
+     "paragrafos": [
+      "O Dia Internacional da Mulher é lembrado todo dia 8 de março. É uma data para valorizar as mulheres e para lembrar que meninas e mulheres têm os mesmos direitos que meninos e homens.",
+      "Durante muito tempo, as mulheres não podiam votar no Brasil. Isso mudou em 1932, quando elas conquistaram o direito ao voto. Hoje, mulheres são professoras, médicas, motoristas, cientistas, agricultoras, atletas e muito mais.",
+      "Neste dia, muitas escolas e famílias fazem homenagens, com flores, cartas e conversas. Mas o respeito às mulheres vale o ano inteiro, em casa, na escola e na rua."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Em que dia é lembrado o Dia Internacional da Mulher?",
+     "alternativas": [
+      "1º de maio",
+      "8 de março",
+      "25 de dezembro",
+      "7 de setembro"
+     ],
+     "correta": 1,
+     "fig": "mulher-flor"
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que mudou no Brasil em 1932, segundo o texto?",
+     "alternativas": [
+      "As escolas fecharam",
+      "As mulheres passaram a trabalhar em casa",
+      "As mulheres conquistaram o direito de votar",
+      "As cartas deixaram de existir"
+     ],
+     "correta": 2,
+     "fig": "mulher-laco"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva duas profissões exercidas por mulheres que aparecem no texto.",
+     "linha": true,
+     "resposta": "Professoras, médicas, motoristas, cientistas, agricultoras ou atletas (duas delas)."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual é a ideia principal do texto?",
+     "alternativas": [
+      "O respeito às mulheres e aos seus direitos é importante o ano inteiro",
+      "As mulheres só podem ter algumas profissões",
+      "O Dia da Mulher acontece em dezembro",
+      "Só meninos têm direitos"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva uma forma de mostrar respeito às mulheres no dia a dia.",
+     "linhas": 3,
+     "resposta": "Resposta pessoal: por exemplo, ouvir com atenção, tratar com educação, dividir as tarefas de casa."
+    },
+    {
+     "t": "colorir",
+     "nome": "mulher-flor",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte a flor com as cores que você mais gosta."
+    }
+   ]
+  },
+  {
+   "id": "dc-dia-da-mulher-2",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia da Mulher · 1º ao 3º ano",
+   "serie": "1º ao 3º ano",
+   "titulo": "Caça-palavras das mulheres",
+   "resumo": "Encontrar palavras da data e ligar cada profissão ao que ela faz.",
+   "materia": "Português",
+   "bncc": [
+    "EF12LP01",
+    "EF15AR24"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "mulher-balao",
+      "mulher-flor",
+      "mulher-coracao"
+     ]
+    },
+    {
+     "t": "cacapalavras",
+     "titulo": "Caça-palavras",
+     "enunciado": "Encontre as palavras escondidas e pinte cada uma.",
+     "palavras": [
+      "FLOR",
+      "MULHER",
+      "RESPEITO",
+      "DIREITO",
+      "VOTO",
+      "MÃE",
+      "AMIGA"
+     ],
+     "tamanho": 11
+    },
+    {
+     "t": "ligar",
+     "titulo": "Ligue",
+     "enunciado": "Ligue cada palavra ao que ela é.",
+     "esquerda": [
+      "Professora",
+      "Médica",
+      "Agricultora",
+      "Motorista"
+     ],
+     "direita": [
+      "Planta e colhe alimentos",
+      "Ensina na escola",
+      "Dirige ônibus ou caminhão",
+      "Cuida da saúde das pessoas"
+     ],
+     "pares": [
+      "Ensina na escola",
+      "Cuida da saúde das pessoas",
+      "Planta e colhe alimentos",
+      "Dirige ônibus ou caminhão"
+     ]
+    },
+    {
+     "t": "colorir",
+     "nome": "mulher-coracao",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que quiser."
+    }
+   ]
+  },
+  {
+   "id": "dc-dia-da-mulher-3",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia da Mulher · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Cruzadinha da homenagem",
+   "resumo": "Descobrir palavras da data a partir das dicas.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF15AR25"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "mulher-laco",
+      "mulher-flor",
+      "mulher-balao"
+     ]
+    },
+    {
+     "t": "cruzadinha",
+     "titulo": "Cruzadinha",
+     "enunciado": "Leia a dica e escreva uma letra em cada quadradinho.",
+     "itens": [
+      {
+       "dica": "Presente delicado, com pétalas e perfume",
+       "resposta": "FLOR"
+      },
+      {
+       "dica": "Direito que as mulheres conquistaram no Brasil em 1932",
+       "resposta": "VOTO"
+      },
+      {
+       "dica": "Mês em que é lembrado o Dia Internacional da Mulher",
+       "resposta": "MARÇO"
+      },
+      {
+       "dica": "Tratar todas as pessoas com educação e cuidado",
+       "resposta": "RESPEITO"
+      },
+      {
+       "dica": "Escrevemos e entregamos para homenagear alguém",
+       "resposta": "CARTA"
+      },
+      {
+       "dica": "Todas as pessoas terem os mesmos direitos",
+       "resposta": "IGUALDADE"
+      }
+     ]
+    },
+    {
+     "t": "dica",
+     "titulo": "Você sabia?",
+     "texto": "O Dia Internacional da Mulher é lembrado em muitos países do mundo, sempre no dia 8 de março."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva um verso com rima para homenagear uma mulher que você admira.",
+     "linhas": 4,
+     "resposta": "Resposta pessoal, com pelo menos uma rima."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quem é uma mulher importante na sua vida? Conte por quê.",
+     "linhas": 3,
+     "resposta": "Resposta pessoal."
+    },
+    {
+     "t": "colorir",
+     "nome": "mulher-laco",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que quiser."
+    }
+   ]
+  },
+  {
+   "id": "dc-dia-da-mulher-4",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia da Mulher · 2º ao 4º ano",
+   "serie": "2º ao 4º ano",
+   "titulo": "Matemática com flores e cartões",
+   "resumo": "Resolver problemas de adição, subtração e multiplicação.",
+   "materia": "Matemática",
+   "bncc": [
+    "EF02MA06",
+    "EF03MA06",
+    "EF04MA03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "mulher-flor",
+      "mulher-coracao",
+      "mulher-laco"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Maria fez 18 cartões e Júlia fez 25 cartões para homenagear as mulheres da escola. Quantos cartões elas fizeram juntas?",
+     "linha": true,
+     "resposta": "43 cartões",
+     "fig": "mulher-coracao"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Cada buquê tem 6 flores. Quantas flores são necessárias para 5 buquês?",
+     "alternativas": [
+      "11 flores",
+      "24 flores",
+      "30 flores",
+      "36 flores"
+     ],
+     "correta": 2,
+     "fig": "mulher-flor"
+    },
+    {
+     "t": "questao",
+     "enunciado": "A turma tinha 50 flores e entregou 28. Quantas flores sobraram?",
+     "linha": true,
+     "resposta": "22 flores",
+     "fig": "mulher-flor"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Cada turma enfeitou a porta com 8 laços. Quantos laços ao todo foram usados por 3 turmas?",
+     "alternativas": [
+      "11 laços",
+      "16 laços",
+      "24 laços",
+      "32 laços"
+     ],
+     "correta": 2,
+     "fig": "mulher-laco"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Mulheres que trabalham na escola",
+     "cab": [
+      "Função",
+      "Quantidade"
+     ],
+     "linhas": [
+      [
+       "Professoras",
+       "14"
+      ],
+      [
+       "Coordenadoras",
+       "3"
+      ],
+      [
+       "Merendeiras",
+       "4"
+      ],
+      [
+       "Auxiliares",
+       "6"
+      ]
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Olhe a tabela. Qual função tem mais mulheres?",
+     "alternativas": [
+      "Professoras",
+      "Coordenadoras",
+      "Merendeiras",
+      "Auxiliares"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantas mulheres trabalham na escola, segundo a tabela?",
+     "linha": true,
+     "resposta": "27 mulheres"
+    },
+    {
+     "t": "colorir",
+     "nome": "mulher-balao",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que quiser."
+    }
+   ]
+  }
+ ]
+}

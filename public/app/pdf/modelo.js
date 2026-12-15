@@ -211,7 +211,7 @@
     if (alts.length) c += '<ol class="alt">' + alts.map(function (a, j) { return "<li><span>" + LETRAS[j] + "</span>" + esc(a) + "</li>"; }).join("") + "</ol>";
     else if (q.itens && q.itens.length) c += '<ul class="cx">' + q.itens.map(function (a) { return '<li><span class="bx"></span>' + esc(a) + "</li>"; }).join("") + "</ul>";
     else if (!q.linha) c += '<div class="pauta">' + new Array((q.linhas || 2) + 1).join("<i></i>") + "</div>";
-    return '<section class="q">' + nuvemNumero(i) + "<div>" + c + "</div></section>";
+    return '<section class="q' + (q.fig ? " q-fig" : "") + '">' + nuvemNumero(i) + "<div>" + c + "</div>" + (q.fig ? '<span class="qfig">' + figura(q.fig) + "</span>" : "") + "</section>";
   }
   function respostaDe(q) {
     var alts = q.alternativas || [];
@@ -282,7 +282,75 @@
   }
 
   /* ---------- fichas da Nuvi (Leituras, Livros, Projetos) ---------- */
+  /* ---------- datas comemorativas: figuras desenhadas (sem direitos autorais), caça-palavras, cruzadinha e ligar ---------- */
+  var M_ = "#16213f";
+  var FIGURAS = {
+    mascara: '<svg viewBox="0 0 200 110"><path d="M20 40 Q100 5 180 40 Q185 80 140 85 Q115 88 100 70 Q85 88 60 85 Q15 80 20 40Z" fill="#c9a8ff" stroke="' + M_ + '" stroke-width="4"/><ellipse cx="62" cy="52" rx="20" ry="13" fill="#fff" stroke="' + M_ + '" stroke-width="4"/><ellipse cx="138" cy="52" rx="20" ry="13" fill="#fff" stroke="' + M_ + '" stroke-width="4"/><path d="M25 30 L5 8 M40 22 L30 0 M175 30 L195 8 M160 22 L170 0" stroke="#e0708c" stroke-width="5" stroke-linecap="round"/><circle cx="100" cy="30" r="7" fill="#f6c86e" stroke="' + M_ + '" stroke-width="3"/></svg>',
+    confete: '<svg viewBox="0 0 200 110">' + [[20,20,"#e0708c"],[60,60,"#f6c86e"],[100,25,"#94dbe3"],[140,70,"#c9a8ff"],[180,30,"#e0708c"],[40,90,"#94dbe3"],[120,95,"#f6c86e"],[170,90,"#a8e0a0"],[85,60,"#a8e0a0"]].map(function (c, i) { return i % 2 ? '<circle cx="' + c[0] + '" cy="' + c[1] + '" r="8" fill="' + c[2] + '" stroke="' + M_ + '" stroke-width="2.5"/>' : '<rect x="' + (c[0] - 7) + '" y="' + (c[1] - 4) + '" width="14" height="8" rx="2" fill="' + c[2] + '" stroke="' + M_ + '" stroke-width="2.5" transform="rotate(' + (i * 37) + " " + c[0] + " " + c[1] + ')"/>'; }).join("") + '<path d="M10 60 Q40 40 70 60 T130 60 T190 60" fill="none" stroke="' + M_ + '" stroke-width="3" stroke-dasharray="2 6" stroke-linecap="round"/></svg>',
+    bandeirinhas: '<svg viewBox="0 0 200 90"><path d="M5 15 Q100 45 195 15" fill="none" stroke="' + M_ + '" stroke-width="3"/>' + ["#e0708c","#f6c86e","#94dbe3","#c9a8ff","#a8e0a0","#e0708c","#f6c86e","#94dbe3"].map(function (c, i) { var x = 14 + i * 23, y = 15 + Math.sin((x / 200) * Math.PI) * 30 * 0.95; return '<path d="M' + x + " " + y + " l20 0 l0 30 l-10 -9 l-10 9z" + '" fill="' + c + '" stroke="' + M_ + '" stroke-width="2.5" stroke-linejoin="round"/>'; }).join("") + "</svg>",
+    fogueira: '<svg viewBox="0 0 200 120"><path d="M100 20 C130 50 140 70 125 92 C120 75 110 70 105 60 C102 75 92 82 88 95 C70 80 72 50 100 20Z" fill="#f5b47c" stroke="' + M_ + '" stroke-width="4" stroke-linejoin="round"/><path d="M100 55 C112 70 112 85 104 95 C96 88 92 78 100 55Z" fill="#f6c86e" stroke="' + M_ + '" stroke-width="3"/><path d="M45 110 L155 88 M45 88 L155 110" stroke="' + M_ + '" stroke-width="12" stroke-linecap="round"/><path d="M45 110 L155 88 M45 88 L155 110" stroke="#c9864e" stroke-width="7" stroke-linecap="round"/></svg>',
+    milho: '<svg viewBox="0 0 200 120"><g transform="rotate(-20 100 60)"><ellipse cx="100" cy="55" rx="22" ry="45" fill="#f6c86e" stroke="' + M_ + '" stroke-width="4"/>' + [0,1,2,3,4,5].map(function (r) { return '<path d="M80 ' + (25 + r * 12) + " H120" + '" stroke="' + M_ + '" stroke-width="1.5" opacity=".5"/>'; }).join("") + '<path d="M100 105 C70 95 62 60 70 35 C80 60 92 80 100 105Z M100 105 C130 95 138 60 130 35 C120 60 108 80 100 105Z" fill="#a8e0a0" stroke="' + M_ + '" stroke-width="4" stroke-linejoin="round"/></g></svg>',
+    pandeiro: '<svg viewBox="0 0 200 120"><circle cx="100" cy="60" r="48" fill="#f6c86e" stroke="' + M_ + '" stroke-width="5"/><circle cx="100" cy="60" r="36" fill="#fff8ef" stroke="' + M_ + '" stroke-width="3"/>' + [0,1,2,3,4,5,6,7].map(function (i) { var a = i / 8 * 6.283; return '<ellipse cx="' + (100 + 42 * Math.cos(a)) + '" cy="' + (60 + 42 * Math.sin(a)) + '" rx="6" ry="4" fill="#c9a8ff" stroke="' + M_ + '" stroke-width="2"/>'; }).join("") + '<path d="M150 20 l8 -8 M158 30 l10 -4 M42 100 l-8 8" stroke="#e0708c" stroke-width="4" stroke-linecap="round"/></svg>',
+    serpentina: '<svg viewBox="0 0 200 110"><path d="M10 80 C30 20 50 100 70 40 S110 90 130 30 S170 90 190 20" fill="none" stroke="' + M_ + '" stroke-width="9" stroke-linecap="round"/><path d="M10 80 C30 20 50 100 70 40 S110 90 130 30 S170 90 190 20" fill="none" stroke="#94dbe3" stroke-width="5" stroke-linecap="round"/><path d="M20 30 C40 60 60 0 80 25 S120 10 140 60" fill="none" stroke="' + M_ + '" stroke-width="9" stroke-linecap="round"/><path d="M20 30 C40 60 60 0 80 25 S120 10 140 60" fill="none" stroke="#e0708c" stroke-width="5" stroke-linecap="round"/></svg>',
+    sanfona: '<svg viewBox="0 0 200 120"><rect x="20" y="25" width="45" height="75" rx="8" fill="#e0708c" stroke="' + M_ + '" stroke-width="4"/><rect x="135" y="25" width="45" height="75" rx="8" fill="#e0708c" stroke="' + M_ + '" stroke-width="4"/><path d="M65 30 L80 100 L95 30 L110 100 L125 30 L135 100 M65 100 L80 30 L95 100 L110 30 L125 100 L135 30" fill="none" stroke="' + M_ + '" stroke-width="3" stroke-linejoin="round"/>' + [0,1,2,3].map(function (i) { return '<circle cx="35" cy="' + (42 + i * 15) + '" r="4" fill="#fff" stroke="' + M_ + '" stroke-width="2"/><circle cx="50" cy="' + (42 + i * 15) + '" r="4" fill="#fff" stroke="' + M_ + '" stroke-width="2"/>'; }).join("") + '<rect x="150" y="38" width="18" height="50" rx="3" fill="#fff" stroke="' + M_ + '" stroke-width="2.5"/></svg>',
+    peixe: '<svg viewBox="0 0 200 110"><path d="M40 55 C70 15 140 15 160 55 C140 95 70 95 40 55Z" fill="#94dbe3" stroke="' + M_ + '" stroke-width="4"/><path d="M40 55 L12 30 L18 55 L12 80Z" fill="#c9a8ff" stroke="' + M_ + '" stroke-width="4" stroke-linejoin="round"/><circle cx="135" cy="48" r="7" fill="#fff" stroke="' + M_ + '" stroke-width="3"/><circle cx="137" cy="48" r="3" fill="' + M_ + '"/><path d="M80 40 Q90 55 80 70 M100 38 Q110 55 100 72" fill="none" stroke="' + M_ + '" stroke-width="2.5"/><path d="M175 20 V45" stroke="' + M_ + '" stroke-width="2"/><path d="M175 45 q8 6 0 12" fill="none" stroke="' + M_ + '" stroke-width="3"/></svg>',
+    estrela: '<svg viewBox="0 0 200 120"><path d="M100 10 L118 48 L160 52 L128 80 L138 115 L100 96 L62 115 L72 80 L40 52 L82 48Z" fill="#f6c86e" stroke="' + M_ + '" stroke-width="5" stroke-linejoin="round"/></svg>',
+    chapeu: '<svg viewBox="0 0 200 110"><ellipse cx="100" cy="80" rx="90" ry="20" fill="#f6c86e" stroke="' + M_ + '" stroke-width="4"/><path d="M55 78 Q60 20 100 20 Q140 20 145 78" fill="#f6c86e" stroke="' + M_ + '" stroke-width="4"/><path d="M58 64 Q100 74 142 64" fill="none" stroke="#e0708c" stroke-width="8"/><path d="M70 40 L80 55 M100 28 L100 45 M130 40 L120 55" stroke="#c9864e" stroke-width="2.5" stroke-linecap="round"/></svg>'
+  };
+  function registrar(ds) { for (var k in ds || {}) if (!FIGURAS[k]) FIGURAS[k] = ds[k]; }
+  function figura(nome, contorno) {
+    var f = FIGURAS[nome] || "";
+    return contorno ? f.replace(/fill="#(?!fff\b)[0-9a-fA-F]{3,6}"/g, 'fill="#fff"').replace(/stroke="#(?!16213f)[0-9a-fA-F]{6}" stroke-width="(5|7)"/g, 'stroke="#fff" stroke-width="$1"') : f;
+  }
+  /* caça-palavras: a mesma lista dá sempre a mesma grade (para o gabarito bater) */
+  function cacaGrade(palavras, tam) {
+    var semente = 0, s = palavras.join("");
+    for (var i = 0; i < s.length; i++) semente = (semente * 31 + s.charCodeAt(i)) >>> 0;
+    function rnd() { semente = (semente * 1103515245 + 12345) >>> 0; return semente / 4294967296; }
+    var ws = palavras.map(function (w) { return w.toUpperCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^A-Z]/g, ""); });
+    tam = Math.max(tam || 10, Math.max.apply(null, ws.map(function (w) { return w.length; })));
+    var g = [], r, c;
+    for (r = 0; r < tam; r++) { g.push([]); for (c = 0; c < tam; c++) g[r].push(""); }
+    var dirs = [[0, 1], [1, 0], [1, 1]];
+    ws.forEach(function (w) {
+      for (var t = 0; t < 400; t++) {
+        var d = dirs[Math.floor(rnd() * dirs.length)], r0 = Math.floor(rnd() * (tam - d[0] * (w.length - 1))), c0 = Math.floor(rnd() * (tam - d[1] * (w.length - 1))), ok = true;
+        for (var k = 0; k < w.length; k++) { var x = g[r0 + d[0] * k][c0 + d[1] * k]; if (x && x !== w[k]) { ok = false; break; } }
+        if (!ok) continue;
+        for (k = 0; k < w.length; k++) g[r0 + d[0] * k][c0 + d[1] * k] = w[k];
+        return;
+      }
+    });
+    var AL = "ABCDEFGHIJLMNOPRSTUV";
+    for (r = 0; r < tam; r++) for (c = 0; c < tam; c++) if (!g[r][c]) g[r][c] = AL[Math.floor(rnd() * AL.length)];
+    return g;
+  }
+  function blocoData(b, tit) {
+    if (b.t === "figura") return '<div class="fig">' + figura(b.nome) + (b.legenda ? "<p>" + esc(b.legenda) + "</p>" : "") + "</div>";
+    if (b.t === "figuras") return '<div class="figs">' + (b.nomes || []).map(function (n) { return figura(n); }).join("") + "</div>";
+    if (b.t === "colorir") return tit(b.titulo || "Para colorir") + '<p class="qt">' + esc(b.enunciado || "Pinte o desenho com as cores que quiser.") + '</p><div class="colorir">' + figura(b.nome, true) + "</div>";
+    if (b.t === "cacapalavras") {
+      var g = cacaGrade(b.palavras || [], b.tamanho);
+      return tit(b.titulo || "Caça-palavras") + (b.enunciado ? '<p class="qt">' + esc(b.enunciado) + "</p>" : "") + '<div class="caca"><table>' + g.map(function (l) { return "<tr>" + l.map(function (x) { return "<td>" + x + "</td>"; }).join("") + "</tr>"; }).join("") + '</table><ul>' + (b.palavras || []).map(function (w) { return '<li><span class="bx"></span>' + esc(w) + "</li>"; }).join("") + "</ul></div>";
+    }
+    if (b.t === "cruzadinha") return tit(b.titulo || "Cruzadinha") + (b.enunciado ? '<p class="qt">' + esc(b.enunciado) + "</p>" : "") + '<div class="cruz">' + (b.itens || []).map(function (x, i) {
+      var w = String(x.resposta || "").toUpperCase().replace(/[^A-ZÀ-Ú]/g, "");
+      return '<div class="cruz__l"><p><b>' + (i + 1) + ".</b> " + esc(x.dica) + "</p><span>" + new Array(w.length + 1).join("<i></i>") + "</span></div>";
+    }).join("") + "</div>";
+    if (b.t === "ligar") {
+      var dir = (b.direita || []).slice();
+      return tit(b.titulo || "Ligue") + (b.enunciado ? '<p class="qt">' + esc(b.enunciado) + "</p>" : "") + '<div class="ligar"><ul>' + (b.esquerda || []).map(function (x) { return "<li>" + esc(x) + "<i></i></li>"; }).join("") + "</ul><ul>" + dir.map(function (x) { return "<li><i></i>" + esc(x) + "</li>"; }).join("") + "</ul></div>";
+    }
+    return null;
+  }
+  function respostaExtra(b) {
+    if (b.t === "cacapalavras") return "Caça-palavras: " + (b.palavras || []).join(", ");
+    if (b.t === "cruzadinha") return "Cruzadinha: " + (b.itens || []).map(function (x, i) { return i + 1 + ") " + x.resposta; }).join(" · ");
+    if (b.t === "ligar") return "Ligue: " + (b.esquerda || []).map(function (x, i) { return x + " → " + (b.pares ? b.pares[i] : ""); }).join(" · ");
+    return "";
+  }
   function ficha(d) {
+    registrar(d.desenhos);
     var bl = [], n = 0;
     function tit(x) { return x ? '<h2 class="h2p"><i></i>' + esc(x) + "</h2>" : ""; }
     bl.push(cabecalho([d.colecao, d.faixa].filter(Boolean).join(" · ")) + "<h1>" + esc(d.titulo) + "</h1>" +
@@ -324,13 +392,17 @@
         case "tabela":
           bl.push(blocoApostila({ t: "tabela", titulo: b.titulo, cab: b.cab, linhas: b.linhas }));
           break;
+        default:
+          var x = blocoData(b, tit);
+          if (x) bl.push(x);
       }
     });
     /* Kit de atividades: gabarito no fim (as fichas da Nuvi não têm) */
     var qs = (d.blocos || []).filter(function (b) { return b.t === "questao"; });
-    if (d.gabarito === true && qs.length) {
+    if (d.gabarito === true && (qs.length || (d.blocos || []).some(respostaExtra))) {
       bl.push({ quebra: "gab", html: cabecalho("Para quem corrige") + "<h1>Gabarito</h1>" + '<p class="sub">' + esc([d.titulo, d.serie, d.materia].filter(Boolean).join(" · ")) + (bnccTxt(d.bncc) ? ' · <span class="bncc">' + esc(bnccTxt(d.bncc)) + "</span>" : "") + "</p>" });
       bl = bl.concat(qs.map(function (q, i) { return '<div class="gab"><b>' + (i + 1) + "</b><span>" + esc(respostaDe(q)) + "</span></div>"; }));
+      (d.blocos || []).forEach(function (b) { var r = respostaExtra(b); if (r) bl.push('<div class="gab"><b>✓</b><span>' + esc(r) + "</span></div>"); });
     }
     return bl;
   }
@@ -408,6 +480,33 @@
       return "<tr>" + l.map(function (c) { return "<td" + (l.length === 1 ? ' colspan="2"' : "") + "><b>" + esc(c[0]) + ":</b> " + esc(c[1] || "") + "</td>"; }).join("") + "</tr>";
     }).join("") + "</table>";
   }
+  /* cabeçalho que o professor escolheu (Perfil → Meu cabeçalho); sem ele, fica o de sempre */
+  function cabecalhoABNT(d, ident, aluno) {
+    var c = d.cab;
+    if (!c || !c.modelo) return null;
+    var L = c.linhas || {}, la = [];
+    if (aluno) {
+      if (L.nome !== false) la.push("Nome: ________________________________");
+      if (L.numero) la.push("Nº: _____");
+      if (L.data !== false) la.push("Data: ___/___/____");
+    }
+    var linhaAluno = la.length ? '<p class="cab-al">' + la.join("&nbsp;&nbsp;&nbsp;") + "</p>" : "";
+    var escola = esc(d.escola || c.escola || "NOME DA ESCOLA");
+    var slogan = c.slogan ? '<p class="cab-sl">' + esc(c.slogan) + "</p>" : "";
+    var turma = [c.turma, c.turno, c.periodo].filter(Boolean).join(" · ");
+    var instr = aluno && c.instrucoes ? '<p class="cab-in"><b>Instruções:</b> ' + esc(c.instrucoes) + "</p>" : "";
+    if (c.modelo === "imagem" && c.imagem) return '<div class="cab-p"><img class="cab-img" src="' + c.imagem + '" alt="">' + linhaAluno + "</div>" + instr;
+    if (c.modelo === "simples") return '<div class="cab-p cab-s"><p><b>' + escola + "</b><span>" + esc(turma || d.serie || "") + "</span></p>" + linhaAluno + "</div>" + instr;
+    if (c.modelo === "prova") {
+      var logo = c.logo ? '<img src="' + c.logo + '" alt="">' : "";
+      return '<table class="cab-t"><tr><td class="cab-lg">' + logo + '</td><td class="cab-m"><p class="cab-e">' + escola + "</p>" + slogan +
+        (c.rede ? '<p class="cab-r">' + esc(c.rede) + "</p>" : "") + '<p class="cab-r">Prof.(a) ' + esc(d.professor || "") + " · " + esc(d.materia || "") + (turma ? " · " + esc(turma) : "") + "</p></td>" +
+        (aluno && L.nota !== false ? '<td class="cab-n">NOTA<i></i></td>' : "") + "</tr>" + (la.length ? '<tr><td colspan="3">' + la.join("&nbsp;&nbsp;&nbsp;") + "</td></tr>" : "") + "</table>" + instr;
+    }
+    var id = ident.slice();
+    if (turma) id.splice(1, 0, [["Turma", turma]]);
+    return '<p class="esc">' + escola + "</p>" + slogan + abntIdent(id) + linhaAluno + instr;
+  }
   function abntLista(xs) {
     xs = xs || [];
     return "<ul>" + xs.map(function (x, i) { return "<li>" + esc(x) + (i === xs.length - 1 ? "." : ";") + "</li>"; }).join("") + "</ul>";
@@ -415,8 +514,8 @@
   var REF_BNCC = "BRASIL. Ministério da Educação. <b>Base Nacional Comum Curricular</b>. Brasília: MEC, 2018.";
   function planoABNT(a) {
     var bl = [];
-    bl.push('<p class="esc">' + esc(a.escola || "NOME DA ESCOLA") + "</p>" +
-      abntIdent([[["Professor(a)", a.professor], ["Componente", a.materia]], [["Ano/série", a.serie], ["Duração", a.duracao]], [["Habilidade da BNCC", [].concat(a.bncc || []).join(", ")]]]) +
+    var idP = [[["Professor(a)", a.professor], ["Componente", a.materia]], [["Ano/série", a.serie], ["Duração", a.duracao]], [["Habilidade da BNCC", [].concat(a.bncc || []).join(", ")]]];
+    bl.push((cabecalhoABNT(a, idP, false) || '<p class="esc">' + esc(a.escola || "NOME DA ESCOLA") + "</p>" + abntIdent(idP)) +
       "<h1>Plano de aula: " + esc(a.titulo) + "</h1>");
     bl.push("<h2>1 Objetivos</h2>" + abntLista(a.objetivos));
     bl.push("<h2>2 Recursos didáticos</h2>" + abntLista(a.materiais));
@@ -434,10 +533,10 @@
   function materialABNT(d) {
     var bl = [];
     var aluno = /Prova|Lista/.test(d.tipo || "");
-    bl.push('<p class="esc">' + esc(d.escola || "NOME DA ESCOLA") + "</p>" +
-      abntIdent([[["Professor(a)", d.professor], ["Componente", d.materia]], [["Ano/série", d.serie], ["Tipo", d.tipo]]].concat(
-        (d.habilidades || []).length ? [[["Habilidades da BNCC", d.habilidades.join(", ")]]] : [],
-        aluno ? [[["Aluno(a)", ""], ["Data", "___/___/____"]]] : [])) +
+    var idM = [[["Professor(a)", d.professor], ["Componente", d.materia]], [["Ano/série", d.serie], ["Tipo", d.tipo]]].concat(
+      (d.habilidades || []).length ? [[["Habilidades da BNCC", d.habilidades.join(", ")]]] : []);
+    bl.push((cabecalhoABNT(d, idM, aluno) || '<p class="esc">' + esc(d.escola || "NOME DA ESCOLA") + "</p>" +
+      abntIdent(idM.concat(aluno ? [[["Aluno(a)", ""], ["Data", "___/___/____"]]] : []))) +
       "<h1>" + esc(d.titulo) + "</h1>");
     var n = 1;
     (d.secoes || []).forEach(function (s) {
@@ -449,6 +548,8 @@
       bl.push((i === 0 ? "<h2>" + n++ + " Questões</h2>" : "") + '<p class="q-abnt"><b>' + (i + 1) + ".</b> " + esc(q.enunciado) + "</p>" +
         (alts.length ? '<p class="alt-abnt">' + alts.map(function (a, j) { return "(" + LETRAS[j] + ") " + esc(a); }).join("<br>") + "</p>" : '<p class="alt-abnt">______________________________________________</p>'));
     });
+    if (d.gabarito && (d.questoes || []).length)
+      bl.push({ quebra: "gab", html: "<h1>Gabarito</h1>" + d.questoes.map(function (q, i) { return '<p class="q-abnt"><b>' + (i + 1) + ".</b> " + esc(respostaDe(q)) + "</p>"; }).join("") });
     var refs = (d.referencias || []).length ? d.referencias.map(esc) : [REF_BNCC];
     bl.push('<div class="refs"><h2>Referências</h2>' + refs.map(function (r) { return "<p>" + r + "</p>"; }).join("") + "</div>");
     return bl;
@@ -517,6 +618,13 @@
       ".sil{display:flex;flex-wrap:wrap;gap:3.5mm;margin:2mm 0 4mm}.sil span{min-width:20mm;padding:2.5mm 4mm;border-radius:4mm;background:#fff;border:1.3pt solid " + MARINHO + ";box-shadow:0 1.2mm 0 " + MARINHO + ";font-family:Archivo,'Archivo Black',sans-serif;font-weight:900;font-size:22pt;line-height:1;text-align:center}" +
       ".pal{display:flex;flex-wrap:wrap;gap:2.5mm;margin:2mm 0 4mm}.pal span{font-weight:700;font-size:14pt;padding:1.6mm 3.6mm;border-radius:3mm;background:#cfe2f5}" +
       ".fra{list-style:none;display:grid;gap:2.5mm;margin:2mm 0 4mm}.fra li{display:flex;align-items:center;gap:3mm;font-size:14pt;font-weight:600}" +
+      ".fig{text-align:center;margin:2mm 0 4mm}.fig svg{width:46mm;height:auto}.fig p{font-size:9pt;opacity:.75}" +
+      ".figs{display:flex;justify-content:space-around;align-items:center;gap:4mm;margin:1mm 0 4mm}.figs svg{width:34mm;height:auto}" +
+      ".colorir{text-align:center;margin:2mm 0 5mm;padding:4mm;border:1.4pt dashed #8a93ad;border-radius:4mm;background:#fff}.colorir svg{width:120mm;height:auto}" +
+      ".q.q-fig{grid-template-columns:12mm 1fr 28mm}.qfig svg{width:28mm;height:auto}" +
+      ".caca{display:flex;gap:6mm;align-items:flex-start;margin:2mm 0 5mm}.caca table{border-collapse:collapse;background:#fff}.caca td{width:6mm;height:6mm;border:.8pt solid #9aa3bd;text-align:center;font-weight:800;font-size:9.5pt}.caca ul{list-style:none;display:grid;gap:2mm;font-weight:700}.caca li{display:flex;gap:2mm;align-items:center}" +
+      ".cruz{display:grid;gap:3mm;margin:2mm 0 5mm}.cruz__l p{margin:0 0 1mm}.cruz__l span{display:flex;gap:1mm}.cruz__l i{width:7mm;height:7mm;border:1pt solid " + MARINHO + ";background:#fff;border-radius:1mm}" +
+      ".ligar{display:flex;justify-content:space-between;gap:20mm;margin:2mm 0 5mm}.ligar ul{list-style:none;display:grid;gap:4mm;flex:1}.ligar li{display:flex;align-items:center;gap:3mm;justify-content:space-between;font-weight:600;padding:2mm 3mm;border-radius:3mm;background:#fff;border:1pt solid #cfd6e6}.ligar i{width:3.5mm;height:3.5mm;border-radius:50%;background:" + MARINHO + ";flex:none}" +
       ".des{margin:2mm 0 5mm}.des__box{margin-top:2mm;border:1.4pt dashed #8a93ad;border-radius:4mm;background:rgba(255,255,255,.55)}" +
       ".pas{margin:1mm 0 4mm 6mm;display:grid;gap:2mm;font-size:11pt}.pas li{padding-left:1mm}.pas li::marker{font-family:Archivo,'Archivo Black',sans-serif;font-weight:900;color:" + ROSA + "}" +
       ".lst{margin:2mm 0 4mm}.dica{margin:2mm 0 4mm;padding:3mm 4mm;border-radius:3mm;background:rgba(224,112,140,.12);font-size:10pt}" +
@@ -569,6 +677,11 @@
       ".abnt .pn{position:absolute;right:20mm;top:20mm;font-size:10pt}" +
       ".abnt .rod{left:30mm;right:auto;bottom:8mm;color:#777;font:8pt Arial,'Liberation Sans',sans-serif;letter-spacing:0}" +
       ".abnt .esc{text-align:center;font-weight:bold;text-transform:uppercase}" +
+      ".abnt .cab-sl{text-align:center;text-indent:0;font-style:italic;font-size:10pt;margin:0}.abnt .cab-al{text-indent:0;margin:6pt 0}.abnt .cab-in{text-indent:0;border:.6pt solid #000;padding:2pt 6pt;font-size:10pt;margin:0 0 12pt}" +
+      ".abnt .cab-t{width:100%;border-collapse:collapse;margin:0 0 8pt;font-size:10pt;line-height:1.3}.abnt .cab-t td{border:.6pt solid #000;padding:3pt 6pt;vertical-align:middle}" +
+      ".abnt .cab-lg{width:22mm;text-align:center}.abnt .cab-lg img{max-width:18mm;max-height:18mm}.abnt .cab-n{width:24mm;text-align:center;font-size:9pt}.abnt .cab-n i{display:block;height:12mm;border:.6pt solid #000;margin-top:2pt}" +
+      ".abnt .cab-t p{text-indent:0;margin:0;text-align:center}.abnt .cab-e{font-weight:bold;text-transform:uppercase}.abnt .cab-r{font-size:9pt}" +
+      ".abnt .cab-s{border-bottom:1.2pt solid #000;margin-bottom:10pt}.abnt .cab-s p{text-indent:0;display:flex;justify-content:space-between;gap:8pt}.abnt .cab-img{display:block;width:100%;max-height:40mm;object-fit:contain;margin-bottom:4pt}" +
       ".abnt .ident{margin:12pt 0 18pt;border-collapse:collapse;width:100%}.abnt .ident td{border:.6pt solid #000;padding:2pt 6pt;vertical-align:top}" +
       ".abnt h1{font:bold 12pt/1.5 Arial,'Liberation Sans',sans-serif;text-transform:uppercase;text-align:center;margin:0 0 18pt;letter-spacing:0}" +
       ".abnt h2{font:bold 12pt/1.5 Arial,'Liberation Sans',sans-serif;text-transform:uppercase;margin:18pt 0 6pt}" +
@@ -635,5 +748,5 @@
       paginador(!!o.imprimir) + "</body></html>";
   }
 
-  raiz.ReviPDF = { documento: documento, versao: "2026-12-12" };
+  raiz.ReviPDF = { documento: documento, figura: figura, registrar: registrar, figuras: function () { return Object.keys(FIGURAS); }, cacaGrade: cacaGrade, versao: "2026-12-14" };
 })(typeof window !== "undefined" ? window : this);

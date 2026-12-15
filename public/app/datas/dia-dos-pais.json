@@ -1,0 +1,365 @@
+{
+ "id": "dia-dos-pais",
+ "nome": "Dia dos Pais",
+ "mes": "Agosto",
+ "figura": "pais-gravata",
+ "resumo": "Dia de agradecer a quem cuida de nós, com carinho e presença.",
+ "desenhos": {
+  "pais-gravata": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M85 12 L115 12 L110 38 L90 38 Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M90 38 L110 38 L128 100 L100 114 L72 100 Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M83 66 L117 58 M79 86 L121 78\" fill=\"none\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke=\"#fff\"/></svg>",
+  "pais-caneca": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M135 56 Q170 54 166 78 Q162 96 135 92\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><rect x=\"55\" y=\"40\" width=\"82\" height=\"66\" rx=\"10\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M96 88 C80 76 84 64 92 66 C95 67 96 70 96 72 C96 70 97 67 100 66 C108 64 112 76 96 88 Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M78 28 Q71 20 78 12 M100 28 Q93 20 100 12 M122 28 Q115 20 122 12\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /></svg>",
+  "pais-bola": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"100\" cy=\"60\" r=\"48\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 42 L117 54 L110 74 L90 74 L83 54 Z\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M100 42 L100 14 M117 54 L142 44 M110 74 L126 96 M90 74 L74 96 M83 54 L58 44\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /></svg>",
+  "pais-pipa": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M100 5 L140 40 L100 86 L60 40 Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M60 40 L100 40 L100 86 Z\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M100 5 L100 86 M60 40 L140 40\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M100 86 Q84 95 100 101 Q116 106 100 114\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"94\" cy=\"96\" r=\"5\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"106\" cy=\"108\" r=\"5\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+  "pais-bone": "<svg viewBox=\"0 0 200 120\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M40 88 Q40 26 100 26 Q152 26 162 88 Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><path d=\"M120 88 Q186 80 192 100 Q150 102 112 94 Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /><circle cx=\"100\" cy=\"26\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 26 Q84 56 90 88 M100 26 Q126 52 130 88\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" /></svg>"
+ },
+ "fichas": [
+  {
+   "id": "dc-dia-dos-pais-1",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia dos Pais · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Um dia para agradecer",
+   "resumo": "Ler um texto curto sobre carinho e cuidado e responder.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF35LP03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "pais-gravata",
+      "pais-pipa",
+      "pais-bola"
+     ]
+    },
+    {
+     "t": "texto",
+     "titulo": "Leia o texto",
+     "paragrafos": [
+      "Em agosto, muitas famílias comemoram o Dia dos Pais. No Brasil, a data cai no segundo domingo do mês. É um dia para agradecer a quem cuida da gente com carinho.",
+      "Cada família é de um jeito. Algumas crianças são cuidadas pelo pai, outras pelo avô, por um tio, por um padrinho, pela mãe ou por outra pessoa querida. O que importa é ter alguém que cuida, brinca e ensina.",
+      "Esse cuidado aparece em coisas simples: um passeio de bicicleta, uma partida de bola, uma pipa no céu ou uma conversa antes de dormir. Um bilhete ou um abraço apertado já são um ótimo presente."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Em que mês muitas famílias comemoram o Dia dos Pais?",
+     "alternativas": [
+      "Agosto",
+      "Maio",
+      "Abril",
+      "Dezembro"
+     ],
+     "correta": 0,
+     "fig": "pais-gravata"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quem pode cuidar de uma criança, segundo o texto?",
+     "alternativas": [
+      "Só o pai",
+      "Pai, avô, tio, padrinho, mãe ou outra pessoa querida",
+      "Apenas os professores",
+      "Ninguém"
+     ],
+     "correta": 1,
+     "fig": "pais-caneca"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva duas coisas simples, citadas no texto, que mostram cuidado.",
+     "linha": true,
+     "resposta": "Passeio de bicicleta, partida de bola, pipa no céu ou conversa antes de dormir."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual é a ideia principal do texto?",
+     "alternativas": [
+      "O Dia dos Pais é para agradecer a quem cuida de nós, de jeitos diferentes",
+      "Só pais ganham presentes",
+      "Pipas só voam em agosto",
+      "Todas as famílias são iguais"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quem cuida de você? Escreva uma coisa que vocês gostam de fazer juntos.",
+     "linhas": 3,
+     "resposta": "Resposta pessoal."
+    },
+    {
+     "t": "colorir",
+     "nome": "pais-gravata",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que você mais gostar."
+    }
+   ]
+  },
+  {
+   "id": "dc-dia-dos-pais-2",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia dos Pais · 1º ao 3º ano",
+   "serie": "1º ao 3º ano",
+   "titulo": "Caça-palavras do carinho",
+   "resumo": "Encontrar palavras do Dia dos Pais e ligar cada uma ao que é.",
+   "materia": "Português",
+   "bncc": [
+    "EF12LP01"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "pais-pipa",
+      "pais-bola",
+      "pais-gravata"
+     ]
+    },
+    {
+     "t": "cacapalavras",
+     "titulo": "Caça-palavras",
+     "enunciado": "Encontre as palavras escondidas e pinte cada uma.",
+     "palavras": [
+      "CARINHO",
+      "FAMÍLIA",
+      "ABRAÇO",
+      "PIPA",
+      "BOLA",
+      "GRAVATA",
+      "PRESENTE"
+     ],
+     "tamanho": 11
+    },
+    {
+     "t": "ligar",
+     "titulo": "Ligue",
+     "enunciado": "Ligue cada palavra ao que ela quer dizer.",
+     "esquerda": [
+      "Pipa",
+      "Bola",
+      "Gravata",
+      "Caneca"
+     ],
+     "direita": [
+      "Serve para beber",
+      "Enfeite do pescoço",
+      "Voa no céu com o vento",
+      "Brinquedo de chutar"
+     ],
+     "pares": [
+      "Voa no céu com o vento",
+      "Brinquedo de chutar",
+      "Enfeite do pescoço",
+      "Serve para beber"
+     ]
+    },
+    {
+     "t": "colorir",
+     "nome": "pais-pipa",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que você mais gostar."
+    }
+   ]
+  },
+  {
+   "id": "dc-dia-dos-pais-3",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia dos Pais · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Cruzadinha do Dia dos Pais",
+   "resumo": "Descobrir palavras do Dia dos Pais a partir das dicas.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF12LP19"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "pais-caneca",
+      "pais-bone",
+      "pais-bola"
+     ]
+    },
+    {
+     "t": "cruzadinha",
+     "titulo": "Cruzadinha",
+     "enunciado": "Leia a dica e escreva uma letra em cada quadradinho.",
+     "itens": [
+      {
+       "dica": "Enfeite que algumas pessoas usam no pescoço",
+       "resposta": "GRAVATA"
+      },
+      {
+       "dica": "Brinquedo de papel que voa com o vento",
+       "resposta": "PIPA"
+      },
+      {
+       "dica": "Redonda, a gente chuta ou joga",
+       "resposta": "BOLA"
+      },
+      {
+       "dica": "Mês do Dia dos Pais",
+       "resposta": "AGOSTO"
+      },
+      {
+       "dica": "Gesto de carinho feito com os braços",
+       "resposta": "ABRAÇO"
+      },
+      {
+       "dica": "Pessoas que vivem juntas e se cuidam",
+       "resposta": "FAMÍLIA"
+      }
+     ]
+    },
+    {
+     "t": "dica",
+     "titulo": "Você sabia?",
+     "texto": "No Brasil, o Dia dos Pais é comemorado no segundo domingo de agosto."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva um verso curto com uma rima com a palavra “bola”.",
+     "linhas": 3,
+     "resposta": "Exemplos de rima: escola, sacola, cola."
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que você gosta de fazer com quem cuida de você?",
+     "linhas": 3,
+     "resposta": "Resposta pessoal."
+    },
+    {
+     "t": "colorir",
+     "nome": "pais-bone",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que você mais gostar."
+    }
+   ]
+  },
+  {
+   "id": "dc-dia-dos-pais-4",
+   "colecao": "Datas comemorativas",
+   "faixa": "Dia dos Pais · 2º ao 4º ano",
+   "serie": "2º ao 4º ano",
+   "titulo": "Matemática do Dia dos Pais",
+   "resumo": "Resolver problemas de adição e subtração com o tema do Dia dos Pais.",
+   "materia": "Matemática",
+   "bncc": [
+    "EF02MA06",
+    "EF03MA06",
+    "EF04MA03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "pais-pipa",
+      "pais-bola",
+      "pais-gravata"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Pedro e o avô fizeram 34 pipas e depois mais 27. Quantas pipas fizeram ao todo?",
+     "linha": true,
+     "resposta": "61 pipas",
+     "fig": "pais-pipa"
+    },
+    {
+     "t": "questao",
+     "enunciado": "A turma tinha 90 cartões para fazer e já fez 54. Quantos cartões faltam?",
+     "linha": true,
+     "resposta": "36 cartões",
+     "fig": "pais-gravata"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Cada time tem 5 jogadores. Quantos jogadores há em 6 times?",
+     "alternativas": [
+      "11 jogadores",
+      "25 jogadores",
+      "30 jogadores",
+      "35 jogadores"
+     ],
+     "correta": 2,
+     "fig": "pais-bola"
+    },
+    {
+     "t": "questao",
+     "enunciado": "O passeio de bicicleta começou às 9h e durou 2 horas. A que horas terminou?",
+     "alternativas": [
+      "10h",
+      "11h",
+      "12h",
+      "7h"
+     ],
+     "correta": 1,
+     "fig": "pais-bone"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Brincadeiras favoritas da turma",
+     "cab": [
+      "Brincadeira",
+      "Crianças"
+     ],
+     "linhas": [
+      [
+       "Bola",
+       "11"
+      ],
+      [
+       "Pipa",
+       "8"
+      ],
+      [
+       "Bicicleta",
+       "9"
+      ],
+      [
+       "Pique-esconde",
+       "7"
+      ]
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Olhe a tabela. Qual brincadeira foi a mais escolhida?",
+     "alternativas": [
+      "Bola",
+      "Pipa",
+      "Bicicleta",
+      "Pique-esconde"
+     ],
+     "correta": 0
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantas crianças a turma tem ao todo, segundo a tabela?",
+     "linha": true,
+     "resposta": "35 crianças"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantas crianças escolheram bola a mais que pique-esconde?",
+     "linha": true,
+     "resposta": "4 crianças (11 menos 7)"
+    },
+    {
+     "t": "colorir",
+     "nome": "pais-caneca",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que você mais gostar."
+    }
+   ]
+  }
+ ]
+}

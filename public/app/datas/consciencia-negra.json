@@ -1,0 +1,353 @@
+{
+ "id": "consciencia-negra",
+ "nome": "Consciência Negra",
+ "mes": "Novembro",
+ "figura": "consciencia-berimbau",
+ "resumo": "Dia de lembrar Zumbi dos Palmares e valorizar a cultura afro-brasileira.",
+ "desenhos": {
+  "consciencia-berimbau": "<svg viewBox=\"0 0 200 120\"><path d=\"M28 108 Q50 30 150 8\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M28 108 Q50 30 150 8\" fill=\"none\" stroke=\"#f5b47c\" stroke-width=\"4.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M28 108 L150 8\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M52 74 C30 70 22 96 40 106 C58 114 74 96 64 80Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"45\" cy=\"92\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M150 8 L158 4\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"172\" cy=\"40\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M162 62 l8 -6 M168 76 l10 -2\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "consciencia-atabaque": "<svg viewBox=\"0 0 200 120\"><path d=\"M66 24 C68 54 82 80 84 104 H116 C118 80 132 54 134 24Z\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"100\" cy=\"24\" rx=\"35\" ry=\"11\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"100\" cy=\"106\" rx=\"18\" ry=\"6\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M72 40 L100 66 L128 40 M80 62 L100 84 L120 62\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"160\" cy=\"34\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"40\" cy=\"50\" r=\"5\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M150 60 l12 -4 M38 70 l-10 2\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "consciencia-abayomi": "<svg viewBox=\"0 0 200 120\"><path d=\"M100 62 L68 112 H132Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M80 78 L40 70 L44 84 L84 92Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M120 78 L160 70 L156 84 L116 92Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"42\" r=\"22\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M76 40 Q78 14 100 12 Q122 14 124 40 Q100 30 76 40Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"92\" cy=\"46\" r=\"2.5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"108\" cy=\"46\" r=\"2.5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M94 54 Q100 58 106 54\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M82 100 H118\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "consciencia-quilombo": "<svg viewBox=\"0 0 200 120\"><rect x=\"36\" y=\"62\" width=\"92\" height=\"46\" rx=\"3\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M24 66 L82 20 L140 66Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M66 108 V84 Q82 70 98 84 V108Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"150\" y=\"70\" width=\"10\" height=\"38\" rx=\"2\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M155 74 C130 70 128 52 140 44 C146 56 156 60 155 74Z M155 74 C180 70 182 52 170 44 C164 56 154 60 155 74Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M72 66 H92\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+ },
+ "fichas": [
+  {
+   "id": "dc-consciencia-negra-1",
+   "colecao": "Datas comemorativas",
+   "faixa": "Consciência Negra · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Zumbi e o Quilombo dos Palmares",
+   "resumo": "Ler um texto curto sobre Zumbi dos Palmares e responder.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF35LP03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "consciencia-quilombo",
+      "consciencia-berimbau",
+      "consciencia-abayomi"
+     ]
+    },
+    {
+     "t": "texto",
+     "titulo": "Leia o texto",
+     "paragrafos": [
+      "Em 20 de novembro, o Brasil comemora o Dia Nacional de Zumbi e da Consciência Negra. É um dia para lembrar a história do povo negro e valorizar a sua cultura, que faz parte da vida de todos nós.",
+      "Zumbi foi um líder do Quilombo dos Palmares, que ficava na Serra da Barriga, onde hoje é o estado de Alagoas. Quilombo era um lugar onde viviam pessoas que tinham fugido da escravidão. Zumbi morreu em 20 de novembro de 1695, e por isso a data foi escolhida.",
+      "A cultura afro-brasileira está na música, na dança, nas comidas, nas histórias e até nas palavras que usamos. É um dia para aprender, respeitar e combater o preconceito."
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Em que dia se comemora o Dia Nacional de Zumbi e da Consciência Negra?",
+     "alternativas": [
+      "20 de novembro",
+      "15 de novembro",
+      "7 de setembro",
+      "12 de outubro"
+     ],
+     "correta": 0,
+     "fig": "consciencia-abayomi"
+    },
+    {
+     "t": "questao",
+     "enunciado": "O que era um quilombo, segundo o texto?",
+     "alternativas": [
+      "Um lugar onde viviam pessoas que fugiram da escravidão",
+      "Uma festa de rua",
+      "Um tipo de comida",
+      "Uma escola antiga"
+     ],
+     "correta": 0,
+     "fig": "consciencia-quilombo"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva duas coisas da vida de hoje que têm influência da cultura afro-brasileira.",
+     "linha": true,
+     "resposta": "Música, dança, comidas, histórias ou palavras."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Qual é a ideia principal do texto?",
+     "alternativas": [
+      "Zumbi viveu na Europa",
+      "A data lembra Zumbi e valoriza a cultura e a história do povo negro",
+      "O quilombo ficava no mar",
+      "A data é só para os adultos"
+     ],
+     "correta": 1
+    },
+    {
+     "t": "questao",
+     "enunciado": "Por que é importante respeitar todas as pessoas, sem preconceito? Explique com suas palavras.",
+     "linhas": 3,
+     "resposta": "Resposta pessoal: todas as pessoas merecem respeito e os mesmos direitos."
+    },
+    {
+     "t": "colorir",
+     "nome": "consciencia-quilombo",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte a casa do quilombo com as cores que quiser."
+    }
+   ]
+  },
+  {
+   "id": "dc-consciencia-negra-2",
+   "colecao": "Datas comemorativas",
+   "faixa": "Consciência Negra · 1º ao 3º ano",
+   "serie": "1º ao 3º ano",
+   "titulo": "Caça-palavras da cultura afro-brasileira",
+   "resumo": "Encontrar palavras da data e ligar cada uma ao seu significado.",
+   "materia": "Português",
+   "bncc": [
+    "EF12LP01",
+    "EF15AR24"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "consciencia-berimbau",
+      "consciencia-atabaque",
+      "consciencia-abayomi"
+     ]
+    },
+    {
+     "t": "cacapalavras",
+     "titulo": "Caça-palavras",
+     "enunciado": "Encontre as palavras escondidas e pinte cada uma.",
+     "palavras": [
+      "ZUMBI",
+      "PALMARES",
+      "QUILOMBO",
+      "CAPOEIRA",
+      "BERIMBAU",
+      "RESPEITO",
+      "LIBERDADE"
+     ],
+     "tamanho": 11
+    },
+    {
+     "t": "ligar",
+     "titulo": "Ligue",
+     "enunciado": "Ligue cada palavra ao que ela é.",
+     "esquerda": [
+      "Berimbau",
+      "Atabaque",
+      "Capoeira",
+      "Abayomi"
+     ],
+     "direita": [
+      "Tambor alto que se toca com as mãos",
+      "Boneca de pano feita com nós",
+      "Instrumento com arco e cabaça",
+      "Luta e dança com música"
+     ],
+     "pares": [
+      "Instrumento com arco e cabaça",
+      "Tambor alto que se toca com as mãos",
+      "Luta e dança com música",
+      "Boneca de pano feita com nós"
+     ]
+    },
+    {
+     "t": "colorir",
+     "nome": "consciencia-berimbau",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que quiser."
+    }
+   ]
+  },
+  {
+   "id": "dc-consciencia-negra-3",
+   "colecao": "Datas comemorativas",
+   "faixa": "Consciência Negra · 2º ao 5º ano",
+   "serie": "2º ao 5º ano",
+   "titulo": "Cruzadinha da Consciência Negra",
+   "resumo": "Descobrir palavras da data a partir das dicas.",
+   "materia": "Português",
+   "bncc": [
+    "EF15LP03",
+    "EF15AR25"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "consciencia-atabaque",
+      "consciencia-berimbau",
+      "consciencia-abayomi"
+     ]
+    },
+    {
+     "t": "cruzadinha",
+     "titulo": "Cruzadinha",
+     "enunciado": "Leia a dica e escreva uma letra em cada quadradinho.",
+     "itens": [
+      {
+       "dica": "Líder do Quilombo dos Palmares",
+       "resposta": "ZUMBI"
+      },
+      {
+       "dica": "Lugar onde viviam pessoas que fugiram da escravidão",
+       "resposta": "QUILOMBO"
+      },
+      {
+       "dica": "Instrumento de um arco com cabaça, usado na capoeira",
+       "resposta": "BERIMBAU"
+      },
+      {
+       "dica": "Tratar bem todas as pessoas, sem preconceito",
+       "resposta": "RESPEITO"
+      },
+      {
+       "dica": "Luta e dança com música, nascida no Brasil",
+       "resposta": "CAPOEIRA"
+      },
+      {
+       "dica": "Tambor alto, tocado com as mãos",
+       "resposta": "ATABAQUE"
+      }
+     ]
+    },
+    {
+     "t": "dica",
+     "titulo": "Você sabia?",
+     "texto": "Muitas palavras que falamos todo dia vêm de línguas africanas, como caçula, cafuné e fubá."
+    },
+    {
+     "t": "questao",
+     "enunciado": "Escreva um verso curto sobre respeito e amizade, com uma rima.",
+     "linhas": 4,
+     "resposta": "Resposta pessoal, com pelo menos uma rima."
+    },
+    {
+     "t": "colorir",
+     "nome": "consciencia-atabaque",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o tambor com cores bem alegres."
+    }
+   ]
+  },
+  {
+   "id": "dc-consciencia-negra-4",
+   "colecao": "Datas comemorativas",
+   "faixa": "Consciência Negra · 2º ao 4º ano",
+   "serie": "2º ao 4º ano",
+   "titulo": "Matemática na roda de música",
+   "resumo": "Resolver problemas de adição e subtração com o tema da cultura afro-brasileira.",
+   "materia": "Matemática",
+   "bncc": [
+    "EF02MA06",
+    "EF03MA06",
+    "EF04MA03"
+   ],
+   "gabarito": true,
+   "blocos": [
+    {
+     "t": "figuras",
+     "nomes": [
+      "consciencia-atabaque",
+      "consciencia-berimbau",
+      "consciencia-abayomi"
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "A biblioteca tem 36 livros de histórias africanas e 24 de histórias afro-brasileiras. Quantos livros são ao todo?",
+     "linha": true,
+     "resposta": "60 livros",
+     "fig": "consciencia-quilombo"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Cada criança fez 4 bonecas abayomi. Quantas bonecas fizeram 7 crianças?",
+     "alternativas": [
+      "11 bonecas",
+      "24 bonecas",
+      "28 bonecas",
+      "32 bonecas"
+     ],
+     "correta": 2,
+     "fig": "consciencia-abayomi"
+    },
+    {
+     "t": "questao",
+     "enunciado": "A roda de música começou às 10h e durou 2 horas. A que horas terminou?",
+     "alternativas": [
+      "11h",
+      "12h",
+      "13h",
+      "14h"
+     ],
+     "correta": 1,
+     "fig": "consciencia-atabaque"
+    },
+    {
+     "t": "questao",
+     "enunciado": "Na festa da escola havia 85 pessoas. Foram embora 39. Quantas ficaram?",
+     "linha": true,
+     "resposta": "46 pessoas",
+     "fig": "consciencia-berimbau"
+    },
+    {
+     "t": "tabela",
+     "titulo": "Instrumentos da roda de música",
+     "cab": [
+      "Instrumento",
+      "Quantidade"
+     ],
+     "linhas": [
+      [
+       "Berimbau",
+       "3"
+      ],
+      [
+       "Atabaque",
+       "2"
+      ],
+      [
+       "Pandeiro",
+       "5"
+      ],
+      [
+       "Agogô",
+       "4"
+      ]
+     ]
+    },
+    {
+     "t": "questao",
+     "enunciado": "Olhe a tabela. Qual instrumento aparece em maior quantidade?",
+     "alternativas": [
+      "Berimbau",
+      "Atabaque",
+      "Pandeiro",
+      "Agogô"
+     ],
+     "correta": 2
+    },
+    {
+     "t": "questao",
+     "enunciado": "Quantos instrumentos tem a roda ao todo, segundo a tabela?",
+     "linha": true,
+     "resposta": "14 instrumentos (3 + 2 + 5 + 4)"
+    },
+    {
+     "t": "colorir",
+     "nome": "consciencia-abayomi",
+     "titulo": "Para colorir",
+     "enunciado": "Pinte o desenho com as cores que quiser."
+    }
+   ]
+  }
+ ]
+}

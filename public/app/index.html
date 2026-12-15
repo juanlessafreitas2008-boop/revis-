@@ -4,6 +4,12 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Revisô · App</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <meta name="theme-color" content="#3d3452" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icones/app-180.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Revisô" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Fraunces:opsz,wght@9..144,400..600&family=IBM+Plex+Mono:wght@400;500&display=swap"
@@ -2310,6 +2316,81 @@
           max-width: 720px;
         }
       }
+      /* banco de questões, meu cabeçalho e tela inicial */
+      .bq-grade { display: grid; gap: 16px; margin-top: 16px; }
+      @media (min-width: 1000px) { .bq-grade { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; } .bq-lado { position: sticky; top: 16px; } }
+      .bq-lista { display: grid; gap: 8px; max-height: 70vh; overflow: auto; padding: 2px; }
+      .bq-q { display: flex; gap: 12px; align-items: flex-start; padding: 12px 14px; border-radius: 20px; border: 1px solid rgba(61, 52, 82, 0.14); background: rgba(255, 255, 255, 0.75); font-size: 0.9rem; cursor: pointer; }
+      .bq-q.on { border-color: var(--ink); background: #fff; box-shadow: 0 0 0 1px var(--ink); }
+      .bq-q input { width: 22px; height: 22px; flex: none; margin-top: 1px; accent-color: #2b1e33; }
+      .bq-en { display: block; overflow-wrap: anywhere; }
+      .bq-alt { margin: 6px 0 0; padding-left: 22px; font-size: 0.84rem; color: var(--ink2); list-style: lower-alpha; }
+      .bq-alt .certa { color: var(--ok); font-weight: 700; }
+      .bq-resp { margin-top: 6px; font-size: 0.82rem; color: var(--ok); font-weight: 600; }
+      .bq-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 8px; }
+      .bq-tags em { font-style: normal; font-family: var(--mono); font-size: 0.66rem; padding: 2px 8px; border-radius: 999px; background: rgba(246, 200, 110, 0.35); }
+      .bq-hab { margin: 8px 0 0; padding: 10px 12px; border-radius: 16px; background: rgba(201, 168, 255, 0.18); font-size: 0.84rem; }
+      .bq-prev { padding: 1.2cm 1cm; max-height: 60vh; overflow: auto; font-size: 10pt; }
+      .cab-modelos { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; margin: 2px 0 8px; }
+      .cab-mod { display: grid; gap: 2px; text-align: left; padding: 12px 14px; min-height: 44px; border-radius: 20px; border: 1px solid rgba(61, 52, 82, 0.14); background: rgba(255, 255, 255, 0.75); color: var(--ink); }
+      .cab-mod small { color: var(--ink2); font-size: 0.76rem; }
+      .cab-mod.on { background: #2b1e33; color: #fff; }
+      .cab-mod.on small { color: rgba(255, 255, 255, 0.75); }
+      .cab-t { width: 100%; border-collapse: collapse; margin-bottom: 8pt; font-size: 10pt; line-height: 1.3; }
+      .cab-t td { border: 1px solid #000; padding: 3pt 6pt; vertical-align: middle; }
+      .cab-t p { margin: 0; text-align: center; }
+      .cab-e { font-weight: 700; text-transform: uppercase; }
+      .cab-r { font-size: 9pt; }
+      .cab-lg { width: 64px; text-align: center; }
+      .cab-lg img { max-width: 56px; max-height: 56px; }
+      .cab-n { width: 72px; text-align: center; font-size: 9pt; }
+      .cab-n i { display: block; height: 40px; border: 1px solid #000; margin-top: 3px; }
+      .cab-sl { text-align: center; font-style: italic; font-size: 10pt; margin: 0; }
+      .cab-al { margin: 6pt 0; }
+      .cab-in { border: 1px solid #000; padding: 3pt 6pt; font-size: 10pt; margin: 0 0 10pt; }
+      .cab-s { border-bottom: 2px solid #000; margin-bottom: 10pt; }
+      .cab-s p:first-child { display: flex; justify-content: space-between; gap: 8px; }
+      .cab-img { display: block; width: 100%; max-height: 160px; object-fit: contain; margin-bottom: 4pt; }
+      .cab-vazio { border: 1px dashed #999; padding: 18px; text-align: center; color: #777; }
+      .cab-atalho { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; text-align: left; margin-top: 14px; min-height: 56px; }
+      .cab-atalho small { display: block; color: var(--ink2); font-size: 0.8rem; }
+      .instalar-c { margin-top: 14px; }
+      .passos-ios { list-style: none; padding: 0; display: grid; gap: 8px; }
+      .passos-ios li { display: flex; gap: 12px; align-items: center; padding: 10px 12px; border-radius: 18px; background: rgba(255, 255, 255, 0.75); font-size: 0.9rem; }
+      .passos-ios span { flex: none; width: 28px; height: 28px; border-radius: 50%; background: #2b1e33; color: #fff; display: grid; place-items: center; font-weight: 700; font-size: 0.85rem; }
+      .ic-comp { width: 16px; height: 18px; vertical-align: -3px; }
+      .apos-prev { margin: 16px 0; }
+      .apos-prev iframe { display: block; width: 100%; height: 380px; border: 0; border-radius: 20px; background: rgba(255, 255, 255, 0.5); }
+      @media (min-width: 1000px) { .apos-prev iframe { height: 440px; } }
+      .plan-grade { display: grid; gap: 12px; margin-top: 8px; }
+      @media (min-width: 700px) { .plan-grade { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+      .plan-b h3 { margin: 0 0 4px; font-size: 1.05rem; }
+      .plan-h { font-family: var(--mono); font-size: 0.66rem; opacity: 0.7; margin: 0 0 4px; }
+      .plan-i { display: flex; justify-content: space-between; gap: 10px; width: 100%; text-align: left; padding: 10px 12px; min-height: 44px; margin-top: 6px; border-radius: 16px; background: rgba(255, 255, 255, 0.75); border: 1px solid rgba(61, 52, 82, 0.1); font-size: 0.86rem; color: var(--ink); }
+      .plan-av { background: rgba(201, 168, 255, 0.25); font-weight: 600; }
+      .plan-vazio { font-size: 0.8rem; color: var(--ink2); margin: 4px 0 0; }
+      .datas-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+      .data-c { display: grid; gap: 2px; text-align: left; padding: 14px; min-height: 92px; color: var(--ink); }
+      .data-c small { font-family: var(--mono); font-size: 0.66rem; opacity: 0.7; text-transform: uppercase; }
+      .data-c em { font-style: normal; font-size: 0.78rem; color: var(--ink2); }
+      .data-off { opacity: 0.55; }
+      .data-topo { display: flex; gap: 14px; align-items: center; margin: 12px 0; }
+      .data-fig svg, .ft-fig svg { width: 120px; height: auto; display: block; }
+      .ft-fig { margin: 8px 0; }
+      .ft-caca { overflow-x: auto; margin: 6px 0; }
+      .ft-caca table { border-collapse: collapse; background: #fff; }
+      .ft-caca td { width: 26px; height: 26px; text-align: center; font-weight: 800; font-size: 0.82rem; border: 1px solid #d7d2e2; }
+      .ft-cx { display: inline-flex; gap: 2px; vertical-align: middle; }
+      .ft-cx i { width: 16px; height: 16px; border: 1px solid var(--ink); border-radius: 3px; background: #fff; }
+      .ft-ligar { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+      .ft-ligar ul { list-style: none; padding: 0; display: grid; gap: 6px; }
+      .ft-ligar li { padding: 8px 10px; border-radius: 12px; background: #fff; border: 1px solid #e3dcea; font-size: 0.86rem; }
+      .ft-figs { display: flex; justify-content: space-around; align-items: center; gap: 8px; margin: 6px 0 10px; }
+      .ft-figs svg { width: 30%; max-width: 130px; height: auto; }
+      .ft-colorir { background: #fff; border: 1.5px dashed #b9b2c9; border-radius: 16px; padding: 12px; text-align: center; margin: 6px 0 12px; }
+      .ft-colorir svg { width: 100%; max-width: 360px; height: auto; }
+      .ft-qfig { float: right; margin: 0 0 6px 10px; }
+      .ft-qfig svg { width: 70px; height: auto; display: block; }
     </style>
   </head>
   <body>
@@ -3620,8 +3701,8 @@
         /* ===== questionário do primeiro acesso ===== */
         function telaQuestionario() {
           const q = (V.q = V.q || { passo: 1, papel: S.user.papel || "", nome: S.user.nome || "", idade: S.user.idade || "", filho: "", serie: "3º ano", escola: (S.prof && S.prof.escola) || "" });
-          const tot = 3;
-          const pontos = `<div class="q-pontos" aria-label="Passo ${q.passo} de ${tot}">${[1, 2, 3].map((i) => `<i class="${i < q.passo ? "ok" : i === q.passo ? "on" : ""}"></i>`).join("")}</div>`;
+          const tot = instalado() ? 3 : 4;
+          const pontos = `<div class="q-pontos" aria-label="Passo ${q.passo} de ${tot}">${[1, 2, 3, 4].slice(0, tot).map((i) => `<i class="${i < q.passo ? "ok" : i === q.passo ? "on" : ""}"></i>`).join("")}</div>`;
           let tit, sub, corpo;
           if (q.passo === 1) {
             tit = "Quem é você?";
@@ -3633,6 +3714,10 @@
             sub = "É assim que a Nuvi vai te chamar.";
             corpo = `<form id="f-q2" class="lg-form" novalidate>${campo("q-nome", "Nome completo", "text", "Ex.: Juan Lessa", `autocomplete="name" value="${esc(q.nome)}"`, 0)}${campo("q-idade", "Idade", "number", "Ex.: 34", `inputmode="numeric" min="12" max="100" value="${esc(String(q.idade || ""))}"`, 1)}
  <div class="q-nav" style="--i:2"><button type="button" class="btn2" data-qvolta>Voltar</button><button class="btn lg-btn" type="submit">Continuar</button></div></form>`;
+          } else if (q.passo === 4) {
+            tit = "Coloque a Revisô na sua tela inicial";
+            sub = "Ela abre como um app, sem loja e sem ocupar espaço. Fica mais fácil para você abrir.";
+            corpo = `<div class="lg-form"><div style="--i:0">${blocoInstalar()}</div><div class="q-nav" style="--i:1"><button type="button" class="btn2" data-qvolta>Voltar</button><button type="button" class="btn lg-btn" data-qfim>${plataforma() === "ios" ? "Pronto" : "Agora não"}</button></div></div>`;
           } else if (q.passo === 3 && q.papel === "familia") {
             tit = "Quem vai estudar?";
             sub = "Pode adicionar mais filhos depois, no Perfil.";
@@ -3650,6 +3735,11 @@
           return `<div class="lg" data-modo="questionario">
  <div class="lg-topo">${nuviViva(96)}${pontos}<h1 class="serif" id="lg-tit">${tit}</h1><p id="lg-sub">${sub}</p></div>
  <div class="lg-cartao" id="lg-cartao"><div class="lg-corpo anima" id="lg-corpo">${corpo}</div></div></div>`;
+        }
+        function seguirParaInstalar() {
+          if (instalado()) return concluirQuestionario();
+          V.q.passo = 4;
+          render();
         }
         function concluirQuestionario() {
           const q = V.q;
@@ -3847,7 +3937,7 @@
  <div class="amarelo" style="display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:end"><svg width="64" height="64" style="opacity:.85"><use href="#nuvi"/></svg><div>${barrasSemana(f.porDia, "Progresso diário")}</div></div>`
      : ""
  }
- ${cartaoPlano()}${botaoModo()}
+ ${cartaoInstalar()}${cartaoPlano()}${botaoModo()}
  <h3 class="tit" style="margin-top:20px">Filhos</h3>
  <div class="filhos">${S.filhos.map((x) => `<div class="vidro filho-l ${x.id === f?.id ? "ativo" : ""}"><span class="filho-l__av">${nuvi(40)}</span><div class="filho-l__t"><b>${esc(x.nome)}</b><small>${esc(x.serie)} · 🔥 ${seq(x.dias)} dias</small></div><div class="filho-l__a"><button class="chip troca" data-id="${x.id}">${x.id === f?.id ? "ativo" : "usar"}</button><button class="chip apagar-filho" data-id="${x.id}" aria-label="Remover ${esc(x.nome)}">✕</button></div></div>`).join("")}</div>
  <div class="vidro"><b>Adicionar filho</b><span class="l" style="margin-top:10px">Nome ou apelido</span><input class="inp" id="f-nome"><span class="l">Série</span><select class="inp" id="f-serie">${SERIES.map((s) => `<option>${s}</option>`).join("")}</select><button class="btn" id="add-filho">Salvar</button></div>`;
@@ -3959,19 +4049,21 @@
           else if (t === "ler") c = telaLer();
           else if (t === "materiais") c = telaMateriais();
           else if (t === "perfil") c = perfilProf();
+          else if (t === "cabecalho") c = telaCabecalho();
           else if (t === "config") c = telaConfig();
           else c = hojeProf();
           return `<div class="casca">${lado(NAV_P)}<main class="meio">${c}</main>${dirProf()}${trilhoProf()}</div>${navInferior(NAV_P)}`;
         }
         const TIPOS = [
           ["Prova", "📝"],
+          ["Banco de questões", "🎯"],
           ["Lista de exercícios", "📋"],
           ["Plano de aula", "🗓️"],
           ["Apostila", "📘"],
           ["Roteiro de trabalho", "🔎"],
         ];
         const matsProf = () => S.materiais.filter((m) => m.prof);
-        const COR_TIPO = { Prova: "#c9a8ff", "Lista de exercícios": "#f6c86e", "Plano de aula": "#94dbe3", Apostila: "#ff9ecf", "Roteiro de trabalho": "#f5b47c" };
+        const COR_TIPO = { Prova: "#c9a8ff", "Banco de questões": "#ff9e8a", "Lista de exercícios": "#f6c86e", "Plano de aula": "#94dbe3", Apostila: "#ff9ecf", "Roteiro de trabalho": "#f5b47c" };
         const icTipo = (t) => (TIPOS.find((x) => x[0] === t) || ["", "📄"])[1];
         const DIAS_C = ["DOM", "SEG", "TER", "QUA", "QUI", "SEX", "SÁB"],
           MESES_C = ["JAN", "FEV", "MAR", "ABR", "MAI", "JUN", "JUL", "AGO", "SET", "OUT", "NOV", "DEZ"];
@@ -4011,7 +4103,7 @@
    )
    .join("")}</div></div>
  <div class="secao"><h3>Criar</h3><small>tudo no padrão ABNT</small></div>
- <div class="fileira" style="grid-template-columns:repeat(5,minmax(0,1fr))">${TIPOS.map(([t, e], i) => `<button class="tile tipo-rapido ${i === 0 ? "ativo" : ""}" data-t="${t}" style="background:${["linear-gradient(160deg,#ff9e8a,#c75b8a)", "linear-gradient(160deg,#6b5a86,#3d3452)", "linear-gradient(160deg,#f6c86e,#c9864e)", "linear-gradient(160deg,#7fcbd6,#4e8a9c)", "linear-gradient(160deg,#c9a8ff,#7b5fb0)"][i]}"><span class="em">${e}</span><b>${t}</b><small>BNCC + ABNT</small></button>`).join("")}</div>
+ <div class="fileira" style="grid-template-columns:repeat(6,minmax(0,1fr))">${TIPOS.map(([t, e], i) => `<button class="tile tipo-rapido ${i === 0 ? "ativo" : ""}" data-t="${t}" style="background:${["linear-gradient(160deg,#ff9e8a,#c75b8a)", "linear-gradient(160deg,#f5b47c,#c75b8a)", "linear-gradient(160deg,#6b5a86,#3d3452)", "linear-gradient(160deg,#f6c86e,#c9864e)", "linear-gradient(160deg,#7fcbd6,#4e8a9c)", "linear-gradient(160deg,#c9a8ff,#7b5fb0)"][i]}"><span class="em">${e}</span><b>${t}</b><small>BNCC + ABNT</small></button>`).join("")}</div>
  <div class="secao"><h3>Últimos materiais</h3></div>${
    matsProf()
      .slice(-3)
@@ -4104,14 +4196,201 @@
           if ((p.exFotos || []).length) ls.push("As imagens anexas são um exemplo do professor: siga o mesmo modelo, com conteúdo novo.");
           return ls.filter(Boolean).join(" ");
         }
+        /* ===== Meu cabeçalho (Perfil): vale para provas, listas e materiais ABNT; sem modelo, fica o de sempre ===== */
+        const MODELOS_CAB = [
+          ["", "Padrão Revisô", "O cabeçalho de sempre"],
+          ["abnt", "ABNT clássico", "Planos de aula e materiais"],
+          ["prova", "Prova com nota", "Logo, nota e instruções"],
+          ["simples", "Atividade simples", "Listas e tarefas de casa"],
+          ["imagem", "Imagem da escola", "O cabeçalho oficial da escola"],
+        ];
+        function cabProf() {
+          S.prof = S.prof || { escola: "", dias: [], porDia: {} };
+          const c = (S.prof.cab = S.prof.cab || {});
+          c.linhas = c.linhas || { nome: true, numero: false, data: true, nota: true };
+          return c;
+        }
+        function cabTela(d) {
+          const c = cabProf(),
+            L = c.linhas,
+            aluno = /Prova|Lista/.test(d.tipo || "");
+          const escola = esc(S.prof.escola || "NOME DA ESCOLA"),
+            prof = esc(S.prof.nome || S.user.nome);
+          const la = [];
+          if (aluno) {
+            if (L.nome !== false) la.push("Nome: ______________________________");
+            if (L.numero) la.push("Nº: _____");
+            if (L.data !== false) la.push("Data: ___/___/____");
+          }
+          const al = la.length ? `<p class="cab-al">${la.join("&nbsp;&nbsp;&nbsp;")}</p>` : "";
+          const turma = [c.turma, c.turno, c.periodo].filter(Boolean).join(" · ");
+          const sl = c.slogan ? `<p class="cab-sl">${esc(c.slogan)}</p>` : "";
+          const ins = aluno && c.instrucoes ? `<p class="cab-in"><b>Instruções:</b> ${esc(c.instrucoes)}</p>` : "";
+          if (c.modelo === "imagem") return `${c.imagem ? `<img class="cab-img" src="${c.imagem}" alt="">` : '<p class="cab-vazio">Envie a imagem do cabeçalho da escola</p>'}${al}${ins}`;
+          if (c.modelo === "simples") return `<div class="cab-s"><p><b>${escola}</b><span>${esc(turma || d.serie || "")}</span></p>${al}</div>${ins}`;
+          if (c.modelo === "prova")
+            return `<table class="cab-t"><tr><td class="cab-lg">${c.logo ? `<img src="${c.logo}" alt="">` : ""}</td><td><p class="cab-e">${escola}</p>${sl}${c.rede ? `<p class="cab-r">${esc(c.rede)}</p>` : ""}<p class="cab-r">Prof.(a) ${prof} · ${esc(d.materia || "")}${turma ? " · " + esc(turma) : ""}</p></td>${aluno && L.nota !== false ? '<td class="cab-n">NOTA<i></i></td>' : ""}</tr>${la.length ? `<tr><td colspan="3">${la.join("&nbsp;&nbsp;&nbsp;")}</td></tr>` : ""}</table>${ins}`;
+          return `<h4>${escola}</h4>${sl}<table class="cab-t"><tr><td>Professor(a): ${prof}</td><td>Componente: ${esc(d.materia || "")}</td></tr><tr><td>Ano/série: ${esc(d.serie || "")}</td><td>${turma ? "Turma: " + esc(turma) : "Tipo: " + esc(d.tipo || "")}</td></tr></table>${al}${ins}`;
+        }
+        const CSS_CAB_WORD =
+          ".cab-t{border-collapse:collapse;width:100%;margin-bottom:8pt}.cab-t td{border:1px solid #000;padding:3pt 6pt;font-size:10pt}.cab-t p{margin:0;text-align:center}.cab-e{font-weight:bold;text-transform:uppercase}.cab-lg img{max-width:60px;max-height:60px}.cab-n{width:70px;text-align:center}.cab-sl{text-align:center;font-style:italic}.cab-in{border:1px solid #000;padding:3pt 6pt;font-size:10pt}.cab-img{max-width:100%}";
+        function prevCab() {
+          const d = { tipo: "Prova", materia: S.prof.materia || "Matemática", serie: S.prof.serie || "5º ano", titulo: "Avaliação de exemplo" };
+          return `${cabTela(d)}<h4 style="margin:12pt 0">AVALIAÇÃO DE EXEMPLO</h4><p><b>1.</b> Qual é o resultado de 25 + 17?</p><p style="margin-left:1cm">(a) 32<br>(b) 42<br>(c) 52<br>(d) 43</p>`;
+        }
+        function telaCabecalho() {
+          const c = cabProf(),
+            L = c.linhas;
+          const campo = (k, n, v, ph) => `<div><span class="l">${n}</span><input class="inp" data-cabc="${k}" value="${esc(v || "")}" placeholder="${ph}"></div>`;
+          const img = c.modelo === "imagem" ? ["imagem", "Imagem do cabeçalho da escola", c.imagem] : ["logo", "Logo ou brasão da escola", c.logo];
+          return `<div class="topo2"><div><h2 class="tit">Meu cabeçalho</h2><p class="sub">Vale para todas as provas, listas e materiais no padrão ABNT. Pode mudar quando quiser.</p></div><button class="bolinha" data-ir="perfil" aria-label="Voltar ao perfil">✦</button></div>
+ <div class="folha2 formulario" style="margin-top:14px"><span class="l">Modelo</span><div class="cab-modelos">${MODELOS_CAB.map(([k, n, x]) => `<button type="button" class="cab-mod ${(c.modelo || "") === k ? "on" : ""}" data-cabmod="${k}" aria-pressed="${(c.modelo || "") === k}"><b>${n}</b><small>${x}</small></button>`).join("")}</div>
+ ${
+   c.modelo
+     ? `<div class="grade2">${campo("escola", "Escola", S.prof.escola, "Ex.: Escola Municipal Sol Nascente")}${campo("slogan", "Slogan ou lema", c.slogan, "Ex.: Aprender juntos")}</div>
+ <div class="grade2">${campo("rede", "Rede e cidade", c.rede, "Ex.: Rede Municipal · Camaçari/BA")}${campo("turma", "Turma", c.turma, "Ex.: 5º ano A")}</div>
+ <div class="grade2">${campo("turno", "Turno", c.turno, "Ex.: Matutino")}${campo("periodo", "Bimestre ou trimestre", c.periodo, "Ex.: 1º bimestre")}</div>
+ <span class="l">Instruções da prova</span><textarea class="inp" data-cabc="instrucoes" rows="2" placeholder="Ex.: Leia com atenção. Use caneta azul ou preta.">${esc(c.instrucoes || "")}</textarea>
+ ${c.modelo === "abnt" || c.modelo === "simples" ? "" : `<span class="l">${img[1]}</span><label class="foto-ex"><input type="file" id="cab-img" data-campo="${img[0]}" accept="image/png,image/jpeg,image/webp" hidden>${img[2] ? "Trocar a imagem" : "Escolher imagem"}</label>${img[2] ? '<button type="button" class="chip" id="cab-img-tira" style="margin-left:6px">tirar</button>' : ""}`}
+ <span class="l">Linhas para o aluno</span><div class="pilulas">${[["nome", "Nome"], ["numero", "Nº"], ["data", "Data"], ["nota", "Nota"]].map(([k, n]) => `<button type="button" class="pil ${L[k] !== false && (k !== "numero" || L[k]) ? "on" : ""}" data-cabl="${k}">${n}</button>`).join("")}</div>`
+     : '<p class="sub" style="margin-top:8px">O padrão Revisô usa o nome da escola e o seu nome. Escolha outro modelo para personalizar.</p>'
+ }</div>
+ <p class="mono dica-ed" style="margin-top:14px">Prévia</p><div class="folha" id="cab-prev" style="padding:2cm 1.6cm;max-width:820px">${prevCab()}</div>`;
+        }
+        function reduzirImg(arq, max, tipo, ok) {
+          const r = new FileReader();
+          r.onload = () => {
+            const im = new Image();
+            im.onload = () => {
+              const k = Math.min(1, max / Math.max(im.width, im.height));
+              const cv = document.createElement("canvas");
+              cv.width = Math.round(im.width * k);
+              cv.height = Math.round(im.height * k);
+              const cx = cv.getContext("2d");
+              if (tipo === "image/jpeg") {
+                cx.fillStyle = "#fff";
+                cx.fillRect(0, 0, cv.width, cv.height);
+              }
+              cx.drawImage(im, 0, 0, cv.width, cv.height);
+              ok(cv.toDataURL(tipo, 0.85));
+            };
+            im.onerror = () => aviso("Não deu para abrir essa imagem.");
+            im.src = r.result;
+          };
+          r.readAsDataURL(arq);
+        }
+
+        /* ===== Banco de questões (Criar): as questões do Kit, para montar a prova sem gastar geração ===== */
+        const BQ = {};
+        const respostaDe = (q) => ((q.alternativas || []).length && q.correta != null && q.alternativas[q.correta] != null ? `(${"abcde"[q.correta]}) ${q.alternativas[q.correta]}` : q.resposta || "Resposta pessoal.");
+        function bqDe(itens) {
+          const out = [];
+          itens.forEach((a) =>
+            (a.blocos || []).forEach((b, j) => {
+              if (b.t === "questao") out.push({ k: a.id + "-" + j, assunto: a.titulo, bncc: a.bncc || [], q: b });
+            }),
+          );
+          return out;
+        }
+        function telaBanco(p) {
+          if (!KIT) {
+            pegarJSON("atividades/indice.json", (j) => (KIT = j));
+            return carregando("Abrindo o banco de questões…");
+          }
+          if (KIT.erro || !(KIT.series || []).length) {
+            KIT = null;
+            return erroCarga("o banco de questões");
+          }
+          const b = V.bq || (V.bq = { serie: p.serie, materia: p.materia, assunto: "", hab: "", busca: "", resp: true, sel: [] });
+          const ser = KIT.series.find((x) => x.serie === b.serie) || KIT.series[0];
+          b.serie = ser.serie;
+          const mats = Object.keys(ser.materias);
+          if (!mats.includes(b.materia)) b.materia = mats[0];
+          const total = KIT.series.reduce((a, x) => a + (x.questoes || 0), 0);
+          const filtros = `<div class="grade2"><div><span class="l">Série</span><select class="inp" id="bq-serie">${KIT.series.map((x) => `<option ${x.serie === b.serie ? "selected" : ""}>${esc(x.serie)}</option>`).join("")}</select></div><div><span class="l">Matéria</span><select class="inp" id="bq-mat">${mats.map((m) => `<option ${m === b.materia ? "selected" : ""}>${esc(m)}</option>`).join("")}</select></div></div>`;
+          const cab = `<div class="painel-cor" style="--c:${COR_TIPO["Banco de questões"]}"><span class="ic">🎯</span><small class="mono" style="font-size:.68rem;letter-spacing:.08em">BANCO DE QUESTÕES</small><h3>Monte a prova com questões prontas</h3><p>${total ? total.toLocaleString("pt-BR") + " questões" : "Questões"} do Kit, com gabarito e habilidade da BNCC. Não conta como geração.</p></div><div class="folha2 formulario">${filtros}`;
+          if (!KITS[ser.slug]) {
+            pegarJSON(`atividades/${ser.slug}.json`, (j) => (KITS[ser.slug] = j));
+            return cab + carregando("Abrindo as questões do " + ser.serie + "…") + "</div>";
+          }
+          if (KITS[ser.slug].erro) {
+            delete KITS[ser.slug];
+            return cab + erroCarga("as questões desta série") + "</div>";
+          }
+          const m = (KITS[ser.slug].itens.find((i) => i.materia === b.materia) || {}).m;
+          const chave = ser.slug + "/" + m;
+          if (!BQ[chave]) {
+            pegarJSON(`atividades/${chave}.json`, (j) => (BQ[chave] = j.erro ? j : bqDe(j.itens || [])));
+            return cab + carregando("Abrindo as questões de " + b.materia + "…") + "</div>";
+          }
+          if (BQ[chave].erro) {
+            delete BQ[chave];
+            delete PEGANDO[`atividades/${chave}.json`];
+            return cab + erroCarga("as questões desta matéria") + "</div>";
+          }
+          const todas = BQ[chave];
+          V.bqTodas = todas;
+          const assuntos = [...new Set(todas.map((x) => x.assunto))];
+          if (b.assunto && !assuntos.includes(b.assunto)) b.assunto = "";
+          const cods = [...new Set(todas.flatMap((x) => x.bncc))].sort();
+          if (b.hab && !cods.includes(b.hab)) b.hab = "";
+          const desc = (c) => ((BNCC || []).find((h) => h.c === c) || {}).d || "";
+          const t = nrmB(b.busca);
+          const lista = todas.filter((x) => (!b.assunto || x.assunto === b.assunto) && (!b.hab || x.bncc.includes(b.hab)) && (!t || nrmB(x.q.enunciado).includes(t)));
+          const sel = b.sel.map((k) => todas.find((x) => x.k === k)).filter(Boolean);
+          b.sel = sel.map((x) => x.k);
+          const dh = b.hab && desc(b.hab);
+          const item = (x) => {
+            const q = x.q,
+              on = b.sel.includes(x.k);
+            const alts = (q.alternativas || []).length ? `<ol class="bq-alt">${q.alternativas.map((a, j) => `<li class="${b.resp && j === q.correta ? "certa" : ""}">${esc(a)}</li>`).join("")}</ol>` : (q.itens || []).length ? `<ul class="bq-alt">${q.itens.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>` : "";
+            const resp = b.resp && !(q.alternativas || []).length ? `<p class="bq-resp">Resposta: ${esc(respostaDe(q))}</p>` : "";
+            return `<label class="bq-q ${on ? "on" : ""}"><input type="checkbox" data-bq="${esc(x.k)}" ${on ? "checked" : ""}><span><span class="bq-en">${esc(q.enunciado)}</span>${alts}${resp}<span class="bq-tags">${x.bncc.map((c) => `<em>${esc(c)}</em>`).join("")}<em>${esc(x.assunto)}</em></span></span></label>`;
+          };
+          return `${cab}<span class="l">Assunto · a habilidade entra sozinha</span><select class="inp" id="bq-assunto"><option value="">Todos os assuntos</option>${assuntos.map((a) => `<option ${a === b.assunto ? "selected" : ""}>${esc(a)}</option>`).join("")}</select>
+ <span class="l">Habilidade da BNCC</span><select class="inp" id="bq-hab"><option value="">Sem filtro de habilidade</option>${cods.map((c) => `<option value="${esc(c)}" ${c === b.hab ? "selected" : ""}>${esc(c)}${desc(c) ? " · " + esc(desc(c).slice(0, 60)) + "…" : ""}</option>`).join("")}</select>
+ ${dh ? `<p class="bq-hab"><b>${esc(b.hab)}</b> ${esc(dh)}</p>` : ""}
+ <span class="l">Palavra</span><input class="inp" id="bq-busca" type="search" value="${esc(b.busca)}" placeholder="Ex.: fração, verbo, mapa">
+ <div class="pilulas" style="margin-top:12px"><button type="button" class="pil ${b.resp ? "on" : ""}" id="bq-resp" aria-pressed="${b.resp}">Mostrar respostas</button><button type="button" class="pil" id="bq-sortear">Sortear 10</button>${b.sel.length ? '<button type="button" class="pil" id="bq-limpar">Limpar seleção</button>' : ""}</div></div>
+ <div class="bq-grade"><div><div class="grupo-t"><span>${lista.length}</span>${lista.length === 1 ? "questão" : "questões"}</div><div class="bq-lista">${lista.slice(0, 150).map(item).join("") || '<div class="vidro vazio"><p>Nenhuma questão com esses filtros.</p></div>'}</div>${lista.length > 150 ? '<p class="mono" style="font-size:.7rem;opacity:.7;margin-top:8px">Mostrando 150. Use o assunto ou a habilidade para achar as outras.</p>' : ""}</div>
+ <div class="bq-lado"><div class="grupo-t"><span>${sel.length}</span>na prova</div><div class="folha bq-prev">${sel.length ? cabTela({ tipo: "Prova", materia: b.materia, serie: b.serie }) + `<h4 style="margin:10pt 0">AVALIAÇÃO DE ${esc(b.materia.toUpperCase())}</h4>` + sel.map((x, i) => `<p><b>${i + 1}.</b> ${esc(x.q.enunciado)}</p>${(x.q.alternativas || []).length ? `<p style="margin-left:1cm">${x.q.alternativas.map((a, j) => `(${"abcde"[j]}) ${esc(a)}`).join("<br>")}</p>` : ""}`).join("") : '<p style="text-align:center;opacity:.6">Marque as questões para montar a prova.</p>'}</div>
+ <button class="btn" id="bq-montar" ${sel.length ? "" : "disabled"} style="margin-top:12px">Montar prova com ${sel.length} ${sel.length === 1 ? "questão" : "questões"}</button><p class="mono" style="font-size:.68rem;opacity:.7;margin-top:6px">Depois você edita, baixa em Word ou PDF com gabarito, e ela fica salva em Meus.</p></div></div>`;
+        }
+
+        /* ===== Revisô na tela inicial (app instalável) ===== */
+        let PEDIDO_INSTALAR = null;
+        addEventListener("beforeinstallprompt", (e) => {
+          e.preventDefault();
+          PEDIDO_INSTALAR = e;
+        });
+        addEventListener("appinstalled", () => (PEDIDO_INSTALAR = null));
+        const instalado = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+        const plataforma = () => (/iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1) ? "ios" : /Android/.test(navigator.userAgent) ? "android" : "pc");
+        if ("serviceWorker" in navigator && location.protocol === "https:") addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+        const IC_COMPART = '<svg class="ic-comp" viewBox="0 0 18 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M9 13V2M5 5l4-4 4 4"/><path d="M5 8H2v11h14V8h-3"/></svg>';
+        function blocoInstalar() {
+          const pl = plataforma();
+          if (pl === "ios") {
+            const safari = /CriOS|FxiOS|EdgiOS|Instagram|FBAN|FBAV/.test(navigator.userAgent);
+            return `${safari ? '<p class="aviso" style="margin:0 0 10px">Abra este link no Safari: no iPhone, só dá para adicionar à tela inicial por lá.</p>' : ""}<ol class="passos-ios"><li><span>1</span><p>Toque em ${IC_COMPART} <b>Compartilhar</b>, na barra do Safari</p></li><li><span>2</span><p>Role e toque em <b>Adicionar à Tela de Início</b></p></li><li><span>3</span><p>Toque em <b>Adicionar</b>, no canto de cima</p></li></ol>`;
+          }
+          if (PEDIDO_INSTALAR) return `<button type="button" class="btn" id="instalar">${pl === "pc" ? "Instalar no computador" : "Adicionar à tela inicial"}</button>`;
+          return `<p class="sub" style="margin:0">${pl === "pc" ? "No Chrome ou no Edge, clique no ícone de instalar na barra de endereço, ou no menu ⋮ → Instalar Revisô." : "No menu do navegador (⋮), toque em <b>Adicionar à tela inicial</b> ou <b>Instalar app</b>."}</p>`;
+        }
+        function cartaoInstalar() {
+          if (instalado()) return "";
+          return `<div class="vidro instalar-c"><b>Revisô na tela inicial</b><p class="sub" style="margin:4px 0 10px">Abre como um app, sem loja e sem ocupar espaço.</p>${V.instAberto ? blocoInstalar() : '<button type="button" class="btn2" id="inst-abrir" style="margin:0">Adicionar agora</button>'}</div>`;
+        }
         function telaCriar() {
           if (!BNCC) carregarBNCC().then(() => V.tela === "criar" && render());
           const p = V.p || (V.p = { tipo: "Prova", n: 10, serie: "5º ano", materia: "Ciências" });
           const op = opcoesDe(p);
           const resumo = [p.serie, p.materia, op.nivel || op.duracao || op.modo, COM_QUESTOES.includes(p.tipo) ? `${p.n || 10} questões` : op.capitulos ? `${op.capitulos} capítulos` : ""].filter(Boolean).join(" · ");
-          return `<div class="topo2"><div><h2 class="tit">Criar material</h2><p class="sub">Pela BNCC, no padrão ABNT. Você ajusta depois.</p></div><button class="bolinha" data-ir="materiais" aria-label="Meus materiais">📁</button></div>
+          const topoCriar = `<div class="topo2"><div><h2 class="tit">Criar material</h2><p class="sub">Pela BNCC, no padrão ABNT. Você ajusta depois.</p></div><button class="bolinha" data-ir="materiais" aria-label="Meus materiais">📁</button></div>
  ${blocosProf()}
- ${seletor("Tipo de material", esc(p.tipo), icTipo(p.tipo), COR_TIPO[p.tipo], TIPOS.map(([t, e]) => `<button class="sel2__o tipo ${p.tipo === t ? "on" : ""}" data-t="${t}"><span class="sq" style="--c:${COR_TIPO[t]}">${e}</span>${t}</button>`).join(""))}
+ ${seletor("Tipo de material", esc(p.tipo), icTipo(p.tipo), COR_TIPO[p.tipo], TIPOS.map(([t, e]) => `<button class="sel2__o tipo ${p.tipo === t ? "on" : ""}" data-t="${t}"><span class="sq" style="--c:${COR_TIPO[t]}">${e}</span>${t}</button>`).join(""))}`;
+          if (p.tipo === "Banco de questões") return topoCriar + telaBanco(p) + (p.doc ? `<div id="saida-doc">${saidaDoc(p)}</div>` : "");
+          return `${topoCriar}
  <div class="painel-cor" style="--c:${COR_TIPO[p.tipo]}"><span class="ic">${icTipo(p.tipo)}</span><small class="mono" style="font-size:.68rem;letter-spacing:.08em">SEU PEDIDO</small><h3>${esc(p.tipo)}${p.tema ? ": " + esc(p.tema) : ""}</h3><p>${esc(resumo)}</p></div>
  <div class="folha2 formulario"><div class="grade2"><div><span class="l">Série</span><select class="inp" id="p-serie">${SERIES.map((s) => `<option ${s === p.serie ? "selected" : ""}>${s}</option>`).join("")}</select></div><div><span class="l">Matéria</span><select class="inp" id="p-materia">${MATERIAS.map((m) => `<option ${m === p.materia ? "selected" : ""}>${m}</option>`).join("")}</select></div></div>
  <span class="l">Habilidade BNCC (opcional)</span><select class="inp" id="p-hab"><option value="">Deixar a Nuvi escolher pela ideia</option>${(
@@ -4130,7 +4409,10 @@
  <span class="l">Exemplo para seguir (opcional)</span><textarea class="inp" id="p-exemplo" rows="3" placeholder="Cole aqui uma ${esc(p.tipo.toLowerCase())} que você já usa: a Nuvi segue o mesmo modelo, com conteúdo novo">${esc(p.exemplo || "")}</textarea>
  <label class="foto-ex"><input type="file" id="p-exfotos" accept="image/*" multiple hidden>📷 ${(p.exFotos || []).length ? `${p.exFotos.length} foto(s) do exemplo · trocar` : "Ou mande foto do exemplo"}</label>${(p.exFotos || []).length ? '<button type="button" class="chip" id="p-exlimpa" style="margin-left:6px">tirar fotos</button>' : ""}</details>
  ${naNuvem() ? seletorRaciocinio() : ""}<button class="btn" id="p-gerar" ${p.carregando ? "disabled" : ""}>${p.carregando ? "Gerando…" : "Gerar " + esc(p.tipo.toLowerCase())}</button>${p.erro ? `<p style="color:var(--erro);margin-top:10px">${esc(p.erro)}</p>` : ""}</div>
- ${p.carregando ? carregando("Escrevendo no padrão ABNT…") : p.doc ? `${p.doc.base ? `<div class="aviso" style="margin-top:14px">${p.doc.base.tipo === "nova" ? "💡 Ideia nova: nenhuma habilidade da BNCC cadastrada corresponde exatamente. Revise antes de usar." : p.doc.base.tipo === "escolhida" ? "✓ Baseado na habilidade escolhida: " + esc(p.doc.base.codigos.join(", ")) : "✓ Baseado em: " + esc(p.doc.base.codigos.join(", "))}${p.doc.base.removidos?.length ? " · códigos não reconhecidos removidos: " + esc(p.doc.base.removidos.join(", ")) : ""}</div>` : ""}${painelAjuste(p)}<div style="margin:14px 0;max-width:420px"><button class="btn" id="baixar-word">Baixar Word</button>${botoesPDF("prof")}</div><p class="mono dica-ed">✏️ Toque no texto da folha para editar. Fica salvo sozinho.</p><div class="folha editavel" style="padding:3cm 2cm 2cm 3cm;max-width:820px">${htmlABNT(p.doc, true)}</div>` : ""}`;
+ ${p.carregando ? carregando("Escrevendo no padrão ABNT…") : p.doc ? saidaDoc(p) : ""}`;
+        }
+        function saidaDoc(p) {
+          return `${p.doc.base ? `<div class="aviso" style="margin-top:14px">${p.doc.base.tipo === "nova" ? "💡 Ideia nova: nenhuma habilidade da BNCC cadastrada corresponde exatamente. Revise antes de usar." : p.doc.base.tipo === "escolhida" ? "✓ Baseado na habilidade escolhida: " + esc(p.doc.base.codigos.join(", ")) : "✓ Baseado em: " + esc(p.doc.base.codigos.join(", "))}${p.doc.base.removidos?.length ? " · códigos não reconhecidos removidos: " + esc(p.doc.base.removidos.join(", ")) : ""}</div>` : ""}${painelAjuste(p)}<div style="margin:14px 0;max-width:420px"><button class="btn" id="baixar-word">Baixar Word</button>${botoesPDF("prof")}</div><p class="mono dica-ed">✏️ Toque no texto da folha para editar. Fica salvo sozinho.</p><div class="folha editavel" style="padding:3cm 2cm 2cm 3cm;max-width:820px">${htmlABNT(p.doc, true)}</div>`;
         }
         function painelAjuste(p) {
           const qs = p.doc.questoes || [];
@@ -4252,7 +4534,7 @@
               if (b.t === "questao")
                 return (
                   tt(b.titulo) +
-                  `<p class="ft-q"><b>${++n}.</b> ${esc(b.enunciado)}</p>${(b.itens || []).length ? `<ul class="ft-lst">${b.itens.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}${b.alternativas ? `<ol class="ft-alt">${b.alternativas.map((a) => `<li>${esc(a)}</li>`).join("")}</ol>` : ""}${gab ? `<p class="ft-resp"><b>Resposta:</b> ${esc(respTela(b))}</p>` : ""}`
+                  `<p class="ft-q">${b.fig && window.ReviPDF ? `<span class="ft-qfig">${ReviPDF.figura(b.fig)}</span>` : ""}<b>${++n}.</b> ${esc(b.enunciado)}</p>${(b.itens || []).length ? `<ul class="ft-lst">${b.itens.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}${b.alternativas ? `<ol class="ft-alt">${b.alternativas.map((a) => `<li>${esc(a)}</li>`).join("")}</ol>` : ""}${gab ? `<p class="ft-resp"><b>Resposta:</b> ${esc(respTela(b))}</p>` : ""}`
                 );
               if (b.t === "subtitulo") return `<h3 class="ft-sub">${esc(b.texto || b.titulo || "")}</h3>`;
               if (b.t === "tabela")
@@ -4264,6 +4546,15 @@
               if (b.t === "passos") return tt(b.titulo || "Passo a passo") + `<ol class="ft-pas">${its.map((x) => `<li>${esc(x)}</li>`).join("")}</ol>`;
               if (b.t === "lista") return tt(b.titulo) + `<ul class="ft-lst">${its.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
               if (b.t === "dica") return `<div class="ft-dica"><b>${esc(b.titulo || "Para o adulto")}</b><p>${esc(b.texto)}</p></div>`;
+              if (b.t === "figura") return window.ReviPDF ? `<div class="ft-fig">${ReviPDF.figura(b.nome)}</div>` : "";
+              if (b.t === "figuras") return window.ReviPDF ? `<div class="ft-figs">${(b.nomes || []).map((n) => ReviPDF.figura(n)).join("")}</div>` : "";
+              if (b.t === "colorir") return tt(b.titulo || "Para colorir") + `<p class="ft-q">${esc(b.enunciado || "")}</p>` + (window.ReviPDF ? `<div class="ft-colorir">${ReviPDF.figura(b.nome, true)}</div>` : "");
+              if (b.t === "cacapalavras")
+                return tt(b.titulo || "Caça-palavras") + (b.enunciado ? `<p class="ft-q">${esc(b.enunciado)}</p>` : "") + (window.ReviPDF ? `<div class="ft-caca"><table>${ReviPDF.cacaGrade(b.palavras || [], b.tamanho).map((l) => `<tr>${l.map((x) => `<td>${x}</td>`).join("")}</tr>`).join("")}</table></div>` : "") + `<div class="ft-pal">${(b.palavras || []).map((x) => `<span>${esc(x)}</span>`).join("")}</div>`;
+              if (b.t === "cruzadinha")
+                return tt(b.titulo || "Cruzadinha") + (b.enunciado ? `<p class="ft-q">${esc(b.enunciado)}</p>` : "") + (b.itens || []).map((x, i) => `<p class="ft-q"><b>${i + 1}.</b> ${esc(x.dica)} <span class="ft-cx">${"<i></i>".repeat(String(x.resposta || "").length)}</span>${gab ? ` <span class="ft-resp">${esc(x.resposta)}</span>` : ""}</p>`).join("");
+              if (b.t === "ligar")
+                return tt(b.titulo || "Ligue") + (b.enunciado ? `<p class="ft-q">${esc(b.enunciado)}</p>` : "") + `<div class="ft-ligar"><ul>${(b.esquerda || []).map((x, i) => `<li>${esc(x)}${gab && b.pares ? ` <span class="ft-resp">→ ${esc(b.pares[i])}</span>` : ""}</li>`).join("")}</ul><ul>${(b.direita || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`;
               return "";
             })
             .join("");
@@ -4291,8 +4582,8 @@
           const f = KIT.series.find((x) => x.serie === (filho()?.serie || S.prof?.serie));
           return (f || KIT.series[0]).slug;
         }
-        function telaKit() {
-          const topo = `<button class="chip" id="voltar-col">← Aprenda com a Nuvi</button>`;
+        function telaKit(emBiblio) {
+          const topo = emBiblio ? "" : `<button class="chip" id="voltar-col">← Aprenda com a Nuvi</button>`;
           if (!KIT) {
             pegarJSON("atividades/indice.json", (j) => (KIT = j));
             return carregando("Abrindo o Kit de atividades…");
@@ -4329,7 +4620,7 @@
  <div class="ficha-tela">${htmlFichaTela(a, !!V.kitGab)}</div></div>`;
           }
           const pills = `<div class="turmas-chips" role="group" aria-label="Ano">${KIT.series.map((x) => `<button class="chip ${x.slug === slug ? "on" : ""}" data-kit-serie="${x.slug}">${esc(x.serie)}</button>`).join("")}</div>`;
-          const cab = `<div class="formulario">${topo}<h2 class="tit" style="margin-top:12px">Kit de atividades</h2><p class="sub">${KIT.total} atividades pela BNCC, ${esc(String(Math.round(KIT.total / KIT.series.length)))} por ano em média: listas de questões e explicações com exercícios. Escolha o ano, abra e baixe em PDF com gabarito.</p>${pills}`;
+          const cab = `<div class="formulario">${topo}${emBiblio ? "" : '<h2 class="tit" style="margin-top:12px">Kit de atividades</h2>'}<p class="sub">${KIT.total} atividades pela BNCC, ${esc(String(Math.round(KIT.total / KIT.series.length)))} por ano em média: listas de questões e explicações com exercícios. Escolha o ano, abra e baixe em PDF com gabarito.</p>${pills}`;
           if (!KITS[slug]) {
             pegarJSON(`atividades/${slug}.json`, (j) => (KITS[slug] = j));
             return cab + carregando("Abrindo as atividades do " + ser.serie + "…") + "</div>";
@@ -4383,6 +4674,10 @@
               ? [
                   ["aulas", "Aulas prontas"],
                   ["alunos", "Materiais por turma"],
+                  ["kit", "Kit de atividades"],
+                  ["plan", "Planejamento anual"],
+                  ["aval", "Avaliações prontas"],
+                  ["datas", "Datas comemorativas"],
                   ["novidades", "Novidades da BNCC"],
                 ]
               : [
@@ -4400,6 +4695,15 @@
             return telaAula(a);
           }
           if (V.apostila) return telaApostila(BIB.alunos.find((x) => x.id === V.apostila));
+          const abasProf = () => `<h2 class="tit">Aulas e materiais</h2><div class="abas">${abas.map(([k, n]) => `<button class="aba ${k === aba ? "on" : ""}" data-aba="${k}">${n}</button>`).join("")}</div>`;
+          if (quem === "prof" && aba === "kit") return abasProf() + telaKit(true);
+          if (quem === "prof" && aba === "plan") return abasProf() + telaPlanejamento();
+          if (quem === "prof" && aba === "aval") return abasProf() + telaAvaliacoes();
+          if (quem === "prof" && aba === "datas") return abasProf() + telaDatas();
+          if (quem === "prof" && PACOTES[aba]) {
+            const c = PACOTES[aba];
+            return `${abasProf()}<div class="painel-cor" style="--c:${c[1]};margin-top:6px"><span class="ic">${c[0]}</span><small class="mono" style="font-size:.68rem;letter-spacing:.08em">PACOTE EXTRA · EM BREVE</small><h3>${c[2]}</h3><p>${c[3]}</p></div><div class="vidro" style="margin-top:12px"><p class="sub" style="margin:0 0 10px">Enquanto isso, monte suas provas com as questões prontas do Kit, com gabarito e o cabeçalho da sua escola.</p><button class="btn" id="ir-banco" style="margin:0">Abrir o banco de questões</button></div>`;
+          }
           let corpo = "";
           if (aba === "novidades")
             corpo = BIB.novidades
@@ -4485,6 +4789,121 @@
           }
           return `<h2 class="tit">${quem === "prof" ? "Aulas e materiais" : "Biblioteca"}</h2><div class="abas">${abas.map(([k, n]) => `<button class="aba ${k === aba ? "on" : ""}" data-aba="${k}">${n}</button>`).join("")}</div>${corpo}`;
         }
+        /* ===== Planejamento anual e Avaliações prontas (montados por pdf/producao/montar_pacotes.py) ===== */
+        const PLAN = {},
+          AVAL = {};
+        function pacoteSerie(tipo) {
+          if (!KIT) {
+            pegarJSON("atividades/indice.json", (j) => (KIT = j));
+            return { esperar: carregando("Abrindo…") };
+          }
+          if (KIT.erro) {
+            KIT = null;
+            return { esperar: erroCarga("as séries") };
+          }
+          const ss = KIT.series;
+          const ser = ss.find((x) => x.slug === V.pkSerie) || ss.find((x) => x.serie === (S.prof?.serie || "")) || ss[0];
+          V.pkSerie = ser.slug;
+          const guarda = tipo === "plan" ? PLAN : AVAL,
+            pasta = tipo === "plan" ? "planejamentos" : "avaliacoes";
+          const pills = `<div class="turmas-chips" role="group" aria-label="Série">${ss.map((x) => `<button class="chip ${x.slug === ser.slug ? "on" : ""}" data-pkserie="${x.slug}">${esc(x.serie)}</button>`).join("")}</div>`;
+          if (!guarda[ser.slug]) {
+            pegarJSON(`${pasta}/${ser.slug}.json`, (j) => (guarda[ser.slug] = j));
+            return { esperar: pills + carregando("Abrindo o " + ser.serie + "…") };
+          }
+          if (guarda[ser.slug].erro) {
+            delete guarda[ser.slug];
+            delete PEGANDO[`${pasta}/${ser.slug}.json`];
+            return { esperar: pills + erroCarga("este pacote") };
+          }
+          const d = guarda[ser.slug],
+            mats = Object.keys(d.materias || {});
+          const m = mats.includes(V.pkMat) ? V.pkMat : mats[0];
+          const mpills = `<div class="turmas-chips" role="group" aria-label="Matéria">${mats.map((x) => `<button class="chip ${x === m ? "on" : ""}" data-pkmat="${esc(x)}">${esc(x)}</button>`).join("")}</div>`;
+          return { ser, d, m, topo: pills + mpills };
+        }
+        function telaPlanejamento() {
+          const r = pacoteSerie("plan");
+          if (r.esperar) return r.esperar;
+          const bims = r.d.materias[r.m] || [];
+          return `<p class="sub" style="margin:4px 0 12px">Aulas prontas, atividades do Kit e a avaliação de cada bimestre, na ordem da BNCC. Toque para abrir.</p>${r.topo}
+ <div class="plan-grade">${bims
+   .map(
+     (b) => `<div class="vidro plan-b"><h3>${b.bimestre}º bimestre</h3>${b.habilidades.length ? `<p class="plan-h">${b.habilidades.map(esc).join(" · ")}</p>` : ""}
+ <span class="l">Aulas prontas</span>${b.aulas.map((a) => `<button class="plan-i" data-aula="${a.id}"><span>${esc(a.titulo)}</span><span>›</span></button>`).join("") || '<p class="plan-vazio">Ainda sem aula pronta para este bimestre.</p>'}
+ <span class="l">Atividades do Kit</span>${b.atividades.map((a) => `<button class="plan-i" data-pkit="${a.id}"><span>${esc(a.titulo)}</span><span>›</span></button>`).join("") || '<p class="plan-vazio">Sem atividades do Kit nesta matéria.</p>'}
+ ${b.avaliacao ? `<span class="l">Avaliação</span><button class="plan-i plan-av" data-pav="${b.avaliacao.id}"><span>${esc(b.avaliacao.titulo)} · ${b.avaliacao.n} questões</span><span>›</span></button>` : ""}</div>`,
+   )
+   .join("")}</div><p class="mono" style="font-size:.66rem;opacity:.7;margin-top:12px">${esc(r.d.aviso || "")}</p>`;
+        }
+        function telaAvaliacoes() {
+          const r = pacoteSerie("aval");
+          if (r.esperar) return r.esperar;
+          const ps = r.d.materias[r.m] || [];
+          return `<p class="sub" style="margin:4px 0 12px">Diagnóstica de início de ano e uma prova por bimestre, com uma questão por habilidade da BNCC e gabarito. Abra para editar, pôr o seu cabeçalho e baixar.</p>${r.topo}
+ <div class="cartoes">${ps
+   .map(
+     (p, i) => `<button class="cartao2" data-pav="${p.id}"><span class="vai">↗</span><b class="t">${esc(p.nome === "Diagnóstica" ? "Avaliação diagnóstica" : "Prova do " + p.nome)}</b><span class="etiquetas"><span class="etq" style="--c:${["#ff9e8a", "#c9a8ff", "#94dbe3", "#f6c86e", "#ff9ecf"][i % 5]}">${p.questoes.length} questões</span><span class="etq borda">${esc(r.ser.serie)}</span></span><p style="font-size:.78rem;opacity:.75;margin-top:8px">${p.habilidades.map(esc).join(" · ")}</p></button>`,
+   )
+   .join("") || '<div class="vidro vazio"><p>Ainda não há avaliações desta matéria.</p></div>'}</div>`;
+        }
+        function abrirAvaliacao(id) {
+          const d = AVAL[V.pkSerie];
+          let p, mat;
+          Object.entries((d && d.materias) || {}).forEach(([m, ps]) => ps.forEach((x) => x.id === id && ((p = x), (mat = m))));
+          if (!p) return;
+          const doc = { tipo: "Prova", titulo: p.titulo, serie: d.serie, materia: mat, habilidades: p.habilidades, secoes: [], referencias: [], gabarito: true, questoes: p.questoes.map((q) => ({ ...q })) };
+          V.p = { ...(V.p || { n: 10 }), tipo: "Banco de questões", serie: d.serie, materia: mat, doc };
+          V.bq = { serie: d.serie, materia: mat, assunto: "", hab: "", busca: "", resp: true, sel: [] };
+          S.materiais.push({ id: uid(), prof: true, tipo: "Prova", titulo: doc.titulo, doc, criado: HOJE() });
+          salvar();
+          V.aula = null;
+          V.tela = "criar";
+          render();
+          $("saida-doc")?.scrollIntoView();
+        }
+        /* ===== Datas comemorativas (datas/indice.json e datas/<id>.json; PDF pelo tipo "ficha") ===== */
+        let DATASC = null;
+        const DATAF = {};
+        function telaDatas() {
+          if (!window.ReviPDF) carregarModelo().then(render, () => {});
+          if (!DATASC) {
+            pegarJSON("datas/indice.json", (j) => (DATASC = j));
+            return carregando("Abrindo as datas…");
+          }
+          if (DATASC.erro) {
+            DATASC = null;
+            return erroCarga("as datas comemorativas");
+          }
+          const dt = V.data && DATASC.datas.find((x) => x.id === V.data);
+          if (dt) {
+            if (!DATAF[dt.id]) {
+              pegarJSON(`datas/${dt.id}.json`, (j) => (DATAF[dt.id] = j));
+              return carregando("Abrindo " + dt.nome + "…");
+            }
+            if (DATAF[dt.id].erro) {
+              delete DATAF[dt.id];
+              delete PEGANDO[`datas/${dt.id}.json`];
+              return `<button class="chip" id="voltar-datas">← todas as datas</button>${erroCarga(dt.nome)}`;
+            }
+            if (window.ReviPDF && ReviPDF.registrar) ReviPDF.registrar(DATAF[dt.id].desenhos);
+            const f = V.dataFicha && DATAF[dt.id].fichas.find((x) => x.id === V.dataFicha);
+            if (f)
+              return `<div class="formulario"><button class="chip" id="voltar-data">← ${esc(dt.nome)}</button><p class="mono" style="font-size:.7rem;margin-top:14px;opacity:.75">${esc(f.faixa)} · ${esc(f.materia)}</p><h2 class="tit" style="margin-top:4px">${esc(f.titulo)}</h2><p class="sub">${esc(f.resumo || "")}</p>
+ ${botoesPDF("data")}<p class="mono" style="font-size:.66rem;opacity:.7;margin-top:4px">O PDF já vem com o gabarito na última página.</p><div class="ficha-tela">${htmlFichaTela(f, true)}</div></div>`;
+            return `<div class="formulario"><button class="chip" id="voltar-datas">← todas as datas</button><div class="data-topo">${window.ReviPDF ? `<div class="data-fig">${ReviPDF.figura(dt.figura)}</div>` : ""}<div><p class="mono" style="font-size:.7rem;opacity:.75">${esc(dt.mes)}</p><h2 class="tit">${esc(dt.nome)}</h2><p class="sub">${esc(dt.resumo)}</p></div></div>
+ <div class="lista-ler">${DATAF[dt.id].fichas.map((x) => `<button class="vidro item-ler" data-dficha="${x.id}"><span class="th" style="background:${x.materia === "Matemática" ? "#f5b47c" : "#ff9ecf"}">${x.materia === "Matemática" ? "📐" : "📖"}</span><span><small>${esc(x.serie)} · ${esc(x.materia)}</small><b>${esc(x.titulo)}</b><em>${esc(x.resumo || "")}</em></span><span>›</span></button>`).join("")}</div></div>`;
+          }
+          return `<p class="sub" style="margin:4px 0 12px">Atividades prontas para as datas do ano letivo, com gabarito e PDF para imprimir.</p><div class="datas-grade">${DATASC.datas
+            .map((x) =>
+              x.pronta
+                ? `<button class="vidro data-c" data-data="${x.id}"><small>${esc(x.mes)}</small><b>${esc(x.nome)}</b><em>${x.n} atividades</em></button>`
+                : `<div class="vidro data-c data-off"><small>${esc(x.mes)}</small><b>${esc(x.nome)}</b><em>em produção</em></div>`,
+            )
+            .join("")}</div><p class="mono" style="font-size:.66rem;opacity:.7;margin-top:12px">${esc(DATASC.aviso || "")}</p>`;
+        }
+        const PACOTES = {
+        };
         function vazioBusca(quem, tipo) {
           const q = V.bBusca || "";
           const btn =
@@ -4526,7 +4945,7 @@
           const d = APOS[m.id];
           if (!d || d === "…") return carregando("Abrindo a apostila…");
           return `<div class="formulario"><button class="chip" id="voltar-apos">← voltar</button><p class="mono" style="font-size:.7rem;margin-top:14px;opacity:.75">Apostila · ${esc(d.serie)} · ${esc(d.materia)}</p><h2 class="tit" style="margin-top:4px">${esc(d.titulo)}</h2><p class="sub">${esc(d.apresentacao || "")}</p>
- ${botoesPDF("apostila")}<div class="ficha-tela">${d.capitulos
+ ${botoesPDF("apostila")}<div class="apos-prev"><div class="grupo-t"><span>${m.paginas || ""}</span>páginas · veja a apostila inteira</div><div class="pilulas"><button type="button" class="pil ${V.aposVer !== "simples" ? "on" : ""}" data-aposver="personalizada">Personalizada</button><button type="button" class="pil ${V.aposVer === "simples" ? "on" : ""}" data-aposver="simples">Simples</button></div><iframe id="apos-prev" title="Prévia das páginas da apostila" data-id="${esc(m.id)}"></iframe><p class="mono" style="font-size:.66rem;opacity:.7;margin-top:6px">Arraste para o lado para folhear todas as páginas.</p></div><div class="ficha-tela">${d.capitulos
    .map(
      (c, k) =>
        `<h4 class="ft-h">Capítulo ${String(k + 1).padStart(2, "0")} · ${esc((c.bncc || []).map((b) => [].concat(b)[0]).join(" · "))}</h4><p class="ft-q" style="margin-top:0">${esc(c.titulo)}</p><ul class="ft-lst">${(c.aprender || []).map((a) => `<li>${esc(a)}</li>`).join("")}</ul>`,
@@ -4595,11 +5014,12 @@
         function perfilProf() {
           return `<div class="ceu"><div style="display:flex;justify-content:space-between"><div class="serif">${saud()}</div><button data-ir="config" style="color:#fff4e8;font-size:1.3rem">⚙️</button></div><div class="ondas"></div></div>
  <div class="perfil"><div class="perfil__av">${nuvi(64)}</div><div class="perfil__c"><b style="font-size:1.15rem">${esc(S.user.nome)}</b><p style="color:#6d6380;font-size:.88rem">${esc(S.prof.escola || "Professor(a)")} · ${ePro() ? "Pro" : "Essencial"}</p><div class="perfil__n"><div><b>${matsProf().length}</b><small>MATERIAIS</small></div><div><b>${seq(S.prof.dias)}</b><small>DIAS SEGUIDOS</small></div></div></div></div>
- <div class="amarelo">${barrasSemana(S.prof.porDia, "Materiais por dia")}</div>${cartaoPlano()}${botaoModo()}`;
+ <div class="amarelo">${barrasSemana(S.prof.porDia, "Materiais por dia")}</div>
+ <button class="vidro cab-atalho" data-ir="cabecalho"><span><b>Meu cabeçalho</b><small>${cabProf().modelo ? (MODELOS_CAB.find((x) => x[0] === cabProf().modelo) || [])[1] : "Escola, slogan, logo e linhas da prova"}</small></span><span>›</span></button>${cartaoInstalar()}${cartaoPlano()}${botaoModo()}`;
         }
         /* ===== PDF: modelo único (pdf/modelo.js), o mesmo do gerador em lote ===== */
         function botoesPDF(de) {
-          const fam = de === "familia" || de === "ler" || de === "apostila" || de === "kit";
+          const fam = de === "familia" || de === "ler" || de === "apostila" || de === "kit" || de === "data";
           const simples = fam ? "PDF simples" : "PDF simples (ABNT)";
           return `<div class="grade2 pdfs"><button class="btn2" data-pdf="personalizada" data-de="${de}" style="margin:0">PDF personalizado</button><button class="btn2" data-pdf="simples" data-de="${de}" style="margin:0">${simples}</button></div><p class="mono" style="font-size:.68rem;opacity:.7;margin-top:6px">Personalizado: com papel, ondas e a Nuvi. Simples: ${fam ? "papel branco, gasta pouca tinta" : "padrão ABNT"}. Na janela que abrir, escolha "Salvar como PDF".</p>`;
         }
@@ -4618,7 +5038,7 @@
           }));
         }
         function dadosPDF(de) {
-          const prof = { escola: S.prof.escola || "", professor: S.prof.nome || S.user.nome || "" };
+          const prof = { escola: S.prof.escola || "", professor: S.prof.nome || S.user.nome || "", cab: S.prof.cab && S.prof.cab.modelo ? S.prof.cab : null };
           if (de === "familia") {
             const m = S.materiais.find((x) => x.id === V.materialId);
             const f = S.filhos.find((x) => x.id === m.filhoId);
@@ -4627,6 +5047,7 @@
           }
           if (de === "apostila") return ["apostila", { ...APOS[V.apostila], nome: S.user.papel === "prof" ? "" : filho()?.nome || "" }];
           if (de === "ler") return ["ficha", { ...NUVIF[V.lerItem], nome: filho()?.nome || "" }];
+          if (de === "data") return ["ficha", { ...DATAF[V.data].fichas.find((x) => x.id === V.dataFicha), desenhos: DATAF[V.data].desenhos || {}, nome: "" }];
           if (de === "kit") return ["ficha", { ...KITA[V.kitItem], gabarito: true, nome: S.user.papel === "prof" ? "" : filho()?.nome || "" }];
           if (de === "aula") {
             const i = BIB.aulas.findIndex((x) => x.id === V.aula);
@@ -4653,10 +5074,11 @@
         }
         function htmlABNT(d, ed) {
           const E = (k) => (ed ? ` contenteditable="true" spellcheck="true" data-ed="${k}"` : "");
-          return `<h4>${esc(S.prof.escola || "NOME DA ESCOLA")}</h4><p style="text-align:center">${esc(d.materia)} · ${esc(d.serie)} · Prof.(a) ${esc(S.prof.nome || S.user.nome)}</p>${/Prova|Lista/.test(d.tipo) ? (ed ? '<p class="linha-aluno"><span class="al">Aluno(a):<i></i></span><span>Data: ___/___/____</span></p>' : "<p>Aluno(a): ______________________________ Data: ___/___/____</p>") : ""}<h4 style="margin:12pt 0"${E("titulo")}>${esc(d.titulo)}</h4>
+          return `${cabProf().modelo ? cabTela(d) : `<h4>${esc(S.prof.escola || "NOME DA ESCOLA")}</h4><p style="text-align:center">${esc(d.materia)} · ${esc(d.serie)} · Prof.(a) ${esc(S.prof.nome || S.user.nome)}</p>${/Prova|Lista/.test(d.tipo) ? (ed ? '<p class="linha-aluno"><span class="al">Aluno(a):<i></i></span><span>Data: ___/___/____</span></p>' : "<p>Aluno(a): ______________________________ Data: ___/___/____</p>") : ""}`}<h4 style="margin:12pt 0"${E("titulo")}>${esc(d.titulo)}</h4>
  ${d.habilidades?.length ? `<p><b>Habilidades BNCC:</b> ${d.habilidades.map(esc).join("; ")}</p>` : ""}${(d.secoes || []).map((s, si) => `<p style="margin-top:12pt"><b>${esc(s.titulo).toUpperCase()}</b></p>${s.paragrafos.map((x, pi) => `<p style="text-indent:1.25cm"${E("s." + si + "." + pi)}>${esc(x)}</p>`).join("")}`).join("")}
  ${(d.questoes || []).length ? `<p style="margin-top:12pt"><b>QUESTÕES</b></p>${d.questoes.map((q, i) => `<p><b>${i + 1}.</b> <span${E("q." + i)}>${esc(q.enunciado)}</span></p>${q.alternativas?.length ? `<p style="margin-left:1cm">${q.alternativas.map((a, j) => `(${"abcde"[j]}) ${esc(a)}`).join("<br>")}</p>` : ""}`).join("")}` : ""}
- ${(d.referencias || []).length ? `<p style="margin-top:12pt;text-align:center"><b>REFERÊNCIAS</b></p>${d.referencias.map((r) => `<p style="text-align:left;line-height:1">${esc(r)}</p>`).join("")}` : ""}`;
+ ${(d.referencias || []).length ? `<p style="margin-top:12pt;text-align:center"><b>REFERÊNCIAS</b></p>${d.referencias.map((r) => `<p style="text-align:left;line-height:1">${esc(r)}</p>`).join("")}` : ""}
+ ${d.gabarito && (d.questoes || []).length ? `<p style="margin-top:18pt;page-break-before:always;text-align:center"><b>GABARITO</b></p>${d.questoes.map((q, i) => `<p><b>${i + 1}.</b> ${esc(respostaDe(q))}</p>`).join("")}` : ""}`;
         }
 
         /* ===== eventos ===== */
@@ -4955,9 +5377,10 @@
             V.q.serie = $("q-serie").value;
             if ($("q-filho")) V.q.filho = $("q-filho").value.trim();
             if ($("q-escola")) V.q.escola = $("q-escola").value.trim();
-            concluirQuestionario();
+            seguirParaInstalar();
           }, "onsubmit");
-          all("[data-qpular]", (b) => (b.onclick = () => ((V.q.filho = ""), concluirQuestionario())));
+          all("[data-qpular]", (b) => (b.onclick = () => ((V.q.filho = ""), seguirParaInstalar())));
+          all("[data-qfim]", (b) => (b.onclick = () => concluirQuestionario()));
           on("criar-conta", () => {
             V.criarConta = true;
             V.auth = "cadastro";
@@ -5351,6 +5774,7 @@
             (b) =>
               (b.onclick = () => {
                 guardarProf();
+                if (b.dataset.t === "Banco de questões" || V.p.tipo === "Banco de questões") V.p.doc = null;
                 V.p.tipo = b.dataset.t;
                 render();
               }),
@@ -5651,6 +6075,134 @@
             render();
             scrollTo(0, 0);
           });
+          /* prévia das páginas da apostila (o mesmo modelo do PDF, em miniatura) */
+          const ap = $("apos-prev");
+          if (ap && APOS[ap.dataset.id] && typeof APOS[ap.dataset.id] === "object")
+            carregarModelo()
+              .then(() => {
+                const ver = V.aposVer === "simples" ? "simples" : "personalizada";
+                const html = ReviPDF.documento("apostila", { ...APOS[ap.dataset.id], nome: "" }, { versao: ver, base: new URL("pdf/", location.href).href, imprimir: false });
+                const extra = "<style>@media screen{html{background:transparent!important}body{display:flex;gap:16px;padding:8px!important;zoom:.4;width:max-content}.pg{margin:0!important;flex:none}}</style>";
+                ap.srcdoc = html.replace("</head>", extra + "</head>");
+              })
+              .catch(() => ap.remove());
+          all("[data-aposver]", (b) => (b.onclick = () => ((V.aposVer = b.dataset.aposver), render())));
+          /* planejamento e avaliações */
+          all("[data-pkserie]", (b) => (b.onclick = () => ((V.pkSerie = b.dataset.pkserie), render())));
+          all("[data-pkmat]", (b) => (b.onclick = () => ((V.pkMat = b.dataset.pkmat), render())));
+          all("[data-pav]", (b) => (b.onclick = () => abrirAvaliacao(b.dataset.pav)));
+          all("[data-pkit]", (b) =>
+            (b.onclick = () => {
+              V.kitSerie = V.pkSerie;
+              V.kitItem = b.dataset.pkit;
+              V.kitGab = false;
+              V.bAba = "kit";
+              render();
+              scrollTo(0, 0);
+            }),
+          );
+          /* datas comemorativas */
+          all("[data-data]", (b) => (b.onclick = () => ((V.data = b.dataset.data), (V.dataFicha = null), render(), scrollTo(0, 0))));
+          all("[data-dficha]", (b) => (b.onclick = () => ((V.dataFicha = b.dataset.dficha), render(), scrollTo(0, 0))));
+          on("voltar-datas", () => ((V.data = null), render()));
+          on("voltar-data", () => ((V.dataFicha = null), render()));
+          /* banco de questões */
+          const bq = V.bq;
+          on("bq-serie", () => ((bq.serie = $("bq-serie").value), (bq.assunto = ""), (bq.hab = ""), (bq.sel = []), render()), "onchange");
+          on("bq-mat", () => ((bq.materia = $("bq-mat").value), (bq.assunto = ""), (bq.hab = ""), (bq.sel = []), render()), "onchange");
+          on("bq-assunto", () => {
+            bq.assunto = $("bq-assunto").value;
+            const x = (V.bqTodas || []).find((y) => y.assunto === bq.assunto);
+            bq.hab = (x && x.bncc[0]) || "";
+            render();
+          }, "onchange");
+          on("bq-hab", () => ((bq.hab = $("bq-hab").value), (bq.assunto = ""), render()), "onchange");
+          on("bq-busca", () => ((bq.busca = $("bq-busca").value.trim()), render()), "onchange");
+          on("bq-resp", () => ((bq.resp = !bq.resp), render()));
+          on("bq-limpar", () => ((bq.sel = []), render()));
+          on("bq-sortear", () => {
+            const t = nrmB(bq.busca);
+            const ls = (V.bqTodas || []).filter((x) => (!bq.assunto || x.assunto === bq.assunto) && (!bq.hab || x.bncc.includes(bq.hab)) && (!t || nrmB(x.q.enunciado).includes(t)));
+            bq.sel = ls.map((x) => x.k).sort(() => Math.random() - 0.5).slice(0, 10);
+            render();
+          });
+          all("[data-bq]", (c) =>
+            (c.onchange = () => {
+              const k = c.dataset.bq;
+              bq.sel = c.checked ? [...bq.sel, k] : bq.sel.filter((x) => x !== k);
+              const y = scrollY;
+              render();
+              scrollTo(0, y);
+            }),
+          );
+          on("bq-montar", () => {
+            const qs = bq.sel.map((k) => (V.bqTodas || []).find((x) => x.k === k)).filter(Boolean);
+            if (!qs.length) return;
+            const d = { tipo: "Prova", titulo: `Avaliação de ${bq.materia}`, serie: bq.serie, materia: bq.materia, habilidades: [...new Set(qs.flatMap((x) => x.bncc))], secoes: [], referencias: [], gabarito: true, questoes: qs.map((x) => ({ ...x.q, resposta: respostaDe(x.q) })) };
+            V.p.doc = d;
+            V.p.serie = bq.serie;
+            V.p.materia = bq.materia;
+            S.materiais.push({ id: uid(), prof: true, tipo: "Prova", titulo: d.titulo, doc: d, criado: HOJE() });
+            S.prof.porDia = S.prof.porDia || {};
+            marcar(S.prof.dias, S.prof.porDia, 1);
+            salvar();
+            render();
+            $("saida-doc")?.scrollIntoView({ behavior: "smooth" });
+          });
+          on("ir-banco", () => {
+            V.p = { ...(V.p || { n: 10, serie: "5º ano", materia: "Matemática" }), tipo: "Banco de questões", doc: null };
+            V.tela = "criar";
+            render();
+            scrollTo(0, 0);
+          });
+          /* meu cabeçalho */
+          all("[data-cabmod]", (b) => (b.onclick = () => ((cabProf().modelo = b.dataset.cabmod), salvar(), render())));
+          all("[data-cabc]", (i) =>
+            (i.oninput = () => {
+              if (i.dataset.cabc === "escola") S.prof.escola = i.value;
+              else cabProf()[i.dataset.cabc] = i.value;
+              salvar();
+              if ($("cab-prev")) $("cab-prev").innerHTML = prevCab();
+            }),
+          );
+          all("[data-cabl]", (b) =>
+            (b.onclick = () => {
+              const L = cabProf().linhas,
+                k = b.dataset.cabl;
+              L[k] = k === "numero" ? !L[k] : L[k] === false;
+              salvar();
+              render();
+            }),
+          );
+          on("cab-img", () => {
+            const f = $("cab-img").files[0],
+              campo = $("cab-img").dataset.campo;
+            if (!f) return;
+            reduzirImg(f, campo === "imagem" ? 1200 : 240, campo === "imagem" ? "image/jpeg" : "image/png", (u) => {
+              cabProf()[campo] = u;
+              salvar();
+              render();
+            });
+          }, "onchange");
+          on("cab-img-tira", () => {
+            const c = cabProf();
+            c[c.modelo === "imagem" ? "imagem" : "logo"] = "";
+            salvar();
+            render();
+          });
+          /* tela inicial */
+          on("inst-abrir", () => ((V.instAberto = true), render()));
+          on("instalar", async () => {
+            const e = PEDIDO_INSTALAR;
+            if (!e) return;
+            e.prompt();
+            try {
+              await e.userChoice;
+            } catch (x) {}
+            PEDIDO_INSTALAR = null;
+            if (V.q && V.q.passo === 4) concluirQuestionario();
+            else render();
+          });
           on("p-gerar", async () => {
             guardarProf();
             const p = V.p;
@@ -5696,7 +6248,7 @@
           );
           on("baixar-word", () => {
             const d = V.p.doc;
-            const html = `<html><head><meta charset="utf-8"><style>@page{size:21cm 29.7cm;margin:3cm 2cm 2cm 3cm}body{font-family:Arial;font-size:12pt;line-height:1.5}h4{text-align:center;font-size:12pt}p{margin:0 0 8pt;text-align:justify}</style></head><body>${htmlABNT(d)}</body></html>`;
+            const html = `<html><head><meta charset="utf-8"><style>@page{size:21cm 29.7cm;margin:3cm 2cm 2cm 3cm}body{font-family:Arial;font-size:12pt;line-height:1.5}h4{text-align:center;font-size:12pt}p{margin:0 0 8pt;text-align:justify}${CSS_CAB_WORD}</style></head><body>${htmlABNT(d)}</body></html>`;
             try {
               const a = document.createElement("a");
               a.href = URL.createObjectURL(new Blob(["﻿" + html], { type: "application/msword" }));
