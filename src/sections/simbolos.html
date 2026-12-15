@@ -46,9 +46,9 @@
           // números sempre reais (tabela vagas): vendas de hoje, se houver; senão, o total já vendido
           var av = document.getElementById('vagas-aviso'), msg = '';
           if (restam > 0 && +v.hoje > 0 && v.data === hoje) {
-            msg = v.hoje + (v.hoje == 1 ? ' pessoa garantiu' : ' pessoas garantiram') + ' a vaga hoje por apenas R$ 19,90. Restam só ' + restam + ': garanta a sua antes de acabar!';
+            msg = v.hoje + (v.hoje == 1 ? ' pessoa garantiu' : ' pessoas garantiram') + ' a vaga hoje por apenas R$ 24,90. Restam só ' + restam + ': garanta a sua antes de acabar!';
           } else if (restam > 0 && vendidas > 0) {
-            msg = vendidas + (vendidas == 1 ? ' pessoa já garantiu' : ' pessoas já garantiram') + ' a vaga de lançamento por apenas R$ 19,90. Restam só ' + restam + ': toque e garanta a sua!';
+            msg = vendidas + (vendidas == 1 ? ' pessoa já garantiu' : ' pessoas já garantiram') + ' a vaga de lançamento por apenas R$ 24,90. Restam só ' + restam + ': toque e garanta a sua!';
           }
           if (av && msg) {
             document.getElementById('vagas-aviso-txt').textContent = msg;
