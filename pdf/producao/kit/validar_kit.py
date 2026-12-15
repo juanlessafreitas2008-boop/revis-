@@ -5,10 +5,10 @@ Uso:
   python3 validar_kit.py 3-ano --resumo  -> só os totais
 Sai com código 1 se houver ERRO. Aviso não bloqueia."""
 import sys, re, collections, json
-from kit_comum import SERIES, SLUG, MAT, COLECAO, ENTRADA, dist, ler, bncc
+from kit_comum import SERIES, SLUG, MAT, COLECAO, ENTRADA, dist, antigo, ler, bncc
 
 B = bncc()
-BLOCOS = {'dica', 'texto', 'tabela', 'subtitulo', 'questao', 'palavras', 'silabas', 'frases', 'lista', 'passos', 'desenho'}
+BLOCOS = {'dica', 'texto', 'tabela', 'subtitulo', 'questao', 'palavras', 'silabas', 'frases', 'lista', 'passos', 'desenho', 'figura'}
 EXPLICA = {'dica', 'texto', 'tabela', 'subtitulo', 'lista', 'passos'}
 EMOJI = re.compile('[\U0001F300-\U0001FAFF☀-➿]')
 POR_SLUG = {v: k for k, v in SLUG.items()}
@@ -33,6 +33,47 @@ def textos(d):
     for k in ('titulo', 'resumo'):
         if isinstance(d.get(k), str):
             yield d[k]
+
+
+SVG_PROIBIDO = re.compile(r'<script|<foreignObject|<image|\son\w+\s*=|href\s*=|url\(|<style|javascript:', re.I)
+
+
+def conferir_desenhos(d, E, A, nova):
+    """Ilustrações próprias (SVG desenhado no arquivo): "desenhos": {"<id>-nome": "<svg ...>"};
+    usadas por {"t":"figura","nome":...,"legenda":...} e por "fig" numa questão."""
+    des = d.get('desenhos') or {}
+    if not isinstance(des, dict):
+        E.append('"desenhos" deve ser um objeto {nome: "<svg>"}')
+        des = {}
+    pref = f"{d.get('id')}-"
+    for nome, svg in des.items():
+        if not str(nome).startswith(pref):
+            E.append(f'desenho "{nome}": o nome deve começar com "{pref}"')
+        if not isinstance(svg, str) or not svg.strip().startswith('<svg') or not svg.strip().endswith('</svg>'):
+            E.append(f'desenho "{nome}": deve ser um <svg ...>...</svg>')
+            continue
+        if 'viewBox' not in svg:
+            E.append(f'desenho "{nome}": falta viewBox')
+        if SVG_PROIBIDO.search(svg):
+            E.append(f'desenho "{nome}": tem script, link, imagem externa, estilo ou evento (proibido)')
+        if len(svg.encode()) > 6000:
+            E.append(f'desenho "{nome}": {len(svg.encode())} bytes, o máximo é 6000 (site leve)')
+    usados = []
+    for b in d.get('blocos') or []:
+        if b.get('t') == 'figura':
+            usados.append(b.get('nome'))
+        if b.get('t') == 'questao' and b.get('fig'):
+            usados.append(b.get('fig'))
+    for u in usados:
+        if u not in des:
+            E.append(f'figura "{u}" não está em "desenhos"')
+    for nome in des:
+        if nome not in usados:
+            A.append(f'desenho "{nome}" não é usado em nenhum bloco')
+    if nova and not usados:
+        E.append('atividade nova (151 por ano) precisa de pelo menos 1 ilustração: bloco "figura" ou "fig" numa questão')
+    if len(json.dumps(d, ensure_ascii=False).encode()) > 40000:
+        A.append('arquivo grande (mais de 40 KB): simplifique os desenhos')
 
 
 def conferir(p, serie_pasta):
@@ -136,6 +177,12 @@ def conferir(p, serie_pasta):
     for x in textos(d):
         if EMOJI.search(x):
             E.append(f'emoji no texto: "{x[:40]}"'); break
+    # ilustrações (obrigatórias nas atividades acima do número antigo: as 50 novas de cada ano)
+    nova = False
+    if m in dist(serie_pasta):
+        mm = re.match(r'^k\d\d-[a-z]+-(\d+)$', p.stem)
+        nova = bool(mm) and int(mm.group(1)) > antigo(serie_pasta)[m]
+    conferir_desenhos(d, E, A, nova)
     return E, A, d
 
 
@@ -179,7 +226,7 @@ def main():
         if not s: continue
         dd = dist(s)
         linha = ', '.join(f'{m} {contagem[(s, m)]}/{dd[m]}' for m in dd)
-        print(f'  {s}: {sum(contagem[(s, m)] for m in dd)}/100 · {linha}')
+        print(f'  {s}: {sum(contagem[(s, m)] for m in dd)}/{sum(dd.values())} · {linha}')
     print(f'\n{total - ruim} de {total} arquivos sem erro.')
     sys.exit(1 if ruim else 0)
 

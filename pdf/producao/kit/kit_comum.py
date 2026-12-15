@@ -13,10 +13,18 @@ SLUG = {s: (f'{s[0]}-ano' if 'ano' in s else f'{s[0]}-serie-em') for s in SERIES
 NUM = {s: i + 1 for i, s in enumerate(SERIES)}
 MAT = {'Português': 'por', 'Matemática': 'mat', 'Ciências': 'cie', 'História': 'his', 'Geografia': 'geo', 'Inglês': 'ing'}
 
-# 100 atividades por ano, equilibradas
-DIST_INI = {'Português': 30, 'Matemática': 30, 'Ciências': 14, 'História': 13, 'Geografia': 13}
-DIST_FIN = {'Português': 24, 'Matemática': 24, 'Ciências': 14, 'História': 13, 'Geografia': 13, 'Inglês': 12}
-DIST_EM = {'Português': 22, 'Matemática': 22, 'Ciências': 20, 'História': 12, 'Geografia': 12, 'Inglês': 12}
+# 150 atividades por ano, equilibradas (eram 100 até 15/12/2026: as de número acima de ANTIGO são as novas, com ilustração)
+DIST_INI = {'Português': 45, 'Matemática': 45, 'Ciências': 21, 'História': 20, 'Geografia': 19}
+DIST_FIN = {'Português': 36, 'Matemática': 36, 'Ciências': 21, 'História': 20, 'Geografia': 19, 'Inglês': 18}
+DIST_EM = {'Português': 33, 'Matemática': 33, 'Ciências': 30, 'História': 18, 'Geografia': 18, 'Inglês': 18}
+ANTIGO_INI = {'Português': 30, 'Matemática': 30, 'Ciências': 14, 'História': 13, 'Geografia': 13}
+ANTIGO_FIN = {'Português': 24, 'Matemática': 24, 'Ciências': 14, 'História': 13, 'Geografia': 13, 'Inglês': 12}
+ANTIGO_EM = {'Português': 22, 'Matemática': 22, 'Ciências': 20, 'História': 12, 'Geografia': 12, 'Inglês': 12}
+
+
+def antigo(serie):
+    n = NUM[serie]
+    return ANTIGO_INI if n <= 5 else ANTIGO_FIN if n <= 9 else ANTIGO_EM
 
 
 def dist(serie):

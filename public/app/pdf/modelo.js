@@ -326,7 +326,7 @@
     return g;
   }
   function blocoData(b, tit) {
-    if (b.t === "figura") return '<div class="fig">' + figura(b.nome) + (b.legenda ? "<p>" + esc(b.legenda) + "</p>" : "") + "</div>";
+    if (b.t === "figura") return '<div class="fig' + (b.grande ? " fig-g" : "") + '">' + figura(b.nome) + (b.legenda ? "<p>" + esc(b.legenda) + "</p>" : "") + "</div>";
     if (b.t === "figuras") return '<div class="figs">' + (b.nomes || []).map(function (n) { return figura(n); }).join("") + "</div>";
     if (b.t === "colorir") return tit(b.titulo || "Para colorir") + '<p class="qt">' + esc(b.enunciado || "Pinte o desenho com as cores que quiser.") + '</p><div class="colorir">' + figura(b.nome, true) + "</div>";
     if (b.t === "cacapalavras") {
@@ -618,7 +618,7 @@
       ".sil{display:flex;flex-wrap:wrap;gap:3.5mm;margin:2mm 0 4mm}.sil span{min-width:20mm;padding:2.5mm 4mm;border-radius:4mm;background:#fff;border:1.3pt solid " + MARINHO + ";box-shadow:0 1.2mm 0 " + MARINHO + ";font-family:Archivo,'Archivo Black',sans-serif;font-weight:900;font-size:22pt;line-height:1;text-align:center}" +
       ".pal{display:flex;flex-wrap:wrap;gap:2.5mm;margin:2mm 0 4mm}.pal span{font-weight:700;font-size:14pt;padding:1.6mm 3.6mm;border-radius:3mm;background:#cfe2f5}" +
       ".fra{list-style:none;display:grid;gap:2.5mm;margin:2mm 0 4mm}.fra li{display:flex;align-items:center;gap:3mm;font-size:14pt;font-weight:600}" +
-      ".fig{text-align:center;margin:2mm 0 4mm}.fig svg{width:46mm;height:auto}.fig p{font-size:9pt;opacity:.75}" +
+      ".fig{text-align:center;margin:2mm 0 4mm}.fig svg{width:46mm;height:auto}.fig.fig-g svg{width:88mm;max-height:70mm}.fig p{font-size:9pt;opacity:.75}" +
       ".figs{display:flex;justify-content:space-around;align-items:center;gap:4mm;margin:1mm 0 4mm}.figs svg{width:34mm;height:auto}" +
       ".colorir{text-align:center;margin:2mm 0 5mm;padding:4mm;border:1.4pt dashed #8a93ad;border-radius:4mm;background:#fff}.colorir svg{width:120mm;height:auto}" +
       ".q.q-fig{grid-template-columns:12mm 1fr 28mm}.qfig svg{width:28mm;height:auto}" +

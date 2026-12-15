@@ -1,6 +1,6 @@
 # Kit de atividades da Revisô · guia de produção
 
-O Kit tem **100 atividades por ano**, do 1º ano do Fundamental à 3ª série do Ensino Médio (1.200 no total).
+O Kit tem **150 atividades por ano**, do 1º ano do Fundamental à 3ª série do Ensino Médio (1.800 no total). Até 15/12/2026 eram 100; as 50 novas de cada ano têm **ilustração própria** (veja "Ilustrações").
 Cada atividade é um arquivo JSON pequeno. O app monta a tela e o PDF sozinho (`public/app/pdf/modelo.js`, tipo `"ficha"`), com gabarito no fim.
 Você só escreve o **conteúdo**. Não mexa em nenhum outro arquivo do projeto.
 
@@ -16,9 +16,11 @@ Id = `k<série>-<matéria>-<nn>`, com matéria `por`, `mat`, `cie`, `his`, `geo`
 Ex.: `k03-mat-07` = 3º ano, Matemática, 7ª atividade.
 
 ## Quantas por matéria (por ano)
-- 1º ao 5º ano: Português 30, Matemática 30, Ciências 14, História 13, Geografia 13.
-- 6º ao 9º ano: Português 24, Matemática 24, Ciências 14, História 13, Geografia 13, Inglês 12.
-- Ensino Médio (cada série): Português 22, Matemática 22, Ciências 20 (misture Biologia, Química e Física e diga no título qual é), História 12, Geografia 12, Inglês 12.
+- 1º ao 5º ano: Português 45, Matemática 45, Ciências 21, História 20, Geografia 19 (antes: 30, 30, 14, 13, 13).
+- 6º ao 9º ano: Português 36, Matemática 36, Ciências 21, História 20, Geografia 19, Inglês 18 (antes: 24, 24, 14, 13, 13, 12).
+- Ensino Médio (cada série): Português 33, Matemática 33, Ciências 30 (misture Biologia, Química e Física e diga no título qual é), História 18, Geografia 18, Inglês 18 (antes: 22, 22, 20, 12, 12, 12).
+
+As novas continuam a numeração: no 4º ano, Português vai de k04-por-31 a k04-por-45.
 
 Cerca de **1 em cada 5** atividades de cada matéria é do tipo `"explicacao"`; o resto é `"lista"`.
 
@@ -53,7 +55,27 @@ Cerca de **1 em cada 5** atividades de cada matéria é do tipo `"explicacao"`; 
 | `silabas`, `palavras` | `titulo`, `itens` (MAIÚSCULAS) | alfabetização (1º e 2º ano) |
 | `frases` | `titulo`, `itens` | frases curtas para ler (alfabetização) |
 | `desenho` | `enunciado`, `altura` (mm, 40 a 60) | espaço para desenhar (não conta como questão; use pouco, só até o 3º ano) |
+| `figura` | `nome`, `legenda`, `grande` | ilustração própria (veja "Ilustrações") |
 | `questao` | veja abaixo | as questões (são numeradas sozinhas) |
+
+### Ilustrações (obrigatórias nas atividades novas)
+Cada atividade nova tem **1 a 3 desenhos próprios**, feitos em SVG dentro do próprio arquivo (sem imagem de fora, sem direitos autorais):
+```json
+"desenhos": {
+  "k04-mat-31-pizza": "<svg viewBox=\"0 0 200 120\">...</svg>"
+},
+"blocos": [
+  {"t":"dica","titulo":"Vamos entender","texto":"..."},
+  {"t":"figura","nome":"k04-mat-31-pizza","legenda":"A pizza dividida em 8 partes iguais.","grande":true},
+  {"t":"questao","enunciado":"...","fig":"k04-mat-31-pizza","alternativas":[...],"correta":2}
+]
+```
+- Nome do desenho: sempre `<id da atividade>-<palavra>`.
+- Bloco `figura` (`nome`, `legenda`, `grande`: true para esquema ou gráfico, ausente para desenho pequeno) ou `"fig"` numa questão (desenho pequeno ao lado do enunciado).
+- O desenho **ensina**: fração em pizza ou barra, reta numérica, gráfico de barras com números do exercício, relógio, planta da sala, ciclo da água, partes da planta, mapa esquemático (sem fronteiras reais detalhadas), linha do tempo, cena do texto, objeto citado na questão. Tudo que aparece no desenho bate com o texto e o gabarito.
+- Estilo da Revisô: contorno `#16213f` com `stroke-width` 3 ou 4, cantos arredondados, cores da Nuvi (`#ff9ecf`, `#f5b47c`, `#94dbe3`, `#f6c86e`, `#a8e0a0`, `#c9a8ff`, `#e0708c`, fundo `#fff8ef`). Texto dentro do SVG com `font-family="Arial"`, `font-size` 12 a 16, só quando ajuda (números do gráfico, rótulos).
+- Permitido: `svg`, `g`, `rect`, `circle`, `ellipse`, `line`, `polyline`, `polygon`, `path`, `text`, `tspan`. Proibido: `script`, `style`, `image`, `foreignObject`, `href`, `url(`, eventos `on...`. Cada SVG com `viewBox` e no máximo 6000 bytes (o site precisa continuar leve).
+- Sem rostos detalhados de pessoas reais, sem marcas.
 
 ### Questão
 - Múltipla escolha: `{"t":"questao","enunciado":"...","alternativas":["a","b","c","d"],"correta":1}`. `correta` é a posição (0, 1, 2, 3) da certa. Use 4 alternativas (3 pode no 1º e 2º ano). Varie a posição da certa.

@@ -2497,6 +2497,8 @@
       .data-topo { display: flex; gap: 14px; align-items: center; margin: 12px 0; }
       .data-fig svg, .ft-fig svg { width: 120px; height: auto; display: block; }
       .ft-fig { margin: 8px 0; }
+      .ft-fig-g svg { width: min(100%, 300px); }
+      .ft-leg { font-size: 0.78rem; opacity: 0.75; margin-top: 4px; }
       .ft-caca { overflow-x: auto; margin: 6px 0; }
       .ft-caca table { border-collapse: collapse; background: #fff; }
       .ft-caca td { width: 26px; height: 26px; text-align: center; font-weight: 800; font-size: 0.82rem; border: 1px solid #d7d2e2; }
@@ -4668,7 +4670,7 @@
               if (b.t === "passos") return tt(b.titulo || "Passo a passo") + `<ol class="ft-pas">${its.map((x) => `<li>${esc(x)}</li>`).join("")}</ol>`;
               if (b.t === "lista") return tt(b.titulo) + `<ul class="ft-lst">${its.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
               if (b.t === "dica") return `<div class="ft-dica"><b>${esc(b.titulo || "Para o adulto")}</b><p>${esc(b.texto)}</p></div>`;
-              if (b.t === "figura") return window.ReviPDF ? `<div class="ft-fig">${ReviPDF.figura(b.nome)}</div>` : "";
+              if (b.t === "figura") return window.ReviPDF ? `<div class="ft-fig${b.grande ? " ft-fig-g" : ""}">${ReviPDF.figura(b.nome)}${b.legenda ? `<p class="ft-leg">${esc(b.legenda)}</p>` : ""}</div>` : "";
               if (b.t === "figuras") return window.ReviPDF ? `<div class="ft-figs">${(b.nomes || []).map((n) => ReviPDF.figura(n)).join("")}</div>` : "";
               if (b.t === "colorir") return tt(b.titulo || "Para colorir") + `<p class="ft-q">${esc(b.enunciado || "")}</p>` + (window.ReviPDF ? `<div class="ft-colorir">${ReviPDF.figura(b.nome, true)}</div>` : "");
               if (b.t === "cacapalavras")
@@ -4693,6 +4695,13 @@
           KITA = {};
         const IC_MAT = { Português: "📖", Matemática: "📐", Ciências: "🔬", História: "🗓", Geografia: "📌", Inglês: "📓" };
         const COR_MAT = { Português: "#ff9ecf", Matemática: "#f5b47c", Ciências: "#94dbe3", História: "#f6c86e", Geografia: "#a8e0a0", Inglês: "#c9a8ff" };
+        /* ilustrações próprias da atividade ("desenhos": SVG no próprio arquivo): o modelo do PDF desenha na tela também */
+        function desenhosFicha(a) {
+          if (!a.desenhos) return "";
+          if (!window.ReviPDF) carregarModelo().then(render, () => {});
+          else ReviPDF.registrar(a.desenhos);
+          return "";
+        }
         function cartaoKit() {
           const k = NUVI && NUVI.kit;
           if (!k || !k.total) return "";
@@ -4739,7 +4748,7 @@
  <p class="mono" style="font-size:.66rem;opacity:.7;margin:-4px 0 12px">${a.tipo === "explicacao" ? "Explicação + " : "Lista · "}${nq} questões${(a.bncc || []).length ? " · BNCC " + esc(a.bncc.join(", ")) : ""}</p>
  ${botoesPDF("kit")}<p class="mono" style="font-size:.66rem;opacity:.7;margin-top:4px">O PDF já vem com o gabarito na última página.</p>
  <button class="btn2" id="kit-gab" aria-pressed="${V.kitGab ? "true" : "false"}" style="margin-top:12px">${V.kitGab ? "Esconder as respostas" : "Ver as respostas na tela"}</button>
- <div class="ficha-tela">${htmlFichaTela(a, !!V.kitGab)}</div></div>`;
+ <div class="ficha-tela">${desenhosFicha(a) + htmlFichaTela(a, !!V.kitGab)}</div></div>`;
           }
           const pills = `<div class="turmas-chips" role="group" aria-label="Ano">${KIT.series.map((x) => `<button class="chip ${x.slug === slug ? "on" : ""}" data-kit-serie="${x.slug}">${esc(x.serie)}</button>`).join("")}</div>`;
           const cab = `<div class="formulario">${topo}${emBiblio ? "" : '<h2 class="tit" style="margin-top:12px">Kit de atividades</h2>'}<p class="sub">${KIT.total} atividades pela BNCC, ${esc(String(Math.round(KIT.total / KIT.series.length)))} por ano em média: listas de questões e explicações com exercícios. Escolha o ano, abra e baixe em PDF com gabarito.</p>${pills}`;
@@ -4823,7 +4832,7 @@
  <p class="mono" style="font-size:.66rem;opacity:.7;margin:-4px 0 12px">Dinâmica + ${nq} questões${a.duracao ? " · " + esc(a.duracao) : ""}${(a.bncc || []).length ? " · BNCC " + esc(a.bncc.join(", ")) : ""}</p>
  ${botoesPDF("esp")}<p class="mono" style="font-size:.66rem;opacity:.7;margin-top:4px">O PDF já vem com o gabarito na última página.</p>
  <button class="btn2" id="esp-gab" aria-pressed="${V.espGab ? "true" : "false"}" style="margin-top:12px">${V.espGab ? "Esconder as respostas" : "Ver as respostas na tela"}</button>
- <div class="ficha-tela">${htmlFichaTela(a, !!V.espGab)}</div></div>`;
+ <div class="ficha-tela">${desenhosFicha(a) + htmlFichaTela(a, !!V.espGab)}</div></div>`;
           }
           const pills = `<div class="turmas-chips" role="group" aria-label="Ano">${ESP.series.map((x) => `<button class="chip ${x.slug === slug ? "on" : ""}" data-esp-serie="${x.slug}">${esc(x.serie)}</button>`).join("")}</div>`;
           const cab = `<div class="formulario">${topo}${emBiblio ? "" : '<h2 class="tit" style="margin-top:12px">Fim de ano e férias</h2>'}<p class="sub">${ESP.total} atividades com dinâmica, ${esc(String(Math.round(ESP.total / ESP.series.length)))} por ano: Natal, Ano Novo, férias, volta às aulas e Carnaval. Cada uma traz o passo a passo da dinâmica, os materiais e exercícios com gabarito.</p>${pills}`;
