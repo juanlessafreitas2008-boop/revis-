@@ -13,9 +13,9 @@
 **Dono:** Juan Lessa. O conteúdo será **auditado por uma professora** antes de publicar.
 
 ## 2. Planos e preços (decididos)
-- **Lançamento (vitalício):** **100 vagas no total** para os dois planos, pagamento **uma vez só**: **Essencial R$ 19,90** ou **Pro R$ 34,90**, para sempre. Objetivo: levantar caixa; depois do lançamento, os planos passam a ser mensais (Essencial R$ 19,90/mês, Pro R$ 34,90/mês). A landing diz "Você faz parte das 100 primeiras pessoas" (falta ligar o contador real de vagas).
-- **Essencial:** R$ 19,90/mês · **100 gerações por semana** · tudo, para famílias e professores.
-- **Pro:** R$ 34,90/mês (selo "+ R$ 15 por mês") · **gerações ilimitadas** · tudo do Essencial. A única diferença entre os planos é o limite. No app, quem entra como mãe/pai vê só as funções da família e troca para o **modo professor** (Perfil/Configurações) para usar as de professor.
+- **Lançamento (vitalício):** **100 vagas no total** para os dois planos, pagamento **uma vez só**: **Essencial R$ 24,90** ou **Pro R$ 39,90**, para sempre. Objetivo: levantar caixa; depois do lançamento, os planos passam a ser mensais (Essencial R$ 24,90/mês, Pro R$ 39,90/mês). A landing diz "Você faz parte das 100 primeiras pessoas" (falta ligar o contador real de vagas).
+- **Essencial:** R$ 24,90/mês · **100 gerações por semana** · tudo, para famílias e professores.
+- **Pro:** R$ 39,90/mês (selo "+ R$ 15 por mês") · **gerações ilimitadas** · tudo do Essencial. A única diferença entre os planos é o limite. No app, quem entra como mãe/pai vê só as funções da família e troca para o **modo professor** (Perfil/Configurações) para usar as de professor.
 - **Modo criança:** sem PIN.
 - **Teste grátis da landing:** simulação com uma revisão pronta (não chama a IA). O exemplo de plano de aula (ABNT e personalizado) fica na seção "Material de aula pronto".
 - **PDFs:** duas versões, *personalizada* (colagem com a Nuvi) e *simples* (família: papel branco; professor: ABNT). Modelo único em `public/app/pdf/modelo.js`.
