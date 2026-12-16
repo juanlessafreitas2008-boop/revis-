@@ -1,0 +1,160 @@
+{
+ "id": "k07-mat-33",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Circunferência: pontos à mesma distância",
+ "resumo": "Reconhecer a circunferência como o conjunto de pontos à mesma distância do centro e usá-la para resolver problemas de alcance e de pontos equidistantes.",
+ "tipo": "lista",
+ "bncc": [
+  "EF07MA22"
+ ],
+ "desenhos": {
+  "k07-mat-33-antena": "<svg viewBox=\"0 0 520 300\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"516\" height=\"296\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"170\" cy=\"150\" r=\"112\" fill=\"#e7f7e4\" stroke=\"#16213f\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/><line x1=\"170\" y1=\"150\" x2=\"282\" y2=\"150\" stroke=\"#e0708c\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"226\" y=\"142\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e0708c\" font-weight=\"bold\">4 km</text><polygon points=\"170,120 158,156 182,156\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"170\" cy=\"118\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><polygon points=\"109.5,172 121.5,160 133.5,172\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"112.5\" y=\"172\" width=\"18\" height=\"14\" rx=\"1\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"121.5\" y=\"204\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Casa A</text><polygon points=\"284.9,96.8 296.9,84.8 308.9,96.8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"287.9\" y=\"96.8\" width=\"18\" height=\"14\" rx=\"1\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"296.9\" y=\"128.8\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\"></text><text x=\"314.9\" y=\"106.8\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">Casa B</text><polygon points=\"102,53 114,41 126,53\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"105\" y=\"53\" width=\"18\" height=\"14\" rx=\"1\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"114\" y=\"85\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Casa C</text><text x=\"170\" y=\"190\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">antena</text><text x=\"400\" y=\"60\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\">Casa A: 2 km</text><text x=\"400\" y=\"80\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\">Casa B: 5 km</text><text x=\"400\" y=\"100\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\">Casa C: 4 km</text><text x=\"400\" y=\"130\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">Distâncias</text><text x=\"400\" y=\"146\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">até a antena</text></svg>",
+  "k07-mat-33-dois-centros": "<svg viewBox=\"0 0 340 250\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"246\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"105\" cy=\"122\" r=\"88\" fill=\"none\" stroke=\"#5b6cff\" stroke-width=\"3\"/><circle cx=\"237\" cy=\"122\" r=\"88\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"3\"/><line x1=\"105\" y1=\"122\" x2=\"237\" y2=\"122\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"171\" y=\"142\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">6 cm</text><line x1=\"105\" y1=\"122\" x2=\"171\" y2=\"63.8\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"237\" y1=\"122\" x2=\"171\" y2=\"63.8\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"105\" cy=\"122\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"237\" cy=\"122\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"171\" cy=\"63.8\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"171\" cy=\"180.2\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"91\" y=\"127\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">P</text><text x=\"251\" y=\"127\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Q</text><text x=\"171\" y=\"51.8\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">X</text><text x=\"171\" y=\"204.2\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Y</text><text x=\"121\" y=\"82\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#5b6cff\" font-weight=\"bold\">4 cm</text><text x=\"221\" y=\"82\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#e0708c\" font-weight=\"bold\">4 cm</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A circunferência é o conjunto de todos os pontos que estão à mesma distância de um ponto fixo, o centro. Essa distância é o raio, e o diâmetro vale dois raios. Por isso o compasso funciona: a ponta seca fica no centro e a abertura é o raio. Exemplo: uma antena alcança casas a até 4 km. Todas as casas a exatamente 4 km estão na circunferência de centro na antena e raio 4 km; as que estão mais perto ficam dentro dela e recebem o sinal."
+  },
+  {
+   "t": "figura",
+   "nome": "k07-mat-33-antena",
+   "legenda": "Mapa esquemático: a antena, a circunferência de raio 4 km e três casas.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é uma circunferência?",
+   "alternativas": [
+    "Qualquer linha curva fechada",
+    "O conjunto dos pontos que estão à mesma distância de um centro",
+    "A região de dentro de uma roda",
+    "Um polígono com muitos lados"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A antena da figura alcança até 4 km. Qual casa fica sem sinal?",
+   "alternativas": [
+    "Casa A",
+    "Casa C",
+    "Casa B",
+    "Nenhuma"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A casa C está exatamente sobre a circunferência. A que distância ela está da antena?",
+   "linha": true,
+   "resposta": "4 km (a medida do raio)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o diâmetro da circunferência da figura?",
+   "linha": true,
+   "resposta": "8 km (2 x 4 km)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma cabra está presa a uma estaca por uma corda de 3 m. Que região ela pode alcançar para comer o capim?",
+   "alternativas": [
+    "Um quadrado de lado 3 m",
+    "Uma faixa de 3 m de largura",
+    "Só os pontos a exatamente 3 m da estaca",
+    "Um círculo de raio 3 m com centro na estaca"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para desenhar uma circunferência de 10 cm de diâmetro, qual deve ser a abertura do compasso?",
+   "alternativas": [
+    "5 cm",
+    "10 cm",
+    "20 cm",
+    "2,5 cm"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "figura",
+   "nome": "k07-mat-33-dois-centros",
+   "legenda": "Duas circunferências de raio 4 cm com centros P e Q, a 6 cm um do outro.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na figura das duas circunferências, a que distância o ponto X está de P? E de Q?",
+   "linha": true,
+   "resposta": "4 cm de P e 4 cm de Q."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos pontos da figura estão, ao mesmo tempo, a 4 cm de P e a 4 cm de Q?",
+   "alternativas": [
+    "Nenhum",
+    "1",
+    "2",
+    "Infinitos"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se P e Q estivessem a 10 cm um do outro, quantos pontos estariam a 4 cm de cada um?",
+   "alternativas": [
+    "Nenhum, as circunferências não se encontram",
+    "1",
+    "2",
+    "4"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "E se P e Q estivessem a 8 cm um do outro, quantos pontos estariam a 4 cm de cada um? Onde fica esse ponto?",
+   "linha": true,
+   "resposta": "1 ponto, o ponto médio do segmento PQ (as circunferências só se tocam)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num alvo, há circunferências de mesmo centro com raios de 2 cm, 4 cm e 6 cm. Uma flecha acertou a 5 cm do centro. Onde ela está?",
+   "alternativas": [
+    "Dentro do círculo de raio 2 cm",
+    "Entre as circunferências de raio 2 cm e 4 cm",
+    "Entre as circunferências de raio 4 cm e 6 cm",
+    "Fora do alvo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um irrigador gira e molha o gramado até 5 m de distância. Uma mangueira vai contornar a borda da parte molhada. Usando pi = 3,14, quanto mede esse contorno?",
+   "alternativas": [
+    "15,7 m",
+    "31,4 m",
+    "78,5 m",
+    "10 m"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num mapa, sabe-se só que uma sorveteria fica a 2 km da escola. Onde ela pode estar?",
+   "linha": true,
+   "resposta": "Em qualquer ponto da circunferência com centro na escola e raio 2 km."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num mapa com escala 1 cm = 1 km, duas escolas, A e B, estão a 6 cm uma da outra. Uma praça será construída a 5 km de cada escola. Explique como achar o lugar da praça com o compasso e quantas possibilidades existem.",
+   "linhas": 4,
+   "resposta": "Traço uma circunferência de raio 5 cm com centro em A e outra de raio 5 cm com centro em B. Os pontos onde elas se cruzam estão a 5 km das duas escolas. Há 2 possibilidades, uma de cada lado do segmento AB."
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "k08-mat-25",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Potências de 10 nos prefixos de medida",
+ "resumo": "Usar potências de 10 com expoentes positivos e negativos para entender e converter prefixos como quilo, mega, mili e micro.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08MA01"
+ ],
+ "desenhos": {
+  "k08-mat-25-prefixos": "<svg viewBox=\"0 0 480 210\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"476\" height=\"206\" rx=\"14\" fill=\"#fff8ef\"/><line x1=\"24\" y1=\"120\" x2=\"456\" y2=\"120\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"440\" y1=\"120\" x2=\"462\" y2=\"120\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"462,120 453.9,123.9 453.9,116.1\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"40\" y1=\"112\" x2=\"40\" y2=\"128\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"52\" width=\"56\" height=\"46\" rx=\"10\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"40\" y=\"72\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">nano</text><text x=\"40\" y=\"90\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">n</text><text x=\"40\" y=\"148\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">10</text><text x=\"49\" y=\"140\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">-9</text><line x1=\"104\" y1=\"112\" x2=\"104\" y2=\"128\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"76\" y=\"52\" width=\"56\" height=\"46\" rx=\"10\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"104\" y=\"72\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">micro</text><text x=\"104\" y=\"90\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">µ</text><text x=\"104\" y=\"148\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">10</text><text x=\"113\" y=\"140\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">-6</text><line x1=\"168\" y1=\"112\" x2=\"168\" y2=\"128\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"140\" y=\"52\" width=\"56\" height=\"46\" rx=\"10\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"168\" y=\"72\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">mili</text><text x=\"168\" y=\"90\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">m</text><text x=\"168\" y=\"148\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">10</text><text x=\"177\" y=\"140\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">-3</text><line x1=\"232\" y1=\"112\" x2=\"232\" y2=\"128\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"204\" y=\"52\" width=\"56\" height=\"46\" rx=\"10\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"232\" y=\"72\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">unidade</text><text x=\"232\" y=\"89\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">1</text><text x=\"232\" y=\"148\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">10</text><text x=\"241\" y=\"140\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">0</text><line x1=\"296\" y1=\"112\" x2=\"296\" y2=\"128\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"268\" y=\"52\" width=\"56\" height=\"46\" rx=\"10\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"296\" y=\"72\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">quilo</text><text x=\"296\" y=\"90\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">k</text><text x=\"296\" y=\"148\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">10</text><text x=\"305\" y=\"140\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">3</text><line x1=\"360\" y1=\"112\" x2=\"360\" y2=\"128\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"332\" y=\"52\" width=\"56\" height=\"46\" rx=\"10\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"360\" y=\"72\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">mega</text><text x=\"360\" y=\"90\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">M</text><text x=\"360\" y=\"148\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">10</text><text x=\"369\" y=\"140\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">6</text><line x1=\"424\" y1=\"112\" x2=\"424\" y2=\"128\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"396\" y=\"52\" width=\"56\" height=\"46\" rx=\"10\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"424\" y=\"72\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">giga</text><text x=\"424\" y=\"90\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">G</text><text x=\"424\" y=\"148\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">10</text><text x=\"433\" y=\"140\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">9</text><text x=\"240\" y=\"28\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Cada passo para a direita multiplica por 1 000 = 10³</text><line x1=\"60\" y1=\"180\" x2=\"420\" y2=\"180\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"420,180 413.7,183 413.7,177\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"240\" y=\"198\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">do menor para o maior</text></svg>",
+  "k08-mat-25-regua": "<svg viewBox=\"0 0 328 124\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"324\" height=\"120\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"10\" y=\"40\" width=\"306\" height=\"50\" rx=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"26\" y1=\"40\" x2=\"26\" y2=\"62\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"26\" y=\"82\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">0</text><line x1=\"35\" y1=\"40\" x2=\"35\" y2=\"48\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"44\" y1=\"40\" x2=\"44\" y2=\"48\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"53\" y1=\"40\" x2=\"53\" y2=\"48\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"62\" y1=\"40\" x2=\"62\" y2=\"48\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"71\" y1=\"40\" x2=\"71\" y2=\"54\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80\" y1=\"40\" x2=\"80\" y2=\"48\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"89\" y1=\"40\" x2=\"89\" y2=\"48\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"98\" y1=\"40\" x2=\"98\" y2=\"48\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"107\" y1=\"40\" x2=\"107\" y2=\"48\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"116\" y1=\"40\" x2=\"116\" y2=\"62\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"116\" y=\"82\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">1 cm</text><line x1=\"125\" y1=\"40\" x2=\"125\" y2=\"48\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"134\" y1=\"40\" x2=\"134\" y2=\"48\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"143\" y1=\"40\" x2=\"143\" y2=\"48\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"152\" y1=\"40\" x2=\"152\" y2=\"48\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"161\" y1=\"40\" x2=\"161\" y2=\"54\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"170\" y1=\"40\" x2=\"170\" y2=\"48\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"179\" y1=\"40\" x2=\"179\" y2=\"48\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"188\" y1=\"40\" x2=\"188\" y2=\"48\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"197\" y1=\"40\" x2=\"197\" y2=\"48\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"206\" y1=\"40\" x2=\"206\" y2=\"62\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"206\" y=\"82\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">2 cm</text><line x1=\"215\" y1=\"40\" x2=\"215\" y2=\"48\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"224\" y1=\"40\" x2=\"224\" y2=\"48\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"233\" y1=\"40\" x2=\"233\" y2=\"48\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"242\" y1=\"40\" x2=\"242\" y2=\"48\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"251\" y1=\"40\" x2=\"251\" y2=\"54\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"260\" y1=\"40\" x2=\"260\" y2=\"48\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"269\" y1=\"40\" x2=\"269\" y2=\"48\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"278\" y1=\"40\" x2=\"278\" y2=\"48\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"287\" y1=\"40\" x2=\"287\" y2=\"48\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"296\" y1=\"40\" x2=\"296\" y2=\"62\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"296\" y=\"82\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">3 cm</text><path d=\"M26,36 Q71,20 116,36\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"71\" y=\"18\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1 cm = 10 mm</text><text x=\"90\" y=\"112\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">1 mm = 10⁻³ m</text><text x=\"240\" y=\"112\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">1 cm = 10⁻² m</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Os prefixos das unidades de medida são potências de 10. Quilo (k) significa 10³ = 1 000; mega (M), 10⁶; giga (G), 10⁹. Para o muito pequeno, usamos expoentes negativos: mili (m) é 10⁻³ = 1/1 000; micro (µ), 10⁻⁶; nano (n), 10⁻⁹. Exemplo: 3,6 km = 3,6 · 10³ m = 3 600 m. Para trocar de prefixo, comparamos os expoentes: de quilômetro para milímetro são 3 - (-3) = 6 passos de 10, então 1 km = 10⁶ mm."
+  },
+  {
+   "t": "figura",
+   "nome": "k08-mat-25-prefixos",
+   "legenda": "A escada dos prefixos: cada degrau vale mil vezes o anterior.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos metros tem 1 quilômetro, em potência de 10?",
+   "alternativas": [
+    "10²",
+    "10³",
+    "10⁶",
+    "10⁻³"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto vale 1 milímetro em metros?",
+   "alternativas": [
+    "10³ m",
+    "10⁻² m",
+    "10⁻³ m",
+    "10⁻⁶ m"
+   ],
+   "correta": 2,
+   "fig": "k08-mat-25-regua"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva 5 km em metros, em notação científica.",
+   "linha": true,
+   "resposta": "5 · 10³ m (5 000 m)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma usina produz 2 MW (megawatts). Quantos watts são, escritos por extenso com algarismos?",
+   "linha": true,
+   "resposta": "2 000 000 W (2 · 10⁶ W)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos micrômetros (µm) cabem em 1 milímetro?",
+   "alternativas": [
+    "10",
+    "100",
+    "1 000",
+    "1 000 000"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos nanômetros cabem em 1 micrômetro?",
+   "alternativas": [
+    "1 000",
+    "100",
+    "10⁶",
+    "10⁻³"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma frequência de 3 GHz (gigahertz) corresponde a quantos hertz, em potência de 10?",
+   "linha": true,
+   "resposta": "3 · 10⁹ Hz."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva 4,5 km em milímetros, usando potência de 10. Mostre como você pensou.",
+   "linhas": 2,
+   "resposta": "4,5 · 10⁶ mm. De km (10³) para mm (10⁻³) há 6 passos de 10, então multiplicamos por 10⁶: 4,5 · 10⁶ mm = 4 500 000 mm."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma garrafa tem 250 mL. Quanto é isso em litros?",
+   "alternativas": [
+    "2,5 L",
+    "25 L",
+    "0,025 L",
+    "0,25 L"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um saco de cimento tem 7,2 · 10⁴ g. Quantos quilogramas são?",
+   "linha": true,
+   "resposta": "72 kg (72 000 g : 1 000)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um fio de cabelo tem espessura de 0,000 08 m. Quanto é isso em micrômetros?",
+   "linha": true,
+   "resposta": "80 µm (0,000 08 : 0,000 001 = 80)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual medida é maior?",
+   "alternativas": [
+    "3 mm",
+    "2 000 µm",
+    "As duas são iguais.",
+    "Não é possível comparar."
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um giga é quantas vezes maior que um quilo? Use as propriedades das potências para responder.",
+   "linhas": 2,
+   "resposta": "10⁶ vezes (um milhão de vezes), pois 10⁹ : 10³ = 10⁹⁻³ = 10⁶."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma bactéria mede 2 µm de comprimento. Quantas bactérias iguais a essa, enfileiradas, formariam uma fila de 1 cm?",
+   "linhas": 3,
+   "resposta": "5 000 bactérias. 1 cm = 10⁻² m = 10 000 µm, e 10 000 : 2 = 5 000."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente uma situação do dia a dia que use o prefixo mili ou quilo e transforme a medida em outra unidade usando potência de 10.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: um remédio de 500 mg tem 500 · 10⁻³ g = 0,5 g."
+  }
+ ]
+}

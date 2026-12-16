@@ -1,0 +1,182 @@
+{
+ "id": "k07-geo-14",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Geografia",
+ "faixa": "Geografia · 7º ano",
+ "titulo": "Símbolos proporcionais e cartogramas",
+ "resumo": "Interpretar e planejar mapas de símbolos proporcionais e cartogramas com dados de população.",
+ "tipo": "lista",
+ "bncc": [
+  "EF07GE09"
+ ],
+ "desenhos": {
+  "k07-geo-14-circulos": "<svg viewBox=\"0 0 500 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"496\" height=\"236\" rx=\"14\" fill=\"#fff8ef\"/><text x=\"200\" y=\"22\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">População dos municípios (estado inventado)</text><rect x=\"330\" y=\"34\" width=\"80\" height=\"196\" fill=\"#94dbe3\"/><path d=\"M40 40 L330 34 L338 90 L326 140 L336 200 L330 230 L60 226 L30 160 L48 100 Z\" fill=\"#f3e7c9\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"372\" y=\"130\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">mar</text><circle cx=\"300\" cy=\"70\" r=\"28.3\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"265.7157287525381\" y=\"75\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">A</text><circle cx=\"170\" cy=\"120\" r=\"14.1\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"149.85786437626905\" y=\"125\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">B</text><circle cx=\"90\" cy=\"70\" r=\"7.1\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"76.92893218813452\" y=\"75\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">C</text><circle cx=\"300\" cy=\"170\" r=\"21.2\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"272.7867965644036\" y=\"175\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">D</text><circle cx=\"110\" cy=\"180\" r=\"4.5\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"99.52786404500043\" y=\"185\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">E</text><rect x=\"420\" y=\"40\" width=\"70\" height=\"150\" rx=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"455\" y=\"58\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Legenda</text><circle cx=\"455\" cy=\"86\" r=\"10\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"455\" y=\"112\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">100 mil</text><circle cx=\"455\" cy=\"148\" r=\"20\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"455\" y=\"182\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">400 mil</text></svg>",
+  "k07-geo-14-cartograma": "<svg viewBox=\"0 0 490 224\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"486\" height=\"220\" rx=\"14\" fill=\"#fff8ef\"/><text x=\"120\" y=\"22\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Mapa comum</text><text x=\"360\" y=\"22\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Cartograma</text><rect x=\"20\" y=\"40\" width=\"150\" height=\"150\" rx=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"95\" y=\"120\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">X</text><rect x=\"176\" y=\"140\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"201\" y=\"170\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Y</text><rect x=\"270\" y=\"130\" width=\"60\" height=\"60\" rx=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"300\" y=\"165\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">X</text><rect x=\"336\" y=\"50\" width=\"140\" height=\"140\" rx=\"8\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"406\" y=\"125\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Y</text><text x=\"120\" y=\"212\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">tamanho = área do território</text><text x=\"370\" y=\"212\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">tamanho = número de moradores</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Mapas temáticos mostram um assunto, como população, produção ou chuvas. No mapa de símbolos proporcionais, cada lugar recebe um símbolo, quase sempre um círculo, cuja ÁREA é proporcional à quantidade. Assim, um município com o quádruplo de moradores tem um círculo com o quádruplo da área, ou seja, com o raio apenas duas vezes maior. Exemplo: na legenda, 100 mil moradores têm raio 10 e 400 mil moradores têm raio 20. Já o cartograma muda o tamanho das próprias áreas do mapa de acordo com um dado."
+  },
+  {
+   "t": "figura",
+   "nome": "k07-geo-14-circulos",
+   "legenda": "Mapa de símbolos proporcionais de um estado inventado, com cinco municípios (dados do exercício).",
+   "grande": true
+  },
+  {
+   "t": "tabela",
+   "titulo": "Dados do mapa",
+   "cab": [
+    "Município",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "linhas": [
+    [
+     "Moradores",
+     "800 000",
+     "200 000",
+     "50 000",
+     "450 000",
+     "20 000"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é um mapa temático?",
+   "alternativas": [
+    "Um mapa que mostra só os limites dos países.",
+    "Um mapa que representa um assunto específico, como população ou produção.",
+    "Um desenho sem legenda e sem título.",
+    "Um mapa usado apenas em viagens de avião."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um mapa de símbolos proporcionais, o tamanho do círculo indica:",
+   "alternativas": [
+    "a cor preferida dos moradores",
+    "a altitude do município",
+    "a quantidade representada, como o número de moradores",
+    "a distância até a capital do país"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo mapa e pela tabela, qual é o município mais populoso? E o menos populoso?",
+   "linha": true,
+   "resposta": "Mais populoso: A (800 000). Menos populoso: E (20 000)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas vezes a população do município A é maior que a do município B?",
+   "alternativas": [
+    "2 vezes",
+    "4 vezes",
+    "8 vezes",
+    "16 vezes"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mapa, o raio do círculo de A é o dobro do raio do círculo de B. Então a área do círculo de A é:",
+   "alternativas": [
+    "igual à área de B",
+    "o dobro da área de B",
+    "a metade da área de B",
+    "o quádruplo da área de B"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o tamanho dos círculos deve ser proporcional à área, e não ao raio?",
+   "linhas": 2,
+   "resposta": "Porque o olho compara a área. Se o raio fosse proporcional, um município com 4 vezes mais moradores teria um círculo com área 16 vezes maior, exagerando a diferença."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a população total dos cinco municípios?",
+   "linha": true,
+   "resposta": "1 520 000 moradores (800 000 + 200 000 + 50 000 + 450 000 + 20 000)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo mapa, os municípios mais populosos ficam perto do mar ou no interior? Que explicação você daria?",
+   "linha": true,
+   "resposta": "Perto do mar (A e D, no litoral). Possíveis explicações: portos, comércio e ocupação mais antiga do litoral."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para mostrar o número total de moradores de cada município, o mais adequado é:",
+   "alternativas": [
+    "círculos proporcionais",
+    "linhas de altitude",
+    "setas de vento",
+    "pintar todos os municípios da mesma cor"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "figura",
+   "nome": "k07-geo-14-cartograma",
+   "legenda": "Duas regiões inventadas: X tem território grande e poucos moradores; Y tem território pequeno e muitos moradores.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é um cartograma?",
+   "alternativas": [
+    "Um mapa que só mostra rodovias.",
+    "Uma tabela sem nenhum desenho.",
+    "Um mapa em que o tamanho das áreas é alterado de acordo com um dado, como a população.",
+    "Uma fotografia tirada de avião."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a região Y aparece pequena no mapa comum e grande no cartograma?",
+   "linhas": 2,
+   "resposta": "Porque no mapa comum o tamanho mostra a área do território, que é pequena em Y. No cartograma o tamanho mostra o número de moradores, que é grande em Y."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Programas de computador que sobrepõem camadas de informação em um mapa, como ruas, rios e população, são chamados de:",
+   "alternativas": [
+    "planisférios de papel",
+    "rosas dos ventos",
+    "globos terrestres",
+    "Sistemas de Informação Geográfica (SIG)"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na legenda de um mapa de símbolos proporcionais, deve aparecer:",
+   "alternativas": [
+    "apenas o nome do autor",
+    "exemplos de círculos com os valores que representam",
+    "somente a data em que o mapa foi feito",
+    "a lista de todas as ruas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Proponha um mapa temático com símbolos proporcionais sobre sua escola ou seu bairro. Diga o tema, o que cada círculo representaria e o que você espera descobrir.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: número de alunos que moram em cada rua do bairro, com círculos maiores nas ruas com mais alunos, para ver de onde vem a maioria dos estudantes."
+  }
+ ]
+}

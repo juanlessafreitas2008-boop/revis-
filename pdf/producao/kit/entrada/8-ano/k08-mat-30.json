@@ -1,0 +1,150 @@
+{
+ "id": "k08-mat-30",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Proporcional ou não? Lendo gráficos de grandezas",
+ "resumo": "Identificar pelo gráfico, pela tabela e pela sentença se duas grandezas são diretamente, inversamente ou não proporcionais.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08MA12",
+  "EF08MA13"
+ ],
+ "desenhos": {
+  "k08-mat-30-graficos": "<svg viewBox=\"0 0 540 214\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"536\" height=\"210\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"20\" y=\"14\" width=\"160\" height=\"186\" rx=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"100\" y=\"34\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Gráfico A</text><line x1=\"50\" y1=\"180\" x2=\"50\" y2=\"50\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"50,50 52.6,55.4 47.4,55.4\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"50\" y1=\"180\" x2=\"170\" y2=\"180\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"170,180 164.6,182.6 164.6,177.4\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"168\" y=\"196\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">x</text><text x=\"40\" y=\"58\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">y</text><text x=\"44\" y=\"194\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">0</text><polyline points=\"50,180 146,60\" fill=\"none\" stroke=\"#3a8fa0\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"74\" cy=\"150\" r=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"98\" cy=\"120\" r=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"122\" cy=\"90\" r=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"80\" y=\"162\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">(2, 6)</text><rect x=\"190\" y=\"14\" width=\"160\" height=\"186\" rx=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"270\" y=\"34\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Gráfico B</text><line x1=\"220\" y1=\"180\" x2=\"220\" y2=\"50\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"220,50 222.6,55.4 217.4,55.4\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"220\" y1=\"180\" x2=\"340\" y2=\"180\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"340,180 334.6,182.6 334.6,177.4\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"338\" y=\"196\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">x</text><text x=\"210\" y=\"58\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">y</text><text x=\"214\" y=\"194\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">0</text><polyline points=\"232,60 234.4,80 236.8,94.3 239.2,105 241.6,113.3 244,120 246.4,125.5 248.8,130 251.2,133.8 253.6,137.1 256,140 258.4,142.5 260.8,144.7 263.2,146.7 265.6,148.4 268,150 270.4,151.4 272.8,152.7 275.2,153.9 277.6,155 280,156 282.4,156.9 284.8,157.8 287.2,158.6 289.6,159.3 292,160 294.4,160.6 296.8,161.2 299.2,161.8 301.6,162.4 304,162.9 306.4,163.3 308.8,163.8 311.2,164.2 313.6,164.6 316,165\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"244\" cy=\"120\" r=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"268\" cy=\"150\" r=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"316\" cy=\"165\" r=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"274\" y=\"144\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">(4, 6)</text><rect x=\"360\" y=\"14\" width=\"160\" height=\"186\" rx=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"440\" y=\"34\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Gráfico C</text><line x1=\"390\" y1=\"180\" x2=\"390\" y2=\"50\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"390,50 392.6,55.4 387.4,55.4\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"390\" y1=\"180\" x2=\"510\" y2=\"180\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"510,180 504.6,182.6 504.6,177.4\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"508\" y=\"196\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">x</text><text x=\"380\" y=\"58\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">y</text><text x=\"384\" y=\"194\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">0</text><polyline points=\"390,130 474,60\" fill=\"none\" stroke=\"#4f9a47\" stroke-width=\"3.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"390\" cy=\"130\" r=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"398\" y=\"134\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">(0, 10)</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Duas grandezas são diretamente proporcionais quando a razão y/x é sempre a mesma: y = kx. O gráfico é uma reta que passa pela origem (0, 0). São inversamente proporcionais quando o produto x · y é sempre o mesmo: y = k/x. O gráfico é uma curva que se aproxima dos eixos sem tocá-los. Se nenhuma das duas coisas acontece, elas são não proporcionais. Exemplo: um estacionamento cobra R$ 10,00 fixos mais R$ 2,00 por hora: y = 10 + 2x. O gráfico é uma reta, mas não passa pela origem, e dobrar as horas não dobra o preço."
+  },
+  {
+   "t": "figura",
+   "nome": "k08-mat-30-graficos",
+   "legenda": "Três gráficos: y = 3x, y = 24/x e y = 10 + 2x.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "O gráfico A representa grandezas:",
+   "alternativas": [
+    "inversamente proporcionais",
+    "não proporcionais",
+    "diretamente proporcionais",
+    "que não variam"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O gráfico B representa grandezas:",
+   "alternativas": [
+    "inversamente proporcionais",
+    "diretamente proporcionais",
+    "não proporcionais, mas com reta",
+    "iguais"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O gráfico C é uma reta. Por que as grandezas NÃO são diretamente proporcionais?",
+   "linhas": 2,
+   "resposta": "Porque a reta não passa pela origem: quando x = 0, y = 10. A razão y/x não é constante, e dobrar x não dobra y."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No gráfico A, o ponto (2, 6) pertence à reta. Qual é a constante de proporcionalidade k em y = kx?",
+   "linha": true,
+   "resposta": "k = 3 (6 : 2)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No gráfico B, y = 24/x. Qual é o valor de y quando x = 8?",
+   "linha": true,
+   "resposta": "y = 3."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A tabela mostra x = 1, 2, 3, 4 e y = 4, 8, 12, 16. Qual sentença representa a relação?",
+   "alternativas": [
+    "y = x + 3",
+    "y = 4/x",
+    "y = x²",
+    "y = 4x"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "A tabela mostra x = 2, 3, 4, 6 e y = 12, 8, 6, 4. Que tipo de relação é essa? Escreva a sentença algébrica.",
+   "linhas": 2,
+   "resposta": "Inversamente proporcional, pois x · y = 24 em todos os pares; sentença y = 24/x."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O lado de um quadrado (1, 2, 3 cm) e sua área (1, 4, 9 cm²) são grandezas:",
+   "alternativas": [
+    "diretamente proporcionais",
+    "inversamente proporcionais",
+    "não proporcionais",
+    "iguais"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um pão custa R$ 0,50. Escreva a sentença do preço y em função da quantidade x de pães.",
+   "linha": true,
+   "resposta": "y = 0,5x."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Seis pedreiros constroem um muro em 12 dias. Trabalhando no mesmo ritmo, em quantos dias 8 pedreiros fariam o mesmo muro?",
+   "alternativas": [
+    "16 dias",
+    "9 dias",
+    "10 dias",
+    "14 dias"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No estacionamento da explicação (y = 10 + 2x), quanto se paga por 2 horas e por 4 horas?",
+   "linha": true,
+   "resposta": "2 horas: R$ 14,00; 4 horas: R$ 18,00."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual sentença representa grandezas diretamente proporcionais?",
+   "alternativas": [
+    "y = 7/x",
+    "y = x + 7",
+    "y = 7x",
+    "y = x² + 7"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um carro a 60 km/h faz uma viagem em 4 horas. Quanto tempo levaria a 80 km/h, na mesma estrada?",
+   "linha": true,
+   "resposta": "3 horas (60 · 4 = 240 km; 240 : 80 = 3)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma tabela de valores, como saber se as grandezas são diretamente ou inversamente proporcionais?",
+   "linhas": 2,
+   "resposta": "Se a divisão y : x dá sempre o mesmo número, são diretamente proporcionais; se a multiplicação x · y dá sempre o mesmo número, são inversamente proporcionais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente uma situação com grandezas inversamente proporcionais, escreva a sentença e diga como seria o gráfico.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: dividir 120 balas igualmente entre x crianças: y = 120/x; o gráfico é uma curva que desce e se aproxima dos eixos."
+  }
+ ]
+}

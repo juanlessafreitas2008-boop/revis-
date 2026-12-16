@@ -1,0 +1,151 @@
+{
+ "id": "k08-mat-34",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Áreas de figuras compostas: praças e terrenos",
+ "resumo": "Calcular áreas de terrenos e praças dividindo-os em retângulos, triângulos, trapézios e partes de círculo.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08MA19"
+ ],
+ "desenhos": {
+  "k08-mat-34-praca": "<svg viewBox=\"0 0 380 270\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"376\" height=\"266\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"30\" y=\"30\" width=\"300\" height=\"200\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"180\" cy=\"130\" r=\"30\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"180\" y=\"150\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">fonte</text><polygon points=\"30,30 110,30 30,90\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"52\" y=\"52\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">flores</text><line x1=\"180\" y1=\"130\" x2=\"210\" y2=\"130\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"195\" y=\"124\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">3 m</text><text x=\"180\" y=\"250\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">30 m</text><text x=\"338\" y=\"134\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">20 m</text><text x=\"70\" y=\"24\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">8 m</text><text x=\"24\" y=\"64\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">6 m</text><text x=\"250\" y=\"190\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">grama</text></svg>",
+  "k08-mat-34-terreno": "<svg viewBox=\"0 0 240 224\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"236\" height=\"220\" rx=\"14\" fill=\"#fff8ef\"/><polygon points=\"30,70 110,22 190,70 190,190 30,190\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"30\" y1=\"70\" x2=\"190\" y2=\"70\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"110\" y1=\"22\" x2=\"110\" y2=\"70\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"116\" y=\"56\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">6 m</text><text x=\"110\" y=\"208\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">20 m</text><text x=\"198\" y=\"134\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">15 m</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para calcular a área de uma figura composta, dividimos a figura em partes conhecidas (retângulos, triângulos, trapézios, círculos), calculamos a área de cada parte e somamos. Se a figura tem um \"buraco\", calculamos a área de fora e subtraímos a parte retirada. Para o círculo, usamos A = π · r², com π ≈ 3,14. Exemplo: um quadrado de 10 m de lado com uma fonte circular de raio 5 m no meio tem 100 - 3,14 · 25 = 100 - 78,5 = 21,5 m² de área fora da fonte."
+  },
+  {
+   "t": "figura",
+   "nome": "k08-mat-34-praca",
+   "legenda": "Planta de uma praça retangular com fonte circular e canteiro de flores triangular.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área total da praça, em m²?",
+   "linha": true,
+   "resposta": "600 m² (30 · 20)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para cercar a praça com uma grade, quantos metros de grade são necessários?",
+   "alternativas": [
+    "50 m",
+    "100 m",
+    "600 m",
+    "120 m"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área da fonte circular (raio 3 m)? Use π = 3,14.",
+   "alternativas": [
+    "18,84 m²",
+    "9,42 m²",
+    "28,26 m²",
+    "113,04 m²"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O canteiro de flores é um triângulo retângulo com catetos de 6 m e 8 m. Qual é a sua área?",
+   "linha": true,
+   "resposta": "24 m² (6 · 8 : 2)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área coberta por grama (praça sem a fonte e sem o canteiro)?",
+   "alternativas": [
+    "547,74 m²",
+    "571,74 m²",
+    "600 m²",
+    "552,26 m²"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O metro quadrado de grama plantada custa R$ 12,00. Quanto custa cobrir toda a área de grama?",
+   "linha": true,
+   "resposta": "R$ 6 572,88 (547,74 · 12)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área do terreno do desenho ao lado?",
+   "alternativas": [
+    "300 m²",
+    "420 m²",
+    "360 m²",
+    "330 m²"
+   ],
+   "correta": 2,
+   "fig": "k08-mat-34-terreno"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o metro quadrado desse terreno custa R$ 250,00, qual é o preço do terreno?",
+   "linha": true,
+   "resposta": "R$ 90 000,00 (360 · 250)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em volta de uma fonte de raio 3 m, será feita uma pista circular até o raio de 5 m (formato de anel). Qual é a área da pista? Use π = 3,14.",
+   "linhas": 2,
+   "resposta": "50,24 m²: 3,14 · 5² - 3,14 · 3² = 78,5 - 28,26 = 50,24."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma janela tem a forma de um retângulo de 8 dm por 5 dm com um semicírculo de raio 4 dm em cima. Qual é a área da janela? Use π = 3,14.",
+   "linhas": 2,
+   "resposta": "65,12 dm²: retângulo 8 · 5 = 40 e semicírculo 3,14 · 16 : 2 = 25,12; total 65,12."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um terreno tem forma de trapézio com bases de 18 m e 12 m e altura de 10 m. Calcule a área de dois modos: pela fórmula do trapézio e dividindo em um retângulo e um triângulo.",
+   "linhas": 3,
+   "resposta": "Fórmula: (18 + 12) · 10 : 2 = 150 m². Dividindo: retângulo 12 · 10 = 120 e triângulo de base 6 e altura 10: 30; total 150 m²."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um losango é desenhado ligando os pontos médios dos lados de um retângulo de 10 cm por 6 cm. Qual é a área do losango?",
+   "alternativas": [
+    "60 cm²",
+    "15 cm²",
+    "16 cm²",
+    "30 cm²"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um canteiro tem a forma de um quarto de círculo com raio de 10 m. Qual é a sua área? Use π = 3,14.",
+   "linha": true,
+   "resposta": "78,5 m² (3,14 · 100 : 4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para calcular a área de grama da praça, qual estratégia está correta?",
+   "alternativas": [
+    "Somar as áreas da praça, da fonte e do canteiro",
+    "Subtrair da área da praça as áreas da fonte e do canteiro",
+    "Multiplicar a área da fonte pela do canteiro",
+    "Calcular só o perímetro da praça"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Desenhe a planta de uma quadra ou de um jardim formado por pelo menos duas figuras diferentes, coloque as medidas e calcule a área total.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. O desenho deve ter pelo menos duas figuras com medidas, e a área total deve ser a soma (ou diferença) correta das áreas das partes."
+  }
+ ]
+}

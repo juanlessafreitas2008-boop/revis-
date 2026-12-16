@@ -1,0 +1,166 @@
+{
+ "id": "k07-mat-35",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Do centímetro cúbico ao litro",
+ "resumo": "Calcular volumes de blocos retangulares em m³, dm³ e cm³ e relacioná-los com a capacidade em litros e mililitros.",
+ "tipo": "lista",
+ "bncc": [
+  "EF07MA30"
+ ],
+ "desenhos": {
+  "k07-mat-35-cubos": "<svg viewBox=\"0 0 450 256\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"446\" height=\"252\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"70,70 190,70 190,190 70,190\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"70,70 142,10 262,10 190,70\" fill=\"#c4eef2\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"190,70 262,10 262,130 190,190\" fill=\"#6fc3cc\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"130\" y=\"212\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">10 cm</text><text x=\"64\" y=\"135\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">10 cm</text><text x=\"100\" y=\"36\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">10 cm</text><text x=\"150\" y=\"240\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1 dm³ = 1 000 cm³ = 1 litro</text><polygon points=\"330,150 354,150 354,174 330,174\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"330,150 344.4,138 368.4,138 354,150\" fill=\"#fbe3a8\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"354,150 368.4,138 368.4,162 354,174\" fill=\"#e3b04d\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"342\" y=\"196\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1 cm</text><text x=\"345\" y=\"240\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1 cm³ = 1 mL</text><text x=\"345\" y=\"110\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">cubinho de</text><text x=\"345\" y=\"126\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">1 cm de aresta</text></svg>",
+  "k07-mat-35-aquario": "<svg viewBox=\"0 0 450 262\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"446\" height=\"258\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"40,80 280,80 280,220 40,220\" fill=\"#d6f1f4\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"40,80 100,30 340,30 280,80\" fill=\"#eefafb\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"280,80 340,30 340,170 280,220\" fill=\"#b7e5ea\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"42\" y=\"115\" width=\"236\" height=\"103\" fill=\"#94dbe3\" opacity=\"0.6\"/><polygon points=\"40,80 280,80 280,220 40,220\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"160\" y=\"244\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">comprimento 50 cm</text><text x=\"350\" y=\"160\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">altura</text><text x=\"350\" y=\"176\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">40 cm</text><text x=\"328\" y=\"52\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">largura 30 cm</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O volume de um bloco retangular é o produto comprimento x largura x altura. As unidades mais usadas são o metro cúbico (m³), o decímetro cúbico (dm³) e o centímetro cúbico (cm³). Para líquidos usamos a capacidade, em litros: 1 dm³ = 1 L, 1 cm³ = 1 mL e 1 m³ = 1 000 L. Exemplo: um aquário de 50 cm x 30 cm x 40 cm tem volume de 60 000 cm³. Como 1 000 cm³ = 1 L, ele comporta 60 litros."
+  },
+  {
+   "t": "figura",
+   "nome": "k07-mat-35-cubos",
+   "legenda": "O cubo de 1 dm de aresta cabe exatamente 1 litro; o cubinho de 1 cm cabe 1 mililitro.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos centímetros cúbicos há em 1 decímetro cúbico?",
+   "alternativas": [
+    "10 cm³",
+    "100 cm³",
+    "1 000 cm³",
+    "10 000 cm³"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um litro de água ocupa o mesmo espaço que:",
+   "alternativas": [
+    "um cubo de 1 dm de aresta",
+    "um cubo de 1 cm de aresta",
+    "um cubo de 1 m de aresta",
+    "um cubo de 10 dm de aresta"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "figura",
+   "nome": "k07-mat-35-aquario",
+   "legenda": "O aquário das questões 3 e 4, com suas medidas internas e a água até 30 cm de altura.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule o volume do aquário da figura em centímetros cúbicos e diga quantos litros ele comporta.",
+   "linha": true,
+   "resposta": "60 000 cm³, ou seja, 60 litros (50 x 30 x 40 = 60 000)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a água do aquário chegar só até 30 cm de altura, quantos litros haverá?",
+   "alternativas": [
+    "60 L",
+    "45 L",
+    "30 L",
+    "4,5 L"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa d'água tem 2 m de comprimento, 1,5 m de largura e 1 m de altura. Qual é o volume em m³ e a capacidade em litros?",
+   "linha": true,
+   "resposta": "3 m³, ou seja, 3 000 litros."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos litros cabem em 2,5 m³?",
+   "alternativas": [
+    "25 L",
+    "250 L",
+    "25 000 L",
+    "2 500 L"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma garrafa tem 500 mL. Qual é a capacidade dela em centímetros cúbicos?",
+   "linha": true,
+   "resposta": "500 cm³"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas caixas, com as medidas internas dadas, tem capacidade de exatamente 1 litro?",
+   "alternativas": [
+    "10 cm x 10 cm x 1 cm",
+    "20 cm x 5 cm x 5 cm",
+    "10 cm x 10 cm x 10 cm",
+    "5 cm x 5 cm x 5 cm"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma piscina inventada tem 8 m de comprimento, 4 m de largura e 1,5 m de profundidade, sempre igual. Quantos litros cabem nela?",
+   "alternativas": [
+    "48 000 L",
+    "4 800 L",
+    "13,5 L",
+    "480 L"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos cubinhos de 1 cm³ cabem numa caixa de 6 cm x 4 cm x 3 cm?",
+   "linha": true,
+   "resposta": "72 cubinhos (6 x 4 x 3)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa mede 2 dm x 3 dm x 4 dm por dentro. Quantos litros ela comporta?",
+   "linha": true,
+   "resposta": "24 litros (24 dm³)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que tem maior capacidade: um tanque de 0,8 m³ ou um tambor de 750 L?",
+   "alternativas": [
+    "O tambor de 750 L",
+    "Os dois têm a mesma capacidade",
+    "Não dá para comparar m³ com litros",
+    "O tanque de 0,8 m³"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um tanque em forma de cubo tem 2 m de aresta. Quantos litros cabem nele?",
+   "alternativas": [
+    "8 000 L",
+    "6 000 L",
+    "800 L",
+    "2 000 L"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um recipiente tem fundo retangular de 40 cm por 25 cm. Foram colocados 20 litros de água. Que altura a água atingiu?",
+   "linha": true,
+   "resposta": "20 cm (20 L = 20 000 cm³; 20 000 : (40 x 25) = 20)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que um cubo de 1 m de aresta tem capacidade de 1 000 litros.",
+   "linhas": 3,
+   "resposta": "Porque 1 m = 10 dm. O cubo tem 10 dm x 10 dm x 10 dm = 1 000 dm³, e cada dm³ é 1 litro."
+  }
+ ]
+}

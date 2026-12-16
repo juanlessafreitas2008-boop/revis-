@@ -1,0 +1,180 @@
+{
+ "id": "k07-mat-36",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Pesquisa: censo ou amostra?",
+ "resumo": "Diferenciar pesquisa censitária de amostral, escolher amostras que representem a população e seguir as etapas de uma pesquisa até o gráfico e o relatório.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF07MA36"
+ ],
+ "desenhos": {
+  "k07-mat-36-grafico": "<svg viewBox=\"0 0 440 292\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"436\" height=\"288\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"230\" y=\"24\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Esporte favorito (amostra de 60 estudantes)</text><line x1=\"60\" y1=\"262\" x2=\"420\" y2=\"262\" stroke=\"#c9c2b8\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"52\" y=\"266\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">0</text><line x1=\"60\" y1=\"227\" x2=\"420\" y2=\"227\" stroke=\"#c9c2b8\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"52\" y=\"231\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">5</text><line x1=\"60\" y1=\"192\" x2=\"420\" y2=\"192\" stroke=\"#c9c2b8\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"52\" y=\"196\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">10</text><line x1=\"60\" y1=\"157\" x2=\"420\" y2=\"157\" stroke=\"#c9c2b8\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"52\" y=\"161\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">15</text><line x1=\"60\" y1=\"122\" x2=\"420\" y2=\"122\" stroke=\"#c9c2b8\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"52\" y=\"126\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">20</text><line x1=\"60\" y1=\"87\" x2=\"420\" y2=\"87\" stroke=\"#c9c2b8\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"52\" y=\"91\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">25</text><line x1=\"60\" y1=\"52\" x2=\"420\" y2=\"52\" stroke=\"#c9c2b8\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"52\" y=\"56\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">30</text><line x1=\"60\" y1=\"262\" x2=\"60\" y2=\"45\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"262\" x2=\"420\" y2=\"262\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"85\" y=\"94\" width=\"56\" height=\"168\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"113\" y=\"86\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">24</text><text x=\"113\" y=\"282\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Futebol</text><rect x=\"173\" y=\"157\" width=\"56\" height=\"105\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"201\" y=\"149\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">15</text><text x=\"201\" y=\"282\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Vôlei</text><rect x=\"261\" y=\"199\" width=\"56\" height=\"63\" rx=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"289\" y=\"191\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">9</text><text x=\"289\" y=\"282\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Basquete</text><rect x=\"349\" y=\"178\" width=\"56\" height=\"84\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"377\" y=\"170\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">12</text><text x=\"377\" y=\"282\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Natação</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Numa pesquisa censitária (um censo), todos os elementos do grupo estudado, a população, são consultados. Numa pesquisa amostral, só uma parte, a amostra, é consultada, e os resultados são usados para estimar o que acontece na população. A amostra precisa representar bem o grupo: deve ser escolhida, por exemplo, por sorteio entre todas as turmas. Exemplo: uma escola tem 600 estudantes. Entrevistar os 600 é um censo; sortear 10 estudantes de cada uma das 6 séries e entrevistar esses 60 é uma pesquisa amostral."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Censo ou amostra?",
+   "cab": [
+    "",
+    "Pesquisa censitária",
+    "Pesquisa amostral"
+   ],
+   "linhas": [
+    [
+     "Quem responde",
+     "Todos da população",
+     "Só uma parte (a amostra)"
+    ],
+    [
+     "Vantagem",
+     "Resultado completo",
+     "Mais rápida e mais barata"
+    ],
+    [
+     "Cuidado",
+     "Pode ser cara e demorada",
+     "A amostra precisa representar todos"
+    ],
+    [
+     "Quando usar",
+     "Grupos pequenos ou quando todos precisam ser contados",
+     "Grupos grandes ou testes que destroem o produto"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "As etapas de uma pesquisa"
+  },
+  {
+   "t": "passos",
+   "titulo": "Do tema ao relatório",
+   "itens": [
+    "Escolha o tema e escreva a pergunta da pesquisa, sem induzir a resposta.",
+    "Defina a população: quem você quer estudar.",
+    "Decida: censo ou amostra? Se for amostra, sorteie participantes de todos os grupos.",
+    "Colete os dados (entrevista, questionário, observação).",
+    "Organize os dados numa tabela, se possível numa planilha eletrônica.",
+    "Construa um gráfico adequado e calcule porcentagens ou médias.",
+    "Escreva um relatório com as conclusões."
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Uma pesquisa na escola",
+   "paragrafos": [
+    "O grêmio de uma escola inventada, com 600 estudantes, quis saber qual esporte a turma toda prefere para o próximo torneio. Como não havia tempo para entrevistar todos, sorteou 60 estudantes, 10 de cada série, e perguntou: \"Qual destes esportes você prefere: futebol, vôlei, basquete ou natação?\". O resultado está no gráfico."
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k07-mat-36-grafico",
+   "legenda": "Gráfico de barras com as respostas dos 60 estudantes sorteados.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma escola entrevistou todos os seus estudantes sobre o cardápio da merenda. Essa pesquisa é:",
+   "alternativas": [
+    "amostral",
+    "censitária",
+    "de opinião sem dados",
+    "impossível de fazer"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para saber se a água de um rio está limpa, os técnicos analisam algumas garrafas de água. Por que eles usam uma amostra?",
+   "alternativas": [
+    "Porque gostam mais de amostras",
+    "Porque a água de cima é diferente",
+    "Porque é impossível analisar toda a água do rio",
+    "Porque o censo é proibido"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual amostra representa melhor os 600 estudantes da escola do texto?",
+   "alternativas": [
+    "60 estudantes do time de futebol",
+    "60 estudantes da mesma turma do 7º ano",
+    "Os 60 primeiros a chegar no portão",
+    "10 estudantes sorteados de cada uma das 6 séries"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "De acordo com o gráfico, quantos estudantes da amostra preferem vôlei?",
+   "linha": true,
+   "resposta": "15 estudantes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que porcentagem da amostra prefere futebol?",
+   "alternativas": [
+    "40%",
+    "24%",
+    "60%",
+    "36%"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando a amostra para estimar, quantos dos 600 estudantes da escola devem preferir futebol?",
+   "linha": true,
+   "resposta": "Cerca de 240 estudantes (40% de 600)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na amostra, quantos estudantes a mais preferem futebol do que basquete?",
+   "linha": true,
+   "resposta": "15 estudantes (24 - 9)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na ordem das etapas, o que vem logo depois de coletar os dados?",
+   "alternativas": [
+    "Escolher o tema",
+    "Organizar os dados numa tabela",
+    "Escrever a pergunta",
+    "Definir a população"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma fábrica testa a duração das lâmpadas deixando-as acesas até queimarem. Por que esse teste precisa ser amostral?",
+   "linha": true,
+   "resposta": "Porque o teste destrói as lâmpadas. Se testasse todas, não sobraria nenhuma para vender."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas perguntas é a mais adequada para uma pesquisa, sem induzir a resposta?",
+   "alternativas": [
+    "Você não acha que o recreio é curto demais?",
+    "Todo mundo prefere recreio maior, e você?",
+    "Você concorda que o recreio deve aumentar?",
+    "Como você avalia a duração do recreio: curta, adequada ou longa?"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Planeje uma pesquisa sobre quanto tempo por dia os estudantes da sua escola passam usando o celular. Diga a pergunta, a população, se será censo ou amostra (e como escolher a amostra) e que gráfico usaria.",
+   "linhas": 4,
+   "resposta": "Resposta pessoal. Espera-se: uma pergunta neutra com faixas de tempo; população = estudantes da escola; amostra sorteada em todas as turmas (ou censo, se a escola for pequena); gráfico de barras ou de setores com as faixas de tempo."
+  }
+ ]
+}

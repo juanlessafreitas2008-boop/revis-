@@ -1,0 +1,151 @@
+{
+ "id": "k08-mat-29",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Expressões algébricas em perímetros e áreas",
+ "resumo": "Escrever expressões para perímetros, áreas e volumes e calcular seu valor numérico usando as propriedades das operações.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08MA06"
+ ],
+ "desenhos": {
+  "k08-mat-29-retangulo": "<svg viewBox=\"0 0 340 186\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"182\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"60\" y=\"40\" width=\"220\" height=\"110\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"30\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2x</text><text x=\"170\" y=\"172\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2x</text><text x=\"40\" y=\"100\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">x + 3</text><text x=\"306\" y=\"100\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">x + 3</text><text x=\"170\" y=\"100\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">canteiro</text></svg>",
+  "k08-mat-29-triangulo": "<svg viewBox=\"0 0 260 184\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"256\" height=\"180\" rx=\"14\" fill=\"#fff8ef\"/><polygon points=\"30,150 230,150 90,30\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"130\" y=\"172\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2x - 1</text><text x=\"40\" y=\"88\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">x</text><text x=\"178\" y=\"84\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">x + 2</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Expressões algébricas usam letras para representar medidas que podem variar. Para achar o perímetro de uma figura, somamos as expressões dos lados e juntamos os termos semelhantes; para a área, multiplicamos, usando a propriedade distributiva. Depois, o valor numérico é obtido trocando a letra por um número. Exemplo: um retângulo com lados 2x e x + 3 tem perímetro 2x + 2x + (x + 3) + (x + 3) = 6x + 6 e área 2x · (x + 3) = 2x² + 6x. Para x = 4, o perímetro é 6 · 4 + 6 = 30 e a área é 2 · 16 + 24 = 56."
+  },
+  {
+   "t": "figura",
+   "nome": "k08-mat-29-retangulo",
+   "legenda": "Um canteiro retangular com lados 2x e x + 3, em metros.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual expressão representa o perímetro do canteiro?",
+   "alternativas": [
+    "3x + 3",
+    "6x + 6",
+    "2x² + 6x",
+    "4x + 3"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual expressão representa a área do canteiro?",
+   "alternativas": [
+    "2x² + 6x",
+    "6x + 6",
+    "2x + 3",
+    "2x² + 3"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se x = 4 m, qual é o perímetro do canteiro?",
+   "linha": true,
+   "resposta": "30 m (6 · 4 + 6)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se x = 4 m, qual é a área do canteiro? Confira multiplicando as medidas dos lados.",
+   "linha": true,
+   "resposta": "56 m² (lados de 8 m e 7 m; 8 · 7 = 56)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para cercar o canteiro foram usados 42 m de tela. Qual é o valor de x? Mostre como encontrou.",
+   "linhas": 2,
+   "resposta": "x = 6, pois 6x + 6 = 42, então 6x = 36 e x = 6."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual expressão representa o perímetro do triângulo?",
+   "alternativas": [
+    "4x + 3",
+    "2x² + 1",
+    "4x + 1",
+    "3x + 1"
+   ],
+   "correta": 2,
+   "fig": "k08-mat-29-triangulo"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o perímetro do triângulo quando x = 5?",
+   "linha": true,
+   "resposta": "21 (4 · 5 + 1)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No triângulo, x pode valer 0,4? Explique.",
+   "linhas": 2,
+   "resposta": "Não, porque o lado 2x - 1 ficaria 2 · 0,4 - 1 = -0,2, e um lado não pode ter medida negativa."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um cubo tem aresta a. Escreva a expressão do volume e calcule-o para a = 3 cm.",
+   "linha": true,
+   "resposta": "V = a³; para a = 3, V = 27 cm³."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A expressão \"o quadrado de um número somado ao dobro desse número\" vale quanto para o número -3?",
+   "alternativas": [
+    "15",
+    "-15",
+    "3",
+    "-3"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule o valor numérico de 3a² - 2b para a = -2 e b = 5.",
+   "linha": true,
+   "resposta": "2 (3 · 4 - 10 = 12 - 10)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma corrida de táxi custa 5 + 2,5k reais, em que k é o número de quilômetros. Quanto custa uma corrida de 12 km?",
+   "alternativas": [
+    "R$ 30,00",
+    "R$ 17,50",
+    "R$ 60,00",
+    "R$ 35,00"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "As expressões 2(x + 3) e 2x + 6 têm sempre o mesmo valor? Justifique e teste com x = 10.",
+   "linhas": 2,
+   "resposta": "Sim, pela propriedade distributiva: 2(x + 3) = 2x + 6. Para x = 10: 2 · 13 = 26 e 20 + 6 = 26."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O perímetro 6x + 6 também pode ser escrito como:",
+   "alternativas": [
+    "6(x + 6)",
+    "6(x + 1)",
+    "12x",
+    "x(6 + 6)"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um hexágono regular tem lados de medida y - 1. Escreva a expressão do perímetro, simplifique e calcule para y = 7.",
+   "linhas": 3,
+   "resposta": "P = 6(y - 1) = 6y - 6; para y = 7, P = 36."
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "id": "k08-mat-36",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Gráfico de setores: da porcentagem ao ângulo",
+ "resumo": "Calcular porcentagens e ângulos para construir e interpretar gráficos de setores e avaliar quando usá-los.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08MA23",
+  "EF08MA04"
+ ],
+ "desenhos": {
+  "k08-mat-36-setores": "<svg viewBox=\"0 0 440 236\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"436\" height=\"232\" rx=\"14\" fill=\"#fff8ef\"/><path d=\"M120,124 L120.0,28.0 A96,96 0 0 1 197.7,180.4 Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"173\" y=\"102\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">126°</text><path d=\"M120,124 L197.7,180.4 A96,96 0 0 1 42.3,180.4 Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"120\" y=\"188.5\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">108°</text><path d=\"M120,124 L42.3,180.4 A96,96 0 0 1 28.7,94.3 Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"61.2\" y=\"138.3\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">?</text><path d=\"M120,124 L28.7,94.3 A96,96 0 0 1 120.0,28.0 Z\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"85\" y=\"80.8\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">72°</text><circle cx=\"120\" cy=\"124\" r=\"4\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><rect x=\"250\" y=\"56\" width=\"20\" height=\"20\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"280\" y=\"71\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">a pé: 21 alunos</text><rect x=\"250\" y=\"90\" width=\"20\" height=\"20\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"280\" y=\"105\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">ônibus: 18 alunos</text><rect x=\"250\" y=\"124\" width=\"20\" height=\"20\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"280\" y=\"139\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">bicicleta: 9 alunos</text><rect x=\"250\" y=\"158\" width=\"20\" height=\"20\" rx=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"280\" y=\"173\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">carro: 12 alunos</text><text x=\"330\" y=\"30\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Como 60 alunos vão à escola</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O gráfico de setores mostra como um total se divide em partes. O círculo inteiro tem 360° e representa 100% dos dados. Para desenhar cada setor, calculamos a fração do total e multiplicamos por 360°. Como 360 : 100 = 3,6, cada 1% vale 3,6°. Exemplo: se 21 de 60 alunos vão a pé, a fração é 21/60 = 35%, e o setor mede 35 · 3,6 = 126°. Esse gráfico é adequado para partes de um todo; para mudanças ao longo do tempo, o melhor é o gráfico de linhas."
+  },
+  {
+   "t": "figura",
+   "nome": "k08-mat-36-setores",
+   "legenda": "Pesquisa com 60 alunos (dados inventados). O ângulo da bicicleta você vai calcular.",
+   "grande": true
+  },
+  {
+   "t": "tabela",
+   "titulo": "Do número de alunos ao ângulo",
+   "cab": [
+    "Meio de transporte",
+    "Alunos",
+    "Porcentagem",
+    "Ângulo"
+   ],
+   "linhas": [
+    [
+     "a pé",
+     "21",
+     "35%",
+     "126°"
+    ],
+    [
+     "ônibus",
+     "18",
+     "?",
+     "108°"
+    ],
+    [
+     "bicicleta",
+     "9",
+     "15%",
+     "?"
+    ],
+    [
+     "carro",
+     "12",
+     "20%",
+     "72°"
+    ],
+    [
+     "Total",
+     "60",
+     "100%",
+     "360°"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos graus tem o círculo inteiro de um gráfico de setores?",
+   "alternativas": [
+    "100°",
+    "180°",
+    "360°",
+    "90°"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos graus correspondem a 1% em um gráfico de setores?",
+   "linha": true,
+   "resposta": "3,6° (360 : 100)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete a tabela: qual é a porcentagem dos alunos que vão de ônibus?",
+   "linha": true,
+   "resposta": "30% (18 : 60 = 0,30)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete a tabela: qual é o ângulo do setor da bicicleta?",
+   "linha": true,
+   "resposta": "54° (15 · 3,6 ou 9/60 · 360)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que fração do círculo representa o setor do carro?",
+   "alternativas": [
+    "1/4",
+    "1/5",
+    "1/6",
+    "1/3"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um setor que representa 25% dos dados tem ângulo de:",
+   "alternativas": [
+    "25°",
+    "45°",
+    "75°",
+    "90°"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em outro gráfico de setores, um setor mede 45°. Que porcentagem do total ele representa?",
+   "linha": true,
+   "resposta": "12,5% (45 : 360 = 0,125)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos graus o setor \"a pé\" tem a mais que o setor \"carro\"?",
+   "linha": true,
+   "resposta": "54° (126 - 72)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Some os quatro ângulos da tabela, já completa. Por que essa soma precisa dar esse valor?",
+   "linhas": 2,
+   "resposta": "126 + 108 + 54 + 72 = 360. Precisa dar 360° porque os setores juntos formam o círculo inteiro, que representa 100% dos alunos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para qual destes conjuntos de dados o gráfico de setores NÃO é adequado?",
+   "alternativas": [
+    "Divisão do orçamento de uma família entre gastos",
+    "Temperatura de uma cidade em cada dia da semana",
+    "Porcentagem de votos de cada chapa do grêmio",
+    "Partes de um terreno usadas para horta, quadra e jardim"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A escola tem 600 alunos. Se a pesquisa representar bem a escola, quantos alunos devem ir de ônibus?",
+   "linha": true,
+   "resposta": "180 alunos (30% de 600)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma pesquisa com 80 pessoas, o setor de quem prefere suco mede 90°. Quantas pessoas preferem suco?",
+   "linha": true,
+   "resposta": "20 pessoas (90/360 = 1/4, e 1/4 de 80 = 20)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um aluno fez um gráfico de setores com as partes 40%, 35% e 35%. O que está errado?",
+   "alternativas": [
+    "Nada, está correto",
+    "As porcentagens somam 110%, mais que o total",
+    "Gráficos de setores não usam porcentagem",
+    "Faltam pelo menos 5 setores"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na turma de Lia, 30 alunos escolheram a fruta preferida: maçã 12, banana 9, uva 6 e manga 3. Calcule o ângulo de cada setor.",
+   "linhas": 3,
+   "resposta": "Maçã 144°, banana 108°, uva 72° e manga 36° (cada aluno vale 360 : 30 = 12°)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe o gráfico de setores da pesquisa. Escreva duas conclusões que ele permite tirar.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplos: \"Ir a pé é o meio mais usado, por 35% dos alunos.\" \"A bicicleta é a menos usada, por 15%.\" \"Mais da metade vai a pé ou de ônibus (65%).\""
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "id": "k08-mat-28",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Porcentagens sucessivas e fator multiplicativo",
+ "resumo": "Calcular aumentos e descontos seguidos usando o fator multiplicativo e comparar ofertas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08MA04"
+ ],
+ "desenhos": {
+  "k08-mat-28-barras": "<svg viewBox=\"0 0 520 206\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"516\" height=\"202\" rx=\"14\" fill=\"#fff8ef\"/><line x1=\"370\" y1=\"22\" x2=\"370\" y2=\"180\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"16\" y=\"50\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">preço inicial</text><rect x=\"110\" y=\"30\" width=\"260\" height=\"30\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"358\" y=\"50\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">R$ 100,00</text><text x=\"16\" y=\"102\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">+20%</text><rect x=\"110\" y=\"82\" width=\"312\" height=\"30\" rx=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"410\" y=\"102\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">R$ 120,00</text><text x=\"16\" y=\"154\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">-20%</text><rect x=\"110\" y=\"134\" width=\"249.6\" height=\"30\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"347.6\" y=\"154\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">R$ 96,00</text><text x=\"370\" y=\"196\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">linha dos R$ 100,00</text><text x=\"70\" y=\"70\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#e0708c\" font-weight=\"bold\">× 1,2</text><text x=\"70\" y=\"118\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#e0708c\" font-weight=\"bold\">× 0,8</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Toda variação percentual pode ser feita com uma só multiplicação, pelo fator. Aumento de 20%: o novo valor é 100% + 20% = 120% do anterior, fator 1,2. Desconto de 20%: sobra 80%, fator 0,8. Em variações sucessivas, multiplicamos os fatores, e não somamos as porcentagens. Exemplo: R$ 100,00 com aumento de 20% vira 100 · 1,2 = R$ 120,00; com desconto de 20% sobre esse valor, vira 120 · 0,8 = R$ 96,00. O preço não volta a R$ 100,00, porque o desconto foi calculado sobre um valor maior."
+  },
+  {
+   "t": "figura",
+   "nome": "k08-mat-28-barras",
+   "legenda": "Aumento de 20% seguido de desconto de 20%: o preço final fica abaixo do inicial.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o fator que aplica um aumento de 15%?",
+   "alternativas": [
+    "0,15",
+    "1,5",
+    "1,15",
+    "0,85"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o fator que aplica um desconto de 30%?",
+   "alternativas": [
+    "0,70",
+    "0,30",
+    "1,30",
+    "1,70"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um produto de R$ 80,00 teve aumento de 25%. Qual é o novo preço?",
+   "linha": true,
+   "resposta": "R$ 100,00 (80 · 1,25 = 100)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma mochila de R$ 250,00 está com desconto de 12%. Quanto ela passou a custar?",
+   "linha": true,
+   "resposta": "R$ 220,00 (250 · 0,88 = 220)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um fator de 1,08 corresponde a que variação percentual?",
+   "linha": true,
+   "resposta": "Aumento de 8%."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um fator de 0,65 corresponde a que variação percentual?",
+   "linha": true,
+   "resposta": "Desconto de 35%."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois aumentos seguidos de 10% equivalem a um único aumento de:",
+   "alternativas": [
+    "20%",
+    "21%",
+    "11%",
+    "19%"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois descontos seguidos de 10% equivalem a um único desconto de:",
+   "alternativas": [
+    "20%",
+    "21%",
+    "81%",
+    "19%"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um caderno passou de R$ 60,00 para R$ 75,00. De quantos por cento foi o aumento?",
+   "linha": true,
+   "resposta": "25% (75 : 60 = 1,25)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um aluguel de R$ 500,00 sobe 2% ao mês, sempre sobre o valor do mês anterior. Qual será o valor depois de 3 meses? Mostre a conta.",
+   "linhas": 3,
+   "resposta": "R$ 530,60, aproximadamente: 500 · 1,02 · 1,02 · 1,02 = 530,604."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A loja A dá 30% de desconto de uma vez. A loja B dá 15% e, depois, mais 15% sobre o novo preço. Para o mesmo produto, qual é mais vantajosa para o cliente?",
+   "alternativas": [
+    "A loja B, pois 15% + 15% dá mais que 30%",
+    "As duas são iguais",
+    "A loja A, pois o fator 0,70 é menor que 0,85 · 0,85 = 0,7225",
+    "Não dá para saber sem o preço"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um salário de R$ 2 000,00 teve dois aumentos seguidos de 5%. Qual é o novo salário?",
+   "linha": true,
+   "resposta": "R$ 2 205,00 (2 000 · 1,05 · 1,05)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Depois de um desconto de 20%, um tênis passou a custar R$ 64,00. Qual era o preço antes do desconto? Explique.",
+   "linhas": 2,
+   "resposta": "R$ 80,00. O preço com desconto é 0,8 do original; então o original é 64 : 0,8 = 80."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um produto de R$ 150,00 teve aumento de 40% e, depois, desconto de 40%. Qual é o preço final?",
+   "alternativas": [
+    "R$ 150,00",
+    "R$ 126,00",
+    "R$ 90,00",
+    "R$ 210,00"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe o gráfico de barras. Explique por que um aumento de 20% seguido de um desconto de 20% não devolve o preço inicial.",
+   "linhas": 3,
+   "resposta": "Porque os 20% do desconto são calculados sobre R$ 120,00, valor maior que R$ 100,00; o desconto (R$ 24,00) é maior que o aumento (R$ 20,00), e o preço final fica R$ 96,00."
+  }
+ ]
+}

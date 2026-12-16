@@ -1,0 +1,157 @@
+{
+ "id": "k08-mat-27",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Árvore de possibilidades e probabilidade",
+ "resumo": "Montar árvores de possibilidades para sorteios em duas etapas, com e sem reposição, e calcular probabilidades.",
+ "tipo": "lista",
+ "bncc": [
+  "EF08MA22",
+  "EF08MA03"
+ ],
+ "desenhos": {
+  "k08-mat-27-arvore": "<svg viewBox=\"0 0 480 300\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"476\" height=\"296\" rx=\"14\" fill=\"#fff8ef\"/><text x=\"30\" y=\"22\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1ª bola</text><text x=\"170\" y=\"22\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2ª bola</text><text x=\"330\" y=\"22\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">resultado</text><circle cx=\"18\" cy=\"150\" r=\"6\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"22\" y1=\"150\" x2=\"34\" y2=\"60\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"60\" r=\"15\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"50\" y=\"65\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A1</text><line x1=\"66\" y1=\"60\" x2=\"150\" y2=\"40\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"168\" cy=\"40\" r=\"15\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"168\" y=\"45\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A2</text><line x1=\"186\" y1=\"40\" x2=\"250\" y2=\"40\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><rect x=\"254\" y=\"28\" width=\"118\" height=\"24\" rx=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"313\" y=\"45\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">A1 e A2</text><line x1=\"66\" y1=\"60\" x2=\"150\" y2=\"84\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"168\" cy=\"84\" r=\"15\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"168\" y=\"89\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">V</text><line x1=\"186\" y1=\"84\" x2=\"250\" y2=\"84\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><rect x=\"254\" y=\"72\" width=\"118\" height=\"24\" rx=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"313\" y=\"89\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">A1 e V</text><line x1=\"22\" y1=\"150\" x2=\"34\" y2=\"150\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"150\" r=\"15\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"50\" y=\"155\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A2</text><line x1=\"66\" y1=\"150\" x2=\"150\" y2=\"128\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"168\" cy=\"128\" r=\"15\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"168\" y=\"133\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A1</text><line x1=\"186\" y1=\"128\" x2=\"250\" y2=\"128\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><rect x=\"254\" y=\"116\" width=\"118\" height=\"24\" rx=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"313\" y=\"133\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">A2 e A1</text><line x1=\"66\" y1=\"150\" x2=\"150\" y2=\"172\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"168\" cy=\"172\" r=\"15\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"168\" y=\"177\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">V</text><line x1=\"186\" y1=\"172\" x2=\"250\" y2=\"172\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><rect x=\"254\" y=\"160\" width=\"118\" height=\"24\" rx=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"313\" y=\"177\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">A2 e V</text><line x1=\"22\" y1=\"150\" x2=\"34\" y2=\"240\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"240\" r=\"15\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"50\" y=\"245\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">V</text><line x1=\"66\" y1=\"240\" x2=\"150\" y2=\"216\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"168\" cy=\"216\" r=\"15\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"168\" y=\"221\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A1</text><line x1=\"186\" y1=\"216\" x2=\"250\" y2=\"216\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><rect x=\"254\" y=\"204\" width=\"118\" height=\"24\" rx=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"313\" y=\"221\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">V e A1</text><line x1=\"66\" y1=\"240\" x2=\"150\" y2=\"260\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"168\" cy=\"260\" r=\"15\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"168\" y=\"265\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A2</text><line x1=\"186\" y1=\"260\" x2=\"250\" y2=\"260\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><rect x=\"254\" y=\"248\" width=\"118\" height=\"24\" rx=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"313\" y=\"265\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">V e A2</text><rect x=\"384\" y=\"104\" width=\"84\" height=\"92\" rx=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><rect x=\"394\" y=\"116\" width=\"18\" height=\"14\" rx=\"3\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"418\" y=\"128\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">duas</text><text x=\"418\" y=\"142\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">azuis</text><text x=\"426\" y=\"168\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">6 resultados</text><text x=\"426\" y=\"184\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">possíveis</text></svg>",
+  "k08-mat-27-urna": "<svg viewBox=\"0 0 160 146\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"156\" height=\"142\" rx=\"14\" fill=\"#fff8ef\"/><path d=\"M24,40 L30,120 Q30,130 40,130 L120,130 Q130,130 130,120 L136,40\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"18\" y1=\"40\" x2=\"142\" y2=\"40\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"56\" cy=\"106\" r=\"15\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"56\" y=\"111\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A1</text><circle cx=\"98\" cy=\"106\" r=\"15\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"98\" y=\"111\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A2</text><circle cx=\"77\" cy=\"76\" r=\"15\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"77\" y=\"81\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">V</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando um sorteio acontece em duas etapas, a árvore de possibilidades ajuda a listar todo o espaço amostral. Pelo princípio multiplicativo, o total de resultados é o produto das opções de cada etapa. Atenção: com reposição, a bola volta para a urna e a 2ª etapa tem as mesmas opções; sem reposição, a 2ª etapa tem uma opção a menos. Exemplo: urna com 2 bolas azuis e 1 vermelha. Sem reposição, são 3 · 2 = 6 resultados; 2 deles têm duas azuis, então P(duas azuis) = 2/6 = 1/3."
+  },
+  {
+   "t": "figura",
+   "nome": "k08-mat-27-arvore",
+   "legenda": "Árvore do sorteio de duas bolas, sem reposição, da urna com A1, A2 e V.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na urna do desenho, sorteando duas bolas COM reposição, quantos resultados (em ordem) são possíveis?",
+   "alternativas": [
+    "6",
+    "9",
+    "3",
+    "5"
+   ],
+   "correta": 1,
+   "fig": "k08-mat-27-urna"
+  },
+  {
+   "t": "questao",
+   "enunciado": "E SEM reposição, quantos resultados são possíveis? Use o princípio multiplicativo.",
+   "linha": true,
+   "resposta": "6 resultados (3 · 2 = 6)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sem reposição, qual é a probabilidade de saírem duas bolas azuis?",
+   "alternativas": [
+    "1/3",
+    "2/3",
+    "1/6",
+    "4/9"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sem reposição, qual é a probabilidade de sair uma bola de cada cor?",
+   "alternativas": [
+    "1/3",
+    "1/2",
+    "2/3",
+    "3/4"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sem reposição, qual é a probabilidade de saírem duas bolas vermelhas? Explique.",
+   "linhas": 2,
+   "resposta": "Zero, pois só existe uma bola vermelha; o evento é impossível."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Some as probabilidades de \"duas azuis\", \"uma de cada cor\" e \"duas vermelhas\" no sorteio sem reposição. Qual é o resultado?",
+   "linha": true,
+   "resposta": "1/3 + 2/3 + 0 = 1."
+  },
+  {
+   "t": "questao",
+   "enunciado": "COM reposição, qual é a probabilidade de saírem duas bolas azuis?",
+   "alternativas": [
+    "1/3",
+    "2/3",
+    "4/9",
+    "2/9"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "COM reposição, qual é a probabilidade de saírem duas bolas vermelhas?",
+   "linha": true,
+   "resposta": "1/9 (só o resultado V e V, entre 9)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No sorteio sem reposição, qual evento é certo (probabilidade 1)?",
+   "alternativas": [
+    "Sair pelo menos uma bola azul",
+    "Sair a bola V primeiro",
+    "Saírem duas azuis",
+    "Sair A1 primeiro"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um lanche é sorteado: um suco (laranja ou uva) e um sanduíche (queijo, frango ou atum). Qual é a probabilidade de sair suco de uva com sanduíche de frango?",
+   "alternativas": [
+    "1/5",
+    "1/3",
+    "1/2",
+    "1/6"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lançam-se uma moeda e um dado. Quantos resultados há no espaço amostral e qual é a probabilidade de sair cara e número par?",
+   "linha": true,
+   "resposta": "12 resultados; probabilidade 3/12 = 1/4."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma senha tem 2 algarismos de 0 a 9, que podem se repetir. Qual é a probabilidade de alguém acertar a senha em um único chute?",
+   "linha": true,
+   "resposta": "1/100 (há 10 · 10 = 100 senhas)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana, Bia, Caio e Davi vão sortear presidente e vice do grêmio (pessoas diferentes). Qual é a probabilidade de Ana ser presidente e Bia ser vice?",
+   "alternativas": [
+    "1/4",
+    "1/12",
+    "1/16",
+    "1/6"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nesse mesmo sorteio, qual é a probabilidade de Ana ser presidente, com qualquer vice?",
+   "linha": true,
+   "resposta": "3/12 = 1/4."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique, com suas palavras, por que o número de resultados muda quando o sorteio é com ou sem reposição.",
+   "linhas": 3,
+   "resposta": "Com reposição, a bola volta e a 2ª etapa tem todas as opções de novo (3 · 3 = 9); sem reposição, a bola sorteada sai da urna e a 2ª etapa tem uma opção a menos (3 · 2 = 6)."
+  }
+ ]
+}

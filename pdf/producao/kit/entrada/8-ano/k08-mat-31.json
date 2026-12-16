@@ -1,0 +1,174 @@
+{
+ "id": "k08-mat-31",
+ "colecao": "Kit de atividades",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 8º ano",
+ "titulo": "Sistemas no plano: retas que se cruzam ou não",
+ "resumo": "Representar sistemas de equações do 1º grau no plano cartesiano e interpretar o ponto de encontro das retas.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF08MA08",
+  "EF08MA07"
+ ],
+ "desenhos": {
+  "k08-mat-31-plano": "<svg viewBox=\"0 0 400 244\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"240\" rx=\"14\" fill=\"#fff8ef\"/><line x1=\"50\" y1=\"40\" x2=\"50\" y2=\"220\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"220\" x2=\"230\" y2=\"220\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"80\" y1=\"40\" x2=\"80\" y2=\"220\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"190\" x2=\"230\" y2=\"190\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"80\" y=\"236\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">1</text><text x=\"40\" y=\"194\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">1</text><line x1=\"110\" y1=\"40\" x2=\"110\" y2=\"220\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"160\" x2=\"230\" y2=\"160\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"110\" y=\"236\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">2</text><text x=\"40\" y=\"164\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">2</text><line x1=\"140\" y1=\"40\" x2=\"140\" y2=\"220\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"130\" x2=\"230\" y2=\"130\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"140\" y=\"236\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">3</text><text x=\"40\" y=\"134\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">3</text><line x1=\"170\" y1=\"40\" x2=\"170\" y2=\"220\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"100\" x2=\"230\" y2=\"100\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"170\" y=\"236\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">4</text><text x=\"40\" y=\"104\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">4</text><line x1=\"200\" y1=\"40\" x2=\"200\" y2=\"220\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"70\" x2=\"230\" y2=\"70\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"200\" y=\"236\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">5</text><text x=\"40\" y=\"74\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">5</text><line x1=\"230\" y1=\"40\" x2=\"230\" y2=\"220\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"40\" x2=\"230\" y2=\"40\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"230\" y=\"236\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">6</text><text x=\"40\" y=\"44\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">6</text><line x1=\"50\" y1=\"220\" x2=\"246\" y2=\"220\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"246,220 239.7,223 239.7,217\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"50\" y1=\"220\" x2=\"50\" y2=\"24\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"50,24 53,30.3 47,30.3\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"244\" y=\"236\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">x</text><text x=\"62\" y=\"32\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">y</text><text x=\"42\" y=\"234\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">0</text><line x1=\"50\" y1=\"70\" x2=\"200\" y2=\"220\" stroke=\"#e0708c\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"80\" y1=\"220\" x2=\"230\" y2=\"70\" stroke=\"#3a8fa0\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle cx=\"140\" cy=\"160\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"152\" y=\"178\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">(3, 2)</text><rect x=\"260\" y=\"30\" width=\"128\" height=\"56\" rx=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"270\" y1=\"48\" x2=\"290\" y2=\"48\" stroke=\"#e0708c\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><text x=\"296\" y=\"52\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">x + y = 5</text><line x1=\"270\" y1=\"72\" x2=\"290\" y2=\"72\" stroke=\"#3a8fa0\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><text x=\"296\" y=\"76\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">x - y = 1</text></svg>",
+  "k08-mat-31-casos": "<svg viewBox=\"0 0 482 176\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"478\" height=\"172\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"14\" y=\"12\" width=\"140\" height=\"150\" rx=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2.5\"/><line x1=\"28\" y1=\"102\" x2=\"128\" y2=\"32\" stroke=\"#e0708c\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"28\" y1=\"42\" x2=\"128\" y2=\"102\" stroke=\"#3a8fa0\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle cx=\"74.2\" cy=\"69.7\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"84\" y=\"130\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">concorrentes</text><text x=\"84\" y=\"150\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">1 solução</text><rect x=\"170\" y=\"12\" width=\"140\" height=\"150\" rx=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2.5\"/><line x1=\"184\" y1=\"102\" x2=\"284\" y2=\"52\" stroke=\"#e0708c\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"184\" y1=\"72\" x2=\"284\" y2=\"22\" stroke=\"#3a8fa0\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><text x=\"240\" y=\"130\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">paralelas</text><text x=\"240\" y=\"150\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">nenhuma solução</text><rect x=\"326\" y=\"12\" width=\"140\" height=\"150\" rx=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2.5\"/><line x1=\"340\" y1=\"92\" x2=\"440\" y2=\"32\" stroke=\"#e0708c\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"340\" y1=\"92\" x2=\"440\" y2=\"32\" stroke=\"#3a8fa0\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 5\"/><text x=\"396\" y=\"130\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">coincidentes</text><text x=\"396\" y=\"150\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">infinitas soluções</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Cada equação do 1º grau com duas incógnitas, como x + y = 5, é representada no plano cartesiano por uma reta: todos os pares (x, y) que a satisfazem estão sobre ela. Num sistema com duas equações, a solução é o par que satisfaz as duas ao mesmo tempo, ou seja, o ponto onde as retas se cruzam. Exemplo: no sistema x + y = 5 e x - y = 1, as retas se encontram em (3, 2). Conferindo: 3 + 2 = 5 e 3 - 2 = 1."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Construindo as retas"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Alguns pares de cada equação",
+   "cab": [
+    "x + y = 5",
+    "x - y = 1"
+   ],
+   "linhas": [
+    [
+     "(0, 5)",
+     "(1, 0)"
+    ],
+    [
+     "(1, 4)",
+     "(2, 1)"
+    ],
+    [
+     "(3, 2)",
+     "(3, 2)"
+    ],
+    [
+     "(5, 0)",
+     "(4, 3)"
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Dois pontos bastam",
+   "paragrafos": [
+    "Para traçar uma reta, basta marcar dois pares que satisfazem a equação e ligar os pontos com a régua. É bom marcar um terceiro para conferir. Na tabela, o par (3, 2) aparece nas duas colunas: ele é a solução do sistema."
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k08-mat-31-plano",
+   "legenda": "As retas x + y = 5 e x - y = 1 se cruzam no ponto (3, 2).",
+   "grande": true
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Três situações possíveis"
+  },
+  {
+   "t": "figura",
+   "nome": "k08-mat-31-casos",
+   "legenda": "Retas concorrentes, paralelas e coincidentes.",
+   "grande": true
+  },
+  {
+   "t": "lista",
+   "titulo": "O que o gráfico mostra",
+   "itens": [
+    "Retas concorrentes (se cruzam em um ponto): o sistema tem uma única solução.",
+    "Retas paralelas (nunca se encontram): o sistema não tem solução.",
+    "Retas coincidentes (uma em cima da outra): o sistema tem infinitas soluções."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a solução do sistema x + y = 5 e x - y = 1?",
+   "alternativas": [
+    "(2, 3)",
+    "(5, 1)",
+    "(3, 2)",
+    "(4, 1)"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Mostre, substituindo os valores, que o par (3, 2) satisfaz as duas equações do sistema.",
+   "linhas": 2,
+   "resposta": "Na primeira: 3 + 2 = 5. Na segunda: 3 - 2 = 1. As duas igualdades são verdadeiras."
+  },
+  {
+   "t": "questao",
+   "enunciado": "As retas y = x + 1 e y = x + 3 são paralelas. Quantas soluções tem esse sistema?",
+   "alternativas": [
+    "Nenhuma",
+    "Uma",
+    "Duas",
+    "Infinitas"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O sistema x + y = 4 e 2x + 2y = 8 tem retas coincidentes. Isso significa que o sistema tem:",
+   "alternativas": [
+    "nenhuma solução",
+    "uma solução",
+    "infinitas soluções",
+    "duas soluções"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao desenhar y = 2x e y = x + 2, em que ponto as retas se cruzam? Confira nas duas equações.",
+   "linha": true,
+   "resposta": "(2, 4): 2 · 2 = 4 e 2 + 2 = 4."
+  },
+  {
+   "t": "texto",
+   "titulo": "Bicicletarias (para as três próximas questões)",
+   "paragrafos": [
+    "A bicicletaria A cobra R$ 4,00 por hora de aluguel: y = 4x. A bicicletaria B cobra R$ 6,00 fixos mais R$ 2,00 por hora: y = 6 + 2x."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que ponto as retas das duas bicicletarias se cruzam? O que esse ponto significa na situação?",
+   "linhas": 2,
+   "resposta": "Em (3, 12): com 3 horas de aluguel, as duas cobram o mesmo valor, R$ 12,00."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para alugar uma bicicleta por 5 horas, qual bicicletaria é mais barata?",
+   "alternativas": [
+    "A, que cobra R$ 20,00",
+    "B, que cobra R$ 16,00",
+    "As duas cobram R$ 20,00",
+    "A, que cobra R$ 16,00"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "E para 2 horas de aluguel, qual bicicletaria é mais barata? Quanto cada uma cobra?",
+   "linha": true,
+   "resposta": "A bicicletaria A: R$ 8,00 (4 · 2), contra R$ 10,00 da B (6 + 2 · 2)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O sistema x + y = 10 e x + y = 7 tem solução? Explique pelo gráfico.",
+   "linhas": 2,
+   "resposta": "Não tem. A soma de dois números não pode ser 10 e 7 ao mesmo tempo; no gráfico, as retas são paralelas e nunca se cruzam."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A soma de dois números é 10 e a diferença entre eles é 2. Escreva o sistema e encontre os números.",
+   "linhas": 3,
+   "resposta": "x + y = 10 e x - y = 2; os números são 6 e 4 (as retas se cruzam em (6, 4))."
+  }
+ ]
+}

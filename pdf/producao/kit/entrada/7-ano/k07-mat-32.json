@@ -1,0 +1,161 @@
+{
+ "id": "k07-mat-32",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 7º ano",
+ "titulo": "Ângulos externos e algoritmos de polígonos",
+ "resumo": "Calcular ângulos internos e externos de polígonos regulares sem fórmula e descrever algoritmos para construir quadrados e triângulos equiláteros.",
+ "tipo": "lista",
+ "bncc": [
+  "EF07MA27",
+  "EF07MA28"
+ ],
+ "desenhos": {
+  "k07-mat-32-hexagono": "<svg viewBox=\"0 0 470 230\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"466\" height=\"226\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"65,120 107.5,46.4 192.5,46.4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"65,120 192.5,46.4 235,120\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"65,120 235,120 192.5,193.6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"65,120 192.5,193.6 107.5,193.6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"65,120 107.5,46.4 192.5,46.4 235,120 192.5,193.6 107.5,193.6\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><line x1=\"65\" y1=\"120\" x2=\"192.5\" y2=\"46.4\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"65\" y1=\"120\" x2=\"235\" y2=\"120\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"65\" y1=\"120\" x2=\"192.5\" y2=\"193.6\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"121.7\" y=\"75.9\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1</text><text x=\"164.2\" y=\"100.5\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2</text><text x=\"164.2\" y=\"149.5\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">3</text><text x=\"121.7\" y=\"174.1\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">4</text><line x1=\"235\" y1=\"120\" x2=\"265\" y2=\"172\" stroke=\"#e0708c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><path d=\"M248 142.5 A26 26 0 0 0 222 142.5\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"287\" y=\"180\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#e0708c\" font-weight=\"bold\">externo 60°</text><text x=\"195\" y=\"113\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">120°</text><text x=\"380\" y=\"60\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">4 triângulos</text><text x=\"380\" y=\"80\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">4 x 180° = 720°</text><text x=\"380\" y=\"110\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">cada ângulo interno:</text><text x=\"380\" y=\"128\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">720° : 6 = 120°</text><text x=\"380\" y=\"160\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">externo + interno = 180°</text></svg>",
+  "k07-mat-32-tartaruga": "<svg viewBox=\"0 0 320 214\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"316\" height=\"210\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"74\" y1=\"170\" x2=\"179\" y2=\"170\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><polyline points=\"172,173.8 179,170 172,166.2\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"200\" y1=\"157\" x2=\"200\" y2=\"59.5\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><polyline points=\"203.8,66.5 200,59.5 196.2,66.5\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"186\" y1=\"40\" x2=\"81\" y2=\"40\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><polyline points=\"88,36.2 81,40 88,43.8\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"60\" y1=\"53\" x2=\"60\" y2=\"150.5\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><polyline points=\"56.2,143.5 60,150.5 63.8,143.5\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"170\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"0\"/><circle cx=\"200\" cy=\"170\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"0\"/><circle cx=\"200\" cy=\"40\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"0\"/><circle cx=\"60\" cy=\"40\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"0\"/><text x=\"130\" y=\"192\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">anda 4 cm</text><text x=\"222\" y=\"110\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">anda 4 cm</text><polygon points=\"48,170 60,160 72,170 60,178\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"60\" y=\"200\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">saída</text><text x=\"190\" y=\"158\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#5b6cff\" font-weight=\"bold\">gira 90°</text><text x=\"190\" y=\"62\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#5b6cff\" font-weight=\"bold\">gira 90°</text><text x=\"70\" y=\"62\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#5b6cff\" font-weight=\"bold\">gira 90°</text><text x=\"130\" y=\"104\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">repete 4 vezes:</text><text x=\"130\" y=\"120\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">anda e gira</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Num polígono regular, todos os lados e todos os ângulos são iguais. Para achar o ângulo interno sem fórmula, dividimos o polígono em triângulos a partir de um vértice: cada triângulo tem 180°. O ângulo externo é o que se forma entre um lado e o prolongamento do lado vizinho: externo + interno = 180°. Exemplo: o hexágono vira 4 triângulos, então soma 4 x 180° = 720°, e cada ângulo interno mede 720° : 6 = 120°. O externo mede 180° - 120° = 60°."
+  },
+  {
+   "t": "figura",
+   "nome": "k07-mat-32-hexagono",
+   "legenda": "Hexágono regular dividido em 4 triângulos a partir de um vértice, com o ângulo externo marcado.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na figura, em quantos triângulos o hexágono foi dividido a partir de um só vértice?",
+   "alternativas": [
+    "6",
+    "4",
+    "3",
+    "5"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a soma dos ângulos internos do hexágono?",
+   "linha": true,
+   "resposta": "720° (4 x 180°)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede cada ângulo interno de um hexágono regular?",
+   "alternativas": [
+    "60°",
+    "108°",
+    "120°",
+    "135°"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede cada ângulo externo do hexágono regular?",
+   "linha": true,
+   "resposta": "60° (180° - 120°)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um pentágono pode ser dividido em 3 triângulos a partir de um vértice. Quanto mede cada ângulo interno do pentágono regular?",
+   "alternativas": [
+    "108°",
+    "72°",
+    "120°",
+    "90°"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "E quanto mede cada ângulo externo do pentágono regular?",
+   "linha": true,
+   "resposta": "72° (180° - 108°, ou 360° : 5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto medem o ângulo interno e o externo de um octógono regular (8 lados)?",
+   "alternativas": [
+    "Interno 120° e externo 60°",
+    "Interno 144° e externo 36°",
+    "Interno 45° e externo 135°",
+    "Interno 135° e externo 45°"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Somando um ângulo externo de cada vértice de um polígono convexo, sempre obtemos:",
+   "alternativas": [
+    "180°",
+    "360°",
+    "540°",
+    "720°"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "figura",
+   "nome": "k07-mat-32-tartaruga",
+   "legenda": "Um robozinho desenha um quadrado: anda 4 cm e gira 90°, quatro vezes.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para desenhar um triângulo equilátero do mesmo jeito que o robozinho da figura, quanto ele deve girar em cada canto?",
+   "alternativas": [
+    "60°",
+    "90°",
+    "180°",
+    "120°"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para desenhar um hexágono regular, o robozinho repete 6 vezes \"anda e gira 60°\". Quanto ele girou ao todo?",
+   "alternativas": [
+    "180°",
+    "720°",
+    "360°",
+    "60°"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ângulo externo de um polígono regular mede 40°. Quantos lados ele tem?",
+   "linha": true,
+   "resposta": "9 lados (360° : 40° = 9)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede o ângulo interno de um decágono regular (10 lados)?",
+   "alternativas": [
+    "144°",
+    "150°",
+    "36°",
+    "160°"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que só pentágonos regulares não conseguem cobrir um piso sem deixar buracos.",
+   "linha": true,
+   "resposta": "Porque o ângulo interno mede 108°, e 360° não é múltiplo de 108°: 3 x 108° = 324° e sobra um vão de 36°."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva um algoritmo, em passos, para o robozinho desenhar um quadrado de lado 4 cm. Depois diga o que mudaria para desenhar um triângulo equilátero de lado 5 cm.",
+   "linhas": 4,
+   "resposta": "Quadrado: repetir 4 vezes \"andar 4 cm e girar 90°\". Triângulo equilátero: repetir 3 vezes \"andar 5 cm e girar 120°\"."
+  }
+ ]
+}

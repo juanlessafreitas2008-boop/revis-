@@ -1,0 +1,162 @@
+{
+ "id": "k07-geo-15",
+ "colecao": "Kit de atividades",
+ "serie": "7º ano",
+ "materia": "Geografia",
+ "faixa": "Geografia · 7º ano",
+ "titulo": "Pirâmide etária: idade e sexo da população",
+ "resumo": "Ler e interpretar pirâmides etárias, calcular faixas de idade e relacionar o formato do gráfico às necessidades da população.",
+ "tipo": "lista",
+ "bncc": [
+  "EF07GE04",
+  "EF07GE10"
+ ],
+ "desenhos": {
+  "k07-geo-15-piramide": "<svg viewBox=\"0 0 480 232\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"476\" height=\"228\" rx=\"14\" fill=\"#fff8ef\"/><text x=\"240\" y=\"22\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">População de um município inventado (em mil pessoas)</text><text x=\"150\" y=\"44\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Homens</text><text x=\"330\" y=\"44\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Mulheres</text><rect x=\"191\" y=\"54\" width=\"14\" height=\"20\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"275\" y=\"54\" width=\"28\" height=\"20\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"240\" y=\"69\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">75 ou mais</text><text x=\"185\" y=\"69\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">1</text><text x=\"309\" y=\"69\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">2</text><rect x=\"163\" y=\"80\" width=\"42\" height=\"20\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"275\" y=\"80\" width=\"56\" height=\"20\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"240\" y=\"95\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">60 a 74</text><text x=\"157\" y=\"95\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">3</text><text x=\"337\" y=\"95\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">4</text><rect x=\"121\" y=\"106\" width=\"84\" height=\"20\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"275\" y=\"106\" width=\"98\" height=\"20\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"240\" y=\"121\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">45 a 59</text><text x=\"115\" y=\"121\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">6</text><text x=\"379\" y=\"121\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">7</text><rect x=\"93\" y=\"132\" width=\"112\" height=\"20\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"275\" y=\"132\" width=\"126\" height=\"20\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"240\" y=\"147\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">30 a 44</text><text x=\"87\" y=\"147\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">8</text><text x=\"407\" y=\"147\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">9</text><rect x=\"65\" y=\"158\" width=\"140\" height=\"20\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"275\" y=\"158\" width=\"140\" height=\"20\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"240\" y=\"173\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">15 a 29</text><text x=\"59\" y=\"173\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">10</text><text x=\"421\" y=\"173\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">10</text><rect x=\"79\" y=\"184\" width=\"126\" height=\"20\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"275\" y=\"184\" width=\"126\" height=\"20\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"240\" y=\"199\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">0 a 14</text><text x=\"73\" y=\"199\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">9</text><text x=\"407\" y=\"199\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">9</text><text x=\"240\" y=\"222\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">idade (anos)</text></svg>",
+  "k07-geo-15-tipos": "<svg viewBox=\"0 0 480 192\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"476\" height=\"188\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"20\" y=\"140\" width=\"120\" height=\"16\" rx=\"3\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"30\" y=\"122\" width=\"100\" height=\"16\" rx=\"3\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"41\" y=\"104\" width=\"78\" height=\"16\" rx=\"3\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"52\" y=\"86\" width=\"56\" height=\"16\" rx=\"3\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"63\" y=\"68\" width=\"34\" height=\"16\" rx=\"3\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"73\" y=\"50\" width=\"14\" height=\"16\" rx=\"3\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"80\" y=\"180\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">jovem</text><rect x=\"195\" y=\"140\" width=\"90\" height=\"16\" rx=\"3\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"192\" y=\"122\" width=\"96\" height=\"16\" rx=\"3\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"194\" y=\"104\" width=\"92\" height=\"16\" rx=\"3\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"202\" y=\"86\" width=\"76\" height=\"16\" rx=\"3\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"215\" y=\"68\" width=\"50\" height=\"16\" rx=\"3\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"228\" y=\"50\" width=\"24\" height=\"16\" rx=\"3\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"240\" y=\"180\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">adulta</text><rect x=\"368\" y=\"140\" width=\"64\" height=\"16\" rx=\"3\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"362\" y=\"122\" width=\"76\" height=\"16\" rx=\"3\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"357\" y=\"104\" width=\"86\" height=\"16\" rx=\"3\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"356\" y=\"86\" width=\"88\" height=\"16\" rx=\"3\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"360\" y=\"68\" width=\"80\" height=\"16\" rx=\"3\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"370\" y=\"50\" width=\"60\" height=\"16\" rx=\"3\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"400\" y=\"180\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">envelhecida</text><text x=\"240\" y=\"22\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Formas de pirâmide etária</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A pirâmide etária é um gráfico de barras deitadas que mostra como a população se divide por idade e por sexo. De um lado ficam os homens, do outro as mulheres; embaixo ficam as crianças e, em cima, os idosos. O formato da pirâmide conta a história da população. Exemplo: uma base larga indica muitos nascimentos; um topo largo indica muitos idosos e vida mais longa. Para saber quantas pessoas há em uma faixa de idade, somamos as duas barras: 9 mil meninos + 9 mil meninas = 18 mil crianças."
+  },
+  {
+   "t": "figura",
+   "nome": "k07-geo-15-piramide",
+   "legenda": "Pirâmide etária de um município inventado (dados do exercício).",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que uma pirâmide etária mostra?",
+   "alternativas": [
+    "A altitude de um município.",
+    "Como a população se divide por idade e por sexo.",
+    "A quantidade de chuva por mês.",
+    "A renda das famílias por bairro."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na pirâmide, de que lado ficam os homens?",
+   "linha": true,
+   "resposta": "Do lado esquerdo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual faixa de idade há mais homens?",
+   "alternativas": [
+    "0 a 14 anos",
+    "30 a 44 anos",
+    "15 a 29 anos",
+    "60 a 74 anos"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas pessoas de 0 a 14 anos vivem no município?",
+   "linha": true,
+   "resposta": "18 mil (9 mil + 9 mil)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a população total do município? Quantos são homens e quantas são mulheres?",
+   "linha": true,
+   "resposta": "78 mil pessoas: 37 mil homens e 41 mil mulheres."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas pessoas têm 60 anos ou mais?",
+   "linha": true,
+   "resposta": "10 mil (3 + 4 + 1 + 2)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas mulheres a mais do que homens vivem no município?",
+   "alternativas": [
+    "4 mil",
+    "41 mil",
+    "78 mil",
+    "2 mil"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas pessoas têm de 15 a 29 anos?",
+   "linha": true,
+   "resposta": "20 mil (10 mil + 10 mil)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nas faixas de idade mais altas, há mais mulheres do que homens. Uma explicação comum para isso é que:",
+   "alternativas": [
+    "nascem muito mais meninas do que meninos",
+    "os homens não são contados no censo",
+    "as mulheres mudam de cidade quando envelhecem",
+    "as mulheres, em média, vivem mais que os homens"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que, na pirâmide, há menos pessoas nas faixas de idade mais altas?",
+   "linhas": 2,
+   "resposta": "Porque, com o passar dos anos, parte das pessoas morre, então cada faixa mais velha tem menos gente que as mais jovens."
+  },
+  {
+   "t": "figura",
+   "nome": "k07-geo-15-tipos",
+   "legenda": "Três formatos de pirâmide etária.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pirâmide com a base bem larga e o topo estreito indica:",
+   "alternativas": [
+    "muitos nascimentos e poucas pessoas idosas",
+    "poucos nascimentos e muitos idosos",
+    "população só de adultos",
+    "que ninguém vive mais de 60 anos"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando a natalidade cai e as pessoas vivem mais, a pirâmide tende a:",
+   "alternativas": [
+    "ficar com a base cada vez mais larga",
+    "estreitar a base e alargar o topo",
+    "desaparecer do gráfico",
+    "virar uma linha reta deitada"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um município com muitos idosos precisa, principalmente, de:",
+   "alternativas": [
+    "mais escolas de educação infantil",
+    "menos postos de saúde",
+    "mais serviços de saúde e de cuidado para idosos",
+    "mais maternidades"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na pirâmide do exercício, a faixa de 15 a 29 anos é uma das maiores. Que políticas públicas a prefeitura deveria planejar para esse grupo?",
+   "linhas": 2,
+   "resposta": "Exemplos: geração de empregos, cursos técnicos e universidade, transporte para estudo e trabalho, espaços de esporte e cultura."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Compare a pirâmide do município com os três formatos. Com qual ela mais se parece? Justifique.",
+   "linhas": 3,
+   "resposta": "Com a adulta: a base não é muito mais larga que as faixas seguintes, e a maior faixa é a de 15 a 29 anos, mas o topo ainda é estreito."
+  }
+ ]
+}
