@@ -1,0 +1,152 @@
+{
+ "id": "k02-por-38",
+ "colecao": "Kit de atividades",
+ "serie": "2º ano",
+ "materia": "Português",
+ "faixa": "Português · 2º ano",
+ "titulo": "Antes de ler: o que a capa conta",
+ "resumo": "Usar a capa, o título e a imagem para imaginar a história antes de ler, e depois conferir o que acertou.",
+ "tipo": "lista",
+ "bncc": [
+  "EF15LP02",
+  "EF15LP18"
+ ],
+ "desenhos": {
+  "k02-por-38-capa": "<svg viewBox=\"0 0 300 340\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"296\" height=\"336\" rx=\"14\" fill=\"#fff8ef\" stroke=\"none\"/><rect x=\"20\" y=\"14\" width=\"260\" height=\"312\" rx=\"18\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"36\" y=\"28\" width=\"228\" height=\"74\" rx=\"12\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"150\" y=\"58\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A TARTARUGA QUE</text><text x=\"150\" y=\"84\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">QUERIA VOAR</text><path d=\"M20 262 C90 236 210 236 280 262 L280 310 C280 320 272 326 262 326 L38 326 C28 326 20 320 20 310 Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"130\" y1=\"154\" x2=\"160\" y2=\"200\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><ellipse cx=\"130\" cy=\"138\" rx=\"15\" ry=\"18\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"160\" y1=\"142\" x2=\"160\" y2=\"200\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><ellipse cx=\"160\" cy=\"126\" rx=\"15\" ry=\"18\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"190\" y1=\"156\" x2=\"160\" y2=\"200\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><ellipse cx=\"190\" cy=\"140\" rx=\"15\" ry=\"18\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"148\" y1=\"176\" x2=\"160\" y2=\"200\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><ellipse cx=\"148\" cy=\"160\" rx=\"15\" ry=\"18\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"178\" y1=\"180\" x2=\"160\" y2=\"200\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><ellipse cx=\"178\" cy=\"164\" rx=\"15\" ry=\"18\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M122 220 C124 194 196 194 198 220 Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M140 210 L160 200 L180 210\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"212\" cy=\"210\" r=\"12\" fill=\"#bfe8b0\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"216\" cy=\"207\" r=\"2\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"0\"/><line x1=\"134\" y1=\"220\" x2=\"132\" y2=\"228\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"186\" y1=\"220\" x2=\"188\" y2=\"228\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M64 140 C70 132 74 134 76 140 C78 134 82 132 88 140\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M224 128 C230 120 234 122 236 128 C238 122 242 120 248 128\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M220 176 C226 168 230 170 232 176 C234 170 238 168 244 176\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"150\" y=\"300\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Texto e desenhos de Iara Souza</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Antes de ler um livro, vale a pena OLHAR A CAPA. O TÍTULO e a IMAGEM dão pistas: quem é o personagem, onde a história acontece e o que pode acontecer. Com essas pistas, fazemos uma PREVISÃO, isto é, imaginamos a história. Depois da leitura, conferimos se a previsão estava certa. Exemplo: uma capa com um menino e uma bola no campo faz pensar numa história de futebol."
+  },
+  {
+   "t": "figura",
+   "nome": "k02-por-38-capa",
+   "legenda": "A capa do livro A tartaruga que queria voar.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Olhe só a capa. Qual é o título do livro?",
+   "linha": true,
+   "resposta": "A TARTARUGA QUE QUERIA VOAR"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela capa, quem deve ser a personagem principal?",
+   "alternativas": [
+    "Um peixe",
+    "Uma tartaruga",
+    "Um menino"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na capa, o que a tartaruga está fazendo?",
+   "alternativas": [
+    "Subindo presa a balões",
+    "Nadando no rio",
+    "Dormindo dentro do casco"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O título e a imagem mostram que a história deve ser:",
+   "alternativas": [
+    "uma notícia de jornal",
+    "uma receita",
+    "uma história de faz de conta"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Antes de ler: o que você acha que vai acontecer na história?",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Espera-se uma previsão ligada à capa, por exemplo: a tartaruga vai voar com os balões."
+  },
+  {
+   "t": "texto",
+   "titulo": "A tartaruga que queria voar",
+   "paragrafos": [
+    "Tina era uma tartaruga que vivia na beira do rio. Todos os dias, ela olhava os passarinhos lá no alto e suspirava: \"Eu também quero voar!\"",
+    "Os passarinhos ficaram com pena. Juntaram os balões coloridos que sobraram de uma festa e amarraram, um por um, no casco de Tina.",
+    "Devagarinho, Tina subiu. Lá de cima, viu o rio, as casas e até a escola do bairro. Que bonito!",
+    "Quando o vento parou, ela desceu bem devagar na grama. Então sorriu e disse: \"Voar é muito bom, mas a minha casa é o chão.\""
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o nome da tartaruga?",
+   "linha": true,
+   "resposta": "Tina"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que Tina queria?",
+   "linha": true,
+   "resposta": "Voar, como os passarinhos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem ajudou Tina?",
+   "alternativas": [
+    "As crianças da escola",
+    "Os peixes do rio",
+    "Os passarinhos"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como Tina conseguiu subir?",
+   "linha": true,
+   "resposta": "Com balões coloridos amarrados no casco."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que Tina viu lá de cima?",
+   "linha": true,
+   "resposta": "O rio, as casas e a escola do bairro."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual parte da história a capa já mostrava?",
+   "alternativas": [
+    "Tina subindo com os balões",
+    "Tina no fundo do rio",
+    "Tina dormindo na grama"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que Tina quis dizer com \"a minha casa é o chão\"?",
+   "alternativas": [
+    "Que perdeu a casa dela.",
+    "Que gostou de voar, mas prefere viver no chão.",
+    "Que quer voar todos os dias."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que serve olhar a capa antes de ler?",
+   "alternativas": [
+    "Para pular a leitura",
+    "Para descobrir o preço",
+    "Para imaginar o assunto da história"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Compare: a sua previsão estava certa? O que foi parecido e o que foi diferente?",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. A criança compara o que imaginou com o que aconteceu na história."
+  }
+ ]
+}

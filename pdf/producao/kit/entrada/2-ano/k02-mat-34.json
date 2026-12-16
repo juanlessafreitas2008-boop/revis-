@@ -1,0 +1,147 @@
+{
+ "id": "k02-mat-34",
+ "colecao": "Kit de atividades",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2º ano",
+ "titulo": "Quanto falta? Problemas de completar",
+ "resumo": "Resolver problemas em que já temos uma parte e queremos saber quanto falta para chegar ao total.",
+ "tipo": "lista",
+ "bncc": [
+  "EF02MA06"
+ ],
+ "desenhos": {
+  "k02-mat-34-barras": "<svg viewBox=\"0 0 580 210\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"576\" height=\"206\" rx=\"14\" fill=\"#fff8ef\" stroke=\"none\"/><text x=\"290\" y=\"30\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">O livro de Clara tem 100 páginas</text><rect x=\"40\" y=\"46\" width=\"500\" height=\"44\" rx=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"290\" y=\"74\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">100 páginas (o total)</text><rect x=\"40\" y=\"110\" width=\"320\" height=\"44\" rx=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"200.0\" y=\"138\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">já leu: 64</text><rect x=\"360\" y=\"110\" width=\"180\" height=\"44\" rx=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"450.0\" y=\"138\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">falta: ?</text><text x=\"290\" y=\"190\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">64 + ? = 100   ou   100 - 64 = ?</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Em alguns problemas, já temos uma PARTE e queremos chegar a um TOTAL. A pergunta é: QUANTO FALTA? Podemos resolver de dois jeitos: contando para frente, a partir do que já temos, ou fazendo uma SUBTRAÇÃO: total menos o que já temos. Exemplo: o álbum tem 50 figurinhas e Davi já colou 38. Contando: de 38 até 40 são 2, de 40 até 50 são 10. Faltam 12. Ou: 50 - 38 = 12."
+  },
+  {
+   "t": "figura",
+   "nome": "k02-mat-34-barras",
+   "legenda": "O desenho de barras mostra o total, a parte já lida e a parte que falta.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Olhe o desenho. Quantas páginas faltam para Clara terminar o livro?",
+   "linha": true,
+   "resposta": "36 páginas (100 - 64 = 36)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Tenho 7 reais e quero juntar 10 reais. Quanto falta?",
+   "alternativas": [
+    "17 reais",
+    "3 reais",
+    "4 reais"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O álbum tem 50 figurinhas e Pedro já colou 38. Quantas faltam?",
+   "linha": true,
+   "resposta": "12 figurinhas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A escola precisa de 200 cadeiras para a festa e já tem 150. Quantas faltam?",
+   "alternativas": [
+    "350",
+    "150",
+    "100",
+    "50"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "A corrida tem 300 metros. Júlia já correu 120 metros. Quanto falta?",
+   "linha": true,
+   "resposta": "180 metros"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ônibus tem 45 lugares e 29 já estão ocupados. Quantos lugares estão livres?",
+   "alternativas": [
+    "16",
+    "74",
+    "26",
+    "14"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 25 + ___ = 60",
+   "linha": true,
+   "resposta": "35"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: ___ + 40 = 100",
+   "linha": true,
+   "resposta": "60"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Contando para frente, quanto falta de 76 até 100?",
+   "alternativas": [
+    "34",
+    "26",
+    "24",
+    "14"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sara quer juntar 500 tampinhas para a reciclagem e já tem 320. Quantas faltam?",
+   "alternativas": [
+    "280",
+    "180",
+    "820",
+    "220"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa tem lugar para 24 ovos e já tem 18. Quantos ovos faltam para encher?",
+   "linha": true,
+   "resposta": "6 ovos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Vovó vai fazer 150 salgados para a festa e já fez 95. Quantos ainda faltam?",
+   "linha": true,
+   "resposta": "55 salgados"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual conta resolve o problema: Tenho 45 reais e a bola custa 70 reais. Quanto falta?",
+   "alternativas": [
+    "70 + 45",
+    "45 - 70",
+    "70 - 45"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lia tinha 30 figurinhas e ganhou mais 15. O álbum tem 60. Quantas ainda faltam?",
+   "linha": true,
+   "resposta": "15 figurinhas (30 + 15 = 45 e 60 - 45 = 15)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente um problema de QUANTO FALTA que se resolva com a conta 100 - 75. Depois resolva.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. A conta 100 - 75 dá 25. Exemplo: um pacote tem 100 balas; já comi 75; faltam 25."
+  }
+ ]
+}

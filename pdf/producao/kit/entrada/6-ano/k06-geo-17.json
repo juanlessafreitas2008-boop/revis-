@@ -1,0 +1,212 @@
+{
+ "id": "k06-geo-17",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Geografia",
+ "faixa": "Geografia · 6º ano",
+ "titulo": "Por que chove? Chuvas convectivas, orográficas e frontais",
+ "resumo": "Explicar como se formam os três tipos de chuva e relacioná-los ao relevo, ao calor e às massas de ar.",
+ "tipo": "lista",
+ "bncc": [
+  "EF06GE03"
+ ],
+ "desenhos": {
+  "k06-geo-17-orografica": "<svg viewBox=\"0 0 420 220\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"416\" height=\"216\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"6\" y=\"176\" width=\"90\" height=\"36\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"50\" y=\"199\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">oceano</text><polygon points=\"96,212 96,176 150,170 230,60 310,150 410,160 410,212\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"30\" y1=\"150\" x2=\"100\" y2=\"150\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"110,150 100,156 100,144\" fill=\"#16213f\"/><line x1=\"130\" y1=\"140\" x2=\"183\" y2=\"87\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"190,80 187,91 179,83\" fill=\"#16213f\"/><text x=\"40\" y=\"140\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">ar úmido</text><path d=\"M146 70 Q144 54 162 54 Q170 40 186 50 Q206 48 206 70 Z\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"160\" y1=\"78\" x2=\"156\" y2=\"90\" stroke=\"#94dbe3\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"170\" y1=\"78\" x2=\"166\" y2=\"90\" stroke=\"#94dbe3\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"78\" x2=\"176\" y2=\"90\" stroke=\"#94dbe3\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"190\" y1=\"78\" x2=\"186\" y2=\"90\" stroke=\"#94dbe3\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"270\" y1=\"70\" x2=\"322\" y2=\"114\" stroke=\"#f5b47c\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"330,120 318,118 326,109\" fill=\"#f5b47c\"/><text x=\"330\" y=\"96\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">ar seco</text><text x=\"150\" y=\"192\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">barlavento</text><text x=\"150\" y=\"206\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">muita chuva</text><text x=\"330\" y=\"186\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">sotavento</text><text x=\"330\" y=\"200\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">pouca chuva</text><text x=\"240\" y=\"30\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">serra</text></svg>",
+  "k06-geo-17-frente": "<svg viewBox=\"0 0 240 170\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"236\" height=\"166\" rx=\"14\" fill=\"#fff8ef\"/><polygon points=\"16,60 224,60 224,154 186,154 64,84 16,74\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"16,154 16,74 64,84 186,154\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"54\" y=\"140\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">ar frio</text><text x=\"186\" y=\"84\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">ar quente</text><line x1=\"30\" y1=\"120\" x2=\"86\" y2=\"120\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"96,120 86,126 86,114\" fill=\"#16213f\"/><line x1=\"200\" y1=\"140\" x2=\"136\" y2=\"92\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"128,86 140,87 132,97\" fill=\"#16213f\"/><path d=\"M60 46 Q58 33 73 33 Q79 22 92 30 Q108 28 108 46 Z\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"68\" y1=\"50\" x2=\"64\" y2=\"62\" stroke=\"#94dbe3\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"78\" y1=\"50\" x2=\"74\" y2=\"62\" stroke=\"#94dbe3\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"88\" y1=\"50\" x2=\"84\" y2=\"62\" stroke=\"#94dbe3\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"98\" y1=\"50\" x2=\"94\" y2=\"62\" stroke=\"#94dbe3\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Toda chuva começa quando o ar úmido sobe, esfria e o vapor de água se condensa, formando nuvens. O que muda é o motivo que faz o ar subir. Na chuva convectiva, o calor do Sol aquece o solo e o ar úmido sobe rápido; são as pancadas de chuva das tardes de verão. Na chuva orográfica, o relevo obriga o ar a subir. Na chuva frontal, uma massa de ar frio encontra uma de ar quente e empurra o ar quente para cima. Exemplo: a chegada de uma frente fria traz chuva e queda de temperatura."
+  },
+  {
+   "t": "figura",
+   "nome": "k06-geo-17-orografica",
+   "legenda": "Chuva orográfica: o vento úmido do oceano sobe a serra e chove do lado do mar.",
+   "grande": true
+  },
+  {
+   "t": "tabela",
+   "titulo": "Os três tipos de chuva",
+   "cab": [
+    "Tipo",
+    "O que faz o ar subir",
+    "Quando ou onde é comum"
+   ],
+   "linhas": [
+    [
+     "Convectiva",
+     "O aquecimento do solo pelo Sol",
+     "Tardes quentes de verão"
+    ],
+    [
+     "Orográfica",
+     "Uma serra ou montanha no caminho do vento",
+     "Encostas de serras voltadas para o mar"
+    ],
+    [
+     "Frontal",
+     "O encontro de massas de ar frio e quente",
+     "Chegada de frentes frias"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que acontece com o vapor de água quando o ar úmido sobe e esfria?",
+   "alternativas": [
+    "Some para sempre",
+    "Vira gás carbônico",
+    "Condensa e forma nuvens",
+    "Fica mais quente"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "As pancadas de chuva que caem no fim das tardes quentes de verão são, em geral, chuvas:",
+   "alternativas": [
+    "convectivas",
+    "orográficas",
+    "frontais",
+    "de granizo sempre"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na chuva orográfica, o que obriga o ar úmido a subir?",
+   "linha": true,
+   "resposta": "O relevo: uma serra ou montanha no caminho do vento."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na figura da serra, de que lado chove mais?",
+   "alternativas": [
+    "Do lado do sotavento",
+    "Do lado voltado para o oceano (barlavento)",
+    "Chove igual nos dois lados",
+    "Não chove em nenhum lado"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o lado da serra oposto ao oceano (sotavento) costuma ser mais seco?",
+   "linhas": 2,
+   "resposta": "Porque o ar perde boa parte da umidade ao subir e chover do lado do barlavento. Quando desce do outro lado, está mais seco e chove pouco."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe a figura ao lado. Que tipo de chuva ela mostra?",
+   "linha": true,
+   "resposta": "Chuva frontal: o ar frio empurra o ar quente para cima.",
+   "fig": "k06-geo-17-frente"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na chuva frontal, qual massa de ar fica por baixo e empurra a outra para cima?",
+   "alternativas": [
+    "A massa de ar quente",
+    "A massa de ar seco do deserto",
+    "Nenhuma, as duas se misturam",
+    "A massa de ar frio"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Além da chuva, o que costuma acontecer com a temperatura quando chega uma frente fria?",
+   "linha": true,
+   "resposta": "A temperatura cai."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Chuva medida no pluviômetro da escola (dados do exercício)",
+   "cab": [
+    "Dia",
+    "Chuva (mm)"
+   ],
+   "linhas": [
+    [
+     "Segunda",
+     "12"
+    ],
+    [
+     "Terça",
+     "0"
+    ],
+    [
+     "Quarta",
+     "25"
+    ],
+    [
+     "Quinta",
+     "8"
+    ],
+    [
+     "Sexta",
+     "15"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que aparelho mede a quantidade de chuva que cai num lugar?",
+   "alternativas": [
+    "Termômetro",
+    "Pluviômetro",
+    "Barômetro",
+    "Bússola"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela, quantos milímetros choveram na semana, de segunda a sexta?",
+   "linha": true,
+   "resposta": "60 mm (12 + 0 + 25 + 8 + 15 = 60)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi a média de chuva por dia nessa semana?",
+   "alternativas": [
+    "12 mm",
+    "15 mm",
+    "10 mm",
+    "25 mm"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual dia choveu mais? E em qual não choveu?",
+   "linha": true,
+   "resposta": "Choveu mais na quarta-feira (25 mm); não choveu na terça-feira."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que tipo de chuva é mais comum na encosta de uma serra voltada para o mar?",
+   "linha": true,
+   "resposta": "A chuva orográfica."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma cidade fica no alto de uma serra, do lado voltado para o mar, e recebe vento úmido do oceano quase o ano todo. O mais provável é que ela:",
+   "alternativas": [
+    "seja um deserto",
+    "nunca tenha nuvens",
+    "seja muito chuvosa",
+    "tenha neve todos os dias"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num dia de verão, a manhã estava quente e abafada e, no fim da tarde, caiu uma forte pancada de chuva. Explique como essa chuva se formou.",
+   "linhas": 3,
+   "resposta": "O Sol aqueceu o solo e o ar perto dele. O ar quente e úmido subiu rápido, esfriou lá no alto e o vapor condensou, formando nuvens carregadas que provocaram a chuva convectiva."
+  }
+ ]
+}

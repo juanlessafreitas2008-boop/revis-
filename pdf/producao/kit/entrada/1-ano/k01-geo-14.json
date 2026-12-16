@@ -1,0 +1,168 @@
+{
+ "id": "k01-geo-14",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "Geografia",
+ "faixa": "Geografia · 1º ano",
+ "titulo": "O caminho de Lia até a padaria",
+ "resumo": "Ler um mapa simples de um caminho, usar pontos de referência e os lados direito e esquerdo para não se perder.",
+ "tipo": "lista",
+ "bncc": [
+  "EF01GE08",
+  "EF01GE09"
+ ],
+ "desenhos": {
+  "k01-geo-14-mapa": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 225\"><rect x=\"2\" y=\"2\" width=\"316\" height=\"221\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"95\" y=\"58\" width=\"26\" height=\"160\" fill=\"#cfc8c0\"/><rect x=\"95\" y=\"58\" width=\"219\" height=\"26\" fill=\"#cfc8c0\"/><polyline points=\"95,218 95,58 314,58\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><polyline points=\"121,218 121,84 314,84\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"16\" y=\"30\" width=\"72\" height=\"46\" rx=\"6\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"52\" y=\"58\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">FARMÁCIA</text><rect x=\"16\" y=\"94\" width=\"72\" height=\"50\" rx=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"34\" cy=\"112\" r=\"9\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"70\" cy=\"112\" r=\"9\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"52\" y=\"138\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">PRAÇA</text><rect x=\"32\" y=\"174\" width=\"40\" height=\"32\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"27,174 52,150 77,174\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"47\" y=\"188\" width=\"10\" height=\"18\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"52\" y=\"218\" font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">CASA DA LIA</text><rect x=\"236\" y=\"12\" width=\"72\" height=\"42\" rx=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"272\" y=\"38\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">PADARIA</text><rect x=\"236\" y=\"90\" width=\"72\" height=\"42\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"272\" y=\"116\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">ESCOLA</text><polyline points=\"108,196 108,71 266,71 266,60\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"4\" stroke-dasharray=\"8 6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"259,62 273,62 266,52\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando andamos sempre pelo mesmo caminho, guardamos o desenho dele na cabeça: é o MAPA MENTAL. Para não se perder, usamos PONTOS DE REFERÊNCIA, que são lugares fáceis de reconhecer, como uma praça, uma farmácia ou uma árvore grande. Exemplo: Lia sai de casa, passa pela PRAÇA, vira à DIREITA na esquina da FARMÁCIA e chega à PADARIA."
+  },
+  {
+   "t": "figura",
+   "nome": "k01-geo-14-mapa",
+   "legenda": "O mapa do caminho de Lia, visto de cima. A linha rosa mostra o caminho.",
+   "grande": true
+  },
+  {
+   "t": "texto",
+   "titulo": "O caminho de Lia",
+   "paragrafos": [
+    "Lia sai de casa e anda em frente pela rua.",
+    "A PRAÇA fica do lado ESQUERDO dela.",
+    "Na esquina da FARMÁCIA, Lia vira à DIREITA.",
+    "Ela anda mais um pouco e chega à PADARIA, que fica em frente à ESCOLA."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é um ponto de referência?",
+   "alternativas": [
+    "um carro que está passando",
+    "um lugar fácil de reconhecer que ajuda a achar o caminho",
+    "uma nuvem no céu"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando Lia sai de casa e anda pela rua, o que ela vê do lado ESQUERDO?",
+   "alternativas": [
+    "a praça",
+    "a escola",
+    "a padaria"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que esquina Lia vira?",
+   "linha": true,
+   "resposta": "Na esquina da farmácia."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que lado Lia vira na esquina?",
+   "alternativas": [
+    "para a esquerda",
+    "para a direita",
+    "ela não vira"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A padaria fica em frente a qual lugar?",
+   "linha": true,
+   "resposta": "Em frente à escola."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o último lugar do caminho de Lia?",
+   "alternativas": [
+    "a farmácia",
+    "a praça",
+    "a padaria"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma nuvem é um bom ponto de referência?",
+   "alternativas": [
+    "Sim, porque fica sempre no mesmo lugar.",
+    "Não, porque ela se move e muda de forma.",
+    "Sim, porque todo mundo pode ver."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes é um BOM ponto de referência?",
+   "alternativas": [
+    "um cachorro passeando",
+    "um carro estacionado",
+    "uma árvore grande que fica sempre no mesmo lugar"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marque os lugares que aparecem no mapa:",
+   "itens": [
+    "praça",
+    "farmácia",
+    "hospital",
+    "escola",
+    "padaria"
+   ],
+   "resposta": "Praça, farmácia, escola e padaria."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O mapa mostra os lugares como se a gente estivesse:",
+   "alternativas": [
+    "olhando de cima, como um passarinho",
+    "olhando de baixo, deitado no chão",
+    "de olhos fechados"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se Lia virasse à ESQUERDA na farmácia, ela chegaria à padaria?",
+   "alternativas": [
+    "Sim, pelo mesmo caminho.",
+    "Sim, mas mais rápido.",
+    "Não, ela iria para o lado contrário."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na volta, Lia sai da padaria, anda até a farmácia e vira para chegar em casa. Para que lado ela vira?",
+   "linha": true,
+   "resposta": "Para a esquerda."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é um ponto de referência perto da sua casa?",
+   "linha": true,
+   "resposta": "Resposta pessoal."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um amigo novo vai visitar você. O que você pode dizer para ele não se perder?",
+   "linhas": 2,
+   "resposta": "O nome da rua e pontos de referência perto da casa, como uma praça, uma escola ou um mercado."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o caminho que você faz de casa até a escola, citando um ponto de referência.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se que cite um ponto de referência e para que lado vira."
+  }
+ ]
+}

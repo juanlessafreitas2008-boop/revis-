@@ -1,0 +1,151 @@
+{
+ "id": "k02-por-44",
+ "colecao": "Kit de atividades",
+ "serie": "2º ano",
+ "materia": "Português",
+ "faixa": "Português · 2º ano",
+ "titulo": "Enquete da turma: perguntar e registrar",
+ "resumo": "Entender para que serve uma enquete, ler o resultado num gráfico e registrar o que descobrimos em frases.",
+ "tipo": "lista",
+ "bncc": [
+  "EF02LP20",
+  "EF02LP23"
+ ],
+ "desenhos": {
+  "k02-por-44-grafico": "<svg viewBox=\"0 0 600 285\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"596\" height=\"281\" rx=\"14\" fill=\"#fff8ef\" stroke=\"none\"/><text x=\"300\" y=\"28\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Qual brincadeira você prefere no recreio?</text><line x1=\"70\" y1=\"250\" x2=\"560\" y2=\"250\" stroke=\"#c8c8c8\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"60\" y=\"255\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">0</text><line x1=\"70\" y1=\"210\" x2=\"560\" y2=\"210\" stroke=\"#c8c8c8\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"60\" y=\"215\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">2</text><line x1=\"70\" y1=\"170\" x2=\"560\" y2=\"170\" stroke=\"#c8c8c8\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"60\" y=\"175\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">4</text><line x1=\"70\" y1=\"130\" x2=\"560\" y2=\"130\" stroke=\"#c8c8c8\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"60\" y=\"135\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">6</text><line x1=\"70\" y1=\"90\" x2=\"560\" y2=\"90\" stroke=\"#c8c8c8\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"60\" y=\"95\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">8</text><line x1=\"70\" y1=\"50\" x2=\"560\" y2=\"50\" stroke=\"#c8c8c8\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"60\" y=\"55\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">10</text><line x1=\"70\" y1=\"250\" x2=\"560\" y2=\"250\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"70\" y1=\"40\" x2=\"70\" y2=\"250\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"70\" width=\"70\" height=\"180\" rx=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"135\" y=\"62\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">9</text><text x=\"135\" y=\"270\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">Pega-pega</text><rect x=\"218\" y=\"110\" width=\"70\" height=\"140\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"253\" y=\"102\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">7</text><text x=\"253\" y=\"270\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">Pular corda</text><rect x=\"336\" y=\"150\" width=\"70\" height=\"100\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"371\" y=\"142\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">5</text><text x=\"371\" y=\"270\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">Amarelinha</text><rect x=\"454\" y=\"170\" width=\"70\" height=\"80\" rx=\"4\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"489\" y=\"162\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">4</text><text x=\"489\" y=\"270\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">Esconde-esconde</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A ENQUETE é uma pesquisa rápida: fazemos UMA PERGUNTA para várias pessoas e contamos as respostas. Ela serve para descobrir a OPINIÃO de um grupo. A pergunta deve ser curta e clara, de preferência com opções para escolher. Depois, REGISTRAMOS o resultado numa tabela, num gráfico e em frases. Exemplo: A fruta preferida da turma é a manga, com 10 votos."
+  },
+  {
+   "t": "texto",
+   "titulo": "A enquete do 2º ano C",
+   "paragrafos": [
+    "A turma do 2º ano C perguntou a todos os colegas da sala: Qual brincadeira você prefere no recreio? Cada criança escolheu uma só opção. Veja o resultado no gráfico."
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k02-por-44-grafico",
+   "legenda": "Resultado da enquete: cada coluna mostra os votos de uma brincadeira.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi a pergunta da enquete?",
+   "linha": true,
+   "resposta": "Qual brincadeira você prefere no recreio?"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que serve uma enquete?",
+   "alternativas": [
+    "Para contar uma história de fadas",
+    "Para descobrir a opinião de um grupo",
+    "Para ensinar a fazer um bolo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual brincadeira teve MAIS votos?",
+   "alternativas": [
+    "Pega-pega",
+    "Pular corda",
+    "Amarelinha"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual brincadeira teve MENOS votos?",
+   "alternativas": [
+    "Amarelinha",
+    "Pular corda",
+    "Esconde-esconde"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem fez a enquete?",
+   "linha": true,
+   "resposta": "A turma do 2º ano C."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete o registro: A brincadeira preferida da turma é ________, com ____ votos.",
+   "linha": true,
+   "resposta": "PEGA-PEGA, com 9 votos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma frase contando quantos votos teve a amarelinha.",
+   "linha": true,
+   "resposta": "A amarelinha teve 5 votos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas crianças responderam à enquete? (Some os votos.)",
+   "linha": true,
+   "resposta": "25 crianças (9 + 7 + 5 + 4 = 25)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos votos o pular corda teve a mais que a amarelinha?",
+   "linha": true,
+   "resposta": "2 votos (7 - 5 = 2)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é uma boa pergunta para uma enquete?",
+   "alternativas": [
+    "Conte tudo o que você fez nas férias.",
+    "Qual fruta você prefere: maçã, banana ou uva?",
+    "Escreva uma história com um dragão."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que serve o gráfico do resultado?",
+   "alternativas": [
+    "Para ver rápido qual opção ganhou",
+    "Para enfeitar a parede",
+    "Para esconder os votos"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que cada criança escolheu só UMA opção?",
+   "alternativas": [
+    "Para a enquete demorar mais",
+    "Porque a turma tinha poucas opções",
+    "Para a contagem ficar justa e certa"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Onde a turma pode mostrar o resultado para a escola?",
+   "linha": true,
+   "resposta": "No mural da escola, num cartaz ou no jornal da escola."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie uma pergunta de enquete sobre o lanche, com três opções de resposta.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: Qual lanche você prefere: pão de queijo, fruta ou bolo?"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que é importante registrar o resultado por escrito?",
+   "linhas": 2,
+   "resposta": "Para não esquecer o que descobrimos e poder mostrar o resultado para outras pessoas."
+  }
+ ]
+}

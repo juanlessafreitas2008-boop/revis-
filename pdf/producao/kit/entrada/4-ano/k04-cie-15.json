@@ -1,0 +1,198 @@
+{
+ "id": "k04-cie-15",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 4º ano",
+ "titulo": "Diário de experimentos: o que muda nos materiais",
+ "resumo": "Planejar, testar e registrar o que acontece com materiais do dia a dia expostos ao calor, ao frio, à luz e à umidade.",
+ "tipo": "lista",
+ "bncc": [
+  "EF04CI02"
+ ],
+ "desenhos": {
+  "k04-cie-15-potes": "<svg viewBox=\"0 0 320 200\"><rect x=\"2\" y=\"2\" width=\"316\" height=\"196\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"90\" y=\"32\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Pote A: seca</text><text x=\"230\" y=\"32\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Pote B: molhada</text><rect x=\"40\" y=\"45\" width=\"100\" height=\"115\" rx=\"16\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"180\" y=\"45\" width=\"100\" height=\"115\" rx=\"16\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"184\" y=\"132\" width=\"92\" height=\"24\" rx=\"10\" fill=\"#94dbe3\"/><ellipse cx=\"90\" cy=\"126\" rx=\"34\" ry=\"18\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M62 126 q7 -14 14 0 q7 14 14 0 q7 -14 14 0 q7 14 14 0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M66 119 q8 10 16 0 q8 -10 16 0 q8 10 16 0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M68 134 q8 -8 16 0 q8 8 16 0 q8 -8 16 0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"230\" cy=\"122\" rx=\"34\" ry=\"18\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M202 122 q7 -14 14 0 q7 14 14 0 q7 -14 14 0 q7 14 14 0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M206 115 q8 10 16 0 q8 -10 16 0 q8 10 16 0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M208 130 q8 -8 16 0 q8 8 16 0 q8 -8 16 0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"212\" cy=\"118\" r=\"6\" fill=\"#e0708c\"/><circle cx=\"236\" cy=\"128\" r=\"7\" fill=\"#f5b47c\"/><circle cx=\"248\" cy=\"116\" r=\"5\" fill=\"#e0708c\"/><circle cx=\"224\" cy=\"132\" r=\"5\" fill=\"#f5b47c\"/><circle cx=\"240\" cy=\"110\" r=\"4\" fill=\"#f5b47c\"/><circle cx=\"206\" cy=\"128\" r=\"4\" fill=\"#e0708c\"/><text x=\"160\" y=\"186\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\">Depois de 3 dias, lado a lado</text></svg>",
+  "k04-cie-15-papel": "<svg viewBox=\"0 0 140 120\"><rect x=\"2\" y=\"2\" width=\"136\" height=\"116\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"25\" y=\"18\" width=\"36\" height=\"78\" rx=\"6\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"80\" y=\"18\" width=\"36\" height=\"78\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" fill-opacity=\"0.35\"/><text x=\"43\" y=\"112\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1</text><text x=\"98\" y=\"112\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para descobrir como os materiais mudam, os cientistas fazem experimentos e registram tudo. As etapas são: pergunta, hipótese (um palpite), materiais, o que fazer, observação e conclusão. Exemplo: a turma quis saber se a umidade muda a palha de aço. Colocou um pedaço seco no pote A e um pedaço molhado no pote B, lado a lado. Depois de 3 dias, só a palha molhada tinha manchas avermelhadas: era ferrugem. Conclusão: a umidade ajudou o ferro da palha de aço a enferrujar."
+  },
+  {
+   "t": "figura",
+   "nome": "k04-cie-15-potes",
+   "legenda": "O experimento da turma: só a palha de aço molhada, no pote B, ficou com manchas de ferrugem.",
+   "grande": true
+  },
+  {
+   "t": "tabela",
+   "titulo": "Registro da turma",
+   "cab": [
+    "Material",
+    "Condição",
+    "O que aconteceu"
+   ],
+   "linhas": [
+    [
+     "Manteiga",
+     "Aquecida na frigideira",
+     "Derreteu e ficou líquida"
+    ],
+    [
+     "Suco de fruta",
+     "Colocado no congelador",
+     "Ficou duro e virou picolé"
+    ],
+    [
+     "Papel colorido",
+     "Ao sol forte na janela por 2 semanas",
+     "A cor ficou mais clara (desbotou)"
+    ],
+    [
+     "Pão",
+     "Guardado úmido e fechado por 5 dias",
+     "Apareceram manchas de bolor"
+    ],
+    [
+     "Argila molhada",
+     "Deixada ao sol por 1 dia",
+     "Secou e endureceu"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um experimento, a hipótese é:",
+   "alternativas": [
+    "o resultado final, escrito no fim",
+    "um palpite sobre o que vai acontecer, feito antes de testar",
+    "a lista de materiais usados",
+    "o desenho do experimento pronto"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No experimento dos potes, o que era diferente entre o pote A e o pote B?",
+   "alternativas": [
+    "A cor do pote",
+    "O tamanho da palha de aço",
+    "A umidade: uma palha estava seca e a outra molhada",
+    "A quantidade de luz"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe a figura dos potes. Em qual pote a palha de aço enferrujou?",
+   "linha": true,
+   "resposta": "No pote B, o da palha de aço molhada."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a turma deixou os dois potes lado a lado, no mesmo lugar, e mudou só a umidade?",
+   "linhas": 2,
+   "resposta": "Para ter certeza de que a diferença no resultado foi causada pela umidade, e não por outra coisa, como a luz ou o calor."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo registro da turma, o que aconteceu com a manteiga aquecida?",
+   "alternativas": [
+    "Derreteu e ficou líquida",
+    "Endureceu",
+    "Mudou de cor",
+    "Criou bolor"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual condição fez o suco de fruta virar picolé?",
+   "alternativas": [
+    "Aquecimento",
+    "Luz",
+    "Resfriamento",
+    "Umidade"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo registro, qual condição fez o papel colorido desbotar?",
+   "linha": true,
+   "resposta": "A luz do sol forte, por muito tempo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas tiras do mesmo papel ficaram 2 semanas na janela: uma ao sol e a outra coberta, na sombra. Observe o desenho. Qual tira ficou ao sol?",
+   "alternativas": [
+    "A tira 1, a mais escura, porque a luz escurece o papel",
+    "A tira 2, a mais clara, porque a luz desbota as cores",
+    "As duas, porque ficaram iguais",
+    "Nenhuma, porque a luz não muda o papel"
+   ],
+   "correta": 1,
+   "fig": "k04-cie-15-papel"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O pão ficou com bolor porque estava guardado:",
+   "alternativas": [
+    "em lugar seco e aberto, por poucas horas",
+    "na geladeira, bem embalado",
+    "ao sol, por poucos minutos",
+    "em lugar úmido e fechado, por vários dias"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que aconteceu com a argila molhada deixada ao sol?",
+   "linha": true,
+   "resposta": "Perdeu água, secou e endureceu."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marque as mudanças causadas por aquecimento:",
+   "itens": [
+    "Chocolate derretendo na mão",
+    "Água virando gelo no congelador",
+    "Ovo endurecendo na frigideira",
+    "Camiseta desbotando no varal",
+    "Milho de pipoca estourando na panela"
+   ],
+   "resposta": "Chocolate derretendo na mão, ovo endurecendo na frigideira e milho de pipoca estourando na panela."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A conclusão de um experimento deve:",
+   "alternativas": [
+    "responder à pergunta inicial com base no que foi observado",
+    "repetir a hipótese sem olhar o resultado",
+    "contar só o que a turma achava antes",
+    "listar os materiais de novo"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na embalagem de muitos remédios está escrito: guarde em local seco, fresco e longe da luz. Por que esse cuidado é importante?",
+   "linhas": 2,
+   "resposta": "Porque a umidade, o calor e a luz podem transformar os materiais do remédio e estragá-lo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma hipótese para esta pergunta: o que acontece com uma gelatina ainda líquida colocada na geladeira por algumas horas?",
+   "linha": true,
+   "resposta": "Ela vai endurecer (ficar firme) por causa do resfriamento."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lucas quer saber se a luz do sol desbota um tecido colorido. Planeje o experimento dele: o que usar, o que fazer e o que observar.",
+   "linhas": 3,
+   "resposta": "Usar dois pedaços iguais do mesmo tecido. Deixar um ao sol e o outro guardado no escuro, pelo mesmo tempo (por exemplo, 2 semanas). Depois, comparar as cores: se o pedaço do sol ficar mais claro, a luz desbota o tecido."
+  }
+ ]
+}

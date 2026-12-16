@@ -1,0 +1,188 @@
+{
+ "id": "k01-cie-17",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 1º ano",
+ "titulo": "Medindo a turma: cada um tem uma altura",
+ "resumo": "Comparar altura e outras características dos colegas e perceber que as diferenças merecem respeito.",
+ "tipo": "lista",
+ "bncc": [
+  "EF01CI04"
+ ],
+ "desenhos": {
+  "k01-cie-17-alturas": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 205\"><rect x=\"2\" y=\"2\" width=\"316\" height=\"201\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"175\" x2=\"300\" y2=\"175\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"20\" x2=\"40\" y2=\"175\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"60\" y=\"54\" width=\"40\" height=\"121\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"80\" y=\"46\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">115 cm</text><text x=\"80\" y=\"194\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">ANA</text><rect x=\"122\" y=\"48\" width=\"40\" height=\"127\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"142\" y=\"40\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">121 cm</text><text x=\"142\" y=\"194\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">BETO</text><rect x=\"184\" y=\"61\" width=\"40\" height=\"114\" rx=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"204\" y=\"53\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">109 cm</text><text x=\"204\" y=\"194\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">CAIO</text><rect x=\"246\" y=\"51\" width=\"40\" height=\"124\" rx=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"266\" y=\"43\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">118 cm</text><text x=\"266\" y=\"194\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">DUDA</text><text x=\"165\" y=\"20\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">Altura de cada criança</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "As pessoas têm TAMANHOS diferentes, mesmo quando têm a mesma idade. Para comparar alturas, usamos uma FITA MÉTRICA, que mede em CENTÍMETROS (cm). Quem tem MAIS centímetros é MAIS ALTO. Exemplo: Tiago mede 118 cm e Mila mede 112 cm. Tiago é mais alto. Ser alto ou baixo não é melhor nem pior: cada corpo cresce do seu jeito."
+  },
+  {
+   "t": "figura",
+   "nome": "k01-cie-17-alturas",
+   "legenda": "Quatro crianças de 6 anos mediram a altura com a fita métrica.",
+   "grande": true
+  },
+  {
+   "t": "tabela",
+   "titulo": "Outras características",
+   "cab": [
+    "Criança",
+    "Cabelo",
+    "Olhos"
+   ],
+   "linhas": [
+    [
+     "Ana",
+     "cacheado",
+     "castanhos"
+    ],
+    [
+     "Beto",
+     "liso",
+     "pretos"
+    ],
+    [
+     "Caio",
+     "crespo",
+     "castanhos"
+    ],
+    [
+     "Duda",
+     "ondulado",
+     "verdes"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Olhe o gráfico. Quem é o MAIS ALTO?",
+   "alternativas": [
+    "Ana",
+    "Beto",
+    "Caio",
+    "Duda"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "E quem é o MAIS BAIXO?",
+   "linha": true,
+   "resposta": "Caio, com 109 cm."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem é mais alta: Ana ou Duda?",
+   "alternativas": [
+    "Ana",
+    "Duda",
+    "As duas têm a mesma altura"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para medir a altura, usamos:",
+   "alternativas": [
+    "um relógio",
+    "uma balança",
+    "uma fita métrica"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva os nomes em ordem, do MAIS BAIXO para o MAIS ALTO.",
+   "linha": true,
+   "resposta": "Caio, Ana, Duda, Beto."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos centímetros Beto tem a mais que Caio?",
+   "linha": true,
+   "resposta": "12 centímetros (121 - 109 = 12)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo quadro, quem tem cabelo CRESPO?",
+   "alternativas": [
+    "Ana",
+    "Caio",
+    "Duda"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem tem olhos VERDES?",
+   "linha": true,
+   "resposta": "Duda."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana e Caio têm olhos da mesma cor. Qual é?",
+   "alternativas": [
+    "castanhos",
+    "verdes",
+    "pretos"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "As quatro crianças têm 6 anos, mas alturas diferentes. Isso mostra que:",
+   "alternativas": [
+    "quem é baixo está doente",
+    "cada corpo cresce do seu jeito",
+    "todos deveriam ter a mesma altura"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Beto disse que Caio não podia jogar bola porque é o mais baixo. Beto agiu bem?",
+   "alternativas": [
+    "Sim, só os altos jogam bola.",
+    "Sim, porque Caio é o menor.",
+    "Não. Todos podem brincar juntos."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marque as características que podem ser diferentes entre colegas:",
+   "itens": [
+    "altura",
+    "tipo de cabelo",
+    "cor dos olhos",
+    "cor da pele"
+   ],
+   "resposta": "Todas: altura, tipo de cabelo, cor dos olhos e cor da pele."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Daqui a um ano, a altura dessas crianças deve:",
+   "alternativas": [
+    "diminuir",
+    "ficar igual para sempre",
+    "aumentar, porque elas estão crescendo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma característica que você e um colega têm IGUAL e uma que têm DIFERENTE.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: os dois têm olhos castanhos; um tem cabelo liso e o outro, crespo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que é importante respeitar as diferenças entre as pessoas?",
+   "linhas": 2,
+   "resposta": "Porque todas as pessoas têm o mesmo valor e merecem ser bem tratadas do jeito que são."
+  }
+ ]
+}

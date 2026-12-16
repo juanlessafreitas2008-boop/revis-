@@ -1,0 +1,187 @@
+{
+ "id": "k06-his-20",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "História",
+ "faixa": "História · 6º ano",
+ "titulo": "Calendários: muitas formas de contar o tempo",
+ "resumo": "Comparar calendários de diferentes povos e as ideias de tempo linear e tempo cíclico.",
+ "tipo": "lista",
+ "bncc": [
+  "EF06HI01"
+ ],
+ "desenhos": {
+  "k06-his-20-tempo": "<svg viewBox=\"0 0 400 210\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"206\" rx=\"14\" fill=\"#fff8ef\"/><text x=\"100\" y=\"22\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Tempo linear</text><text x=\"290\" y=\"22\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Tempo cíclico</text><line x1=\"20\" y1=\"112\" x2=\"170\" y2=\"112\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"170,104 186,112 170,120\" fill=\"#16213f\"/><circle cx=\"40\" cy=\"112\" r=\"6\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"112\" r=\"6\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"112\" r=\"6\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"112\" r=\"6\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"40\" y=\"136\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">antes</text><text x=\"160\" y=\"136\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">depois</text><text x=\"100\" y=\"170\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">os fatos se seguem</text><text x=\"100\" y=\"186\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">e não se repetem</text><circle cx=\"290\" cy=\"110\" r=\"54\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"328,72 318,73 327,60\" fill=\"#16213f\"/><polygon points=\"328,148 327,138 340,147\" fill=\"#16213f\"/><polygon points=\"252,148 262,147 253,160\" fill=\"#16213f\"/><polygon points=\"252,72 253,82 240,73\" fill=\"#16213f\"/><circle cx=\"290\" cy=\"56\" r=\"24\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"290\" y=\"60\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">plantio</text><circle cx=\"344\" cy=\"110\" r=\"24\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"344\" y=\"114\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">chuvas</text><circle cx=\"290\" cy=\"164\" r=\"24\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"290\" y=\"168\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">colheita</text><circle cx=\"236\" cy=\"110\" r=\"24\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"236\" y=\"114\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">festa</text><text x=\"290\" y=\"204\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">o ciclo se repete todo ano</text></svg>",
+  "k06-his-20-lua": "<svg viewBox=\"0 0 400 190\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"186\" rx=\"14\" fill=\"#fff8ef\"/><circle cx=\"44\" cy=\"70\" r=\"22\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"44\" y=\"112\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">dia 0</text><text x=\"44\" y=\"128\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">lua</text><text x=\"44\" y=\"142\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">nova</text><circle cx=\"122\" cy=\"70\" r=\"22\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"122,48 130,50 137,55 142,62 144,70 142,78 137,85 130,90 122,92\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"122\" y=\"112\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">dia 7</text><text x=\"122\" y=\"128\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">quarto</text><text x=\"122\" y=\"142\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">crescente</text><circle cx=\"200\" cy=\"70\" r=\"22\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"200\" y=\"112\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">dia 15</text><text x=\"200\" y=\"128\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">lua</text><text x=\"200\" y=\"142\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">cheia</text><circle cx=\"278\" cy=\"70\" r=\"22\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"278,48 270,50 263,55 258,62 256,70 258,78 263,85 270,90 278,92\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"278\" y=\"112\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">dia 22</text><text x=\"278\" y=\"128\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">quarto</text><text x=\"278\" y=\"142\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">minguante</text><circle cx=\"356\" cy=\"70\" r=\"22\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"356\" y=\"112\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">dia 29,5</text><text x=\"356\" y=\"128\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">lua</text><text x=\"356\" y=\"142\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">nova</text><line x1=\"44\" y1=\"168\" x2=\"356\" y2=\"168\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"200\" y=\"182\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">um mês lunar: cerca de 29,5 dias</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Os povos criaram calendários observando a natureza: o dia (rotação da Terra), o mês (as fases da Lua) e o ano (as estações). Por isso existem calendários diferentes. O calendário que usamos no Brasil, o gregoriano, é solar: o ano tem 365 dias e, a cada quatro anos, em geral, há um ano bissexto, com 366. Ele conta os anos a partir do nascimento de Cristo. Exemplo: o calendário islâmico é lunar, tem cerca de 354 dias e conta os anos a partir de 622, ano da Hégira."
+  },
+  {
+   "t": "figura",
+   "nome": "k06-his-20-tempo",
+   "legenda": "Duas formas de pensar o tempo: em linha e em ciclo.",
+   "grande": true
+  },
+  {
+   "t": "tabela",
+   "titulo": "Alguns calendários",
+   "cab": [
+    "Calendário",
+    "Baseado em",
+    "Conta os anos a partir de"
+   ],
+   "linhas": [
+    [
+     "Gregoriano",
+     "Sol (365 ou 366 dias)",
+     "Nascimento de Cristo"
+    ],
+    [
+     "Islâmico",
+     "Lua (cerca de 354 dias)",
+     "Hégira, a viagem de Maomé de Meca a Medina, em 622"
+    ],
+    [
+     "Judaico",
+     "Lua e Sol (lunissolar)",
+     "Criação do mundo, segundo a tradição judaica"
+    ],
+    [
+     "Chinês",
+     "Lua e Sol (lunissolar)",
+     "O ano novo cai entre janeiro e fevereiro"
+    ]
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k06-his-20-lua",
+   "legenda": "As fases da Lua se repetem a cada 29,5 dias, aproximadamente.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "O calendário gregoriano, usado no Brasil, é baseado:",
+   "alternativas": [
+    "nas fases da Lua",
+    "no movimento aparente do Sol e nas estações",
+    "nas marés",
+    "nas cheias do Nilo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos dias tem um ano bissexto no calendário gregoriano?",
+   "linha": true,
+   "resposta": "366 dias."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ano de 2024 foi bissexto. Qual será o próximo ano bissexto depois dele?",
+   "alternativas": [
+    "2025",
+    "2026",
+    "2030",
+    "2028"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O calendário islâmico conta os anos a partir de qual acontecimento?",
+   "alternativas": [
+    "A Hégira, em 622",
+    "O nascimento de Cristo",
+    "A fundação de Roma",
+    "A chegada dos portugueses ao Brasil"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os egípcios antigos também criaram um calendário de 365 dias. Que acontecimento da natureza era muito importante para eles marcarem o ano?",
+   "linha": true,
+   "resposta": "As cheias do Rio Nilo, que marcavam a época de plantar."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela figura das fases da Lua, quantos dias dura, aproximadamente, um mês lunar?",
+   "linha": true,
+   "resposta": "Cerca de 29,5 dias."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ano lunar tem 12 meses lunares. Quantos dias isso dá, aproximadamente? (Use 29,5 dias por mês.)",
+   "linha": true,
+   "resposta": "354 dias (12 x 29,5 = 354)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos dias, aproximadamente, o ano lunar tem a menos que o ano solar de 365 dias?",
+   "alternativas": [
+    "11 dias",
+    "30 dias",
+    "1 dia",
+    "29 dias"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que, no calendário islâmico, o mês de jejum do Ramadã acontece cada ano numa época diferente do nosso calendário?",
+   "linhas": 3,
+   "resposta": "Porque o ano islâmico é lunar e tem cerca de 11 dias a menos que o ano solar. Assim, as datas islâmicas vão \"andando\" pelo calendário gregoriano a cada ano."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe a figura do tempo. Uma festa da colheita que se repete todos os anos é um exemplo de:",
+   "alternativas": [
+    "tempo linear",
+    "tempo do relógio digital",
+    "tempo cíclico",
+    "tempo sem calendário"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dê um exemplo de acontecimento que se encaixa no tempo linear.",
+   "linha": true,
+   "resposta": "Exemplos: o nascimento de uma pessoa, a fundação de uma cidade, a independência de um país; fatos que acontecem uma vez e não se repetem."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos anos se passaram entre a Hégira (622) e o ano de 2026?",
+   "linha": true,
+   "resposta": "1 404 anos (2026 - 622 = 1 404)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Antes do gregoriano, os europeus usavam o calendário juliano, criado no tempo de Júlio César. O calendário gregoriano foi adotado em:",
+   "alternativas": [
+    "476",
+    "1500",
+    "1582",
+    "1822"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ano de 2026 no calendário gregoriano não é o ano 2026 em todos os calendários. Explique por quê.",
+   "linhas": 3,
+   "resposta": "Porque cada calendário começa a contar os anos a partir de um acontecimento diferente (o nascimento de Cristo, a Hégira, a criação do mundo segundo a tradição judaica) e alguns têm anos de tamanhos diferentes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Muitos povos indígenas organizavam o seu tempo pelas chuvas, pela colheita e pelas festas. Por que esse modo de contar o tempo fazia sentido para eles?",
+   "linhas": 2,
+   "resposta": "Porque a vida dependia da natureza: saber a época das chuvas, do plantio e da colheita era importante para ter alimento. Esses acontecimentos se repetem todos os anos, como num ciclo."
+  }
+ ]
+}

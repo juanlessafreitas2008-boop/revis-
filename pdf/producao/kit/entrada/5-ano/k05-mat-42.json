@@ -1,0 +1,34 @@
+{
+ "id": "k05-mat-42",
+ "colecao": "Kit de atividades",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Metro quadrado e centímetro quadrado",
+ "resumo": "Escolher a unidade de área adequada e resolver problemas com cm², m² e km².",
+ "tipo": "lista",
+ "bncc": ["EF05MA19"],
+ "desenhos": {
+  "k05-mat-42-metro": "<svg viewBox=\"0 0 410 220\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"406\" height=\"216\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"40\" y=\"30\" width=\"170\" height=\"170\" fill=\"#f6c86e\" stroke=\"none\"/><rect x=\"40\" y=\"30\" width=\"17\" height=\"17\" fill=\"#e0708c\" stroke=\"none\"/><path d=\"M40 30 V200 M57 30 V200 M74 30 V200 M91 30 V200 M108 30 V200 M125 30 V200 M142 30 V200 M159 30 V200 M176 30 V200 M193 30 V200 M210 30 V200 M40 30 H210 M40 47 H210 M40 64 H210 M40 81 H210 M40 98 H210 M40 115 H210 M40 132 H210 M40 149 H210 M40 166 H210 M40 183 H210 M40 200 H210\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"1\"/><rect x=\"40\" y=\"30\" width=\"170\" height=\"170\" rx=\"0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"125\" y=\"20\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1 m = 100 cm</text><text x=\"30\" y=\"115\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">1 m</text><line x1=\"61\" y1=\"38.5\" x2=\"250\" y2=\"50\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"254\" y=\"46\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">quadrado de</text><text x=\"254\" y=\"62\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">10 cm por 10 cm</text><text x=\"254\" y=\"78\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">= 100 cm²</text><text x=\"254\" y=\"130\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">10 x 10 = 100</text><text x=\"254\" y=\"146\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">quadradinhos</text><text x=\"254\" y=\"172\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">1 m² = 10 000 cm²</text></svg>",
+  "k05-mat-42-sala": "<svg viewBox=\"0 0 270 236\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"266\" height=\"232\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"20\" y=\"20\" width=\"210\" height=\"180\" fill=\"#94dbe3\" stroke=\"none\"/><path d=\"M20 20 V200 M50 20 V200 M80 20 V200 M110 20 V200 M140 20 V200 M170 20 V200 M200 20 V200 M230 20 V200 M20 20 H230 M20 50 H230 M20 80 H230 M20 110 H230 M20 140 H230 M20 170 H230 M20 200 H230\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"1\"/><rect x=\"20\" y=\"20\" width=\"210\" height=\"180\" rx=\"0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"125.0\" y=\"220\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">7 m</text><text x=\"238\" y=\"115\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">6 m</text><text x=\"125.0\" y=\"14\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Cada lajota: 1 m por 1 m</text></svg>"
+ },
+ "blocos": [
+  {"t": "dica", "titulo": "Vamos entender", "texto": "Para medir áreas, usamos quadrados como unidade. O centímetro quadrado (cm²) é um quadrado de 1 cm de lado, bom para medir figuras pequenas, como uma folha. O metro quadrado (m²) é um quadrado de 1 m de lado, bom para medir pisos, paredes e terrenos. Para áreas enormes, como uma cidade, usamos o quilômetro quadrado (km²). Exemplo: o piso de uma sala de 7 m por 6 m tem 7 x 6 = 42 m², ou seja, cabem 42 quadrados de 1 m de lado."},
+  {"t": "figura", "nome": "k05-mat-42-metro", "legenda": "1 metro quadrado dividido em quadrados de 10 cm de lado.", "grande": true},
+  {"t": "questao", "enunciado": "Qual unidade é mais adequada para medir a área do piso de uma sala?", "alternativas": ["cm²", "m²", "km²", "metro"], "correta": 1},
+  {"t": "questao", "enunciado": "Qual unidade é mais adequada para medir a área de uma folha de caderno?", "alternativas": ["cm²", "m²", "km²", "litro"], "correta": 0},
+  {"t": "questao", "enunciado": "Pela figura, quantos quadrados de 10 cm por 10 cm cabem em 1 m²?", "linha": true, "resposta": "100 quadrados."},
+  {"t": "questao", "enunciado": "Cada quadrado de 10 cm por 10 cm tem 100 cm². Então 1 m² tem:", "alternativas": ["100 cm²", "1 000 cm²", "10 000 cm²", "200 cm²"], "correta": 2},
+  {"t": "figura", "nome": "k05-mat-42-sala", "legenda": "Piso de uma sala de aula coberto com lajotas."},
+  {"t": "questao", "enunciado": "Quantas lajotas de 1 m² cobrem o piso da sala?", "linha": true, "resposta": "42 lajotas (7 x 6 = 42)."},
+  {"t": "questao", "enunciado": "Cada metro quadrado de lajota custa R$ 35,00. Quanto custa cobrir todo o piso?", "linha": true, "resposta": "R$ 1 470,00 (42 x 35 = 1 470)."},
+  {"t": "questao", "enunciado": "Um quarto mede 4 m por 5 m. No meio, há um tapete de 3 m por 2 m. Qual é a área do chão que NÃO fica coberta pelo tapete?", "linhas": 2, "resposta": "14 m² (4 x 5 = 20; 3 x 2 = 6; 20 - 6 = 14)."},
+  {"t": "questao", "enunciado": "Um cartão retangular mede 8 cm por 5 cm. Qual é a área dele?", "linha": true, "resposta": "40 cm²."},
+  {"t": "questao", "enunciado": "Um muro tem 12 m de comprimento e 2 m de altura. Uma lata de tinta pinta 8 m². Quantas latas são necessárias para pintar um lado do muro?", "linhas": 2, "resposta": "3 latas (12 x 2 = 24 m²; 24 ÷ 8 = 3)."},
+  {"t": "questao", "enunciado": "Uma quadra de esportes mede 20 m por 10 m. Qual é a área dela?", "linha": true, "resposta": "200 m²."},
+  {"t": "questao", "enunciado": "Para informar a área de um município, que unidade costuma ser usada?", "alternativas": ["cm²", "mm", "km²", "m"], "correta": 2},
+  {"t": "questao", "enunciado": "O terreno A mede 12 m por 10 m e o terreno B mede 15 m por 8 m. O que é verdade?", "alternativas": ["A é maior", "B é maior", "Os dois têm 120 m²", "Os dois têm 44 m de área"], "correta": 2},
+  {"t": "questao", "enunciado": "Um canteiro quadrado tem 49 m² de área. Quanto mede cada lado?", "linha": true, "resposta": "7 m (7 x 7 = 49)."},
+  {"t": "questao", "enunciado": "Um tapete mede 1 m por 50 cm. Qual é a área dele em cm²? Isso é mais ou menos que 1 m²?", "linhas": 2, "resposta": "100 cm x 50 cm = 5 000 cm². É metade de 1 m², portanto menos que 1 m²."}
+ ]
+}

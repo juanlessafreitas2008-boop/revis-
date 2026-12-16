@@ -1,0 +1,156 @@
+{
+ "id": "k06-mat-30",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Probabilidade nos experimentos: repetir para descobrir",
+ "resumo": "Comparar a probabilidade calculada com a frequência relativa obtida em experimentos repetidos muitas vezes.",
+ "tipo": "lista",
+ "bncc": [
+  "EF06MA30"
+ ],
+ "desenhos": {
+  "k06-mat-30-roleta": "<svg viewBox=\"0 0 250 160\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"246\" height=\"156\" rx=\"14\" fill=\"#fff8ef\"/><path d=\"M80,82 L80.0,20.0 A62,62 0 0 1 123.8,38.2 Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M80,82 L123.8,38.2 A62,62 0 0 1 142.0,82.0 Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M80,82 L142.0,82.0 A62,62 0 0 1 123.8,125.8 Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M80,82 L123.8,125.8 A62,62 0 0 1 80.0,144.0 Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M80,82 L80.0,144.0 A62,62 0 0 1 36.2,125.8 Z\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M80,82 L36.2,125.8 A62,62 0 0 1 18.0,82.0 Z\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M80,82 L18.0,82.0 A62,62 0 0 1 36.2,38.2 Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M80,82 L36.2,38.2 A62,62 0 0 1 80.0,20.0 Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"73,8 87,8 80,26\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"82\" r=\"6\" fill=\"#16213f\"/><rect x=\"160\" y=\"40\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"184\" y=\"53\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\">azul</text><rect x=\"160\" y=\"64\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"184\" y=\"77\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\">rosa</text><rect x=\"160\" y=\"88\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"184\" y=\"101\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\">amarela</text><rect x=\"160\" y=\"112\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"184\" y=\"125\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\">verde</text></svg>",
+  "k06-mat-30-resultados": "<svg viewBox=\"0 0 340 214\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"210\" rx=\"14\" fill=\"#fff8ef\"/><line x1=\"50\" y1=\"190.0\" x2=\"320\" y2=\"190.0\" stroke=\"#94dbe3\" stroke-width=\"1\"/><text x=\"42\" y=\"194.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">0</text><line x1=\"50\" y1=\"160.0\" x2=\"320\" y2=\"160.0\" stroke=\"#94dbe3\" stroke-width=\"1\"/><text x=\"42\" y=\"164.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">20</text><line x1=\"50\" y1=\"130.0\" x2=\"320\" y2=\"130.0\" stroke=\"#94dbe3\" stroke-width=\"1\"/><text x=\"42\" y=\"134.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">40</text><line x1=\"50\" y1=\"100.0\" x2=\"320\" y2=\"100.0\" stroke=\"#94dbe3\" stroke-width=\"1\"/><text x=\"42\" y=\"104.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">60</text><line x1=\"50\" y1=\"70.0\" x2=\"320\" y2=\"70.0\" stroke=\"#94dbe3\" stroke-width=\"1\"/><text x=\"42\" y=\"74.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">80</text><line x1=\"50\" y1=\"40.0\" x2=\"320\" y2=\"40.0\" stroke=\"#94dbe3\" stroke-width=\"1\"/><text x=\"42\" y=\"44.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">100</text><rect x=\"70\" y=\"46.0\" width=\"40\" height=\"144.0\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"90\" y=\"208\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">azul</text><text x=\"90\" y=\"40.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">96</text><rect x=\"134\" y=\"112.0\" width=\"40\" height=\"78.0\" rx=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"154\" y=\"208\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">rosa</text><text x=\"154\" y=\"106.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">52</text><rect x=\"198\" y=\"149.5\" width=\"40\" height=\"40.5\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"218\" y=\"208\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">amarela</text><text x=\"218\" y=\"143.5\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">27</text><rect x=\"262\" y=\"152.5\" width=\"40\" height=\"37.5\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"282\" y=\"208\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">verde</text><text x=\"282\" y=\"146.5\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">25</text><line x1=\"50\" y1=\"190\" x2=\"320\" y2=\"190\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"180\" y=\"22\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Resultados de 200 giros da roleta</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A probabilidade de um resultado é a razão entre os casos favoráveis e os casos possíveis, quando todos têm a mesma chance. Num experimento, contamos quantas vezes o resultado aconteceu e dividimos pelo total de tentativas: essa é a frequência relativa. Quanto mais vezes repetimos o experimento, mais a frequência relativa tende a ficar perto da probabilidade. Exemplo: a chance de dar cara numa moeda é 1/2. Lançando a moeda 100 vezes, saiu cara 48 vezes: a frequência relativa foi 48/100 = 0,48, bem perto de 0,5."
+  },
+  {
+   "t": "figura",
+   "nome": "k06-mat-30-roleta",
+   "legenda": "Roleta dividida em 8 partes iguais: 4 azuis, 2 rosa, 1 amarela e 1 verde.",
+   "grande": true
+  },
+  {
+   "t": "figura",
+   "nome": "k06-mat-30-resultados",
+   "legenda": "A turma girou essa roleta 200 vezes e anotou a cor sorteada em cada giro.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de a roleta parar no azul?",
+   "alternativas": [
+    "1/4",
+    "1/8",
+    "1/2",
+    "4/6"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de a roleta parar no rosa? Escreva em fração simplificada e em porcentagem.",
+   "linha": true,
+   "resposta": "2/8 = 1/4 = 25%."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de a roleta parar no amarelo?",
+   "alternativas": [
+    "1/8",
+    "1/4",
+    "1/2",
+    "1/6"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi a frequência relativa do azul nos 200 giros? Dê em fração e em porcentagem.",
+   "linha": true,
+   "resposta": "96/200 = 48/100 = 48%."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi a frequência relativa do verde? Compare com a probabilidade de sair verde.",
+   "linha": true,
+   "resposta": "25/200 = 12,5%, exatamente igual à probabilidade 1/8 = 12,5%."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Comparando cada cor com a sua probabilidade, qual frequência relativa ficou mais longe do esperado?",
+   "alternativas": [
+    "Verde",
+    "Amarela",
+    "Rosa",
+    "Azul"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a roleta for girada 400 vezes, em quantos giros, aproximadamente, esperamos sair azul?",
+   "alternativas": [
+    "100",
+    "150",
+    "200",
+    "400"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de a roleta NÃO parar no azul?",
+   "linha": true,
+   "resposta": "4/8 = 1/2."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual resultado é impossível nessa roleta?",
+   "alternativas": [
+    "Parar no roxo",
+    "Parar no verde",
+    "Parar no rosa",
+    "Parar numa cor que não é azul"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um dado comum vai ser lançado 60 vezes. Quantas vezes, aproximadamente, esperamos sair o número 6?",
+   "linha": true,
+   "resposta": "Cerca de 10 vezes (1/6 de 60)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um dado foi lançado 300 vezes, e o 4 saiu 48 vezes. Qual foi a frequência relativa do 4, em porcentagem?",
+   "linha": true,
+   "resposta": "48/300 = 16%, perto da probabilidade 1/6 (cerca de 16,7%)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana lançou uma moeda 10 vezes e saiu cara 7 vezes. Ela concluiu que a moeda está viciada. Você concorda? Explique.",
+   "linhas": 3,
+   "resposta": "Não necessariamente. Com poucas repetições, a frequência pode ficar longe de 1/2 por acaso. Ela precisaria lançar a moeda muitas vezes para tirar uma conclusão."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual afirmação está correta?",
+   "alternativas": [
+    "Com muitas repetições, a frequência relativa tende a se aproximar da probabilidade",
+    "A frequência relativa é sempre igual à probabilidade",
+    "Depois de 3 caras seguidas, a chance de sair coroa aumenta",
+    "Com poucas repetições, sempre acertamos a probabilidade"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um saco tem 10 bolas, vermelhas e brancas, mas não sabemos quantas de cada. Tirando uma bola e devolvendo, 50 vezes, saíram 30 vermelhas e 20 brancas. Quantas bolas vermelhas deve haver no saco, provavelmente?",
+   "linha": true,
+   "resposta": "Cerca de 6 vermelhas (30/50 = 3/5, e 3/5 de 10 = 6)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Planeje um experimento para descobrir se uma tampinha de garrafa cai mais vezes com a abertura para cima ou para baixo.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se: lançar a tampinha muitas vezes (por exemplo, 100), sempre do mesmo jeito, anotar cada resultado numa tabela e calcular a frequência relativa de cada posição."
+  }
+ ]
+}

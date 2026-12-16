@@ -1,0 +1,183 @@
+{
+ "id": "k04-por-34",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Português",
+ "faixa": "Português · 4º ano",
+ "titulo": "Relatório de observação: o pé de feijão",
+ "resumo": "Ler um relatório de observação, entender suas partes e usar a tabela e o gráfico para tirar conclusões.",
+ "tipo": "lista",
+ "bncc": [
+  "EF04LP21",
+  "EF04LP24"
+ ],
+ "desenhos": {
+  "k04-por-34-grafico": "<svg viewBox=\"0 0 460 255\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"456\" height=\"251\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"50\" y1=\"200\" x2=\"440\" y2=\"200\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"50\" y1=\"200\" x2=\"50\" y2=\"20\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"50\" y1=\"150\" x2=\"440\" y2=\"150\" stroke=\"#94dbe3\" stroke-width=\"1\"/><text x=\"42\" y=\"155\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">5</text><line x1=\"50\" y1=\"100\" x2=\"440\" y2=\"100\" stroke=\"#94dbe3\" stroke-width=\"1\"/><text x=\"42\" y=\"105\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">10</text><line x1=\"50\" y1=\"50\" x2=\"440\" y2=\"50\" stroke=\"#94dbe3\" stroke-width=\"1\"/><text x=\"42\" y=\"55\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">15</text><text x=\"100\" y=\"193\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">0 cm</text><text x=\"100\" y=\"220\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">dia 3</text><rect x=\"152\" y=\"180\" width=\"40\" height=\"20\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"172\" y=\"173\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2 cm</text><text x=\"172\" y=\"220\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">dia 5</text><rect x=\"224\" y=\"150\" width=\"40\" height=\"50\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"244\" y=\"143\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">5 cm</text><text x=\"244\" y=\"220\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">dia 7</text><rect x=\"296\" y=\"110\" width=\"40\" height=\"90\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"316\" y=\"103\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">9 cm</text><text x=\"316\" y=\"220\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">dia 10</text><rect x=\"368\" y=\"50\" width=\"40\" height=\"150\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"388\" y=\"43\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">15 cm</text><text x=\"388\" y=\"220\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">dia 14</text><text x=\"245\" y=\"240\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Altura do pé de feijão</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Relatório de observação é o texto em que contamos o que observamos e medimos durante uma pesquisa ou experiência. Ele costuma ter: objetivo (o que queríamos descobrir), materiais, procedimento (o que fizemos), resultados e conclusão. Os resultados podem aparecer em tabelas e gráficos, que mostram os números de um jeito fácil de comparar. Exemplo: uma tabela com a altura de uma planta em cada dia."
+  },
+  {
+   "t": "texto",
+   "titulo": "Relatório: como cresce um pé de feijão",
+   "paragrafos": [
+    "Objetivo: observar o crescimento de um pé de feijão durante duas semanas.",
+    "Materiais: um copo transparente, algodão, água, três grãos de feijão e uma régua.",
+    "Procedimento: no dia 1, colocamos algodão molhado no copo e os grãos de feijão por cima. Deixamos o copo perto da janela e molhamos o algodão um pouco todos os dias. Medimos com a régua a altura da planta mais alta, sempre do algodão até a ponta.",
+    "Resultados: no dia 3, os grãos incharam e apareceram as primeiras raízes, mas o caule ainda não tinha saído. As medidas estão na tabela e no gráfico.",
+    "Conclusão: o pé de feijão cresceu devagar no começo e mais depressa na segunda semana. Ele precisou de água e de luz para crescer."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Altura da planta mais alta (medidas da turma)",
+   "cab": [
+    "Dia",
+    "3",
+    "5",
+    "7",
+    "10",
+    "14"
+   ],
+   "linhas": [
+    [
+     "Altura",
+     "0 cm",
+     "2 cm",
+     "5 cm",
+     "9 cm",
+     "15 cm"
+    ]
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k04-por-34-grafico",
+   "legenda": "Gráfico de colunas feito com os dados da tabela.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual era o objetivo da observação?",
+   "alternativas": [
+    "Descobrir o preço do feijão",
+    "Ensinar a cozinhar feijão",
+    "Contar quantos grãos cabem num copo",
+    "Observar o crescimento de um pé de feijão por duas semanas"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite dois materiais usados na experiência.",
+   "linha": true,
+   "resposta": "Dois entre: copo transparente, algodão, água, grãos de feijão e régua."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que parte do relatório está contado o que a turma fez, passo a passo?",
+   "alternativas": [
+    "No objetivo",
+    "Na conclusão",
+    "No procedimento",
+    "No título"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Segundo a tabela, qual era a altura da planta no dia 7?",
+   "linha": true,
+   "resposta": "5 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que aconteceu no dia 3?",
+   "alternativas": [
+    "Os grãos incharam e saíram as primeiras raízes",
+    "A planta já tinha 15 cm",
+    "A planta deu flores",
+    "Os grãos secaram"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos centímetros a planta cresceu do dia 10 ao dia 14?",
+   "linha": true,
+   "resposta": "6 cm (15 - 9)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Do dia 5 ao dia 7, a planta cresceu:",
+   "alternativas": [
+    "2 cm",
+    "3 cm",
+    "5 cm",
+    "7 cm"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No gráfico, qual coluna é a mais alta?",
+   "alternativas": [
+    "A do dia 3",
+    "A do dia 7",
+    "A do dia 10",
+    "A do dia 14"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que não há coluna no dia 3?",
+   "linha": true,
+   "resposta": "Porque no dia 3 o caule ainda não tinha saído, a altura era 0 cm."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que servem a tabela e o gráfico no relatório?",
+   "alternativas": [
+    "Para mostrar os resultados de um jeito fácil de ler e comparar",
+    "Para enfeitar o texto",
+    "Para contar uma história de aventura",
+    "Para dar ordens ao leitor"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que o gráfico mostra que confirma a conclusão \"cresceu devagar no começo e mais depressa na segunda semana\"?",
+   "linhas": 2,
+   "resposta": "As colunas sobem pouco nos primeiros dias (de 0 para 2 e para 5 cm) e muito mais no fim (de 9 para 15 cm, 6 cm em quatro dias)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a turma mediu a planta sempre do algodão até a ponta?",
+   "linha": true,
+   "resposta": "Para que as medidas fossem feitas sempre do mesmo jeito e pudessem ser comparadas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Segundo a conclusão, de que o pé de feijão precisou para crescer? Que outra experiência poderia testar isso?",
+   "linhas": 2,
+   "resposta": "De água e de luz. Por exemplo: colocar um copo igual num armário escuro e comparar o crescimento das duas plantas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que pergunta você gostaria de responder com uma observação parecida? Escreva o objetivo do seu relatório.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: \"Objetivo: observar quantos dias uma banana leva para ficar madura.\""
+  },
+  {
+   "t": "questao",
+   "enunciado": "Imagine que, no dia 21, a planta mediu 20 cm. Como ficaria a nova linha da tabela? Escreva o dia e a medida.",
+   "linhas": 2,
+   "resposta": "Dia 21: 20 cm. No gráfico, entraria uma coluna nova, mais alta que a do dia 14."
+  }
+ ]
+}

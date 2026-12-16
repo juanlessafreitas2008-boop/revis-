@@ -1,0 +1,165 @@
+{
+ "id": "k02-por-42",
+ "colecao": "Kit de atividades",
+ "serie": "2º ano",
+ "materia": "Português",
+ "faixa": "Português · 2º ano",
+ "titulo": "Entrevista: quem pergunta e quem responde",
+ "resumo": "Ler uma entrevista, reconhecer suas partes e preparar perguntas para entrevistar alguém.",
+ "tipo": "lista",
+ "bncc": [
+  "EF02LP22",
+  "EF02LP25"
+ ],
+ "desenhos": {
+  "k02-por-42-cena": "<svg viewBox=\"0 0 600 300\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"596\" height=\"296\" rx=\"14\" fill=\"#fff8ef\" stroke=\"none\"/><g transform=\"translate(170 262) scale(1.5)\"><rect x=\"-16\" y=\"-58\" width=\"32\" height=\"44\" rx=\"12\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"0\" cy=\"-72\" r=\"13\" fill=\"#f5d6b8\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"-7\" y1=\"-14\" x2=\"-7\" y2=\"0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"7\" y1=\"-14\" x2=\"7\" y2=\"0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M-13 -74 C-12 -90 12 -90 13 -74\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"18\" y=\"-68\" width=\"8\" height=\"26\" rx=\"3\" fill=\"#cfcfcf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"-72\" r=\"7\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"0\"/><line x1=\"14\" y1=\"-34\" x2=\"20\" y2=\"-44\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><g transform=\"translate(420 262) scale(1.5)\"><rect x=\"-16\" y=\"-70\" width=\"32\" height=\"56\" rx=\"12\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"0\" cy=\"-84\" r=\"13\" fill=\"#f5d6b8\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"-7\" y1=\"-14\" x2=\"-7\" y2=\"0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"7\" y1=\"-14\" x2=\"7\" y2=\"0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"-10\" y=\"-54\" width=\"20\" height=\"30\" rx=\"5\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"-14\" y=\"-112\" width=\"28\" height=\"16\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/></g><path d=\"M175 128 L160.0 80 L180.0 80 Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"40\" y=\"40\" width=\"260\" height=\"42\" rx=\"14\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"162.0\" y=\"76\" width=\"16\" height=\"6\" fill=\"#94dbe3\"/><text x=\"170.0\" y=\"67\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">P: A que horas a senhora chega?</text><path d=\"M432 92 L440.0 64 L460.0 64 Z\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"330\" y=\"24\" width=\"240\" height=\"42\" rx=\"14\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"442.0\" y=\"60\" width=\"16\" height=\"6\" fill=\"#ff9ecf\"/><text x=\"450.0\" y=\"51\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">R: Às 6 horas da manhã!</text><text x=\"170\" y=\"290\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">ENTREVISTADOR</text><text x=\"420\" y=\"290\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">ENTREVISTADA</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A ENTREVISTA é uma conversa com PERGUNTAS e RESPOSTAS para conhecer melhor uma pessoa ou um assunto. Quem pergunta é o ENTREVISTADOR. Quem responde é o ENTREVISTADO. Quando a entrevista é escrita, o nome de quem fala aparece antes de cada fala, assim sabemos quem disse o quê. Ela começa com uma apresentação e termina com um agradecimento. As perguntas são preparadas antes."
+  },
+  {
+   "t": "texto",
+   "titulo": "Entrevista com a merendeira",
+   "paragrafos": [
+    "A turma do 2º ano entrevistou Dona Cida, merendeira da escola. Veja como foi.",
+    "Turma: Bom dia, Dona Cida! A que horas a senhora chega na escola?",
+    "Dona Cida: Bom dia! Chego às 6 horas da manhã, antes de todo mundo.",
+    "Turma: Qual é a comida que a senhora mais gosta de fazer?",
+    "Dona Cida: Arroz-doce! As crianças sempre pedem mais.",
+    "Turma: O que é mais difícil no seu trabalho?",
+    "Dona Cida: Fazer comida para muita gente ao mesmo tempo. Precisa de muita organização.",
+    "Turma: Que conselho a senhora dá para nós?",
+    "Dona Cida: Comam frutas e verduras e não desperdicem comida.",
+    "Turma: Muito obrigado pela entrevista!",
+    "Dona Cida: Eu que agradeço. Contem comigo!"
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k02-por-42-cena",
+   "legenda": "Na entrevista, um pergunta (P) e o outro responde (R).",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem foi a entrevistada?",
+   "alternativas": [
+    "A professora",
+    "Dona Cida, a merendeira",
+    "A diretora"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem fez as perguntas?",
+   "linha": true,
+   "resposta": "A turma do 2º ano."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na entrevista escrita, como sabemos quem está falando?",
+   "alternativas": [
+    "Pela cor das letras",
+    "Não dá para saber",
+    "O nome de quem fala aparece antes da fala"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A que horas Dona Cida chega na escola?",
+   "linha": true,
+   "resposta": "Às 6 horas da manhã."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual comida Dona Cida mais gosta de fazer?",
+   "alternativas": [
+    "Arroz-doce",
+    "Bolo de milho",
+    "Feijoada"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é mais difícil no trabalho de Dona Cida?",
+   "linha": true,
+   "resposta": "Fazer comida para muita gente ao mesmo tempo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual conselho Dona Cida deu para a turma?",
+   "linha": true,
+   "resposta": "Comer frutas e verduras e não desperdiçar comida."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma entrevista é feita de:",
+   "alternativas": [
+    "rimas e versos",
+    "perguntas e respostas",
+    "ingredientes e modo de fazer"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a turma chamou Dona Cida de A SENHORA?",
+   "alternativas": [
+    "Para falar com respeito",
+    "Porque ela é uma criança",
+    "Por engano"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como a entrevista termina?",
+   "linha": true,
+   "resposta": "Com um agradecimento: Muito obrigado pela entrevista!"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual pergunta a turma NÃO fez?",
+   "alternativas": [
+    "A que horas a senhora chega?",
+    "Qual comida a senhora mais gosta de fazer?",
+    "Onde a senhora nasceu?"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Antes de fazer uma entrevista, o que é importante?",
+   "alternativas": [
+    "Preparar as perguntas",
+    "Decorar as respostas do entrevistado",
+    "Falar bem rápido"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Toda pergunta escrita termina com qual sinal?",
+   "linha": true,
+   "resposta": "Ponto de interrogação (?)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva mais uma pergunta que você faria para Dona Cida.",
+   "linha": true,
+   "resposta": "Resposta pessoal. Exemplo: Há quanto tempo a senhora trabalha na escola?"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Você vai entrevistar alguém da sua família sobre o trabalho dele. Escreva duas perguntas.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplos: O que você faz no seu trabalho? Do que você mais gosta nele?"
+  }
+ ]
+}

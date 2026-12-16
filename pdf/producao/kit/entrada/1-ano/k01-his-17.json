@@ -1,0 +1,152 @@
+{
+ "id": "k01-his-17",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "História",
+ "faixa": "História · 1º ano",
+ "titulo": "As pessoas que fazem a escola funcionar",
+ "resumo": "Conhecer quem trabalha na escola, onde cada pessoa trabalha e qual é o seu papel.",
+ "tipo": "lista",
+ "bncc": [
+  "EF01HI06"
+ ],
+ "desenhos": {
+  "k01-his-17-planta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 205\"><rect x=\"2\" y=\"2\" width=\"316\" height=\"201\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"12\" width=\"100\" height=\"70\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"62\" y=\"52\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">SALA DE AULA</text><rect x=\"112\" y=\"12\" width=\"96\" height=\"70\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"160\" y=\"52\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">BIBLIOTECA</text><rect x=\"208\" y=\"12\" width=\"100\" height=\"70\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"258\" y=\"52\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">DIRETORIA</text><text x=\"160\" y=\"104\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">CORREDOR</text><rect x=\"12\" y=\"120\" width=\"100\" height=\"72\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"62\" y=\"161\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">COZINHA</text><rect x=\"112\" y=\"120\" width=\"116\" height=\"72\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"170\" y=\"161\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">PÁTIO</text><rect x=\"228\" y=\"120\" width=\"80\" height=\"72\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"268\" y=\"150\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">PORTARIA</text><rect x=\"244\" y=\"182\" width=\"48\" height=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"250\" y1=\"182\" x2=\"250\" y2=\"198\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"259\" y1=\"182\" x2=\"259\" y2=\"198\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"268\" y1=\"182\" x2=\"268\" y2=\"198\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"277\" y1=\"182\" x2=\"277\" y2=\"198\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"286\" y1=\"182\" x2=\"286\" y2=\"198\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"268\" y=\"176\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">portão</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Muitas pessoas trabalham na escola, e cada uma tem um PAPEL. A PROFESSORA ensina. A DIRETORA organiza a escola e conversa com as famílias. A MERENDEIRA prepara a merenda. O PORTEIRO cuida da entrada. A equipe de LIMPEZA deixa tudo limpo. A BIBLIOTECÁRIA cuida dos livros. Exemplo: quando você chega, o porteiro abre o portão e confere quem está entrando."
+  },
+  {
+   "t": "figura",
+   "nome": "k01-his-17-planta",
+   "legenda": "A planta da escola, vista de cima, com os lugares onde cada pessoa trabalha.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem prepara a merenda?",
+   "alternativas": [
+    "a merendeira",
+    "o porteiro",
+    "a bibliotecária"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Olhe a planta. Em que lugar a merendeira trabalha?",
+   "linha": true,
+   "resposta": "Na cozinha."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem organiza a escola e conversa com as famílias?",
+   "alternativas": [
+    "a merendeira",
+    "a diretora",
+    "o porteiro"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na planta, a biblioteca fica entre quais lugares?",
+   "linha": true,
+   "resposta": "Entre a sala de aula e a diretoria."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem cuida dos livros da biblioteca?",
+   "linha": true,
+   "resposta": "A bibliotecária."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela planta, o porteiro trabalha na portaria, perto do:",
+   "alternativas": [
+    "fogão",
+    "quadro da sala",
+    "portão"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que a professora faz?",
+   "linha": true,
+   "resposta": "Ensina, planeja as aulas e cuida da turma."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Depois da aula de pintura, a sala ficou suja. Quem ajuda a deixar tudo limpo?",
+   "alternativas": [
+    "ninguém",
+    "a equipe de limpeza e também os alunos, guardando o material",
+    "só o porteiro"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marque quem trabalha na escola:",
+   "itens": [
+    "professora",
+    "merendeira",
+    "piloto de avião",
+    "porteiro"
+   ],
+   "resposta": "Professora, merendeira e porteiro."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como podemos ajudar a merendeira?",
+   "alternativas": [
+    "jogando comida no chão",
+    "deixando o prato em qualquer lugar",
+    "não desperdiçando comida e devolvendo o prato"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a escola não tivesse porteiro, o que poderia acontecer?",
+   "alternativas": [
+    "qualquer pessoa poderia entrar sem ninguém ver",
+    "a merenda ficaria pronta mais cedo",
+    "os livros iriam sumir da biblioteca sozinhos"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "A escola também é importante para o bairro porque:",
+   "alternativas": [
+    "guarda os carros dos moradores",
+    "ensina as crianças e reúne a comunidade em festas e reuniões",
+    "vende roupas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como os alunos podem mostrar respeito por quem trabalha na escola?",
+   "linhas": 2,
+   "resposta": "Cumprimentando, dizendo obrigado, cuidando do espaço e seguindo os combinados."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o nome de uma pessoa que trabalha na sua escola e o que ela faz.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual trabalho da escola você gostaria de conhecer melhor? Por quê?",
+   "linhas": 2,
+   "resposta": "Resposta pessoal."
+  }
+ ]
+}

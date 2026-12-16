@@ -1,0 +1,142 @@
+{
+ "id": "k02-mat-33",
+ "colecao": "Kit de atividades",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2º ano",
+ "titulo": "Cálculo mental: completar a dezena",
+ "resumo": "Somar e subtrair de cabeça usando os pares que formam 10 e completando a dezena.",
+ "tipo": "lista",
+ "bncc": [
+  "EF02MA05"
+ ],
+ "desenhos": {
+  "k02-mat-33-quadro": "<svg viewBox=\"0 0 420 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"416\" height=\"196\" rx=\"14\" fill=\"#fff8ef\" stroke=\"none\"/><text x=\"130\" y=\"28\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">8 + 5</text><rect x=\"20\" y=\"40\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"60\" r=\"14\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"64\" y=\"40\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"84\" cy=\"60\" r=\"14\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"108\" y=\"40\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"128\" cy=\"60\" r=\"14\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"152\" y=\"40\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"172\" cy=\"60\" r=\"14\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"196\" y=\"40\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"216\" cy=\"60\" r=\"14\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"20\" y=\"84\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"104\" r=\"14\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"64\" y=\"84\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"84\" cy=\"104\" r=\"14\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"108\" y=\"84\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"128\" cy=\"104\" r=\"14\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"152\" y=\"84\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"172\" cy=\"104\" r=\"14\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"196\" y=\"84\" width=\"40\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"216\" cy=\"104\" r=\"14\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"280\" cy=\"84\" r=\"14\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"316\" cy=\"84\" r=\"14\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"352\" cy=\"84\" r=\"14\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"130\" y=\"150\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">8 + 2 = 10</text><text x=\"316\" y=\"150\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">sobram 3</text><text x=\"220\" y=\"184\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">10 + 3 = 13</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Os pares que formam 10 ajudam muito no cálculo mental: 1 e 9, 2 e 8, 3 e 7, 4 e 6, 5 e 5. Para somar 8 + 5, primeiro COMPLETAMOS A DEZENA: o 8 precisa de 2 para chegar a 10. Então separamos o 5 em 2 + 3. Fica 8 + 2 = 10, e 10 + 3 = 13. O mesmo vale para números maiores: 38 + 5 = 38 + 2 + 3 = 40 + 3 = 43."
+  },
+  {
+   "t": "figura",
+   "nome": "k02-mat-33-quadro",
+   "legenda": "Quadro de dez: 8 bolinhas rosa mais 2 azuis completam 10; sobram 3 azuis.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 7 + ___ = 10",
+   "linha": true,
+   "resposta": "3"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 6 + ___ = 10",
+   "linha": true,
+   "resposta": "4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual par de números forma 10?",
+   "alternativas": [
+    "5 e 4",
+    "3 e 8",
+    "4 e 6"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Use o quadro de dez: 9 + 4 = ? (Dica: 9 + 1 + 3)",
+   "linha": true,
+   "resposta": "13"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 8 + 6?",
+   "alternativas": [
+    "13",
+    "14",
+    "15",
+    "12"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 7 + 5?",
+   "linha": true,
+   "resposta": "12"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete para chegar à dezena exata: 27 + ___ = 30",
+   "linha": true,
+   "resposta": "3"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 45 + ___ = 50",
+   "linha": true,
+   "resposta": "5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 38 + 5?",
+   "alternativas": [
+    "43",
+    "33",
+    "42",
+    "48"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 56 + 7?",
+   "linha": true,
+   "resposta": "63 (56 + 4 = 60 e 60 + 3 = 63)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 13 - 4? (Dica: 13 - 3 = 10 e depois tire mais 1.)",
+   "linha": true,
+   "resposta": "9"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 15 - 7?",
+   "alternativas": [
+    "7",
+    "9",
+    "22",
+    "8"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marina tinha 8 figurinhas e ganhou 7. Complete a dezena para descobrir quantas ela tem agora.",
+   "linha": true,
+   "resposta": "15 figurinhas (8 + 2 = 10 e 10 + 5 = 15)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual conta mostra o jeito de completar a dezena para fazer 9 + 6?",
+   "alternativas": [
+    "9 + 1 + 6 = 16",
+    "9 + 1 + 5 = 15",
+    "9 + 9 = 18"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique como você faria 47 + 8 de cabeça, completando a dezena.",
+   "linhas": 2,
+   "resposta": "47 + 3 = 50 e 50 + 5 = 55. Então 47 + 8 = 55."
+  }
+ ]
+}

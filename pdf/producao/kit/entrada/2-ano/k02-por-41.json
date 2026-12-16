@@ -1,0 +1,148 @@
+{
+ "id": "k02-por-41",
+ "colecao": "Kit de atividades",
+ "serie": "2º ano",
+ "materia": "Português",
+ "faixa": "Português · 2º ano",
+ "titulo": "Campanha para cuidar da água",
+ "resumo": "Ler um cartaz de campanha, entender para que ele serve e criar conselhos e slogans para cuidar da água.",
+ "tipo": "lista",
+ "bncc": [
+  "EF12LP12",
+  "EF12LP16"
+ ],
+ "desenhos": {
+  "k02-por-41-cartaz": "<svg viewBox=\"0 0 600 300\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"596\" height=\"296\" rx=\"14\" fill=\"#fff8ef\" stroke=\"none\"/><rect x=\"20\" y=\"14\" width=\"560\" height=\"272\" rx=\"18\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"20\" y=\"14\" width=\"560\" height=\"40\" rx=\"18\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"300\" y=\"41\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">ÁGUA É VIDA: NÃO DESPERDICE!</text><rect x=\"60\" y=\"70\" width=\"90\" height=\"30\" rx=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"130\" y=\"70\" width=\"26\" height=\"70\" rx=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"88\" y=\"52\" width=\"34\" height=\"18\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M143 150 C134 164 134 174 143 178 C152 174 152 164 143 150 Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M143 196 C138 204 138 210 143 212 C148 210 148 204 143 196 Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"95\" r=\"9\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M245 95 L249 99 L256 90\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"266\" y=\"100\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\">Feche a torneira ao escovar os dentes.</text><circle cx=\"250\" cy=\"135\" r=\"9\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M245 135 L249 139 L256 130\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"266\" y=\"140\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\">Tome banho rápido.</text><circle cx=\"250\" cy=\"175\" r=\"9\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M245 175 L249 179 L256 170\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"266\" y=\"180\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\">Viu um vazamento? Avise um adulto.</text><circle cx=\"250\" cy=\"215\" r=\"9\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M245 215 L249 219 L256 210\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"266\" y=\"220\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\">Use a água da chuva para regar as plantas.</text><text x=\"560\" y=\"270\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">Campanha da turma do 2º ano B</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A CAMPANHA DE CONSCIENTIZAÇÃO é um texto que quer fazer as pessoas MUDAREM UMA ATITUDE para o bem de todos. Ela não vende nada. Tem um SLOGAN que chama a atenção, imagens e CONSELHOS curtos, com palavras como FECHE, TOME, AVISE e USE, que dizem o que fazer. Exemplo: Lixo no lixo, cidade limpinha! é o slogan de uma campanha para não jogar lixo na rua."
+  },
+  {
+   "t": "figura",
+   "nome": "k02-por-41-cartaz",
+   "legenda": "Cartaz da campanha feito por uma turma do 2º ano.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o assunto da campanha?",
+   "alternativas": [
+    "Vender garrafas de água",
+    "Economizar água",
+    "Uma festa na escola"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que serve uma campanha de conscientização?",
+   "alternativas": [
+    "Para contar uma piada",
+    "Para vender um produto",
+    "Para fazer as pessoas mudarem uma atitude para o bem de todos"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Copie o slogan da campanha.",
+   "linha": true,
+   "resposta": "ÁGUA É VIDA: NÃO DESPERDICE!"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem fez a campanha?",
+   "linha": true,
+   "resposta": "A turma do 2º ano B."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual conselho fala da escova de dentes?",
+   "linha": true,
+   "resposta": "Feche a torneira ao escovar os dentes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No conselho Feche a torneira, a palavra FECHE:",
+   "alternativas": [
+    "diz o que a pessoa deve fazer",
+    "faz uma pergunta",
+    "rima com ÁGUA"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva outra palavra do cartaz que também diz o que fazer.",
+   "linha": true,
+   "resposta": "TOME, AVISE ou USE."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que o desenho da torneira pingando mostra?",
+   "alternativas": [
+    "Uma torneira nova",
+    "A chuva caindo",
+    "Água sendo desperdiçada"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para quem o cartaz foi feito?",
+   "alternativas": [
+    "Para os alunos e as famílias da escola",
+    "Só para o diretor",
+    "Para os peixes do rio"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Segundo o cartaz, o que fazer quando você vê um vazamento?",
+   "linha": true,
+   "resposta": "Avisar um adulto."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença entre uma campanha e um anúncio?",
+   "alternativas": [
+    "Os dois querem vender.",
+    "A campanha quer mudar uma atitude; o anúncio quer vender.",
+    "A campanha não tem imagem."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase poderia entrar no cartaz?",
+   "alternativas": [
+    "Deixe a mangueira ligada o dia todo.",
+    "Feche bem a torneira depois de usar.",
+    "Lave a calçada com a mangueira."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Onde a turma pode colocar o cartaz para muita gente ler?",
+   "linha": true,
+   "resposta": "Na entrada da escola, no mural, perto dos banheiros ou do bebedouro."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva mais um conselho para economizar água, começando com uma palavra que diz o que fazer.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: Desligue o chuveiro enquanto se ensaboa."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie um slogan para uma campanha sobre jogar o lixo no lixo.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: Escola limpa, turma feliz!"
+  }
+ ]
+}

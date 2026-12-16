@@ -1,0 +1,155 @@
+{
+ "id": "k04-mat-36",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Padrões escondidos no calendário",
+ "resumo": "Descobrir regularidades no calendário e em sequências de números que deixam o mesmo resto na divisão.",
+ "tipo": "lista",
+ "bncc": [
+  "EF04MA12",
+  "EF04MA11"
+ ],
+ "desenhos": {
+  "k04-mat-36-calendario": "<svg viewBox=\"0 0 460 300\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"456\" height=\"296\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"20\" y=\"14\" width=\"420\" height=\"34\" rx=\"8\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"230\" y=\"37\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Mês de 30 dias que começa numa segunda-feira</text><text x=\"50\" y=\"72\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">D</text><text x=\"110\" y=\"72\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">S</text><text x=\"170\" y=\"72\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">T</text><text x=\"230\" y=\"72\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Q</text><text x=\"290\" y=\"72\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Q</text><text x=\"350\" y=\"72\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">S</text><text x=\"410\" y=\"72\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">S</text><path d=\"M146 84h48v30h-48zM206 84h48v30h-48zM266 84h48v30h-48zM326 84h48v30h-48zM386 84h48v30h-48zM26 124h48v30h-48zM146 124h48v30h-48zM206 124h48v30h-48zM266 124h48v30h-48zM326 124h48v30h-48zM386 124h48v30h-48zM26 164h48v30h-48zM146 164h48v30h-48zM206 164h48v30h-48zM266 164h48v30h-48zM326 164h48v30h-48zM386 164h48v30h-48zM26 204h48v30h-48zM146 204h48v30h-48zM206 204h48v30h-48zM266 204h48v30h-48zM326 204h48v30h-48zM386 204h48v30h-48zM26 244h48v30h-48zM146 244h48v30h-48z\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M86 84h48v30h-48zM86 124h48v30h-48zM86 164h48v30h-48zM86 204h48v30h-48zM86 244h48v30h-48z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><g font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\"><text x=\"110\" y=\"105\">1</text><text x=\"170\" y=\"105\">2</text><text x=\"230\" y=\"105\">3</text><text x=\"290\" y=\"105\">4</text><text x=\"350\" y=\"105\">5</text><text x=\"410\" y=\"105\">6</text><text x=\"50\" y=\"145\">7</text><text x=\"110\" y=\"145\">8</text><text x=\"170\" y=\"145\">9</text><text x=\"230\" y=\"145\">10</text><text x=\"290\" y=\"145\">11</text><text x=\"350\" y=\"145\">12</text><text x=\"410\" y=\"145\">13</text><text x=\"50\" y=\"185\">14</text><text x=\"110\" y=\"185\">15</text><text x=\"170\" y=\"185\">16</text><text x=\"230\" y=\"185\">17</text><text x=\"290\" y=\"185\">18</text><text x=\"350\" y=\"185\">19</text><text x=\"410\" y=\"185\">20</text><text x=\"50\" y=\"225\">21</text><text x=\"110\" y=\"225\">22</text><text x=\"170\" y=\"225\">23</text><text x=\"230\" y=\"225\">24</text><text x=\"290\" y=\"225\">25</text><text x=\"350\" y=\"225\">26</text><text x=\"410\" y=\"225\">27</text><text x=\"50\" y=\"265\">28</text><text x=\"110\" y=\"265\">29</text><text x=\"170\" y=\"265\">30</text></g></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "No calendário, cada dia da semana se repete de 7 em 7 dias. Se o dia 1 é uma segunda-feira, as outras segundas são 8, 15, 22 e 29: é só somar 7. Esses números têm algo em comum: divididos por 7, todos deixam resto 1. Exemplo: 15 dividido por 7 dá 2 e sobra 1. Números que deixam o mesmo resto numa divisão formam sequências com saltos sempre iguais."
+  },
+  {
+   "t": "figura",
+   "nome": "k04-mat-36-calendario",
+   "legenda": "Calendário de um mês de 30 dias. As segundas-feiras estão pintadas de verde.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "No calendário, as segundas-feiras são os dias 1, 8, 15, 22 e 29. Qual é a regra dessa sequência?",
+   "alternativas": [
+    "Somar 8 a cada número",
+    "Somar 7 a cada número",
+    "Somar 2 a cada número",
+    "Multiplicar por 7"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais dias desse mês caem numa quarta-feira?",
+   "linha": true,
+   "resposta": "3, 10, 17 e 24"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto sobra quando dividimos 29 por 7?",
+   "alternativas": [
+    "1",
+    "2",
+    "0",
+    "4"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os dias 7, 14, 21 e 28 são múltiplos de 7 e deixam resto 0 na divisão por 7. Em que dia da semana eles caem?",
+   "linha": true,
+   "resposta": "No domingo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que dia da semana cai o dia 20 desse mês?",
+   "alternativas": [
+    "Sexta-feira",
+    "Domingo",
+    "Segunda-feira",
+    "Sábado"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O dia 30 cai numa terça-feira. Em que dia da semana cai o dia 1 do mês seguinte?",
+   "alternativas": [
+    "Quarta-feira",
+    "Segunda-feira",
+    "Terça-feira",
+    "Quinta-feira"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana tem natação a cada 3 dias, começando no dia 2: dias 2, 5, 8... Quais são os próximos três dias de natação depois do dia 8?",
+   "linha": true,
+   "resposta": "11, 14 e 17"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os dias de natação de Ana (2, 5, 8, 11...) deixam que resto quando divididos por 3?",
+   "linha": true,
+   "resposta": "Resto 2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os números que deixam resto 1 quando divididos por 2 são os números:",
+   "alternativas": [
+    "Pares",
+    "Múltiplos de 10",
+    "Ímpares",
+    "Maiores que 100"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes números NÃO deixa resto 1 quando dividido por 7?",
+   "alternativas": [
+    "8",
+    "21",
+    "15",
+    "22"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na sequência 4, 9, 14, 19, ... cada número dividido por 5 deixa que resto?",
+   "linha": true,
+   "resposta": "Resto 4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete a sequência dos números que deixam resto 3 na divisão por 4: 3, 7, 11, ____, ____",
+   "linha": true,
+   "resposta": "15 e 19"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são os múltiplos de 6 que ficam entre 30 e 60?",
+   "alternativas": [
+    "32, 38, 44 e 50",
+    "36, 46 e 56",
+    "36, 42, 48 e 54",
+    "30, 40, 50 e 60"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ônibus passa no ponto de 15 em 15 minutos. O primeiro passa às 7h. Quantas vezes ele passa das 7h às 8h, contando as duas horas?",
+   "linha": true,
+   "resposta": "5 vezes (7h, 7h15, 7h30, 7h45 e 8h)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Bruno disse: \"Em qualquer mês, o dia 13 cai no mesmo dia da semana que o dia 6\". Ele está certo? Explique.",
+   "linhas": 2,
+   "resposta": "Sim. De 6 para 13 passam exatamente 7 dias (13 - 6 = 7), e o dia da semana se repete de 7 em 7 dias."
+  }
+ ]
+}

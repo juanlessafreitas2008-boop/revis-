@@ -1,0 +1,169 @@
+{
+ "id": "k05-cie-21",
+ "colecao": "Kit de atividades",
+ "serie": "5º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 5º ano",
+ "titulo": "Compostagem: restos que viram adubo",
+ "resumo": "Entender como funciona a compostagem e propor seu uso na escola para reduzir o lixo.",
+ "tipo": "lista",
+ "bncc": [
+  "EF05CI05"
+ ],
+ "desenhos": {
+  "k05-cie-21-composteira": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 215\"><rect x=\"2\" y=\"2\" width=\"316\" height=\"211\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"42\" y=\"48\" width=\"146\" height=\"22\" fill=\"#f6c86e\"/><rect x=\"42\" y=\"70\" width=\"146\" height=\"30\" fill=\"#a8e0a0\"/><rect x=\"42\" y=\"100\" width=\"146\" height=\"20\" fill=\"#f6c86e\"/><rect x=\"42\" y=\"120\" width=\"146\" height=\"32\" fill=\"#a8e0a0\"/><rect x=\"42\" y=\"152\" width=\"146\" height=\"34\" fill=\"#f5b47c\"/><ellipse cx=\"60\" cy=\"84\" rx=\"7\" ry=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"1.5\"/><ellipse cx=\"90\" cy=\"90\" rx=\"7\" ry=\"4\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><ellipse cx=\"120\" cy=\"82\" rx=\"7\" ry=\"4\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><ellipse cx=\"150\" cy=\"92\" rx=\"7\" ry=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"1.5\"/><ellipse cx=\"172\" cy=\"86\" rx=\"7\" ry=\"4\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><ellipse cx=\"70\" cy=\"136\" rx=\"7\" ry=\"4\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><ellipse cx=\"105\" cy=\"140\" rx=\"7\" ry=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"1.5\"/><ellipse cx=\"140\" cy=\"132\" rx=\"7\" ry=\"4\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><ellipse cx=\"170\" cy=\"142\" rx=\"7\" ry=\"4\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><path d=\"M70 168 Q78 160 86 168 Q94 176 102 168\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M130 176 Q138 168 146 176 Q154 184 162 176\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"40\" y=\"44\" width=\"150\" height=\"144\" rx=\"8\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"40\" cy=\"62\" r=\"4\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"190\" cy=\"62\" r=\"4\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"110\" r=\"4\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"190\" cy=\"110\" r=\"4\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"150\" r=\"4\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"190\" cy=\"150\" r=\"4\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"32\" y=\"32\" width=\"166\" height=\"13\" rx=\"5\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"200\" y=\"63\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">material seco</text><text x=\"200\" y=\"90\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">restos úmidos</text><text x=\"200\" y=\"115\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">material seco</text><text x=\"200\" y=\"141\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">restos úmidos</text><text x=\"200\" y=\"168\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">composto</text><text x=\"200\" y=\"182\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">(adubo) e minhocas</text><text x=\"115\" y=\"206\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">furinhos nas laterais</text></svg>",
+  "k05-cie-21-lixo": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 215\"><rect x=\"2\" y=\"2\" width=\"296\" height=\"211\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"150\" y=\"24\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Lixo da escola em 1 semana (kg)</text><line x1=\"25\" y1=\"165\" x2=\"285\" y2=\"165\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"40\" y=\"45\" width=\"46\" height=\"120\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"63\" y=\"40\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">30 kg</text><rect x=\"105\" y=\"117\" width=\"46\" height=\"48\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"128\" y=\"112\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">12 kg</text><rect x=\"170\" y=\"141\" width=\"46\" height=\"24\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"193\" y=\"136\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">6 kg</text><rect x=\"235\" y=\"157\" width=\"46\" height=\"8\" rx=\"4\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"258\" y=\"152\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2 kg</text><text x=\"63\" y=\"184\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Restos de</text><text x=\"63\" y=\"198\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">comida</text><text x=\"128\" y=\"184\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Papel</text><text x=\"193\" y=\"184\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Plástico</text><text x=\"258\" y=\"184\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Outros</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Compostagem é a transformação de restos de origem vegetal, como cascas de frutas e de legumes, borra de café e folhas secas, em adubo. Quem faz esse trabalho são os decompositores, como fungos, bactérias e minhocas, que se alimentam dos restos. Para funcionar, a composteira precisa de ar, de um pouco de umidade e de camadas alternadas: restos úmidos cobertos por material seco, como folhas secas ou serragem. Exemplo: na cantina da escola, cascas de banana e de laranja vão para a composteira e, depois de alguns meses, viram adubo para a horta."
+  },
+  {
+   "t": "figura",
+   "nome": "k05-cie-21-composteira",
+   "legenda": "Uma composteira em camadas. Embaixo fica o composto pronto, onde vivem as minhocas.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é compostagem?",
+   "alternativas": [
+    "A queima do lixo em fornos",
+    "O derretimento do plástico para fazer garrafas",
+    "A transformação de restos orgânicos em adubo pela ação dos decompositores",
+    "A separação do vidro por cores"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes restos pode ir para uma composteira caseira?",
+   "alternativas": [
+    "Lata de alumínio",
+    "Pilha usada",
+    "Embalagem plástica",
+    "Casca de banana"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite dois seres vivos que ajudam a decompor os restos na composteira.",
+   "linha": true,
+   "resposta": "Dois entre: minhocas, fungos, bactérias, tatuzinhos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No desenho, por que há furinhos nas laterais da composteira?",
+   "fig": "k05-cie-21-composteira",
+   "alternativas": [
+    "Para a chuva lavar os restos",
+    "Para entrar ar, de que os decompositores precisam",
+    "Para as minhocas saírem para passear",
+    "Para o adubo escorrer para fora"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na composteira, os restos úmidos devem ser cobertos com que tipo de material?",
+   "linha": true,
+   "resposta": "Material seco, como folhas secas, serragem ou palha."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que não se deve colocar carne, leite e restos com muito óleo numa composteira doméstica?",
+   "linhas": 2,
+   "resposta": "Porque esses restos apodrecem com mau cheiro e atraem moscas, ratos e baratas."
+  },
+  {
+   "t": "figura",
+   "nome": "k05-cie-21-lixo",
+   "legenda": "Quanto lixo de cada tipo uma escola imaginária produziu em uma semana.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo gráfico, qual tipo de lixo a escola produziu em maior quantidade?",
+   "alternativas": [
+    "Papel",
+    "Plástico",
+    "Restos de comida",
+    "Outros"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos quilos de lixo a escola produziu na semana, somando todos os tipos?",
+   "linha": true,
+   "resposta": "50 kg (30 + 12 + 6 + 2 = 50)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se todos os restos de comida da escola fossem para a compostagem, quantos quilos deixariam de ir para o lixo comum nessa semana?",
+   "alternativas": [
+    "30 kg",
+    "20 kg",
+    "12 kg",
+    "50 kg"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Mantendo a mesma quantidade toda semana, quantos quilos de restos de comida a escola produziria em 4 semanas?",
+   "alternativas": [
+    "34 kg",
+    "120 kg",
+    "90 kg",
+    "150 kg"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como o composto produzido pode ser usado na escola?",
+   "linhas": 2,
+   "resposta": "Como adubo na horta, nos canteiros e nos vasos, deixando o solo mais rico para as plantas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite duas vantagens da compostagem para o ambiente.",
+   "linhas": 2,
+   "resposta": "Exemplos: diminui o lixo enviado aos aterros e lixões, reduz o mau cheiro e o chorume desses lugares e produz adubo natural sem precisar comprar adubo químico."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A composteira ficou encharcada e com cheiro ruim. O que fazer?",
+   "alternativas": [
+    "Acrescentar material seco, como folhas secas ou serragem, e misturar",
+    "Colocar mais água",
+    "Tampar todos os furinhos",
+    "Jogar tudo no lixo comum"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marque o que pode ir para a composteira:",
+   "itens": [
+    "Borra de café",
+    "Cascas de ovo",
+    "Folhas secas",
+    "Saco plástico",
+    "Cascas de legumes",
+    "Ossos de frango"
+   ],
+   "resposta": "Borra de café, cascas de ovo, folhas secas e cascas de legumes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie um plano para começar a compostagem na sua escola: quem participa, onde fica a composteira e o que fazer com o adubo.",
+   "linhas": 4,
+   "resposta": "Resposta pessoal. Espera-se: turmas e cantina separando cascas e restos de vegetais, composteira num lugar arejado e com sombra, cuidado com as camadas de material seco e uso do adubo na horta ou nos canteiros."
+  }
+ ]
+}

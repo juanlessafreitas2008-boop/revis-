@@ -1,0 +1,156 @@
+{
+ "id": "k01-his-18",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "História",
+ "faixa": "História · 1º ano",
+ "titulo": "A árvore da família e suas histórias",
+ "resumo": "Ler uma árvore da família e perceber como a história de cada criança se liga à da família e à da comunidade.",
+ "tipo": "lista",
+ "bncc": [
+  "EF01HI02"
+ ],
+ "desenhos": {
+  "k01-his-18-arvore": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\"><rect x=\"2\" y=\"2\" width=\"316\" height=\"216\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"45,44 45,66 117,66 117,44\" stroke=\"#16213f\" stroke-width=\"2.5\" fill=\"none\"/><line x1=\"81\" y1=\"66\" x2=\"81\" y2=\"96\" stroke=\"#16213f\" stroke-width=\"2.5\" fill=\"none\"/><polyline points=\"203,44 203,66 275,66 275,44\" stroke=\"#16213f\" stroke-width=\"2.5\" fill=\"none\"/><line x1=\"239\" y1=\"66\" x2=\"239\" y2=\"96\" stroke=\"#16213f\" stroke-width=\"2.5\" fill=\"none\"/><polyline points=\"81,120 81,146 239,146 239,120\" stroke=\"#16213f\" stroke-width=\"2.5\" fill=\"none\"/><line x1=\"125\" y1=\"146\" x2=\"125\" y2=\"174\" stroke=\"#16213f\" stroke-width=\"2.5\" fill=\"none\"/><line x1=\"195\" y1=\"146\" x2=\"195\" y2=\"174\" stroke=\"#16213f\" stroke-width=\"2.5\" fill=\"none\"/><rect x=\"11\" y=\"18\" width=\"68\" height=\"26\" rx=\"8\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"45\" y=\"36\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">LÚCIA</text><rect x=\"83\" y=\"18\" width=\"68\" height=\"26\" rx=\"8\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"117\" y=\"36\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">ANTÔNIO</text><rect x=\"169\" y=\"18\" width=\"68\" height=\"26\" rx=\"8\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"203\" y=\"36\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">NAIR</text><rect x=\"241\" y=\"18\" width=\"68\" height=\"26\" rx=\"8\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"275\" y=\"36\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">JORGE</text><rect x=\"47\" y=\"96\" width=\"68\" height=\"26\" rx=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"81\" y=\"114\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">CLÁUDIA</text><rect x=\"205\" y=\"96\" width=\"68\" height=\"26\" rx=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"239\" y=\"114\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">RAFAEL</text><rect x=\"91\" y=\"174\" width=\"68\" height=\"26\" rx=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"125\" y=\"192\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">KAUÃ</text><rect x=\"161\" y=\"174\" width=\"68\" height=\"26\" rx=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"195\" y=\"192\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">LUNA</text><text x=\"160\" y=\"112\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">mãe e pai</text><text x=\"160\" y=\"60\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">avós</text><text x=\"160\" y=\"214\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">filhos</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A nossa história está ligada à história da FAMÍLIA. A ÁRVORE DA FAMÍLIA mostra quem veio antes de nós: em cima, os AVÓS; no meio, os PAIS ou responsáveis; embaixo, as CRIANÇAS. Cada família monta a sua árvore do seu jeito, com as pessoas que fazem parte dela. Exemplo: a avó Lúcia contou a Kauã que veio do interior para a cidade quando era jovem. Por isso a família mora no bairro onde ele cresce hoje."
+  },
+  {
+   "t": "figura",
+   "nome": "k01-his-18-arvore",
+   "legenda": "A árvore da família de Kauã.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na árvore, quem aparece em CIMA?",
+   "alternativas": [
+    "os avós",
+    "as crianças",
+    "os vizinhos"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem são a mãe e o pai de Kauã?",
+   "linha": true,
+   "resposta": "Cláudia e Rafael."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lúcia e Antônio são os pais de:",
+   "alternativas": [
+    "Rafael",
+    "Cláudia",
+    "Luna"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para Kauã, Nair é:",
+   "alternativas": [
+    "irmã",
+    "tia",
+    "avó"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Luna é ______ de Kauã.",
+   "alternativas": [
+    "irmã",
+    "mãe",
+    "avó"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos avós aparecem na árvore?",
+   "linha": true,
+   "resposta": "4 avós: Lúcia, Antônio, Nair e Jorge."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem nasceu primeiro: Kauã ou a avó Lúcia?",
+   "linha": true,
+   "resposta": "A avó Lúcia."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A avó Lúcia veio do interior para a cidade. Essa história ajuda a explicar:",
+   "alternativas": [
+    "a cor da casa",
+    "por que a família mora naquele bairro",
+    "o nome do cachorro"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marque o que podemos descobrir conversando com a família:",
+   "itens": [
+    "onde os avós nasceram",
+    "como era a escola dos pais",
+    "por que escolheram o nosso nome",
+    "o resultado do jogo de amanhã"
+   ],
+   "resposta": "Onde os avós nasceram; como era a escola dos pais; por que escolheram o nosso nome."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cada família monta a sua árvore:",
+   "alternativas": [
+    "igual a todas as outras",
+    "sempre com 8 pessoas",
+    "do seu jeito, com as pessoas que fazem parte dela"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A receita de bolo que passou da bisavó para a avó e da avó para a mãe é:",
+   "alternativas": [
+    "um documento oficial",
+    "uma tradição da família",
+    "uma brincadeira de roda"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A família de Kauã vai à festa do bairro com os vizinhos. Isso mostra que a família também faz parte:",
+   "alternativas": [
+    "da comunidade",
+    "de outro país",
+    "só da escola"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a história da sua família também faz parte da sua história?",
+   "linhas": 2,
+   "resposta": "Porque as escolhas e as lembranças da família, como onde morar e os costumes, ajudam a explicar quem somos e como vivemos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pergunte a alguém da sua família onde essa pessoa nasceu. Escreva a resposta.",
+   "linha": true,
+   "resposta": "Resposta pessoal."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o nome de 3 pessoas que estariam na árvore da sua família.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal."
+  }
+ ]
+}

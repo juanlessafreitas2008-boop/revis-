@@ -1,0 +1,152 @@
+{
+ "id": "k02-mat-40",
+ "colecao": "Kit de atividades",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2º ano",
+ "titulo": "Balança de pratos: o que pesa mais?",
+ "resumo": "Comparar massas na balança de pratos e usar o grama e o quilograma para medir.",
+ "tipo": "lista",
+ "bncc": [
+  "EF02MA17"
+ ],
+ "desenhos": {
+  "k02-mat-40-balancas": "<svg viewBox=\"0 0 600 250\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"596\" height=\"246\" rx=\"14\" fill=\"#fff8ef\" stroke=\"none\"/><polygon points=\"120,210 180,210 150,90\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"60\" y1=\"112\" x2=\"240\" y2=\"68\" stroke=\"#16213f\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"90\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"60\" y1=\"112\" x2=\"30\" y2=\"152\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"112\" x2=\"90\" y2=\"152\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M20 152 L100 152 C90 168 30 168 20 152 Z\" fill=\"#dfe6ef\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"240\" y1=\"68\" x2=\"210\" y2=\"108\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"240\" y1=\"68\" x2=\"270\" y2=\"108\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M200 108 L280 108 C270 124 210 124 200 108 Z\" fill=\"#dfe6ef\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"60\" cy=\"132\" rx=\"34\" ry=\"22\" fill=\"#5fb15f\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M40 118 C50 128 50 140 42 148\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"94\" r=\"13\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"240\" y1=\"81\" x2=\"242\" y2=\"74\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"150\" y=\"236\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Balança 1</text><polygon points=\"420,210 480,210 450,90\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"360\" y1=\"90\" x2=\"540\" y2=\"90\" stroke=\"#16213f\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"450\" cy=\"90\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"360\" y1=\"90\" x2=\"330\" y2=\"130\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"360\" y1=\"90\" x2=\"390\" y2=\"130\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M320 130 L400 130 C390 146 330 146 320 130 Z\" fill=\"#dfe6ef\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"540\" y1=\"90\" x2=\"510\" y2=\"130\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"540\" y1=\"90\" x2=\"570\" y2=\"130\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M500 130 L580 130 C570 146 510 146 500 130 Z\" fill=\"#dfe6ef\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"360\" cy=\"106\" rx=\"18\" ry=\"24\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"348,84 356,64 360,82 366,62 372,84\" fill=\"#5fb15f\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"500\" y=\"104\" width=\"38\" height=\"26\" rx=\"4\" fill=\"#b9c3d6\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"519\" y=\"122\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">500 g</text><rect x=\"542\" y=\"104\" width=\"38\" height=\"26\" rx=\"4\" fill=\"#b9c3d6\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"561\" y=\"122\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">500 g</text><text x=\"450\" y=\"236\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Balança 2</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Na BALANÇA DE PRATOS, o lado que DESCE tem o objeto mais PESADO, ou seja, de maior MASSA. Quando os dois pratos ficam na mesma altura, a balança está EQUILIBRADA: os dois lados têm a mesma massa. Para medir a massa usamos o QUILOGRAMA (kg) e o GRAMA (g). Um quilograma é igual a 1 000 gramas. Exemplo: dois pesos de 500 g juntos têm 1 000 g, isto é, 1 kg."
+  },
+  {
+   "t": "figura",
+   "nome": "k02-mat-40-balancas",
+   "legenda": "Na balança 1, um prato desceu. Na balança 2, os pratos estão equilibrados.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na balança 1, o que tem mais massa?",
+   "alternativas": [
+    "A maçã",
+    "A melancia",
+    "As duas têm a mesma massa"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como você descobriu a resposta anterior olhando a balança 1?",
+   "linha": true,
+   "resposta": "O prato da melancia desceu e o da maçã subiu."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A balança 2 está equilibrada. Isso quer dizer que:",
+   "alternativas": [
+    "os dois lados têm a mesma massa",
+    "o abacaxi é mais leve que os pesos",
+    "a balança está quebrada"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a massa do abacaxi da balança 2?",
+   "linha": true,
+   "resposta": "1 000 g, ou seja, 1 kg (500 g + 500 g)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um quilograma é igual a quantos gramas?",
+   "alternativas": [
+    "10 g",
+    "100 g",
+    "1 000 g"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes objetos tem MENOS de 1 kg?",
+   "alternativas": [
+    "Uma borracha",
+    "Uma melancia",
+    "Um saco de arroz de 5 kg"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para medir a massa de uma pessoa, usamos:",
+   "alternativas": [
+    "o litro",
+    "o quilograma",
+    "o metro"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para medir a massa de um pão de queijo, é melhor usar o grama ou o quilograma?",
+   "linha": true,
+   "resposta": "O grama."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um pacote de feijão de 1 kg e um pacote de 500 g, juntos, têm quantos gramas?",
+   "linha": true,
+   "resposta": "1 500 g (1 000 g + 500 g)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma sacola tem 3 pacotes de biscoito de 200 g cada. Qual é a massa dos biscoitos?",
+   "linha": true,
+   "resposta": "600 g (200 + 200 + 200)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa balança equilibrada, de um lado há 2 livros iguais e, do outro, um peso de 1 kg. Qual é a massa de cada livro?",
+   "alternativas": [
+    "1 kg",
+    "250 g",
+    "200 g",
+    "500 g"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a massa mais provável de um gato?",
+   "alternativas": [
+    "4 g",
+    "4 kg",
+    "400 kg"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva do mais leve para o mais pesado: elefante, formiga, cachorro.",
+   "linha": true,
+   "resposta": "Formiga, cachorro, elefante."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa balança, de um lado há 3 maçãs e do outro 1 melão. O prato das maçãs desceu. O que é verdade?",
+   "alternativas": [
+    "O melão tem mais massa que as 3 maçãs.",
+    "As 3 maçãs juntas têm mais massa que o melão.",
+    "As 3 maçãs e o melão têm a mesma massa."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique como usar uma balança de pratos para descobrir qual de duas frutas tem mais massa.",
+   "linhas": 2,
+   "resposta": "Coloca uma fruta em cada prato. O prato que descer tem a fruta de maior massa."
+  }
+ ]
+}

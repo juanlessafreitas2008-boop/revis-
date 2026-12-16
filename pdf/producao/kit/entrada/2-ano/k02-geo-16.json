@@ -1,0 +1,154 @@
+{
+ "id": "k02-geo-16",
+ "colecao": "Kit de atividades",
+ "serie": "2º ano",
+ "materia": "Geografia",
+ "faixa": "Geografia · 2º ano",
+ "titulo": "A planta da escola vista de cima",
+ "resumo": "Ler a planta de uma escola, desenhada em visão vertical, e localizar os espaços usando ao lado, entre e perto.",
+ "tipo": "lista",
+ "bncc": [
+  "EF02GE09",
+  "EF02GE10"
+ ],
+ "desenhos": {
+  "k02-geo-16-planta": "<svg viewBox=\"0 0 330 240\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"2\" y=\"2\" width=\"326\" height=\"236\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"10\" y=\"10\" width=\"310\" height=\"218\" rx=\"4\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"4\"/><rect x=\"16\" y=\"16\" width=\"66\" height=\"54\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"49\" y=\"48\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">SALA 1</text><rect x=\"86\" y=\"16\" width=\"68\" height=\"54\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"120\" y=\"48\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">SALA 2</text><rect x=\"158\" y=\"16\" width=\"84\" height=\"54\" rx=\"6\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"200\" y=\"48\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">BIBLIOTECA</text><rect x=\"246\" y=\"16\" width=\"68\" height=\"54\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"280\" y=\"48\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">BANHEIRO</text><rect x=\"16\" y=\"78\" width=\"186\" height=\"74\" rx=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"109\" y=\"98\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">PÁTIO</text><circle cx=\"40\" cy=\"126\" r=\"11\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"40\" cy=\"126\" r=\"3\" fill=\"#16213f\"/><circle cx=\"110\" cy=\"128\" r=\"11\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"110\" cy=\"128\" r=\"3\" fill=\"#16213f\"/><circle cx=\"178\" cy=\"124\" r=\"11\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"178\" cy=\"124\" r=\"3\" fill=\"#16213f\"/><rect x=\"210\" y=\"78\" width=\"104\" height=\"142\" rx=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"214\" y1=\"149\" x2=\"310\" y2=\"149\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"262\" cy=\"149\" r=\"14\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"262\" y=\"100\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">QUADRA</text><rect x=\"16\" y=\"160\" width=\"70\" height=\"60\" rx=\"6\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"51\" y=\"188\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">SECRE-</text><text x=\"51\" y=\"203\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">TARIA</text><rect x=\"132\" y=\"160\" width=\"70\" height=\"60\" rx=\"6\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"167\" y=\"195\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">CANTINA</text><line x1=\"92\" y1=\"228\" x2=\"126\" y2=\"228\" stroke=\"#fff\" stroke-width=\"6\"/><line x1=\"92\" y1=\"228\" x2=\"126\" y2=\"228\" stroke=\"#e0708c\" stroke-width=\"5\" stroke-dasharray=\"5 3\"/><text x=\"109\" y=\"210\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">PORTÃO</text><line x1=\"109\" y1=\"214\" x2=\"109\" y2=\"226\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"109,226 105,218 113,218\" fill=\"#16213f\"/></g></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A PLANTA é o desenho de um lugar visto BEM DE CIMA, na VISÃO VERTICAL, como se fôssemos um pássaro. Ela mostra onde ficam as salas, o pátio e os outros espaços. Para ler a planta, usamos palavras como AO LADO, ENTRE, PERTO e LONGE. Exemplo: na planta da Escola Ipê, a SALA 2 fica ENTRE a Sala 1 e a Biblioteca. Vistas de cima, as árvores aparecem como CÍRCULOS: é a copa delas."
+  },
+  {
+   "t": "figura",
+   "nome": "k02-geo-16-planta",
+   "legenda": "Planta da Escola Ipê. Os círculos verdes no pátio são árvores, e a faixa cor-de-rosa embaixo é o portão.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "A planta mostra a escola vista:",
+   "alternativas": [
+    "De frente",
+    "Bem de cima",
+    "De lado"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que sala fica ENTRE a Sala 1 e a Biblioteca?",
+   "linha": true,
+   "resposta": "A Sala 2."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais espaços ficam dos dois lados do portão?",
+   "linha": true,
+   "resposta": "A secretaria e a cantina."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que espaço fica ao lado da Biblioteca, no canto da escola?",
+   "alternativas": [
+    "A cantina",
+    "O banheiro",
+    "A secretaria"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é MAIOR na planta: o pátio ou a cantina?",
+   "alternativas": [
+    "O pátio",
+    "A cantina",
+    "Os dois são do mesmo tamanho"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na planta, onde as crianças jogam bola?",
+   "linha": true,
+   "resposta": "Na quadra."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para ir da Sala 1 até a quadra, a criança atravessa:",
+   "alternativas": [
+    "A biblioteca",
+    "O pátio",
+    "A secretaria"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os círculos verdes dentro do pátio representam:",
+   "alternativas": [
+    "Bolas",
+    "Mesas",
+    "Árvores vistas de cima"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que, numa planta, a árvore aparece como um círculo?",
+   "linhas": 2,
+   "resposta": "Porque, vista bem de cima, só aparece a copa da árvore, que é arredondada. O tronco fica escondido embaixo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marque os espaços que aparecem na planta da Escola Ipê.",
+   "itens": [
+    "Biblioteca",
+    "Cantina",
+    "Piscina",
+    "Quadra",
+    "Estacionamento"
+   ],
+   "resposta": "Biblioteca, cantina e quadra."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A secretaria fica:",
+   "alternativas": [
+    "Ao lado do portão, longe da biblioteca",
+    "Dentro da quadra",
+    "Entre a Sala 1 e a Sala 2"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma visitante entrou pelo portão e quer falar com a diretora, que trabalha na secretaria. Ela precisa andar muito?",
+   "linha": true,
+   "resposta": "Não. A secretaria fica logo ao lado do portão."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que serve a planta da escola?",
+   "alternativas": [
+    "Para contar as horas",
+    "Para enfeitar a parede",
+    "Para encontrar os lugares e se orientar na escola"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um treino de saída de emergência, por onde todos devem sair? Use a planta para explicar.",
+   "linhas": 2,
+   "resposta": "Pelo portão, que fica embaixo na planta, entre a secretaria e a cantina."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pense na sua escola. Que espaços você colocaria numa planta dela?",
+   "linhas": 2,
+   "resposta": "Resposta pessoal."
+  }
+ ]
+}

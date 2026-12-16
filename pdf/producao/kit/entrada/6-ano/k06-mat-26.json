@@ -1,0 +1,175 @@
+{
+ "id": "k06-mat-26",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Retas paralelas, perpendiculares e concorrentes",
+ "resumo": "Reconhecer retas paralelas, concorrentes e perpendiculares e aprender a traçá-las com régua e esquadro.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF06MA22"
+ ],
+ "desenhos": {
+  "k06-mat-26-tipos": "<svg viewBox=\"0 0 430 166\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"426\" height=\"162\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"10\" y=\"12\" width=\"128\" height=\"120\" rx=\"12\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"22\" y1=\"50\" x2=\"126\" y2=\"34\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"22\" y1=\"100\" x2=\"126\" y2=\"84\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"74\" y=\"152\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Paralelas</text><rect x=\"150\" y=\"12\" width=\"128\" height=\"120\" rx=\"12\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"160\" y1=\"40\" x2=\"270\" y2=\"112\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"164\" y1=\"110\" x2=\"268\" y2=\"34\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"215\" cy=\"75\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"214\" y=\"152\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Concorrentes</text><rect x=\"290\" y=\"12\" width=\"128\" height=\"120\" rx=\"12\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"300\" y1=\"80\" x2=\"408\" y2=\"80\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"354\" y1=\"24\" x2=\"354\" y2=\"124\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><polyline points=\"354,66 368,66 368,80\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"3\"/><text x=\"384\" y=\"62\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">90°</text><text x=\"354\" y=\"152\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Perpendiculares</text></svg>",
+  "k06-mat-26-mapa": "<svg viewBox=\"0 0 400 250\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"246\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"14\" y=\"40\" width=\"372\" height=\"26\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"332\" y=\"58\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">Rua das Flores</text><rect x=\"14\" y=\"150\" width=\"372\" height=\"26\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"332\" y=\"168\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">Rua do Sol</text><rect x=\"250\" y=\"14\" width=\"26\" height=\"212\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"263\" y=\"240\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Avenida Central</text><polygon points=\"40,226 64,226 190,14 166,14\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"20\" y=\"96\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">Rua da</text><text x=\"20\" y=\"110\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">Ponte</text><rect x=\"300\" y=\"86\" width=\"60\" height=\"44\" rx=\"8\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"330\" y=\"115\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Escola</text><rect x=\"150\" y=\"86\" width=\"64\" height=\"46\" rx=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"182\" y=\"114\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Praça</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Duas retas desenhadas no mesmo plano podem se encontrar ou não. Retas paralelas nunca se cruzam, por mais que sejam prolongadas, e ficam sempre à mesma distância uma da outra, como os trilhos de um trem. Retas concorrentes se cruzam em um único ponto. Quando duas retas concorrentes formam quatro ângulos retos (de 90°), elas são perpendiculares, como as linhas do canto de uma folha de caderno. Exemplo: as linhas do caderno são paralelas entre si, e a margem vermelha é perpendicular a elas."
+  },
+  {
+   "t": "figura",
+   "nome": "k06-mat-26-tipos",
+   "legenda": "Os três jeitos de duas retas ficarem no plano. O pequeno canto vermelho marca o ângulo reto.",
+   "grande": true
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Como traçar com régua e esquadro"
+  },
+  {
+   "t": "passos",
+   "titulo": "Reta paralela a uma reta r",
+   "itens": [
+    "Apoie um dos lados do esquadro sobre a reta r.",
+    "Encoste a régua firme no outro lado do esquadro.",
+    "Segure a régua parada e deslize o esquadro encostado nela.",
+    "Quando chegar ao lugar desejado, trace a reta pelo mesmo lado que estava sobre r."
+   ]
+  },
+  {
+   "t": "passos",
+   "titulo": "Reta perpendicular a uma reta r",
+   "itens": [
+    "Apoie na reta r um dos lados que formam o ângulo reto do esquadro.",
+    "Deslize o esquadro sobre r até o ponto por onde a nova reta deve passar.",
+    "Trace a reta pelo outro lado do ângulo reto."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Onde encontramos",
+   "cab": [
+    "Situação",
+    "Tipo de retas"
+   ],
+   "linhas": [
+    [
+     "Trilhos de trem",
+     "Paralelas"
+    ],
+    [
+     "Cordas de um violão",
+     "Paralelas"
+    ],
+    [
+     "Esquina de duas ruas em cruz",
+     "Perpendiculares"
+    ],
+    [
+     "Ponteiros do relógio às 3h",
+     "Perpendiculares"
+    ],
+    [
+     "Letra X",
+     "Concorrentes (não perpendiculares)"
+    ]
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k06-mat-26-mapa",
+   "legenda": "Mapa esquemático de um bairro. As ruas foram desenhadas como faixas retas.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se chamam as retas de um mesmo plano que nunca se cruzam?",
+   "alternativas": [
+    "Concorrentes",
+    "Paralelas",
+    "Perpendiculares",
+    "Curvas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Retas perpendiculares se cruzam formando ângulos de:",
+   "alternativas": [
+    "45°",
+    "60°",
+    "90°",
+    "180°"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mapa, qual rua é paralela à Rua das Flores?",
+   "linha": true,
+   "resposta": "A Rua do Sol."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mapa, qual via é perpendicular à Rua das Flores?",
+   "linha": true,
+   "resposta": "A Avenida Central."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mapa, a Rua da Ponte e a Rua das Flores são:",
+   "alternativas": [
+    "paralelas",
+    "perpendiculares",
+    "concorrentes, mas não perpendiculares",
+    "a mesma rua"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Toda reta perpendicular a outra é também concorrente a ela? E toda reta concorrente é perpendicular? Explique.",
+   "linhas": 3,
+   "resposta": "Toda perpendicular é concorrente, porque as duas se cruzam. Mas nem toda concorrente é perpendicular: só é quando os ângulos formados medem 90°, o que não acontece, por exemplo, na letra X."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual letra maiúscula há dois traços perpendiculares entre si?",
+   "alternativas": [
+    "V",
+    "A",
+    "L",
+    "O"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na letra H, como são os dois traços verticais entre si? E o traço do meio em relação a eles?",
+   "linha": true,
+   "resposta": "Os traços verticais são paralelos entre si, e o traço do meio é perpendicular a cada um deles."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas retas, a e b, são perpendiculares à mesma reta r, no mesmo plano. Como são as retas a e b entre si? Faça um desenho no caderno para conferir.",
+   "linhas": 2,
+   "resposta": "As retas a e b são paralelas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique, com suas palavras, como traçar com régua e esquadro uma reta paralela a uma reta já desenhada.",
+   "linhas": 3,
+   "resposta": "Apoio um lado do esquadro na reta, encosto a régua no outro lado, seguro a régua e deslizo o esquadro por ela até o lugar desejado e traço a nova reta pelo lado que estava sobre a primeira."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe a sua sala de aula e cite um exemplo de linhas paralelas e um de linhas perpendiculares.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplos: as bordas de cima e de baixo do quadro são paralelas; a borda do quadro e a lateral dele formam linhas perpendiculares."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "k05-mat-44",
+ "colecao": "Kit de atividades",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 5º ano",
+ "titulo": "Multiplicar de cabeça: decompor e compor",
+ "resumo": "Usar decomposição, dobro e metade e o desenho do retângulo para multiplicar mentalmente.",
+ "tipo": "lista",
+ "bncc": ["EF05MA08"],
+ "desenhos": {
+  "k05-mat-44-retangulo": "<svg viewBox=\"0 0 340 230\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"226\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"50\" y=\"40\" width=\"200\" height=\"100\" rx=\"0\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"150.0\" y=\"95.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">20 x 10 = 200</text><rect x=\"250\" y=\"40\" width=\"30\" height=\"100\" rx=\"0\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"265.0\" y=\"95.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">30</text><rect x=\"50\" y=\"140\" width=\"200\" height=\"40\" rx=\"0\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"150.0\" y=\"165.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">20 x 4 = 80</text><rect x=\"250\" y=\"140\" width=\"30\" height=\"40\" rx=\"0\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"265.0\" y=\"165.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">12</text><text x=\"150.0\" y=\"30\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">20</text><text x=\"265.0\" y=\"30\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">3</text><text x=\"40\" y=\"95.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">10</text><text x=\"40\" y=\"165.0\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">4</text><text x=\"294\" y=\"70\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">3 x 10</text><text x=\"294\" y=\"165\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">3 x 4</text><text x=\"170\" y=\"210\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">23 x 14 = 200 + 30 + 80 + 12 = 322</text></svg>"
+ },
+ "blocos": [
+  {"t": "dica", "titulo": "Vamos entender", "texto": "Para multiplicar de cabeça, podemos quebrar um número em partes mais fáceis, multiplicar cada parte e somar. Exemplo: 6 x 34 = 6 x 30 + 6 x 4 = 180 + 24 = 204. Quando os dois números têm dois algarismos, o desenho de um retângulo ajuda: 23 x 14 vira quatro pedaços, 20 x 10, 3 x 10, 20 x 4 e 3 x 4. Outros truques: para multiplicar por 9, multiplique por 10 e tire uma vez o número; para multiplicar por 5, multiplique por 10 e divida por 2."},
+  {"t": "figura", "nome": "k05-mat-44-retangulo", "legenda": "O retângulo de 23 por 14 dividido em quatro partes.", "grande": true},
+  {"t": "questao", "enunciado": "Calcule de cabeça, decompondo: 6 x 34.", "linha": true, "resposta": "204 (6 x 30 = 180; 6 x 4 = 24; 180 + 24 = 204)."},
+  {"t": "questao", "enunciado": "No retângulo da figura, quais são as quatro partes de 23 x 14?", "alternativas": ["200, 30, 80 e 12", "20, 3, 10 e 4", "200, 3, 80 e 4", "230 e 92"], "correta": 0},
+  {"t": "questao", "enunciado": "Para calcular 45 x 9, Ana fez 45 x 10 e tirou 45. Qual é o resultado?", "alternativas": ["395", "405", "415", "450"], "correta": 1},
+  {"t": "questao", "enunciado": "Calcule 25 x 16 usando dobro e metade (25 x 16 = 50 x 8 = 100 x ...).", "linha": true, "resposta": "400 (100 x 4 = 400)."},
+  {"t": "questao", "enunciado": "Calcule 12 x 15 decompondo o 12 em 10 + 2.", "linha": true, "resposta": "180 (10 x 15 = 150; 2 x 15 = 30; 150 + 30 = 180)."},
+  {"t": "questao", "enunciado": "Calcule 99 x 7 pensando em 100 x 7 e tirando 7.", "linha": true, "resposta": "693 (700 - 7 = 693)."},
+  {"t": "questao", "enunciado": "Para calcular 5 x 48, Teo fez 10 x 48 e depois dividiu por 2. Qual é o resultado?", "alternativas": ["480", "96", "240", "200"], "correta": 2},
+  {"t": "questao", "enunciado": "Quanto é 8 x 125? Dica: 125 + 125 = 250, e 4 x 250 = ...", "linha": true, "resposta": "1 000."},
+  {"t": "questao", "enunciado": "Qual destas decomposições ajuda a calcular 7 x 56?", "alternativas": ["7 x 5 + 7 x 6", "7 x 50 + 7 x 6", "7 + 50 + 6", "70 x 56"], "correta": 1},
+  {"t": "questao", "enunciado": "Um pão custa R$ 1,20. Quanto custam 15 pães? Calcule de cabeça.", "linha": true, "resposta": "R$ 18,00 (10 x 1,20 = 12,00; 5 x 1,20 = 6,00; 12 + 6 = 18)."},
+  {"t": "questao", "enunciado": "Quanto é 32 x 25? Dica: 4 x 25 = 100.", "alternativas": ["600", "700", "800", "850"], "correta": 2},
+  {"t": "questao", "enunciado": "Desenhe ou descreva o retângulo dividido para 36 x 12 e calcule o resultado.", "linhas": 3, "resposta": "Partes: 30 x 10 = 300; 6 x 10 = 60; 30 x 2 = 60; 6 x 2 = 12. Total: 300 + 60 + 60 + 12 = 432."},
+  {"t": "questao", "enunciado": "Quanto é 3 x 1,2? Pense em 3 x 1 e 3 x 0,2.", "linha": true, "resposta": "3,6 (3 + 0,6 = 3,6)."},
+  {"t": "questao", "enunciado": "Tom calculou 13 x 12 assim: 10 x 10 + 3 x 2 = 106. Qual foi o erro dele? Qual é o resultado certo?", "linhas": 2, "resposta": "Ele esqueceu duas partes: 10 x 2 = 20 e 3 x 10 = 30. O certo é 100 + 20 + 30 + 6 = 156."},
+  {"t": "questao", "enunciado": "Mostre um jeito de calcular 19 x 6 de cabeça.", "linhas": 2, "resposta": "Resposta pessoal. Exemplos: 20 x 6 - 6 = 120 - 6 = 114; ou 10 x 6 + 9 x 6 = 60 + 54 = 114."}
+ ]
+}

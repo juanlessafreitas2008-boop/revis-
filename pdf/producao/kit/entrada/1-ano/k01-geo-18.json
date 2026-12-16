@@ -1,0 +1,162 @@
+{
+ "id": "k01-geo-18",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "Geografia",
+ "faixa": "Geografia · 1º ano",
+ "titulo": "A temperatura muda durante o dia",
+ "resumo": "Ler um termômetro e um gráfico simples para ver como o calor e o frio mudam da manhã até a noite.",
+ "tipo": "lista",
+ "bncc": [
+  "EF01GE05"
+ ],
+ "desenhos": {
+  "k01-geo-18-grafico": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\"><rect x=\"2\" y=\"2\" width=\"316\" height=\"206\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"176\" x2=\"304\" y2=\"176\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"42\" y=\"86\" width=\"38\" height=\"90\" rx=\"5\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"61\" y=\"79\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">20 graus</text><text x=\"61\" y=\"196\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">7 h</text><rect x=\"96\" y=\"68\" width=\"38\" height=\"108\" rx=\"5\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"115\" y=\"61\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">24 graus</text><text x=\"115\" y=\"196\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">10 h</text><rect x=\"150\" y=\"50\" width=\"38\" height=\"126\" rx=\"5\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"169\" y=\"43\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">28 graus</text><text x=\"169\" y=\"196\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">13 h</text><rect x=\"204\" y=\"41\" width=\"38\" height=\"135\" rx=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"223\" y=\"34\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">30 graus</text><text x=\"223\" y=\"196\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">16 h</text><rect x=\"258\" y=\"72\" width=\"38\" height=\"104\" rx=\"5\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"277\" y=\"66\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">23 graus</text><text x=\"277\" y=\"196\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">20 h</text><text x=\"160\" y=\"22\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">Temperatura ao longo do dia</text></svg>",
+  "k01-geo-18-termometro": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 210\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"206\" rx=\"12\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"40\" y=\"16\" width=\"20\" height=\"160\" rx=\"10\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"45\" y=\"70\" width=\"10\" height=\"110\" fill=\"#e0708c\"/><circle cx=\"50\" cy=\"182\" r=\"15\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"130\" x2=\"70\" y2=\"130\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"74\" y=\"134\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#16213f\">10</text><line x1=\"60\" y1=\"100\" x2=\"70\" y2=\"100\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"74\" y=\"104\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#16213f\">20</text><line x1=\"60\" y1=\"70\" x2=\"70\" y2=\"70\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"74\" y=\"74\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#16213f\">30</text><line x1=\"60\" y1=\"40\" x2=\"70\" y2=\"40\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"74\" y=\"44\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#16213f\">40</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O TERMÔMETRO mostra se está QUENTE ou FRIO. Ele mede a TEMPERATURA em GRAUS. Quanto MAIOR o número, MAIS QUENTE está. Durante o dia a temperatura muda: de manhã cedo costuma estar mais fresco, à tarde fica mais quente e à noite esfria de novo. Exemplo: no gráfico abaixo, às 7 horas o termômetro marcou 20 graus e às 16 horas marcou 30 graus. À tarde estava mais quente."
+  },
+  {
+   "t": "figura",
+   "nome": "k01-geo-18-grafico",
+   "legenda": "A temperatura medida em cinco horários de um mesmo dia na cidade da turma.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para medir a temperatura, usamos:",
+   "alternativas": [
+    "uma régua",
+    "um termômetro",
+    "um relógio"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Olhe o gráfico. Qual era a temperatura às 7 horas da manhã?",
+   "linha": true,
+   "resposta": "20 graus."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que horário fez MAIS calor?",
+   "alternativas": [
+    "às 7 horas",
+    "às 13 horas",
+    "às 16 horas"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que horário estava MAIS fresco?",
+   "linha": true,
+   "resposta": "Às 7 horas da manhã, com 20 graus."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Das 7 horas até as 16 horas, a temperatura:",
+   "alternativas": [
+    "subiu",
+    "desceu",
+    "ficou igual"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Das 16 horas até as 20 horas, a temperatura:",
+   "alternativas": [
+    "subiu",
+    "desceu",
+    "ficou igual"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos graus a temperatura subiu das 7 horas até as 10 horas?",
+   "linha": true,
+   "resposta": "4 graus (24 - 20 = 4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença entre a temperatura das 16 horas e a das 20 horas?",
+   "alternativas": [
+    "5 graus",
+    "7 graus",
+    "9 graus"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Este termômetro marca 30 graus. Pelo gráfico, em que horário ele foi lido?",
+   "alternativas": [
+    "às 7 horas",
+    "às 20 horas",
+    "às 16 horas"
+   ],
+   "correta": 2,
+   "fig": "k01-geo-18-termometro"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Gabi saiu de manhã cedo com um casaco leve. À tarde, tirou o casaco porque:",
+   "alternativas": [
+    "esquentou",
+    "esfriou",
+    "anoiteceu"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marque as roupas boas para uma tarde quente:",
+   "itens": [
+    "bermuda",
+    "camiseta",
+    "cachecol de lã",
+    "boné"
+   ],
+   "resposta": "Bermuda, camiseta e boné."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que à noite costuma esfriar?",
+   "alternativas": [
+    "porque o Sol já se pôs e não está esquentando o chão e o ar",
+    "porque a Lua é gelada",
+    "porque as estrelas sopram vento"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma temperatura de 35 graus é:",
+   "alternativas": [
+    "mais fria que 30 graus",
+    "mais quente que 30 graus",
+    "igual a 30 graus"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Agora, na sua sala, está quente, fresco ou frio?",
+   "linha": true,
+   "resposta": "Resposta pessoal."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na sua cidade, em que parte do dia costuma fazer mais calor? O que você faz para se refrescar?",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Espera-se: à tarde; beber água, ficar na sombra, usar roupa leve."
+  }
+ ]
+}

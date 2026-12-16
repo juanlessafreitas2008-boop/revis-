@@ -1,0 +1,156 @@
+{
+ "id": "k02-mat-38",
+ "colecao": "Kit de atividades",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2º ano",
+ "titulo": "Rola ou não rola? Comparando sólidos",
+ "resumo": "Comparar cubo, bloco retangular, pirâmide, cone, cilindro e esfera pelas partes planas e arredondadas, e ligar cada um a objetos do dia a dia.",
+ "tipo": "lista",
+ "bncc": [
+  "EF02MA14",
+  "EF02MA15"
+ ],
+ "desenhos": {
+  "k02-mat-38-solidos": "<svg viewBox=\"0 0 540 300\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"536\" height=\"296\" rx=\"14\" fill=\"#fff8ef\" stroke=\"none\"/><polygon points=\"40,50 100,50 100,110 40,110\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"40,50 61.0,29.0 121.0,29.0 100,50\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"100,50 121.0,29.0 121.0,89.0 100,110\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"90\" y=\"140\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">CUBO</text><polygon points=\"195,70 275,70 275,110 195,110\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"195,70 209.0,56.0 289.0,56.0 275,70\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"275,70 289.0,56.0 289.0,96.0 275,110\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"265\" y=\"140\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">BLOCO RETANGULAR</text><polygon points=\"380,110 424,110 414,40\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"424,110 450,98 414,40\" fill=\"#e6d9ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"440\" y=\"140\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">PIRÂMIDE</text><path d=\"M40 250 L70 180 L100 250\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse cx=\"70\" cy=\"250\" rx=\"30\" ry=\"10\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"90\" y=\"285\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">CONE</text><path d=\"M215 190 L215 250 A30 10 0 0 0 275 250 L275 190\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"245\" cy=\"190\" rx=\"30\" ry=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"265\" y=\"285\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">CILINDRO</text><circle cx=\"415\" cy=\"220\" r=\"34\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"415\" cy=\"220\" rx=\"34\" ry=\"10\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-dasharray=\"5 5\"/><text x=\"440\" y=\"285\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">ESFERA</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Os SÓLIDOS geométricos podem ter partes PLANAS, partes ARREDONDADAS ou as duas. A ESFERA é toda arredondada e rola para qualquer lado. O CILINDRO e o CONE têm parte arredondada e rolam quando estão deitados. O CUBO, o BLOCO RETANGULAR e a PIRÂMIDE só têm partes planas e NÃO rolam. Se carimbarmos uma parte plana num papel, aparece uma figura plana: o fundo do cilindro deixa um CÍRCULO, e a face do cubo, um QUADRADO."
+  },
+  {
+   "t": "figura",
+   "nome": "k02-mat-38-solidos",
+   "legenda": "Os seis sólidos: cubo, bloco retangular, pirâmide, cone, cilindro e esfera.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual sólido rola para qualquer lado?",
+   "alternativas": [
+    "O cubo",
+    "A pirâmide",
+    "A esfera"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes sólidos NÃO rola?",
+   "alternativas": [
+    "O cubo",
+    "O cilindro",
+    "A esfera"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O cilindro rola? Explique.",
+   "linha": true,
+   "resposta": "Rola quando está deitado; em pé, apoiado no fundo, não rola."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma bola de futebol parece com qual sólido?",
+   "alternativas": [
+    "Cone",
+    "Esfera",
+    "Cilindro"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma lata de milho parece com qual sólido?",
+   "linha": true,
+   "resposta": "Cilindro"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A casquinha de sorvete parece com qual sólido?",
+   "alternativas": [
+    "Pirâmide",
+    "Cubo",
+    "Cone"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa de sapatos parece com qual sólido?",
+   "linha": true,
+   "resposta": "Bloco retangular"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um dado de jogo parece com qual sólido?",
+   "alternativas": [
+    "Cubo",
+    "Esfera",
+    "Cone"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se carimbarmos o fundo de um cilindro num papel, que figura plana aparece?",
+   "alternativas": [
+    "Triângulo",
+    "Círculo",
+    "Quadrado"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se carimbarmos uma face do cubo, que figura plana aparece?",
+   "linha": true,
+   "resposta": "Quadrado"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na pirâmide do desenho, as faces dos lados, que se encontram na ponta, têm forma de:",
+   "alternativas": [
+    "triângulo",
+    "círculo",
+    "retângulo"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais sólidos do desenho têm só partes planas?",
+   "linha": true,
+   "resposta": "Cubo, bloco retangular e pirâmide."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual sólido tem uma parte plana redonda, uma parte arredondada e uma ponta?",
+   "alternativas": [
+    "Cilindro",
+    "Cone",
+    "Cubo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes sólidos não tem nenhuma ponta?",
+   "alternativas": [
+    "A pirâmide",
+    "O cone",
+    "A esfera"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escolha dois sólidos do desenho. Escreva uma coisa que eles têm de parecido e uma coisa que têm de diferente.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: o cone e o cilindro rolam quando deitados; o cone tem ponta e o cilindro não."
+  }
+ ]
+}

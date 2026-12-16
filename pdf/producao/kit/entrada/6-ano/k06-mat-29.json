@@ -1,0 +1,172 @@
+{
+ "id": "k06-mat-29",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Da pesquisa ao gráfico: organizar os dados",
+ "resumo": "Planejar uma pesquisa, organizar os dados em tabela de frequências e ler e construir gráficos de colunas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF06MA33",
+  "EF06MA31"
+ ],
+ "desenhos": {
+  "k06-mat-29-grafico": "<svg viewBox=\"0 0 360 246\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"356\" height=\"242\" rx=\"14\" fill=\"#fff8ef\"/><line x1=\"56\" y1=\"210\" x2=\"346\" y2=\"210\" stroke=\"#94dbe3\" stroke-width=\"1\"/><text x=\"48\" y=\"214\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">0</text><line x1=\"56\" y1=\"186\" x2=\"346\" y2=\"186\" stroke=\"#94dbe3\" stroke-width=\"1\"/><text x=\"48\" y=\"190\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">2</text><line x1=\"56\" y1=\"162\" x2=\"346\" y2=\"162\" stroke=\"#94dbe3\" stroke-width=\"1\"/><text x=\"48\" y=\"166\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">4</text><line x1=\"56\" y1=\"138\" x2=\"346\" y2=\"138\" stroke=\"#94dbe3\" stroke-width=\"1\"/><text x=\"48\" y=\"142\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">6</text><line x1=\"56\" y1=\"114\" x2=\"346\" y2=\"114\" stroke=\"#94dbe3\" stroke-width=\"1\"/><text x=\"48\" y=\"118\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">8</text><line x1=\"56\" y1=\"90\" x2=\"346\" y2=\"90\" stroke=\"#94dbe3\" stroke-width=\"1\"/><text x=\"48\" y=\"94\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">10</text><line x1=\"56\" y1=\"66\" x2=\"346\" y2=\"66\" stroke=\"#94dbe3\" stroke-width=\"1\"/><text x=\"48\" y=\"70\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">12</text><line x1=\"56\" y1=\"42\" x2=\"346\" y2=\"42\" stroke=\"#94dbe3\" stroke-width=\"1\"/><text x=\"48\" y=\"46\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">14</text><rect x=\"78\" y=\"66\" width=\"44\" height=\"144\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"100\" y=\"228\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">A pé</text><text x=\"100\" y=\"60\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">12</text><rect x=\"148\" y=\"102\" width=\"44\" height=\"108\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"228\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Ônibus</text><text x=\"170\" y=\"96\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">9</text><rect x=\"218\" y=\"150\" width=\"44\" height=\"60\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"240\" y=\"228\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Bicicleta</text><text x=\"240\" y=\"144\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">5</text><rect x=\"288\" y=\"162\" width=\"44\" height=\"48\" rx=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"310\" y=\"228\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Carro</text><text x=\"310\" y=\"156\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">4</text><line x1=\"56\" y1=\"210\" x2=\"346\" y2=\"210\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"56\" y1=\"210\" x2=\"56\" y2=\"28\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"200\" y=\"22\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Como os alunos do 6º A vêm para a escola</text><text x=\"64\" y=\"38\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">alunos</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma pesquisa começa com uma pergunta. Depois, coletamos as respostas (por exemplo, com tracinhos de contagem), organizamos tudo numa tabela de frequências e, por fim, construímos um gráfico, que precisa de título, nomes nos eixos e uma escala que comece no zero. A variável pode ser categórica, quando as respostas são nomes ou qualidades (cor preferida), ou numérica, quando são números (quantidade de irmãos). Exemplo: se 12 dos 30 alunos vêm a pé, a frequência de \"a pé\" é 12, que é 12/30 = 2/5 = 40% da turma."
+  },
+  {
+   "t": "figura",
+   "nome": "k06-mat-29-grafico",
+   "legenda": "Gráfico de colunas feito com as respostas dos 30 alunos do 6º A.",
+   "grande": true
+  },
+  {
+   "t": "tabela",
+   "titulo": "Quantos irmãos você tem? (mesma turma)",
+   "cab": [
+    "Número de irmãos",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "linhas": [
+    [
+     "Frequência (alunos)",
+     "6",
+     "11",
+     "8",
+     "3",
+     "2"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na pesquisa do gráfico, a variável \"meio de transporte\" é:",
+   "alternativas": [
+    "numérica, porque tem números no gráfico",
+    "categórica, porque as respostas são nomes",
+    "numérica, porque foi contada",
+    "categórica, porque tem cores"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos alunos responderam à pesquisa do gráfico?",
+   "linha": true,
+   "resposta": "30 alunos (12 + 9 + 5 + 4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o meio de transporte mais usado pela turma?",
+   "linha": true,
+   "resposta": "Ir a pé (12 alunos)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos alunos a mais vêm a pé do que de carro?",
+   "alternativas": [
+    "4",
+    "6",
+    "8",
+    "16"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que fração da turma vem de ônibus? Simplifique.",
+   "linha": true,
+   "resposta": "9/30 = 3/10."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que porcentagem da turma vem a pé?",
+   "alternativas": [
+    "12%",
+    "30%",
+    "40%",
+    "60%"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "No gráfico, as linhas da escala vão de 2 em 2. O topo da coluna \"Bicicleta\" fica entre as linhas de:",
+   "alternativas": [
+    "2 e 4",
+    "4 e 6",
+    "6 e 8",
+    "8 e 10"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na tabela, a variável \"número de irmãos\" é:",
+   "alternativas": [
+    "numérica",
+    "categórica",
+    "uma opinião",
+    "um gráfico"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela, quantos alunos têm 2 irmãos ou mais?",
+   "linha": true,
+   "resposta": "13 alunos (8 + 3 + 2)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela, quantos alunos têm menos de 2 irmãos?",
+   "linha": true,
+   "resposta": "17 alunos (6 + 11)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como ficaria a contagem de 12 com tracinhos, agrupados de 5 em 5?",
+   "linha": true,
+   "resposta": "Dois grupos de 5 tracinhos e mais 2 tracinhos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes itens não pode faltar em um gráfico de colunas?",
+   "alternativas": [
+    "Título e nome dos eixos",
+    "Desenhos de enfeite",
+    "Cores diferentes em cada coluna",
+    "Uma legenda em inglês"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Chegaram à turma 6 alunos novos, e todos vêm de bicicleta. Agora, a bicicleta passa o ônibus? Quantos alunos a turma tem?",
+   "linha": true,
+   "resposta": "Sim: bicicleta fica com 11 e ônibus com 9. A turma passa a ter 36 alunos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma conclusão que um leitor pode tirar do gráfico, usando números.",
+   "linhas": 2,
+   "resposta": "Exemplo: a maioria dos alunos não usa carro para ir à escola; só 4 de 30 vêm de carro, e 12 vêm a pé."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Você vai pesquisar a fruta preferida da sua turma. Escreva a pergunta que fará, como vai registrar as respostas e que gráfico vai construir.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se uma pergunta clara (por exemplo, \"Qual é a sua fruta preferida?\"), o registro com tracinhos e uma tabela de frequências, e um gráfico de colunas com título, eixos e escala."
+  }
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "id": "k01-cie-19",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 1º ano",
+ "titulo": "Afunda ou flutua? Testando materiais na água",
+ "resumo": "Fazer um teste com objetos de materiais diferentes na água e descobrir quais flutuam e quais afundam.",
+ "tipo": "lista",
+ "bncc": [
+  "EF01CI01"
+ ],
+ "desenhos": {
+  "k01-cie-19-bacia": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 195\"><rect x=\"2\" y=\"2\" width=\"316\" height=\"191\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"37,72 283,72 260,178 60,178\" fill=\"#94dbe3\"/><polygon points=\"30,40 290,40 260,178 60,178\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"37\" y1=\"72\" x2=\"283\" y2=\"72\" stroke=\"#16213f\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><rect x=\"62\" y=\"62\" width=\"22\" height=\"14\" rx=\"4\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"160\" cy=\"71\" rx=\"22\" ry=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"238\" cy=\"66\" r=\"13\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"100\" cy=\"166\" rx=\"20\" ry=\"11\" fill=\"#cfc8c0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"170\" x2=\"184\" y2=\"170\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"162\" x2=\"140\" y2=\"176\" stroke=\"#16213f\" stroke-width=\"5\" stroke-linecap=\"round\"/><ellipse cx=\"226\" cy=\"170\" rx=\"14\" ry=\"5\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"73\" y=\"30\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">ROLHA</text><text x=\"160\" y=\"30\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">FOLHA</text><text x=\"238\" y=\"30\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">BOLA</text><text x=\"100\" y=\"146\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">PEDRA</text><text x=\"162\" y=\"146\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">PREGO</text><text x=\"226\" y=\"146\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">MOEDA</text></svg>",
+  "k01-cie-19-barco": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 125\"><rect x=\"2\" y=\"2\" width=\"256\" height=\"121\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"18\" y=\"44\" width=\"100\" height=\"62\" fill=\"#94dbe3\"/><polyline points=\"18,30 18,106 118,106 118,30\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"142\" y=\"44\" width=\"100\" height=\"62\" fill=\"#94dbe3\"/><polyline points=\"142,30 142,106 242,106 242,30\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"68\" cy=\"95\" r=\"9\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M172 40 L212 40 L204 52 L180 52 Z\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"68\" y=\"20\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">BOLINHA</text><text x=\"192\" y=\"20\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">BARQUINHO</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Vamos fazer um teste com uma bacia de água. Alguns objetos ficam por cima da água: eles FLUTUAM. Outros vão para o fundo: eles AFUNDAM. Isso depende do MATERIAL e também do FORMATO do objeto. Exemplo: a rolha de cortiça flutua, e a pedra afunda."
+  },
+  {
+   "t": "figura",
+   "nome": "k01-cie-19-bacia",
+   "legenda": "O resultado do teste na bacia de água.",
+   "grande": true
+  },
+  {
+   "t": "tabela",
+   "titulo": "O que a turma anotou",
+   "cab": [
+    "Objeto",
+    "Material",
+    "O que aconteceu"
+   ],
+   "linhas": [
+    [
+     "Rolha",
+     "cortiça",
+     "flutuou"
+    ],
+    [
+     "Prego",
+     "ferro",
+     "afundou"
+    ],
+    [
+     "Palito",
+     "madeira",
+     "flutuou"
+    ],
+    [
+     "Moeda",
+     "metal",
+     "afundou"
+    ],
+    [
+     "Tampinha",
+     "plástico",
+     "flutuou"
+    ],
+    [
+     "Pedra",
+     "pedra",
+     "afundou"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando um objeto fica por cima da água, dizemos que ele:",
+   "alternativas": [
+    "afunda",
+    "flutua",
+    "derrete"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Olhe a figura. Quais objetos foram para o FUNDO da bacia?",
+   "linha": true,
+   "resposta": "A pedra, o prego e a moeda."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O prego é feito de ferro. Na água, ele:",
+   "alternativas": [
+    "flutua",
+    "derrete",
+    "afunda"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo quadro, o palito de MADEIRA e a rolha de CORTIÇA:",
+   "alternativas": [
+    "flutuaram",
+    "afundaram",
+    "quebraram"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes objetos deve AFUNDAR?",
+   "alternativas": [
+    "uma folha seca",
+    "uma chave de metal",
+    "uma rolha"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes objetos deve FLUTUAR?",
+   "alternativas": [
+    "uma pedra",
+    "uma moeda",
+    "um palito de madeira"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marque os objetos de METAL que afundaram no teste:",
+   "itens": [
+    "prego",
+    "rolha",
+    "moeda",
+    "tampinha"
+   ],
+   "resposta": "Prego e moeda."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Bia fez uma BOLINHA de massinha, e ela afundou. Com a mesma massinha, fez um BARQUINHO, e ele flutuou. O que mudou?",
+   "alternativas": [
+    "o material",
+    "o formato",
+    "a cor"
+   ],
+   "correta": 1,
+   "fig": "k01-cie-19-barco"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual material é melhor para fazer uma jangada de brinquedo que flutue?",
+   "alternativas": [
+    "pedra",
+    "ferro",
+    "madeira"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um barquinho de PAPEL flutua no começo. Depois de um tempo na água, ele:",
+   "alternativas": [
+    "fica encharcado e afunda",
+    "fica mais duro que madeira",
+    "vira plástico"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o nome de um objeto que AFUNDA na água.",
+   "linha": true,
+   "resposta": "Um entre: pedra, prego, moeda, chave de metal ou outro objeto pesado de metal ou pedra."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o nome de um objeto que FLUTUA na água.",
+   "linha": true,
+   "resposta": "Um entre: rolha, folha seca, palito de madeira, tampinha de plástico, bola."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Antes do teste, cada criança disse o que achava que ia acontecer. Para que serve fazer o teste?",
+   "alternativas": [
+    "para molhar a sala",
+    "para descobrir se o palpite estava certo",
+    "para não precisar pensar"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma tampinha de plástico jogada na rua foi levada pela chuva até o rio. Por que isso é um problema?",
+   "linhas": 2,
+   "resposta": "Porque o plástico flutua e vai parar nos rios e no mar, suja a água e pode machucar os animais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o jeito certo de descartar a tampinha de plástico?",
+   "alternativas": [
+    "jogar no rio",
+    "deixar no chão da rua",
+    "colocar na lixeira de recicláveis"
+   ],
+   "correta": 2
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "k01-mat-42",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1º ano",
+ "titulo": "Somando os pontos do dominó e dos dados",
+ "resumo": "Somar os pontos das peças de dominó e dos dados e perceber que a ordem das parcelas não muda a soma.",
+ "tipo": "lista",
+ "bncc": [
+  "EF01MA06"
+ ],
+ "desenhos": {
+  "k01-mat-42-pecas": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 180\"><rect x=\"2\" y=\"2\" width=\"436\" height=\"176\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"30\" y=\"10\" width=\"64\" height=\"126\" rx=\"12\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"38\" y1=\"73\" x2=\"86\" y2=\"73\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"46\" cy=\"30\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"62\" cy=\"46\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"78\" cy=\"62\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"46\" cy=\"94\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"78\" cy=\"126\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><text x=\"62\" y=\"160\" font-family=\"Arial\" font-size=\"18\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A</text><rect x=\"134\" y=\"10\" width=\"64\" height=\"126\" rx=\"12\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"142\" y1=\"73\" x2=\"190\" y2=\"73\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"30\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"182\" cy=\"30\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"166\" cy=\"46\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"150\" cy=\"62\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"182\" cy=\"62\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"150\" cy=\"94\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"182\" cy=\"94\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"150\" cy=\"126\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"182\" cy=\"126\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><text x=\"166\" y=\"160\" font-family=\"Arial\" font-size=\"18\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">B</text><rect x=\"238\" y=\"10\" width=\"64\" height=\"126\" rx=\"12\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"246\" y1=\"73\" x2=\"294\" y2=\"73\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"254\" cy=\"30\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"254\" cy=\"46\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"254\" cy=\"62\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"286\" cy=\"30\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"286\" cy=\"46\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"286\" cy=\"62\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"254\" cy=\"94\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"254\" cy=\"110\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"254\" cy=\"126\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"286\" cy=\"94\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"286\" cy=\"110\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"286\" cy=\"126\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><text x=\"270\" y=\"160\" font-family=\"Arial\" font-size=\"18\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">C</text><rect x=\"342\" y=\"10\" width=\"64\" height=\"126\" rx=\"12\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"350\" y1=\"73\" x2=\"398\" y2=\"73\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"358\" cy=\"94\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"390\" cy=\"94\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"358\" cy=\"126\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"390\" cy=\"126\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><text x=\"374\" y=\"160\" font-family=\"Arial\" font-size=\"18\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">D</text></svg>",
+  "k01-mat-42-dados": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 90\"><rect x=\"2\" y=\"2\" width=\"176\" height=\"86\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"14\" y=\"12\" width=\"64\" height=\"64\" rx=\"12\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"30\" cy=\"28\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"62\" cy=\"28\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"46\" cy=\"44\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"30\" cy=\"60\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"62\" cy=\"60\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><rect x=\"100\" y=\"12\" width=\"64\" height=\"64\" rx=\"12\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"116\" cy=\"28\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"132\" cy=\"44\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"148\" cy=\"60\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Cada peça de DOMINÓ tem dois lados com bolinhas. Para saber quantos pontos tem a peça, SOMAMOS os dois lados. Exemplo: um lado tem 4 bolinhas e o outro tem 2. A peça tem 4 + 2 = 6 pontos. Se trocarmos a ordem, 2 + 4, o resultado também é 6. Um lado sem bolinhas vale ZERO."
+  },
+  {
+   "t": "figura",
+   "nome": "k01-mat-42-pecas",
+   "legenda": "Quatro peças de dominó: A, B, C e D.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos pontos tem a peça A?",
+   "linha": true,
+   "resposta": "5 pontos (3 + 2 = 5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos pontos tem a peça B?",
+   "linha": true,
+   "resposta": "9 pontos (5 + 4 = 9)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos pontos tem a peça C?",
+   "alternativas": [
+    "6",
+    "12",
+    "10"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A peça D tem um lado sem bolinhas. Quantos pontos ela tem?",
+   "alternativas": [
+    "4",
+    "0",
+    "5"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual peça tem MAIS pontos?",
+   "alternativas": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual peça tem MENOS pontos?",
+   "alternativas": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Somando as peças A e D, quantos pontos dá?",
+   "linha": true,
+   "resposta": "9 pontos (5 + 4 = 9)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas peças tem o mesmo número de pontos que a peça B?",
+   "alternativas": [
+    "Uma peça com 6 e 3.",
+    "Uma peça com 5 e 5.",
+    "Uma peça com 2 e 2."
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Joguei dois dados. Quantos pontos saíram ao todo?",
+   "linha": true,
+   "resposta": "8 pontos (5 + 3 = 8).",
+   "fig": "k01-mat-42-dados"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 7 + 3 = ___ e 3 + 7 = ___",
+   "linha": true,
+   "resposta": "10 e 10."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual peça de dominó tem 10 pontos?",
+   "alternativas": [
+    "4 e 5",
+    "6 e 4",
+    "3 e 6"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma peça tem 8 pontos. Um lado tem 5 bolinhas. Quantas bolinhas tem o outro lado?",
+   "linha": true,
+   "resposta": "3 bolinhas (5 + 3 = 8)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma peça tem 6 bolinhas em cada lado. Que conta mostra os pontos dela?",
+   "alternativas": [
+    "6 + 0 = 6",
+    "6 - 6 = 0",
+    "6 + 6 = 12"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva duas peças diferentes que tenham 7 pontos.",
+   "linha": true,
+   "resposta": "Exemplos: 6 e 1; 5 e 2; 4 e 3."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No dominó comum, o lado com mais bolinhas tem 6. Qual é a peça com MAIS pontos do jogo? Quantos pontos ela tem?",
+   "linhas": 2,
+   "resposta": "A peça 6 e 6, com 12 pontos."
+  }
+ ]
+}

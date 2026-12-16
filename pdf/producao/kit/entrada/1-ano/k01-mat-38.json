@@ -1,0 +1,165 @@
+{
+ "id": "k01-mat-38",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1º ano",
+ "titulo": "O relógio e a hora certa",
+ "resumo": "Ler a hora certa no relógio de ponteiros e relacionar horários com acontecimentos do dia.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF01MA16",
+  "EF01MA17"
+ ],
+ "desenhos": {
+  "k01-mat-38-relogio": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\"><rect x=\"2\" y=\"2\" width=\"416\" height=\"216\" rx=\"14\" fill=\"#fff8ef\"/><circle cx=\"120\" cy=\"110\" r=\"90\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"4\"/><text font-family=\"Arial\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\"><tspan x=\"158\" y=\"50\">1</tspan><tspan x=\"185\" y=\"78\">2</tspan><tspan x=\"195\" y=\"115\">3</tspan><tspan x=\"185\" y=\"153\">4</tspan><tspan x=\"158\" y=\"180\">5</tspan><tspan x=\"120\" y=\"190\">6</tspan><tspan x=\"82\" y=\"180\">7</tspan><tspan x=\"55\" y=\"153\">8</tspan><tspan x=\"45\" y=\"115\">9</tspan><tspan x=\"55\" y=\"78\">10</tspan><tspan x=\"82\" y=\"50\">11</tspan><tspan x=\"120\" y=\"40\">12</tspan></text><line x1=\"120\" y1=\"110\" x2=\"120\" y2=\"40\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"120\" y1=\"110\" x2=\"163\" y2=\"110\" stroke=\"#e0708c\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"110\" r=\"4\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"262\" y1=\"66\" x2=\"126\" y2=\"52\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"266\" y=\"70\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">PONTEIRO GRANDE</text><text x=\"266\" y=\"86\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">no 12: hora certa</text><line x1=\"262\" y1=\"130\" x2=\"168\" y2=\"112\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"266\" y=\"134\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">PONTEIRO PEQUENO</text><text x=\"266\" y=\"150\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">no 3: 3 horas</text></svg>",
+  "k01-mat-38-rotina": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 150\"><rect x=\"2\" y=\"2\" width=\"516\" height=\"146\" rx=\"14\" fill=\"#fff8ef\"/><circle cx=\"70\" cy=\"66\" r=\"52\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"4\"/><text font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\"><tspan x=\"88\" y=\"38\">1</tspan><tspan x=\"102\" y=\"52\">2</tspan><tspan x=\"107\" y=\"70\">3</tspan><tspan x=\"102\" y=\"89\">4</tspan><tspan x=\"88\" y=\"102\">5</tspan><tspan x=\"70\" y=\"107\">6</tspan><tspan x=\"52\" y=\"102\">7</tspan><tspan x=\"38\" y=\"89\">8</tspan><tspan x=\"33\" y=\"70\">9</tspan><tspan x=\"38\" y=\"52\">10</tspan><tspan x=\"51\" y=\"38\">11</tspan><tspan x=\"70\" y=\"33\">12</tspan></text><line x1=\"70\" y1=\"66\" x2=\"70\" y2=\"25\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"70\" y1=\"66\" x2=\"58\" y2=\"88\" stroke=\"#e0708c\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"70\" cy=\"66\" r=\"4\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><text x=\"70\" y=\"140\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">RELÓGIO A</text><circle cx=\"197\" cy=\"66\" r=\"52\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"4\"/><text font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\"><tspan x=\"216\" y=\"38\">1</tspan><tspan x=\"229\" y=\"52\">2</tspan><tspan x=\"234\" y=\"70\">3</tspan><tspan x=\"229\" y=\"89\">4</tspan><tspan x=\"216\" y=\"102\">5</tspan><tspan x=\"197\" y=\"107\">6</tspan><tspan x=\"178\" y=\"102\">7</tspan><tspan x=\"165\" y=\"89\">8</tspan><tspan x=\"160\" y=\"70\">9</tspan><tspan x=\"165\" y=\"52\">10</tspan><tspan x=\"178\" y=\"38\">11</tspan><tspan x=\"197\" y=\"33\">12</tspan></text><line x1=\"197\" y1=\"66\" x2=\"197\" y2=\"25\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"197\" y1=\"66\" x2=\"197\" y2=\"41\" stroke=\"#e0708c\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"197\" cy=\"66\" r=\"4\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><text x=\"197\" y=\"140\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">RELÓGIO B</text><circle cx=\"324\" cy=\"66\" r=\"52\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"4\"/><text font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\"><tspan x=\"342\" y=\"38\">1</tspan><tspan x=\"356\" y=\"52\">2</tspan><tspan x=\"361\" y=\"70\">3</tspan><tspan x=\"356\" y=\"89\">4</tspan><tspan x=\"342\" y=\"102\">5</tspan><tspan x=\"324\" y=\"107\">6</tspan><tspan x=\"306\" y=\"102\">7</tspan><tspan x=\"292\" y=\"89\">8</tspan><tspan x=\"287\" y=\"70\">9</tspan><tspan x=\"292\" y=\"52\">10</tspan><tspan x=\"306\" y=\"38\">11</tspan><tspan x=\"324\" y=\"33\">12</tspan></text><line x1=\"324\" y1=\"66\" x2=\"324\" y2=\"25\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"324\" y1=\"66\" x2=\"346\" y2=\"78\" stroke=\"#e0708c\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"324\" cy=\"66\" r=\"4\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><text x=\"324\" y=\"140\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">RELÓGIO C</text><circle cx=\"451\" cy=\"66\" r=\"52\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"4\"/><text font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\"><tspan x=\"470\" y=\"38\">1</tspan><tspan x=\"483\" y=\"52\">2</tspan><tspan x=\"488\" y=\"70\">3</tspan><tspan x=\"483\" y=\"89\">4</tspan><tspan x=\"470\" y=\"102\">5</tspan><tspan x=\"451\" y=\"107\">6</tspan><tspan x=\"432\" y=\"102\">7</tspan><tspan x=\"419\" y=\"89\">8</tspan><tspan x=\"414\" y=\"70\">9</tspan><tspan x=\"419\" y=\"52\">10</tspan><tspan x=\"432\" y=\"38\">11</tspan><tspan x=\"451\" y=\"33\">12</tspan></text><line x1=\"451\" y1=\"66\" x2=\"451\" y2=\"25\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"451\" y1=\"66\" x2=\"426\" y2=\"66\" stroke=\"#e0708c\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"451\" cy=\"66\" r=\"4\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><text x=\"451\" y=\"140\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">RELÓGIO D</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O RELÓGIO de ponteiros tem os números de 1 a 12. O ponteiro PEQUENO mostra a HORA. O ponteiro GRANDE mostra os minutos. Quando o ponteiro grande está no 12, é HORA CERTA. Exemplo: ponteiro grande no 12 e ponteiro pequeno no 3: são 3 horas."
+  },
+  {
+   "t": "figura",
+   "nome": "k01-mat-38-relogio",
+   "legenda": "Relógio marcando 3 horas.",
+   "grande": true
+  },
+  {
+   "t": "subtitulo",
+   "texto": "A hora certa no dia de Lia"
+  },
+  {
+   "t": "tabela",
+   "titulo": "O que Lia faz",
+   "cab": [
+    "O que Lia faz",
+    "Hora"
+   ],
+   "linhas": [
+    [
+     "Acorda",
+     "7 horas da manhã"
+    ],
+    [
+     "Almoça",
+     "12 horas, meio-dia"
+    ],
+    [
+     "Brinca no parque",
+     "4 horas da tarde"
+    ],
+    [
+     "Janta",
+     "7 horas da noite"
+    ],
+    [
+     "Vai dormir",
+     "9 horas da noite"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Manhã, tarde e noite"
+  },
+  {
+   "t": "texto",
+   "titulo": "A mesma hora, duas vezes",
+   "paragrafos": [
+    "O ponteiro pequeno passa duas vezes pelo mesmo número em um dia. As 7 horas podem ser de MANHÃ, quando Lia acorda, ou da NOITE, quando ela janta. Por isso dizemos: 7 horas da manhã ou 7 horas da noite.",
+    "12 horas do dia tem um nome especial: MEIO-DIA."
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k01-mat-38-rotina",
+   "legenda": "Quatro relógios marcando horas certas: A, B, C e D.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "No relógio, qual ponteiro mostra a HORA?",
+   "alternativas": [
+    "O grande.",
+    "O pequeno.",
+    "Os dois juntos."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na hora certa, onde fica o ponteiro grande?",
+   "alternativas": [
+    "No 6.",
+    "No 3.",
+    "No 12."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que horas marca o relógio A?",
+   "linha": true,
+   "resposta": "7 horas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que horas marca o relógio C?",
+   "linha": true,
+   "resposta": "4 horas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual relógio marca a hora do almoço de Lia?",
+   "alternativas": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual relógio marca a hora de Lia ir dormir?",
+   "alternativas": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "A que horas Lia brinca no parque?",
+   "linha": true,
+   "resposta": "Às 4 horas da tarde."
+  },
+  {
+   "t": "questao",
+   "enunciado": "As 12 horas do dia também são chamadas de:",
+   "alternativas": [
+    "MEIA-NOITE.",
+    "MEIO-DIA.",
+    "MADRUGADA."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lia almoça ao meio-dia e brinca no parque às 4 horas da tarde. Quantas horas passam entre o almoço e a brincadeira?",
+   "linha": true,
+   "resposta": "4 horas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A que horas você acorda? E a que horas vai dormir?",
+   "linhas": 2,
+   "resposta": "Resposta pessoal."
+  }
+ ]
+}

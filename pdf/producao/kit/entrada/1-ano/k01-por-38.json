@@ -1,0 +1,148 @@
+{
+ "id": "k01-por-38",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "Português",
+ "faixa": "Português · 1º ano",
+ "titulo": "Cartaz de campanha: cada gota conta",
+ "resumo": "Conhecer as partes de um cartaz de campanha, como o slogan, a imagem e as dicas, e para que ele serve.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF12LP09",
+  "EF12LP15"
+ ],
+ "desenhos": {
+  "k01-por-38-cartaz": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 300\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"296\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"14\" y=\"10\" width=\"372\" height=\"280\" rx=\"16\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"200\" y=\"52\" font-family=\"Arial\" font-size=\"28\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">CADA GOTA CONTA!</text><g transform=\"translate(150,72)\"><rect x=\"0\" y=\"0\" width=\"90\" height=\"26\" rx=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M70 26 L70 50 Q70 60 80 60 L90 60\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"26\" y=\"-18\" width=\"36\" height=\"14\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"40\" y=\"-6\" width=\"8\" height=\"8\" rx=\"2\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"-20\" y=\"-6\" width=\"22\" height=\"38\" rx=\"4\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/></g><path d=\"M240 146 Q228 162 228 170 Q228 182 240 182 Q252 182 252 170 Q252 162 240 146 Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"40\" y=\"206\" width=\"320\" height=\"40\" rx=\"10\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"200\" y=\"232\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">FECHE A TORNEIRA AO ESCOVAR OS DENTES.</text><text x=\"200\" y=\"274\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">TURMA DO 1º ANO</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O CARTAZ DE CAMPANHA quer convencer as pessoas a fazer uma coisa boa, como economizar água. Ele tem um SLOGAN, que é uma frase curta e fácil de lembrar, uma IMAGEM que chama a atenção e DICAS do que fazer. Exemplo de slogan: CADA GOTA CONTA!"
+  },
+  {
+   "t": "figura",
+   "nome": "k01-por-38-cartaz",
+   "legenda": "O cartaz que a turma do 1º ano fez para a campanha da água.",
+   "grande": true
+  },
+  {
+   "t": "subtitulo",
+   "texto": "As partes do cartaz"
+  },
+  {
+   "t": "lista",
+   "titulo": "O que tem no cartaz",
+   "itens": [
+    "SLOGAN: a frase curta, em letras grandes: CADA GOTA CONTA!",
+    "IMAGEM: o desenho da torneira com uma gota caindo.",
+    "DICA: o que as pessoas devem fazer.",
+    "QUEM FEZ: a turma que criou o cartaz."
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Mais dicas da campanha",
+   "paragrafos": [
+    "FECHE A TORNEIRA AO ESCOVAR OS DENTES.",
+    "TOME BANHO RÁPIDO.",
+    "AVISE UM ADULTO SE VIR UMA TORNEIRA PINGANDO."
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Onde o cartaz fica?"
+  },
+  {
+   "t": "texto",
+   "titulo": "Um lugar para todos verem",
+   "paragrafos": [
+    "O cartaz é colado onde passam muitas pessoas: no corredor da escola, no mural, perto do banheiro. As letras são GRANDES para que todos consigam ler de longe."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o slogan do cartaz?",
+   "alternativas": [
+    "CADA GOTA CONTA!",
+    "TOME BANHO RÁPIDO.",
+    "TURMA DO 1º ANO"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para que serve esse cartaz?",
+   "alternativas": [
+    "Para vender torneiras.",
+    "Para convencer as pessoas a economizar água.",
+    "Para contar uma história de fadas."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que aparece no desenho do cartaz?",
+   "linha": true,
+   "resposta": "Uma torneira com uma gota de água caindo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que as letras do cartaz são grandes?",
+   "alternativas": [
+    "Para gastar mais tinta.",
+    "Para ninguém entender.",
+    "Para todos lerem de longe."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma dica da campanha para economizar água.",
+   "linha": true,
+   "resposta": "Uma destas: FECHE A TORNEIRA AO ESCOVAR OS DENTES. TOME BANHO RÁPIDO. AVISE UM ADULTO SE VIR UMA TORNEIRA PINGANDO."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem fez o cartaz?",
+   "alternativas": [
+    "Uma loja.",
+    "A turma do 1º ano.",
+    "O jornal da cidade."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas frases pode ser um SLOGAN?",
+   "alternativas": [
+    "Ontem choveu muito na minha rua e eu fiquei em casa vendo a chuva.",
+    "ÁGUA LIMPA, VIDA LINDA!",
+    "Um copo de farinha e dois ovos."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que lugar da escola é bom colar um cartaz?",
+   "linha": true,
+   "resposta": "Onde passam muitas pessoas: no corredor, no mural ou perto do banheiro."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que fazer se você vir uma torneira pingando?",
+   "alternativas": [
+    "Deixar pingar.",
+    "Abrir mais a torneira.",
+    "Avisar um adulto."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie um slogan para uma campanha contra o lixo jogado no chão.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Deve ser uma frase curta e fácil de lembrar, como LIXO NO LIXO!"
+  }
+ ]
+}

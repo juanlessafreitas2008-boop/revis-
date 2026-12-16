@@ -1,0 +1,162 @@
+{
+ "id": "k01-geo-16",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "Geografia",
+ "faixa": "Geografia · 1º ano",
+ "titulo": "Regras do parquinho e da biblioteca",
+ "resumo": "Entender por que cada espaço da escola tem suas regras e criar combinados para usar os espaços com segurança e respeito.",
+ "tipo": "lista",
+ "bncc": [
+  "EF01GE04"
+ ],
+ "desenhos": {
+  "k01-geo-16-parquinho": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 190\"><rect x=\"80\" y=\"150\" width=\"10\" height=\"38\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"190\" y=\"150\" width=\"10\" height=\"38\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"8\" y=\"8\" width=\"264\" height=\"142\" rx=\"12\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"140\" y=\"32\" font-family=\"Arial\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">REGRAS DO PARQUINHO</text><line x1=\"24\" y1=\"42\" x2=\"256\" y2=\"42\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"24\" y=\"64\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#16213f\">1. ESPERE A SUA VEZ.</text><text x=\"24\" y=\"86\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#16213f\">2. DESÇA O ESCORREGADOR SENTADO.</text><text x=\"24\" y=\"108\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#16213f\">3. NÃO EMPURRE O COLEGA.</text><text x=\"24\" y=\"130\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#16213f\">4. JOGUE O LIXO NA LIXEIRA.</text></svg>",
+  "k01-geo-16-biblioteca": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 168\"><rect x=\"80\" y=\"128\" width=\"10\" height=\"38\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"190\" y=\"128\" width=\"10\" height=\"38\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"8\" y=\"8\" width=\"264\" height=\"120\" rx=\"12\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"140\" y=\"32\" font-family=\"Arial\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">REGRAS DA BIBLIOTECA</text><line x1=\"24\" y1=\"42\" x2=\"256\" y2=\"42\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"24\" y=\"64\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#16213f\">1. FALE BAIXO.</text><text x=\"24\" y=\"86\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#16213f\">2. CUIDE BEM DO LIVRO.</text><text x=\"24\" y=\"108\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"start\" fill=\"#16213f\">3. DEVOLVA NO DIA CERTO.</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Cada ESPAÇO da escola tem suas REGRAS. As regras são COMBINADOS para que todos usem o espaço com SEGURANÇA e RESPEITO. No PARQUINHO, esperamos a vez no escorregador. Na BIBLIOTECA, falamos baixo e cuidamos dos livros. Exemplo: a turma conversou, escolheu as regras do parquinho e fez uma PLACA para pendurar perto do portão."
+  },
+  {
+   "t": "figura",
+   "nome": "k01-geo-16-parquinho",
+   "legenda": "A placa que a turma fez para o parquinho.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que existem regras no parquinho?",
+   "alternativas": [
+    "para ninguém poder brincar",
+    "para todos brincarem com segurança",
+    "para só os maiores brincarem"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual regra da placa fala de esperar na fila do brinquedo?",
+   "linha": true,
+   "resposta": "Espere a sua vez."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela placa, como devemos descer o escorregador?",
+   "alternativas": [
+    "em pé",
+    "de cabeça para baixo",
+    "sentado"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Davi passou na frente dos colegas na fila do balanço. O que ele deveria ter feito?",
+   "alternativas": [
+    "esperado a sua vez",
+    "empurrado quem estava na frente",
+    "saído correndo"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marque as atitudes certas no parquinho:",
+   "itens": [
+    "esperar a vez",
+    "empurrar o colega",
+    "ajudar quem caiu",
+    "jogar o lixo na lixeira"
+   ],
+   "resposta": "Esperar a vez, ajudar quem caiu e jogar o lixo na lixeira."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que pode acontecer se ninguém respeitar as regras do escorregador?",
+   "linhas": 2,
+   "resposta": "Alguém pode cair e se machucar, e a brincadeira pode virar briga."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Olhe a placa da biblioteca. Na biblioteca, devemos falar:",
+   "alternativas": [
+    "gritando",
+    "baixo",
+    "bem alto"
+   ],
+   "correta": 1,
+   "fig": "k01-geo-16-biblioteca"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela placa da biblioteca, o que fazer com o livro emprestado?",
+   "linha": true,
+   "resposta": "Devolver no dia certo e cuidar bem dele."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que falamos baixo na biblioteca?",
+   "linhas": 2,
+   "resposta": "Para não atrapalhar quem está lendo ou estudando."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma página do livro da biblioteca rasgou sem querer. O que fazer?",
+   "alternativas": [
+    "esconder o livro na estante",
+    "avisar a bibliotecária",
+    "jogar o livro no lixo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "As regras do parquinho e da biblioteca são diferentes porque:",
+   "alternativas": [
+    "cada espaço é usado de um jeito",
+    "a escola gosta de complicar",
+    "só um espaço precisa de regras"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem pode ajudar a criar as regras da turma?",
+   "alternativas": [
+    "só o porteiro",
+    "ninguém",
+    "todos juntos: alunos e professora"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na sala de aula, uma boa regra é:",
+   "alternativas": [
+    "levantar a mão para falar",
+    "falar todos ao mesmo tempo",
+    "correr entre as carteiras"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os combinados da turma valem:",
+   "alternativas": [
+    "só para quem chegou cedo",
+    "para todos",
+    "só para os meninos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie uma regra nova para o parquinho da sua escola.",
+   "linha": true,
+   "resposta": "Resposta pessoal. Exemplo: Não subir o escorregador pela rampa."
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "k01-mat-34",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1º ano",
+ "titulo": "Quanto falta para completar?",
+ "resumo": "Descobrir quanto falta para chegar a um número, contando para frente ou fazendo uma subtração.",
+ "tipo": "lista",
+ "bncc": [
+  "EF01MA08",
+  "EF01MA06"
+ ],
+ "desenhos": {
+  "k01-mat-34-ovos": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 190\"><rect x=\"2\" y=\"2\" width=\"356\" height=\"186\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"30\" y=\"30\" width=\"300\" height=\"130\" rx=\"14\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"66\" cy=\"66\" rx=\"18\" ry=\"23\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"123\" cy=\"66\" rx=\"18\" ry=\"23\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"180\" cy=\"66\" rx=\"18\" ry=\"23\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"237\" cy=\"66\" rx=\"18\" ry=\"23\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"294\" cy=\"66\" rx=\"18\" ry=\"23\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"66\" cy=\"124\" rx=\"18\" ry=\"23\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"123\" cy=\"124\" rx=\"18\" ry=\"23\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"180\" cy=\"124\" r=\"18\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"237\" cy=\"124\" r=\"18\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"294\" cy=\"124\" r=\"18\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/></svg>",
+  "k01-mat-34-album": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 250\"><rect x=\"2\" y=\"2\" width=\"316\" height=\"246\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"10\" y=\"10\" width=\"300\" height=\"230\" rx=\"12\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"30\" y=\"30\" width=\"56\" height=\"60\" rx=\"6\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><polygon points=\"58,40 63.3,52.7 77,53.8 66.6,62.8 69.8,76.2 58,69 46.2,76.2 49.4,62.8 39,53.8 52.7,52.7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"100\" y=\"30\" width=\"56\" height=\"60\" rx=\"6\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><polygon points=\"128,40 133.3,52.7 147,53.8 136.6,62.8 139.8,76.2 128,69 116.2,76.2 119.4,62.8 109,53.8 122.7,52.7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"170\" y=\"30\" width=\"56\" height=\"60\" rx=\"6\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><polygon points=\"198,40 203.3,52.7 217,53.8 206.6,62.8 209.8,76.2 198,69 186.2,76.2 189.4,62.8 179,53.8 192.7,52.7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"240\" y=\"30\" width=\"56\" height=\"60\" rx=\"6\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><polygon points=\"268,40 273.3,52.7 287,53.8 276.6,62.8 279.8,76.2 268,69 256.2,76.2 259.4,62.8 249,53.8 262.7,52.7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"30\" y=\"100\" width=\"56\" height=\"60\" rx=\"6\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><polygon points=\"58,110 63.3,122.7 77,123.8 66.6,132.8 69.8,146.2 58,139 46.2,146.2 49.4,132.8 39,123.8 52.7,122.7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"100\" y=\"100\" width=\"56\" height=\"60\" rx=\"6\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><polygon points=\"128,110 133.3,122.7 147,123.8 136.6,132.8 139.8,146.2 128,139 116.2,146.2 119.4,132.8 109,123.8 122.7,122.7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"170\" y=\"100\" width=\"56\" height=\"60\" rx=\"6\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><polygon points=\"198,110 203.3,122.7 217,123.8 206.6,132.8 209.8,146.2 198,139 186.2,146.2 189.4,132.8 179,123.8 192.7,122.7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"240\" y=\"100\" width=\"56\" height=\"60\" rx=\"6\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><polygon points=\"268,110 273.3,122.7 287,123.8 276.6,132.8 279.8,146.2 268,139 256.2,146.2 259.4,132.8 249,123.8 262.7,122.7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"30\" y=\"170\" width=\"56\" height=\"60\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"100\" y=\"170\" width=\"56\" height=\"60\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"170\" y=\"170\" width=\"56\" height=\"60\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"240\" y=\"170\" width=\"56\" height=\"60\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Às vezes queremos saber QUANTO FALTA para chegar a um número. Podemos CONTAR PARA FRENTE ou fazer uma SUBTRAÇÃO. Exemplo: a caixa tem lugar para 10 ovos e já tem 7. Contamos a partir do 7: 8, 9, 10. Foram 3 números, então faltam 3 ovos. Também podemos fazer 10 - 7 = 3."
+  },
+  {
+   "t": "figura",
+   "nome": "k01-mat-34-ovos",
+   "legenda": "Caixa com lugar para 10 ovos.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos ovos já estão na caixa?",
+   "linha": true,
+   "resposta": "7 ovos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos lugares estão vazios?",
+   "linha": true,
+   "resposta": "3 lugares."
+  },
+  {
+   "t": "figura",
+   "nome": "k01-mat-34-album",
+   "legenda": "Página de um álbum com 12 lugares para figurinhas.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas figurinhas já foram coladas na página?",
+   "linha": true,
+   "resposta": "8 figurinhas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas figurinhas faltam para completar a página de 12?",
+   "alternativas": [
+    "3",
+    "5",
+    "4"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Tenho 6 reais. Quero comprar uma bola de 10 reais. Quanto falta?",
+   "alternativas": [
+    "16 reais",
+    "4 reais",
+    "6 reais"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 5 + ___ = 9",
+   "linha": true,
+   "resposta": "4."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 8 + ___ = 15",
+   "linha": true,
+   "resposta": "7."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 12 + ___ = 20",
+   "linha": true,
+   "resposta": "8."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma van escolar tem 20 lugares. Já sentaram 14 crianças. Quantos lugares ainda estão livres?",
+   "alternativas": [
+    "6",
+    "34",
+    "4"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Maria já leu 9 páginas de um livro de 15 páginas. Quantas páginas faltam?",
+   "alternativas": [
+    "5",
+    "7",
+    "6"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pedro tem 11 carrinhos e quer ter 18. Quantos carrinhos faltam?",
+   "linha": true,
+   "resposta": "7 carrinhos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual conta ajuda a descobrir quanto falta de 13 para chegar a 20?",
+   "alternativas": [
+    "20 + 13",
+    "20 - 13",
+    "13 - 13"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para fazer um colar, Lua precisa de 16 contas. Ela tem 10. Quantas contas faltam?",
+   "linha": true,
+   "resposta": "6 contas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma corrida tem 10 voltas. Caio já deu 4 voltas. Quantas voltas faltam?",
+   "alternativas": [
+    "14",
+    "5",
+    "6"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente um problema de QUANTO FALTA com o número 10 e resolva.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: tenho 6 lápis e quero ter 10. Faltam 4, porque 6 + 4 = 10."
+  }
+ ]
+}

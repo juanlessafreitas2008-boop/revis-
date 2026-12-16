@@ -1,0 +1,154 @@
+{
+ "id": "k04-mat-42",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "O resto da divisão nos problemas",
+ "resumo": "Resolver problemas de divisão e decidir o que fazer com o resto: ignorar, sobrar ou precisar de mais um.",
+ "tipo": "lista",
+ "bncc": [
+  "EF04MA07"
+ ],
+ "desenhos": {
+  "k04-mat-42-ovos": "<svg viewBox=\"0 0 500 140\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"496\" height=\"136\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"20\" y=\"30\" width=\"95\" height=\"66\" rx=\"10\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"125\" y=\"30\" width=\"95\" height=\"66\" rx=\"10\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"230\" y=\"30\" width=\"95\" height=\"66\" rx=\"10\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"335\" y=\"30\" width=\"95\" height=\"66\" rx=\"10\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2.5\"><ellipse cx=\"38\" cy=\"48\" rx=\"10\" ry=\"12\"/><ellipse cx=\"38\" cy=\"78\" rx=\"10\" ry=\"12\"/><ellipse cx=\"68\" cy=\"48\" rx=\"10\" ry=\"12\"/><ellipse cx=\"68\" cy=\"78\" rx=\"10\" ry=\"12\"/><ellipse cx=\"98\" cy=\"48\" rx=\"10\" ry=\"12\"/><ellipse cx=\"98\" cy=\"78\" rx=\"10\" ry=\"12\"/><ellipse cx=\"143\" cy=\"48\" rx=\"10\" ry=\"12\"/><ellipse cx=\"143\" cy=\"78\" rx=\"10\" ry=\"12\"/><ellipse cx=\"173\" cy=\"48\" rx=\"10\" ry=\"12\"/><ellipse cx=\"173\" cy=\"78\" rx=\"10\" ry=\"12\"/><ellipse cx=\"203\" cy=\"48\" rx=\"10\" ry=\"12\"/><ellipse cx=\"203\" cy=\"78\" rx=\"10\" ry=\"12\"/><ellipse cx=\"248\" cy=\"48\" rx=\"10\" ry=\"12\"/><ellipse cx=\"248\" cy=\"78\" rx=\"10\" ry=\"12\"/><ellipse cx=\"278\" cy=\"48\" rx=\"10\" ry=\"12\"/><ellipse cx=\"278\" cy=\"78\" rx=\"10\" ry=\"12\"/><ellipse cx=\"308\" cy=\"48\" rx=\"10\" ry=\"12\"/><ellipse cx=\"308\" cy=\"78\" rx=\"10\" ry=\"12\"/><ellipse cx=\"353\" cy=\"48\" rx=\"10\" ry=\"12\"/><ellipse cx=\"353\" cy=\"78\" rx=\"10\" ry=\"12\"/><ellipse cx=\"383\" cy=\"48\" rx=\"10\" ry=\"12\"/><ellipse cx=\"383\" cy=\"78\" rx=\"10\" ry=\"12\"/><ellipse cx=\"413\" cy=\"48\" rx=\"10\" ry=\"12\"/><ellipse cx=\"413\" cy=\"78\" rx=\"10\" ry=\"12\"/><ellipse cx=\"460\" cy=\"48\" rx=\"10\" ry=\"12\"/><ellipse cx=\"460\" cy=\"78\" rx=\"10\" ry=\"12\"/></g><text x=\"230\" y=\"125\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">4 caixas cheias com 6 ovos cada</text><text x=\"460\" y=\"125\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">sobram</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Nem toda divisão é exata. Quando sobra alguma coisa, o que sobra é o resto, e ele é sempre menor que o divisor. Exemplo: 26 ovos em caixas de 6. Como 4 x 6 = 24, ficam 4 caixas cheias e sobram 2 ovos: 26 ÷ 6 = 4, resto 2. Depois, pense na pergunta: se ela quer saber quantas caixas são precisas para guardar todos os ovos, a resposta é 5, porque os 2 ovos que sobram também precisam de uma caixa."
+  },
+  {
+   "t": "figura",
+   "nome": "k04-mat-42-ovos",
+   "legenda": "Os 26 ovos de Dona Rosa guardados em caixas de 6.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas caixas ficaram cheias?",
+   "alternativas": [
+    "5",
+    "6",
+    "2",
+    "4"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos ovos sobraram fora das caixas?",
+   "linha": true,
+   "resposta": "2 ovos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual conta representa a figura?",
+   "alternativas": [
+    "26 ÷ 4 = 6, resto 2",
+    "26 ÷ 6 = 4, resto 2",
+    "26 - 6 = 20",
+    "6 x 4 = 26"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para guardar todos os 26 ovos, quantas caixas de 6 são necessárias?",
+   "alternativas": [
+    "4",
+    "6",
+    "5",
+    "3"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "30 alunos vão a um passeio em vans de 8 lugares. Quantas vans são necessárias para levar todos?",
+   "linha": true,
+   "resposta": "4 vans (30 ÷ 8 = 3, resto 6; os 6 alunos que sobram precisam de mais uma van)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "45 balas vão ser repartidas igualmente entre 7 crianças. Quantas balas cada uma recebe e quantas sobram?",
+   "linha": true,
+   "resposta": "Cada uma recebe 6 balas e sobram 3."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma fita de 50 cm vai ser cortada em pedaços de 12 cm. Quantos pedaços inteiros saem e quanto sobra?",
+   "alternativas": [
+    "5 pedaços e não sobra nada",
+    "4 pedaços e sobram 12 cm",
+    "3 pedaços e sobram 14 cm",
+    "4 pedaços e sobram 2 cm"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Joana tem 100 figurinhas para colar num álbum com 9 figurinhas por página. Quantas páginas ela consegue completar?",
+   "linha": true,
+   "resposta": "11 páginas (100 ÷ 9 = 11, resto 1)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa festa há 22 convidados e mesas de 4 lugares. Quantas mesas são precisas para todos se sentarem?",
+   "alternativas": [
+    "5",
+    "6",
+    "4",
+    "7"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com R$ 50,00, quantos cadernos de R$ 8,00 dá para comprar? Quanto sobra de troco?",
+   "linha": true,
+   "resposta": "6 cadernos e sobram R$ 2,00."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma biblioteca tem 75 livros para colocar em prateleiras de 12 livros. Quantas prateleiras ficam cheias? Quantos livros ficam na prateleira incompleta?",
+   "linha": true,
+   "resposta": "6 prateleiras cheias e 3 livros na prateleira incompleta."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual conta confere que 26 ÷ 6 = 4, resto 2, está certa?",
+   "alternativas": [
+    "4 + 6 + 2 = 12",
+    "26 x 6 = 156",
+    "4 x 6 + 2 = 26",
+    "6 x 2 + 4 = 16"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa divisão por 6, o resto pode ser 7? Explique.",
+   "linhas": 2,
+   "resposta": "Não. Se sobrassem 7, ainda daria para formar mais um grupo de 6. O resto é sempre menor que o divisor, então na divisão por 6 ele vai de 0 a 5."
+  },
+  {
+   "t": "questao",
+   "enunciado": "58 pessoas vão atravessar um rio em barcos de 6 lugares. Quantas viagens de barco, no mínimo, serão necessárias?",
+   "alternativas": [
+    "10",
+    "9",
+    "8",
+    "11"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente um problema com a conta 38 ÷ 5 em que a resposta certa seja 8, e não 7. Explique por quê.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: 38 pessoas vão de carro, com 5 pessoas em cada carro. São precisos 8 carros, porque 7 carros levam 35 pessoas e as 3 que sobram precisam de mais um carro."
+  }
+ ]
+}

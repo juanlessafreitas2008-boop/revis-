@@ -1,0 +1,162 @@
+{
+ "id": "k01-mat-44",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1º ano",
+ "titulo": "Roleta, dado e saquinho: o que pode sair?",
+ "resumo": "Classificar resultados de jogos de sorte como certos, possíveis ou impossíveis, e perceber o que é mais fácil de sair.",
+ "tipo": "lista",
+ "bncc": [
+  "EF01MA20"
+ ],
+ "desenhos": {
+  "k01-mat-44-roleta": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\"><rect x=\"2\" y=\"2\" width=\"416\" height=\"256\" rx=\"14\" fill=\"#fff8ef\"/><path d=\"M130 130 L91.7 37.6 A100 100 0 0 1 168.3 37.6 Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"130\" y=\"70\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">AZ</text><path d=\"M130 130 L168.3 37.6 A100 100 0 0 1 222.4 91.7 Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"175.3\" y=\"88.7\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">AZ</text><path d=\"M130 130 L222.4 91.7 A100 100 0 0 1 222.4 168.3 Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"194\" y=\"134\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">AZ</text><path d=\"M130 130 L222.4 168.3 A100 100 0 0 1 168.3 222.4 Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"175.3\" y=\"179.3\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">AZ</text><path d=\"M130 130 L168.3 222.4 A100 100 0 0 1 91.7 222.4 Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"130\" y=\"198\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">AM</text><path d=\"M130 130 L91.7 222.4 A100 100 0 0 1 37.6 168.3 Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"84.7\" y=\"179.3\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">AM</text><path d=\"M130 130 L37.6 168.3 A100 100 0 0 1 37.6 91.7 Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"66\" y=\"134\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">VE</text><path d=\"M130 130 L37.6 91.7 A100 100 0 0 1 91.7 37.6 Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"84.7\" y=\"88.7\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">VE</text><polygon points=\"122,130 138,130 130,60\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"130\" cy=\"130\" r=\"8\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><rect x=\"270\" y=\"70\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"300\" y=\"87\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">AZ = AZUL</text><rect x=\"270\" y=\"104\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"300\" y=\"121\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">AM = AMARELO</text><rect x=\"270\" y=\"138\" width=\"22\" height=\"22\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"300\" y=\"155\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">VE = VERDE</text></svg>",
+  "k01-mat-44-saco": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 190\"><rect x=\"2\" y=\"2\" width=\"196\" height=\"186\" rx=\"14\" fill=\"#fff8ef\"/><path d=\"M40 60 Q20 150 60 170 L140 170 Q180 150 160 60 Z\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 60 Q100 40 160 60\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"70\" y1=\"50\" x2=\"130\" y2=\"50\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"70\" cy=\"100\" r=\"14\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"96\" r=\"14\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"100\" r=\"14\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"78\" cy=\"138\" r=\"14\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"108\" cy=\"140\" r=\"14\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"136\" cy=\"134\" r=\"14\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Em jogos de SORTE, não sabemos o que vai sair. Mas dá para pensar: o que sai COM CERTEZA, o que TALVEZ saia e o que é IMPOSSÍVEL sair. Exemplo: um dado comum tem os números de 1 a 6. Sair o 4 TALVEZ aconteça. Sair o 9 é IMPOSSÍVEL, porque o dado não tem o 9."
+  },
+  {
+   "t": "figura",
+   "nome": "k01-mat-44-roleta",
+   "legenda": "Roleta com 8 partes iguais: 4 azuis, 2 amarelas e 2 verdes.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Girando a roleta, ela pode parar no AZUL?",
+   "alternativas": [
+    "Talvez: pode parar ou não.",
+    "É impossível.",
+    "Com certeza vai parar."
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "A roleta pode parar no VERMELHO?",
+   "alternativas": [
+    "Talvez.",
+    "Com certeza.",
+    "É impossível, porque a roleta não tem vermelho."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas partes azuis tem a roleta?",
+   "linha": true,
+   "resposta": "4 partes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual cor é MAIS FÁCIL de sair na roleta?",
+   "alternativas": [
+    "Amarelo",
+    "Verde",
+    "Azul"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas partes amarelas e verdes há juntas?",
+   "linha": true,
+   "resposta": "4 partes (2 + 2 = 4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual cor tem a MESMA chance de sair que o amarelo?",
+   "linha": true,
+   "resposta": "O VERDE: as duas cores têm 2 partes."
+  },
+  {
+   "t": "figura",
+   "nome": "k01-mat-44-saco",
+   "legenda": "Um saquinho com bolas, todas cor-de-rosa."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas bolas há no saquinho?",
+   "linha": true,
+   "resposta": "6 bolas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Tirando uma bola do saquinho sem olhar, ela vai ser cor-de-rosa:",
+   "alternativas": [
+    "Talvez.",
+    "Com certeza.",
+    "É impossível."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Jogando um dado comum, sair o número 6:",
+   "alternativas": [
+    "Talvez aconteça.",
+    "É impossível.",
+    "Acontece com certeza."
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Jogando um dado comum, sair um número MENOR que 7:",
+   "alternativas": [
+    "Talvez.",
+    "É impossível.",
+    "Com certeza."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Jogando um dado comum, sair o zero:",
+   "alternativas": [
+    "Talvez.",
+    "É impossível.",
+    "Com certeza."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva um número que é IMPOSSÍVEL sair em um dado comum.",
+   "linha": true,
+   "resposta": "Exemplos: 0, 7, 8 ou 10."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marque o que vai acontecer COM CERTEZA.",
+   "itens": [
+    "Depois da segunda-feira vem a terça-feira",
+    "Vai chover amanhã",
+    "Um elefante vai entrar voando na sala",
+    "A roleta do desenho vai parar no azul"
+   ],
+   "resposta": "Só: depois da segunda-feira vem a terça-feira."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana quer que a roleta pare no AZUL com certeza. O que ela pode fazer?",
+   "alternativas": [
+    "Pintar mais uma parte de verde.",
+    "Pintar todas as partes de azul.",
+    "Girar a roleta mais forte."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente uma coisa que é IMPOSSÍVEL acontecer na sua escola.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: um peixe dar a aula de Matemática."
+  }
+ ]
+}

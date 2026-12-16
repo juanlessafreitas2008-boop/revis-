@@ -1,0 +1,140 @@
+{
+ "id": "k01-mat-43",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1º ano",
+ "titulo": "Comparar: quantos a mais, quantos a menos?",
+ "resumo": "Comparar duas quantidades formando pares, contando para frente ou subtraindo, e dizer quantos a mais ou a menos.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF01MA03",
+  "EF01MA05"
+ ],
+ "desenhos": {
+  "k01-mat-43-pares": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 170\"><rect x=\"2\" y=\"2\" width=\"476\" height=\"166\" rx=\"14\" fill=\"#fff8ef\"/><line x1=\"40\" y1=\"58\" x2=\"40\" y2=\"112\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"96\" y1=\"58\" x2=\"96\" y2=\"112\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"152\" y1=\"58\" x2=\"152\" y2=\"112\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"208\" y1=\"58\" x2=\"208\" y2=\"112\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"264\" y1=\"58\" x2=\"264\" y2=\"112\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"40\" cy=\"40\" r=\"18\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"96\" cy=\"40\" r=\"18\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"40\" r=\"18\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"208\" cy=\"40\" r=\"18\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"264\" cy=\"40\" r=\"18\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"320\" cy=\"40\" r=\"18\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"376\" cy=\"40\" r=\"18\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"432\" cy=\"40\" r=\"18\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"40\" cy=\"130\" r=\"18\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"96\" cy=\"130\" r=\"18\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"130\" r=\"18\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"208\" cy=\"130\" r=\"18\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"264\" cy=\"130\" r=\"18\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"292\" y=\"12\" width=\"168\" height=\"56\" rx=\"12\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"376\" y=\"92\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">SOBRAM 3</text></svg>",
+  "k01-mat-43-torres": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 275\"><rect x=\"2\" y=\"2\" width=\"256\" height=\"271\" rx=\"14\" fill=\"#fff8ef\"/><line x1=\"20\" y1=\"240\" x2=\"240\" y2=\"240\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"50\" y=\"218\" width=\"60\" height=\"22\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"50\" y=\"196\" width=\"60\" height=\"22\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"50\" y=\"174\" width=\"60\" height=\"22\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"50\" y=\"152\" width=\"60\" height=\"22\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"50\" y=\"130\" width=\"60\" height=\"22\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"50\" y=\"108\" width=\"60\" height=\"22\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"50\" y=\"86\" width=\"60\" height=\"22\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"50\" y=\"64\" width=\"60\" height=\"22\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"50\" y=\"42\" width=\"60\" height=\"22\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"80\" y=\"262\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">ANA</text><rect x=\"150\" y=\"218\" width=\"60\" height=\"22\" rx=\"3\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"150\" y=\"196\" width=\"60\" height=\"22\" rx=\"3\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"150\" y=\"174\" width=\"60\" height=\"22\" rx=\"3\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"150\" y=\"152\" width=\"60\" height=\"22\" rx=\"3\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"150\" y=\"130\" width=\"60\" height=\"22\" rx=\"3\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"180\" y=\"262\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">LEO</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para COMPARAR duas quantidades, podemos FORMAR PARES: ligamos um de um grupo com um do outro grupo. O que SOBRA sem par mostra QUANTOS A MAIS um grupo tem. Exemplo: 8 bolas azuis e 5 bolas vermelhas. Formamos 5 pares e sobram 3 bolas azuis. Então há 3 bolas azuis a mais. A conta é 8 - 5 = 3."
+  },
+  {
+   "t": "figura",
+   "nome": "k01-mat-43-pares",
+   "legenda": "Cada bola vermelha ligada a uma bola azul. Sobram 3 azuis sem par.",
+   "grande": true
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Três jeitos de comparar"
+  },
+  {
+   "t": "lista",
+   "titulo": "Jeitos de comparar 8 e 5",
+   "itens": [
+    "FORMAR PARES: ligar um com um e ver o que sobra.",
+    "CONTAR PARA FRENTE: do 5 até o 8 são 3 pulinhos: 6, 7, 8.",
+    "SUBTRAIR: 8 - 5 = 3."
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "A mais e a menos"
+  },
+  {
+   "t": "texto",
+   "titulo": "Olhando dos dois lados",
+   "paragrafos": [
+    "Se o grupo azul tem 3 A MAIS que o vermelho, então o grupo vermelho tem 3 A MENOS que o azul. A diferença é a mesma, só muda o lado de onde olhamos."
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k01-mat-43-torres",
+   "legenda": "A torre de Ana e a torre de Leo, feitas com cubos iguais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No primeiro desenho, quantos pares foram formados?",
+   "alternativas": [
+    "3",
+    "5",
+    "8"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas bolas azuis ficaram sem par?",
+   "alternativas": [
+    "5",
+    "2",
+    "3"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Conte os cubos: quantos cubos tem a torre de Ana? E a de Leo?",
+   "linha": true,
+   "resposta": "Ana tem 9 cubos e Leo tem 5 cubos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos cubos a torre de Ana tem a mais que a de Leo?",
+   "linha": true,
+   "resposta": "4 cubos (9 - 5 = 4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A torre de Leo tem quantos cubos a MENOS que a de Ana?",
+   "alternativas": [
+    "5",
+    "4",
+    "14"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos cubos Leo precisa colocar para a torre dele ficar da altura da torre de Ana?",
+   "alternativas": [
+    "9",
+    "5",
+    "4"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um vaso há 12 flores amarelas e 7 flores brancas. Quantas flores amarelas há a mais?",
+   "linha": true,
+   "resposta": "5 flores (12 - 7 = 5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Bruno tem 15 figurinhas e Teca tem 20. Quem tem menos? Quantas a menos?",
+   "linha": true,
+   "resposta": "Bruno, com 5 figurinhas a menos (20 - 15 = 5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na turma há 14 meninas e 11 meninos. Qual frase está certa?",
+   "alternativas": [
+    "Há 3 meninas a mais que meninos.",
+    "Há 3 meninos a mais que meninas.",
+    "Há 25 meninas a mais."
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa tem 10 carrinhos e 6 bonecas. Compare as quantidades e diga quantos a mais.",
+   "linhas": 2,
+   "resposta": "Há 4 carrinhos a mais que bonecas (10 - 6 = 4). Também dá para dizer: há 4 bonecas a menos."
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "id": "k04-mat-37",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "A balança em equilíbrio",
+ "resumo": "Usar a balança de pratos para entender igualdades e descobrir o número que falta numa conta.",
+ "tipo": "lista",
+ "bncc": [
+  "EF04MA14",
+  "EF04MA15"
+ ],
+ "desenhos": {
+  "k04-mat-37-equilibrio": "<svg viewBox=\"0 0 460 265\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"456\" height=\"261\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"230,210 200,250 260,250\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"230\" y1=\"210\" x2=\"230\" y2=\"70\" stroke=\"#16213f\" stroke-width=\"4\"/><line x1=\"80\" y1=\"70\" x2=\"380\" y2=\"70\" stroke=\"#16213f\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"230\" cy=\"70\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"110\" y1=\"70\" x2=\"60\" y2=\"150\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"110\" y1=\"70\" x2=\"160\" y2=\"150\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M45 150 h130 q-10 22 -65 22 q-55 0 -65 -22 z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"350\" y1=\"70\" x2=\"300\" y2=\"150\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"350\" y1=\"70\" x2=\"400\" y2=\"150\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M285 150 h130 q-10 22 -65 22 q-55 0 -65 -22 z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"60.0,120 100.0,120 108.0,150 52.0,150\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"80.0\" y=\"140\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">6 kg</text><polygon points=\"120.0,120 160.0,120 168.0,150 112.0,150\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"140.0\" y=\"140\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2 kg</text><polygon points=\"330.0,120 370.0,120 378.0,150 322.0,150\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"350.0\" y=\"140\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">8 kg</text></svg>",
+  "k04-mat-37-caixa": "<svg viewBox=\"0 0 460 265\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"456\" height=\"261\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"230,210 200,250 260,250\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"230\" y1=\"210\" x2=\"230\" y2=\"70\" stroke=\"#16213f\" stroke-width=\"4\"/><line x1=\"80\" y1=\"70\" x2=\"380\" y2=\"70\" stroke=\"#16213f\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"230\" cy=\"70\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"110\" y1=\"70\" x2=\"60\" y2=\"150\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"110\" y1=\"70\" x2=\"160\" y2=\"150\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M45 150 h130 q-10 22 -65 22 q-55 0 -65 -22 z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"350\" y1=\"70\" x2=\"300\" y2=\"150\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"350\" y1=\"70\" x2=\"400\" y2=\"150\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M285 150 h130 q-10 22 -65 22 q-55 0 -65 -22 z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"60.0,120 100.0,120 108.0,150 52.0,150\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"80.0\" y=\"140\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">?</text><polygon points=\"120.0,120 160.0,120 168.0,150 112.0,150\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"140.0\" y=\"140\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">5 kg</text><polygon points=\"330.0,120 370.0,120 378.0,150 322.0,150\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"350.0\" y=\"140\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">12 kg</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma balança de pratos fica equilibrada quando os dois pratos têm o mesmo peso. Ela funciona como o sinal de igual (=). Se colocarmos ou tirarmos o mesmo peso dos dois pratos, ela continua equilibrada. Exemplo: 6 + 2 = 8. Somando 3 dos dois lados: 6 + 2 + 3 = 8 + 3, e os dois lados dão 11. A balança também ajuda a achar um número escondido: se ? + 4 = 10, então ? = 10 - 4 = 6."
+  },
+  {
+   "t": "figura",
+   "nome": "k04-mat-37-equilibrio",
+   "legenda": "Balança 1: equilibrada, com 6 kg e 2 kg de um lado e 8 kg do outro.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual igualdade a balança 1 representa?",
+   "alternativas": [
+    "6 = 8",
+    "6 + 8 = 2",
+    "6 + 2 = 8",
+    "2 + 8 = 6"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se colocarmos 3 kg em cada prato da balança 1, o que acontece?",
+   "alternativas": [
+    "Continua equilibrada, os dois lados ficam com 11 kg",
+    "O prato da esquerda desce",
+    "O prato da direita desce",
+    "Continua equilibrada, os dois lados ficam com 8 kg"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "E se tirarmos o peso de 2 kg só do prato da esquerda da balança 1? Explique o que acontece.",
+   "linhas": 2,
+   "resposta": "A balança deixa de ficar equilibrada: a esquerda fica com 6 kg e a direita com 8 kg, então o prato da direita desce, porque fica mais pesado."
+  },
+  {
+   "t": "figura",
+   "nome": "k04-mat-37-caixa",
+   "legenda": "Balança 2: equilibrada, com uma caixa de peso desconhecido e 5 kg de um lado e 12 kg do outro.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na balança 2, quanto pesa a caixa?",
+   "alternativas": [
+    "17 kg",
+    "5 kg",
+    "7 kg",
+    "12 kg"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descubra o número escondido: ? + 15 = 40",
+   "linha": true,
+   "resposta": "25"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descubra o número escondido: 48 - ? = 30",
+   "linha": true,
+   "resposta": "18"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descubra o número escondido: 6 x ? = 42",
+   "alternativas": [
+    "6",
+    "36",
+    "48",
+    "7"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descubra o número escondido: ? ÷ 4 = 9",
+   "linha": true,
+   "resposta": "36"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sabemos que 25 + 10 = 35. Somando 5 dos dois lados, ficamos com 25 + 10 + 5 = 35 + 5. Quanto dá cada lado?",
+   "linha": true,
+   "resposta": "Os dois lados dão 40."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sabemos que 50 = 30 + 20. Tirando 10 dos dois lados, qual igualdade continua verdadeira?",
+   "alternativas": [
+    "50 - 10 = 30 + 20 - 10",
+    "50 - 10 = 30 + 20",
+    "50 = 30 + 20 - 10",
+    "50 - 10 = 30 + 10 + 20"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Três caixas iguais, juntas, equilibram um peso de 27 kg. Quanto pesa cada caixa?",
+   "linha": true,
+   "resposta": "9 kg (27 ÷ 3)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descubra o número escondido: 12 + ? = 20 + 5",
+   "alternativas": [
+    "25",
+    "8",
+    "17",
+    "13"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descubra o número escondido: 100 - 40 = 70 - ?",
+   "linha": true,
+   "resposta": "10 (os dois lados dão 60)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descubra o número escondido: ? x 8 = 4 x 10",
+   "alternativas": [
+    "5",
+    "4",
+    "10",
+    "32"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente uma balança equilibrada com um peso escondido (?) e escreva a igualdade. Depois diga quanto vale o peso escondido.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: ? + 9 kg de um lado e 20 kg do outro; ? + 9 = 20, então ? = 11 kg."
+  }
+ ]
+}

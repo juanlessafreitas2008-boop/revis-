@@ -1,0 +1,146 @@
+{
+ "id": "k02-mat-43",
+ "colecao": "Kit de atividades",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2º ano",
+ "titulo": "Compras na cantina: preço e troco",
+ "resumo": "Somar preços, pagar com cédulas e moedas do real e calcular o troco em situações de compra.",
+ "tipo": "lista",
+ "bncc": [
+  "EF02MA20",
+  "EF02MA06"
+ ],
+ "desenhos": {
+  "k02-mat-43-cantina": "<svg viewBox=\"0 0 600 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"596\" height=\"316\" rx=\"14\" fill=\"#fff8ef\" stroke=\"none\"/><rect x=\"20\" y=\"14\" width=\"330\" height=\"262\" rx=\"16\" fill=\"#3f5a4a\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"185\" y=\"48\" font-family=\"Arial\" font-size=\"18\" text-anchor=\"middle\" fill=\"#ffffff\" font-weight=\"bold\">CANTINA</text><text x=\"44\" y=\"84\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"start\" fill=\"#ffffff\">Suco</text><text x=\"326\" y=\"84\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"end\" fill=\"#f6c86e\" font-weight=\"bold\">R$ 4,00</text><text x=\"44\" y=\"124\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"start\" fill=\"#ffffff\">Pão de queijo</text><text x=\"326\" y=\"124\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"end\" fill=\"#f6c86e\" font-weight=\"bold\">R$ 3,00</text><text x=\"44\" y=\"164\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"start\" fill=\"#ffffff\">Fruta</text><text x=\"326\" y=\"164\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"end\" fill=\"#f6c86e\" font-weight=\"bold\">R$ 2,00</text><text x=\"44\" y=\"204\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"start\" fill=\"#ffffff\">Pipoca</text><text x=\"326\" y=\"204\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"end\" fill=\"#f6c86e\" font-weight=\"bold\">R$ 5,00</text><text x=\"44\" y=\"244\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"start\" fill=\"#ffffff\">Bolo</text><text x=\"326\" y=\"244\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"end\" fill=\"#f6c86e\" font-weight=\"bold\">R$ 6,00</text><rect x=\"400\" y=\"14\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"410\" y=\"24\" width=\"130\" height=\"50\" rx=\"6\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"475\" y=\"58\" font-family=\"Arial\" font-size=\"18\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">R$ 10</text><rect x=\"400\" y=\"92\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"410\" y=\"102\" width=\"130\" height=\"50\" rx=\"6\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"475\" y=\"136\" font-family=\"Arial\" font-size=\"18\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">R$ 5</text><rect x=\"400\" y=\"170\" width=\"150\" height=\"70\" rx=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"410\" y=\"180\" width=\"130\" height=\"50\" rx=\"6\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"475\" y=\"214\" font-family=\"Arial\" font-size=\"18\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">R$ 2</text><circle cx=\"445\" cy=\"284\" r=\"24\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"445\" cy=\"284\" r=\"17\" fill=\"#e9d8a6\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"445\" y=\"289\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">R$ 1</text><circle cx=\"505\" cy=\"284\" r=\"24\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"505\" cy=\"284\" r=\"17\" fill=\"#e9d8a6\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"505\" y=\"289\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">R$ 1</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para fazer uma compra, primeiro SOMAMOS os preços do que vamos levar. Depois vemos quanto vamos ENTREGAR. Se entregamos mais do que o total, recebemos TROCO: o troco é o que demos menos o total. Exemplo: um suco de R$ 4,00 e um pão de queijo de R$ 3,00 custam R$ 7,00. Pagando com uma cédula de R$ 10,00, o troco é 10 - 7 = R$ 3,00. Também podemos trocar valores: uma cédula de R$ 10,00 vale o mesmo que duas de R$ 5,00."
+  },
+  {
+   "t": "figura",
+   "nome": "k02-mat-43-cantina",
+   "legenda": "O quadro de preços da cantina e algumas cédulas e moedas do real.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto custa o suco na cantina?",
+   "linha": true,
+   "resposta": "R$ 4,00"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o lanche mais caro da cantina?",
+   "alternativas": [
+    "A pipoca",
+    "O suco",
+    "O bolo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto custam, juntos, um suco e um pão de queijo?",
+   "linha": true,
+   "resposta": "R$ 7,00"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Theo comprou um suco e um pão de queijo e pagou com uma cédula de R$ 10,00. Qual foi o troco?",
+   "alternativas": [
+    "R$ 7,00",
+    "R$ 3,00",
+    "R$ 17,00",
+    "R$ 2,00"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto custam duas frutas?",
+   "linha": true,
+   "resposta": "R$ 4,00 (2 + 2 = 4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Clara tem R$ 5,00. Qual lanche ela pode comprar gastando todo o dinheiro, sem faltar nada?",
+   "alternativas": [
+    "Um bolo",
+    "Um suco e um pão de queijo",
+    "Uma pipoca"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Davi comprou um bolo e pagou com uma cédula de R$ 20,00. Qual foi o troco?",
+   "linha": true,
+   "resposta": "R$ 14,00 (20 - 6 = 14)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas moedas de R$ 1,00 são precisas para pagar o bolo, sem troco?",
+   "linha": true,
+   "resposta": "6 moedas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma cédula de R$ 10,00 vale o mesmo que quantas cédulas de R$ 2,00?",
+   "alternativas": [
+    "5",
+    "2",
+    "10",
+    "4"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Maria tem 2 cédulas de R$ 5,00. Quanto dinheiro ela tem?",
+   "linha": true,
+   "resposta": "R$ 10,00"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com R$ 10,00, dá para comprar uma pipoca e um bolo?",
+   "alternativas": [
+    "Sim, e sobra R$ 1,00",
+    "Sim, sem sobrar nada",
+    "Não, faltaria R$ 1,00"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "R$ 1,00 vale o mesmo que quantas moedas de 50 centavos?",
+   "alternativas": [
+    "5",
+    "2",
+    "10"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como pagar exatamente R$ 15,00 usando só duas cédulas?",
+   "linha": true,
+   "resposta": "Uma cédula de R$ 10,00 e uma de R$ 5,00."
+  },
+  {
+   "t": "questao",
+   "enunciado": "João quer um suco, uma fruta e um pão de queijo. Ele tem R$ 10,00. Quanto vai gastar e quanto vai sobrar?",
+   "linha": true,
+   "resposta": "Vai gastar R$ 9,00 (4 + 2 + 3) e vai sobrar R$ 1,00."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Você tem R$ 12,00. Escolha o que comprar na cantina, calcule o total e o troco.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: bolo e pipoca custam R$ 11,00; o troco é R$ 1,00."
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "id": "k04-mat-39",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Planificações: abrindo e fechando caixas",
+ "resumo": "Relacionar cubos, prismas e pirâmides com suas planificações e contar faces, vértices e arestas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF04MA17"
+ ],
+ "desenhos": {
+  "k04-mat-39-cubo": "<svg viewBox=\"0 0 240 165\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"236\" height=\"161\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"74\" y=\"15\" width=\"44\" height=\"44\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"30\" y=\"59\" width=\"44\" height=\"44\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"74\" y=\"59\" width=\"44\" height=\"44\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"118\" y=\"59\" width=\"44\" height=\"44\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"162\" y=\"59\" width=\"44\" height=\"44\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"74\" y=\"103\" width=\"44\" height=\"44\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+  "k04-mat-39-moldes": "<svg viewBox=\"0 0 440 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"436\" height=\"236\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"85.0\" y=\"85.0\" width=\"50\" height=\"50\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"85.0,85.0 135.0,85.0 110,40.0\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"85.0,135.0 135.0,135.0 110,180.0\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"85.0,85.0 85.0,135.0 40.0,110\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"135.0,85.0 135.0,135.0 180.0,110\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"110\" y=\"225\" font-family=\"Arial\" font-size=\"18\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A</text><rect x=\"260\" y=\"50\" width=\"50\" height=\"110\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"310\" y=\"50\" width=\"50\" height=\"110\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"360\" y=\"50\" width=\"50\" height=\"110\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"310,50 360,50 335.0,7\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"310,160 360,160 335.0,203\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"335.0\" y=\"225\" font-family=\"Arial\" font-size=\"18\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">B</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Planificar uma caixa é abrir a caixa e deixar todas as faces deitadas na mesa, sem perder nenhuma. Cada parte do molde é uma face do sólido. Exemplo: o molde do cubo tem 6 quadrados iguais. Dobrando nas linhas e juntando as bordas, ele fecha e vira um cubo. Nos prismas há duas bases iguais e faces retangulares dos lados. Nas pirâmides há uma só base, e as faces dos lados são triângulos que se encontram numa ponta."
+  },
+  {
+   "t": "figura",
+   "nome": "k04-mat-39-cubo",
+   "legenda": "Um molde que forma um sólido quando dobrado."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dobrando o molde acima, que sólido se forma?",
+   "alternativas": [
+    "Cubo",
+    "Pirâmide",
+    "Cilindro",
+    "Prisma de base triangular"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas faces tem o sólido formado por esse molde?",
+   "linha": true,
+   "resposta": "6 faces"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que forma têm as faces do cubo?",
+   "alternativas": [
+    "Triângulos",
+    "Círculos",
+    "Pentágonos",
+    "Quadrados"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "figura",
+   "nome": "k04-mat-39-moldes",
+   "legenda": "Dois moldes: A e B.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que sólido se forma com o molde A?",
+   "alternativas": [
+    "Cubo",
+    "Prisma de base quadrada",
+    "Pirâmide de base quadrada",
+    "Pirâmide de base triangular"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas faces triangulares tem o molde A?",
+   "linha": true,
+   "resposta": "4 faces triangulares"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que sólido se forma com o molde B?",
+   "alternativas": [
+    "Pirâmide de base triangular",
+    "Cubo",
+    "Pirâmide de base quadrada",
+    "Prisma de base triangular"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas faces tem o sólido formado pelo molde B? Quais são elas?",
+   "linha": true,
+   "resposta": "5 faces: 2 triângulos (as bases) e 3 retângulos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa de sapato fechada lembra qual sólido?",
+   "alternativas": [
+    "Pirâmide de base quadrada",
+    "Cubo",
+    "Prisma de base retangular (paralelepípedo)",
+    "Prisma de base triangular"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos retângulos tem o molde de uma caixa de sapato fechada?",
+   "linha": true,
+   "resposta": "6 retângulos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas faces tem uma pirâmide de base triangular?",
+   "alternativas": [
+    "4",
+    "3",
+    "5",
+    "6"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos vértices (pontas) tem um cubo?",
+   "linha": true,
+   "resposta": "8 vértices"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas arestas tem um cubo?",
+   "alternativas": [
+    "8",
+    "12",
+    "6",
+    "10"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pirâmide tem a base com 5 lados. Quantas faces triangulares ela tem? E quantas faces ao todo?",
+   "linha": true,
+   "resposta": "5 faces triangulares e 6 faces ao todo (5 triângulos + 1 base)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique uma diferença entre um prisma e uma pirâmide.",
+   "linhas": 2,
+   "resposta": "O prisma tem duas bases iguais e faces laterais retangulares. A pirâmide tem uma só base, e suas faces laterais são triângulos que se encontram num ponto."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Seis quadrados iguais colados todos em uma fila só formam um molde de cubo? Explique.",
+   "linhas": 2,
+   "resposta": "Não. Ao dobrar, os quadrados das pontas ficam um por cima do outro e sobram dois lados abertos, então o cubo não fecha."
+  }
+ ]
+}

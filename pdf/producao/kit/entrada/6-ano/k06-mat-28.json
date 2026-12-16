@@ -1,0 +1,173 @@
+{
+ "id": "k06-mat-28",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Planificações: abrir e montar sólidos",
+ "resumo": "Relacionar prismas, pirâmides e outros sólidos às suas planificações, contando faces e reconhecendo os polígonos de cada uma.",
+ "tipo": "lista",
+ "bncc": [
+  "EF06MA17"
+ ],
+ "desenhos": {
+  "k06-mat-28-planificacoes": "<svg viewBox=\"0 0 320 142\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"316\" height=\"138\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"40\" y=\"20\" width=\"22\" height=\"22\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"40\" y=\"42\" width=\"22\" height=\"22\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"40\" y=\"64\" width=\"22\" height=\"22\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"40\" y=\"86\" width=\"22\" height=\"22\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"18\" y=\"42\" width=\"22\" height=\"22\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"62\" y=\"42\" width=\"22\" height=\"22\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"150\" y=\"52\" width=\"30\" height=\"30\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"150,52 180,52 165.0,26\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"150,82 180,82 165.0,108\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"150,52 150,82 124,67.0\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"180,52 180,82 206,67.0\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"230\" y=\"34\" width=\"24\" height=\"50\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"254\" y=\"34\" width=\"24\" height=\"50\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"278\" y=\"34\" width=\"24\" height=\"50\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"254,34 278,34 266.0,13.2\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"254,84 278,84 266.0,104.8\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"51\" y=\"132\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1</text><text x=\"165\" y=\"132\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2</text><text x=\"266\" y=\"132\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">3</text></svg>",
+  "k06-mat-28-cubo": "<svg viewBox=\"0 0 230 100\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"226\" height=\"96\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"30\" y=\"30\" width=\"20\" height=\"20\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"50\" y=\"30\" width=\"20\" height=\"20\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"70\" y=\"30\" width=\"20\" height=\"20\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"90\" y=\"30\" width=\"20\" height=\"20\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"50\" y=\"10\" width=\"20\" height=\"20\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"70\" y=\"50\" width=\"20\" height=\"20\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"150\" y=\"20\" width=\"20\" height=\"20\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"150\" y=\"40\" width=\"20\" height=\"20\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"170\" y=\"20\" width=\"20\" height=\"20\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"170\" y=\"40\" width=\"20\" height=\"20\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"190\" y=\"20\" width=\"20\" height=\"20\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"190\" y=\"40\" width=\"20\" height=\"20\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"70\" y=\"92\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A</text><text x=\"180\" y=\"92\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">B</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Planificar um sólido é \"abrir\" a sua superfície e deitá-la sobre o plano, como quando desmontamos uma caixa de papelão. Cada face do sólido aparece como um polígono na planificação. Um prisma tem duas bases iguais e faces laterais retangulares; uma pirâmide tem uma base e faces laterais triangulares que se encontram no topo. Exemplo: a planificação de um cubo tem 6 quadrados iguais, e a de uma pirâmide de base quadrada tem 1 quadrado e 4 triângulos."
+  },
+  {
+   "t": "figura",
+   "nome": "k06-mat-28-planificacoes",
+   "legenda": "Três planificações. Cada uma, dobrada nas linhas, monta um sólido.",
+   "grande": true
+  },
+  {
+   "t": "tabela",
+   "titulo": "Prisma ou pirâmide?",
+   "cab": [
+    "Sólido",
+    "Bases",
+    "Faces laterais"
+   ],
+   "linhas": [
+    [
+     "Prisma",
+     "2 polígonos iguais",
+     "Retângulos, um para cada lado da base"
+    ],
+    [
+     "Pirâmide",
+     "1 polígono",
+     "Triângulos, um para cada lado da base"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que sólido a planificação 1 forma?",
+   "alternativas": [
+    "Pirâmide de base quadrada",
+    "Cubo",
+    "Prisma de base triangular",
+    "Cilindro"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que sólido a planificação 2 forma?",
+   "alternativas": [
+    "Pirâmide de base quadrada",
+    "Cubo",
+    "Prisma de base quadrada",
+    "Cone"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que sólido a planificação 3 forma?",
+   "linha": true,
+   "resposta": "Um prisma de base triangular."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas faces tem o sólido da planificação 3? Quais são elas?",
+   "linha": true,
+   "resposta": "5 faces: 2 triângulos (as bases) e 3 retângulos (as faces laterais)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na planificação de uma pirâmide de base hexagonal, quantos triângulos aparecem?",
+   "alternativas": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas faces tem um prisma de base pentagonal?",
+   "alternativas": [
+    "5",
+    "6",
+    "10",
+    "7"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa de sapato tem a forma de um bloco retangular. Quantos retângulos aparecem na sua planificação?",
+   "linha": true,
+   "resposta": "6 retângulos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe as figuras A e B, formadas por 6 quadrados iguais. Qual delas pode ser dobrada para montar um cubo?",
+   "alternativas": [
+    "Só a A",
+    "Só a B",
+    "As duas",
+    "Nenhuma"
+   ],
+   "correta": 0,
+   "fig": "k06-mat-28-cubo"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que a figura B não monta um cubo.",
+   "linhas": 2,
+   "resposta": "Porque, ao dobrar os quadrados, alguns ficam um por cima do outro e sobra um lado aberto: os 6 quadrados não conseguem formar as 6 faces diferentes do cubo.",
+   "fig": "k06-mat-28-cubo"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A pirâmide de base triangular tem quantas faces? Que forma elas têm?",
+   "linha": true,
+   "resposta": "4 faces, todas triangulares."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um cubo tem aresta de 3 cm. Qual é a área de toda a sua planificação?",
+   "linha": true,
+   "resposta": "54 cm² (6 quadrados de 9 cm²)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa tem 5 cm de comprimento, 3 cm de largura e 2 cm de altura. Quantos centímetros quadrados de papelão tem a sua planificação, sem contar as abas de colar?",
+   "linha": true,
+   "resposta": "62 cm² (2 × 15 + 2 × 10 + 2 × 6)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A planificação de uma lata cilíndrica é formada por:",
+   "alternativas": [
+    "2 retângulos e 1 círculo",
+    "1 círculo e 1 triângulo",
+    "2 círculos e 1 retângulo",
+    "3 círculos"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um prisma tem 8 faces ao todo. Que polígono é a sua base?",
+   "linha": true,
+   "resposta": "Hexágono (2 bases + 6 faces laterais = 8)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique a diferença entre a planificação de um prisma e a de uma pirâmide que têm a mesma base.",
+   "linhas": 3,
+   "resposta": "A do prisma tem duas bases iguais e retângulos nas laterais; a da pirâmide tem uma só base e triângulos nas laterais, que se encontram num vértice."
+  }
+ ]
+}

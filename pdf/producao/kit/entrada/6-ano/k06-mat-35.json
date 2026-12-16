@@ -1,0 +1,180 @@
+{
+ "id": "k06-mat-35",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Fração como divisão: repartir em partes iguais",
+ "resumo": "Entender a fração como resultado de uma divisão e escrever o mesmo número como divisão, fração, número misto e decimal.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF06MA07",
+  "EF06MA08"
+ ],
+ "desenhos": {
+  "k06-mat-35-pizzas": "<svg viewBox=\"0 0 350 160\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"346\" height=\"156\" rx=\"14\" fill=\"#fff8ef\"/><path d=\"M70,76 L70.0,24.0 A52,52 0 0 1 115.0,102.0 Z\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M70,76 L115.0,102.0 A52,52 0 0 1 25.0,102.0 Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M70,76 L25.0,102.0 A52,52 0 0 1 70.0,24.0 Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"70\" y=\"148\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">pizza 1</text><path d=\"M200,76 L200.0,24.0 A52,52 0 0 1 245.0,102.0 Z\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M200,76 L245.0,102.0 A52,52 0 0 1 155.0,102.0 Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M200,76 L155.0,102.0 A52,52 0 0 1 200.0,24.0 Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"200\" y=\"148\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">pizza 2</text><rect x=\"278\" y=\"38\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"304\" y=\"52\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\">Ana</text><rect x=\"278\" y=\"66\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"304\" y=\"80\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\">Beto</text><rect x=\"278\" y=\"94\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"304\" y=\"108\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\">Caio</text></svg>",
+  "k06-mat-35-barras": "<svg viewBox=\"0 0 330 130\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"326\" height=\"126\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"20\" y=\"14\" width=\"40\" height=\"16\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"60\" y=\"14\" width=\"40\" height=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"100\" y=\"14\" width=\"40\" height=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"140\" y=\"14\" width=\"40\" height=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"20\" y=\"14\" width=\"160\" height=\"16\" rx=\"3\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"20\" y=\"36\" width=\"40\" height=\"16\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"60\" y=\"36\" width=\"40\" height=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"100\" y=\"36\" width=\"40\" height=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"140\" y=\"36\" width=\"40\" height=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"20\" y=\"36\" width=\"160\" height=\"16\" rx=\"3\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"20\" y=\"58\" width=\"40\" height=\"16\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"60\" y=\"58\" width=\"40\" height=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"100\" y=\"58\" width=\"40\" height=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"140\" y=\"58\" width=\"40\" height=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"20\" y=\"58\" width=\"160\" height=\"16\" rx=\"3\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"20\" y=\"80\" width=\"40\" height=\"16\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"60\" y=\"80\" width=\"40\" height=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"100\" y=\"80\" width=\"40\" height=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"140\" y=\"80\" width=\"40\" height=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"20\" y=\"80\" width=\"160\" height=\"16\" rx=\"3\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"20\" y=\"102\" width=\"40\" height=\"16\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"60\" y=\"102\" width=\"40\" height=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"100\" y=\"102\" width=\"40\" height=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"140\" y=\"102\" width=\"40\" height=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"20\" y=\"102\" width=\"160\" height=\"16\" rx=\"3\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"196\" y=\"50\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">Em verde, a parte</text><text x=\"196\" y=\"66\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">de uma criança:</text><text x=\"196\" y=\"86\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">5 pedaços de 1/4</text><text x=\"196\" y=\"104\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">= 5/4 de barra</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma fração também representa uma divisão: a/b é o mesmo que a ÷ b. O numerador é o que está sendo repartido, e o denominador é o número de partes ou de pessoas. Exemplo: 2 pizzas iguais divididas igualmente entre 3 amigos. Cortamos cada pizza em 3 pedaços e cada amigo pega 1 pedaço de cada pizza. Cada um fica com 2 pedaços de 1/3, ou seja, 2/3 de pizza. Logo, 2 ÷ 3 = 2/3."
+  },
+  {
+   "t": "figura",
+   "nome": "k06-mat-35-pizzas",
+   "legenda": "Duas pizzas repartidas entre Ana, Beto e Caio. Cada cor mostra o que uma criança recebe.",
+   "grande": true
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Quando o numerador é maior que o denominador"
+  },
+  {
+   "t": "texto",
+   "titulo": "Mais de um inteiro para cada um",
+   "paragrafos": [
+    "Se há mais coisas do que pessoas, cada um recebe mais de um inteiro. Cinco barras de cereal repartidas entre 4 crianças: cada criança recebe 5/4 de barra, que é o mesmo que 1 barra inteira e mais 1/4 de barra (1 1/4).",
+    "Também podemos fazer a divisão com números decimais: 5 ÷ 4 = 1,25."
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k06-mat-35-barras",
+   "legenda": "Cinco barras, cada uma dividida em 4 partes iguais. Uma criança pega 1 parte de cada barra.",
+   "grande": true
+  },
+  {
+   "t": "tabela",
+   "titulo": "Três jeitos de escrever o mesmo número",
+   "cab": [
+    "Divisão",
+    "Fração",
+    "Decimal"
+   ],
+   "linhas": [
+    [
+     "1 ÷ 2",
+     "1/2",
+     "0,5"
+    ],
+    [
+     "3 ÷ 4",
+     "3/4",
+     "0,75"
+    ],
+    [
+     "1 ÷ 5",
+     "1/5",
+     "0,2"
+    ],
+    [
+     "7 ÷ 2",
+     "7/2",
+     "3,5"
+    ]
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Para lembrar",
+   "itens": [
+    "Numerador menor que o denominador: cada um recebe menos de um inteiro.",
+    "Numerador igual ao denominador: cada um recebe exatamente um inteiro.",
+    "Numerador maior que o denominador: cada um recebe mais de um inteiro."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela figura das pizzas, que fração de pizza cada criança recebe?",
+   "alternativas": [
+    "1/3",
+    "2/3",
+    "3/2",
+    "1/2"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva a divisão 3 ÷ 8 em forma de fração.",
+   "linha": true,
+   "resposta": "3/8."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva 7/4 como divisão, como número misto e como número decimal.",
+   "linha": true,
+   "resposta": "7 ÷ 4 = 1 3/4 = 1,75."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cinco barras de chocolate iguais foram repartidas igualmente entre 2 irmãos. Quanto cada um recebeu?",
+   "alternativas": [
+    "2/5 de barra",
+    "2 barras",
+    "2 barras e meia",
+    "3 barras"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um litro de suco foi dividido igualmente em 4 copos. Que fração do litro há em cada copo? Quantos mililitros são?",
+   "linha": true,
+   "resposta": "1/4 de litro, que são 250 mL."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Seis metros de fita foram divididos igualmente entre 4 crianças. Quanto cada uma recebeu? Dê a resposta em fração e em decimal.",
+   "linha": true,
+   "resposta": "6/4 = 3/2 de metro, ou seja, 1,5 m."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual fração é igual a 0,75?",
+   "alternativas": [
+    "3/4",
+    "7/5",
+    "1/75",
+    "4/3"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual situação cada pessoa recebe mais pizza?",
+   "alternativas": [
+    "4 pizzas para 6 pessoas",
+    "3 pizzas para 4 pessoas",
+    "As duas dão o mesmo",
+    "Não dá para comparar"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A fração 12/4 representa:",
+   "alternativas": [
+    "um número menor que 1",
+    "o número 3",
+    "o número 8",
+    "o número 48"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que, ao repartir 2 chocolates entre 5 amigos, cada um recebe menos de um chocolate inteiro?",
+   "linhas": 2,
+   "resposta": "Porque há menos chocolates (2) do que amigos (5): o numerador é menor que o denominador, então cada um recebe 2/5, que é menos de 1."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Invente uma situação de repartir que seja representada pela fração 5/3 e diga quanto cada um recebe.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: 5 bolos repartidos igualmente entre 3 pessoas; cada uma recebe 5/3 de bolo, ou seja, 1 bolo e 2/3."
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "id": "k02-geo-15",
+ "colecao": "Kit de atividades",
+ "serie": "2º ano",
+ "materia": "Geografia",
+ "faixa": "Geografia · 2º ano",
+ "titulo": "Do portão de casa ao portão da escola",
+ "resumo": "Ler um mapa simples do caminho de casa até a escola usando pontos de referência, direita, esquerda e em frente.",
+ "tipo": "lista",
+ "bncc": [
+  "EF02GE10",
+  "EF02GE08"
+ ],
+ "desenhos": {
+  "k02-geo-15-mapa": "<svg viewBox=\"0 0 330 236\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"2\" y=\"2\" width=\"326\" height=\"232\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"4\" y=\"100\" width=\"322\" height=\"30\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"76\" y=\"128\" width=\"30\" height=\"104\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"78\" y=\"126\" width=\"26\" height=\"6\" fill=\"#fff\"/><text x=\"150\" y=\"113\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">Rua da Lua</text><text x=\"112\" y=\"228\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">Rua do Sol</text><rect x=\"36\" y=\"40\" width=\"74\" height=\"52\" rx=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"73\" y=\"71\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">PADARIA</text><rect x=\"118\" y=\"40\" width=\"88\" height=\"52\" rx=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"132\" y=\"74\" width=\"8\" height=\"12\" rx=\"3\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2.5\"/><circle cx=\"136\" cy=\"72\" r=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"184\" y=\"74\" width=\"8\" height=\"12\" rx=\"3\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2.5\"/><circle cx=\"188\" cy=\"72\" r=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"162\" y=\"58\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">PRAÇA</text><rect x=\"214\" y=\"40\" width=\"104\" height=\"52\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"266\" y=\"71\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">ESCOLA</text><rect x=\"214\" y=\"140\" width=\"104\" height=\"48\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"266\" y=\"162\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">POSTO</text><text x=\"266\" y=\"177\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">DE SAÚDE</text><rect x=\"8\" y=\"138\" width=\"64\" height=\"34\" rx=\"6\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"40\" y=\"160\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">FARMÁCIA</text><path d=\"M12 192 L40 177 L68 192 Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"12\" y=\"192\" width=\"56\" height=\"30\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"40\" y=\"213\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">CASA</text><rect x=\"126\" y=\"174\" width=\"8\" height=\"16\" rx=\"3\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2.5\"/><circle cx=\"130\" cy=\"168\" r=\"12\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"164\" y=\"200\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">árvore</text><text x=\"164\" y=\"213\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">grande</text><polyline points=\"68,206 91,206 91,122 266,122 266,96\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><polygon points=\"266,92 260,102 272,102\" fill=\"#e0708c\"/></g></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para ensinar um CAMINHO a alguém, usamos PONTOS DE REFERÊNCIA: lugares fáceis de reconhecer, como uma padaria, uma praça ou uma árvore grande. Também usamos as palavras DIREITA, ESQUERDA e EM FRENTE, sempre pensando no lado de quem está andando. Exemplo: \"Saia de casa e siga EM FRENTE pela Rua do Sol até a padaria. Vire à DIREITA na Rua da Lua. A escola fica depois da praça.\""
+  },
+  {
+   "t": "figura",
+   "nome": "k02-geo-15-mapa",
+   "legenda": "O caminho de Maria, de casa até a escola, é a linha tracejada cor-de-rosa.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é um ponto de referência?",
+   "alternativas": [
+    "Qualquer carro parado na rua",
+    "Um lugar fácil de reconhecer que ajuda a ensinar o caminho",
+    "O nome de uma pessoa"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual rua fica a casa de Maria?",
+   "linha": true,
+   "resposta": "Na Rua do Sol."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Maria anda pela Rua do Sol em direção à padaria. A FARMÁCIA fica:",
+   "alternativas": [
+    "À esquerda de Maria",
+    "À direita de Maria",
+    "Em cima da padaria"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "E a árvore grande, fica à direita ou à esquerda de Maria nesse trecho?",
+   "linha": true,
+   "resposta": "À direita."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que lugar Maria vira à direita?",
+   "alternativas": [
+    "Na escola",
+    "No posto de saúde",
+    "Na padaria, quando chega à Rua da Lua"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na Rua da Lua, que lugar Maria passa ANTES de chegar à escola?",
+   "alternativas": [
+    "A farmácia",
+    "A praça",
+    "A casa dela"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o nome da rua da escola.",
+   "linha": true,
+   "resposta": "Rua da Lua."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Andando pela Rua da Lua até a escola, a praça fica:",
+   "alternativas": [
+    "À direita de Maria",
+    "À esquerda de Maria",
+    "Atrás da casa de Maria"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Do outro lado da rua, em frente à escola, fica:",
+   "alternativas": [
+    "A padaria",
+    "A farmácia",
+    "O posto de saúde"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que um carro estacionado NÃO é um bom ponto de referência?",
+   "alternativas": [
+    "Porque ele pode sair do lugar",
+    "Porque é muito colorido",
+    "Porque é pequeno"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se Maria virasse à ESQUERDA na Rua da Lua, ela chegaria à escola? Por quê?",
+   "linha": true,
+   "resposta": "Não, porque a escola fica para o lado direito."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na figura, a linha tracejada cor-de-rosa mostra:",
+   "alternativas": [
+    "Um rio",
+    "O muro da escola",
+    "O caminho de Maria"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ensine o caminho de volta, da escola até a casa de Maria.",
+   "linhas": 3,
+   "resposta": "Sair da escola e seguir pela Rua da Lua, passando pela praça, até a padaria. Virar à esquerda na Rua do Sol e seguir em frente, passando pela farmácia, até a casa de Maria."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite dois pontos de referência que existem no caminho da sua casa até a escola.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um amigo vai visitar você. Escreva como ele chega à sua casa, usando dois pontos de referência e as palavras direita ou esquerda.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal."
+  }
+ ]
+}

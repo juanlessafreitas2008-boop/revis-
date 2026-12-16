@@ -1,0 +1,161 @@
+{
+ "id": "k04-mat-35",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Décimos e centésimos: o inteiro em pedacinhos",
+ "resumo": "Entender décimos e centésimos com barras e quadriculados, escrever na forma decimal e ligar ao real e aos centavos.",
+ "tipo": "lista",
+ "bncc": [
+  "EF04MA10",
+  "EF04MA09"
+ ],
+ "desenhos": {
+  "k04-mat-35-barra": "<svg viewBox=\"0 0 500 125\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"496\" height=\"121\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"30\" y=\"30\" width=\"44\" height=\"50\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"74\" y=\"30\" width=\"44\" height=\"50\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"118\" y=\"30\" width=\"44\" height=\"50\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"162\" y=\"30\" width=\"44\" height=\"50\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"206\" y=\"30\" width=\"44\" height=\"50\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"250\" y=\"30\" width=\"44\" height=\"50\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"294\" y=\"30\" width=\"44\" height=\"50\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"338\" y=\"30\" width=\"44\" height=\"50\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"382\" y=\"30\" width=\"44\" height=\"50\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"426\" y=\"30\" width=\"44\" height=\"50\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"250\" y=\"110\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\">1 inteiro dividido em 10 partes iguais</text></svg>",
+  "k04-mat-35-quadriculado": "<svg viewBox=\"0 0 220 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"216\" height=\"196\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M30 20h16v16h-16zM30 36h16v16h-16zM30 52h16v16h-16zM30 68h16v16h-16zM30 84h16v16h-16zM30 100h16v16h-16zM30 116h16v16h-16zM30 132h16v16h-16zM30 148h16v16h-16zM30 164h16v16h-16zM46 20h16v16h-16zM46 36h16v16h-16zM46 52h16v16h-16zM46 68h16v16h-16zM46 84h16v16h-16zM46 100h16v16h-16zM46 116h16v16h-16zM46 132h16v16h-16zM46 148h16v16h-16zM46 164h16v16h-16zM62 20h16v16h-16zM62 36h16v16h-16zM62 52h16v16h-16zM62 68h16v16h-16zM62 84h16v16h-16z\" fill=\"#ff9ecf\"/><path d=\"M46 20v160M30 36h160M62 20v160M30 52h160M78 20v160M30 68h160M94 20v160M30 84h160M110 20v160M30 100h160M126 20v160M30 116h160M142 20v160M30 132h160M158 20v160M30 148h160M174 20v160M30 164h160\" stroke=\"#16213f\" stroke-width=\"1\"/><rect x=\"30\" y=\"20\" width=\"160\" height=\"160\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando dividimos um inteiro em 10 partes iguais, cada parte é um décimo: 1/10, que também se escreve 0,1. Se dividimos em 100 partes iguais, cada parte é um centésimo: 1/100, ou 0,01. Exemplo: numa barra com 10 partes, 3 partes pintadas são 3/10 = 0,3 (três décimos). No dinheiro, 1 real tem 100 centavos, então 1 centavo é 0,01 real e 10 centavos são 0,10 real."
+  },
+  {
+   "t": "figura",
+   "nome": "k04-mat-35-barra",
+   "legenda": "Uma barra dividida em 10 partes iguais, com algumas partes pintadas.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em quantas partes iguais a barra foi dividida?",
+   "alternativas": [
+    "7",
+    "3",
+    "100",
+    "10"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que fração da barra está pintada?",
+   "alternativas": [
+    "3/10",
+    "7/3",
+    "7/10",
+    "1/7"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva na forma decimal a parte pintada da barra.",
+   "linha": true,
+   "resposta": "0,7 (sete décimos)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que parte da barra NÃO está pintada? Escreva na forma decimal.",
+   "linha": true,
+   "resposta": "0,3 (três décimos)"
+  },
+  {
+   "t": "figura",
+   "nome": "k04-mat-35-quadriculado",
+   "legenda": "Um quadrado dividido em 100 quadradinhos iguais, com alguns pintados."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No quadriculado, quantos quadradinhos estão pintados?",
+   "linha": true,
+   "resposta": "25 quadradinhos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se escreve na forma decimal a parte pintada do quadriculado?",
+   "alternativas": [
+    "2,5",
+    "25",
+    "0,025",
+    "0,25"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que parte de 1 real é 1 centavo?",
+   "alternativas": [
+    "1/100",
+    "1/10",
+    "1/2",
+    "1/1000"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos centavos há em R$ 0,50?",
+   "linha": true,
+   "resposta": "50 centavos (metade do real)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número é maior: 0,3 ou 0,25?",
+   "alternativas": [
+    "0,25, porque 25 é maior que 3",
+    "Os dois são iguais",
+    "0,25, porque tem mais algarismos",
+    "0,3, porque 3 décimos são 30 centésimos"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva como se lê o número 0,08.",
+   "linha": true,
+   "resposta": "Oito centésimos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Bia tem 4 moedas de 10 centavos. Quanto ela tem?",
+   "alternativas": [
+    "R$ 4,00",
+    "R$ 0,04",
+    "R$ 0,40",
+    "R$ 40,00"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa reta de 0 a 1 dividida em 10 partes iguais, onde fica o número 0,5?",
+   "alternativas": [
+    "Logo depois do zero",
+    "Exatamente no meio, entre 0 e 1",
+    "Depois do 1",
+    "Na primeira marquinha"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: 1 décimo = ____ centésimos.",
+   "linha": true,
+   "resposta": "10 centésimos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva em ordem crescente: 0,6; 0,06; 0,16.",
+   "linha": true,
+   "resposta": "0,06; 0,16; 0,6"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num quadriculado de 100 quadradinhos, quantos você pintaria para mostrar 0,4? Explique.",
+   "linhas": 2,
+   "resposta": "40 quadradinhos, porque 0,4 são 4 décimos, que é o mesmo que 40 centésimos. Dá para pintar 4 colunas inteiras de 10."
+  }
+ ]
+}

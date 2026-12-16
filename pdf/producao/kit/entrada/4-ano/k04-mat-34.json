@@ -1,0 +1,157 @@
+{
+ "id": "k04-mat-34",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Multiplicar em partes: o retângulo que ajuda",
+ "resumo": "Usar a decomposição dos números e as propriedades da multiplicação para calcular de um jeito mais fácil.",
+ "tipo": "lista",
+ "bncc": [
+  "EF04MA05",
+  "EF04MA06"
+ ],
+ "desenhos": {
+  "k04-mat-34-retangulo": "<svg viewBox=\"0 0 271 160\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"267\" height=\"156\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"50\" y=\"30\" width=\"121\" height=\"110\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"171\" y=\"30\" width=\"70\" height=\"110\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"110.5\" y=\"22\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">20</text><text x=\"206.0\" y=\"22\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">4</text><text x=\"34\" y=\"90.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">6</text><text x=\"110.5\" y=\"91.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">6 x 20 = 120</text><text x=\"206.0\" y=\"91.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">24</text></svg>",
+  "k04-mat-34-partes": "<svg viewBox=\"0 0 366 160\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"362\" height=\"156\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"50\" y=\"30\" width=\"181\" height=\"110\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"231\" y=\"30\" width=\"105\" height=\"110\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"140.5\" y=\"22\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">30</text><text x=\"283.5\" y=\"22\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">6</text><text x=\"34\" y=\"90.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">7</text><text x=\"140.5\" y=\"91.0\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">7 x 30</text><text x=\"283.5\" y=\"91.0\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">7 x 6</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para multiplicar um número maior, podemos quebrar esse número em partes e multiplicar cada parte. Pense num retângulo de 6 por 24 quadradinhos. Ele pode ser dividido em um retângulo de 6 por 20 e outro de 6 por 4. Então 6 x 24 = 6 x 20 + 6 x 4 = 120 + 24 = 144. Também podemos mudar a ordem dos fatores: 2 x 7 x 5 = 2 x 5 x 7 = 10 x 7 = 70."
+  },
+  {
+   "t": "figura",
+   "nome": "k04-mat-34-retangulo",
+   "legenda": "O retângulo de 6 por 24 dividido em duas partes: 6 por 20 e 6 por 4.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na figura, quanto vale a parte azul, a maior do retângulo?",
+   "alternativas": [
+    "120",
+    "24",
+    "26",
+    "144"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 6 x 24? Use as duas partes do retângulo.",
+   "linha": true,
+   "resposta": "144 (120 + 24)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete usando a figura: 7 x 30 = ____ ; 7 x 6 = ____ ; então 7 x 36 = ____",
+   "linha": true,
+   "resposta": "210; 42; 252",
+   "fig": "k04-mat-34-partes"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto é 5 x 43, pensando em 5 x 40 + 5 x 3?",
+   "alternativas": [
+    "203",
+    "200",
+    "235",
+    "215"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual decomposição ajuda a calcular 8 x 27?",
+   "alternativas": [
+    "8 x 20 + 7",
+    "8 + 20 + 7",
+    "8 x 20 + 8 x 7",
+    "8 x 2 + 8 x 7"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 4 x 125 pensando em 4 x 100 + 4 x 25.",
+   "linha": true,
+   "resposta": "500 (400 + 100)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 9 x 52 em partes. Mostre as partes.",
+   "linha": true,
+   "resposta": "9 x 50 = 450 e 9 x 2 = 18; 450 + 18 = 468"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma escola tem 6 salas com 32 carteiras em cada uma. Quantas carteiras há ao todo?",
+   "alternativas": [
+    "182",
+    "38",
+    "212",
+    "192"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 2 x 9 x 5 juntando primeiro o 2 com o 5.",
+   "linha": true,
+   "resposta": "2 x 5 = 10 e 10 x 9 = 90"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sabendo que 25 x 4 = 100, quanto é 25 x 12?",
+   "alternativas": [
+    "250",
+    "300",
+    "120",
+    "400"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 6 x 19 pensando em 6 x 20 e tirando 6.",
+   "linha": true,
+   "resposta": "114 (120 - 6)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Tiago fez assim: 7 x 48 = 7 x 40 + 8 = 288. Ele errou. Explique o erro e faça a conta certa.",
+   "linhas": 2,
+   "resposta": "Ele esqueceu de multiplicar o 8 por 7. O certo é 7 x 40 + 7 x 8 = 280 + 56 = 336."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um teatro tem 14 fileiras com 15 cadeiras cada. Pensando em 10 x 15 + 4 x 15, quantas cadeiras há?",
+   "alternativas": [
+    "150",
+    "200",
+    "190",
+    "210"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas contas NÃO dá o mesmo resultado que 3 x 46?",
+   "alternativas": [
+    "3 x 40 + 3 x 6",
+    "3 x 40 + 6",
+    "46 + 46 + 46",
+    "120 + 18"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique como você dividiria um retângulo para calcular 8 x 34 e diga o resultado.",
+   "linhas": 2,
+   "resposta": "Dividiria em um retângulo de 8 por 30 e outro de 8 por 4: 8 x 30 = 240 e 8 x 4 = 32. Juntando, 240 + 32 = 272."
+  }
+ ]
+}

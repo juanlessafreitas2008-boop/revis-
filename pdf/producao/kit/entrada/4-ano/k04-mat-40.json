@@ -1,0 +1,150 @@
+{
+ "id": "k04-mat-40",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Perímetro e área: cercar e cobrir",
+ "resumo": "Diferenciar perímetro (contorno) de área (superfície) em figuras na malha quadriculada.",
+ "tipo": "lista",
+ "bncc": [
+  "EF04MA21",
+  "EF04MA20"
+ ],
+ "desenhos": {
+  "k04-mat-40-malha": "<svg viewBox=\"0 0 480 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"476\" height=\"196\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M20 30v140M40 30v140M60 30v140M80 30v140M100 30v140M120 30v140M140 30v140M160 30v140M180 30v140M200 30v140M220 30v140M240 30v140M260 30v140M280 30v140M300 30v140M320 30v140M340 30v140M360 30v140M380 30v140M400 30v140M420 30v140M440 30v140M460 30v140M20 30h440M20 50h440M20 70h440M20 90h440M20 110h440M20 130h440M20 150h440M20 170h440\" stroke=\"#94dbe3\" stroke-width=\"1\"/><rect x=\"40\" y=\"70\" width=\"120\" height=\"40\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"100\" y=\"60.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A</text><rect x=\"200\" y=\"70\" width=\"80\" height=\"60\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"240\" y=\"60.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">B</text><polygon points=\"320,70 400,70 400,110 360,110 360,150 320,150\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"360\" y=\"60.0\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">C</text><text x=\"240\" y=\"192\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">Cada quadradinho tem 1 cm de lado.</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Perímetro é a medida do contorno de uma figura: é o que precisamos para cercar. Área é a medida da superfície: é o que precisamos para cobrir. Na malha, contamos os lados dos quadradinhos em volta da figura para achar o perímetro, e contamos os quadradinhos de dentro para achar a área. Exemplo: um retângulo de 3 por 2 quadradinhos de 1 cm tem área de 6 quadradinhos e perímetro de 3 + 2 + 3 + 2 = 10 cm."
+  },
+  {
+   "t": "figura",
+   "nome": "k04-mat-40-malha",
+   "legenda": "As figuras A, B e C desenhadas na malha quadriculada.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área da figura A?",
+   "alternativas": [
+    "16 quadradinhos",
+    "8 quadradinhos",
+    "12 quadradinhos",
+    "6 quadradinhos"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o perímetro da figura A?",
+   "linha": true,
+   "resposta": "16 cm (6 + 2 + 6 + 2)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área da figura B?",
+   "linha": true,
+   "resposta": "12 quadradinhos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o perímetro da figura B?",
+   "alternativas": [
+    "14 cm",
+    "12 cm",
+    "16 cm",
+    "7 cm"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que podemos dizer das figuras A e B?",
+   "alternativas": [
+    "Têm a mesma área e o mesmo perímetro",
+    "Têm a mesma área, mas perímetros diferentes",
+    "Têm perímetros iguais e áreas diferentes",
+    "A figura B é maior em tudo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área da figura C? Conte os quadradinhos.",
+   "linha": true,
+   "resposta": "12 quadradinhos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o perímetro da figura C? Conte os lados em volta dela.",
+   "linha": true,
+   "resposta": "16 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Entre as figuras A, B e C, qual tem o menor perímetro?",
+   "alternativas": [
+    "A",
+    "C",
+    "B",
+    "Todas têm o mesmo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para comprar o rodapé que vai em volta de uma sala, precisamos saber:",
+   "alternativas": [
+    "A área da sala",
+    "A altura da porta",
+    "O número de janelas",
+    "O perímetro da sala"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para saber quantos pisos vão cobrir o chão de uma sala, precisamos calcular o perímetro ou a área?",
+   "linha": true,
+   "resposta": "A área."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma horta retangular mede 8 m de comprimento e 5 m de largura. Quantos metros de tela são precisos para cercá-la?",
+   "linha": true,
+   "resposta": "26 m (8 + 5 + 8 + 5)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos quadrados de 1 m de lado cobrem essa mesma horta?",
+   "alternativas": [
+    "40",
+    "26",
+    "13",
+    "45"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um quadrado tem perímetro de 20 cm. Quanto mede cada lado?",
+   "linha": true,
+   "resposta": "5 cm (20 ÷ 4)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um retângulo tem área de 18 quadradinhos e 3 quadradinhos de largura. Qual é o comprimento? E o perímetro, se cada quadradinho tem 1 cm de lado?",
+   "linha": true,
+   "resposta": "Comprimento de 6 quadradinhos (18 ÷ 3); perímetro de 18 cm (6 + 3 + 6 + 3)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descreva dois retângulos que tenham, cada um, perímetro de 12 cm, mas áreas diferentes. Diga a área de cada um.",
+   "linhas": 3,
+   "resposta": "Exemplos: 1 cm por 5 cm (área de 5 quadradinhos), 2 cm por 4 cm (área de 8 quadradinhos) e 3 cm por 3 cm (área de 9 quadradinhos). Todos têm perímetro de 12 cm."
+  }
+ ]
+}

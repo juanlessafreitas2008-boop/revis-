@@ -1,0 +1,162 @@
+{
+ "id": "k05-cie-18",
+ "colecao": "Kit de atividades",
+ "serie": "5º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 5º ano",
+ "titulo": "Lendo o rótulo dos alimentos",
+ "resumo": "Ler a tabela nutricional e a lista de ingredientes para fazer escolhas mais saudáveis.",
+ "tipo": "lista",
+ "bncc": [
+  "EF05CI08",
+  "EF05CI09"
+ ],
+ "desenhos": {
+  "k05-cie-18-rotulo": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 232\"><rect x=\"2\" y=\"2\" width=\"296\" height=\"228\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"150\" y=\"30\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">BISCOITO INTEGRAL</text><rect x=\"25\" y=\"40\" width=\"250\" height=\"140\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"150\" y=\"56\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">INFORMAÇÃO NUTRICIONAL</text><text x=\"150\" y=\"72\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Porção de 30 g (6 biscoitos)</text><line x1=\"30\" y1=\"78\" x2=\"270\" y2=\"78\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"35\" y=\"94\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">Valor energético</text><text x=\"265\" y=\"94\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">140 kcal</text><text x=\"35\" y=\"107\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">Carboidratos</text><text x=\"265\" y=\"107\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">20 g</text><text x=\"35\" y=\"120\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">Açúcares adicionados</text><text x=\"265\" y=\"120\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">6 g</text><text x=\"35\" y=\"133\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">Proteínas</text><text x=\"265\" y=\"133\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">3 g</text><text x=\"35\" y=\"146\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">Gorduras totais</text><text x=\"265\" y=\"146\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">5 g</text><text x=\"35\" y=\"159\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">Fibras</text><text x=\"265\" y=\"159\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">2 g</text><text x=\"35\" y=\"172\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">Sódio</text><text x=\"265\" y=\"172\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">90 mg</text><text x=\"150\" y=\"200\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Ingredientes: farinha de trigo integral,</text><text x=\"150\" y=\"215\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">açúcar, óleo vegetal, aveia e sal.</text></svg>",
+  "k05-cie-18-bebidas": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 205\"><rect x=\"2\" y=\"2\" width=\"296\" height=\"201\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"150\" y=\"24\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Açúcar em um copo de 200 mL</text><line x1=\"30\" y1=\"165\" x2=\"280\" y2=\"165\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"55\" y=\"45\" width=\"55\" height=\"120\" rx=\"4\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"82\" y=\"40\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">24 g</text><rect x=\"130\" y=\"105\" width=\"55\" height=\"60\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"157\" y=\"100\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">12 g</text><rect x=\"205\" y=\"162\" width=\"55\" height=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"232\" y=\"155\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">0 g</text><text x=\"82\" y=\"185\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Bebida A</text><text x=\"157\" y=\"185\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Bebida B</text><text x=\"232\" y=\"185\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Água</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O rótulo traz a lista de ingredientes e a tabela nutricional. A lista começa pelo ingrediente que está em maior quantidade. A tabela mostra, para uma porção, a energia (em quilocalorias, kcal) e os nutrientes: carboidratos, proteínas, gorduras, fibras e sódio. Exemplo: se uma porção de 30 g de biscoito tem 140 kcal, duas porções (60 g) têm 280 kcal. No Brasil, muitos produtos também trazem na frente da embalagem uma lupa com o aviso ALTO EM açúcar adicionado, gordura saturada ou sódio."
+  },
+  {
+   "t": "figura",
+   "nome": "k05-cie-18-rotulo",
+   "legenda": "Rótulo de um pacote de biscoito (produto imaginário).",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "No rótulo do biscoito, qual ingrediente está em maior quantidade?",
+   "alternativas": [
+    "Sal",
+    "Aveia",
+    "Óleo vegetal",
+    "Farinha de trigo integral"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas quilocalorias tem uma porção de 30 g desse biscoito?",
+   "linha": true,
+   "resposta": "140 kcal."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lucas comeu 12 biscoitos, ou seja, 2 porções. Quantas quilocalorias ele consumiu?",
+   "alternativas": [
+    "140 kcal",
+    "170 kcal",
+    "280 kcal",
+    "420 kcal"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se 6 biscoitos pesam 30 g, quanto pesa cada biscoito?",
+   "linha": true,
+   "resposta": "5 g (30 ÷ 6 = 5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na tabela nutricional, o sódio vem principalmente de qual ingrediente?",
+   "alternativas": [
+    "Sal",
+    "Aveia",
+    "Açúcar",
+    "Farinha de trigo integral"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que é importante comparar a quantidade de sódio dos alimentos industrializados?",
+   "linhas": 2,
+   "resposta": "Porque comer sódio em excesso, que vem principalmente do sal, faz mal à saúde e pode, por exemplo, aumentar a pressão do sangue."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual nutriente da tabela ajuda o intestino a funcionar bem?",
+   "alternativas": [
+    "Sódio",
+    "Açúcares adicionados",
+    "Gorduras totais",
+    "Fibras"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "figura",
+   "nome": "k05-cie-18-bebidas",
+   "legenda": "Quantidade de açúcar em um copo de três bebidas (Bebida A e Bebida B são imaginárias).",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo gráfico, quantos gramas de açúcar a Bebida A tem a mais que a Bebida B, em um copo?",
+   "alternativas": [
+    "12 g",
+    "24 g",
+    "36 g",
+    "2 g"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um cubinho de açúcar tem cerca de 4 g. Quantos cubinhos equivalem ao açúcar de um copo da Bebida A?",
+   "linha": true,
+   "resposta": "6 cubinhos (24 ÷ 4 = 6)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual das três bebidas do gráfico é a melhor escolha para matar a sede todos os dias? Por quê?",
+   "linhas": 2,
+   "resposta": "A água, porque hidrata o corpo e não tem açúcar."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na frente de uma embalagem aparece uma lupa com o aviso ALTO EM AÇÚCAR ADICIONADO. Esse aviso serve para:",
+   "alternativas": [
+    "mostrar que o produto é natural",
+    "mostrar que o produto tem muito açúcar acrescentado",
+    "indicar o preço do produto",
+    "mostrar a data de validade"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se Bia comer 3 porções do biscoito num dia, quantos gramas de açúcar adicionado vai consumir?",
+   "linha": true,
+   "resposta": "18 g (3 × 6 = 18)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Comparada a um dia em que fica sentada vendo televisão, uma criança que passa a tarde jogando bola precisa:",
+   "alternativas": [
+    "de nenhum alimento",
+    "de menos água",
+    "de mais energia vinda dos alimentos",
+    "só de doces e refrigerantes"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Comer biscoitos recheados e tomar bebidas açucaradas todos os dias, sem praticar atividade física, pode levar a qual distúrbio nutricional? Explique.",
+   "linhas": 2,
+   "resposta": "Obesidade ou sobrepeso: o corpo recebe mais energia do que gasta e guarda o que sobra em forma de gordura."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Monte um lanche equilibrado para levar à escola e explique sua escolha.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: uma fruta, um sanduíche de pão integral com queijo e uma garrafinha de água, porque tem fibras, proteínas e pouco açúcar."
+  }
+ ]
+}

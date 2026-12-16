@@ -1,0 +1,159 @@
+{
+ "id": "k01-mat-31",
+ "colecao": "Kit de atividades",
+ "serie": "1º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1º ano",
+ "titulo": "Estimar e depois contar",
+ "resumo": "Dar palpites de quantidade, conferir contando e comparar grupos formando pares.",
+ "tipo": "lista",
+ "bncc": [
+  "EF01MA03",
+  "EF01MA02"
+ ],
+ "desenhos": {
+  "k01-mat-31-potes": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\"><rect x=\"2\" y=\"2\" width=\"316\" height=\"236\" rx=\"14\" fill=\"#fff8ef\"/><path d=\"M30 60 L30 186 Q30 200 44 200 L130 200 Q144 200 144 186 L144 60\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"24\" y=\"44\" width=\"126\" height=\"18\" rx=\"6\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"46\" cy=\"186\" r=\"8\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"64\" cy=\"186\" r=\"8\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"82\" cy=\"186\" r=\"8\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"186\" r=\"8\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"118\" cy=\"186\" r=\"8\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"46\" cy=\"168\" r=\"8\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"64\" cy=\"168\" r=\"8\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"82\" cy=\"168\" r=\"8\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"87\" y=\"228\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">POTE A</text><path d=\"M180 60 L180 186 Q180 200 194 200 L280 200 Q294 200 294 186 L294 60\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"174\" y=\"44\" width=\"126\" height=\"18\" rx=\"6\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"196\" cy=\"186\" r=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"214\" cy=\"186\" r=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"232\" cy=\"186\" r=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"186\" r=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"268\" cy=\"186\" r=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"196\" cy=\"168\" r=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"214\" cy=\"168\" r=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"232\" cy=\"168\" r=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"168\" r=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"268\" cy=\"168\" r=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"196\" cy=\"150\" r=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"214\" cy=\"150\" r=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"232\" cy=\"150\" r=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"150\" r=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"268\" cy=\"150\" r=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"196\" cy=\"132\" r=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"214\" cy=\"132\" r=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"237\" y=\"228\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">POTE B</text></svg>",
+  "k01-mat-31-pares": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 490 160\"><rect x=\"2\" y=\"2\" width=\"486\" height=\"156\" rx=\"14\" fill=\"#fff8ef\"/><ellipse cx=\"40\" cy=\"40\" rx=\"20\" ry=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"92\" cy=\"40\" rx=\"20\" ry=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"144\" cy=\"40\" rx=\"20\" ry=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"196\" cy=\"40\" rx=\"20\" ry=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"248\" cy=\"40\" rx=\"20\" ry=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"300\" cy=\"40\" rx=\"20\" ry=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"352\" cy=\"40\" rx=\"20\" ry=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"404\" cy=\"40\" rx=\"20\" ry=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"456\" cy=\"40\" rx=\"20\" ry=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"40\" y1=\"52\" x2=\"40\" y2=\"110\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"92\" y1=\"52\" x2=\"92\" y2=\"110\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"144\" y1=\"52\" x2=\"144\" y2=\"110\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"196\" y1=\"52\" x2=\"196\" y2=\"110\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"248\" y1=\"52\" x2=\"248\" y2=\"110\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"300\" y1=\"52\" x2=\"300\" y2=\"110\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"352\" y1=\"52\" x2=\"352\" y2=\"110\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"28,112 52,112 48,140 32,140\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"80,112 104,112 100,140 84,140\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"132,112 156,112 152,140 136,140\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"184,112 208,112 204,140 188,140\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"236,112 260,112 256,140 240,140\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"288,112 312,112 308,140 292,140\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"340,112 364,112 360,140 344,140\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "ESTIMAR é dar um palpite de quantidade SEM contar um por um. Olhamos e pensamos: tem uns 10? Uns 20? Depois CONTAMOS para conferir. Exemplo: Davi olhou um pote de bolinhas e disse: acho que tem uns 15. Contou e achou 13. O palpite foi bom, porque 15 fica perto de 13."
+  },
+  {
+   "t": "figura",
+   "nome": "k01-mat-31-potes",
+   "legenda": "Pote A e pote B com bolinhas.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sem contar, olhe os potes. Qual parece ter MAIS bolinhas?",
+   "alternativas": [
+    "Pote A",
+    "Pote B",
+    "Os dois têm igual"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Agora conte: quantas bolinhas tem o pote A?",
+   "linha": true,
+   "resposta": "8 bolinhas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas bolinhas tem o pote B?",
+   "linha": true,
+   "resposta": "17 bolinhas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas bolinhas o pote B tem a mais que o pote A?",
+   "alternativas": [
+    "7",
+    "10",
+    "9"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lia estimou que o pote B tinha uns 15. O palpite dela ficou:",
+   "alternativas": [
+    "perto, porque 15 fica perto de 17.",
+    "muito longe.",
+    "igual ao número certo."
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual palpite fica mais perto de 8 bolinhas?",
+   "alternativas": [
+    "10",
+    "20",
+    "2"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "figura",
+   "nome": "k01-mat-31-pares",
+   "legenda": "Cada copo foi ligado a um prato.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Conte os pratos.",
+   "linha": true,
+   "resposta": "9 pratos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Conte os copos.",
+   "linha": true,
+   "resposta": "7 copos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ligando cada copo a um prato, o que acontece?",
+   "alternativas": [
+    "Sobram copos.",
+    "Não sobra nada.",
+    "Sobram pratos."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos pratos ficaram sem copo?",
+   "linha": true,
+   "resposta": "2 pratos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Há mais pratos ou mais copos?",
+   "alternativas": [
+    "Mais copos.",
+    "Mais pratos.",
+    "A mesma quantidade."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma turma tem 10 meninas e 10 meninos. Formando duplas de uma menina e um menino, o que acontece?",
+   "alternativas": [
+    "Sobram meninas.",
+    "Sobram meninos.",
+    "Ninguém sobra, porque a quantidade é a mesma."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa tem 12 lápis e outra tem 20 lápis. Qual caixa tem MENOS lápis?",
+   "linha": true,
+   "resposta": "A caixa com 12 lápis."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um saco tem por volta de 20 balas. Qual número pode ser a quantidade certa?",
+   "alternativas": [
+    "50",
+    "3",
+    "19"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pegue um punhado de feijões ou de tampinhas. Escreva o seu palpite e depois conte. O palpite ficou perto?",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. O importante é comparar o palpite com o número contado."
+  }
+ ]
+}

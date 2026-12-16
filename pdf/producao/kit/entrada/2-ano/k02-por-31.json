@@ -1,0 +1,156 @@
+{
+ "id": "k02-por-31",
+ "colecao": "Kit de atividades",
+ "serie": "2º ano",
+ "materia": "Português",
+ "faixa": "Português · 2º ano",
+ "titulo": "O nome da letra e o seu som",
+ "resumo": "Perceber que o nome de muitas letras já traz o som que elas fazem nas palavras.",
+ "tipo": "lista",
+ "bncc": [
+  "EF02LP06",
+  "EF12LP01"
+ ],
+ "desenhos": {
+  "k02-por-31-cartas": "<svg viewBox=\"0 0 600 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"596\" height=\"236\" rx=\"14\" fill=\"#fff8ef\" stroke=\"none\"/><rect x=\"20\" y=\"20\" width=\"170\" height=\"200\" rx=\"16\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"60\" y=\"80\" font-family=\"Arial\" font-size=\"48\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">P</text><text x=\"140\" y=\"72\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">PÊ</text><path d=\"M95 120 C80 140 70 160 80 180 C90 200 130 200 140 180 C150 160 140 140 125 120 C120 105 100 105 95 120 Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"110\" y1=\"112\" x2=\"112\" y2=\"98\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"124\" cy=\"100\" rx=\"10\" ry=\"5\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"110\" y=\"212\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\">PERA</text><rect x=\"215\" y=\"20\" width=\"170\" height=\"200\" rx=\"16\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"255\" y=\"80\" font-family=\"Arial\" font-size=\"48\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">V</text><text x=\"335\" y=\"72\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">VÊ</text><rect x=\"275\" y=\"120\" width=\"30\" height=\"80\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"290\" y1=\"120\" x2=\"290\" y2=\"108\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M290 106 C278 92 286 80 290 70 C296 82 304 92 290 106 Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"330\" y=\"212\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\">VELA</text><rect x=\"410\" y=\"20\" width=\"170\" height=\"200\" rx=\"16\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"450\" y=\"80\" font-family=\"Arial\" font-size=\"48\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">C</text><text x=\"530\" y=\"72\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">CÊ</text><path d=\"M490 112 C470 130 440 140 445 170 C450 200 530 200 535 170 C540 140 510 130 490 112 Z\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M490 112 C480 150 480 180 490 198\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M490 112 C500 150 500 180 490 198\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"490\" y1=\"112\" x2=\"490\" y2=\"96\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"490\" y=\"212\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\">CEBOLA</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Cada letra tem um NOME. Quando falamos o nome de muitas letras, já ouvimos o SOM que ela faz. A letra P se chama PÊ, e PÊ é o começo de PERA. A letra V se chama VÊ, como o começo de VERDE. Algumas letras têm nome que começa com vogal: F é EFE, M é EME, S é ESSE. Nelas, o som da letra aparece no MEIO do nome. Exemplo: em EME, ouvimos o som de M no meio."
+  },
+  {
+   "t": "figura",
+   "nome": "k02-por-31-cartas",
+   "legenda": "Três cartas: o nome da letra combina com o começo da palavra. PÊ de PERA, VÊ de VELA, CÊ de CEBOLA.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual letra tem o nome BÊ?",
+   "alternativas": [
+    "D",
+    "B",
+    "P"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O nome da letra D é DÊ. Qual palavra começa com o som DÊ?",
+   "alternativas": [
+    "BOLA",
+    "PATO",
+    "DEDO"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva a letra que tem o nome VÊ.",
+   "linha": true,
+   "resposta": "V"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Olhe as cartas. A palavra PERA começa com o som do nome de qual letra?",
+   "alternativas": [
+    "P",
+    "B",
+    "T"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O nome da letra T é TÊ. Complete a palavra com o som TÊ: ___LEFONE",
+   "linha": true,
+   "resposta": "TE (TELEFONE)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O nome da letra F é EFE. Em que parte do nome EFE ouvimos o som de F?",
+   "alternativas": [
+    "No começo",
+    "No meio",
+    "Não ouvimos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas letras tem o nome que começa com vogal?",
+   "alternativas": [
+    "B",
+    "T",
+    "M"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o nome da letra L.",
+   "linha": true,
+   "resposta": "ELE"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o nome da letra Z.",
+   "linha": true,
+   "resposta": "ZÊ"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A palavra ZEBRA começa com o som do nome de qual letra?",
+   "alternativas": [
+    "Z",
+    "S",
+    "X"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "A letra J se chama JOTA. Qual palavra começa com a letra J?",
+   "alternativas": [
+    "GELO",
+    "JACARÉ",
+    "CHAVE"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Olhe a carta da CEBOLA. O nome da letra C é CÊ. Em qual palavra a letra C tem o mesmo som do seu nome?",
+   "alternativas": [
+    "CASA",
+    "COCO",
+    "CEBOLA"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O nome da letra G é GÊ. Em qual palavra a letra G tem o som do seu nome?",
+   "alternativas": [
+    "GELADEIRA",
+    "GATO",
+    "GOTA"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva o nome destas três letras: B, D, P.",
+   "linha": true,
+   "resposta": "BÊ, DÊ, PÊ"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva uma palavra que comece com o som do nome da letra V (VÊ) e uma que comece com o som do nome da letra P (PÊ).",
+   "linhas": 2,
+   "resposta": "Exemplos: VERDE, VELA, VESTIDO; PERA, PEDRA, PERU."
+  }
+ ]
+}

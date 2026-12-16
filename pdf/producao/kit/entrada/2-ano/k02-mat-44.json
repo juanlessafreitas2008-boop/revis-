@@ -1,0 +1,155 @@
+{
+ "id": "k02-mat-44",
+ "colecao": "Kit de atividades",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2º ano",
+ "titulo": "Sorteio na caixa: qual cor sai mais?",
+ "resumo": "Prever o resultado de sorteios e classificar acontecimentos em muito prováveis, pouco prováveis, improváveis ou impossíveis.",
+ "tipo": "lista",
+ "bncc": [
+  "EF02MA21"
+ ],
+ "desenhos": {
+  "k02-mat-44-caixas": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"596\" height=\"256\" rx=\"14\" fill=\"#fff8ef\" stroke=\"none\"/><rect x=\"20\" y=\"60\" width=\"160\" height=\"150\" rx=\"12\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"70\" y=\"52\" width=\"60\" height=\"16\" rx=\"6\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"0\"/><text x=\"100\" y=\"36\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">CAIXA A</text><circle cx=\"46\" cy=\"96\" r=\"14\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"82\" cy=\"96\" r=\"14\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"118\" cy=\"96\" r=\"14\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"154\" cy=\"96\" r=\"14\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"46\" cy=\"134\" r=\"14\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"82\" cy=\"134\" r=\"14\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"118\" cy=\"134\" r=\"14\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"154\" cy=\"134\" r=\"14\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"46\" cy=\"172\" r=\"14\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"220\" y=\"60\" width=\"160\" height=\"150\" rx=\"12\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"270\" y=\"52\" width=\"60\" height=\"16\" rx=\"6\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"0\"/><text x=\"300\" y=\"36\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">CAIXA B</text><circle cx=\"246\" cy=\"96\" r=\"14\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"282\" cy=\"96\" r=\"14\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"318\" cy=\"96\" r=\"14\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"354\" cy=\"96\" r=\"14\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"246\" cy=\"134\" r=\"14\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"282\" cy=\"134\" r=\"14\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"420\" y=\"60\" width=\"160\" height=\"150\" rx=\"12\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"470\" y=\"52\" width=\"60\" height=\"16\" rx=\"6\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"0\"/><text x=\"500\" y=\"36\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">CAIXA C</text><circle cx=\"446\" cy=\"96\" r=\"14\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"482\" cy=\"96\" r=\"14\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"518\" cy=\"96\" r=\"14\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"554\" cy=\"96\" r=\"14\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"446\" cy=\"134\" r=\"14\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"482\" cy=\"134\" r=\"14\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"100\" y=\"240\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">8 azuis e 1 vermelha</text><text x=\"300\" y=\"240\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">6 verdes</text><text x=\"500\" y=\"240\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">3 amarelas e 3 roxas</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Num SORTEIO, tiramos uma bolinha da caixa SEM OLHAR. Não dá para saber com certeza qual vai sair, mas dá para prever. Se há muitas bolinhas de uma cor, sair essa cor é MUITO PROVÁVEL. Se há poucas, é POUCO PROVÁVEL. Se não há nenhuma bolinha daquela cor, é IMPOSSÍVEL. Quando algo quase nunca acontece, dizemos que é IMPROVÁVEL. Exemplo: numa caixa só com bolinhas verdes, tirar uma bolinha verde é certo."
+  },
+  {
+   "t": "figura",
+   "nome": "k02-mat-44-caixas",
+   "legenda": "Três caixas de sorteio com bolinhas coloridas.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na caixa A, qual cor tem mais chance de sair?",
+   "alternativas": [
+    "Vermelha",
+    "Azul",
+    "As duas têm a mesma chance"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na caixa A, tirar a bolinha vermelha é:",
+   "alternativas": [
+    "muito provável",
+    "impossível",
+    "pouco provável"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na caixa A, tirar uma bolinha amarela é provável ou impossível? Por quê?",
+   "linha": true,
+   "resposta": "Impossível, porque não há bolinha amarela na caixa A."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na caixa B, tirar uma bolinha verde é:",
+   "alternativas": [
+    "certo, porque todas são verdes",
+    "pouco provável",
+    "impossível"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na caixa C, o que podemos dizer?",
+   "alternativas": [
+    "Sair amarela é mais provável.",
+    "Sair roxa é mais provável.",
+    "Amarela e roxa têm a mesma chance."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas bolinhas há na caixa A ao todo?",
+   "linha": true,
+   "resposta": "9 bolinhas (8 azuis e 1 vermelha)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual caixa é IMPOSSÍVEL tirar uma bolinha azul?",
+   "alternativas": [
+    "Na caixa A",
+    "Nas caixas B e C",
+    "Em nenhuma"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que você poderia fazer na caixa A para a bolinha vermelha ficar mais fácil de sair?",
+   "linha": true,
+   "resposta": "Colocar mais bolinhas vermelhas ou tirar algumas azuis."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Fazer calor num dia de verão é:",
+   "alternativas": [
+    "muito provável",
+    "impossível",
+    "improvável"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Encontrar um dinossauro vivo no recreio da escola é:",
+   "alternativas": [
+    "muito provável",
+    "pouco provável",
+    "impossível"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um elefante entrar na sua sala de aula amanhã é:",
+   "alternativas": [
+    "muito provável",
+    "improvável",
+    "certo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao jogar um dado de 6 faces, sair o número 7 é provável ou impossível?",
+   "linha": true,
+   "resposta": "Impossível, porque o dado só tem os números de 1 a 6."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao jogar uma moeda, o que é verdade?",
+   "alternativas": [
+    "Sai mais cara do que coroa.",
+    "Cara e coroa têm a mesma chance.",
+    "É impossível sair coroa."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Monte uma caixa em que tirar uma bolinha roxa seja POUCO PROVÁVEL. Diga quantas bolinhas de cada cor você colocaria.",
+   "linha": true,
+   "resposta": "Resposta pessoal. Exemplo: 1 roxa e 7 amarelas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva um acontecimento do seu dia a dia que seja muito provável e um que seja impossível.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplos: muito provável, almoçar hoje; impossível, um gato voar sozinho até a Lua."
+  }
+ ]
+}

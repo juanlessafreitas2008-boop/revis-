@@ -1,0 +1,160 @@
+{
+ "id": "k04-cie-21",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 4º ano",
+ "titulo": "Teia alimentar: quando as cadeias se cruzam",
+ "resumo": "Ler e construir uma teia alimentar, reconhecer as posições dos seres vivos e prever o que acontece quando um deles some.",
+ "tipo": "lista",
+ "bncc": [
+  "EF04CI04"
+ ],
+ "desenhos": {
+  "k04-cie-21-teia": "<svg viewBox=\"0 0 330 232\"><rect x=\"2\" y=\"2\" width=\"326\" height=\"228\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"148.7\" y1=\"196\" x2=\"131.3\" y2=\"178.9\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"126.3,174 135,176.1 128.5,182.7\" fill=\"#16213f\" stroke-linejoin=\"round\"/><line x1=\"193.7\" y1=\"196\" x2=\"227.1\" y2=\"177.4\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"233.3,174 228.8,181.8 224.3,173.7\" fill=\"#16213f\" stroke-linejoin=\"round\"/><line x1=\"96.8\" y1=\"142\" x2=\"79.7\" y2=\"121.4\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"75.2,116 83.7,119 76.6,124.9\" fill=\"#16213f\" stroke-linejoin=\"round\"/><line x1=\"127.9\" y1=\"142\" x2=\"151.8\" y2=\"120.7\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"157.1,116 154.4,124.6 148.2,117.7\" fill=\"#16213f\" stroke-linejoin=\"round\"/><line x1=\"62\" y1=\"84\" x2=\"62\" y2=\"59\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"62,52 66.6,59.7 57.4,59.7\" fill=\"#16213f\" stroke-linejoin=\"round\"/><line x1=\"193.8\" y1=\"84\" x2=\"225.9\" y2=\"56.5\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"231.2,52 228.4,60.5 222.4,53.5\" fill=\"#16213f\" stroke-linejoin=\"round\"/><line x1=\"260.4\" y1=\"142\" x2=\"252.3\" y2=\"59\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"251.6,52 256.9,59.2 247.7,60.1\" fill=\"#16213f\" stroke-linejoin=\"round\"/><rect x=\"123\" y=\"199\" width=\"84\" height=\"26\" rx=\"10\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"165\" y=\"217\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">capim</text><rect x=\"68\" y=\"145\" width=\"84\" height=\"26\" rx=\"10\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"110\" y=\"163\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">gafanhoto</text><rect x=\"220\" y=\"145\" width=\"84\" height=\"26\" rx=\"10\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"262\" y=\"163\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">preá</text><rect x=\"20\" y=\"87\" width=\"84\" height=\"26\" rx=\"10\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"62\" y=\"105\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">pássaro</text><rect x=\"133\" y=\"87\" width=\"84\" height=\"26\" rx=\"10\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"175\" y=\"105\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">sapo</text><rect x=\"20\" y=\"23\" width=\"84\" height=\"26\" rx=\"10\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"62\" y=\"41\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">gavião</text><rect x=\"208\" y=\"23\" width=\"84\" height=\"26\" rx=\"10\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"250\" y=\"41\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">cobra</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Na natureza, um animal quase nunca come um só tipo de alimento e quase sempre serve de alimento para mais de um animal. Por isso, as cadeias alimentares se cruzam e formam uma teia alimentar. As setas apontam de quem é comido para quem come, mostrando o caminho da energia. Exemplo: na teia do desenho, o gafanhoto come capim e é comido pelo sapo e pelo pássaro. Assim, ele aparece em duas cadeias: capim → gafanhoto → sapo → cobra e capim → gafanhoto → pássaro → gavião."
+  },
+  {
+   "t": "figura",
+   "nome": "k04-cie-21-teia",
+   "legenda": "Teia alimentar de um campo: cada seta vai de quem serve de alimento para quem se alimenta.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na teia do desenho, qual ser vivo é o produtor?",
+   "alternativas": [
+    "Gafanhoto",
+    "Capim",
+    "Cobra",
+    "Gavião"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais animais da teia comem o gafanhoto?",
+   "linha": true,
+   "resposta": "O sapo e o pássaro."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas cadeias alimentares diferentes existem nessa teia, começando no capim?",
+   "alternativas": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva a cadeia alimentar da teia que termina no gavião.",
+   "linha": true,
+   "resposta": "capim → gafanhoto → pássaro → gavião"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na teia, a seta que vai do preá para a cobra quer dizer:",
+   "alternativas": [
+    "o preá serve de alimento para a cobra",
+    "a cobra serve de alimento para o preá",
+    "o preá e a cobra comem capim",
+    "a cobra e o preá nunca se encontram"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na cadeia capim → preá → cobra, a cobra é consumidora secundária. E na cadeia capim → gafanhoto → sapo → cobra, que posição ela ocupa? O que isso mostra?",
+   "linhas": 2,
+   "resposta": "Consumidora terciária. Isso mostra que o mesmo animal pode ocupar posições diferentes em cadeias diferentes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual animal da teia é consumidor primário?",
+   "alternativas": [
+    "Sapo",
+    "Gavião",
+    "Preá",
+    "Cobra"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se os gafanhotos sumissem desse ambiente, quais animais perderiam alimento logo de início?",
+   "alternativas": [
+    "O sapo e o pássaro",
+    "A cobra e o preá",
+    "Só o capim",
+    "Nenhum animal"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Continue o raciocínio: sem gafanhotos, o que poderia acontecer com o gavião? E com o capim?",
+   "linhas": 3,
+   "resposta": "O gavião teria menos pássaros para comer, porque os pássaros ficariam sem gafanhotos. O capim poderia crescer mais, porque não seria comido pelos gafanhotos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que uma teia alimentar mostra melhor a natureza do que uma cadeia alimentar sozinha?",
+   "alternativas": [
+    "Porque tem menos seres vivos",
+    "Porque não tem produtores",
+    "Porque não usa setas",
+    "Porque mostra que os animais comem e são comidos por vários seres vivos"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nessa teia, para onde vai a energia que o capim captou do Sol?",
+   "linha": true,
+   "resposta": "Passa para os animais que comem o capim (gafanhoto e preá) e depois para os que comem esses animais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marque os animais da teia que comem animais que comem plantas (consumidores secundários em alguma cadeia):",
+   "itens": [
+    "Gafanhoto",
+    "Sapo",
+    "Pássaro",
+    "Preá",
+    "Cobra"
+   ],
+   "resposta": "Sapo, pássaro e cobra (a cobra é secundária quando come o preá)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando um animal da teia morre, quem continua o caminho da matéria? Explique.",
+   "linhas": 2,
+   "resposta": "Os decompositores, como fungos e bactérias. Eles decompõem o corpo e devolvem nutrientes ao solo, que o capim usa para crescer."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O pássaro também come sementes de capim. Que nova seta deveria ser desenhada na teia?",
+   "alternativas": [
+    "Do pássaro para o capim",
+    "Do capim para o pássaro",
+    "Do gavião para o pássaro",
+    "Do sapo para o pássaro"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Monte uma pequena teia com estes seres vivos: milho, rato, galinha, cobra e gavião. Escreva pelo menos três cadeias.",
+   "linhas": 3,
+   "resposta": "Possíveis cadeias: milho → rato → cobra; milho → galinha → gavião; milho → rato → gavião; milho → rato → cobra → gavião."
+  }
+ ]
+}

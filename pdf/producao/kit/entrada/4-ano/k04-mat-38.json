@@ -1,0 +1,155 @@
+{
+ "id": "k04-mat-38",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Planta baixa e croqui: lendo o espaço",
+ "resumo": "Ler plantas baixas e croquis, descrever caminhos com direita e esquerda e reconhecer ruas paralelas e perpendiculares.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF04MA16"
+ ],
+ "desenhos": {
+  "k04-mat-38-planta": "<svg viewBox=\"0 0 420 285\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"416\" height=\"281\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"20\" y=\"20\" width=\"140\" height=\"110\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"4\"/><rect x=\"160\" y=\"20\" width=\"80\" height=\"110\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"4\"/><rect x=\"240\" y=\"20\" width=\"160\" height=\"110\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"4\"/><rect x=\"20\" y=\"130\" width=\"380\" height=\"120\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"4\"/><line x1=\"70\" y1=\"130\" x2=\"106\" y2=\"130\" stroke=\"#fff8ef\" stroke-width=\"6\"/><line x1=\"182\" y1=\"130\" x2=\"214\" y2=\"130\" stroke=\"#fff8ef\" stroke-width=\"6\"/><line x1=\"300\" y1=\"130\" x2=\"336\" y2=\"130\" stroke=\"#fff8ef\" stroke-width=\"6\"/><line x1=\"190\" y1=\"250\" x2=\"236\" y2=\"250\" stroke=\"#fff8ef\" stroke-width=\"6\"/><text x=\"90\" y=\"80\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Quarto</text><text x=\"200\" y=\"80\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Banheiro</text><text x=\"320\" y=\"80\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Cozinha</text><text x=\"210\" y=\"195\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Sala</text><text x=\"213\" y=\"275\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Entrada</text><polygon points=\"213,262 205,252 221,252\" fill=\"#16213f\"/></svg>",
+  "k04-mat-38-croqui": "<svg viewBox=\"0 0 520 285\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"516\" height=\"281\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"20\" y=\"70\" width=\"480\" height=\"34\" fill=\"#d9d9d9\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"20\" y=\"190\" width=\"480\" height=\"34\" fill=\"#d9d9d9\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"250\" y=\"20\" width=\"34\" height=\"250\" fill=\"#d9d9d9\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"252\" y=\"72\" width=\"30\" height=\"30\" fill=\"#d9d9d9\"/><rect x=\"252\" y=\"192\" width=\"30\" height=\"30\" fill=\"#d9d9d9\"/><text x=\"120\" y=\"92\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Rua das Flores</text><text x=\"120\" y=\"212\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Rua do Sol</text><text x=\"272\" y=\"160\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\" transform=\"rotate(-90 272 160)\">Avenida Central</text><rect x=\"60\" y=\"24\" width=\"90\" height=\"38\" rx=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"105\" y=\"48\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Escola</text><rect x=\"80\" y=\"232\" width=\"90\" height=\"38\" rx=\"8\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"125\" y=\"256\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Padaria</text><rect x=\"296\" y=\"232\" width=\"90\" height=\"38\" rx=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"341\" y=\"256\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Praça</text><rect x=\"330\" y=\"24\" width=\"110\" height=\"38\" rx=\"8\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"385\" y=\"48\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Biblioteca</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Planta baixa é o desenho de um lugar visto de cima, como se a casa estivesse sem telhado. Ela mostra os cômodos, as paredes e as portas. Croqui é um desenho simples, feito à mão, que mostra ruas e pontos de referência para ajudar alguém a chegar a um lugar. Exemplo: \"Siga pela Rua das Flores e vire à direita na Avenida Central\"."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "A planta baixa"
+  },
+  {
+   "t": "texto",
+   "titulo": "Como ler uma planta baixa",
+   "paragrafos": [
+    "Na planta, cada cômodo aparece como um retângulo, e o tamanho do desenho mostra se o cômodo é grande ou pequeno. As aberturas nas paredes são as portas.",
+    "Para descrever onde está um cômodo, usamos palavras como ao lado de, entre, em frente a, à direita e à esquerda."
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k04-mat-38-planta",
+   "legenda": "Planta baixa de uma casa vista de cima. As aberturas nas paredes são portas.",
+   "grande": true
+  },
+  {
+   "t": "subtitulo",
+   "texto": "O croqui e as ruas"
+  },
+  {
+   "t": "texto",
+   "titulo": "Ruas paralelas e perpendiculares",
+   "paragrafos": [
+    "Duas ruas são paralelas quando seguem lado a lado e nunca se cruzam, como os trilhos de um trem. Duas ruas são perpendiculares quando se cruzam formando cantos retos, como as linhas de um caderno quadriculado.",
+    "O lugar onde duas ruas se cruzam se chama cruzamento. Uma esquina é cada canto desse cruzamento."
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k04-mat-38-croqui",
+   "legenda": "Croqui de um bairro com duas ruas e uma avenida.",
+   "grande": true
+  },
+  {
+   "t": "lista",
+   "titulo": "Palavras para descrever um caminho",
+   "itens": [
+    "Siga em frente pela rua...",
+    "Vire à direita ou à esquerda na rua...",
+    "Atravesse o cruzamento.",
+    "O lugar fica na esquina, do lado direito ou do lado esquerdo."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "A planta baixa mostra a casa vista de qual jeito?",
+   "alternativas": [
+    "De frente",
+    "De cima",
+    "De lado",
+    "De baixo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na planta baixa, qual é o maior cômodo da casa?",
+   "alternativas": [
+    "A sala",
+    "O banheiro",
+    "O quarto",
+    "A cozinha"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quem entra pela porta de entrada chega primeiro em qual cômodo?",
+   "linha": true,
+   "resposta": "Na sala."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na planta, qual cômodo fica entre o quarto e a cozinha?",
+   "linha": true,
+   "resposta": "O banheiro."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No croqui, a Rua das Flores e a Rua do Sol são:",
+   "alternativas": [
+    "Perpendiculares, porque se cruzam",
+    "Paralelas, porque seguem lado a lado e não se cruzam",
+    "A mesma rua",
+    "Ruas que formam uma esquina"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No croqui, a Avenida Central e a Rua das Flores são:",
+   "alternativas": [
+    "Paralelas, porque nunca se cruzam",
+    "Ruas sem cruzamento",
+    "Perpendiculares, porque se cruzam formando cantos retos",
+    "Curvas"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "No croqui, que lugar fica bem na esquina da Avenida Central com a Rua do Sol?",
+   "linha": true,
+   "resposta": "A praça."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa sai da escola e anda pela Rua das Flores na direção da Avenida Central. Ao chegar à avenida, para ir até a Rua do Sol, ela deve virar para que lado?",
+   "alternativas": [
+    "Para a esquerda",
+    "Não precisa virar",
+    "Deve voltar para trás",
+    "Para a direita"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descreva um caminho para ir da escola até a praça usando o croqui.",
+   "linhas": 3,
+   "resposta": "Sair da escola, seguir pela Rua das Flores até a Avenida Central, virar à direita e descer pela avenida até a Rua do Sol. A praça fica na esquina, do lado esquerdo de quem desce a avenida."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pense no caminho da sua casa até a escola. Escreva dois pontos de referência que ajudariam um colega a fazer esse caminho.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Espera-se que o aluno cite lugares fáceis de ver, como uma praça, uma padaria, uma igreja ou um cruzamento."
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "id": "k04-mat-44",
+ "colecao": "Kit de atividades",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 4º ano",
+ "titulo": "Problemas em etapas com o modelo de barras",
+ "resumo": "Desenhar barras para entender problemas de adição e subtração com números grandes e resolvê-los em etapas.",
+ "tipo": "lista",
+ "bncc": [
+  "EF04MA03"
+ ],
+ "desenhos": {
+  "k04-mat-44-figurinhas": "<svg viewBox=\"0 0 510 135\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"506\" height=\"131\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"40\" y=\"52\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">Ana</text><text x=\"40\" y=\"102\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">Beto</text><rect x=\"90\" y=\"30\" width=\"250\" height=\"34\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"215\" y=\"53\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1 250</text><rect x=\"90\" y=\"80\" width=\"250\" height=\"34\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"215\" y=\"103\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1 250</text><rect x=\"340\" y=\"80\" width=\"76\" height=\"34\" rx=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"378\" y=\"103\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">380</text><path d=\"M440 30 q12 0 12 12 v30 q0 8 10 8 q-10 0 -10 8 v30 q0 12 -12 12\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"478\" y=\"86\" font-family=\"Arial\" font-size=\"20\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">?</text></svg>",
+  "k04-mat-44-arrecadacao": "<svg viewBox=\"0 0 510 125\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"506\" height=\"121\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M30 48 q0 -14 14 -14 h196 q14 0 14 -14 q0 14 14 14 h196 q14 0 14 14\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"254\" y=\"15\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">4 500 reais</text><rect x=\"30\" y=\"50\" width=\"180\" height=\"40\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"120\" y=\"76\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1 800</text><rect x=\"210\" y=\"50\" width=\"135\" height=\"40\" rx=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"277\" y=\"76\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1 350</text><rect x=\"345\" y=\"50\" width=\"133\" height=\"40\" rx=\"6\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"411\" y=\"76\" font-family=\"Arial\" font-size=\"18\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">?</text><text x=\"120\" y=\"112\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">festa</text><text x=\"277\" y=\"112\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">bazar</text><text x=\"411\" y=\"112\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">rifa</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "No modelo de barras, cada quantidade vira uma barra. Barras maiores mostram quantidades maiores, e o ponto de interrogação marca o que queremos descobrir. Exemplo: Ana tem 1 250 figurinhas e Beto tem 380 a mais que ela. A barra de Beto é a de Ana mais um pedaço de 380. Etapa 1: Beto tem 1 250 + 380 = 1 630. Etapa 2: juntos, eles têm 1 250 + 1 630 = 2 880."
+  },
+  {
+   "t": "figura",
+   "nome": "k04-mat-44-figurinhas",
+   "legenda": "As figurinhas de Ana e de Beto. O ponto de interrogação mostra o total dos dois.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas figurinhas Beto tem?",
+   "alternativas": [
+    "870",
+    "1 630",
+    "1 250",
+    "1 530"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas figurinhas Ana e Beto têm juntos?",
+   "linha": true,
+   "resposta": "2 880 figurinhas"
+  },
+  {
+   "t": "figura",
+   "nome": "k04-mat-44-arrecadacao",
+   "legenda": "O que a escola arrecadou: 4 500 reais ao todo, em três eventos.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos reais a escola arrecadou com a rifa?",
+   "alternativas": [
+    "3 150",
+    "2 700",
+    "1 350",
+    "1 450"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos reais a festa arrecadou a mais que o bazar?",
+   "linha": true,
+   "resposta": "450 reais (1 800 - 1 350)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma loja tinha 2 400 camisetas. Vendeu 875 de manhã e 1 090 à tarde. Quantas camisetas sobraram?",
+   "linha": true,
+   "resposta": "435 camisetas (875 + 1 090 = 1 965 e 2 400 - 1 965 = 435)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma biblioteca tem 3 200 livros. Deles, 1 450 são de histórias. O resto está dividido igualmente entre livros de ciências e de poesia. Quantos são de poesia?",
+   "linha": true,
+   "resposta": "875 livros (3 200 - 1 450 = 1 750 e 1 750 ÷ 2 = 875)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a melhor estimativa para 4 980 + 3 020?",
+   "alternativas": [
+    "Cerca de 7 000",
+    "Cerca de 9 000",
+    "Cerca de 2 000",
+    "Cerca de 8 000"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "A cidade inventada de Vale Verde tem 12 450 moradores e a de Monte Claro tem 9 870. Quantos moradores Vale Verde tem a mais?",
+   "alternativas": [
+    "3 420",
+    "2 620",
+    "2 580",
+    "22 320"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um caminhão leva até 3 500 kg. Já foram colocadas duas cargas, de 1 280 kg e de 1 470 kg. Quantos quilos ainda cabem?",
+   "linha": true,
+   "resposta": "750 kg"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lia tinha 2 000 reais. Comprou uma geladeira de 1 349 reais e um ventilador de 189 reais. Quanto sobrou?",
+   "alternativas": [
+    "462 reais",
+    "538 reais",
+    "651 reais",
+    "472 reais"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um estádio tem 25 000 lugares. Num jogo, 18 750 lugares foram ocupados. Quantos ficaram vazios?",
+   "linha": true,
+   "resposta": "6 250 lugares"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pedro tinha 560 reais, ganhou 240 de presente e depois gastou 395. Com quanto ficou?",
+   "linha": true,
+   "resposta": "405 reais (560 + 240 = 800 e 800 - 395 = 405)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma família vai viajar 1 200 km. No primeiro dia andou 480 km e no segundo, 395 km. Quantos quilômetros faltam?",
+   "alternativas": [
+    "875 km",
+    "720 km",
+    "325 km",
+    "425 km"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana tem 750 reais guardados e Beto tem 230 reais a menos que ela. Desenhe as barras no caderno e descubra quanto os dois têm juntos.",
+   "linhas": 3,
+   "resposta": "Beto tem 750 - 230 = 520 reais. Juntos têm 750 + 520 = 1 270 reais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Rui fez 3 000 - 1 245 = 2 245. Use uma adição para conferir se ele acertou. Se errou, escreva o resultado certo.",
+   "linhas": 3,
+   "resposta": "Conferindo: 1 245 + 2 245 = 3 490, que não é 3 000. Rui errou. O certo é 3 000 - 1 245 = 1 755, pois 1 245 + 1 755 = 3 000."
+  }
+ ]
+}

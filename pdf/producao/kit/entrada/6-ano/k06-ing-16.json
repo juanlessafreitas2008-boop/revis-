@@ -1,0 +1,180 @@
+{
+ "id": "k06-ing-16",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Inglês",
+ "faixa": "Inglês · 6º ano",
+ "titulo": "Class survey: perguntando e contando respostas",
+ "resumo": "Fazer perguntas sobre gostos e família, coletar respostas da turma e ler um gráfico em inglês.",
+ "tipo": "lista",
+ "bncc": [
+  "EF06LI02",
+  "EF06LI17"
+ ],
+ "desenhos": {
+  "k06-ing-16-grafico": "<svg viewBox=\"0 0 380 230\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"376\" height=\"226\" rx=\"14\" fill=\"#fff8ef\"/><text x=\"190\" y=\"20\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Our favorite sports (class 6B)</text><line x1=\"110\" y1=\"24\" x2=\"110\" y2=\"192\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"102\" y=\"47\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">soccer</text><rect x=\"110\" y=\"30\" width=\"216\" height=\"22\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"334\" y=\"46\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">9</text><text x=\"102\" y=\"79\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">volleyball</text><rect x=\"110\" y=\"62\" width=\"144\" height=\"22\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"262\" y=\"78\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">6</text><text x=\"102\" y=\"111\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">basketball</text><rect x=\"110\" y=\"94\" width=\"96\" height=\"22\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"214\" y=\"110\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">4</text><text x=\"102\" y=\"143\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">swimming</text><rect x=\"110\" y=\"126\" width=\"72\" height=\"22\" rx=\"4\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"190\" y=\"142\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">3</text><text x=\"102\" y=\"175\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">skateboarding</text><rect x=\"110\" y=\"158\" width=\"48\" height=\"22\" rx=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"166\" y=\"174\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">2</text><text x=\"240\" y=\"214\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">number of students</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Numa pesquisa (survey), fazemos a mesma pergunta para várias pessoas e organizamos as respostas numa tabela ou num gráfico. Para perguntar o esporte favorito: \"What's your favorite sport?\". Para saber se alguém gosta de algo: \"Do you like swimming?\", com as respostas \"Yes, I do.\" ou \"No, I don't.\". Para falar de outra pessoa, usamos does: \"Does Bia like soccer? Yes, she does.\" Exemplo: \"How many students like volleyball?\" \"Six students like volleyball.\""
+  },
+  {
+   "t": "figura",
+   "nome": "k06-ing-16-grafico",
+   "legenda": "Resultado da pesquisa sobre esportes favoritos da turma 6B.",
+   "grande": true
+  },
+  {
+   "t": "tabela",
+   "titulo": "Some answers",
+   "cab": [
+    "Student",
+    "Favorite sport",
+    "Brothers or sisters"
+   ],
+   "linhas": [
+    [
+     "Bia",
+     "soccer",
+     "one brother"
+    ],
+    [
+     "Theo",
+     "swimming",
+     "two sisters"
+    ],
+    [
+     "Luana",
+     "volleyball",
+     "no brothers or sisters"
+    ],
+    [
+     "Rafael",
+     "skateboarding",
+     "one sister"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo gráfico, qual é o esporte favorito da turma?",
+   "alternativas": [
+    "Volleyball",
+    "Soccer",
+    "Swimming",
+    "Basketball"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "How many students like volleyball? Responda em inglês.",
+   "linha": true,
+   "resposta": "Six students like volleyball."
+  },
+  {
+   "t": "questao",
+   "enunciado": "How many students answered the survey?",
+   "alternativas": [
+    "20",
+    "9",
+    "24",
+    "22"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos alunos a mais preferem soccer do que basketball?",
+   "linha": true,
+   "resposta": "5 alunos (9 - 4 = 5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Which sport has the smallest number of students?",
+   "alternativas": [
+    "Skateboarding",
+    "Swimming",
+    "Soccer",
+    "Basketball"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual pergunta serve para saber o esporte favorito de um colega?",
+   "alternativas": [
+    "How old are you?",
+    "What's your favorite sport?",
+    "Where do you live?",
+    "What time is it?"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: \"______ you like basketball?\" \"Yes, I do.\"",
+   "alternativas": [
+    "Does",
+    "Is",
+    "Are",
+    "Do"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela, responda em inglês: \"What is Theo's favorite sport?\"",
+   "linha": true,
+   "resposta": "Theo's favorite sport is swimming."
+  },
+  {
+   "t": "questao",
+   "enunciado": "\"Does Luana have brothers or sisters?\"",
+   "alternativas": [
+    "Yes, she does.",
+    "No, she doesn't.",
+    "Yes, she is.",
+    "No, she isn't."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com o nome certo: \"______ has one brother.\"",
+   "linha": true,
+   "resposta": "Bia"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva em inglês a pergunta para saber se um colega tem irmãos.",
+   "linha": true,
+   "resposta": "Do you have brothers or sisters?"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase está correta sobre o gráfico?",
+   "alternativas": [
+    "Three students like swimming.",
+    "Three students likes swimming.",
+    "Three student like swimming.",
+    "Three students is like swimming."
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva duas frases em inglês sobre o resultado da pesquisa.",
+   "linhas": 2,
+   "resposta": "Exemplos: Nine students like soccer. Four students like basketball. Soccer is the favorite sport of the class."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie uma pergunta em inglês para fazer uma pesquisa na sua turma sobre outro assunto (comida, animal, matéria da escola) e escreva duas respostas possíveis.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: What's your favorite school subject? My favorite subject is Science. My favorite subject is Art."
+  }
+ ]
+}

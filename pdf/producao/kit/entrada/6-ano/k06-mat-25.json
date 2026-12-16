@@ -1,0 +1,151 @@
+{
+ "id": "k06-mat-25",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 6º ano",
+ "titulo": "Ampliar e reduzir figuras na malha",
+ "resumo": "Ampliar e reduzir figuras planas na malha quadriculada, mantendo a forma, e observar o que acontece com lados, ângulos, perímetro e área.",
+ "tipo": "lista",
+ "bncc": [
+  "EF06MA21"
+ ],
+ "desenhos": {
+  "k06-mat-25-malha": "<svg viewBox=\"0 0 236 140\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"232\" height=\"136\" rx=\"14\" fill=\"#fff8ef\"/><line x1=\"14\" y1=\"14\" x2=\"14\" y2=\"126\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"30\" y1=\"14\" x2=\"30\" y2=\"126\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"46\" y1=\"14\" x2=\"46\" y2=\"126\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"126\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"78\" y1=\"14\" x2=\"78\" y2=\"126\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"94\" y1=\"14\" x2=\"94\" y2=\"126\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"110\" y1=\"14\" x2=\"110\" y2=\"126\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"126\" y1=\"14\" x2=\"126\" y2=\"126\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"142\" y1=\"14\" x2=\"142\" y2=\"126\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"158\" y1=\"14\" x2=\"158\" y2=\"126\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"174\" y1=\"14\" x2=\"174\" y2=\"126\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"190\" y1=\"14\" x2=\"190\" y2=\"126\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"206\" y1=\"14\" x2=\"206\" y2=\"126\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"222\" y1=\"14\" x2=\"222\" y2=\"126\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"14\" y1=\"14\" x2=\"222\" y2=\"14\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"14\" y1=\"30\" x2=\"222\" y2=\"30\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"14\" y1=\"46\" x2=\"222\" y2=\"46\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"14\" y1=\"62\" x2=\"222\" y2=\"62\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"14\" y1=\"78\" x2=\"222\" y2=\"78\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"14\" y1=\"94\" x2=\"222\" y2=\"94\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"14\" y1=\"110\" x2=\"222\" y2=\"110\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"14\" y1=\"126\" x2=\"222\" y2=\"126\" stroke=\"#94dbe3\" stroke-width=\"1\"/><polygon points=\"30,110 78,110 78,94 46,94 46,62 30,62\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"110,126 206,126 206,94 142,94 142,30 110,30\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"55.6\" y=\"49.2\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A</text><text x=\"174\" y=\"39.6\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">B</text></svg>",
+  "k06-mat-25-retangulos": "<svg viewBox=\"0 0 250 110\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"246\" height=\"106\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"14\" y=\"50\" width=\"30\" height=\"20\" rx=\"3\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"29\" y=\"92\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">3 × 2</text><rect x=\"70\" y=\"30\" width=\"60\" height=\"40\" rx=\"3\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"100\" y=\"92\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">6 × 4</text><rect x=\"150\" y=\"20\" width=\"90\" height=\"50\" rx=\"3\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"195\" y=\"92\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">9 × 5</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Ampliar uma figura sem deformá-la é multiplicar todas as medidas dos lados pelo mesmo número. Reduzir é dividir todas as medidas pelo mesmo número. A figura nova tem a mesma forma e os mesmos ângulos da original: dizemos que as duas são semelhantes. Exemplo: um retângulo de 3 por 2 quadradinhos ampliado 2 vezes fica com 6 por 4. O perímetro passa de 10 para 20 (dobra), e a área passa de 6 para 24 quadradinhos (fica 4 vezes maior)."
+  },
+  {
+   "t": "figura",
+   "nome": "k06-mat-25-malha",
+   "legenda": "Na malha, a figura A foi ampliada e virou a figura B. Cada lado de quadradinho vale 1 unidade.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na malha, o lado de baixo da figura A mede 3 unidades. Quanto mede o lado de baixo da figura B?",
+   "alternativas": [
+    "3 unidades",
+    "5 unidades",
+    "6 unidades",
+    "9 unidades"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por qual número as medidas da figura A foram multiplicadas para formar a figura B?",
+   "alternativas": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o perímetro da figura A, em unidades?",
+   "linha": true,
+   "resposta": "12 unidades (3 + 1 + 2 + 2 + 1 + 3)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o perímetro da figura B?",
+   "linha": true,
+   "resposta": "24 unidades, o dobro do perímetro de A."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos quadradinhos cabem na figura A? E na figura B?",
+   "linha": true,
+   "resposta": "A tem 5 quadradinhos e B tem 20 quadradinhos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Comparando os ângulos das figuras A e B, podemos dizer que:",
+   "alternativas": [
+    "os ângulos de B são o dobro dos ângulos de A",
+    "os ângulos de B são a metade dos de A",
+    "os ângulos são iguais nas duas figuras",
+    "os ângulos de B são 4 vezes maiores"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um retângulo de 4 cm por 6 cm foi reduzido à metade, sem deformar. Quais são as novas medidas?",
+   "linha": true,
+   "resposta": "2 cm por 3 cm."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo tem lados de 3 cm, 4 cm e 5 cm. Ele foi ampliado 3 vezes. Quanto medem os lados do novo triângulo?",
+   "linha": true,
+   "resposta": "9 cm, 12 cm e 15 cm."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O retângulo de 3 por 2 da figura foi desenhado de novo duas vezes. Qual dos desenhos é uma ampliação sem deformação?",
+   "alternativas": [
+    "Só o de 6 × 4",
+    "Só o de 9 × 5",
+    "Os dois",
+    "Nenhum dos dois"
+   ],
+   "correta": 0,
+   "fig": "k06-mat-25-retangulos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma foto de 10 cm por 15 cm vai ser ampliada sem deformar. Qual destes tamanhos serve?",
+   "alternativas": [
+    "20 cm por 25 cm",
+    "15 cm por 20 cm",
+    "12 cm por 17 cm",
+    "30 cm por 45 cm"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um quadrado de lado 5 cm foi ampliado, e o lado passou a medir 10 cm. Quanto valiam o perímetro e a área antes e quanto valem depois?",
+   "linha": true,
+   "resposta": "Antes: perímetro 20 cm e área 25 cm². Depois: perímetro 40 cm e área 100 cm²."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se uma figura for ampliada multiplicando todos os lados por 3, a área fica multiplicada por:",
+   "alternativas": [
+    "3",
+    "6",
+    "9",
+    "12"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um desenho de 12 cm por 8 cm foi reduzido, dividindo as medidas por 4. Quais são as medidas do desenho reduzido?",
+   "linha": true,
+   "resposta": "3 cm por 2 cm."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Júlio transformou um retângulo de 2 cm por 4 cm em outro de 4 cm por 6 cm e disse que fez uma ampliação. Ele está certo? Explique.",
+   "linhas": 3,
+   "resposta": "Não. Ele multiplicou o lado de 2 cm por 2, mas o lado de 4 cm não foi multiplicado por 2 (deveria ficar 8 cm). Como os lados não foram multiplicados pelo mesmo número, a figura ficou deformada."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um retângulo de 8 cm por 12 cm foi reduzido, sem deformar, e ficou com perímetro de 10 cm. Quais são as novas medidas? Mostre como pensou.",
+   "linhas": 3,
+   "resposta": "O perímetro original é 40 cm. Como 40 ÷ 10 = 4, as medidas foram divididas por 4: o novo retângulo mede 2 cm por 3 cm."
+  }
+ ]
+}

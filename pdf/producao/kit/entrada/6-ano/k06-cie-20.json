@@ -1,0 +1,179 @@
+{
+ "id": "k06-cie-20",
+ "colecao": "Kit de atividades",
+ "serie": "6º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 6º ano",
+ "titulo": "A sombra do gnômon: Sol, rotação e translação",
+ "resumo": "Ler medidas da sombra de uma vara ao longo do dia e do ano e relacioná-las aos movimentos da Terra.",
+ "tipo": "lista",
+ "bncc": [
+  "EF06CI14"
+ ],
+ "desenhos": {
+  "k06-cie-20-cena": "<svg viewBox=\"0 0 400 210\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"206\" rx=\"14\" fill=\"#fff8ef\"/><path d=\"M40 150 Q200 -40 360 150\" fill=\"none\" stroke=\"#f5b47c\" stroke-width=\"3\" stroke-dasharray=\"6 6\"/><circle cx=\"56\" cy=\"118\" r=\"13\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"200\" cy=\"48\" r=\"13\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"344\" cy=\"118\" r=\"13\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"56\" y=\"98\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">8h</text><text x=\"200\" y=\"28\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">12h</text><text x=\"344\" y=\"98\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">16h</text><rect x=\"10\" y=\"160\" width=\"380\" height=\"16\" rx=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"200\" y1=\"160\" x2=\"296\" y2=\"160\" stroke=\"#16213f\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\"0.55\"/><line x1=\"200\" y1=\"160\" x2=\"104\" y2=\"160\" stroke=\"#16213f\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\"0.3\"/><line x1=\"200\" y1=\"160\" x2=\"208\" y2=\"168\" stroke=\"#16213f\" stroke-width=\"7\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"160\" x2=\"200\" y2=\"100\" stroke=\"#16213f\" stroke-width=\"5\" stroke-linecap=\"round\"/><text x=\"296\" y=\"152\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">sombra das 8h</text><text x=\"104\" y=\"152\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">sombra das 16h</text><text x=\"220\" y=\"196\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">sombra das 12h</text><text x=\"30\" y=\"196\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">LESTE</text><text x=\"370\" y=\"196\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">OESTE</text><text x=\"212\" y=\"112\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">vara</text></svg>",
+  "k06-cie-20-grafico": "<svg viewBox=\"0 0 340 220\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"216\" rx=\"14\" fill=\"#fff8ef\"/><line x1=\"50\" y1=\"180\" x2=\"325\" y2=\"180\" stroke=\"#16213f\" stroke-width=\"1\" opacity=\"0.25\"/><text x=\"44\" y=\"184.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">0</text><line x1=\"50\" y1=\"133\" x2=\"325\" y2=\"133\" stroke=\"#16213f\" stroke-width=\"1\" opacity=\"0.25\"/><text x=\"44\" y=\"137.33333333333334\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">60</text><line x1=\"50\" y1=\"87\" x2=\"325\" y2=\"87\" stroke=\"#16213f\" stroke-width=\"1\" opacity=\"0.25\"/><text x=\"44\" y=\"90.66666666666667\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">120</text><line x1=\"50\" y1=\"40\" x2=\"325\" y2=\"40\" stroke=\"#16213f\" stroke-width=\"1\" opacity=\"0.25\"/><text x=\"44\" y=\"44.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">180</text><line x1=\"50\" y1=\"180\" x2=\"325\" y2=\"180\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"50\" y1=\"180\" x2=\"50\" y2=\"30\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"68\" y=\"56\" width=\"34\" height=\"124\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"85\" y=\"50.55555555555556\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">160</text><text x=\"85\" y=\"196\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">8h</text><rect x=\"122\" y=\"133\" width=\"34\" height=\"47\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"139\" y=\"128.33333333333334\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">60</text><text x=\"139\" y=\"196\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">10h</text><rect x=\"176\" y=\"164\" width=\"34\" height=\"16\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"193\" y=\"159.44444444444446\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">20</text><text x=\"193\" y=\"196\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">12h</text><rect x=\"230\" y=\"133\" width=\"34\" height=\"47\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"247\" y=\"128.33333333333334\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">60</text><text x=\"247\" y=\"196\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">14h</text><rect x=\"284\" y=\"56\" width=\"34\" height=\"124\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"301\" y=\"50.55555555555556\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">160</text><text x=\"301\" y=\"196\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">16h</text><text x=\"16\" y=\"22\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">sombra (cm)</text><text x=\"190\" y=\"212\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">horário</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O gnômon é uma vara fincada na vertical, usada desde a Antiguidade para acompanhar o Sol. Como a Terra gira (rotação), o Sol parece nascer no leste, subir no céu e se pôr no oeste. A sombra fica sempre do lado oposto ao Sol: de manhã aponta para o oeste e à tarde, para o leste. Quanto mais alto o Sol, menor a sombra. Exemplo: numa escola, alunos mediram a sombra de uma vara de 1 metro a cada duas horas; às 8h ela tinha 160 cm e às 12h, só 20 cm."
+  },
+  {
+   "t": "figura",
+   "nome": "k06-cie-20-cena",
+   "legenda": "A vara e suas sombras às 8h, às 12h e às 16h.",
+   "grande": true
+  },
+  {
+   "t": "figura",
+   "nome": "k06-cie-20-grafico",
+   "legenda": "Medidas da sombra de uma vara de 1 metro num mesmo dia (dados do exercício).",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é um gnômon?",
+   "alternativas": [
+    "Um aparelho que mede a chuva",
+    "Uma vara vertical cuja sombra mostra o movimento aparente do Sol",
+    "Um mapa das estrelas",
+    "Um tipo de bússola elétrica"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo gráfico, em que horário a sombra foi a menor?",
+   "linha": true,
+   "resposta": "Às 12h (20 cm)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo gráfico, qual era o comprimento da sombra às 8h?",
+   "alternativas": [
+    "60 cm",
+    "20 cm",
+    "100 cm",
+    "160 cm"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos centímetros a sombra diminuiu entre as 8h e as 12h?",
+   "linha": true,
+   "resposta": "140 cm (160 - 20 = 140)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "De manhã, o Sol está do lado leste. Para que lado aponta a sombra da vara?",
+   "alternativas": [
+    "Para o oeste",
+    "Para o leste",
+    "Para cima",
+    "Não há sombra de manhã"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Às 16h, o Sol está baixo, do lado oeste. Como é a sombra?",
+   "alternativas": [
+    "Curta, apontando para o oeste",
+    "Longa, apontando para o leste",
+    "Curta, apontando para o leste",
+    "Longa, apontando para o oeste"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Às 12h a sombra foi a menor do dia. Onde estava o Sol nesse horário?",
+   "linha": true,
+   "resposta": "No ponto mais alto do céu naquele dia."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a sombra da vara muda de tamanho e de direção ao longo do dia?",
+   "linhas": 3,
+   "resposta": "Porque a Terra gira (rotação) e a posição do Sol no céu muda: de manhã e à tarde ele está baixo e a sombra é longa; perto do meio-dia ele está alto e a sombra é curta. A sombra fica sempre do lado oposto ao Sol."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual movimento da Terra explica o dia, a noite e a mudança da sombra ao longo de um dia?",
+   "alternativas": [
+    "Translação",
+    "Rotação",
+    "Erosão",
+    "Inclinação do Sol"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Às 10h e às 14h a sombra teve o mesmo tamanho (60 cm). O que foi diferente entre essas duas sombras?",
+   "linha": true,
+   "resposta": "A direção: às 10h a sombra apontava para o oeste e às 14h, para o leste."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Às 8h, se os alunos usassem uma vara de 2 metros, a sombra teria cerca de:",
+   "alternativas": [
+    "80 cm",
+    "160 cm",
+    "320 cm",
+    "240 cm"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "tabela",
+   "titulo": "Sombra da vara de 1 metro ao meio-dia, numa cidade do Sul do Brasil (dados do exercício)",
+   "cab": [
+    "Mês",
+    "Sombra ao meio-dia"
+   ],
+   "linhas": [
+    [
+     "Dezembro",
+     "12 cm"
+    ],
+    [
+     "Junho",
+     "135 cm"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela, em qual mês o Sol do meio-dia fica mais baixo no céu nessa cidade?",
+   "alternativas": [
+    "Em dezembro",
+    "Nos dois meses fica na mesma altura",
+    "Em junho",
+    "Não dá para saber pela sombra"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença entre a sombra do meio-dia de junho e a de dezembro?",
+   "linha": true,
+   "resposta": "123 cm (135 - 12 = 123)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a sombra do meio-dia não tem o mesmo tamanho o ano todo?",
+   "linhas": 3,
+   "resposta": "Porque a Terra faz a translação em volta do Sol com o eixo inclinado. Assim, a altura do Sol ao meio-dia muda ao longo do ano: no verão ele fica mais alto (sombra curta) e no inverno, mais baixo (sombra longa)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique como você poderia transformar um gnômon num relógio de sol.",
+   "linhas": 2,
+   "resposta": "Num dia de sol, marcar no chão a posição da ponta da sombra a cada hora e escrever o horário. Nos dias seguintes, ver em qual marca a sombra está para saber a hora aproximada."
+  }
+ ]
+}
