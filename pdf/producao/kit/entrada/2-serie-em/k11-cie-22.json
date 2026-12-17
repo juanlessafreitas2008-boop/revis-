@@ -1,0 +1,193 @@
+{
+ "id": "k11-cie-22",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Química: pilhas e reações de oxirredução",
+ "resumo": "Entender como uma pilha transforma energia química em elétrica, identificar ânodo e cátodo, calcular a ddp e pensar no descarte correto.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13CNT107",
+  "EM13CNT104"
+ ],
+ "desenhos": {
+  "k11-cie-22-daniell": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 240\"><rect x=\"2\" y=\"2\" width=\"376\" height=\"236\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M70 60 L70 30 L310 30 L310 60\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"190\" cy=\"30\" r=\"16\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"190\" y=\"35\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">V</text><line x1=\"110\" y1=\"22\" x2=\"150\" y2=\"22\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"150,22 141.9,25.9 141.9,18.1\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><text x=\"130\" y=\"16\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">elétrons</text><line x1=\"232\" y1=\"22\" x2=\"272\" y2=\"22\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"272,22 263.9,25.9 263.9,18.1\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><path d=\"M30 90 L30 196 Q30 204 38 204 L132 204 Q140 204 140 196 L140 90\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"32\" y=\"112\" width=\"106\" height=\"90\" rx=\"6\" fill=\"#eaf6f8\" stroke=\"#16213f\" stroke-width=\"0\"/><path d=\"M30 90 L30 196 Q30 204 38 204 L132 204 Q140 204 140 196 L140 90\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M240 90 L240 196 Q240 204 248 204 L342 204 Q350 204 350 196 L350 90\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"242\" y=\"112\" width=\"106\" height=\"90\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"0\"/><path d=\"M240 90 L240 196 Q240 204 248 204 L342 204 Q350 204 350 196 L350 90\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"62\" y=\"60\" width=\"16\" height=\"120\" rx=\"3\" fill=\"#c9c9c9\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"302\" y=\"60\" width=\"16\" height=\"120\" rx=\"3\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M110 150 L110 74 L270 74 L270 150\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"14\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M110 150 L110 74 L270 74 L270 150\" fill=\"none\" stroke=\"#fff8ef\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"190\" y=\"92\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">ponte salina</text><text x=\"40\" y=\"64\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Zn</text><text x=\"340\" y=\"64\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Cu</text><text x=\"50\" y=\"190\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Zn²⁺</text><text x=\"280\" y=\"190\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Cu²⁺</text><text x=\"40\" y=\"84\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">−</text><text x=\"340\" y=\"84\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">+</text><text x=\"85\" y=\"226\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">ânodo: oxidação</text><text x=\"295\" y=\"226\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">cátodo: redução</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Oxidação é a perda de elétrons, e o número de oxidação (Nox) aumenta. Redução é o ganho de elétrons, e o Nox diminui. As duas acontecem juntas: os elétrons que uma espécie perde, outra ganha. Numa pilha, essa troca acontece por um fio, e o movimento dos elétrons é a corrente elétrica. Exemplo: na reação Zn + Cu²⁺ → Zn²⁺ + Cu, o zinco passa de Nox 0 para +2 (oxida) e o cobre passa de +2 para 0 (reduz)."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "A pilha de Daniell"
+  },
+  {
+   "t": "texto",
+   "titulo": "Como ela funciona",
+   "paragrafos": [
+    "Na pilha de Daniell, uma placa de zinco fica mergulhada numa solução de sulfato de zinco e uma placa de cobre fica numa solução de sulfato de cobre. As placas são ligadas por um fio, e as soluções são ligadas por uma ponte salina, que deixa os íons passarem e mantém as soluções eletricamente equilibradas.",
+    "O zinco perde elétrons mais facilmente que o cobre. Por isso a placa de zinco se desgasta (Zn → Zn²⁺ + 2e⁻), e os elétrons seguem pelo fio até a placa de cobre, onde os íons Cu²⁺ da solução recebem esses elétrons e viram cobre metálico (Cu²⁺ + 2e⁻ → Cu). A placa de cobre engorda e a solução azul vai ficando mais clara."
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k11-cie-22-daniell",
+   "legenda": "Pilha de Daniell: os elétrons saem do zinco e chegam ao cobre pelo fio.",
+   "grande": true
+  },
+  {
+   "t": "tabela",
+   "titulo": "Nomes dos eletrodos na pilha",
+   "cab": [
+    "",
+    "Ânodo",
+    "Cátodo"
+   ],
+   "linhas": [
+    [
+     "Processo",
+     "Oxidação",
+     "Redução"
+    ],
+    [
+     "Polo",
+     "Negativo",
+     "Positivo"
+    ],
+    [
+     "Na pilha de Daniell",
+     "Placa de zinco (se desgasta)",
+     "Placa de cobre (aumenta de massa)"
+    ],
+    [
+     "Elétrons",
+     "Saem dele",
+     "Chegam a ele"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Potencial de redução e ddp"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Potenciais-padrão de redução (25 °C)",
+   "cab": [
+    "Semirreação",
+    "E° (V)"
+   ],
+   "linhas": [
+    [
+     "Ag⁺ + e⁻ → Ag",
+     "+0,80"
+    ],
+    [
+     "Cu²⁺ + 2e⁻ → Cu",
+     "+0,34"
+    ],
+    [
+     "Zn²⁺ + 2e⁻ → Zn",
+     "−0,76"
+    ]
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Como calcular e descartar",
+   "itens": [
+    "Quem tem maior potencial de redução sofre redução (cátodo); o outro sofre oxidação (ânodo).",
+    "ddp = E° (maior) − E° (menor). Na pilha de Daniell: 0,34 − (−0,76) = 1,10 V.",
+    "Pilhas e baterias podem conter metais tóxicos, como mercúrio, chumbo e cádmio. Não vão para o lixo comum: devem ser levadas a pontos de coleta para reciclagem ou descarte adequado."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na reação Zn + Cu²⁺ → Zn²⁺ + Cu, a espécie que sofre oxidação é:",
+   "alternativas": [
+    "o Cu²⁺",
+    "o Zn",
+    "o Zn²⁺",
+    "o Cu"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na pilha de Daniell, o sentido dos elétrons no fio é:",
+   "alternativas": [
+    "do cobre para o zinco",
+    "da ponte salina para o zinco",
+    "do zinco para o cobre",
+    "não há movimento de elétrons"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual placa da pilha de Daniell aumenta de massa com o funcionamento?",
+   "linha": true,
+   "resposta": "A placa de cobre (cátodo), porque os íons Cu²⁺ se reduzem e se depositam como cobre metálico."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a função da ponte salina?",
+   "alternativas": [
+    "Fornecer elétrons para o fio",
+    "Permitir a passagem de íons e manter as soluções eletricamente neutras",
+    "Impedir que a pilha funcione",
+    "Aquecer as soluções"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando a tabela, calcule a ddp de uma pilha montada com zinco e prata.",
+   "linha": true,
+   "resposta": "ddp = 0,80 − (−0,76) = 1,56 V."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa pilha de cobre e prata, qual metal é o ânodo e qual é a ddp?",
+   "alternativas": [
+    "Prata; 1,14 V",
+    "Cobre; 1,14 V",
+    "Prata; 0,46 V",
+    "Cobre; 0,46 V"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a cor azul da solução de sulfato de cobre vai ficando mais clara enquanto a pilha funciona?",
+   "linhas": 2,
+   "resposta": "Porque os íons Cu²⁺, responsáveis pela cor azul, estão sendo consumidos: eles recebem elétrons e viram cobre metálico na placa."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No polo negativo de uma pilha ocorre:",
+   "alternativas": [
+    "redução",
+    "oxidação",
+    "fusão",
+    "neutralização"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que pilhas e baterias usadas não devem ser jogadas no lixo comum e diga o que fazer com elas.",
+   "linhas": 3,
+   "resposta": "Podem conter metais tóxicos (mercúrio, chumbo, cádmio) que contaminam o solo e a água. Devem ser entregues em pontos de coleta para reciclagem ou descarte adequado."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um estudante montou uma pilha de limão com uma placa de zinco e uma de cobre espetadas na fruta. Qual placa deve ser ligada ao polo negativo do aparelho? Justifique.",
+   "linhas": 2,
+   "resposta": "A placa de zinco, porque o zinco tem menor potencial de redução, sofre oxidação e libera elétrons: é o ânodo, o polo negativo."
+  }
+ ]
+}

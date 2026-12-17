@@ -1,0 +1,174 @@
+{
+ "id": "k12-mat-31",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "PA e PG: padrões, fórmulas e somas",
+ "resumo": "Reconhecer progressões aritméticas e geométricas, calcular termos e somas e relacioná-las às funções afim e exponencial.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT507",
+  "EM13MAT508"
+ ],
+ "desenhos": {
+  "k12-mat-31-grafico": "<svg viewBox=\"0 0 618 266\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"614\" height=\"262\" rx=\"14\" fill=\"#fff8ef\"/><line x1=\"50\" y1=\"230\" x2=\"388\" y2=\"230\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42\" y=\"234\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">0</text><line x1=\"50\" y1=\"170\" x2=\"388\" y2=\"170\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42\" y=\"174\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">10</text><line x1=\"50\" y1=\"110\" x2=\"388\" y2=\"110\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42\" y=\"114\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">20</text><line x1=\"50\" y1=\"50\" x2=\"388\" y2=\"50\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"42\" y=\"54\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">30</text><line x1=\"102\" y1=\"230\" x2=\"102\" y2=\"20\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"102\" y=\"247\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">1</text><line x1=\"154\" y1=\"230\" x2=\"154\" y2=\"20\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"154\" y=\"247\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">2</text><line x1=\"206\" y1=\"230\" x2=\"206\" y2=\"20\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"206\" y=\"247\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">3</text><line x1=\"258\" y1=\"230\" x2=\"258\" y2=\"20\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"258\" y=\"247\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">4</text><line x1=\"310\" y1=\"230\" x2=\"310\" y2=\"20\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"310\" y=\"247\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">5</text><line x1=\"362\" y1=\"230\" x2=\"362\" y2=\"20\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"362\" y=\"247\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">6</text><line x1=\"50\" y1=\"230\" x2=\"402\" y2=\"230\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"402,230 395.7,233 395.7,227\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"230\" x2=\"50\" y2=\"8\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"50,8 53,14.3 47,14.3\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"400\" y=\"264\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">posição n</text><text x=\"60\" y=\"14\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">valor do termo</text><line x1=\"102\" y1=\"218\" x2=\"362\" y2=\"128\" stroke=\"#3a8fa0\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"5 5\"/><circle cx=\"102\" cy=\"218\" r=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><polygon points=\"102,217 95,230 109,230\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"154\" cy=\"200\" r=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><polygon points=\"154,211 147,224 161,224\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"206\" cy=\"182\" r=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><polygon points=\"206,199 199,212 213,212\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"258\" cy=\"164\" r=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><polygon points=\"258,175 251,188 265,188\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"310\" cy=\"146\" r=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><polygon points=\"310,127 303,140 317,140\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"362\" cy=\"128\" r=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><polygon points=\"362,31 355,44 369,44\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"422\" y=\"50\" width=\"176\" height=\"118\" rx=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2.5\"/><circle cx=\"440\" cy=\"76\" r=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"454\" y=\"72\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">PA: 2, 5, 8, 11, ...</text><text x=\"454\" y=\"88\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">soma 3: pontos alinhados</text><polygon points=\"440,116 433,129 447,129\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"454\" y=\"120\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">PG: 1, 2, 4, 8, ...</text><text x=\"454\" y=\"136\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">vezes 2: curva que</text><text x=\"454\" y=\"151\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">sobe cada vez mais</text></svg>",
+  "k12-mat-31-palitos": "<svg viewBox=\"0 0 330 134\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"326\" height=\"130\" rx=\"14\" fill=\"#fff8ef\"/><line x1=\"20\" y1=\"74\" x2=\"38\" y2=\"43\" stroke=\"#f5b47c\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"38\" cy=\"43\" r=\"3.2\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"38\" y1=\"43\" x2=\"56\" y2=\"74\" stroke=\"#f5b47c\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"56\" cy=\"74\" r=\"3.2\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"20\" y1=\"74\" x2=\"56\" y2=\"74\" stroke=\"#f5b47c\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"56\" cy=\"74\" r=\"3.2\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1\"/><text x=\"38\" y=\"102\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1 triângulo</text><text x=\"38\" y=\"120\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">3 palitos</text><line x1=\"110\" y1=\"74\" x2=\"128\" y2=\"43\" stroke=\"#f5b47c\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"128\" cy=\"43\" r=\"3.2\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"128\" y1=\"43\" x2=\"146\" y2=\"74\" stroke=\"#f5b47c\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"146\" cy=\"74\" r=\"3.2\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"146\" y1=\"74\" x2=\"164\" y2=\"43\" stroke=\"#f5b47c\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"164\" cy=\"43\" r=\"3.2\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"110\" y1=\"74\" x2=\"146\" y2=\"74\" stroke=\"#f5b47c\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"146\" cy=\"74\" r=\"3.2\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"128\" y1=\"43\" x2=\"164\" y2=\"43\" stroke=\"#f5b47c\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"164\" cy=\"43\" r=\"3.2\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1\"/><text x=\"137\" y=\"102\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2 triângulos</text><text x=\"137\" y=\"120\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">5 palitos</text><line x1=\"220\" y1=\"74\" x2=\"238\" y2=\"43\" stroke=\"#f5b47c\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"238\" cy=\"43\" r=\"3.2\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"238\" y1=\"43\" x2=\"256\" y2=\"74\" stroke=\"#f5b47c\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"256\" cy=\"74\" r=\"3.2\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"256\" y1=\"74\" x2=\"274\" y2=\"43\" stroke=\"#f5b47c\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"274\" cy=\"43\" r=\"3.2\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"274\" y1=\"43\" x2=\"292\" y2=\"74\" stroke=\"#f5b47c\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"292\" cy=\"74\" r=\"3.2\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"220\" y1=\"74\" x2=\"256\" y2=\"74\" stroke=\"#f5b47c\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"256\" cy=\"74\" r=\"3.2\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"256\" y1=\"74\" x2=\"292\" y2=\"74\" stroke=\"#f5b47c\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"292\" cy=\"74\" r=\"3.2\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"238\" y1=\"43\" x2=\"274\" y2=\"43\" stroke=\"#f5b47c\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"274\" cy=\"43\" r=\"3.2\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1\"/><text x=\"256\" y=\"102\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">3 triângulos</text><text x=\"256\" y=\"120\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">7 palitos</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Na progressão aritmética (PA), cada termo é o anterior mais uma razão r: a_n = a_1 + (n - 1) × r. Na progressão geométrica (PG), cada termo é o anterior vezes uma razão q: a_n = a_1 × q^(n - 1). Exemplo: em (2, 5, 8, 11, ...), r = 3 e a_10 = 2 + 9 × 3 = 29. Em (1, 2, 4, 8, ...), q = 2 e a_10 = 1 × 2^9 = 512. A PA se comporta como uma função afim e a PG como uma função exponencial, só que com n = 1, 2, 3, ..."
+  },
+  {
+   "t": "figura",
+   "nome": "k12-mat-31-grafico",
+   "legenda": "Termos de uma PA e de uma PG marcados no plano: só existem nos valores inteiros de n.",
+   "grande": true
+  },
+  {
+   "t": "tabela",
+   "titulo": "Fórmulas de soma",
+   "cab": [
+    "Progressão",
+    "Soma dos n primeiros termos"
+   ],
+   "linhas": [
+    [
+     "PA",
+     "S_n = (a_1 + a_n) × n ÷ 2"
+    ],
+    [
+     "PG (q diferente de 1)",
+     "S_n = a_1 × (q^n - 1) ÷ (q - 1)"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a razão da PA (5, 9, 13, 17, ...)?",
+   "alternativas": [
+    "5",
+    "4",
+    "9",
+    "3"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o 20º termo da PA (5, 9, 13, 17, ...)?",
+   "linha": true,
+   "resposta": "a_20 = 5 + 19 × 4 = 81."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe a sequência de triângulos feitos com palitos. Quantos palitos são necessários para formar 10 triângulos?",
+   "alternativas": [
+    "30",
+    "20",
+    "21",
+    "23"
+   ],
+   "correta": 2,
+   "fig": "k12-mat-31-palitos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva a fórmula do número de palitos P(n) para n triângulos.",
+   "linha": true,
+   "resposta": "P(n) = 2n + 1 (PA de primeiro termo 3 e razão 2)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a soma de todos os números inteiros de 1 a 100?",
+   "alternativas": [
+    "10 000",
+    "5 000",
+    "5 100",
+    "5 050"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a razão da PG (3, 6, 12, 24, ...)?",
+   "alternativas": [
+    "3",
+    "2",
+    "6",
+    "1/2"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o 8º termo da PG (3, 6, 12, 24, ...)?",
+   "linha": true,
+   "resposta": "a_8 = 3 × 2^7 = 384."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No gráfico, os pontos da PA ficam sobre uma reta e os da PG formam uma curva que sobe cada vez mais. Isso acontece porque:",
+   "alternativas": [
+    "a PA soma sempre o mesmo valor, como uma função afim, e a PG multiplica sempre pelo mesmo valor, como uma exponencial",
+    "a PA tem termos maiores que a PG",
+    "a PG começa em 1",
+    "os pontos da PA foram mal marcados"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Joana guardou R$ 100 no primeiro mês e, a cada mês, guardou R$ 50 a mais que no mês anterior. Quanto ela juntou em 12 meses?",
+   "alternativas": [
+    "R$ 4 500",
+    "R$ 1 200",
+    "R$ 7 800",
+    "R$ 3 900"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma cultura começa com 500 bactérias, e a população dobra a cada hora. Quantas bactérias haverá depois de 6 horas?",
+   "alternativas": [
+    "3 000",
+    "16 000",
+    "32 000",
+    "64 000"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 1 + 2 + 4 + 8 + ... + 512 (soma dos 10 primeiros termos da PG de razão 2).",
+   "linha": true,
+   "resposta": "1 023 (S = 1 × (2^10 - 1) ÷ (2 - 1))."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A quantidade de um remédio no sangue cai pela metade a cada 4 horas. Se uma pessoa tem 800 mg no sangue agora, quanto terá daqui a 12 horas?",
+   "alternativas": [
+    "200 mg",
+    "100 mg",
+    "400 mg",
+    "50 mg"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma PA tem primeiro termo 4 e sexto termo 29. Qual é a razão?",
+   "linha": true,
+   "resposta": "r = 5 (29 = 4 + 5r)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma empresa oferece duas formas de pagamento por um serviço mensal. A: R$ 1 000 no 1º mês e R$ 100 a mais a cada mês. B: R$ 1 no 1º mês, dobrando a cada mês. Qual paga mais no total em 12 meses? E em 15 meses? Mostre as contas.",
+   "linhas": 4,
+   "resposta": "Em 12 meses: A = (1 000 + 2 100) × 12 ÷ 2 = R$ 18 600 e B = 2^12 - 1 = R$ 4 095, então A paga mais. Em 15 meses: A = (1 000 + 2 400) × 15 ÷ 2 = R$ 25 500 e B = 2^15 - 1 = R$ 32 767, então B passa a pagar mais."
+  }
+ ]
+}

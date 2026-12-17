@@ -1,0 +1,168 @@
+{
+ "id": "k12-his-13",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "História",
+ "faixa": "História · 3ª série EM",
+ "titulo": "Direitos civis nos EUA e o fim do apartheid",
+ "resumo": "Comparar a luta contra a segregação racial nos Estados Unidos e na África do Sul, suas estratégias, líderes e conquistas.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CHS502",
+  "EM13CHS605"
+ ],
+ "desenhos": {
+  "k12-his-13-linha": "<svg viewBox=\"0 0 520 230\"><rect x=\"2\" y=\"2\" width=\"516\" height=\"226\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"260.0\" y=\"26\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Lutas contra a segregação no século XX</text><line x1=\"54\" y1=\"122\" x2=\"470\" y2=\"122\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M464 115 L474 122 L464 129\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"74.0\" cy=\"122\" r=\"8\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"74.0\" y=\"106\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1948</text><text x=\"74.0\" y=\"75\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">apartheid vira</text><text x=\"74.0\" y=\"90\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">lei na África do Sul</text><circle cx=\"148.4\" cy=\"122\" r=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"148.4\" y=\"150\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1954</text><text x=\"148.4\" y=\"166\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">EUA: escola segregada</text><text x=\"148.4\" y=\"181\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">é inconstitucional</text><circle cx=\"222.8\" cy=\"122\" r=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"222.8\" y=\"106\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1955</text><text x=\"222.8\" y=\"75\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">boicote aos ônibus</text><text x=\"222.8\" y=\"90\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">de Montgomery</text><circle cx=\"297.2\" cy=\"122\" r=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"297.2\" y=\"150\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1964</text><text x=\"297.2\" y=\"166\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Lei dos Direitos</text><text x=\"297.2\" y=\"181\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Civis nos EUA</text><circle cx=\"371.6\" cy=\"122\" r=\"8\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"371.6\" y=\"106\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1990</text><text x=\"371.6\" y=\"75\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Mandela sai da</text><text x=\"371.6\" y=\"90\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">prisão</text><circle cx=\"446.0\" cy=\"122\" r=\"8\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"446.0\" y=\"150\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1994</text><text x=\"446.0\" y=\"166\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">primeiras eleições</text><text x=\"446.0\" y=\"181\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">multirraciais</text></svg>",
+  "k12-his-13-onibus": "<svg viewBox=\"0 0 240 150\"><rect x=\"2\" y=\"2\" width=\"236\" height=\"146\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"20\" y=\"40\" width=\"200\" height=\"70\" rx=\"14\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"34\" y=\"52\" width=\"28\" height=\"24\" rx=\"4\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"72\" y=\"52\" width=\"28\" height=\"24\" rx=\"4\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"110\" y=\"52\" width=\"28\" height=\"24\" rx=\"4\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"148\" y=\"52\" width=\"28\" height=\"24\" rx=\"4\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"186\" y=\"52\" width=\"28\" height=\"24\" rx=\"4\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"60\" cy=\"112\" r=\"14\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"180\" cy=\"112\" r=\"14\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"60\" cy=\"112\" r=\"5\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"180\" cy=\"112\" r=\"5\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"64\" y=\"86\" width=\"112\" height=\"18\" rx=\"4\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"120\" y=\"99\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">MONTGOMERY 1955</text><text x=\"120\" y=\"30\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Boicote: 381 dias sem usar os ônibus</text><text x=\"120\" y=\"142\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">a segregação nos ônibus caiu em 1956</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Segregação racial é a separação legal de pessoas pela cor da pele: escolas, transportes, bairros e empregos diferentes, sempre com menos direitos para a população negra. No sul dos Estados Unidos, as leis segregacionistas valeram até os anos 1960. Na África do Sul, o apartheid (palavra que significa \"separação\") virou lei em 1948. Exemplo de resistência: em 1955, Rosa Parks se recusou a ceder o lugar no ônibus a um branco em Montgomery, foi presa, e a população negra boicotou os ônibus por mais de um ano."
+  },
+  {
+   "t": "figura",
+   "nome": "k12-his-13-linha",
+   "legenda": "Marcos da luta pelos direitos civis nos EUA e contra o apartheid.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que era o apartheid?",
+   "alternativas": [
+    "Um acordo de paz entre países africanos",
+    "O regime de segregação racial oficial da África do Sul",
+    "Um partido político dos Estados Unidos",
+    "Uma lei que garantia o voto de todos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela linha do tempo, em que ano o apartheid se tornou política oficial?",
+   "alternativas": [
+    "1948",
+    "1955",
+    "1964",
+    "1994"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "A atitude de Rosa Parks, em 1955, ficou conhecida porque ela:",
+   "alternativas": [
+    "venceu uma eleição",
+    "fundou uma universidade",
+    "recusou-se a ceder seu assento no ônibus, desafiando a lei de segregação",
+    "liderou um exército"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe o desenho do ônibus. Quanto tempo durou o boicote de Montgomery?",
+   "linha": true,
+   "resposta": "381 dias, mais de um ano.",
+   "fig": "k12-his-13-onibus"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Martin Luther King Jr. defendia, como principal estratégia de luta:",
+   "alternativas": [
+    "a desobediência civil e a resistência não violenta",
+    "a guerra armada contra o governo",
+    "a separação definitiva entre negros e brancos",
+    "a volta da população negra para a África"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que a Lei dos Direitos Civis de 1964, nos Estados Unidos, proibiu?",
+   "linha": true,
+   "resposta": "A discriminação por raça, cor, religião, sexo ou origem nacional, incluindo a segregação em locais públicos e no emprego."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em 1954, a Suprema Corte dos EUA decidiu que:",
+   "alternativas": [
+    "os ônibus deveriam ser separados",
+    "escolas públicas separadas por raça eram inconstitucionais",
+    "o voto deveria ser só masculino",
+    "os estados do sul poderiam manter a escravidão"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marque as formas de luta usadas pelo movimento pelos direitos civis nos Estados Unidos.",
+   "itens": [
+    "Boicotes",
+    "Marchas e passeatas",
+    "Ações na Justiça",
+    "Bombardeios aéreos",
+    "Ocupação pacífica de lugares proibidos a negros"
+   ],
+   "resposta": "Boicotes, marchas e passeatas, ações na Justiça e ocupação pacífica de lugares proibidos a negros."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nelson Mandela ficou cerca de 27 anos preso. Por que ele se tornou símbolo mundial?",
+   "alternativas": [
+    "Por defender o apartheid",
+    "Por ter sido rei da África do Sul",
+    "Por liderar a luta contra o apartheid e, depois de solto, defender a reconciliação",
+    "Por ter vencido a Copa do Mundo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Segundo a linha do tempo, quando aconteceram as primeiras eleições em que toda a população sul-africana pôde votar?",
+   "linha": true,
+   "resposta": "Em 1994. Mandela foi eleito presidente."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual era uma característica do apartheid?",
+   "alternativas": [
+    "Todos podiam morar onde quisessem",
+    "Casamentos entre pessoas de grupos diferentes eram incentivados",
+    "A maioria negra controlava o governo",
+    "A população negra tinha áreas próprias para morar e não podia votar nas eleições nacionais"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que pressão internacional ajudou a enfraquecer o apartheid nos anos 1980?",
+   "alternativas": [
+    "O aumento das exportações sul-africanas",
+    "Sanções econômicas, boicotes esportivos e culturais de muitos países",
+    "A entrada da África do Sul no Mercosul",
+    "A ajuda militar dos países vizinhos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Compare a segregação nos EUA e o apartheid: cite uma semelhança e uma diferença.",
+   "linhas": 3,
+   "resposta": "Semelhança: nos dois casos, leis separavam pessoas pela cor e negavam direitos à população negra. Diferença: nos EUA a população negra era minoria e a segregação era lei em estados do sul; na África do Sul a maioria negra era dominada por uma minoria branca em todo o país."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Depois do apartheid, a África do Sul criou uma Comissão da Verdade e Reconciliação para ouvir vítimas e responsáveis por violações. Por que conhecer a verdade é importante para uma sociedade que sai de um regime injusto?",
+   "linhas": 2,
+   "resposta": "Para reconhecer as vítimas, registrar o que aconteceu, evitar que se repita e construir uma convivência democrática baseada na justiça e na memória."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A segregação legal acabou nesses países, mas desigualdades raciais continuam. Dê um exemplo de como o racismo pode persistir mesmo sem leis que o determinem e uma ação para combatê-lo.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplos: diferenças de salário, de acesso à universidade ou de tratamento pela polícia; ações como políticas afirmativas, educação antirracista e punição de crimes de racismo."
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "id": "k11-cie-23",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Biologia: sistema imunitário e vacinas",
+ "resumo": "Conhecer as defesas do corpo, a memória imunológica, a diferença entre vacina e soro e a importância da vacinação coletiva.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT310",
+  "EM13CNT303"
+ ],
+ "desenhos": {
+  "k11-cie-23-memoria": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\"><rect x=\"2\" y=\"2\" width=\"356\" height=\"206\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"40\" y1=\"170\" x2=\"340\" y2=\"170\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"170\" x2=\"40\" y2=\"30\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"190\" y=\"200\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">tempo (dias)</text><text transform=\"rotate(-90 22 100)\" x=\"22\" y=\"100\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">anticorpos</text><text x=\"40\" y=\"185\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">0</text><text x=\"90\" y=\"185\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">10</text><text x=\"140\" y=\"185\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">20</text><text x=\"190\" y=\"185\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">30</text><text x=\"240\" y=\"185\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">40</text><text x=\"290\" y=\"185\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">50</text><line x1=\"40\" y1=\"30\" x2=\"40\" y2=\"170\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><line x1=\"190\" y1=\"30\" x2=\"190\" y2=\"170\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"44\" y=\"44\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">1º contato</text><text x=\"194\" y=\"44\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">2º contato</text><path d=\"M40 168 C70 168 85 150 110 140 C135 132 160 150 190 158 C200 158 210 90 230 62 C250 46 290 56 320 76\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"110\" y=\"128\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">lenta e baixa</text><text x=\"295\" y=\"104\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">rápida e alta</text></svg>",
+  "k11-cie-23-anticorpo": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 170\"><rect x=\"2\" y=\"2\" width=\"256\" height=\"166\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M130 150 L130 92\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M130 150 L130 92\" fill=\"none\" stroke=\"#94dbe3\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M130 94 L92 56\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M130 94 L92 56\" fill=\"none\" stroke=\"#94dbe3\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M130 94 L168 56\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M130 94 L168 56\" fill=\"none\" stroke=\"#94dbe3\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"64,30 88,22 98,44 78,56 58,48\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"196,30 172,22 162,44 182,56 202,48\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"60\" y=\"80\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">antígeno</text><text x=\"204\" y=\"80\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">antígeno</text><text x=\"182\" y=\"140\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">anticorpo</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O corpo se defende em camadas. A pele e as mucosas são barreiras. Se um invasor passa, entram células como os fagócitos, que englobam e destroem microrganismos. Depois vem a defesa específica: os linfócitos reconhecem os antígenos (moléculas próprias do invasor), e os linfócitos B produzem anticorpos que se ligam a eles. Parte desses linfócitos vira célula de memória. A vacina usa esse mecanismo: apresenta um antígeno sem causar a doença, e o corpo fica preparado para um contato futuro."
+  },
+  {
+   "t": "figura",
+   "nome": "k11-cie-23-anticorpo",
+   "legenda": "O anticorpo se encaixa em um antígeno específico."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a primeira barreira do corpo contra a entrada de microrganismos?",
+   "alternativas": [
+    "Os anticorpos",
+    "A pele e as mucosas",
+    "Os linfócitos de memória",
+    "As vacinas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Antígeno é:",
+   "alternativas": [
+    "uma célula de defesa que produz anticorpos",
+    "um remédio que mata bactérias",
+    "uma molécula estranha que o sistema imunitário reconhece",
+    "um tipo de glóbulo vermelho"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que células englobam e digerem microrganismos invasores?",
+   "linha": true,
+   "resposta": "Os fagócitos (como os macrófagos e os neutrófilos)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe o desenho do anticorpo. O que ele mostra sobre a ação dos anticorpos?",
+   "alternativas": [
+    "Cada anticorpo se liga a antígenos de forma específica, como peça que se encaixa",
+    "Um anticorpo serve para qualquer invasor",
+    "O anticorpo destrói o antígeno por calor",
+    "O anticorpo é o próprio vírus enfraquecido"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "figura",
+   "nome": "k11-cie-23-memoria",
+   "legenda": "Produção de anticorpos no primeiro e no segundo contato com o mesmo antígeno.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Compare as duas curvas do gráfico: o que acontece no segundo contato com o mesmo antígeno e por quê?",
+   "linhas": 3,
+   "resposta": "No segundo contato a produção de anticorpos é mais rápida e chega a um nível muito mais alto, porque as células de memória formadas no primeiro contato reconhecem logo o antígeno."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a vacina protege contra uma doença?",
+   "alternativas": [
+    "Porque traz anticorpos prontos de outro organismo",
+    "Porque mata todos os microrganismos do corpo",
+    "Porque estimula o corpo a produzir anticorpos e células de memória sem causar a doença",
+    "Porque substitui o sistema imunitário"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O soro usado depois da picada de uma serpente peçonhenta é um exemplo de imunização:",
+   "alternativas": [
+    "passiva, porque já traz anticorpos prontos e age rápido",
+    "ativa, porque o corpo produz os anticorpos",
+    "ativa, porque cria memória duradoura",
+    "passiva, porque contém o veneno enfraquecido"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dê um exemplo natural de imunização passiva.",
+   "linha": true,
+   "resposta": "A passagem de anticorpos da mãe para o bebê pela placenta ou pelo leite materno."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Vacina e soro",
+   "cab": [
+    "",
+    "Vacina",
+    "Soro"
+   ],
+   "linhas": [
+    [
+     "Contém",
+     "Antígenos (micróbio inativado, enfraquecido ou partes dele)",
+     "Anticorpos prontos"
+    ],
+    [
+     "Uso",
+     "Prevenção",
+     "Tratamento de emergência"
+    ],
+    [
+     "Memória",
+     "Sim, duradoura",
+     "Não, efeito passageiro"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Segundo o quadro, por que o soro não serve para prevenir uma doença por muitos anos?",
+   "alternativas": [
+    "Porque contém antígenos",
+    "Porque seus anticorpos prontos são eliminados com o tempo e não se forma memória",
+    "Porque só funciona em animais",
+    "Porque causa a doença"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Algumas vacinas precisam de mais de uma dose ou de reforço. Use a ideia de memória imunológica para explicar por quê.",
+   "linhas": 2,
+   "resposta": "Cada dose é um novo contato com o antígeno: a resposta fica mais forte e mais duradoura, e o reforço renova a memória quando a proteção diminui com o tempo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quando muitas pessoas de uma comunidade estão vacinadas, até quem não pode tomar a vacina fica mais protegido. Esse efeito se chama:",
+   "alternativas": [
+    "imunidade passiva",
+    "resistência bacteriana",
+    "imunidade coletiva (ou de rebanho)",
+    "autoimunidade"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "texto",
+   "titulo": "Leia a postagem",
+   "paragrafos": [
+    "\"Vacina é desnecessária: se meu corpo tem defesas, ele resolve sozinho. Repasse!\""
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "A postagem acima circulou numa rede social. Aponte o erro do argumento e diga como checar se uma informação de saúde é confiável.",
+   "linhas": 3,
+   "resposta": "O corpo tem defesas, mas o primeiro contato com um microrganismo perigoso gera resposta lenta, e a doença pode ser grave antes disso; a vacina prepara a defesa sem a doença. Para checar: procurar a fonte, consultar órgãos de saúde e profissionais, ver se há estudos científicos e desconfiar de textos sem autor que pedem para repassar."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma cidade quer evitar a volta de uma doença já controlada por vacina. Qual ação é a mais adequada?",
+   "alternativas": [
+    "Suspender a vacinação, já que a doença sumiu",
+    "Manter altas coberturas vacinais e campanhas de informação",
+    "Vacinar só quem já ficou doente",
+    "Distribuir soro para toda a população"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Antibiótico serve para combater vírus? Justifique.",
+   "linha": true,
+   "resposta": "Não. Antibióticos agem sobre bactérias; não têm efeito sobre vírus."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Proponha uma ação simples que sua escola poderia fazer para ajudar a manter a vacinação em dia na comunidade.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Espera-se algo como: campanha de conferência da caderneta de vacinação, cartazes com informações confiáveis, parceria com o posto de saúde."
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "id": "k09-mat-28",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Gráfico de setores: do percentual ao ângulo",
+ "resumo": "Transformar dados de uma pesquisa em porcentagens e ângulos, ler gráficos de setores e saber quando usá-los.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09MA22"
+ ],
+ "desenhos": {
+  "k09-mat-28-frutas": "<svg viewBox=\"0 0 470 250\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"466\" height=\"246\" rx=\"14\" fill=\"#fff8ef\"/><path d=\"M 135 130 L 135.0 30.0 A 100 100 0 0 1 215.9 188.8 Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M 135 130 L 215.9 188.8 A 100 100 0 0 1 76.2 210.9 Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M 135 130 L 76.2 210.9 A 100 100 0 0 1 39.9 99.1 Z\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M 135 130 L 39.9 99.1 A 100 100 0 0 1 104.1 34.9 Z\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M 135 130 L 104.1 34.9 A 100 100 0 0 1 135.0 30.0 Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polyline points=\"149.6,140.6 139,155.1 124.4,144.6\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"330\" y=\"32\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Fruta preferida (40 alunos)</text><rect x=\"270\" y=\"52\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"298\" y=\"66\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\">banana</text><rect x=\"270\" y=\"82\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"298\" y=\"96\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\">maçã</text><rect x=\"270\" y=\"112\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"298\" y=\"126\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\">manga</text><rect x=\"270\" y=\"142\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"298\" y=\"156\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\">uva</text><rect x=\"270\" y=\"172\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"298\" y=\"186\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\">laranja</text></svg>",
+  "k09-mat-28-orcamento": "<svg viewBox=\"0 0 420 250\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"416\" height=\"246\" rx=\"14\" fill=\"#fff8ef\"/><path d=\"M 125 125 L 125.0 25.0 A 100 100 0 0 1 220.1 155.9 Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"175.2\" y=\"93.6\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">108°</text><path d=\"M 125 125 L 220.1 155.9 A 100 100 0 0 1 94.1 220.1 Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"153.1\" y=\"185.2\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">90°</text><path d=\"M 125 125 L 94.1 220.1 A 100 100 0 0 1 29.9 155.9 Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"81.2\" y=\"173.8\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">54°</text><path d=\"M 125 125 L 29.9 155.9 A 100 100 0 0 1 29.9 94.1 Z\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"53\" y=\"130\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">36°</text><path d=\"M 125 125 L 29.9 94.1 A 100 100 0 0 1 125.0 25.0 Z\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"88.6\" y=\"79.8\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">72°</text><rect x=\"258\" y=\"50\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"286\" y=\"64\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\">moradia</text><rect x=\"258\" y=\"80\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"286\" y=\"94\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\">alimentação</text><rect x=\"258\" y=\"110\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"286\" y=\"124\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\">transporte</text><rect x=\"258\" y=\"140\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"286\" y=\"154\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\">lazer</text><rect x=\"258\" y=\"170\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"286\" y=\"184\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\">outros</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O gráfico de setores mostra como um todo se divide em partes. O círculo inteiro (360°) é o total, ou 100%. Para desenhar cada setor, primeiro calculamos a porcentagem da parte e depois o ângulo: ângulo = porcentagem × 360°. Exemplo: em uma turma de 40 alunos, 10 preferem maçã. 10 ÷ 40 = 0,25 = 25%, e 25% de 360° = 0,25 × 360° = 90°, um ângulo reto. Depois, é só medir os ângulos com o transferidor, um ao lado do outro."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Pesquisa: fruta preferida de 40 alunos (dados inventados)",
+   "cab": [
+    "Fruta",
+    "Alunos",
+    "Porcentagem",
+    "Ângulo do setor"
+   ],
+   "linhas": [
+    [
+     "Banana",
+     "14",
+     "?",
+     "?"
+    ],
+    [
+     "Maçã",
+     "10",
+     "25%",
+     "90°"
+    ],
+    [
+     "Manga",
+     "8",
+     "?",
+     "?"
+    ],
+    [
+     "Uva",
+     "6",
+     "?",
+     "?"
+    ],
+    [
+     "Laranja",
+     "2",
+     "?",
+     "?"
+    ],
+    [
+     "Total",
+     "40",
+     "100%",
+     "360°"
+    ]
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k09-mat-28-frutas",
+   "legenda": "Gráfico de setores da pesquisa da tabela. O setor da maçã tem ângulo reto.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que porcentagem dos alunos prefere banana?",
+   "alternativas": [
+    "14%",
+    "28%",
+    "35%",
+    "40%"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual deve ser o ângulo do setor da banana?",
+   "linha": true,
+   "resposta": "126° (35% de 360° = 0,35 × 360° = 126°)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a porcentagem e o ângulo do setor da manga.",
+   "linha": true,
+   "resposta": "8 ÷ 40 = 20%; 20% de 360° = 72°."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos graus o setor da banana tem a mais que o da manga?",
+   "linha": true,
+   "resposta": "54° (126° - 72° = 54°)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o ângulo do setor da uva?",
+   "alternativas": [
+    "54°",
+    "60°",
+    "15°",
+    "36°"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "E o setor da laranja, quanto mede?",
+   "linha": true,
+   "resposta": "18° (2 ÷ 40 = 5%; 5% de 360° = 18°)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Somando os ângulos de todos os setores de um gráfico, o resultado deve ser:",
+   "alternativas": [
+    "100°",
+    "180°",
+    "360°",
+    "Depende do número de setores"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um setor mede 54°. Que porcentagem do total ele representa?",
+   "linha": true,
+   "resposta": "15% (54 ÷ 360 = 0,15)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um setor de 120° representa que fração do total?",
+   "alternativas": [
+    "1/4",
+    "1/3",
+    "1/2",
+    "1/6"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma pesquisa com 200 pessoas, um setor mede 72°. Quantas pessoas ele representa?",
+   "linha": true,
+   "resposta": "40 pessoas (72° é 20% de 360°, e 20% de 200 = 40)."
+  },
+  {
+   "t": "figura",
+   "nome": "k09-mat-28-orcamento",
+   "legenda": "Como uma família inventada divide um orçamento mensal de R$ 3 000,00."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo gráfico do orçamento, quanto a família gasta com moradia?",
+   "linha": true,
+   "resposta": "R$ 900,00 (108 ÷ 360 = 30%, e 30% de 3 000 = 900)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto a família gasta com alimentação?",
+   "alternativas": [
+    "R$ 900,00",
+    "R$ 600,00",
+    "R$ 90,00",
+    "R$ 750,00"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual item corresponde a exatamente 1/10 do orçamento?",
+   "alternativas": [
+    "Lazer",
+    "Transporte",
+    "Outros",
+    "Alimentação"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma pesquisa, cada pessoa podia marcar mais de um esporte preferido, e as porcentagens somaram 160%. Por que esses dados não devem ir para um gráfico de setores?",
+   "linhas": 3,
+   "resposta": "Porque no gráfico de setores as partes formam um todo de 100% (360°). Como cada pessoa podia marcar mais de uma opção, as partes se sobrepõem e a soma passa de 100%; o melhor é um gráfico de colunas ou barras."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa turma de 20 alunos, 8 preferem vôlei, 7 futebol e 5 basquete. Monte uma tabela com a porcentagem e o ângulo de cada setor.",
+   "linhas": 3,
+   "resposta": "Vôlei: 40% e 144°. Futebol: 35% e 126°. Basquete: 25% e 90°. Total: 100% e 360°."
+  }
+ ]
+}

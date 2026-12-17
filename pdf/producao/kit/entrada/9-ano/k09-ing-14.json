@@ -1,0 +1,169 @@
+{
+ "id": "k09-ing-14",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Inglês",
+ "faixa": "Inglês · 9º ano",
+ "titulo": "For and against: argumentos em um debate",
+ "resumo": "Analisar a transcrição de um debate em inglês, identificando posições defendidas, argumentos e contra-argumentos.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09LI03",
+  "EF09LI01"
+ ],
+ "desenhos": {
+  "k09-ing-14-balanca": "<svg viewBox=\"0 0 460 218\"><rect x=\"2\" y=\"2\" width=\"456\" height=\"214\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"230\" y=\"24\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Phones in class: for or against?</text><line x1=\"230\" y1=\"64\" x2=\"230\" y2=\"196\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"200,206 260,206 230,190\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"80\" y1=\"72\" x2=\"380\" y2=\"72\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"230\" cy=\"72\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"100\" y1=\"72\" x2=\"80\" y2=\"112\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"72\" x2=\"120\" y2=\"112\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"360\" y1=\"72\" x2=\"340\" y2=\"112\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"360\" y1=\"72\" x2=\"380\" y2=\"112\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M70 112 L130 112 Q100 138 70 112 Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M330 112 L390 112 Q360 138 330 112 Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"100\" y=\"158\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">FOR</text><text x=\"360\" y=\"158\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">AGAINST</text><g font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\"><text x=\"100\" y=\"178\">useful tools</text><text x=\"100\" y=\"194\">learning apps</text><text x=\"360\" y=\"178\">distraction</text><text x=\"360\" y=\"194\">hard to control</text><text x=\"360\" y=\"210\">unfair to some</text></g></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Em um debate, cada pessoa defende uma posição (position) com argumentos e tenta refutar, isto é, contestar, os argumentos do outro lado. Para refutar com educação em inglês, usamos expressões como \"I see your point, but...\", \"That may be true, but...\", \"However...\" e \"On the other hand...\". Para apresentar mais um argumento: \"Besides...\", \"Also...\". Exemplo: \"That may be true, but students can learn to use phones responsibly.\" A pessoa reconhece a ideia do outro e, em seguida, apresenta a sua."
+  },
+  {
+   "t": "texto",
+   "titulo": "Teen Talk: a radio debate (transcript)",
+   "paragrafos": [
+    "Host: Welcome to Teen Talk. Today's question is: should students be allowed to use mobile phones in class?",
+    "Daniel (student): Yes, they should. Phones are useful tools. We can look up words, check facts and use learning apps. For example, last week we used a map app to study geography.",
+    "Ms. Rocha (teacher): I see your point, but phones are also a big distraction. Students receive messages all the time, and they stop paying attention.",
+    "Daniel: That may be true, but students can learn to use them responsibly. Teachers can set clear rules, like \"phones only for activities\".",
+    "Ms. Rocha: Rules help. However, they are hard to control in a class of 35 students. Besides, some students do not have phones, so activities with phones can be unfair.",
+    "Host: So, is there a middle ground?",
+    "Daniel: Maybe phones could stay in a box and come out only when the teacher says so.",
+    "Ms. Rocha: I agree with that idea."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a pergunta do debate?",
+   "alternativas": [
+    "Os alunos devem ter aulas pela internet?",
+    "Os alunos podem usar celular durante a aula?",
+    "A escola deve vender celulares?",
+    "Os professores devem usar aplicativos?"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a posição de Daniel no início do debate?",
+   "alternativas": [
+    "Contra o uso de celulares",
+    "A favor do uso de celulares na aula",
+    "Ele não tem opinião",
+    "A favor de proibir a internet"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que exemplo Daniel usa para sustentar seu argumento? Responda em português.",
+   "linha": true,
+   "resposta": "Na semana anterior, a turma usou um aplicativo de mapas para estudar Geografia."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o primeiro argumento de Ms. Rocha contra os celulares?",
+   "alternativas": [
+    "They are expensive.",
+    "They are a big distraction.",
+    "They are heavy.",
+    "They are old."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Copie a expressão que Ms. Rocha usa para reconhecer a ideia de Daniel antes de discordar.",
+   "linha": true,
+   "resposta": "\"I see your point, but...\""
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na fala \"That may be true, but students can learn to use them responsibly\", Daniel está:",
+   "alternativas": [
+    "concordando totalmente",
+    "mudando de assunto",
+    "refutando um argumento, sem ofender",
+    "fazendo uma pergunta"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Daniel propõe uma solução para o problema da distração. Qual é? Responda em português.",
+   "linhas": 2,
+   "resposta": "Que os professores criem regras claras, como usar o celular só nas atividades."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ms. Rocha diz que as regras são difíceis de controlar. Que palavra ela usa para introduzir essa oposição?",
+   "alternativas": [
+    "Besides",
+    "However",
+    "Because",
+    "For example"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na frase \"Besides, some students do not have phones\", a palavra \"Besides\" serve para:",
+   "alternativas": [
+    "acrescentar mais um argumento",
+    "concluir o debate",
+    "dar um exemplo",
+    "mostrar tempo"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que, segundo Ms. Rocha, atividades com celular podem ser injustas? Responda em português.",
+   "linhas": 2,
+   "resposta": "Porque alguns alunos não têm celular e ficariam em desvantagem."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe a balança. Qual argumento aparece do lado \"AGAINST\"?",
+   "alternativas": [
+    "useful tools",
+    "learning apps",
+    "hard to control",
+    "look up words"
+   ],
+   "correta": 2,
+   "fig": "k09-ing-14-balanca"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No fim, os dois chegam a um \"middle ground\". O que isso significa e qual é a proposta?",
+   "linha": true,
+   "resposta": "Significa um meio-termo, um acordo. A proposta é deixar os celulares em uma caixa e usá-los só quando o professor permitir."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual expressão NÃO serve para discordar com educação?",
+   "alternativas": [
+    "I see your point, but...",
+    "That may be true, but...",
+    "You are stupid.",
+    "On the other hand..."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete o contra-argumento em inglês: \"Phones help students learn, but ________.\"",
+   "linhas": 2,
+   "resposta": "Sugestão: \"...they can also be a distraction.\" ou \"...not all students have one.\""
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a sua opinião sobre celulares na sala de aula? Escreva duas frases em inglês: uma com sua posição e outra com um argumento.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: \"I think phones should be allowed in class. They help us look up information quickly.\""
+  }
+ ]
+}

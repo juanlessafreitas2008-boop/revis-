@@ -1,0 +1,185 @@
+{
+ "id": "k11-cie-27",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Química: eletrólise e galvanoplastia",
+ "resumo": "Entender a eletrólise como reação provocada pela corrente elétrica, prever produtos, calcular carga e massa depositada e discutir impactos da indústria.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT107",
+  "EM13CNT309"
+ ],
+ "desenhos": {
+  "k11-cie-27-cuba": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 250\"><rect x=\"2\" y=\"2\" width=\"376\" height=\"246\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"150\" y=\"16\" width=\"80\" height=\"34\" rx=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"190\" y=\"38\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">gerador</text><text x=\"160\" y=\"64\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">−</text><text x=\"220\" y=\"64\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">+</text><path d=\"M150 33 L96 33 L96 76\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M230 33 L284 33 L284 76\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M40 70 L40 200 Q40 212 52 212 L328 212 Q340 212 340 200 L340 70\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"42\" y=\"104\" width=\"296\" height=\"106\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"0\"/><path d=\"M40 70 L40 200 Q40 212 52 212 L328 212 Q340 212 340 200 L340 70\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"96\" cy=\"100\" r=\"18\" fill=\"#c9c9c9\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"96\" cy=\"100\" r=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"90\" y=\"116\" width=\"12\" height=\"60\" rx=\"3\" fill=\"#c9c9c9\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"102\" y=\"150\" width=\"12\" height=\"8\" rx=\"2\" fill=\"#c9c9c9\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"102\" y=\"164\" width=\"10\" height=\"8\" rx=\"2\" fill=\"#c9c9c9\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M78 100 A18 18 0 0 1 114 100\" fill=\"none\" stroke=\"#f5b47c\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"274\" y=\"76\" width=\"20\" height=\"110\" rx=\"3\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"96\" y=\"232\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">cátodo (−): chave</text><text x=\"284\" y=\"232\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">ânodo (+): cobre</text><text x=\"190\" y=\"136\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Cu²⁺</text><line x1=\"176\" y1=\"132\" x2=\"124\" y2=\"132\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"124,132 132.1,128.1 132.1,135.9\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"266\" y1=\"132\" x2=\"214\" y2=\"132\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"214,132 222.1,128.1 222.1,135.9\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><text x=\"190\" y=\"196\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">solução de sulfato de cobre</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Na pilha, uma reação química espontânea gera corrente elétrica. Na eletrólise acontece o contrário: um gerador força uma reação que não ocorreria sozinha. O polo negativo é o cátodo, onde os cátions recebem elétrons (redução); o polo positivo é o ânodo, onde ocorre a oxidação. A carga que passa é Q = i · t, e 1 mol de elétrons tem cerca de 96 500 C. Exemplo: 5 A durante 1 930 s dão Q = 9 650 C = 0,1 mol de elétrons; como Cu²⁺ + 2e⁻ → Cu, depositam-se 0,05 mol de cobre, ou 0,05 · 63,5 ≈ 3,2 g."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Pilha e eletrólise",
+   "cab": [
+    "",
+    "Pilha",
+    "Eletrólise"
+   ],
+   "linhas": [
+    [
+     "Reação",
+     "Espontânea",
+     "Não espontânea"
+    ],
+    [
+     "Energia",
+     "Química → elétrica",
+     "Elétrica → química"
+    ],
+    [
+     "Cátodo",
+     "Polo positivo, redução",
+     "Polo negativo, redução"
+    ],
+    [
+     "Ânodo",
+     "Polo negativo, oxidação",
+     "Polo positivo, oxidação"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "A eletrólise é um processo em que:",
+   "alternativas": [
+    "uma reação espontânea produz corrente elétrica",
+    "a corrente elétrica provoca uma reação química não espontânea",
+    "um metal se dissolve sem energia",
+    "um gás é produzido por aquecimento"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na eletrólise, o cátodo é o polo:",
+   "alternativas": [
+    "negativo, onde ocorre redução",
+    "positivo, onde ocorre redução",
+    "negativo, onde ocorre oxidação",
+    "positivo, onde ocorre oxidação"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na eletrólise ígnea do cloreto de sódio (NaCl fundido), o que se forma no cátodo e no ânodo?",
+   "linha": true,
+   "resposta": "Cátodo: sódio metálico (Na⁺ + e⁻ → Na). Ânodo: gás cloro (2Cl⁻ → Cl₂ + 2e⁻)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o NaCl precisa estar fundido (ou dissolvido em água) para sofrer eletrólise?",
+   "alternativas": [
+    "Porque o NaCl sólido é um metal",
+    "Porque o calor produz os elétrons",
+    "Porque os íons precisam estar livres para se mover até os eletrodos",
+    "Porque o sal sólido explode com corrente"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na eletrólise da água com sal (salmoura), formam-se gás hidrogênio, gás cloro e uma substância usada para fazer sabão. Essa substância é:",
+   "alternativas": [
+    "ácido clorídrico",
+    "hidróxido de sódio (soda cáustica)",
+    "cloreto de cálcio",
+    "gás carbônico"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O alumínio metálico é obtido principalmente por:",
+   "alternativas": [
+    "eletrólise ígnea da alumina (Al₂O₃) extraída da bauxita",
+    "evaporação da água do mar",
+    "aquecimento de areia",
+    "fotossíntese de algas"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Produzir alumínio a partir da bauxita gasta muita energia elétrica. Use essa informação para explicar por que reciclar latas de alumínio é tão vantajoso.",
+   "linhas": 2,
+   "resposta": "Na reciclagem basta fundir o alumínio já pronto, sem a eletrólise que consome muita eletricidade; economiza energia, minério e reduz resíduos."
+  },
+  {
+   "t": "figura",
+   "nome": "k11-cie-27-cuba",
+   "legenda": "Cobreação de uma chave por galvanoplastia.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "No desenho, a chave fica ligada ao polo negativo. O que acontece com ela?",
+   "alternativas": [
+    "Ela se dissolve na solução",
+    "Libera gás oxigênio",
+    "Fica igual, porque só o ânodo muda",
+    "Recebe uma camada de cobre, porque os íons Cu²⁺ se reduzem sobre ela"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "E a placa de cobre do ânodo, o que acontece com ela durante o processo?",
+   "linha": true,
+   "resposta": "Ela se desgasta: o cobre se oxida (Cu → Cu²⁺ + 2e⁻) e repõe os íons Cu²⁺ da solução."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma corrente de 2 A passa por uma cuba durante 10 minutos. Qual é a carga elétrica, em coulombs?",
+   "linha": true,
+   "resposta": "Q = 2 · 600 = 1 200 C."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos mols de elétrons são necessários para depositar 1 mol de cobre a partir de Cu²⁺?",
+   "alternativas": [
+    "1 mol",
+    "2 mol",
+    "0,5 mol",
+    "4 mol"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa prateação (Ag⁺ + e⁻ → Ag), passam 9 650 C. Qual massa de prata se deposita? (Ag = 108 g/mol; 1 mol de elétrons = 96 500 C)",
+   "linha": true,
+   "resposta": "9 650 C = 0,1 mol de elétrons = 0,1 mol de Ag = 10,8 g."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que peças de bicicleta e torneiras costumam receber cromação ou niquelação?",
+   "alternativas": [
+    "Para ficarem mais pesadas",
+    "Para conduzirem melhor a eletricidade",
+    "Para ficarem protegidas da corrosão e com melhor aparência",
+    "Para se tornarem magnéticas"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "As águas usadas em empresas de galvanoplastia podem conter metais tóxicos, como cromo e níquel. Proponha uma medida para que esses resíduos não prejudiquem o ambiente.",
+   "linhas": 2,
+   "resposta": "Tratar os efluentes antes do descarte (precipitar e separar os metais), reaproveitar a água e os metais, e ter fiscalização ambiental e licença de funcionamento."
+  }
+ ]
+}

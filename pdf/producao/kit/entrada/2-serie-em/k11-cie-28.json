@@ -1,0 +1,187 @@
+{
+ "id": "k11-cie-28",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Biologia: sistema nervoso, neurônios e sinapses",
+ "resumo": "Conhecer a organização do sistema nervoso, o caminho do impulso nervoso, o ato reflexo e os efeitos das drogas psicoativas.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT207",
+  "EM13CNT202"
+ ],
+ "desenhos": {
+  "k11-cie-28-neuronio": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 150\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"146\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M40 52 L18 34 M40 52 L14 62 M44 88 L20 108 M44 88 L16 92 M62 46 L58 22 M66 96 L60 122\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"56\" cy=\"70\" r=\"26\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"56\" cy=\"70\" r=\"8\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"82\" y1=\"70\" x2=\"330\" y2=\"70\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"60\" width=\"40\" height=\"20\" rx=\"10\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"152\" y=\"60\" width=\"40\" height=\"20\" rx=\"10\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"204\" y=\"60\" width=\"40\" height=\"20\" rx=\"10\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"256\" y=\"60\" width=\"40\" height=\"20\" rx=\"10\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M330 70 L360 48 M330 70 L364 70 M330 70 L360 92\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"362\" cy=\"46\" r=\"5\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"366\" cy=\"70\" r=\"5\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"362\" cy=\"94\" r=\"5\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"120\" y1=\"116\" x2=\"290\" y2=\"116\" stroke=\"#e0708c\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"290,116 281.9,119.9 281.9,112.1\" fill=\"#e0708c\" stroke=\"#e0708c\" stroke-width=\"1\"/><text x=\"205\" y=\"136\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">sentido do impulso nervoso</text><text x=\"24\" y=\"20\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">dendritos</text><text x=\"56\" y=\"140\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">corpo celular</text><text x=\"196\" y=\"46\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">axônio com bainha de mielina</text><text x=\"368\" y=\"124\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">terminais</text></svg>",
+  "k11-cie-28-reflexo": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 200\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"196\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"250\" y=\"30\" width=\"70\" height=\"140\" rx=\"30\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"285\" y=\"104\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">medula</text><text x=\"285\" y=\"118\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">espinal</text><path d=\"M30 120 Q30 96 48 96 L84 96 Q96 96 96 108 L96 128 Q96 140 84 140 L44 140 Q30 140 30 120 Z\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 186 Q52 166 64 154 Q66 168 74 162 Q80 174 72 186 Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M80 112 C140 60 200 60 262 86\" fill=\"none\" stroke=\"#2f7d3a\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"232\" y1=\"74\" x2=\"262\" y2=\"86\" stroke=\"#2f7d3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"262,86 253.0,86.6 255.9,79.4\" fill=\"#2f7d3a\" stroke=\"#2f7d3a\" stroke-width=\"1\"/><text x=\"150\" y=\"54\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">neurônio sensitivo</text><path d=\"M262 118 C220 160 170 170 140 150\" fill=\"none\" stroke=\"#3a52b5\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"160\" y1=\"164\" x2=\"140\" y2=\"150\" stroke=\"#3a52b5\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"140,150 148.9,151.4 144.4,157.9\" fill=\"#3a52b5\" stroke=\"#3a52b5\" stroke-width=\"1\"/><rect x=\"110\" y=\"140\" width=\"34\" height=\"20\" rx=\"10\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"126\" y=\"182\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">músculo</text><text x=\"220\" y=\"182\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">neurônio motor</text><text x=\"62\" y=\"88\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">receptor</text><text x=\"63\" y=\"123\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">mão</text><text x=\"350\" y=\"104\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">resposta</text><text x=\"350\" y=\"118\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">rápida</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O sistema nervoso central (SNC) é formado pelo encéfalo e pela medula espinal, que interpretam informações e dão respostas. O sistema nervoso periférico é formado por nervos e gânglios, que ligam o SNC ao resto do corpo. A célula principal é o neurônio. O impulso nervoso entra pelos dendritos, passa pelo corpo celular e segue pelo axônio até os terminais. Ali, numa sinapse, o neurônio libera neurotransmissores que estimulam a célula seguinte. Exemplo: ao pisar numa pedra pontuda, receptores da pele enviam o impulso por nervos até o SNC."
+  },
+  {
+   "t": "figura",
+   "nome": "k11-cie-28-neuronio",
+   "legenda": "Partes de um neurônio e o sentido do impulso nervoso.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "O sistema nervoso central é formado por:",
+   "alternativas": [
+    "nervos e gânglios",
+    "encéfalo e medula espinal",
+    "coração e vasos sanguíneos",
+    "músculos e tendões"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual parte do neurônio recebe os estímulos de outras células?",
+   "alternativas": [
+    "O axônio",
+    "Os terminais do axônio",
+    "Os dendritos",
+    "A bainha de mielina"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Segundo o desenho, qual é o caminho do impulso nervoso dentro do neurônio?",
+   "alternativas": [
+    "Dendritos → corpo celular → axônio → terminais",
+    "Axônio → corpo celular → dendritos",
+    "Terminais → axônio → dendritos",
+    "Corpo celular → dendritos → axônio"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a função da bainha de mielina que envolve muitos axônios?",
+   "linha": true,
+   "resposta": "Isolar o axônio e tornar a condução do impulso nervoso mais rápida."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na sinapse química, a passagem do impulso de um neurônio para outro acontece por meio de:",
+   "alternativas": [
+    "contato direto entre os núcleos",
+    "neurotransmissores liberados na fenda sináptica",
+    "glóbulos vermelhos",
+    "hormônios produzidos pelo estômago"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa sofreu lesão no cerebelo. Que função deve ficar prejudicada?",
+   "alternativas": [
+    "A digestão",
+    "A produção de urina",
+    "O equilíbrio e a coordenação dos movimentos",
+    "A visão das cores"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que parte do encéfalo controla funções vitais como os batimentos do coração e a respiração?",
+   "linha": true,
+   "resposta": "O bulbo (tronco encefálico)."
+  },
+  {
+   "t": "figura",
+   "nome": "k11-cie-28-reflexo",
+   "legenda": "Arco reflexo: a mão se afasta do fogo antes de a pessoa pensar.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descreva, na ordem, o caminho do impulso no arco reflexo do desenho, do receptor até a resposta.",
+   "linhas": 3,
+   "resposta": "Receptor da pele → neurônio sensitivo → medula espinal → neurônio motor → músculo, que contrai e afasta a mão."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a mão se afasta do fogo antes de a pessoa sentir a dor?",
+   "alternativas": [
+    "Porque a resposta é organizada na medula, sem esperar o encéfalo",
+    "Porque o músculo decide sozinho",
+    "Porque o impulso vai primeiro ao coração",
+    "Porque a dor é sentida na própria mão"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num susto, o coração acelera, as pupilas dilatam e a respiração fica rápida. Essas reações são comandadas pelo sistema nervoso:",
+   "alternativas": [
+    "parassimpático",
+    "somático voluntário",
+    "simpático",
+    "periférico sensitivo apenas"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "tabela",
+   "titulo": "Drogas psicoativas",
+   "cab": [
+    "Grupo",
+    "Efeito no SNC",
+    "Exemplos"
+   ],
+   "linhas": [
+    [
+     "Depressoras",
+     "Diminuem a atividade",
+     "Álcool, calmantes, solventes"
+    ],
+    [
+     "Estimulantes",
+     "Aumentam a atividade",
+     "Cafeína, nicotina, cocaína"
+    ],
+    [
+     "Perturbadoras",
+     "Alteram a percepção",
+     "Alucinógenos"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "De acordo com o quadro, o álcool é classificado como droga:",
+   "alternativas": [
+    "estimulante",
+    "perturbadora",
+    "depressora",
+    "que não age no sistema nervoso"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique, com base no efeito do álcool no sistema nervoso, por que beber e dirigir é perigoso.",
+   "linhas": 3,
+   "resposta": "O álcool é depressor do SNC: deixa os reflexos mais lentos, prejudica a coordenação, a atenção e o julgamento de distâncias e riscos, aumentando a chance de acidentes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma lesão grave na medula espinal pode deixar a pessoa sem movimentos nas pernas, mesmo com o cérebro funcionando bem. Explique por quê.",
+   "linhas": 2,
+   "resposta": "A medula conduz os impulsos entre o encéfalo e o corpo; com a lesão, os comandos do encéfalo não chegam aos músculos abaixo do ponto lesionado (nem as sensações sobem)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Crie uma frase curta para uma campanha na escola sobre os efeitos do álcool no corpo dos jovens.",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Espera-se uma frase que use informação correta, como o álcool deixar os reflexos lentos e prejudicar decisões."
+  }
+ ]
+}

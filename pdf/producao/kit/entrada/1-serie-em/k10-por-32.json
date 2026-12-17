@@ -1,0 +1,160 @@
+{
+ "id": "k10-por-32",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Português",
+ "faixa": "Português · 1ª série EM",
+ "titulo": "Concordância verbal: os casos que confundem",
+ "resumo": "Fazer o verbo concordar com o sujeito, com atenção a haver, fazer, existir, voz passiva e sujeito posposto.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13LP08",
+  "EM13LP15"
+ ],
+ "desenhos": {
+  "k10-por-32-casos": "<svg viewBox=\"0 0 640 236\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"636\" height=\"232\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"20\" y=\"22\" width=\"118\" height=\"34\" rx=\"10\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"79\" y=\"45\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Chegaram</text><rect x=\"150\" y=\"22\" width=\"160\" height=\"34\" rx=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"230\" y=\"45\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\">as encomendas.</text><path d=\"M230,56 Q160,76 84,58\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"79,57 92,59 86,68\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"326\" y=\"37\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">sujeito depois do verbo:</text><text x=\"326\" y=\"53\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">o verbo vai para o plural</text><rect x=\"20\" y=\"94\" width=\"118\" height=\"34\" rx=\"10\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"79\" y=\"117\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Houve</text><rect x=\"150\" y=\"94\" width=\"160\" height=\"34\" rx=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"230\" y=\"117\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\">muitos problemas.</text><text x=\"230\" y=\"144\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-style=\"italic\">(não é sujeito)</text><text x=\"326\" y=\"109\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">\"haver\" = existir:</text><text x=\"326\" y=\"125\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">sem sujeito, verbo no singular</text><rect x=\"20\" y=\"166\" width=\"118\" height=\"34\" rx=\"10\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"79\" y=\"189\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Vendem-se</text><rect x=\"150\" y=\"166\" width=\"160\" height=\"34\" rx=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"230\" y=\"189\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\">casas.</text><path d=\"M230,200 Q160,220 84,202\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"79,201 92,203 86,212\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"326\" y=\"181\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">\"casas\" é o sujeito (voz passiva):</text><text x=\"326\" y=\"197\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">plural</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Pela norma-padrão, o verbo concorda com o sujeito em número (singular ou plural) e pessoa. O cuidado é maior quando o sujeito está depois do verbo (\"Chegaram as encomendas\"), quando é composto (\"Rui e Ana saíram\") ou longe do verbo. Alguns verbos não têm sujeito e ficam no singular: \"haver\" no sentido de existir (\"Houve problemas\") e \"fazer\" indicando tempo (\"Faz dois anos\"). Já \"existir\" tem sujeito e concorda: \"Existem problemas\". Exemplo: \"Faltavam dois alunos\", porque o sujeito é \"dois alunos\"."
+  },
+  {
+   "t": "figura",
+   "nome": "k10-por-32-casos",
+   "legenda": "Três casos de concordância verbal que costumam confundir.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete pela norma-padrão: \"Já ______ as notas do bimestre.\"",
+   "alternativas": [
+    "saiu",
+    "saíram",
+    "sai",
+    "saía"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Reescreva de acordo com a norma-padrão: \"Faltava dois alunos na reunião.\"",
+   "linha": true,
+   "resposta": "\"Faltavam dois alunos na reunião.\" O sujeito, \"dois alunos\", está no plural."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase segue a norma-padrão?",
+   "alternativas": [
+    "Houveram muitas reclamações.",
+    "Haviam muitas reclamações.",
+    "Houveram reclamações demais.",
+    "Houve muitas reclamações."
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete com \"faz\" ou \"fazem\": \"______ três anos que me mudei para cá.\"",
+   "linha": true,
+   "resposta": "\"Faz\", pois o verbo fazer indicando tempo decorrido é impessoal e fica no singular."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete pela norma-padrão: \"______ várias soluções para esse problema.\"",
+   "alternativas": [
+    "Existe",
+    "Existia",
+    "Existem",
+    "Existiu"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela norma-padrão, qual é a forma adequada num anúncio?",
+   "alternativas": [
+    "Vendem-se apartamentos.",
+    "Vende-se apartamentos.",
+    "Vendeu-se apartamentos.",
+    "Se vende apartamentos."
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que, na placa \"Precisa-se de voluntários\", o verbo fica no singular?",
+   "linha": true,
+   "resposta": "Porque o verbo é seguido de preposição (\"precisar de\"): o \"se\" indica sujeito indeterminado, e o verbo fica na 3ª pessoa do singular."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: \"Mais de um estudante ______ à prova.\"",
+   "alternativas": [
+    "faltaram",
+    "faltamos",
+    "faltou",
+    "faltarão"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A gramática aceita duas concordâncias para \"A maioria dos alunos ______ a favor.\" Escreva as duas.",
+   "linha": true,
+   "resposta": "\"A maioria dos alunos votou a favor\" (concorda com \"maioria\") e \"A maioria dos alunos votaram a favor\" (concorda com \"alunos\")."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: \"Fui eu que ______ o bolo da festa.\"",
+   "alternativas": [
+    "fez",
+    "fizeram",
+    "fizemos",
+    "fiz"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: \"O professor e os alunos ______ ao museu ontem.\"",
+   "alternativas": [
+    "foi",
+    "foram",
+    "fomos",
+    "vai"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a forma adequada pela norma-padrão: \"Deve haver muitas pessoas\" ou \"Devem haver muitas pessoas\"? Por quê?",
+   "linha": true,
+   "resposta": "\"Deve haver muitas pessoas\". O verbo auxiliar acompanha o \"haver\" impessoal e também fica no singular."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase NÃO segue a norma-padrão?",
+   "alternativas": [
+    "Faz dez dias que choveu.",
+    "Existem dúvidas sobre o tema.",
+    "Houveram muitos acidentes na estrada.",
+    "Chegaram os convidados."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na fala informal de muitos brasileiros é comum ouvir \"os menino chegou\". Como explicar essa diferença em relação à norma-padrão sem cair no preconceito linguístico?",
+   "linhas": 3,
+   "resposta": "Nessa variedade, a marca de plural aparece uma só vez (em \"os\"), e a frase é compreendida. Não é \"erro\" de quem fala, é outra regra de uso. Em textos formais e escritos, porém, a norma-padrão pede que o verbo e o substantivo também concordem: \"os meninos chegaram\"."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Reescreva o aviso de acordo com a norma-padrão: \"Fazem dois dias que chegou os livros novos. Houveram atrasos, mas já existe exemplares para todos.\"",
+   "linhas": 3,
+   "resposta": "\"Faz dois dias que chegaram os livros novos. Houve atrasos, mas já existem exemplares para todos.\""
+  }
+ ]
+}

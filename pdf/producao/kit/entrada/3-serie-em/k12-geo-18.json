@@ -1,0 +1,161 @@
+{
+ "id": "k12-geo-18",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Geografia",
+ "faixa": "Geografia · 3ª série EM",
+ "titulo": "Indicadores sociais: IDH, índice de Gini e desigualdade",
+ "resumo": "Interpretar IDH, índice de Gini, média e mediana de renda para analisar desigualdades no Brasil e propor medidas para reduzi-las.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CHS606",
+  "EM13CHS103"
+ ],
+ "desenhos": {
+  "k12-geo-18-lorenz": "<svg viewBox=\"0 0 400 250\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"246\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"200\" y=\"20\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Curva de Lorenz (esquema)</text><line x1=\"60\" y1=\"220\" x2=\"260\" y2=\"220\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"220\" x2=\"60\" y2=\"34\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"60,220 260,34 260,220\" fill=\"#f6c86e\" stroke=\"none\"/><path d=\"M60 220 Q200 214 260 34 L60 220 Z\" fill=\"#ff9ecf\" stroke=\"none\"/><line x1=\"60\" y1=\"220\" x2=\"260\" y2=\"34\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><path d=\"M60 220 Q200 214 260 34\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"160\" y=\"238\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">% da população (dos mais pobres aos mais ricos)</text><text x=\"116\" y=\"84\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">igualdade</text><text x=\"116\" y=\"98\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">perfeita</text><text x=\"196\" y=\"176\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A</text><text x=\"236\" y=\"200\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">B</text><text x=\"280\" y=\"80\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">% da renda</text><text x=\"280\" y=\"94\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">acumulada:</text><text x=\"280\" y=\"108\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">eixo vertical</text><text x=\"280\" y=\"150\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">Gini = A ÷ (A + B)</text><text x=\"280\" y=\"164\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">0 = igualdade</text><text x=\"280\" y=\"178\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">1 = desigualdade</text><text x=\"280\" y=\"192\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">máxima</text></svg>",
+  "k12-geo-18-rendas": "<svg viewBox=\"0 0 440 218\"><rect x=\"2\" y=\"2\" width=\"436\" height=\"214\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"220\" y=\"20\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Renda mensal de 5 famílias fictícias (R$)</text><line x1=\"40\" y1=\"190\" x2=\"400\" y2=\"190\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"60\" y=\"176.66666666666666\" width=\"44\" height=\"13.333333333333332\" rx=\"4\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"82\" y=\"170.66666666666666\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1.000</text><text x=\"82\" y=\"206\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"middle\" fill=\"#16213f\">família 1</text><rect x=\"128\" y=\"176.66666666666666\" width=\"44\" height=\"13.333333333333332\" rx=\"4\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"150\" y=\"170.66666666666666\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1.000</text><text x=\"150\" y=\"206\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"middle\" fill=\"#16213f\">família 2</text><rect x=\"196\" y=\"174.0\" width=\"44\" height=\"16.0\" rx=\"4\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"218\" y=\"168.0\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1.200</text><text x=\"218\" y=\"206\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"middle\" fill=\"#16213f\">família 3</text><rect x=\"264\" y=\"172.66666666666666\" width=\"44\" height=\"17.333333333333336\" rx=\"4\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"286\" y=\"166.66666666666666\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1.300</text><text x=\"286\" y=\"206\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"middle\" fill=\"#16213f\">família 4</text><rect x=\"332\" y=\"50.0\" width=\"44\" height=\"140.0\" rx=\"4\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"354\" y=\"44.0\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">10.500</text><text x=\"354\" y=\"206\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"middle\" fill=\"#16213f\">família 5</text><line x1=\"40\" y1=\"150.0\" x2=\"400\" y2=\"150.0\" stroke=\"#e0708c\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"326\" y=\"142.0\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">média</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Indicadores sociais resumem em números as condições de vida de uma população. O IDH combina renda, educação e saúde (expectativa de vida) e vai de 0 a 1: quanto mais perto de 1, melhor. O índice de Gini mede a desigualdade de renda: 0 seria igualdade total e 1, desigualdade máxima. Cuidado com a média: ela pode esconder desigualdades. Exemplo fictício: em 5 famílias com rendas de R$ 1 000, R$ 1 000, R$ 1 200, R$ 1 300 e R$ 10 500, a média é R$ 3 000, mas a renda do meio (mediana) é só R$ 1 200."
+  },
+  {
+   "t": "figura",
+   "nome": "k12-geo-18-rendas",
+   "legenda": "Dados fictícios. A linha tracejada mostra a média.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Confirme a média de renda das 5 famílias fictícias do gráfico.",
+   "linha": true,
+   "resposta": "R$ 3 000 (15 000 ÷ 5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas das 5 famílias fictícias ganham MENOS que a média?",
+   "alternativas": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a mediana (R$ 1 200) representa melhor a situação típica dessas famílias?",
+   "alternativas": [
+    "Porque é sempre maior que a média",
+    "Porque não é puxada para cima pelo valor muito alto da família 5",
+    "Porque soma todas as rendas",
+    "Porque considera só a família mais rica"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais dimensões compõem o IDH?",
+   "alternativas": [
+    "Renda, educação e saúde (longevidade)",
+    "Renda, clima e relevo",
+    "População, área e PIB",
+    "Indústria, comércio e serviços"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um município fictício tem IDH 0,550 e outro, 0,810. Qual tem melhores condições de vida, segundo o indicador?",
+   "linha": true,
+   "resposta": "O de IDH 0,810, mais próximo de 1."
+  },
+  {
+   "t": "figura",
+   "nome": "k12-geo-18-lorenz",
+   "legenda": "Quanto mais a curva se afasta da diagonal, maior a desigualdade.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na curva de Lorenz, o que representa a diagonal tracejada?",
+   "alternativas": [
+    "A desigualdade máxima",
+    "A renda dos mais ricos",
+    "Uma situação em que cada parcela da população tem a mesma parcela da renda",
+    "O IDH do país"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a área A da curva de Lorenz aumentar, o índice de Gini:",
+   "alternativas": [
+    "diminui",
+    "aumenta, indicando mais desigualdade",
+    "fica igual",
+    "vira negativo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um país A tem Gini 0,30 e um país B, 0,55. É correto concluir que:",
+   "alternativas": [
+    "B é mais desigual na distribuição de renda",
+    "A é mais pobre que B",
+    "B tem IDH maior",
+    "A tem mais habitantes"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois municípios fictícios têm a mesma renda per capita, mas Gini muito diferentes. Isso mostra que:",
+   "alternativas": [
+    "eles são iguais em tudo",
+    "a renda per capita não informa como a renda está distribuída",
+    "o Gini mede a população",
+    "a renda per capita é o melhor indicador de desigualdade"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Além da renda, cite um indicador que ajuda a perceber desigualdades entre bairros ou regiões.",
+   "linha": true,
+   "resposta": "Exemplos: acesso a esgoto e água tratada, taxa de analfabetismo, mortalidade infantil, expectativa de vida, anos de estudo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um mapa que pinta cada estado com cores mais fortes para valores maiores de um indicador chama-se:",
+   "alternativas": [
+    "mapa de fluxos",
+    "planta baixa",
+    "mapa coroplético",
+    "carta topográfica"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que é importante analisar indicadores separados por raça, gênero e região, e não só a média do país?",
+   "linhas": 2,
+   "resposta": "Porque a média nacional esconde diferenças. Separar os dados mostra quem está em pior situação, como mulheres negras ou moradores de certas regiões, e ajuda a direcionar políticas públicas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Programas de transferência de renda, como o Bolsa Família, criado em 2003, buscam reduzir a pobreza. Explique como esse tipo de programa pode afetar o índice de Gini.",
+   "linhas": 2,
+   "resposta": "Ao aumentar a renda das famílias mais pobres, a distribuição fica menos concentrada: a curva de Lorenz se aproxima da diagonal e o Gini tende a diminuir."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com base nesta atividade, proponha duas medidas para enfrentar a desigualdade no Brasil e diga qual indicador você usaria para avaliar cada uma.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplos: ampliar saneamento (indicador: domicílios com esgoto); investir em educação pública (anos de estudo, IDH educação); transferência de renda (Gini, renda dos mais pobres)."
+  }
+ ]
+}

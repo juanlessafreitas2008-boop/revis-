@@ -1,0 +1,157 @@
+{
+ "id": "k10-mat-33",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Ladrilhamento do plano com polígonos",
+ "resumo": "Usar os ângulos internos dos polígonos regulares para descobrir quais combinações cobrem um piso.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT505"
+ ],
+ "desenhos": {
+  "k10-mat-33-regulares": "<svg viewBox=\"0 0 450 196\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"446\" height=\"192\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"80,100 126,100 103,139.8\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polygon points=\"80,100 103,139.8 57,139.8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polygon points=\"80,100 57,139.8 34,100\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polygon points=\"80,100 34,100 57,60.2\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polygon points=\"80,100 57,60.2 103,60.2\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polygon points=\"80,100 103,60.2 126,100\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"80\" y=\"176\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">6 × 60° = 360°</text><rect x=\"220\" y=\"100\" width=\"40\" height=\"40\" rx=\"0\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2.5\"/><rect x=\"180\" y=\"100\" width=\"40\" height=\"40\" rx=\"0\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><rect x=\"180\" y=\"60\" width=\"40\" height=\"40\" rx=\"0\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2.5\"/><rect x=\"220\" y=\"60\" width=\"40\" height=\"40\" rx=\"0\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"220\" y=\"176\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">4 × 90° = 360°</text><polygon points=\"396,145 370,160 344,145 344,115 370,100 396,115\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polygon points=\"370,100 344,115 318,100 318,70 344,55 370,70\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polygon points=\"422,100 396,115 370,100 370,70 396,55 422,70\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"370\" y=\"176\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">3 × 120° = 360°</text><circle cx=\"80\" cy=\"100\" r=\"4\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"220\" cy=\"100\" r=\"4\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"370\" cy=\"100\" r=\"4\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><text x=\"225\" y=\"26\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Polígonos regulares que cobrem o plano sozinhos</text></svg>",
+  "k10-mat-33-octogonos": "<svg viewBox=\"0 0 400 194\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"190\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"41.2,20 71.2,20 92.4,41.2 92.4,71.2 71.2,92.4 41.2,92.4 20,71.2 20,41.2\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polygon points=\"41.2,92.4 71.2,92.4 92.4,113.6 92.4,143.6 71.2,164.9 41.2,164.9 20,143.6 20,113.6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polygon points=\"113.6,20 143.6,20 164.9,41.2 164.9,71.2 143.6,92.4 113.6,92.4 92.4,71.2 92.4,41.2\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polygon points=\"113.6,92.4 143.6,92.4 164.9,113.6 164.9,143.6 143.6,164.9 113.6,164.9 92.4,143.6 92.4,113.6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polygon points=\"186.1,20 216.1,20 237.3,41.2 237.3,71.2 216.1,92.4 186.1,92.4 164.9,71.2 164.9,41.2\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polygon points=\"186.1,92.4 216.1,92.4 237.3,113.6 237.3,143.6 216.1,164.9 186.1,164.9 164.9,143.6 164.9,113.6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polygon points=\"92.4,71.2 113.6,92.4 92.4,113.6 71.2,92.4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polygon points=\"164.9,71.2 186.1,92.4 164.9,113.6 143.6,92.4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><circle cx=\"92.4\" cy=\"71.2\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"251.3\" y=\"60\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">Em cada</text><text x=\"251.3\" y=\"76\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">vértice:</text><text x=\"251.3\" y=\"98\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">2 octógonos</text><text x=\"251.3\" y=\"114\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">e 1 quadrado</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Ladrilhar é cobrir o plano com peças, sem buracos e sem sobreposição, como num piso. Em cada vértice, os ângulos das peças que se encontram precisam somar exatamente 360°. Num polígono regular de n lados, cada ângulo interno mede 180° · (n - 2) / n. Exemplo: no hexágono regular, 180° · 4 / 6 = 120°, e 3 · 120° = 360°, então três hexágonos fecham um vértice. Já no pentágono regular cada ângulo mede 108°, e 360 / 108 não é inteiro: sobra um buraco."
+  },
+  {
+   "t": "figura",
+   "nome": "k10-mat-33-regulares",
+   "legenda": "Triângulos, quadrados e hexágonos regulares em torno de um vértice.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede cada ângulo interno de um hexágono regular?",
+   "alternativas": [
+    "60°",
+    "108°",
+    "120°",
+    "135°"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a soma dos ângulos internos de um pentágono? Quanto mede cada ângulo do pentágono regular?",
+   "linha": true,
+   "resposta": "Soma 540°, pois 180° · (5 - 2) = 540°. Cada ângulo: 540° / 5 = 108°."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o pentágono regular não consegue, sozinho, ladrilhar o plano?",
+   "alternativas": [
+    "Porque tem número ímpar de lados",
+    "Porque 360° não é múltiplo de 108°",
+    "Porque seus lados são curtos",
+    "Porque seus ângulos são retos"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos triângulos equiláteros se encontram em cada vértice de um ladrilhamento só de triângulos?",
+   "linha": true,
+   "resposta": "6, pois 6 · 60° = 360°."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais polígonos regulares ladrilham o plano sozinhos?",
+   "alternativas": [
+    "Triângulo, quadrado e hexágono",
+    "Triângulo, quadrado e pentágono",
+    "Só o quadrado",
+    "Quadrado, hexágono e octógono"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede cada ângulo interno do octógono regular?",
+   "linha": true,
+   "resposta": "135°, pois 180° · 6 / 8 = 135°."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na figura dos octógonos e quadrados, a soma dos ângulos em cada vértice é:",
+   "alternativas": [
+    "270°",
+    "315°",
+    "405°",
+    "360°"
+   ],
+   "correta": 3,
+   "fig": "k10-mat-33-octogonos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que o octógono regular não ladrilha sozinho, mas ladrilha junto com o quadrado.",
+   "linhas": 3,
+   "resposta": "Sozinho: 2 · 135° = 270° deixa um buraco e 3 · 135° = 405° passa de 360°. Com o quadrado: 135° + 135° + 90° = 360°, fechando o vértice.",
+   "fig": "k10-mat-33-octogonos"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede o ângulo interno de um dodecágono regular (12 lados)?",
+   "alternativas": [
+    "150°",
+    "144°",
+    "160°",
+    "120°"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que polígono regular, junto com dois dodecágonos regulares, fecha um vértice?",
+   "linha": true,
+   "resposta": "O triângulo equilátero: 150° + 150° + 60° = 360°."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um piso, cada vértice reúne 2 triângulos equiláteros e 2 hexágonos regulares. A soma dos ângulos nesse vértice é:",
+   "alternativas": [
+    "300°",
+    "360°",
+    "420°",
+    "240°"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma sala de 3 m por 2,4 m será coberta com lajotas quadradas de 30 cm de lado. Quantas lajotas serão necessárias, sem cortes?",
+   "linha": true,
+   "resposta": "80 lajotas (10 por 8)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lajotas hexagonais de 0,05 m² cada vão cobrir uma área de 6 m². Desprezando cortes e sobras, quantas lajotas são necessárias?",
+   "alternativas": [
+    "30",
+    "300",
+    "12",
+    "120"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ângulo interno de um polígono regular mede 140°. Quantos lados ele tem?",
+   "linha": true,
+   "resposta": "9 lados (eneágono): 180 · (n - 2) / n = 140 dá n = 9."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Mostre uma combinação de triângulos equiláteros e quadrados que fecha um vértice de um ladrilhamento.",
+   "linhas": 2,
+   "resposta": "3 triângulos e 2 quadrados: 3 · 60° + 2 · 90° = 180° + 180° = 360°."
+  }
+ ]
+}

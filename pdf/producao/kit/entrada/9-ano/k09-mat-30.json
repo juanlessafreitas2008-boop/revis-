@@ -1,0 +1,187 @@
+{
+ "id": "k09-mat-30",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Construindo polígonos regulares passo a passo",
+ "resumo": "Descrever por escrito e em fluxograma o algoritmo de construção de polígonos regulares com régua, compasso e transferidor.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF09MA15"
+ ],
+ "desenhos": {
+  "k09-mat-30-hexagono": "<svg viewBox=\"0 0 470 300\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"466\" height=\"296\" rx=\"14\" fill=\"#fff8ef\"/><circle cx=\"150\" cy=\"150\" r=\"95\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2.5\"/><polygon points=\"150,150 150,55 232.3,102.5\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"150,55 232.3,102.5 232.3,197.5 150,245 67.7,197.5 67.7,102.5\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 136.3 65.1 L 133.4 47.3\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 163.7 65.1 L 166.6 47.3\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"55\" r=\"5\" fill=\"#16213f\"/><path d=\"M 216.7 95.7 L 230.6 84.3\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 230.4 119.4 L 247.2 113.0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"232.3\" cy=\"102.5\" r=\"5\" fill=\"#16213f\"/><path d=\"M 230.4 180.6 L 247.2 187.0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 216.7 204.3 L 230.6 215.7\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"232.3\" cy=\"197.5\" r=\"5\" fill=\"#16213f\"/><path d=\"M 163.7 234.9 L 166.6 252.7\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 136.3 234.9 L 133.4 252.7\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"245\" r=\"5\" fill=\"#16213f\"/><path d=\"M 83.3 204.3 L 69.4 215.7\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 69.6 180.6 L 52.8 187.0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"67.7\" cy=\"197.5\" r=\"5\" fill=\"#16213f\"/><path d=\"M 69.6 119.4 L 52.8 113.0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 83.3 95.7 L 69.4 84.3\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"67.7\" cy=\"102.5\" r=\"5\" fill=\"#16213f\"/><circle cx=\"150\" cy=\"150\" r=\"5\" fill=\"#16213f\"/><text x=\"146\" y=\"172\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">O</text><path d=\"M 150.0 128 A 22 22 0 0 1 169.1 139.0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"170\" y=\"124\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">60°</text><text x=\"142\" y=\"98\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-style=\"italic\">raio</text><text x=\"203.1\" y=\"70.8\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-style=\"italic\">lado</text><rect x=\"272\" y=\"40\" width=\"180\" height=\"220\" rx=\"12\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"284\" y=\"66\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">Hexágono de lado 4 cm</text><text x=\"284\" y=\"94\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\">1. Abra o compasso</text><text x=\"284\" y=\"122\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\">em 4 cm.</text><text x=\"284\" y=\"150\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\">2. Trace a circunferência.</text><text x=\"284\" y=\"178\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\">3. Marque 4 cm sobre ela</text><text x=\"284\" y=\"206\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\">seis vezes seguidas.</text><text x=\"284\" y=\"234\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\">4. Ligue os 6 pontos.</text></svg>",
+  "k09-mat-30-fluxograma": "<svg viewBox=\"0 0 350 500\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"346\" height=\"496\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"40\" y=\"14\" width=\"230\" height=\"36\" rx=\"18\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"155\" y=\"36.7\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">Início</text><rect x=\"40\" y=\"72\" width=\"230\" height=\"40\" rx=\"10\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"155\" y=\"96.7\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">Escolher o número de lados n</text><rect x=\"40\" y=\"130\" width=\"230\" height=\"48\" rx=\"10\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"155\" y=\"150.7\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">Calcular o ângulo central:</text><text x=\"155\" y=\"166.7\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">360° ÷ n</text><rect x=\"40\" y=\"196\" width=\"230\" height=\"46\" rx=\"10\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"155\" y=\"215.7\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">Traçar a circunferência</text><text x=\"155\" y=\"231.7\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">e o 1º vértice</text><rect x=\"40\" y=\"262\" width=\"230\" height=\"46\" rx=\"10\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"155\" y=\"281.7\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">Girar o ângulo central e</text><text x=\"155\" y=\"297.7\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">marcar o próximo vértice</text><polygon points=\"155,310 260,340 155,370 50,340\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"155\" y=\"338\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">Já marquei</text><text x=\"155\" y=\"354\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">n vértices?</text><rect x=\"40\" y=\"392\" width=\"230\" height=\"40\" rx=\"10\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"155\" y=\"416.7\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">Ligar os vértices em ordem</text><rect x=\"40\" y=\"450\" width=\"230\" height=\"36\" rx=\"18\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"155\" y=\"472.7\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">Fim</text><line x1=\"155\" y1=\"50\" x2=\"155\" y2=\"70\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"155,70 151.5,62.8 158.5,62.8\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><line x1=\"155\" y1=\"112\" x2=\"155\" y2=\"128\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"155,128 151.5,120.8 158.5,120.8\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><line x1=\"155\" y1=\"178\" x2=\"155\" y2=\"194\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"155,194 151.5,186.8 158.5,186.8\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><line x1=\"155\" y1=\"242\" x2=\"155\" y2=\"260\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"155,260 151.5,252.8 158.5,252.8\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><line x1=\"155\" y1=\"308\" x2=\"155\" y2=\"308\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"155,308 147.8,311.5 147.8,304.5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><line x1=\"155\" y1=\"370\" x2=\"155\" y2=\"390\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"155,390 151.5,382.8 158.5,382.8\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><line x1=\"155\" y1=\"432\" x2=\"155\" y2=\"448\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"155,448 151.5,440.8 158.5,440.8\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"167\" y=\"384\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">sim</text><line x1=\"260\" y1=\"340\" x2=\"320\" y2=\"340\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"320\" y1=\"340\" x2=\"320\" y2=\"285\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"320\" y1=\"285\" x2=\"272\" y2=\"285\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"272,285 279.2,281.5 279.2,288.5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"298\" y=\"332\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">não</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Um polígono é regular quando tem todos os lados iguais e todos os ângulos internos iguais. Todo polígono regular cabe dentro de uma circunferência, com os vértices sobre ela. Ligando o centro aos vértices, formamos ângulos centrais iguais, que medem 360° ÷ n, em que n é o número de lados. No hexágono regular, o ângulo central é 360° ÷ 6 = 60°, e cada triângulo do centro é equilátero. Por isso o lado do hexágono é igual ao raio: para um hexágono de lado 4 cm, basta abrir o compasso em 4 cm."
+  },
+  {
+   "t": "figura",
+   "nome": "k09-mat-30-hexagono",
+   "legenda": "Construção do hexágono regular: o lado tem a mesma medida do raio, porque cada triângulo do centro tem ângulo de 60° e é equilátero.",
+   "grande": true
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Um algoritmo para qualquer polígono regular"
+  },
+  {
+   "t": "passos",
+   "titulo": "Polígono regular de n lados com régua, compasso e transferidor",
+   "itens": [
+    "Escolha o número de lados n e calcule o ângulo central: 360° ÷ n.",
+    "Trace uma circunferência de centro O e marque nela o primeiro vértice A.",
+    "Com o transferidor apoiado em O, meça o ângulo central a partir do raio OA e marque o vértice seguinte.",
+    "Repita, sempre a partir do último vértice marcado, até ter n vértices.",
+    "Ligue os vértices vizinhos com a régua."
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k09-mat-30-fluxograma",
+   "legenda": "Fluxograma do algoritmo: o losango é uma pergunta, e a seta do \"não\" faz o passo se repetir.",
+   "grande": true
+  },
+  {
+   "t": "tabela",
+   "titulo": "Ângulos dos polígonos regulares",
+   "cab": [
+    "n",
+    "Polígono",
+    "Ângulo central",
+    "Ângulo interno"
+   ],
+   "linhas": [
+    [
+     "3",
+     "Triângulo equilátero",
+     "120°",
+     "60°"
+    ],
+    [
+     "4",
+     "Quadrado",
+     "90°",
+     "90°"
+    ],
+    [
+     "5",
+     "Pentágono",
+     "72°",
+     "108°"
+    ],
+    [
+     "6",
+     "Hexágono",
+     "60°",
+     "120°"
+    ],
+    [
+     "8",
+     "Octógono",
+     "45°",
+     "135°"
+    ],
+    [
+     "10",
+     "Decágono",
+     "36°",
+     "144°"
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Quando a medida do lado é dada",
+   "paragrafos": [
+    "Para construir um triângulo equilátero de lado 5 cm, trace um segmento AB de 5 cm. Com o compasso aberto em 5 cm, faça um arco com centro em A e outro com centro em B. O ponto em que os arcos se cruzam é o vértice C.",
+    "Repare que o ângulo central e o ângulo interno de um polígono regular sempre somam 180°: no pentágono, 72° + 108° = 180°."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o ângulo central de um octógono regular?",
+   "alternativas": [
+    "40°",
+    "45°",
+    "60°",
+    "135°"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que, no hexágono regular, a medida do lado é igual à medida do raio.",
+   "linhas": 3,
+   "resposta": "Cada triângulo formado pelo centro e por dois vértices vizinhos tem dois lados iguais ao raio e ângulo de 60° entre eles; os outros dois ângulos somam 120° e são iguais, então medem 60°. O triângulo é equilátero, e o lado do hexágono é igual ao raio."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No fluxograma, quando a resposta ao losango é \"não\", o algoritmo:",
+   "alternativas": [
+    "termina",
+    "volta a escolher o número de lados",
+    "volta a girar o ângulo central e marcar outro vértice",
+    "liga os vértices"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede cada ângulo interno de um pentágono regular?",
+   "linha": true,
+   "resposta": "108° (180° - 72°)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual polígono regular tem ângulo central de 36°?",
+   "alternativas": [
+    "Decágono",
+    "Octógono",
+    "Eneágono",
+    "Dodecágono"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lia quer construir um polígono regular com ângulo central de 50°. O que acontece?",
+   "alternativas": [
+    "Ela obtém um heptágono",
+    "Ela obtém um octógono",
+    "Ela obtém um polígono de 50 lados",
+    "Não é possível, pois 360 ÷ 50 = 7,2 não é um número inteiro de lados"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o perímetro de um hexágono regular inscrito em uma circunferência de raio 4 cm?",
+   "linha": true,
+   "resposta": "24 cm (6 lados de 4 cm)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como construir um quadrado inscrito em uma circunferência usando só régua e compasso, sem transferidor?",
+   "linha": true,
+   "resposta": "Traçar dois diâmetros perpendiculares; as quatro pontas deles na circunferência são os vértices do quadrado."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva em ordem os passos para construir um triângulo equilátero de lado 6 cm com régua e compasso.",
+   "linhas": 3,
+   "resposta": "1. Traçar um segmento AB de 6 cm. 2. Abrir o compasso em 6 cm. 3. Fazer um arco com centro em A. 4. Fazer um arco com centro em B. 5. Marcar C no cruzamento dos arcos. 6. Ligar A a C e B a C."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Partindo do hexágono do desenho, como você construiria um polígono regular de 12 lados? Qual seria o seu ângulo central?",
+   "linhas": 3,
+   "resposta": "Dividindo ao meio cada um dos 6 arcos entre vértices vizinhos (por exemplo, com a bissetriz do ângulo central) e ligando os 12 pontos. O ângulo central seria 360° ÷ 12 = 30°."
+  }
+ ]
+}

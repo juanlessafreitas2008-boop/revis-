@@ -1,0 +1,162 @@
+{
+ "id": "k10-mat-31",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Histograma, frequências e box-plot",
+ "resumo": "Organizar dados em tabelas de frequência e ler histogramas, ramos e folhas e box-plots.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT406",
+  "EM13MAT407"
+ ],
+ "desenhos": {
+  "k10-mat-31-histograma": "<svg viewBox=\"0 0 400 248\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"244\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"56\" y1=\"200\" x2=\"368\" y2=\"200\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"200\" x2=\"56\" y2=\"44\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"50\" y=\"205\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">0</text><line x1=\"52\" y1=\"200\" x2=\"60\" y2=\"200\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"50\" y=\"157\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">4</text><line x1=\"52\" y1=\"152\" x2=\"60\" y2=\"152\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"50\" y=\"109\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">8</text><line x1=\"52\" y1=\"104\" x2=\"60\" y2=\"104\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"50\" y=\"61\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">12</text><line x1=\"52\" y1=\"56\" x2=\"60\" y2=\"56\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"64\" y=\"152\" width=\"58\" height=\"48\" rx=\"0\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"93\" y=\"146\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">4</text><text x=\"64\" y=\"218\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">150</text><rect x=\"122\" y=\"104\" width=\"58\" height=\"96\" rx=\"0\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"151\" y=\"98\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">8</text><text x=\"122\" y=\"218\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">155</text><rect x=\"180\" y=\"56\" width=\"58\" height=\"144\" rx=\"0\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"209\" y=\"50\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">12</text><text x=\"180\" y=\"218\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">160</text><rect x=\"238\" y=\"80\" width=\"58\" height=\"120\" rx=\"0\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"267\" y=\"74\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">10</text><text x=\"238\" y=\"218\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">165</text><rect x=\"296\" y=\"128\" width=\"58\" height=\"72\" rx=\"0\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"325\" y=\"122\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">6</text><text x=\"296\" y=\"218\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">170</text><text x=\"354\" y=\"218\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">175</text><text x=\"209\" y=\"236\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">altura (cm)</text><text x=\"58\" y=\"28\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">estudantes</text><text x=\"239\" y=\"28\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Alturas de 40 estudantes</text></svg>",
+  "k10-mat-31-boxplot": "<svg viewBox=\"0 0 440 196\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"436\" height=\"192\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"40\" y1=\"140\" x2=\"414\" y2=\"140\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"135\" x2=\"40\" y2=\"145\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"40\" y=\"162\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">0</text><line x1=\"74\" y1=\"135\" x2=\"74\" y2=\"145\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"74\" y=\"162\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">2</text><line x1=\"108\" y1=\"135\" x2=\"108\" y2=\"145\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"108\" y=\"162\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">4</text><line x1=\"142\" y1=\"135\" x2=\"142\" y2=\"145\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"142\" y=\"162\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">6</text><line x1=\"176\" y1=\"135\" x2=\"176\" y2=\"145\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"176\" y=\"162\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">8</text><line x1=\"210\" y1=\"135\" x2=\"210\" y2=\"145\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"210\" y=\"162\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">10</text><line x1=\"244\" y1=\"135\" x2=\"244\" y2=\"145\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"244\" y=\"162\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">12</text><line x1=\"278\" y1=\"135\" x2=\"278\" y2=\"145\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"278\" y=\"162\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">14</text><line x1=\"312\" y1=\"135\" x2=\"312\" y2=\"145\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"312\" y=\"162\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">16</text><line x1=\"346\" y1=\"135\" x2=\"346\" y2=\"145\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"346\" y=\"162\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">18</text><line x1=\"380\" y1=\"135\" x2=\"380\" y2=\"145\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"380\" y=\"162\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">20</text><line x1=\"414\" y1=\"135\" x2=\"414\" y2=\"145\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"414\" y=\"162\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">22</text><text x=\"227\" y=\"182\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">tempo de espera (min)</text><line x1=\"74\" y1=\"80\" x2=\"125\" y2=\"80\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"244\" y1=\"80\" x2=\"380\" y2=\"80\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"74\" y1=\"68\" x2=\"74\" y2=\"92\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"380\" y1=\"68\" x2=\"380\" y2=\"92\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"125\" y=\"54\" width=\"119\" height=\"52\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"176\" y1=\"54\" x2=\"176\" y2=\"106\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"74\" y=\"46\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">mínimo</text><text x=\"125\" y=\"124\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Q1</text><text x=\"176\" y=\"46\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">mediana</text><text x=\"244\" y=\"124\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Q3</text><text x=\"380\" y=\"46\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">máximo</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para organizar muitos dados numéricos, agrupamos os valores em classes (intervalos) e contamos quantos caem em cada uma: é a frequência absoluta. Dividindo pelo total, obtemos a frequência relativa, em porcentagem. O histograma mostra isso com barras encostadas, porque os intervalos são contínuos. O box-plot resume os dados em cinco números: mínimo, 1º quartil (Q1), mediana, 3º quartil (Q3) e máximo. Entre dois desses números consecutivos fica cerca de 25% dos dados."
+  },
+  {
+   "t": "figura",
+   "nome": "k10-mat-31-histograma",
+   "legenda": "Histograma das alturas. A classe 150 a 155 inclui o 150 e não inclui o 155, e assim por diante.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos estudantes foram medidos?",
+   "alternativas": [
+    "12",
+    "30",
+    "40",
+    "50"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a classe de altura com mais estudantes?",
+   "linha": true,
+   "resposta": "De 160 cm a 165 cm (12 estudantes)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a frequência relativa da classe de 155 cm a 160 cm?",
+   "alternativas": [
+    "8%",
+    "20%",
+    "25%",
+    "80%"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos estudantes têm menos de 160 cm?",
+   "linha": true,
+   "resposta": "12 estudantes (4 + 8)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que porcentagem dos estudantes tem 165 cm ou mais?",
+   "alternativas": [
+    "16%",
+    "25%",
+    "30%",
+    "40%"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a frequência acumulada até a classe de 160 a 165 cm, isto é, quantos têm menos de 165 cm?",
+   "linha": true,
+   "resposta": "24 estudantes (4 + 8 + 12)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que, no histograma, as barras ficam encostadas umas nas outras?",
+   "alternativas": [
+    "Porque a variável é contínua e as classes se seguem sem intervalo",
+    "Para economizar espaço no papel",
+    "Porque todas as classes têm a mesma frequência",
+    "Porque os dados são categorias, como cores"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a amplitude (largura) de cada classe do histograma?",
+   "linha": true,
+   "resposta": "5 cm."
+  },
+  {
+   "t": "figura",
+   "nome": "k10-mat-31-boxplot",
+   "legenda": "Box-plot dos tempos de espera dos clientes de uma loja inventada.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "No box-plot, qual é a mediana do tempo de espera?",
+   "alternativas": [
+    "5 min",
+    "12 min",
+    "10 min",
+    "8 min"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a amplitude total dos tempos de espera?",
+   "linha": true,
+   "resposta": "18 min (20 - 2)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a amplitude interquartil (Q3 - Q1)?",
+   "alternativas": [
+    "7 min",
+    "10 min",
+    "18 min",
+    "4 min"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Aproximadamente que porcentagem dos clientes esperou entre 5 e 12 minutos?",
+   "linha": true,
+   "resposta": "Cerca de 50%, pois entre Q1 e Q3 ficam metade dos dados."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Aproximadamente que porcentagem dos clientes esperou mais de 12 minutos?",
+   "alternativas": [
+    "50%",
+    "12%",
+    "25%",
+    "75%"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Monte o diagrama de ramos e folhas dos dados 23, 25, 31, 34, 34, 38, 42, 47, usando as dezenas como ramos.",
+   "linhas": 3,
+   "resposta": "2 | 3 5; 3 | 1 4 4 8; 4 | 2 7."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para comparar os tempos de espera de duas lojas, por que é útil desenhar os dois box-plots lado a lado?",
+   "linhas": 2,
+   "resposta": "Porque o box-plot mostra de uma vez a mediana, os quartis e os extremos. Lado a lado, dá para ver qual loja tem espera típica menor e qual tem tempos mais espalhados."
+  }
+ ]
+}

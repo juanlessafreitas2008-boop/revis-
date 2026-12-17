@@ -1,0 +1,191 @@
+{
+ "id": "k10-mat-25",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Prismas e cilindros: área total e volume",
+ "resumo": "Calcular área total e volume de prismas e cilindros e entender o princípio de Cavalieri.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13MAT309",
+  "EM13MAT504"
+ ],
+ "desenhos": {
+  "k10-mat-25-solidos": "<svg viewBox=\"0 0 460 190\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"456\" height=\"186\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"66,80 186,80 186,130 66,130\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"66,80 100,56.2 220,56.2 186,80\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"186,80 220,56.2 220,106.2 186,130\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"126\" y=\"150\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">30 cm</text><text x=\"219\" y=\"130.1\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">20 cm</text><text x=\"60\" y=\"110\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">10 cm</text><text x=\"141\" y=\"32\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">caixa</text><path d=\"M288,60 L288,160 A42,14 0 0 0 372,160 L372,60\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"330\" cy=\"60\" rx=\"42\" ry=\"14\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M288,160 A42,14 0 0 1 372,160\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"5 5\"/><line x1=\"330\" y1=\"60\" x2=\"288\" y2=\"60\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"330\" cy=\"60\" r=\"3\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><text x=\"282\" y=\"65\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">r = 5 cm</text><line x1=\"386\" y1=\"60\" x2=\"386\" y2=\"160\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"381\" y1=\"60\" x2=\"391\" y2=\"60\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"381\" y1=\"160\" x2=\"391\" y2=\"160\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"392\" y=\"115\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">h = 10 cm</text><text x=\"330\" y=\"32\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">cilindro</text></svg>",
+  "k10-mat-25-cavalieri": "<svg viewBox=\"0 0 330 196\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"326\" height=\"192\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"80\" cy=\"160\" rx=\"34\" ry=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><ellipse cx=\"230\" cy=\"160\" rx=\"34\" ry=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><ellipse cx=\"80\" cy=\"150\" rx=\"34\" ry=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><ellipse cx=\"234.5\" cy=\"150\" rx=\"34\" ry=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><ellipse cx=\"80\" cy=\"140\" rx=\"34\" ry=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><ellipse cx=\"239\" cy=\"140\" rx=\"34\" ry=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><ellipse cx=\"80\" cy=\"130\" rx=\"34\" ry=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><ellipse cx=\"243.5\" cy=\"130\" rx=\"34\" ry=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><ellipse cx=\"80\" cy=\"120\" rx=\"34\" ry=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><ellipse cx=\"248\" cy=\"120\" rx=\"34\" ry=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><ellipse cx=\"80\" cy=\"110\" rx=\"34\" ry=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><ellipse cx=\"252.5\" cy=\"110\" rx=\"34\" ry=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><ellipse cx=\"80\" cy=\"100\" rx=\"34\" ry=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><ellipse cx=\"257\" cy=\"100\" rx=\"34\" ry=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><ellipse cx=\"80\" cy=\"90\" rx=\"34\" ry=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><ellipse cx=\"261.5\" cy=\"90\" rx=\"34\" ry=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><ellipse cx=\"80\" cy=\"80\" rx=\"34\" ry=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><ellipse cx=\"266\" cy=\"80\" rx=\"34\" ry=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><ellipse cx=\"80\" cy=\"70\" rx=\"34\" ry=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><ellipse cx=\"270.5\" cy=\"70\" rx=\"34\" ry=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><ellipse cx=\"80\" cy=\"60\" rx=\"34\" ry=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><ellipse cx=\"275\" cy=\"60\" rx=\"34\" ry=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><ellipse cx=\"80\" cy=\"50\" rx=\"34\" ry=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><ellipse cx=\"279.5\" cy=\"50\" rx=\"34\" ry=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"80\" y=\"182\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">pilha reta</text><text x=\"255\" y=\"182\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">pilha inclinada</text><text x=\"160\" y=\"26\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">mesmas moedas, mesma altura</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Prismas e cilindros têm duas bases iguais e paralelas. Para os dois, o volume é a área da base vezes a altura: V = Ab · h. A área total é a soma das áreas de todas as faces: as duas bases mais a parte lateral. Exemplo: uma caixa de 30 cm por 20 cm por 10 cm tem V = 30 · 20 · 10 = 6 000 cm³. Como 1 000 cm³ = 1 L, cabem 6 L nela. Use π ≈ 3,14 nos cálculos com cilindros."
+  },
+  {
+   "t": "figura",
+   "nome": "k10-mat-25-solidos",
+   "legenda": "Uma caixa (prisma retangular) e um cilindro, com suas medidas.",
+   "grande": true
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Prismas"
+  },
+  {
+   "t": "texto",
+   "titulo": "Bases, faces e planificação",
+   "paragrafos": [
+    "O prisma recebe o nome do polígono da base: prisma triangular, quadrangular, hexagonal. A caixa de sapato é um prisma retangular, também chamado paralelepípedo, e o cubo é o caso em que todas as arestas são iguais.",
+    "Se abrirmos a caixa sobre a mesa, vemos a planificação: 6 retângulos, iguais dois a dois. Por isso a área total do paralelepípedo de medidas a, b e c é 2 · (ab + ac + bc)."
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Cilindros"
+  },
+  {
+   "t": "texto",
+   "titulo": "Base circular e lateral retangular",
+   "paragrafos": [
+    "A base do cilindro é um círculo de área π · r². Ao desenrolar a parte lateral de uma lata, obtemos um retângulo: um lado é a altura h e o outro é o comprimento da circunferência, 2 · π · r. Assim, a área lateral é 2 · π · r · h."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Resumo das fórmulas",
+   "cab": [
+    "Sólido",
+    "Área da base",
+    "Área total",
+    "Volume"
+   ],
+   "linhas": [
+    [
+     "Paralelepípedo (a, b, c)",
+     "a · b",
+     "2 · (ab + ac + bc)",
+     "a · b · c"
+    ],
+    [
+     "Cubo de aresta a",
+     "a²",
+     "6 · a²",
+     "a³"
+    ],
+    [
+     "Prisma qualquer",
+     "depende do polígono",
+     "2 · Ab + área lateral",
+     "Ab · h"
+    ],
+    [
+     "Cilindro (r, h)",
+     "π · r²",
+     "2 · π · r² + 2 · π · r · h",
+     "π · r² · h"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "O princípio de Cavalieri"
+  },
+  {
+   "t": "texto",
+   "titulo": "Mesma base, mesma altura, mesmo volume",
+   "paragrafos": [
+    "Imagine duas pilhas com as mesmas moedas: uma reta e outra inclinada. Em qualquer altura, o corte das duas pilhas é uma moeda igual. Bonaventura Cavalieri, matemático italiano do século XVII, mostrou que, nesse caso, os sólidos têm o mesmo volume. É por isso que a fórmula V = Ab · h também vale para prismas e cilindros oblíquos."
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k10-mat-25-cavalieri",
+   "legenda": "Pela ideia de Cavalieri, as duas pilhas têm o mesmo volume."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos litros cabem na caixa da figura?",
+   "alternativas": [
+    "6 L",
+    "60 L",
+    "0,6 L",
+    "600 L"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a área total da caixa da figura, em cm².",
+   "linha": true,
+   "resposta": "2 200 cm², pois 2 · (600 + 300 + 200) = 2 200."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o volume do cilindro da figura, com π ≈ 3,14?",
+   "alternativas": [
+    "157 cm³",
+    "785 cm³",
+    "314 cm³",
+    "1 570 cm³"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a área lateral do cilindro da figura.",
+   "linha": true,
+   "resposta": "314 cm², pois 2 · 3,14 · 5 · 10 = 314."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Somando a área lateral com as duas bases, a área total do cilindro da figura é:",
+   "alternativas": [
+    "392,5 cm²",
+    "314 cm²",
+    "471 cm²",
+    "628 cm²"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sobre as pilhas de moedas da segunda figura, é correto afirmar que:",
+   "alternativas": [
+    "a pilha reta tem mais volume",
+    "a pilha inclinada tem mais volume",
+    "não dá para comparar os volumes",
+    "as duas pilhas têm o mesmo volume"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um prisma tem como base um triângulo retângulo de catetos 3 cm e 4 cm e altura de 10 cm. Qual é o seu volume?",
+   "linha": true,
+   "resposta": "60 cm³ (área da base 6 cm², vezes 10)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se dobrarmos o raio da base de um cilindro e mantivermos a altura, o volume:",
+   "alternativas": [
+    "também dobra",
+    "fica 4 vezes maior",
+    "fica 8 vezes maior",
+    "não muda"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma lata cilíndrica tem raio de 4 cm e altura de 12 cm. Cabe 1 litro de suco nela? Mostre o cálculo.",
+   "linhas": 3,
+   "resposta": "Não. V = 3,14 · 16 · 12 = 602,88 cm³, ou seja, cerca de 0,6 L, menos que 1 L."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma fábrica compara duas embalagens: uma caixa de 10 cm por 10 cm por 20 cm e uma lata de raio 6 cm e altura 18 cm. Qual guarda mais? Qual gasta menos material (área total)?",
+   "linhas": 4,
+   "resposta": "A lata guarda mais: 2 034,72 cm³ contra 2 000 cm³. A lata também gasta menos material: 904,32 cm² contra 1 000 cm² da caixa."
+  }
+ ]
+}

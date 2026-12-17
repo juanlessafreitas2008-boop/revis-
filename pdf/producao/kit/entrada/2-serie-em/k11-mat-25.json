@@ -1,0 +1,156 @@
+{
+ "id": "k11-mat-25",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Algoritmos e fluxogramas",
+ "resumo": "Ler e montar fluxogramas com decisões e repetições, testando cada passo com números.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13MAT315"
+ ],
+ "desenhos": {
+  "k11-mat-25-simbolos": "<svg viewBox=\"0 0 340 196\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"192\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"24\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Símbolos do fluxograma</text><rect x=\"35.0\" y=\"45.0\" width=\"100\" height=\"34\" rx=\"17.0\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"85\" y=\"67\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Início / Fim</text><text x=\"85\" y=\"96\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">começo ou fim</text><rect x=\"205\" y=\"45\" width=\"100\" height=\"34\" rx=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"255\" y=\"67\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">S = S + i</text><text x=\"255\" y=\"96\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">processo (cálculo)</text><polygon points=\"85,112 140,138 85,164 30,138\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"85\" y=\"143\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">i ≤ 5 ?</text><text x=\"85\" y=\"180\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">decisão (sim ou não)</text><polygon points=\"212,121 310,121 298,155 200,155\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"255\" y=\"143\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Ler V</text><text x=\"255\" y=\"180\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">entrada ou saída</text></svg>",
+  "k11-mat-25-frete": "<svg viewBox=\"0 0 340 374\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"370\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"65.0\" y=\"14.0\" width=\"90\" height=\"28\" rx=\"14.0\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"110\" y=\"33\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Início</text><line x1=\"110\" y1=\"42\" x2=\"110\" y2=\"58\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"110,58 106.5,50.8 113.5,50.8\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><polygon points=\"62,59 170,59 158,89 50,89\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"110\" y=\"79\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Ler valor V</text><line x1=\"110\" y1=\"89\" x2=\"110\" y2=\"104\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"110,104 106.5,96.8 113.5,96.8\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><polygon points=\"110,105 175,132 110,159 45,132\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"110\" y=\"137\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">V ≥ 200 ?</text><line x1=\"45\" y1=\"132\" x2=\"45\" y2=\"182\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"45,182 41.5,174.8 48.5,174.8\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"36\" y=\"160\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">sim</text><line x1=\"175\" y1=\"132\" x2=\"175\" y2=\"182\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"175,182 171.5,174.8 178.5,174.8\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"184\" y=\"160\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">não</text><line x1=\"45\" y1=\"132\" x2=\"45\" y2=\"132\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"5\" y=\"184\" width=\"80\" height=\"30\" rx=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"45\" y=\"204\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Frete = 0</text><rect x=\"135\" y=\"184\" width=\"80\" height=\"30\" rx=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"175\" y=\"204\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Frete = 15</text><path d=\"M45 214 V232 H110 M175 214 V232 H110\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"110\" y1=\"232\" x2=\"110\" y2=\"246\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"110,246 106.5,238.8 113.5,238.8\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><rect x=\"55\" y=\"248\" width=\"110\" height=\"30\" rx=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"110\" y=\"268\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Total = V + Frete</text><line x1=\"110\" y1=\"278\" x2=\"110\" y2=\"292\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"110,292 106.5,284.8 113.5,284.8\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><polygon points=\"57,293 175,293 163,323 45,323\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"110\" y=\"313\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Mostrar Total</text><line x1=\"110\" y1=\"323\" x2=\"110\" y2=\"337\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"110,337 106.5,329.8 113.5,329.8\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><rect x=\"65.0\" y=\"337.0\" width=\"90\" height=\"28\" rx=\"14.0\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"110\" y=\"356\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Fim</text><rect x=\"200\" y=\"24\" width=\"128\" height=\"84\" rx=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"264\" y=\"44\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Loja on-line:</text><text x=\"264\" y=\"62\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">frete grátis para</text><text x=\"264\" y=\"78\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">compras a partir</text><text x=\"264\" y=\"94\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">de R$ 200,00.</text></svg>",
+  "k11-mat-25-laco": "<svg viewBox=\"0 0 340 266\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"262\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"45.0\" y=\"14.0\" width=\"90\" height=\"28\" rx=\"14.0\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"90\" y=\"33\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Início</text><line x1=\"90\" y1=\"42\" x2=\"90\" y2=\"56\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"90,56 86.5,48.8 93.5,48.8\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><rect x=\"35\" y=\"58\" width=\"110\" height=\"30\" rx=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"90\" y=\"78\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">S = 0 ; i = 1</text><line x1=\"90\" y1=\"88\" x2=\"90\" y2=\"106\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"90,106 86.5,98.8 93.5,98.8\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><polygon points=\"90,108 150,134 90,160 30,134\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"90\" y=\"139\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">i ≤ 5 ?</text><line x1=\"150\" y1=\"134\" x2=\"196\" y2=\"134\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"172\" y=\"126\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">sim</text><rect x=\"196\" y=\"112\" width=\"120\" height=\"44\" rx=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"256\" y=\"131\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">S = S + i</text><text x=\"256\" y=\"148\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">i = i + 1</text><path d=\"M256 112 V97\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"256\" y1=\"97\" x2=\"92\" y2=\"97\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"92,97 99.2,93.5 99.2,100.5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"90\" y1=\"160\" x2=\"90\" y2=\"182\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"90,182 86.5,174.8 93.5,174.8\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"98\" y=\"176\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">não</text><polygon points=\"42,183 150,183 138,213 30,213\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"90\" y=\"203\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Mostrar S</text><line x1=\"90\" y1=\"213\" x2=\"90\" y2=\"228\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"90,228 86.5,220.8 93.5,220.8\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><rect x=\"45.0\" y=\"228.0\" width=\"90\" height=\"28\" rx=\"14.0\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"90\" y=\"247\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Fim</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Algoritmo é uma sequência finita de passos, claros e sem ambiguidade, que resolve um problema. A mesma receita sempre leva ao mesmo resultado. Um fluxograma desenha o algoritmo com símbolos ligados por setas. Exemplo: para saber se um número inteiro N é par, o algoritmo é: 1) ler N; 2) calcular o resto da divisão de N por 2; 3) se o resto for 0, mostrar \"par\"; senão, mostrar \"ímpar\". Com N = 14, o resto é 0 e a saída é \"par\"."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Os símbolos do fluxograma"
+  },
+  {
+   "t": "figura",
+   "nome": "k11-mat-25-simbolos",
+   "legenda": "Os quatro símbolos mais usados: terminal (oval), processo (retângulo), decisão (losango) e entrada ou saída (paralelogramo).",
+   "grande": true
+  },
+  {
+   "t": "texto",
+   "titulo": "Decisões e repetições",
+   "paragrafos": [
+    "Um fluxograma pode ter uma decisão: uma pergunta de resposta sim ou não, desenhada num losango. Cada resposta segue por um caminho diferente. No fluxograma do frete, a pergunta \"V ≥ 200?\" separa as compras que pagam frete das que não pagam.",
+    "Ele também pode ter uma repetição (laço): uma seta que volta para uma decisão anterior. Os passos de dentro do laço se repetem enquanto a resposta for sim. Para não repetir para sempre, alguma variável precisa mudar a cada volta, como o contador i, que aumenta de 1 em 1."
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k11-mat-25-frete",
+   "legenda": "Fluxograma que calcula o total a pagar numa loja on-line.",
+   "grande": true
+  },
+  {
+   "t": "figura",
+   "nome": "k11-mat-25-laco",
+   "legenda": "Fluxograma com repetição: o laço volta para a pergunta enquanto i ≤ 5.",
+   "grande": true
+  },
+  {
+   "t": "passos",
+   "titulo": "Como montar um fluxograma",
+   "itens": [
+    "Entenda o problema: quais dados entram e qual resultado deve sair.",
+    "Escreva os passos em linguagem comum, na ordem.",
+    "Marque onde há uma escolha (decisão) e onde algo se repete (laço).",
+    "Desenhe com os símbolos certos e ligue tudo com setas.",
+    "Teste com números simples, seguindo as setas com o dedo, e confira a saída."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "No fluxograma, qual símbolo representa uma decisão?",
+   "alternativas": [
+    "Oval",
+    "Retângulo",
+    "Losango",
+    "Paralelogramo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "No fluxograma do frete, qual será o total mostrado para uma compra de R$ 150,00?",
+   "linha": true,
+   "resposta": "R$ 165,00 (150 é menor que 200, então o frete é 15)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "E para uma compra de exatamente R$ 200,00, qual é o total?",
+   "alternativas": [
+    "R$ 185,00",
+    "R$ 200,00",
+    "R$ 215,00",
+    "R$ 230,00"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Seguindo o fluxograma com repetição, qual valor de S é mostrado no fim?",
+   "alternativas": [
+    "5",
+    "10",
+    "15",
+    "21"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nesse mesmo fluxograma, quantas vezes o bloco \"S = S + i ; i = i + 1\" é executado?",
+   "linha": true,
+   "resposta": "5 vezes (com i = 1, 2, 3, 4 e 5)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a pergunta do laço mudar para \"i ≤ 10?\", qual valor de S será mostrado?",
+   "alternativas": [
+    "45",
+    "50",
+    "55",
+    "100"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que aconteceria se alguém apagasse o passo \"i = i + 1\" do laço?",
+   "alternativas": [
+    "O fluxograma mostraria S = 0",
+    "O laço repetiria para sempre, porque i continuaria valendo 1",
+    "O fluxograma mostraria S = 5",
+    "O fluxograma pularia direto para o Fim"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas sequências NÃO é um algoritmo bem escrito?",
+   "alternativas": [
+    "Ler A e B; calcular A + B; mostrar o resultado",
+    "Ler N; se N > 0, mostrar \"positivo\"; senão, mostrar \"não positivo\"",
+    "Ler o preço; colocar um desconto razoável; mostrar o novo preço",
+    "Ler a nota; se a nota for maior ou igual a 6, mostrar \"aprovado\""
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um táxi cobra R$ 5,00 de bandeirada, que já inclui os 2 primeiros quilômetros, e R$ 3,00 por quilômetro a mais. Escreva os passos de um algoritmo que leia a distância D (em km) e mostre o preço. Depois, teste com D = 6.",
+   "linhas": 4,
+   "resposta": "Ler D. Se D ≤ 2, Preço = 5. Senão, Preço = 5 + 3 · (D − 2). Mostrar Preço. Teste: D = 6 dá 5 + 3 · 4 = R$ 17,00."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Desenhe ou descreva um fluxograma que leia dois números A e B e mostre o maior deles. Teste com A = 7 e B = 12.",
+   "linhas": 4,
+   "resposta": "Início; ler A e B; decisão \"A > B?\"; se sim, mostrar A; se não, mostrar B; Fim. Com A = 7 e B = 12, a resposta é não e o fluxograma mostra 12."
+  }
+ ]
+}

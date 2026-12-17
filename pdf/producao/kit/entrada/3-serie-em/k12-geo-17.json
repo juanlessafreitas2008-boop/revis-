@@ -1,0 +1,155 @@
+{
+ "id": "k12-geo-17",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Geografia",
+ "faixa": "Geografia · 3ª série EM",
+ "titulo": "Trabalho e renda hoje: informalidade, aplicativos e juventude",
+ "resumo": "Ler indicadores de emprego, calcular taxas e analisar como tecnologia, informalidade e plataformas digitais mudam o trabalho, sobretudo para os jovens.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CHS401",
+  "EM13CHS404"
+ ],
+ "desenhos": {
+  "k12-geo-17-classes": "<svg viewBox=\"0 0 480 236\"><rect x=\"2\" y=\"2\" width=\"476\" height=\"232\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"240\" y=\"20\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Como se classifica a população (esquema)</text><rect x=\"140\" y=\"32\" width=\"200\" height=\"40\" rx=\"10\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"240\" y=\"50\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Pessoas em idade</text><text x=\"240\" y=\"64\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">de trabalhar</text><rect x=\"30\" y=\"104\" width=\"190\" height=\"40\" rx=\"10\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"125\" y=\"122\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Força de trabalho</text><text x=\"125\" y=\"136\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">trabalham ou procuram</text><rect x=\"260\" y=\"104\" width=\"190\" height=\"40\" rx=\"10\" fill=\"#e8ecf4\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"355\" y=\"122\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Fora da força</text><text x=\"355\" y=\"136\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">estudantes, aposentados...</text><rect x=\"20\" y=\"178\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"70\" y=\"196\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Ocupados</text><text x=\"70\" y=\"210\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"middle\" fill=\"#16213f\">formais e informais</text><rect x=\"130\" y=\"178\" width=\"110\" height=\"40\" rx=\"10\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"185\" y=\"196\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Desocupados</text><text x=\"185\" y=\"210\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"middle\" fill=\"#16213f\">procuram emprego</text><line x1=\"200\" y1=\"72\" x2=\"140\" y2=\"100\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polyline points=\"145,94 140,100 148,101\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"280\" y1=\"72\" x2=\"340\" y2=\"100\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polyline points=\"332,101 340,100 335,94\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"100\" y1=\"144\" x2=\"74\" y2=\"174\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polyline points=\"76,166 74,174 81,171\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"150\" y1=\"144\" x2=\"178\" y2=\"174\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polyline points=\"170,171 178,174 176,166\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"270\" y=\"172\" width=\"186\" height=\"52\" rx=\"10\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"363\" y=\"192\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">taxa de desocupação =</text><text x=\"363\" y=\"210\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">desocupados ÷ força × 100</text></svg>",
+  "k12-geo-17-idade": "<svg viewBox=\"0 0 460 232\"><rect x=\"2\" y=\"2\" width=\"456\" height=\"228\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"230\" y=\"20\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Cidade fictícia: desocupação por idade (%)</text><line x1=\"50\" y1=\"190\" x2=\"430\" y2=\"190\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"190\" x2=\"50\" y2=\"34\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"70\" y=\"52.0\" width=\"46\" height=\"138.0\" rx=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"93\" y=\"46.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">30%</text><text x=\"93\" y=\"206\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">14-17</text><rect x=\"144\" y=\"98.0\" width=\"46\" height=\"92.0\" rx=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"167\" y=\"92.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">20%</text><text x=\"167\" y=\"206\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">18-24</text><rect x=\"218\" y=\"144.0\" width=\"46\" height=\"46.0\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"241\" y=\"138.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">10%</text><text x=\"241\" y=\"206\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">25-39</text><rect x=\"292\" y=\"157.8\" width=\"46\" height=\"32.199999999999996\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"315\" y=\"151.8\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">7%</text><text x=\"315\" y=\"206\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">40-59</text><rect x=\"366\" y=\"171.6\" width=\"46\" height=\"18.4\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"389\" y=\"165.6\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">4%</text><text x=\"389\" y=\"206\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">60 ou +</text><text x=\"240\" y=\"222\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">faixa etária (anos)</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para medir o trabalho, os institutos de pesquisa dividem a população. A força de trabalho reúne quem está trabalhando (ocupados) e quem procura emprego (desocupados). A taxa de desocupação é: desocupados ÷ força de trabalho × 100. Exemplo com dados fictícios: numa cidade com 50 000 pessoas na força de trabalho, 6 000 desocupadas, a taxa é 6 000 ÷ 50 000 × 100 = 12%. Quem não trabalha nem procura, como um estudante em tempo integral, fica fora da força de trabalho."
+  },
+  {
+   "t": "figura",
+   "nome": "k12-geo-17-classes",
+   "legenda": "Classificação usada nas pesquisas de emprego.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Segundo o esquema, um estudante que não trabalha nem procura emprego é classificado como:",
+   "alternativas": [
+    "desocupado",
+    "ocupado informal",
+    "fora da força de trabalho",
+    "empregador"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na cidade fictícia do exemplo, quantas pessoas estão ocupadas?",
+   "linha": true,
+   "resposta": "44 000 pessoas (50 000 − 6 000)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dos 44 000 ocupados dessa cidade fictícia, 17 600 trabalham sem carteira ou sem CNPJ. Qual é a taxa de informalidade?",
+   "alternativas": [
+    "17,6%",
+    "40%",
+    "44%",
+    "60%"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Outra cidade fictícia tem 80 000 pessoas na força de trabalho e 8 000 desocupadas. Qual é a taxa de desocupação?",
+   "linha": true,
+   "resposta": "10% (8 000 ÷ 80 000 × 100)."
+  },
+  {
+   "t": "figura",
+   "nome": "k12-geo-17-idade",
+   "legenda": "Dados fictícios, criados para o exercício."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo gráfico fictício, que faixa etária tem a maior taxa de desocupação entre os adultos de 18 anos ou mais?",
+   "alternativas": [
+    "18-24 anos",
+    "25-39 anos",
+    "40-59 anos",
+    "60 anos ou mais"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "No gráfico, a taxa dos jovens de 18 a 24 anos é quantas vezes a das pessoas de 25 a 39 anos?",
+   "linha": true,
+   "resposta": "2 vezes (20% ÷ 10%)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que, em geral, os jovens enfrentam mais desemprego?",
+   "alternativas": [
+    "Porque não querem trabalhar",
+    "Porque há leis que proíbem jovens de trabalhar",
+    "Por terem menos experiência e qualificação e serem os primeiros cortados em crises",
+    "Porque ganham mais que os adultos"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que caracteriza o trabalho informal?",
+   "alternativas": [
+    "Ter carteira assinada e férias",
+    "Trabalhar sem registro e sem garantias como férias, 13º salário e aposentadoria contributiva assegurada",
+    "Trabalhar só para o governo",
+    "Trabalhar apenas em escritório"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Entregadores e motoristas que trabalham por aplicativos costumam:",
+   "alternativas": [
+    "ter jornada fixa e salário garantido",
+    "ser funcionários públicos",
+    "receber férias pagas da plataforma",
+    "receber por tarefa, sem salário fixo, arcando com custos como combustível e manutenção"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O desemprego estrutural é aquele causado:",
+   "alternativas": [
+    "por mudanças tecnológicas e na organização da produção que eliminam postos de trabalho de forma duradoura",
+    "por férias coletivas",
+    "por uma greve de um dia",
+    "pelo fim de uma safra"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite uma profissão que diminuiu com a automação e uma que surgiu com as tecnologias digitais.",
+   "linha": true,
+   "resposta": "Exemplos: diminuiu cobrador de ônibus, caixa de banco ou telefonista; surgiu desenvolvedor de aplicativos, analista de dados ou criador de conteúdo digital."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os aplicativos dizem que o trabalhador é \"parceiro\" e tem flexibilidade. Críticos falam em \"uberização\" e precarização. Apresente um argumento de cada lado.",
+   "linhas": 3,
+   "resposta": "A favor: liberdade de horário, renda rápida, entrada fácil para quem está desempregado. Contra: falta de direitos (férias, previdência, seguro), renda instável, jornadas longas e custos por conta do trabalhador."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique como a informalidade afeta o trabalhador no presente e no futuro.",
+   "linhas": 2,
+   "resposta": "No presente, ele não tem férias, 13º, licença ou seguro em caso de doença ou acidente. No futuro, sem contribuir para a previdência, pode não conseguir se aposentar."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que medidas poderiam ajudar jovens a entrar no mercado de trabalho com mais proteção? Proponha duas.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplos: programas de aprendiz e estágio, cursos técnicos gratuitos, incentivo a empresas que contratam o primeiro emprego, regras de proteção para trabalhadores de aplicativos."
+  }
+ ]
+}

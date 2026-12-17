@@ -1,0 +1,156 @@
+{
+ "id": "k09-mat-26",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Completando quadrados: a geometria das equações",
+ "resumo": "Resolver equações do 2º grau completando quadrados, com o apoio de desenhos de áreas, como fazia al-Khwarizmi.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09MA09"
+ ],
+ "desenhos": {
+  "k09-mat-26-quadrado": "<svg viewBox=\"0 0 470 280\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"466\" height=\"276\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"40\" y=\"34\" width=\"150\" height=\"150\" rx=\"2\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"115\" y=\"115\" font-family=\"Arial\" font-size=\"18\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">x²</text><rect x=\"190\" y=\"34\" width=\"60\" height=\"150\" rx=\"2\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"220\" y=\"114\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">3x</text><rect x=\"40\" y=\"184\" width=\"150\" height=\"60\" rx=\"2\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"115\" y=\"219\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">3x</text><rect x=\"190\" y=\"184\" width=\"60\" height=\"60\" rx=\"2\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-dasharray=\"6 5\"/><text x=\"115\" y=\"26\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\" font-style=\"italic\">x</text><text x=\"220\" y=\"26\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">3</text><text x=\"28\" y=\"114\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\" font-style=\"italic\">x</text><text x=\"28\" y=\"219\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">3</text><text x=\"220\" y=\"219\" font-family=\"Arial\" font-size=\"18\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">9</text><text x=\"220\" y=\"266\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-style=\"italic\">falta o canto 3 · 3 = 9</text><rect x=\"282\" y=\"40\" width=\"168\" height=\"178\" rx=\"12\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"366\" y=\"66\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">x² + 6x = 16</text><text x=\"366\" y=\"90\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\">somar 9 nos</text><text x=\"366\" y=\"114\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\">dois lados:</text><text x=\"366\" y=\"138\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\">x² + 6x + 9 = 25</text><text x=\"366\" y=\"162\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">(x + 3)² = 25</text><text x=\"366\" y=\"186\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\">x + 3 = 5 ou -5</text><text x=\"366\" y=\"210\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">x = 2 ou x = -8</text></svg>",
+  "k09-mat-26-khwarizmi": "<svg viewBox=\"0 0 220 214\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"216\" height=\"210\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"34\" y=\"30\" width=\"110\" height=\"110\" rx=\"2\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"89\" y=\"91\" font-family=\"Arial\" font-size=\"18\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">x²</text><rect x=\"144\" y=\"30\" width=\"55\" height=\"110\" rx=\"2\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"171.5\" y=\"90\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">5x</text><rect x=\"34\" y=\"140\" width=\"110\" height=\"55\" rx=\"2\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"89\" y=\"172.5\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">5x</text><rect x=\"144\" y=\"140\" width=\"55\" height=\"55\" rx=\"2\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-dasharray=\"6 5\"/><text x=\"89\" y=\"22\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\" font-style=\"italic\">x</text><text x=\"171.5\" y=\"22\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">5</text><text x=\"22\" y=\"90\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\" font-style=\"italic\">x</text><text x=\"22\" y=\"172.5\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">5</text><text x=\"171\" y=\"173\" font-family=\"Arial\" font-size=\"18\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">?</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Completar quadrados é transformar um lado da equação em um quadrado perfeito. Veja x² + 6x = 16 no desenho: o quadrado azul tem área x², e os 6x viram dois retângulos de 3x. Para fechar um quadrado maior, de lado x + 3, falta o canto de área 3 · 3 = 9. Somando 9 nos dois lados, a igualdade continua valendo: (x + 3)² = 25. Então x + 3 = 5 ou x + 3 = -5, ou seja, x = 2 ou x = -8. Regra prática: some o quadrado da metade do coeficiente de x."
+  },
+  {
+   "t": "figura",
+   "nome": "k09-mat-26-quadrado",
+   "legenda": "O quadrado de lado x + 3 é formado por x², dois retângulos de 3x e o canto de 9 que faltava.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que número é preciso somar a x² + 6x para obter um quadrado perfeito?",
+   "alternativas": [
+    "3",
+    "6",
+    "9",
+    "36"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a forma fatorada de x² + 10x + 25?",
+   "alternativas": [
+    "(x + 5)²",
+    "(x + 10)²",
+    "(x + 25)²",
+    "(x + 5)(x - 5)"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete para formar um quadrado perfeito: x² + 8x + ____",
+   "linha": true,
+   "resposta": "16, pois x² + 8x + 16 = (x + 4)²."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete: x² - 4x + ____ = (x - 2)²",
+   "linha": true,
+   "resposta": "4"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No século IX, o matemático al-Khwarizmi resolveu x² + 10x = 39 com um desenho como este. Quanto vale o canto que falta e em que equação a de cima se transforma?",
+   "linha": true,
+   "resposta": "O canto vale 5 · 5 = 25. Somando 25 nos dois lados: x² + 10x + 25 = 64, ou seja, (x + 5)² = 64.",
+   "fig": "k09-mat-26-khwarizmi"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são as raízes de x² + 10x = 39?",
+   "alternativas": [
+    "8 e -8",
+    "-3 e 13",
+    "5 e -5",
+    "3 e -13"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva completando quadrados: x² + 4x = 12.",
+   "linha": true,
+   "resposta": "Somando 4: (x + 2)² = 16, então x + 2 = 4 ou x + 2 = -4. Raízes: 2 e -6."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva completando quadrados: x² - 8x = 9.",
+   "linha": true,
+   "resposta": "Somando 16: (x - 4)² = 25, então x - 4 = 5 ou x - 4 = -5. Raízes: 9 e -1."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Passando o -15 para o outro lado e completando quadrados, quais são as raízes de x² + 2x - 15 = 0?",
+   "alternativas": [
+    "3 e 5",
+    "3 e -5",
+    "-3 e 5",
+    "1 e -15"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas equações tem uma única raiz real?",
+   "alternativas": [
+    "x² - 9 = 0",
+    "x² + 6x = 0",
+    "x² - 6x + 9 = 0",
+    "x² - 6x = 9"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao completar quadrados em x² + 4x + 13 = 0, chegamos a (x + 2)² = -9. Isso mostra que:",
+   "alternativas": [
+    "x = -2",
+    "x = 3 ou x = -7",
+    "x = -9",
+    "a equação não tem raiz real, pois nenhum quadrado é negativo"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que número completa o quadrado em x² + 5x + ____?",
+   "alternativas": [
+    "6,25",
+    "25",
+    "5",
+    "10"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Resolva 2x² + 12x = 14. Dica: divida tudo por 2 antes de completar o quadrado.",
+   "linha": true,
+   "resposta": "x² + 6x = 7; somando 9: (x + 3)² = 16; x + 3 = 4 ou -4. Raízes: 1 e -7."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um terreno retangular tem o comprimento 4 m maior que a largura x e área de 45 m². Monte a equação, complete o quadrado e encontre as medidas do terreno.",
+   "linha": true,
+   "resposta": "x(x + 4) = 45, ou x² + 4x = 45. Somando 4: (x + 2)² = 49, x + 2 = 7, x = 5. O terreno mede 5 m por 9 m (a raiz -9 não serve para medida)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No desenho da dica, a raiz x = -8 não aparece. Explique por que, e por que somamos 9 nos dois lados da equação, e não só em um.",
+   "linhas": 3,
+   "resposta": "No desenho, x é o lado de um quadrado, e medida de comprimento não pode ser negativa; por isso só aparece x = 2. Somamos 9 nos dois lados para que a igualdade continue verdadeira."
+  }
+ ]
+}

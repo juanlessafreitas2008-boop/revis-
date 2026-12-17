@@ -1,0 +1,187 @@
+{
+ "id": "k11-mat-26",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Primeiros passos em programação: variáveis e laços",
+ "resumo": "Ler e escrever pseudocódigo com variáveis, condições e repetições, conferindo tudo com o teste de mesa.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT405",
+  "EM13MAT315"
+ ],
+ "desenhos": {
+  "k11-mat-26-mesa": "<svg viewBox=\"0 0 340 200\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"196\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"14\" y=\"14\" width=\"186\" height=\"172\" rx=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"14\" y=\"14\" width=\"186\" height=\"28\" rx=\"8\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"107\" y=\"33\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Programa</text><text x=\"22\" y=\"62\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#7a7f99\">1</text><text x=\"38\" y=\"62\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">soma ← 0</text><text x=\"22\" y=\"80\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#7a7f99\">2</text><text x=\"38\" y=\"80\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">para i de 1 até 6 faça</text><text x=\"22\" y=\"98\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#7a7f99\">3</text><text x=\"52\" y=\"98\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">se i mod 2 = 0 então</text><text x=\"22\" y=\"116\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#7a7f99\">4</text><text x=\"66\" y=\"116\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">soma ← soma + i</text><text x=\"22\" y=\"134\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#7a7f99\">5</text><text x=\"52\" y=\"134\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">fim se</text><text x=\"22\" y=\"152\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#7a7f99\">6</text><text x=\"38\" y=\"152\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">fim para</text><text x=\"22\" y=\"170\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#7a7f99\">7</text><text x=\"38\" y=\"170\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">escreva(soma)</text><rect x=\"212\" y=\"14\" width=\"114\" height=\"172\" rx=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"212\" y=\"14\" width=\"114\" height=\"28\" rx=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"269\" y=\"33\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Teste de mesa</text><text x=\"240\" y=\"58\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">i</text><text x=\"296\" y=\"58\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">soma</text><line x1=\"218\" y1=\"64\" x2=\"320\" y2=\"64\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"268\" y1=\"46\" x2=\"268\" y2=\"180\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"240\" y=\"82\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">-</text><text x=\"296\" y=\"82\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">0</text><text x=\"240\" y=\"97\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">1</text><text x=\"296\" y=\"97\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">0</text><text x=\"240\" y=\"112\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">2</text><text x=\"296\" y=\"112\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">2</text><text x=\"240\" y=\"127\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">3</text><text x=\"296\" y=\"127\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">2</text><text x=\"240\" y=\"142\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">4</text><text x=\"296\" y=\"142\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">6</text><text x=\"240\" y=\"157\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">5</text><text x=\"296\" y=\"157\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">6</text><text x=\"240\" y=\"172\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">6</text><text x=\"296\" y=\"172\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">12</text></svg>",
+  "k11-mat-26-troca": "<svg viewBox=\"0 0 340 200\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"196\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"22\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Trocar os valores de a e b</text><text x=\"76\" y=\"46\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">início</text><rect x=\"58\" y=\"58\" width=\"44\" height=\"32\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"80\" y=\"79\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">5</text><text x=\"52\" y=\"79\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">a</text><rect x=\"58\" y=\"102\" width=\"44\" height=\"32\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"80\" y=\"123\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">9</text><text x=\"52\" y=\"123\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">b</text><rect x=\"58\" y=\"146\" width=\"44\" height=\"32\" rx=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"80\" y=\"167\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">?</text><text x=\"52\" y=\"167\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">aux</text><line x1=\"106\" y1=\"118\" x2=\"126\" y2=\"118\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"126,118 120.6,120.6 120.6,115.4\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"148\" y=\"46\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">aux ← a</text><rect x=\"130\" y=\"58\" width=\"44\" height=\"32\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"152\" y=\"79\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">5</text><rect x=\"130\" y=\"102\" width=\"44\" height=\"32\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"152\" y=\"123\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">9</text><rect x=\"130\" y=\"146\" width=\"44\" height=\"32\" rx=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"152\" y=\"167\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">5</text><line x1=\"178\" y1=\"118\" x2=\"198\" y2=\"118\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"198,118 192.6,120.6 192.6,115.4\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"220\" y=\"46\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">a ← b</text><rect x=\"202\" y=\"58\" width=\"44\" height=\"32\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"224\" y=\"79\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">9</text><rect x=\"202\" y=\"102\" width=\"44\" height=\"32\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"224\" y=\"123\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">9</text><rect x=\"202\" y=\"146\" width=\"44\" height=\"32\" rx=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"224\" y=\"167\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">5</text><line x1=\"250\" y1=\"118\" x2=\"270\" y2=\"118\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"270,118 264.6,120.6 264.6,115.4\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"292\" y=\"46\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">b ← aux</text><rect x=\"274\" y=\"58\" width=\"44\" height=\"32\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"296\" y=\"79\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">9</text><rect x=\"274\" y=\"102\" width=\"44\" height=\"32\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"296\" y=\"123\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">5</text><rect x=\"274\" y=\"146\" width=\"44\" height=\"32\" rx=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"296\" y=\"167\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">5</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Na programação, uma variável é uma caixinha com nome que guarda um valor. A seta ← quer dizer \"recebe\": x ← x + 1 pega o valor de x, soma 1 e guarda de novo em x. O comando \"se ... então ... senão\" escolhe um caminho, e \"para i de 1 até n\" repete um bloco n vezes. Para descobrir o que um programa faz, fazemos o teste de mesa: anotamos numa tabela o valor de cada variável a cada passo. Exemplo: x ← 2; x ← x · 5; escreva(x) mostra 10."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Comandos do pseudocódigo",
+   "cab": [
+    "Comando",
+    "O que faz",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "x ← 3",
+     "guarda 3 na variável x",
+     "depois, x vale 3"
+    ],
+    [
+     "a mod b",
+     "resto da divisão de a por b",
+     "14 mod 4 = 2"
+    ],
+    [
+     "se ... então ... senão",
+     "escolhe um caminho",
+     "se nota ≥ 6 então escreva(\"ok\")"
+    ],
+    [
+     "para i de 1 até n",
+     "repete com i = 1, 2, ..., n",
+     "para i de 1 até 3: 3 voltas"
+    ],
+    [
+     "enquanto condição faça",
+     "repete enquanto for verdade",
+     "enquanto n < 10 faça n ← n + 4"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Depois dos comandos x ← 4; x ← x + 3; x ← 2 · x, quanto vale x?",
+   "alternativas": [
+    "9",
+    "11",
+    "14",
+    "16"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Depois de a ← 10; b ← a; a ← a − 3, quais são os valores de a e de b?",
+   "linha": true,
+   "resposta": "a = 7 e b = 10"
+  },
+  {
+   "t": "figura",
+   "nome": "k11-mat-26-mesa",
+   "legenda": "Um programa em pseudocódigo e o seu teste de mesa.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual valor o programa da figura escreve no fim?",
+   "alternativas": [
+    "6",
+    "9",
+    "12",
+    "21"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a linha 2 mudar para \"para i de 1 até 10 faça\", qual valor será escrito?",
+   "linha": true,
+   "resposta": "30 (2 + 4 + 6 + 8 + 10)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No programa da figura, quantas vezes a condição \"i mod 2 = 0\" é testada?",
+   "alternativas": [
+    "3",
+    "5",
+    "6",
+    "7"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto vale 17 mod 5?",
+   "alternativas": [
+    "2",
+    "3",
+    "3,4",
+    "12"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que este trecho escreve? idade ← 16; se idade ≥ 18 então escreva(\"maior\") senão escreva(\"menor\")",
+   "alternativas": [
+    "maior",
+    "menor",
+    "16",
+    "nada"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe a figura da troca. Quais são os valores de a e de b no fim?",
+   "linha": true,
+   "resposta": "a = 9 e b = 5",
+   "fig": "k11-mat-26-troca"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que a troca usa a variável aux. O que aconteceria com a ← b; b ← a, sem aux, começando com a = 5 e b = 9?",
+   "linhas": 3,
+   "resposta": "Sem aux, o valor 5 de a se perde quando a recebe 9. Depois, b ← a copia 9 de novo, e as duas variáveis terminam valendo 9."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que este trecho escreve? n ← 1; enquanto n < 50 faça n ← n · 2; escreva(n)",
+   "alternativas": [
+    "32",
+    "50",
+    "64",
+    "128"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nesse mesmo trecho, quantas vezes o comando n ← n · 2 é executado?",
+   "linha": true,
+   "resposta": "6 vezes (n passa por 2, 4, 8, 16, 32 e 64)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que valor este programa escreve? f ← 1; para i de 1 até 5 faça f ← f · i; escreva(f)",
+   "linha": true,
+   "resposta": "120 (é o fatorial de 5)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um programa deveria somar os números de 1 a 10, mas começa com soma ← 1 em vez de soma ← 0. Que valor ele escreve?",
+   "alternativas": [
+    "10",
+    "55",
+    "56",
+    "65"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva um pseudocódigo que mostre a tabuada do 7, de 7 · 1 até 7 · 10.",
+   "linhas": 3,
+   "resposta": "para i de 1 até 10 faça escreva(7 · i) fim para. Ele mostra 7, 14, 21, ..., 70."
+  }
+ ]
+}

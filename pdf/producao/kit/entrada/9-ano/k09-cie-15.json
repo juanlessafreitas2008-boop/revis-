@@ -1,0 +1,156 @@
+{
+ "id": "k09-cie-15",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 9º ano",
+ "titulo": "Equações químicas: contando átomos",
+ "resumo": "Ler e balancear equações químicas simples, contando os átomos de cada lado da seta.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09CI02",
+  "EF09CI03"
+ ],
+ "desenhos": {
+  "k09-cie-15-moleculas": "<svg viewBox=\"0 0 440 182\"><rect x=\"2\" y=\"2\" width=\"436\" height=\"178\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"220\" y=\"24\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Os átomos se reorganizam</text><circle cx=\"51\" cy=\"66\" r=\"11\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"69\" cy=\"66\" r=\"11\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"51\" y=\"70\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">H</text><text x=\"69\" y=\"70\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">H</text><circle cx=\"51\" cy=\"106\" r=\"11\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"69\" cy=\"106\" r=\"11\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"51\" y=\"110\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">H</text><text x=\"69\" y=\"110\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">H</text><text x=\"108\" y=\"92\" font-family=\"Arial\" font-size=\"20\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">+</text><circle cx=\"140\" cy=\"86\" r=\"15\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"166\" cy=\"86\" r=\"15\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"140\" y=\"91\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">O</text><text x=\"166\" y=\"91\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">O</text><line x1=\"200\" y1=\"86\" x2=\"248\" y2=\"86\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><polyline points=\"239.9,89.9 248,86 239.9,82.1\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"279\" cy=\"86\" r=\"10\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"313\" cy=\"86\" r=\"10\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"279\" y=\"90\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">H</text><text x=\"313\" y=\"90\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">H</text><circle cx=\"296\" cy=\"74\" r=\"15\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"296\" y=\"79\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">O</text><circle cx=\"363\" cy=\"86\" r=\"10\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"397\" cy=\"86\" r=\"10\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"363\" y=\"90\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">H</text><text x=\"397\" y=\"90\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">H</text><circle cx=\"380\" cy=\"74\" r=\"15\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"380\" y=\"79\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">O</text><text x=\"60\" y=\"142\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2 H₂</text><text x=\"153\" y=\"142\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">O₂</text><text x=\"338\" y=\"142\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2 H₂O</text><text x=\"110\" y=\"166\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">reagentes: 4 H e 2 O</text><text x=\"338\" y=\"166\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">produto: 4 H e 2 O</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma equação química resume uma transformação: os reagentes ficam à esquerda da seta e os produtos, à direita. O número pequeno depois do símbolo (índice) diz quantos átomos há na molécula; o número grande na frente (coeficiente) diz quantas moléculas participam. Como nenhum átomo é criado ou destruído, cada lado precisa ter a mesma quantidade de cada elemento. Exemplo: em 2 H₂ + O₂ → 2 H₂O há 4 átomos de hidrogênio e 2 de oxigênio dos dois lados. A equação está balanceada."
+  },
+  {
+   "t": "figura",
+   "nome": "k09-cie-15-moleculas",
+   "legenda": "Duas moléculas de hidrogênio e uma de oxigênio formam duas moléculas de água.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na equação 2 H₂ + O₂ → 2 H₂O, quais são os reagentes?",
+   "alternativas": [
+    "Só a água",
+    "Hidrogênio e oxigênio",
+    "Hidrogênio e água",
+    "Oxigênio e água"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em 2 H₂O, o número 2 escrito na frente da fórmula é chamado de:",
+   "alternativas": [
+    "índice",
+    "número atômico",
+    "coeficiente",
+    "massa"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em H₂O, o número pequeno 2 indica que:",
+   "alternativas": [
+    "há duas moléculas de água",
+    "cada molécula tem dois átomos de hidrogênio",
+    "a água tem dois átomos de oxigênio",
+    "a reação acontece duas vezes"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos átomos de hidrogênio existem em 2 H₂O?",
+   "linha": true,
+   "resposta": "4 átomos (2 moléculas x 2 átomos de H)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos átomos de oxigênio existem em 3 CO₂?",
+   "linha": true,
+   "resposta": "6 átomos (3 moléculas x 2 átomos de O)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe a figura. Quantos átomos de oxigênio há nos reagentes e quantos há no produto?",
+   "linha": true,
+   "resposta": "2 átomos nos reagentes e 2 no produto.",
+   "fig": "k09-cie-15-moleculas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que uma equação química precisa estar balanceada?",
+   "alternativas": [
+    "Porque os átomos não são criados nem destruídos, só se reorganizam",
+    "Porque os produtos sempre pesam mais",
+    "Porque toda reação libera gás",
+    "Porque os reagentes desaparecem"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas equações está balanceada?",
+   "alternativas": [
+    "H₂ + O₂ → H₂O",
+    "N₂ + H₂ → NH₃",
+    "C + O₂ → 2 CO₂",
+    "2 Mg + O₂ → 2 MgO"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete o coeficiente que falta para balancear: N₂ + ___ H₂ → 2 NH₃",
+   "linha": true,
+   "resposta": "3 (ficam 2 N e 6 H de cada lado)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Complete o coeficiente que falta para balancear: CH₄ + ___ O₂ → CO₂ + 2 H₂O",
+   "linha": true,
+   "resposta": "2 (ficam 1 C, 4 H e 4 O de cada lado)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na equação ___ Al + 3 O₂ → 2 Al₂O₃, qual coeficiente deve ficar na frente do alumínio?",
+   "alternativas": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na reação 2 H₂ + O₂ → 2 H₂O, sobrando hidrogênio, quantas moléculas de água se formam com 4 moléculas de O₂?",
+   "alternativas": [
+    "4",
+    "8",
+    "2",
+    "6"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na queima do metano (CH₄ + 2 O₂ → CO₂ + 2 H₂O), 16 g de metano reagem com 64 g de oxigênio e formam 44 g de gás carbônico. Quantos gramas de água se formam?",
+   "linha": true,
+   "resposta": "36 g (16 + 64 = 80 g de reagentes; 80 - 44 = 36 g de água)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva com palavras o que a fórmula 3 H₂O representa.",
+   "linhas": 2,
+   "resposta": "Três moléculas de água, cada uma formada por 2 átomos de hidrogênio e 1 átomo de oxigênio."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para balancear H₂ + O₂ → H₂O, um colega trocou a fórmula do produto por H₂O₂. Por que isso está errado? Como ele deveria fazer?",
+   "linhas": 3,
+   "resposta": "Mudar o índice muda a substância: H₂O₂ é água oxigenada, não água. Ele deveria mudar só os coeficientes: 2 H₂ + O₂ → 2 H₂O."
+  }
+ ]
+}

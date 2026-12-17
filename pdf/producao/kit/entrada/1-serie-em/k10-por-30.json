@@ -1,0 +1,168 @@
+{
+ "id": "k10-por-30",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Português",
+ "faixa": "Português · 1ª série EM",
+ "titulo": "Algoritmos e bolhas: quem escolhe o que você vê",
+ "resumo": "Entender como a curadoria automática das redes forma bolhas e como ampliar o contato com pontos de vista diferentes.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13LP41",
+  "EM13LGG702"
+ ],
+ "desenhos": {
+  "k10-por-30-bolha": "<svg viewBox=\"0 0 470 252\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"466\" height=\"248\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"150\" cy=\"130\" r=\"92\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-dasharray=\"8 6\"/><rect x=\"128\" y=\"104\" width=\"44\" height=\"60\" rx=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"134\" y=\"112\" width=\"32\" height=\"40\" rx=\"3\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"150\" cy=\"158\" r=\"2.5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><rect x=\"75.9\" y=\"98.1\" width=\"28\" height=\"20\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><rect x=\"114.1\" y=\"59.9\" width=\"28\" height=\"20\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><rect x=\"168\" y=\"64.6\" width=\"28\" height=\"20\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><rect x=\"196.1\" y=\"98.1\" width=\"28\" height=\"20\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><rect x=\"191.4\" y=\"152\" width=\"28\" height=\"20\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><rect x=\"87\" y=\"161.1\" width=\"28\" height=\"20\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><rect x=\"286\" y=\"40\" width=\"28\" height=\"20\" rx=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2.5\"/><rect x=\"316\" y=\"120\" width=\"28\" height=\"20\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2.5\"/><rect x=\"286\" y=\"202\" width=\"28\" height=\"20\" rx=\"4\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2.5\"/><line x1=\"286\" y1=\"56\" x2=\"239.7\" y2=\"81.9\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"236,84 240,78.3 243,83.6\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"286\" y1=\"204\" x2=\"239.7\" y2=\"178.1\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"236,176 243,176.4 240,181.7\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"316\" y1=\"130\" x2=\"254.2\" y2=\"130\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"250,130 256.3,127 256.3,133\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"360\" y=\"30\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">fora da bolha:</text><text x=\"360\" y=\"46\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">outros pontos</text><text x=\"360\" y=\"62\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">de vista</text><text x=\"360\" y=\"180\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">dentro: quase</text><text x=\"360\" y=\"196\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">só conteúdos</text><text x=\"360\" y=\"212\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">parecidos</text></svg>",
+  "k10-por-30-ciclo": "<svg viewBox=\"0 0 440 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"436\" height=\"236\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"154\" y=\"16\" width=\"132\" height=\"48\" rx=\"10\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"220\" y=\"36.3\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Você curte</text><text x=\"220\" y=\"52.3\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">e assiste</text><rect x=\"290\" y=\"96\" width=\"132\" height=\"48\" rx=\"10\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"356\" y=\"116.3\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">O algoritmo</text><text x=\"356\" y=\"132.3\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">registra</text><rect x=\"154\" y=\"176\" width=\"132\" height=\"48\" rx=\"10\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"220\" y=\"196.3\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Mostra mais</text><text x=\"220\" y=\"212.3\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">do mesmo tipo</text><rect x=\"18\" y=\"96\" width=\"132\" height=\"48\" rx=\"10\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"84\" y=\"116.3\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Você vê</text><text x=\"84\" y=\"132.3\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">mais disso</text><line x1=\"290\" y1=\"48\" x2=\"332.5\" y2=\"88.7\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"336,92 328.4,89.5 333.2,84.5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"336\" y1=\"148\" x2=\"293.5\" y2=\"188.7\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"290,192 292.8,184.5 297.6,189.5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"150\" y1=\"192\" x2=\"107.5\" y2=\"151.3\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"104,148 111.6,150.5 106.8,155.5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"104\" y1=\"92\" x2=\"146.5\" y2=\"51.3\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"150,48 147.2,55.5 142.4,50.5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"220\" y=\"126\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">reforço</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Curadoria é a seleção do que merece ser mostrado. Nas redes sociais, boa parte dessa seleção é feita por algoritmos, programas que aprendem com o comportamento de cada usuário e decidem o que aparece primeiro. Isso pode ser útil, mas também pode prender a pessoa numa bolha, em que ela quase só vê o que já concorda. Exemplo: quem sempre curte postagens elogiando um time passa a receber quase só conteúdo desse time, e as críticas somem do seu feed. Ler criticamente é perceber quem selecionou e o que ficou de fora."
+  },
+  {
+   "t": "texto",
+   "titulo": "Quem escolhe o que aparece no seu feed?",
+   "paragrafos": [
+    "Ao abrir uma rede social, você não vê tudo o que as contas que segue publicaram. Um programa de computador, o algoritmo de recomendação, escolhe e ordena o que vai aparecer, com base no que você curtiu, comentou e compartilhou e no tempo que passou olhando cada postagem.",
+    "A lógica é manter você conectado o maior tempo possível. Se você assiste até o fim a vídeos de culinária, receberá mais vídeos de culinária. O mesmo vale para opiniões políticas, times de futebol ou estilos de música.",
+    "O problema é que esse mecanismo pode criar uma bolha: a pessoa passa a ver quase só conteúdos que confirmam o que já pensa e raramente encontra pontos de vista diferentes. Dentro da bolha, uma ideia parece ser de \"todo mundo\", e quem pensa diferente parece estranho ou até inimigo.",
+    "Também existe curadoria humana: editores de jornais, professores e até amigos selecionam o que vale a pena ler. A diferença é que, nas redes, a seleção automática é invisível para o usuário e muda o tempo todo.",
+    "Para furar a bolha, vale seguir fontes variadas, procurar de propósito opiniões diferentes, conferir notícias em mais de um veículo e lembrar que o feed não é um retrato do mundo, mas uma seleção feita para você."
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k10-por-30-bolha",
+   "legenda": "A bolha: o usuário recebe conteúdos parecidos, e outros pontos de vista ficam de fora.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Segundo o texto, quem escolhe e ordena o que aparece no feed?",
+   "alternativas": [
+    "As próprias pessoas, manualmente",
+    "O algoritmo de recomendação da rede social",
+    "O governo",
+    "Os editores de jornal"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que informações sobre o usuário o algoritmo usa para fazer a seleção?",
+   "linha": true,
+   "resposta": "O que ele curtiu, comentou e compartilhou e o tempo que passou olhando cada postagem."
+  },
+  {
+   "t": "questao",
+   "enunciado": "De acordo com o 2º parágrafo, qual é a lógica principal do algoritmo?",
+   "alternativas": [
+    "Informar o usuário sobre todos os assuntos",
+    "Mostrar apenas notícias verdadeiras",
+    "Manter o usuário conectado o maior tempo possível",
+    "Equilibrar opiniões diferentes"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique, com suas palavras, o que é a \"bolha\" de que o texto fala.",
+   "linha": true,
+   "resposta": "É a situação em que a pessoa passa a receber quase só conteúdos parecidos com o que já pensa ou gosta, e raramente vê pontos de vista diferentes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Segundo o texto, uma consequência da bolha é que:",
+   "alternativas": [
+    "as pessoas passam a ler mais livros",
+    "o celular fica mais lento",
+    "todas as opiniões aparecem igualmente",
+    "uma ideia parece ser de \"todo mundo\", e quem pensa diferente parece estranho"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe o esquema. O que ele mostra sobre o funcionamento do algoritmo?",
+   "alternativas": [
+    "Um ciclo de reforço: quanto mais você consome um tipo de conteúdo, mais recebe dele",
+    "Que o algoritmo mostra conteúdos ao acaso",
+    "Que o usuário controla tudo o que vê",
+    "Que cada conteúdo aparece uma só vez"
+   ],
+   "correta": 0,
+   "fig": "k10-por-30-ciclo"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Segundo o 4º parágrafo, qual é a diferença entre a curadoria humana e a automática das redes?",
+   "linha": true,
+   "resposta": "A seleção automática é invisível para o usuário e muda o tempo todo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual atitude, recomendada no texto, ajuda a \"furar a bolha\"?",
+   "alternativas": [
+    "Seguir só quem pensa igual",
+    "Bloquear quem discorda",
+    "Seguir fontes variadas e procurar opiniões diferentes",
+    "Ficar mais tempo conectado"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique a frase final: \"o feed não é um retrato do mundo, mas uma seleção feita para você\".",
+   "linhas": 3,
+   "resposta": "O que aparece no feed não representa tudo o que acontece ou tudo o que as pessoas pensam: é um recorte escolhido pelo algoritmo a partir dos gostos do usuário, e muita coisa fica de fora."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto ao tipo de texto, \"Quem escolhe o que aparece no seu feed?\" é principalmente:",
+   "alternativas": [
+    "narrativo, pois conta uma história com personagens",
+    "expositivo, pois explica um fenômeno e orienta o leitor",
+    "poético, pois tem rimas",
+    "instrucional, como uma receita"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a função do exemplo dos vídeos de culinária no 2º parágrafo?",
+   "linha": true,
+   "resposta": "Mostrar, com um caso concreto, como o algoritmo funciona: o que a pessoa assiste até o fim volta a aparecer."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No 3º parágrafo, as aspas em \"todo mundo\" indicam que:",
+   "alternativas": [
+    "a expressão é uma citação de um especialista",
+    "a palavra está escrita errado",
+    "a expressão não deve ser tomada ao pé da letra: só parece ser de todo mundo para quem está na bolha",
+    "é o título de um livro"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois amigos pesquisam o mesmo assunto na mesma rede social e recebem resultados bem diferentes. Como o texto ajuda a explicar isso?",
+   "linhas": 3,
+   "resposta": "Cada um tem um histórico diferente de curtidas, comentários e tempo de visualização, e o algoritmo personaliza os resultados para cada perfil."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite uma fonte ou um tipo de conteúdo diferente do que você costuma ver, que você poderia seguir para ampliar seu feed.",
+   "linha": true,
+   "resposta": "Resposta pessoal. Exemplos: um jornal de outra linha editorial, um perfil de divulgação científica, artistas de outra região do país."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Antes de compartilhar uma postagem que confirma exatamente o que você já pensa, que cuidados você deve ter?",
+   "linhas": 3,
+   "resposta": "Verificar quem publicou, a data e a fonte da informação, conferir em outros veículos confiáveis e pensar se o texto não está exagerando ou distorcendo os fatos."
+  }
+ ]
+}

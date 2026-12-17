@@ -1,0 +1,156 @@
+{
+ "id": "k10-mat-24",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Áreas por decomposição e composição",
+ "resumo": "Calcular áreas de figuras irregulares cortando, completando e reorganizando partes.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT307"
+ ],
+ "desenhos": {
+  "k10-mat-24-terreno": "<svg viewBox=\"0 0 310 210\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"306\" height=\"206\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"40,40 166,40 166,94 256,94 256,184 40,184\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"166\" y=\"40\" width=\"90\" height=\"54\" rx=\"0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><text x=\"211\" y=\"72\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-style=\"italic\">recorte</text><text x=\"148\" y=\"204\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">12 m</text><text x=\"20\" y=\"117\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">8 m</text><text x=\"211\" y=\"108\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">5 m</text><text x=\"160\" y=\"72\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">3 m</text><text x=\"103\" y=\"121\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">terreno</text></svg>",
+  "k10-mat-24-casinha": "<svg viewBox=\"0 0 340 210\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"206\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"30\" y1=\"182\" x2=\"30\" y2=\"26\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"182\" x2=\"56\" y2=\"26\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"82\" y1=\"182\" x2=\"82\" y2=\"26\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"108\" y1=\"182\" x2=\"108\" y2=\"26\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"134\" y1=\"182\" x2=\"134\" y2=\"26\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"160\" y1=\"182\" x2=\"160\" y2=\"26\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"186\" y1=\"182\" x2=\"186\" y2=\"26\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"212\" y1=\"182\" x2=\"212\" y2=\"26\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"182\" x2=\"212\" y2=\"182\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"156\" x2=\"212\" y2=\"156\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"130\" x2=\"212\" y2=\"130\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"104\" x2=\"212\" y2=\"104\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"78\" x2=\"212\" y2=\"78\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"52\" x2=\"212\" y2=\"52\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"26\" x2=\"212\" y2=\"26\" stroke=\"#94dbe3\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"30,182 186,182 186,130 108,52 30,130\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"30\" y1=\"130\" x2=\"186\" y2=\"130\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 5\"/><text x=\"240\" y=\"30\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">lado do</text><text x=\"240\" y=\"46\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">quadradinho</text><text x=\"240\" y=\"62\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">= 1 m</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando a figura não tem fórmula pronta, decompomos: cortamos em retângulos, triângulos e trapézios, calculamos cada parte e somamos. Outra saída é completar a figura até formar um retângulo e subtrair o que sobra. Exemplo: um terreno em L cabe num retângulo de 10 m por 6 m, mas falta um canto de 4 m por 3 m. Área = 10 · 6 - 4 · 3 = 60 - 12 = 48 m². Lembre: retângulo b · h; triângulo b · h / 2; trapézio (B + b) · h / 2; losango D · d / 2."
+  },
+  {
+   "t": "figura",
+   "nome": "k10-mat-24-terreno",
+   "legenda": "Terreno em L: um retângulo de 12 m por 8 m sem o canto de 5 m por 3 m.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área do terreno da figura?",
+   "alternativas": [
+    "96 m²",
+    "81 m²",
+    "75 m²",
+    "85 m²"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o perímetro do terreno da figura? Compare com o perímetro do retângulo de 12 m por 8 m.",
+   "linha": true,
+   "resposta": "40 m. É igual ao do retângulo (2 · 12 + 2 · 8 = 40), porque os lados do recorte, 5 m e 3 m, substituem trechos de mesmo tamanho."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um trapézio pode ser cortado em um retângulo e dois triângulos. Somando as partes, chegamos à fórmula da sua área:",
+   "alternativas": [
+    "B · b · h",
+    "(B + b) · h / 2",
+    "(B + b + h) / 2",
+    "B · h + b"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a área de um trapézio de bases 8 m e 4 m e altura 3 m.",
+   "linha": true,
+   "resposta": "18 m², pois (8 + 4) · 3 / 2 = 18."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo tem base 10 cm e altura 7 cm. Sua área é:",
+   "alternativas": [
+    "70 cm²",
+    "17 cm²",
+    "35 cm²",
+    "14 cm²"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um losango tem diagonais de 6 cm e 9 cm. Qual é a sua área?",
+   "linha": true,
+   "resposta": "27 cm², pois 6 · 9 / 2 = 27."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Recortando um triângulo de um lado de um paralelogramo e encaixando-o do outro lado, formamos um retângulo. Qual é a área de um paralelogramo de base 9 m e altura 4 m?",
+   "alternativas": [
+    "36 m²",
+    "18 m²",
+    "26 m²",
+    "13 m²"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique, com suas palavras, por que a área do paralelogramo é base vezes altura.",
+   "linhas": 2,
+   "resposta": "Porque, ao cortar um triângulo de uma ponta e encaixá-lo na outra, o paralelogramo vira um retângulo com a mesma base e a mesma altura, sem perder nem ganhar área."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma sala retangular de 5 m por 4 m tem, num canto, um pilar de base quadrada com 0,5 m de lado. Quantos metros quadrados de piso serão necessários?",
+   "alternativas": [
+    "20 m²",
+    "19,5 m²",
+    "18 m²",
+    "19,75 m²"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O piso da questão anterior é vendido em caixas de 2 m². Quantas caixas devem ser compradas, no mínimo?",
+   "linha": true,
+   "resposta": "10 caixas (19,75 / 2 = 9,875, e não se compra parte de caixa)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um hexágono regular foi dividido em 6 triângulos equiláteros iguais, cada um com 4 cm² de área. A área do hexágono é:",
+   "alternativas": [
+    "16 cm²",
+    "24 cm²",
+    "20 cm²",
+    "36 cm²"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma praça tem forma de cruz, formada por 5 quadrados de 6 m de lado. Qual é a área da praça?",
+   "linha": true,
+   "resposta": "180 m², pois 5 · 36 = 180."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para estimar a área de um lago desenhado num quadriculado em que cada quadradinho vale 4 m², Rui contou 18 quadradinhos inteiros e 10 quase pela metade, que contou como meios. A estimativa é:",
+   "alternativas": [
+    "72 m²",
+    "112 m²",
+    "92 m²",
+    "46 m²"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um quadro de 50 cm por 40 cm recebe uma moldura de 5 cm de largura em toda a volta. Qual é a área só da moldura? Mostre o cálculo.",
+   "linhas": 3,
+   "resposta": "Com a moldura, o conjunto mede 60 cm por 50 cm. Área da moldura = 60 · 50 - 50 · 40 = 3 000 - 2 000 = 1 000 cm²."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A figura mostra uma casinha desenhada num quadriculado de 1 m. Decomponha a figura e calcule sua área.",
+   "linhas": 3,
+   "resposta": "Retângulo de 6 m por 2 m (12 m²) mais triângulo de base 6 m e altura 3 m (9 m²). Área total = 21 m².",
+   "fig": "k10-mat-24-casinha"
+  }
+ ]
+}

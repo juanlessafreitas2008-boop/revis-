@@ -1,0 +1,157 @@
+{
+ "id": "k10-mat-26",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Princípio multiplicativo e problemas de contagem",
+ "resumo": "Contar possibilidades com árvores, princípio multiplicativo e aditivo, filas e anagramas.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT310"
+ ],
+ "desenhos": {
+  "k10-mat-26-arvore": "<svg viewBox=\"0 0 510 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"506\" height=\"236\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"14\" y=\"109\" width=\"70\" height=\"34\" rx=\"10\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"49\" y=\"131\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">início</text><line x1=\"84\" y1=\"126\" x2=\"130\" y2=\"62\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"130\" y=\"46\" width=\"86\" height=\"32\" rx=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"173\" y=\"67\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">branca</text><line x1=\"216\" y1=\"62\" x2=\"262\" y2=\"48\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"262\" y=\"35\" width=\"70\" height=\"26\" rx=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"297\" y=\"53\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">preta</text><text x=\"342\" y=\"53\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">1º uniforme: branca + preta</text><line x1=\"216\" y1=\"62\" x2=\"262\" y2=\"78\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"262\" y=\"65\" width=\"70\" height=\"26\" rx=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"297\" y=\"83\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">cinza</text><text x=\"342\" y=\"83\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">2º uniforme: branca + cinza</text><line x1=\"84\" y1=\"126\" x2=\"130\" y2=\"130\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"130\" y=\"114\" width=\"86\" height=\"32\" rx=\"10\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"173\" y=\"135\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">azul</text><line x1=\"216\" y1=\"130\" x2=\"262\" y2=\"116\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"262\" y=\"103\" width=\"70\" height=\"26\" rx=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"297\" y=\"121\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">preta</text><text x=\"342\" y=\"121\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">3º uniforme: azul + preta</text><line x1=\"216\" y1=\"130\" x2=\"262\" y2=\"146\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"262\" y=\"133\" width=\"70\" height=\"26\" rx=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"297\" y=\"151\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">cinza</text><text x=\"342\" y=\"151\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">4º uniforme: azul + cinza</text><line x1=\"84\" y1=\"126\" x2=\"130\" y2=\"198\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"130\" y=\"182\" width=\"86\" height=\"32\" rx=\"10\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"173\" y=\"203\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">verde</text><line x1=\"216\" y1=\"198\" x2=\"262\" y2=\"184\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"262\" y=\"171\" width=\"70\" height=\"26\" rx=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"297\" y=\"189\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">preta</text><text x=\"342\" y=\"189\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">5º uniforme: verde + preta</text><line x1=\"216\" y1=\"198\" x2=\"262\" y2=\"214\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"262\" y=\"201\" width=\"70\" height=\"26\" rx=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"297\" y=\"219\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">cinza</text><text x=\"342\" y=\"219\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">6º uniforme: verde + cinza</text><text x=\"173\" y=\"22\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">camiseta</text><text x=\"297\" y=\"22\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">bermuda</text></svg>",
+  "k10-mat-26-estradas": "<svg viewBox=\"0 0 400 246\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"242\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M50,130 Q125.0,52.0 200,90\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50,130 Q125.0,102.0 200,90\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50,130 Q125.0,152.0 200,90\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M200,90 Q275.0,36.0 350,130\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M200,90 Q275.0,80.0 350,130\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M200,90 Q275.0,124.0 350,130\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M200,90 Q275.0,168.0 350,130\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50,130 Q200,192 350,130\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"7 5\"/><path d=\"M50,130 Q200,222 350,130\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"7 5\"/><circle cx=\"50\" cy=\"130\" r=\"18\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"50\" y=\"135\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A</text><circle cx=\"200\" cy=\"90\" r=\"18\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"200\" y=\"95\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">B</text><circle cx=\"350\" cy=\"130\" r=\"18\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"350\" y=\"135\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">C</text><text x=\"100\" y=\"56\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">3 estradas</text><text x=\"300\" y=\"52\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">4 estradas</text><text x=\"200\" y=\"230\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2 estradas diretas (tracejadas)</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Princípio multiplicativo: se uma escolha pode ser feita de m maneiras e, depois dela, outra pode ser feita de n maneiras, as duas juntas podem ser feitas de m · n maneiras. Princípio aditivo: se as opções são de casos que não acontecem juntos, somamos. Exemplo: com 3 camisetas e 2 bermudas, montamos 3 · 2 = 6 uniformes. Quando a ordem importa e não há repetição, as opções diminuem a cada etapa: para 3 lugares escolhidos entre 5 pessoas, são 5 · 4 · 3 = 60 modos."
+  },
+  {
+   "t": "figura",
+   "nome": "k10-mat-26-arvore",
+   "legenda": "Árvore de possibilidades: 3 camisetas e 2 bermudas.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela árvore, quantos uniformes diferentes é possível montar?",
+   "alternativas": [
+    "5",
+    "6",
+    "8",
+    "9"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a escola acrescentar uma bermuda azul-marinho às opções, quantos uniformes diferentes passam a existir?",
+   "linha": true,
+   "resposta": "9 uniformes, pois 3 camisetas · 3 bermudas = 9."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na figura das estradas, de quantos modos é possível ir de A até C passando por B?",
+   "alternativas": [
+    "7",
+    "9",
+    "12",
+    "14"
+   ],
+   "correta": 2,
+   "fig": "k10-mat-26-estradas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "E se também valerem as 2 estradas diretas de A até C, sem passar por B? Quantos caminhos ao todo?",
+   "linha": true,
+   "resposta": "14 caminhos: 12 passando por B mais 2 diretos (princípio aditivo).",
+   "fig": "k10-mat-26-estradas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas senhas de 4 dígitos, de 0 a 9, podem ser formadas se os dígitos puderem se repetir?",
+   "alternativas": [
+    "40",
+    "5 040",
+    "9 999",
+    "10 000"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "E se os 4 dígitos da senha tiverem de ser todos diferentes?",
+   "linha": true,
+   "resposta": "5 040 senhas (10 · 9 · 8 · 7)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos números de 3 algarismos distintos podemos formar com os algarismos 1, 2, 3, 4 e 5?",
+   "alternativas": [
+    "60",
+    "125",
+    "15",
+    "120"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Desses números da questão anterior, quantos são pares?",
+   "linha": true,
+   "resposta": "24, pois o último algarismo deve ser 2 ou 4 (2 opções) e sobram 4 · 3 = 12 opções para os outros dois."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Anagramas são as palavras, com ou sem sentido, formadas trocando a ordem das letras. Quantos anagramas tem a palavra AMOR?",
+   "alternativas": [
+    "16",
+    "12",
+    "24",
+    "4"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos anagramas da palavra CAJU começam com a letra C?",
+   "linha": true,
+   "resposta": "6, pois as outras 3 letras se arrumam de 3 · 2 · 1 = 6 modos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "De quantas maneiras 5 amigos podem formar uma fila na cantina?",
+   "alternativas": [
+    "25",
+    "120",
+    "60",
+    "15"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa turma, 8 estudantes se candidatam a representante e vice. De quantos modos podem ser escolhidos os dois cargos?",
+   "linha": true,
+   "resposta": "56 modos (8 · 7), pois ser representante é diferente de ser vice."
+  },
+  {
+   "t": "questao",
+   "enunciado": "E se, entre os mesmos 8 estudantes, a turma escolher apenas uma dupla para organizar a festa, sem cargos diferentes?",
+   "alternativas": [
+    "56",
+    "16",
+    "64",
+    "28"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que as respostas das duas questões anteriores são diferentes.",
+   "linhas": 3,
+   "resposta": "Na escolha de representante e vice, a ordem importa: Ana representante e Rui vice é diferente de Rui representante e Ana vice. Na dupla, a ordem não importa, então cada dupla foi contada 2 vezes em 56, e 56 / 2 = 28."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um sistema inventado de cadastro usa códigos com 2 letras (entre 26) seguidas de 3 algarismos (de 0 a 9), podendo repetir. Quantos códigos diferentes existem? Mostre a conta.",
+   "linhas": 2,
+   "resposta": "26 · 26 · 10 · 10 · 10 = 676 000 códigos."
+  }
+ ]
+}

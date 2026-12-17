@@ -1,0 +1,156 @@
+{
+ "id": "k09-mat-29",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Ponto médio e figuras no plano cartesiano",
+ "resumo": "Encontrar o ponto médio de um segmento sem fórmula pronta, calcular distâncias e investigar figuras no plano cartesiano.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09MA16"
+ ],
+ "desenhos": {
+  "k09-mat-29-segmento": "<svg viewBox=\"0 0 450 320\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"446\" height=\"316\" rx=\"14\" fill=\"#fff8ef\"/><path d=\"M40 286V48M74 286V48M108 286V48M142 286V48M176 286V48M210 286V48M244 286V48M278 286V48M312 286V48M346 286V48M380 286V48M40 286H380M40 252H380M40 218H380M40 184H380M40 150H380M40 116H380M40 82H380M40 48H380\" stroke=\"#c9c2b8\" stroke-width=\"1\" fill=\"none\"/><g font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\"><text x=\"40\" y=\"304\">0</text><text x=\"74\" y=\"304\">1</text><text x=\"108\" y=\"304\">2</text><text x=\"142\" y=\"304\">3</text><text x=\"176\" y=\"304\">4</text><text x=\"210\" y=\"304\">5</text><text x=\"244\" y=\"304\">6</text><text x=\"278\" y=\"304\">7</text><text x=\"312\" y=\"304\">8</text><text x=\"346\" y=\"304\">9</text><text x=\"380\" y=\"304\">10</text><text x=\"30\" y=\"256\">1</text><text x=\"30\" y=\"222\">2</text><text x=\"30\" y=\"188\">3</text><text x=\"30\" y=\"154\">4</text><text x=\"30\" y=\"120\">5</text><text x=\"30\" y=\"86\">6</text><text x=\"30\" y=\"52\">7</text></g><line x1=\"40\" y1=\"286\" x2=\"396\" y2=\"286\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"396,286 388.8,289.5 388.8,282.5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><line x1=\"40\" y1=\"286\" x2=\"40\" y2=\"32\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"40,32 43.5,39.2 36.5,39.2\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"398\" y=\"304\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\" font-style=\"italic\">x</text><text x=\"26\" y=\"38\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\" font-style=\"italic\">y</text><line x1=\"108\" y1=\"252\" x2=\"312\" y2=\"252\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-dasharray=\"6 5\"/><line x1=\"312\" y1=\"252\" x2=\"312\" y2=\"116\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-dasharray=\"6 5\"/><line x1=\"108\" y1=\"252\" x2=\"312\" y2=\"116\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"210\" y=\"268\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-style=\"italic\">6 para a direita</text><text x=\"320\" y=\"188\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-style=\"italic\">4 para cima</text><circle cx=\"108\" cy=\"252\" r=\"7\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"100\" y=\"240\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">A(2, 1)</text><circle cx=\"312\" cy=\"116\" r=\"7\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"304\" y=\"102\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">B(8, 5)</text><circle cx=\"210\" cy=\"184\" r=\"7\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"196\" y=\"174\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">M</text></svg>",
+  "k09-mat-29-bairro": "<svg viewBox=\"0 0 470 300\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"466\" height=\"296\" rx=\"14\" fill=\"#fff8ef\"/><path d=\"M40 266V26M70 266V26M100 266V26M130 266V26M160 266V26M190 266V26M220 266V26M250 266V26M280 266V26M310 266V26M340 266V26M40 266H340M40 236H340M40 206H340M40 176H340M40 146H340M40 116H340M40 86H340M40 56H340M40 26H340\" stroke=\"#c9c2b8\" stroke-width=\"1\" fill=\"none\"/><g font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\"><text x=\"40\" y=\"284\">0</text><text x=\"70\" y=\"284\">1</text><text x=\"100\" y=\"284\">2</text><text x=\"130\" y=\"284\">3</text><text x=\"160\" y=\"284\">4</text><text x=\"190\" y=\"284\">5</text><text x=\"220\" y=\"284\">6</text><text x=\"250\" y=\"284\">7</text><text x=\"280\" y=\"284\">8</text><text x=\"310\" y=\"284\">9</text><text x=\"340\" y=\"284\">10</text><text x=\"30\" y=\"240\">1</text><text x=\"30\" y=\"210\">2</text><text x=\"30\" y=\"180\">3</text><text x=\"30\" y=\"150\">4</text><text x=\"30\" y=\"120\">5</text><text x=\"30\" y=\"90\">6</text><text x=\"30\" y=\"60\">7</text><text x=\"30\" y=\"30\">8</text></g><line x1=\"40\" y1=\"266\" x2=\"356\" y2=\"266\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"356,266 348.8,269.5 348.8,262.5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><line x1=\"40\" y1=\"266\" x2=\"40\" y2=\"10\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"40,10 43.5,17.2 36.5,17.2\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"358\" y=\"284\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\" font-style=\"italic\">x</text><text x=\"26\" y=\"16\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\" font-style=\"italic\">y</text><polygon points=\"70,236 310,236 310,56 70,56\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"2 6\"/><rect x=\"60\" y=\"226\" width=\"20\" height=\"20\" rx=\"5\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"70\" y=\"220\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Escola</text><rect x=\"300\" y=\"226\" width=\"20\" height=\"20\" rx=\"5\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"310\" y=\"220\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Praça</text><rect x=\"300\" y=\"46\" width=\"20\" height=\"20\" rx=\"5\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"310\" y=\"40\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Biblioteca</text><rect x=\"60\" y=\"46\" width=\"20\" height=\"20\" rx=\"5\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"70\" y=\"40\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Clube</text><text x=\"418\" y=\"140\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-style=\"italic\">1 quadradinho</text><text x=\"418\" y=\"156\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-style=\"italic\">= 100 m</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O ponto médio fica exatamente no meio de um segmento. No plano cartesiano, não precisamos de fórmula: basta andar metade do caminho em cada direção. De A(2, 1) até B(8, 5) andamos 6 casas para a direita e 4 para cima. A metade é 3 para a direita e 2 para cima, então M = (2 + 3, 1 + 2) = (5, 3). Repare que 5 é a média entre 2 e 8, e 3 é a média entre 1 e 5. A distância entre os pontos sai do teorema de Pitágoras, usando esses mesmos deslocamentos como catetos."
+  },
+  {
+   "t": "figura",
+   "nome": "k09-mat-29-segmento",
+   "legenda": "Para ir de A até B: 6 casas para a direita e 4 para cima. O ponto médio M está na metade de cada deslocamento.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais são as coordenadas do ponto médio M do segmento AB do desenho?",
+   "alternativas": [
+    "(6, 4)",
+    "(5, 3)",
+    "(3, 2)",
+    "(4, 3)"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique, com suas palavras, por que M fica exatamente no meio de AB.",
+   "linhas": 2,
+   "resposta": "Porque, saindo de A, M anda metade do deslocamento horizontal (3 de 6) e metade do vertical (2 de 4); falta a outra metade igual para chegar a B."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando os deslocamentos 6 e 4 como catetos, qual é a distância entre A e B?",
+   "alternativas": [
+    "10",
+    "√20",
+    "√52, cerca de 7,2",
+    "52"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o ponto médio do segmento de extremos (0, 0) e (10, 6)?",
+   "linha": true,
+   "resposta": "(5, 3)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o ponto médio do segmento de extremos (-4, 2) e (6, 8)?",
+   "linha": true,
+   "resposta": "(1, 5)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o ponto médio do segmento de extremos (-3, -5) e (-1, 3)?",
+   "alternativas": [
+    "(-2, -1)",
+    "(-1, -2)",
+    "(2, -1)",
+    "(-4, -2)"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ponto M(4, 6) é o ponto médio de AB, com A(1, 2). Quais são as coordenadas de B?",
+   "linha": true,
+   "resposta": "B(7, 10): de A até M andamos 3 para a direita e 4 para cima; andando de novo 3 e 4 a partir de M, chegamos a B."
+  },
+  {
+   "t": "figura",
+   "nome": "k09-mat-29-bairro",
+   "legenda": "Mapa esquemático de um bairro inventado, desenhado sobre o plano cartesiano.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mapa, qual é a distância real entre a escola e a praça?",
+   "linha": true,
+   "resposta": "800 m (8 quadradinhos de 100 m)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o perímetro do retângulo formado pelos quatro lugares do mapa, em metros?",
+   "linha": true,
+   "resposta": "2 800 m (800 + 600 + 800 + 600)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas amigas vão se encontrar no ponto médio entre a escola e a biblioteca. Em que ponto do mapa elas se encontram?",
+   "alternativas": [
+    "(4, 5)",
+    "(8, 6)",
+    "(5, 3)",
+    "(5, 4)"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a distância em linha reta entre a escola e a biblioteca?",
+   "linha": true,
+   "resposta": "1 000 m: os catetos são 8 e 6 quadradinhos, e √(8² + 6²) = √100 = 10 quadradinhos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ponto médio entre a praça e o clube também é (5, 4). O que isso mostra sobre o retângulo do mapa?",
+   "alternativas": [
+    "Que os lados do retângulo são iguais",
+    "Que as diagonais do retângulo se cortam no ponto médio de cada uma",
+    "Que o retângulo é um quadrado",
+    "Que as diagonais são perpendiculares"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O triângulo de vértices (0, 0), (6, 0) e (3, 4) é:",
+   "alternativas": [
+    "equilátero",
+    "escaleno",
+    "isósceles",
+    "retângulo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o perímetro desse triângulo?",
+   "linha": true,
+   "resposta": "16 (lados 6, 5 e 5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No triângulo de vértices A(0, 0), B(8, 0) e C(4, 6), marque o ponto médio de AC e o de BC. Quanto mede o segmento que liga esses dois pontos? Compare com AB.",
+   "linhas": 3,
+   "resposta": "Os pontos médios são (2, 3) e (6, 3). O segmento entre eles mede 4, que é a metade de AB (8), e é paralelo a AB."
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "id": "k09-cie-16",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 9º ano",
+ "titulo": "Curvas de aquecimento e mudanças de estado",
+ "resumo": "Ler gráficos de temperatura por tempo, reconhecer os patamares de fusão e ebulição e diferenciar substância pura de mistura.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09CI01"
+ ],
+ "desenhos": {
+  "k09-cie-16-curva": "<svg viewBox=\"0 0 440 250\"><rect x=\"2\" y=\"2\" width=\"436\" height=\"246\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"220\" y=\"24\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Aquecimento da água pura</text><line x1=\"62\" y1=\"200\" x2=\"416\" y2=\"200\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"62\" y1=\"200\" x2=\"62\" y2=\"40\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"62\" y1=\"178.6\" x2=\"404\" y2=\"178.6\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"54\" y=\"182.6\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">0</text><line x1=\"62\" y1=\"71.4\" x2=\"404\" y2=\"71.4\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"54\" y=\"75.4\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">100</text><text x=\"54\" y=\"204\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">-20</text><text x=\"54\" y=\"54\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">120</text><text x=\"72\" y=\"46\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">°C</text><line x1=\"62\" y1=\"200\" x2=\"62\" y2=\"206\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"62\" y=\"220\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">0</text><line x1=\"88.2\" y1=\"200\" x2=\"88.2\" y2=\"206\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"88.2\" y=\"220\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">2</text><line x1=\"140.5\" y1=\"200\" x2=\"140.5\" y2=\"206\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"140.5\" y=\"220\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">6</text><line x1=\"271.2\" y1=\"200\" x2=\"271.2\" y2=\"206\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"271.2\" y=\"220\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">16</text><line x1=\"375.8\" y1=\"200\" x2=\"375.8\" y2=\"206\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"375.8\" y=\"220\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">24</text><text x=\"402\" y=\"220\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">26</text><text x=\"240\" y=\"238\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">tempo (min)</text><polyline points=\"62,200 88.2,178.6 140.5,178.6 271.2,71.4 375.8,71.4 402,50\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"114.3\" y=\"170.6\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">fusão</text><text x=\"323.5\" y=\"63.4\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">ebulição</text><text x=\"231.8\" y=\"125\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">líquido</text><text x=\"93.1\" y=\"193.6\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">sólido</text><text x=\"388.9\" y=\"44\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">vapor</text></svg>",
+  "k09-cie-16-mistura": "<svg viewBox=\"0 0 220 146\"><rect x=\"2\" y=\"2\" width=\"216\" height=\"142\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"110\" y=\"24\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Água com sal</text><line x1=\"30\" y1=\"112\" x2=\"200\" y2=\"112\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"112\" x2=\"30\" y2=\"40\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polyline points=\"30,104 80,76 190,56\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"150\" y=\"88\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">ebulição</text><text x=\"115\" y=\"130\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">tempo</text><text x=\"38\" y=\"48\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">°C</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando aquecemos gelo, a temperatura sobe até 0 °C e para de subir enquanto ele derrete: o calor recebido é usado para afastar as partículas, e não para aquecê-las. Esse trecho reto do gráfico é chamado de patamar. Depois que tudo vira líquido, a temperatura volta a subir até 100 °C, onde aparece um novo patamar, o da ebulição. Exemplo: no gráfico abaixo, a fusão vai de 2 a 6 minutos, e durante esses 4 minutos há gelo e água líquida juntos, a 0 °C."
+  },
+  {
+   "t": "figura",
+   "nome": "k09-cie-16-curva",
+   "legenda": "Gráfico do aquecimento de um bloco de gelo a -20 °C até virar vapor, ao nível do mar.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "De acordo com o gráfico, em que temperatura o gelo derrete?",
+   "alternativas": [
+    "-20 °C",
+    "0 °C",
+    "50 °C",
+    "100 °C"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que temperatura a água entra em ebulição no gráfico?",
+   "linha": true,
+   "resposta": "100 °C."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Entre 2 e 6 minutos, a água está:",
+   "alternativas": [
+    "só no estado sólido",
+    "só no estado líquido",
+    "nos estados sólido e líquido ao mesmo tempo",
+    "só no estado gasoso"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que acontece com a temperatura durante a fusão?",
+   "alternativas": [
+    "Sobe rapidamente",
+    "Fica constante",
+    "Desce até -20 °C",
+    "Sobe e desce várias vezes"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto tempo durou a ebulição, segundo o gráfico?",
+   "linha": true,
+   "resposta": "8 minutos (de 16 a 24 minutos)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Entre 6 e 16 minutos, a temperatura sobe 100 °C em 10 minutos, sempre no mesmo ritmo. Qual é a temperatura aproximada da água aos 10 minutos?",
+   "linha": true,
+   "resposta": "40 °C (sobe 10 °C por minuto: 4 minutos x 10 °C = 40 °C)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Durante o patamar de ebulição, o fogo continua aceso, mas o termômetro não sobe. Para onde vai a energia recebida? Explique com o modelo de partículas.",
+   "linhas": 3,
+   "resposta": "A energia é usada para afastar as partículas e vencer a atração entre elas, transformando o líquido em vapor. Por isso a temperatura não aumenta até toda a água virar gás."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um copo com gelo fica \"suado\" por fora. Que mudança de estado acontece com o vapor de água do ar?",
+   "alternativas": [
+    "Fusão",
+    "Sublimação",
+    "Condensação",
+    "Ebulição"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao colocar água líquida no congelador, ela vira gelo. Essa mudança de estado se chama:",
+   "alternativas": [
+    "fusão",
+    "solidificação",
+    "vaporização",
+    "condensação"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O gelo-seco (gás carbônico sólido) passa direto do estado sólido para o gasoso. Essa mudança se chama:",
+   "alternativas": [
+    "sublimação",
+    "solidificação",
+    "condensação",
+    "fusão"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe o gráfico da água com sal. Durante a ebulição, a temperatura continua subindo. O que isso indica?",
+   "alternativas": [
+    "Que a água com sal é uma substância pura",
+    "Que o termômetro está quebrado",
+    "Que a água com sal é uma mistura",
+    "Que o sal virou gás"
+   ],
+   "correta": 2,
+   "fig": "k09-cie-16-mistura"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Temperaturas de fusão e de ebulição (ao nível do mar)",
+   "cab": [
+    "Substância",
+    "Fusão",
+    "Ebulição"
+   ],
+   "linhas": [
+    [
+     "Água",
+     "0 °C",
+     "100 °C"
+    ],
+    [
+     "Álcool etílico",
+     "-114 °C",
+     "78 °C"
+    ],
+    [
+     "Ferro",
+     "1 538 °C",
+     "2 862 °C"
+    ],
+    [
+     "Oxigênio",
+     "-218 °C",
+     "-183 °C"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Use a tabela: em que estado físico estão o álcool, o ferro e o oxigênio a 25 °C?",
+   "linha": true,
+   "resposta": "Álcool: líquido. Ferro: sólido. Oxigênio: gasoso."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A 90 °C, o álcool etílico estará no estado:",
+   "alternativas": [
+    "sólido",
+    "líquido",
+    "gasoso",
+    "sólido e líquido"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em cidades muito altas, a pressão do ar é menor e a água ferve abaixo de 100 °C. Por que o feijão demora mais para cozinhar nesses lugares?",
+   "linhas": 2,
+   "resposta": "Porque a água ferve a uma temperatura mais baixa e não passa dela. O feijão fica em água menos quente e cozinha mais devagar."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Desenhe no caderno, ou descreva, como seria o gráfico de aquecimento do álcool etílico de -120 °C até 90 °C. Diga em que temperaturas aparecem os patamares.",
+   "linhas": 3,
+   "resposta": "O gráfico sobe até -114 °C, faz um patamar (fusão), sobe de novo até 78 °C, faz outro patamar (ebulição) e depois sobe até 90 °C."
+  }
+ ]
+}

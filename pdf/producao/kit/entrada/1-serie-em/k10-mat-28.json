@@ -1,0 +1,155 @@
+{
+ "id": "k10-mat-28",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 1ª série EM",
+ "titulo": "Probabilidade em etapas: árvores e independência",
+ "resumo": "Calcular probabilidades de experimentos sucessivos com árvores, com e sem reposição, e usá-las para decidir.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT312",
+  "EM13MAT106"
+ ],
+ "desenhos": {
+  "k10-mat-28-arvore": "<svg viewBox=\"0 0 486 264\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"482\" height=\"260\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"14\" y=\"122\" width=\"64\" height=\"34\" rx=\"10\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"46\" y=\"144\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">urna</text><line x1=\"78\" y1=\"139\" x2=\"160\" y2=\"80\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"112\" y=\"103.5\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">3/5</text><circle cx=\"176\" cy=\"80\" r=\"16\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"176\" y=\"85\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">V</text><line x1=\"192\" y1=\"80\" x2=\"270\" y2=\"52\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"228\" y=\"60\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2/4</text><circle cx=\"286\" cy=\"52\" r=\"16\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"286\" y=\"57\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">V</text><text x=\"312\" y=\"57\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">VV: 3/5 · 2/4 = 6/20</text><line x1=\"192\" y1=\"80\" x2=\"270\" y2=\"108\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"228\" y=\"104\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2/4</text><circle cx=\"286\" cy=\"108\" r=\"16\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"286\" y=\"113\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A</text><text x=\"312\" y=\"113\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">VA: 3/5 · 2/4 = 6/20</text><line x1=\"78\" y1=\"139\" x2=\"160\" y2=\"200\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"112\" y=\"179.5\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2/5</text><circle cx=\"176\" cy=\"200\" r=\"16\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"176\" y=\"205\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A</text><line x1=\"192\" y1=\"200\" x2=\"270\" y2=\"172\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"228\" y=\"180\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">3/4</text><circle cx=\"286\" cy=\"172\" r=\"16\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"286\" y=\"177\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">V</text><text x=\"312\" y=\"177\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">AV: 2/5 · 3/4 = 6/20</text><line x1=\"192\" y1=\"200\" x2=\"270\" y2=\"228\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"228\" y=\"224\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1/4</text><circle cx=\"286\" cy=\"228\" r=\"16\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"286\" y=\"233\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A</text><text x=\"312\" y=\"233\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">AA: 2/5 · 1/4 = 2/20</text><text x=\"176\" y=\"22\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1ª retirada</text><text x=\"286\" y=\"22\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2ª retirada</text><text x=\"46\" y=\"176\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">3 V e 2 A</text><text x=\"46\" y=\"192\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">sem reposição</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando um experimento acontece em etapas, multiplicamos as probabilidades ao longo de cada caminho da árvore: P(A e B) = P(A) · P(B depois de A). Se uma etapa não muda a outra, os eventos são independentes, e P(A e B) = P(A) · P(B). Exemplo: lançando uma moeda e um dado, P(cara e 6) = 1/2 · 1/6 = 1/12. Para eventos que não acontecem juntos, somamos os caminhos. Numa retirada sem reposição, a urna muda e a segunda probabilidade também."
+  },
+  {
+   "t": "figura",
+   "nome": "k10-mat-28-arvore",
+   "legenda": "Urna com 3 bolas vermelhas (V) e 2 azuis (A): duas retiradas sem reposição.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lançando uma moeda e um dado, qual é a probabilidade de sair cara e o número 6?",
+   "alternativas": [
+    "1/8",
+    "1/12",
+    "2/3",
+    "1/6"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma moeda é lançada 3 vezes. Qual é a probabilidade de sair cara nas três?",
+   "linha": true,
+   "resposta": "1/8, pois 1/2 · 1/2 · 1/2 = 1/8."
+  },
+  {
+   "t": "questao",
+   "enunciado": "E qual é a probabilidade de sair pelo menos uma coroa nesses 3 lançamentos?",
+   "alternativas": [
+    "1/8",
+    "3/8",
+    "1/2",
+    "7/8"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na árvore da figura, qual é a probabilidade de a 1ª bola ser vermelha?",
+   "linha": true,
+   "resposta": "3/5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de saírem duas bolas vermelhas?",
+   "alternativas": [
+    "3/10",
+    "9/25",
+    "6/25",
+    "1/5"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de saírem duas bolas azuis?",
+   "linha": true,
+   "resposta": "1/10, pois 2/5 · 1/4 = 2/20."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de as duas bolas terem cores diferentes?",
+   "alternativas": [
+    "3/10",
+    "1/2",
+    "3/5",
+    "2/5"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a primeira bola fosse devolvida antes da segunda retirada (com reposição), qual seria a probabilidade de duas vermelhas?",
+   "linha": true,
+   "resposta": "9/25, pois 3/5 · 3/5 = 9/25."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que, com reposição, a segunda retirada tem a mesma probabilidade da primeira, e sem reposição não tem.",
+   "linhas": 3,
+   "resposta": "Com reposição, a urna volta a ter as mesmas 5 bolas, então as retiradas são independentes. Sem reposição, a urna fica com 4 bolas e a composição depende do que saiu antes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois eventos são independentes quando:",
+   "alternativas": [
+    "não podem acontecer juntos",
+    "a ocorrência de um não muda a probabilidade do outro",
+    "têm a mesma probabilidade",
+    "a soma das probabilidades é 1"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A previsão dá 30% de chance de chuva no sábado e 40% no domingo. Considerando os dias independentes, qual é a chance de chover nos dois dias?",
+   "linha": true,
+   "resposta": "12%, pois 0,3 · 0,4 = 0,12."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com os mesmos dados, qual é a chance de não chover em nenhum dos dois dias?",
+   "alternativas": [
+    "30%",
+    "58%",
+    "42%",
+    "12%"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "E a chance de chover em pelo menos um dos dias?",
+   "linha": true,
+   "resposta": "58%, pois 1 - 0,42 = 0,58."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma peça passa por duas máquinas. Cada uma erra em 2% das peças, de forma independente. Qual é a probabilidade de uma peça sair sem nenhum erro?",
+   "alternativas": [
+    "98%",
+    "96,04%",
+    "4%",
+    "99,96%"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No jogo A, você ganha se sair 6 num dado. No jogo B, ganha se saírem duas caras em duas moedas. Qual jogo dá mais chance de ganhar? Justifique com as probabilidades.",
+   "linhas": 3,
+   "resposta": "O jogo B. P(A) = 1/6, cerca de 16,7%. P(B) = 1/2 · 1/2 = 1/4 = 25%."
+  }
+ ]
+}

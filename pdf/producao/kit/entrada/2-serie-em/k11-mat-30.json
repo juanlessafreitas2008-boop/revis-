@@ -1,0 +1,167 @@
+{
+ "id": "k11-mat-30",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Polígonos regulares: perímetro e área em função do lado",
+ "resumo": "Escrever o perímetro e a área de polígonos regulares em função do lado e comparar a reta com a parábola.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT506",
+  "EM13MAT307"
+ ],
+ "desenhos": {
+  "k11-mat-30-hexagono": "<svg viewBox=\"0 0 340 196\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"192\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"110,100 182,100 146,162.4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"110,100 146,162.4 74,162.4\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"110,100 74,162.4 38,100\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"110,100 38,100 74,37.6\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"110,100 74,37.6 146,37.6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"110,100 146,37.6 182,100\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"110\" y=\"29.6\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">ℓ</text><text x=\"140\" y=\"94\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">ℓ</text><rect x=\"206\" y=\"42\" width=\"120\" height=\"116\" rx=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"266\" y=\"64\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">hexágono =</text><text x=\"266\" y=\"82\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">6 triângulos</text><text x=\"266\" y=\"100\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">equiláteros</text><text x=\"266\" y=\"126\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A = 6 · ℓ²√3 / 4</text><text x=\"266\" y=\"144\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">= 3ℓ²√3 / 2</text></svg>",
+  "k11-mat-30-grafico": "<svg viewBox=\"0 0 340 240\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"236\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"185\" y=\"22\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Quadrado de lado ℓ: perímetro e área</text><line x1=\"44\" y1=\"214\" x2=\"274\" y2=\"214\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"218\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">0</text><line x1=\"44\" y1=\"184\" x2=\"274\" y2=\"184\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"188\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">4</text><line x1=\"44\" y1=\"154\" x2=\"274\" y2=\"154\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"158\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">8</text><line x1=\"44\" y1=\"124\" x2=\"274\" y2=\"124\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"128\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">12</text><line x1=\"44\" y1=\"94\" x2=\"274\" y2=\"94\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"98\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">16</text><line x1=\"44\" y1=\"64\" x2=\"274\" y2=\"64\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"68\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">20</text><line x1=\"44\" y1=\"34\" x2=\"274\" y2=\"34\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"36\" y=\"38\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">24</text><line x1=\"44\" y1=\"214\" x2=\"44\" y2=\"34\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"44\" y=\"230\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">0</text><line x1=\"90\" y1=\"214\" x2=\"90\" y2=\"34\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"90\" y=\"230\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">1</text><line x1=\"136\" y1=\"214\" x2=\"136\" y2=\"34\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"136\" y=\"230\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">2</text><line x1=\"182\" y1=\"214\" x2=\"182\" y2=\"34\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"182\" y=\"230\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">3</text><line x1=\"228\" y1=\"214\" x2=\"228\" y2=\"34\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"228\" y=\"230\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">4</text><line x1=\"274\" y1=\"214\" x2=\"274\" y2=\"34\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"274\" y=\"230\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">5</text><line x1=\"44\" y1=\"214\" x2=\"282\" y2=\"214\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"44\" y1=\"214\" x2=\"44\" y2=\"26\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"288\" y=\"230\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">ℓ</text><path d=\"M44 214L274 64.0\" fill=\"none\" stroke=\"#2f6fbf\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"44 214 48.6 213.9 53.2 213.7 57.8 213.3 62.4 212.8 67 212.1 71.6 211.3 76.2 210.3 80.8 209.2 85.4 207.9 90 206.5 94.6 204.9 99.2 203.2 103.8 201.3 108.4 199.3 113 197.1 117.6 194.8 122.2 192.3 126.8 189.7 131.4 186.9 136 184 140.6 180.9 145.2 177.7 149.8 174.3 154.4 170.8 159 167.1 163.6 163.3 168.2 159.3 172.8 155.2 177.4 150.9 182 146.5 186.6 141.9 191.2 137.2 195.8 132.3 200.4 127.3 205 122.1 209.6 116.8 214.2 111.3 218.8 105.7 223.4 99.9 228 94 232.6 87.9 237.2 81.7 241.8 75.3 246.4 68.8 251 62.1 255.6 55.3 260.2 48.3 264.8 41.2 269.4 33.9\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"228\" cy=\"94\" r=\"5\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"280\" y=\"68\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#2f6fbf\" font-weight=\"bold\">P = 4ℓ</text><text x=\"246.4\" y=\"49\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#c2456a\" font-weight=\"bold\">A = ℓ²</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Num polígono regular de n lados, todos de medida ℓ, o perímetro é P = n · ℓ: uma função linear do lado, cujo gráfico é uma reta. A área é sempre um número fixo vezes ℓ²: uma função quadrática, cujo gráfico é um pedaço de parábola. No quadrado, A = ℓ²; no triângulo equilátero, A = ℓ²√3 / 4; no hexágono regular, que é formado por 6 triângulos equiláteros, A = 3ℓ²√3 / 2. Exemplo: um hexágono de lado 2 cm tem P = 12 cm e A = 6√3 ≈ 10,4 cm²."
+  },
+  {
+   "t": "figura",
+   "nome": "k11-mat-30-hexagono",
+   "legenda": "O hexágono regular dividido em 6 triângulos equiláteros de lado ℓ.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o perímetro de um pentágono regular de lado 7 cm?",
+   "linha": true,
+   "resposta": "35 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área de um quadrado de lado 5 cm?",
+   "alternativas": [
+    "10 cm²",
+    "20 cm²",
+    "25 cm²",
+    "50 cm²"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o lado de um quadrado dobra, o que acontece com o perímetro e com a área?",
+   "alternativas": [
+    "Os dois dobram",
+    "O perímetro dobra e a área fica 4 vezes maior",
+    "O perímetro fica 4 vezes maior e a área dobra",
+    "Os dois ficam 4 vezes maiores"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área de um hexágono regular de lado 4 cm? (Use √3 ≈ 1,73.)",
+   "alternativas": [
+    "24 cm²",
+    "cerca de 27,7 cm²",
+    "cerca de 41,6 cm²",
+    "cerca de 83,1 cm²"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a área de um triângulo equilátero de lado 6 cm. Deixe a resposta com √3.",
+   "linha": true,
+   "resposta": "9√3 cm² (36√3 / 4), cerca de 15,6 cm²"
+  },
+  {
+   "t": "figura",
+   "nome": "k11-mat-30-grafico",
+   "legenda": "Gráfico do perímetro (reta azul) e da área (curva vermelha) de um quadrado em função do lado ℓ, em cm e cm².",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo gráfico, para qual medida de lado o número que dá o perímetro é igual ao número que dá a área?",
+   "alternativas": [
+    "ℓ = 1",
+    "ℓ = 2",
+    "ℓ = 4",
+    "ℓ = 5"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo gráfico, para lados entre 0 e 4, qual número é maior: o do perímetro ou o da área?",
+   "linha": true,
+   "resposta": "O do perímetro (a reta fica acima da curva)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No hexágono regular, a função P(ℓ) = 6ℓ é:",
+   "alternativas": [
+    "quadrática, com gráfico em parábola",
+    "linear, e o perímetro é proporcional ao lado",
+    "exponencial",
+    "constante"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Já a área do hexágono, A(ℓ) = 3ℓ²√3 / 2, tem como gráfico:",
+   "alternativas": [
+    "uma reta que passa pela origem",
+    "uma reta horizontal",
+    "um pedaço de parábola",
+    "uma circunferência"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os quadrados de lado 1, 2, 3 e 4 cm têm áreas 1, 4, 9 e 16 cm². Calcule quanto a área aumenta de um para o outro e explique por que a área não é uma função linear do lado.",
+   "linhas": 3,
+   "resposta": "Os aumentos são 3, 5 e 7 cm². Como os aumentos não são iguais para o mesmo aumento do lado, o crescimento não é constante, e a função não é linear (é quadrática)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O tampo de uma mesa é um hexágono regular de lado 50 cm. Qual é a sua área, aproximadamente?",
+   "alternativas": [
+    "0,25 m²",
+    "0,43 m²",
+    "0,65 m²",
+    "1,30 m²"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma cerca tem a forma de um octógono regular com perímetro de 48 m. Quanto mede cada lado?",
+   "linha": true,
+   "resposta": "6 m"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo equilátero, um quadrado e um hexágono regular têm o mesmo perímetro, 24 cm. Qual deles tem a maior área?",
+   "alternativas": [
+    "O triângulo",
+    "O quadrado",
+    "O hexágono",
+    "Todos têm a mesma área"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas vezes a área de um hexágono regular é maior que a área de um triângulo equilátero de mesmo lado?",
+   "linha": true,
+   "resposta": "6 vezes"
+  },
+  {
+   "t": "questao",
+   "enunciado": "O lado de um quadrado aumenta 10%. De quantos por cento aumenta a área?",
+   "linha": true,
+   "resposta": "21% (1,1² = 1,21)"
+  }
+ ]
+}

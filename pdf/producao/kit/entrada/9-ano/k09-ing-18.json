@@ -1,0 +1,185 @@
+{
+ "id": "k09-ing-18",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Inglês",
+ "faixa": "Inglês · 9º ano",
+ "titulo": "Peer feedback: comentando o texto do colega com respeito",
+ "resumo": "Ler o texto de um colega e comentários sobre ele em inglês, reconhecer um feedback respeitoso e útil e escrever o próprio comentário.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09LI09",
+  "EF09LI10"
+ ],
+ "desenhos": {
+  "k09-ing-18-sanduiche": "<svg viewBox=\"0 0 460 236\"><rect x=\"2\" y=\"2\" width=\"456\" height=\"232\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"230\" y=\"24\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">The feedback sandwich</text><rect x=\"30\" y=\"44\" width=\"160\" height=\"48\" rx=\"24\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"110\" y=\"74\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">POSITIVE</text><text x=\"206\" y=\"74\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">I really liked your example about...</text><rect x=\"30\" y=\"106\" width=\"160\" height=\"48\" rx=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"110\" y=\"136\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">SUGGESTION</text><text x=\"206\" y=\"136\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">One thing you could improve is...</text><rect x=\"30\" y=\"168\" width=\"160\" height=\"48\" rx=\"24\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"110\" y=\"198\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">POSITIVE</text><text x=\"206\" y=\"198\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">Overall, your text is clear and...</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Dar feedback (retorno) sobre o texto de um colega ajuda os dois a aprender. Um bom feedback é respeitoso, específico e útil: fala do texto, e não da pessoa, e sugere como melhorar. Uma técnica simples é o \"sanduíche\": começar com um ponto positivo, dar uma sugestão e terminar com outro ponto positivo. Exemplo: \"I really liked your title. One thing you could improve is adding an example in paragraph two. Overall, your opinion is very clear.\""
+  },
+  {
+   "t": "texto",
+   "titulo": "Sofia's paragraph",
+   "paragrafos": [
+    "I think our city should have more bike lanes. First, bikes do not pollute the air. Second, cycling is good exercise and helps people stay healthy. Also, bike lanes make cycling safer for students who ride to school. In conclusion, more bike lanes would make our city better for everyone."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Comments from classmates",
+   "cab": [
+    "Classmate",
+    "Comment"
+   ],
+   "linhas": [
+    [
+     "Tom",
+     "Boring. I don't like bikes."
+    ],
+    [
+     "Ana",
+     "I really liked how you organized your ideas with \"First\" and \"Second\". One thing you could improve is giving an example of a dangerous street. Overall, your argument is convincing!"
+    ],
+    [
+     "Leo",
+     "Nice."
+    ]
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k09-ing-18-sanduiche",
+   "legenda": "Esquema do \"feedback sandwich\", com frases úteis em inglês.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a opinião de Sofia no parágrafo?",
+   "alternativas": [
+    "A cidade deve ter mais ciclovias",
+    "A cidade deve proibir bicicletas",
+    "Os alunos devem ir de carro à escola",
+    "A cidade precisa de mais estacionamentos"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite, em português, dois argumentos que Sofia usa.",
+   "linha": true,
+   "resposta": "Dois entre: bicicletas não poluem o ar; pedalar é um bom exercício e ajuda a ter saúde; ciclovias deixam o trajeto mais seguro para estudantes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que palavra Sofia usa para introduzir a conclusão?",
+   "alternativas": [
+    "First",
+    "Also",
+    "In conclusion",
+    "Second"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual comentário segue a técnica do \"feedback sandwich\"?",
+   "alternativas": [
+    "O de Tom",
+    "O de Leo",
+    "Nenhum deles",
+    "O de Ana"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o comentário de Tom não é um bom feedback?",
+   "linhas": 2,
+   "resposta": "Porque é desrespeitoso, fala do gosto pessoal dele e não do texto, e não ajuda Sofia a melhorar."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O comentário de Leo (\"Nice.\") é educado, mas pouco útil. Por quê?",
+   "linhas": 2,
+   "resposta": "Porque é muito vago: não diz o que estava bom nem o que poderia melhorar."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que sugestão Ana dá para melhorar o texto? Responda em português.",
+   "linha": true,
+   "resposta": "Dar um exemplo de uma rua perigosa."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe o sanduíche. Em que parte entra a sugestão de melhoria?",
+   "alternativas": [
+    "No começo",
+    "No meio, entre dois pontos positivos",
+    "No final",
+    "Ela não deve aparecer"
+   ],
+   "correta": 1,
+   "fig": "k09-ing-18-sanduiche"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A frase \"One thing you could improve is...\" serve para:",
+   "alternativas": [
+    "elogiar",
+    "sugerir uma melhoria com gentileza",
+    "mudar de assunto",
+    "concordar"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas frases é um feedback específico?",
+   "alternativas": [
+    "Good job.",
+    "I like it.",
+    "Your second argument about health is strong.",
+    "OK."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual frase é a forma mais educada de sugerir uma mudança?",
+   "alternativas": [
+    "Change this now.",
+    "Have you thought about adding a title?",
+    "This is wrong.",
+    "Your text is bad."
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Traduza: \"Overall, your argument is convincing.\"",
+   "linha": true,
+   "resposta": "No geral, seu argumento é convincente."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sofia quer mais um argumento a favor das ciclovias. Escreva uma frase em inglês com um novo argumento, começando com \"Besides,\".",
+   "linhas": 2,
+   "resposta": "Sugestão: \"Besides, bikes are cheaper than cars and buses.\" ou \"Besides, fewer cars means less traffic.\""
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva, em inglês, um comentário no estilo \"feedback sandwich\" para o parágrafo de Sofia, diferente do de Ana.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: \"Your topic is very important. Maybe you could add a sentence about traffic. I really liked your conclusion.\""
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que receber críticas com respeito e ouvir pontos de vista diferentes ajuda a melhorar nossos textos?",
+   "linhas": 3,
+   "resposta": "Porque outras pessoas percebem coisas que não vemos, como ideias pouco claras ou falta de exemplos. Com respeito, a crítica vira ajuda, e não ofensa."
+  }
+ ]
+}

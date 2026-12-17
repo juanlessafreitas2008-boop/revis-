@@ -1,0 +1,156 @@
+{
+ "id": "k09-mat-34",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Medindo alturas inacessíveis com semelhança",
+ "resumo": "Usar semelhança de triângulos para medir alturas com sombras, espelhos e ângulos, e reconhecer quando dois triângulos são semelhantes.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09MA12",
+  "EF09MA14"
+ ],
+ "desenhos": {
+  "k09-mat-34-sombras": "<svg viewBox=\"0 0 460 280\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"456\" height=\"276\" rx=\"14\" fill=\"#fff8ef\"/><circle cx=\"40\" cy=\"40\" r=\"18\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"64\" y1=\"40\" x2=\"72\" y2=\"40\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"57\" y1=\"57\" x2=\"62.6\" y2=\"62.6\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"64\" x2=\"40\" y2=\"72\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"23\" y1=\"57\" x2=\"17.4\" y2=\"62.6\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"16\" y1=\"40\" x2=\"8\" y2=\"40\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"23\" y1=\"23\" x2=\"17.4\" y2=\"17.4\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"16\" x2=\"40\" y2=\"8\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"57\" y1=\"23\" x2=\"62.6\" y2=\"17.4\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"110,240 286,240 110,108\" fill=\"#fde9c4\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><rect x=\"102\" y=\"170\" width=\"16\" height=\"70\" rx=\"3\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"110\" cy=\"148\" r=\"40\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"110\" y1=\"108\" x2=\"286\" y2=\"240\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-dasharray=\"7 5\"/><line x1=\"56\" y1=\"240\" x2=\"56\" y2=\"108\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"108\" x2=\"62\" y2=\"108\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"108\" x2=\"106\" y2=\"108\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"3 4\"/><text x=\"48\" y=\"174\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\" font-style=\"italic\">h</text><text x=\"198\" y=\"262\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">sombra: 12 m</text><polygon points=\"350,240 430,240 350,180\" fill=\"#fde9c4\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><line x1=\"350\" y1=\"240\" x2=\"350\" y2=\"180\" stroke=\"#16213f\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"350\" y1=\"180\" x2=\"430\" y2=\"240\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-dasharray=\"7 5\"/><text x=\"342\" y=\"215\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">1,5 m</text><text x=\"390\" y=\"262\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2 m</text><line x1=\"16\" y1=\"240\" x2=\"444\" y2=\"240\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"390\" y=\"110\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-style=\"italic\">raios de sol</text><text x=\"390\" y=\"125\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-style=\"italic\">paralelos</text></svg>",
+  "k09-mat-34-espelho": "<svg viewBox=\"0 0 460 300\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"456\" height=\"296\" rx=\"14\" fill=\"#fff8ef\"/><line x1=\"16\" y1=\"250\" x2=\"444\" y2=\"250\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"370\" y=\"42\" width=\"60\" height=\"208\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"380\" y=\"58\" width=\"16\" height=\"20\" rx=\"3\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"404\" y=\"58\" width=\"16\" height=\"20\" rx=\"3\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"380\" y=\"96\" width=\"16\" height=\"20\" rx=\"3\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"404\" y=\"96\" width=\"16\" height=\"20\" rx=\"3\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"380\" y=\"134\" width=\"16\" height=\"20\" rx=\"3\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"404\" y=\"134\" width=\"16\" height=\"20\" rx=\"3\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"380\" y=\"172\" width=\"16\" height=\"20\" rx=\"3\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"404\" y=\"172\" width=\"16\" height=\"20\" rx=\"3\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"380\" y=\"210\" width=\"16\" height=\"20\" rx=\"3\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"404\" y=\"210\" width=\"16\" height=\"20\" rx=\"3\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"192\" r=\"9\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2.5\"/><line x1=\"50\" y1=\"202\" x2=\"50\" y2=\"232\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"232\" x2=\"43\" y2=\"250\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"232\" x2=\"57\" y2=\"250\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"96\" y=\"246\" width=\"28\" height=\"6\" rx=\"2\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2.5\"/><line x1=\"54\" y1=\"192\" x2=\"110\" y2=\"250\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><line x1=\"110\" y1=\"250\" x2=\"370\" y2=\"42\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><text x=\"110\" y=\"272\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-style=\"italic\">espelho</text><text x=\"80\" y=\"290\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2 m</text><text x=\"240\" y=\"290\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">15 m</text><line x1=\"50\" y1=\"278\" x2=\"370\" y2=\"278\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"272\" x2=\"50\" y2=\"284\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"110\" y1=\"272\" x2=\"110\" y2=\"284\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"370\" y1=\"272\" x2=\"370\" y2=\"284\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"36\" y=\"210\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">1,6 m</text><text x=\"440\" y=\"146\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\" font-style=\"italic\">h</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Dois triângulos são semelhantes quando têm os ângulos correspondentes iguais; então os lados correspondentes são proporcionais. Isso permite medir alturas que não alcançamos. Os raios de sol chegam praticamente paralelos, por isso, no mesmo instante, o objeto e a sua sombra formam triângulos semelhantes para todos os objetos. Exemplo: um bastão de 1,5 m faz sombra de 2 m, e uma árvore faz sombra de 12 m. Então h/12 = 1,5/2, e h = 12 · 1,5 ÷ 2 = 9 m."
+  },
+  {
+   "t": "figura",
+   "nome": "k09-mat-34-sombras",
+   "legenda": "A árvore, o bastão e as suas sombras formam triângulos semelhantes (desenho fora de escala).",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os dois triângulos do desenho são semelhantes?",
+   "alternativas": [
+    "Porque têm a mesma área",
+    "Porque têm um ângulo reto e o ângulo dos raios de sol é o mesmo nos dois",
+    "Porque a árvore é mais alta que o bastão",
+    "Porque as sombras têm a mesma medida"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a altura h da árvore?",
+   "linha": true,
+   "resposta": "9 m (h/12 = 1,5/2)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mesmo instante, um prédio faz uma sombra de 30 m. Qual é a altura dele?",
+   "linha": true,
+   "resposta": "22,5 m (30 · 1,5 ÷ 2)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao meio-dia, a sombra do bastão de 1,5 m mede 0,5 m e a da árvore mede 3 m. Calcule de novo a altura da árvore. O resultado combina com o anterior?",
+   "linha": true,
+   "resposta": "h = 3 · 1,5 ÷ 0,5 = 9 m. Sim, a altura é a mesma; só as sombras mudaram com a hora."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com o mesmo bastão (1,5 m e sombra de 2 m), qual seria a sombra de uma torre de 21 m, no mesmo instante?",
+   "linha": true,
+   "resposta": "28 m (21 · 2 ÷ 1,5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um poste de 6 m faz sombra de 4 m. No mesmo instante, qual é a sombra de uma pessoa de 1,8 m?",
+   "linha": true,
+   "resposta": "1,2 m (1,8 · 4 ÷ 6)."
+  },
+  {
+   "t": "figura",
+   "nome": "k09-mat-34-espelho",
+   "legenda": "Método do espelho: a pessoa vê o topo do prédio refletido em um espelho no chão (desenho fora de escala)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No método do espelho, os olhos da pessoa estão a 1,6 m do chão, ela está a 2 m do espelho, e o espelho está a 15 m do prédio. Qual é a altura do prédio?",
+   "alternativas": [
+    "10 m",
+    "18,75 m",
+    "16 m",
+    "12 m"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "No método do espelho, os triângulos são semelhantes porque:",
+   "alternativas": [
+    "o ângulo do raio que chega ao espelho é igual ao do raio que sai dele, e os dois triângulos têm um ângulo reto",
+    "o espelho fica no meio do caminho",
+    "a pessoa e o prédio têm a mesma altura",
+    "os dois triângulos têm um lado de 2 m"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma criança, com os olhos a 1,2 m do chão, quer ver o topo do mesmo prédio no espelho, que continua a 15 m dele. A que distância do espelho ela deve ficar?",
+   "linha": true,
+   "resposta": "1,5 m (1,2/d = 12/15, então d = 1,5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa, com os olhos a 1,5 m do chão, vê o topo de uma torre olhando para cima com um ângulo de 45°, a 20 m de distância da torre. Qual é a altura da torre?",
+   "alternativas": [
+    "20 m",
+    "18,5 m",
+    "21,5 m",
+    "30 m"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo de lados 3 cm, 4 cm e 5 cm é semelhante a outro cujo menor lado mede 9 cm. Quanto mede o maior lado do segundo?",
+   "alternativas": [
+    "11 cm",
+    "15 cm",
+    "12 cm",
+    "45 cm"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual informação, sozinha, NÃO garante que dois triângulos sejam semelhantes?",
+   "alternativas": [
+    "Dois ângulos de um iguais a dois ângulos do outro",
+    "Os três lados de um proporcionais aos três lados do outro",
+    "Dois lados proporcionais e o ângulo entre eles igual",
+    "Dois lados proporcionais, sem saber nada dos ângulos"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "No triângulo ABC, o segmento DE é paralelo a BC, com D em AB e E em AC. Se AD = 3 cm, AB = 9 cm e BC = 12 cm, quanto mede DE?",
+   "linha": true,
+   "resposta": "4 cm (os triângulos ADE e ABC são semelhantes com razão 3/9 = 1/3)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Conta-se que Tales de Mileto mediu a altura de uma pirâmide pela sombra. Se, em certo momento, a sombra de uma vara é igual à altura da vara, o que se pode concluir sobre a sombra da pirâmide nesse momento?",
+   "linhas": 3,
+   "resposta": "Que a altura da pirâmide é igual ao comprimento da sua sombra (medida a partir do centro da base), porque os triângulos são semelhantes e a razão altura/sombra é 1."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que as sombras do bastão e da árvore precisam ser medidas no mesmo instante.",
+   "linhas": 2,
+   "resposta": "Porque a posição do Sol muda ao longo do dia e o comprimento das sombras muda. Só no mesmo instante os raios têm a mesma inclinação e os triângulos são semelhantes."
+  }
+ ]
+}

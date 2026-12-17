@@ -1,0 +1,180 @@
+{
+ "id": "k11-geo-18",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Geografia",
+ "faixa": "Geografia · 2ª série EM",
+ "titulo": "Cartografia temática: como ler e fazer mapas",
+ "resumo": "Reconhecer os tipos de mapas temáticos, ler legendas, escalas e anamorfoses e avaliar criticamente as escolhas de quem faz um mapa.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13CHS106",
+  "EM13CHS103"
+ ],
+ "desenhos": {
+  "k11-geo-18-coropletico": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 210\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"206\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M20 20 L140 20 L130 100 L20 110 Z\" fill=\"#fdeee0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"70\" y=\"64\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">I</text><path d=\"M140 20 L250 20 L240 90 L130 100 Z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"188\" y=\"60\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">II</text><path d=\"M20 110 L130 100 L150 180 L20 190 Z\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"78\" y=\"150\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">III</text><path d=\"M130 100 L240 90 L250 170 L150 180 Z\" fill=\"#9e3d58\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"192\" y=\"140\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ffffff\" font-weight=\"bold\">IV</text><path d=\"M250 20 L250 170 L150 180 L240 90 Z\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"230\" y=\"120\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">V</text><text x=\"270\" y=\"32\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">Renda média por</text><text x=\"270\" y=\"46\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">habitante</text><rect x=\"270\" y=\"60\" width=\"22\" height=\"18\" rx=\"3\" fill=\"#fdeee0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"300\" y=\"74\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">muito baixa</text><rect x=\"270\" y=\"86\" width=\"22\" height=\"18\" rx=\"3\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"300\" y=\"100\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">baixa</text><rect x=\"270\" y=\"112\" width=\"22\" height=\"18\" rx=\"3\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"300\" y=\"126\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">média</text><rect x=\"270\" y=\"138\" width=\"22\" height=\"18\" rx=\"3\" fill=\"#9e3d58\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"300\" y=\"152\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">alta</text><text x=\"140\" y=\"204\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">Estado fictício (esquema)</text></svg>",
+  "k11-geo-18-anamorfose": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 200\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"196\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"100\" y=\"22\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">mapa comum (área)</text><text x=\"300\" y=\"22\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">anamorfose (população)</text><line x1=\"200\" y1=\"30\" x2=\"200\" y2=\"190\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"5 5\"/><rect x=\"30\" y=\"40\" width=\"70\" height=\"70\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"100\" y=\"40\" width=\"70\" height=\"70\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"30\" y=\"110\" width=\"70\" height=\"70\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"100\" y=\"110\" width=\"70\" height=\"70\" rx=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"65\" y=\"80\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">W</text><text x=\"135\" y=\"80\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">X</text><text x=\"65\" y=\"150\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Y</text><text x=\"135\" y=\"150\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Z</text><rect x=\"220\" y=\"36\" width=\"90\" height=\"90\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"310\" y=\"36\" width=\"45\" height=\"45\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"220\" y=\"126\" width=\"90\" height=\"45\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"310\" y=\"126\" width=\"45\" height=\"45\" rx=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"265\" y=\"86\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">W</text><text x=\"332\" y=\"64\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">X</text><text x=\"265\" y=\"154\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Y</text><text x=\"332\" y=\"154\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Z</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O mapa de base mostra os contornos e as localizações. O mapa temático acrescenta um tema: clima, população, renda, produção. A forma de representar depende do tipo de dado. Exemplo: para mostrar a renda média das regiões de um estado, usamos tons de uma mesma cor, do mais claro (menor valor) ao mais escuro (maior valor). Assim o leitor percebe a ordem sem precisar decorar a legenda."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Tipos de representação"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Que mapa usar",
+   "cab": [
+    "Tipo de dado",
+    "Como representar",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "Qualitativo (categorias)",
+     "Cores ou símbolos diferentes",
+     "Tipos de vegetação"
+    ],
+    [
+     "Ordenado (graus)",
+     "Tons de uma mesma cor (mapa coroplético)",
+     "Renda média por região"
+    ],
+    [
+     "Quantitativo (quantidades)",
+     "Símbolos proporcionais, como círculos",
+     "População das cidades"
+    ],
+    [
+     "Fluxos (movimentos)",
+     "Setas de espessura proporcional",
+     "Migrações, exportações"
+    ]
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k11-geo-18-coropletico",
+   "legenda": "Mapa coroplético de um estado fictício.",
+   "grande": true
+  },
+  {
+   "t": "texto",
+   "titulo": "Anamorfose e escala",
+   "paragrafos": [
+    "Na anamorfose, a área de cada lugar é deformada para ficar proporcional a um dado, como a população ou a riqueza. Um território pequeno e muito populoso aparece enorme; um grande e pouco povoado encolhe.",
+    "A escala indica quantas vezes o espaço real foi reduzido. Na escala 1 : 100 000, 1 cm no mapa equivale a 100 000 cm no real, ou seja, 1 km."
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k11-geo-18-anamorfose",
+   "legenda": "Quatro regiões fictícias de mesma área no mapa comum e na anamorfose de população.",
+   "grande": true
+  },
+  {
+   "t": "lista",
+   "titulo": "Elementos de um bom mapa",
+   "itens": [
+    "Título: o que, onde e quando.",
+    "Legenda: o significado das cores e dos símbolos.",
+    "Escala e orientação (rosa dos ventos ou seta do norte).",
+    "Fonte dos dados."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença entre um mapa de base e um mapa temático?",
+   "alternativas": [
+    "O temático acrescenta informações sobre um tema, como população ou clima",
+    "O de base sempre é colorido",
+    "O temático não tem legenda",
+    "Não há diferença"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mapa coroplético do estado fictício, qual região tem a renda média mais alta?",
+   "alternativas": [
+    "I",
+    "III",
+    "IV",
+    "V"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que, num mapa de dados ordenados como a renda, é melhor usar tons de uma mesma cor do que cores aleatórias?",
+   "linhas": 2,
+   "resposta": "Porque os tons do claro ao escuro mostram a ordem dos valores (menor para maior) de forma imediata; cores aleatórias dariam a ideia de categorias diferentes, sem ordem."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para mostrar a população de cada cidade de um estado, a representação mais adequada é:",
+   "alternativas": [
+    "cores diferentes sem ordem",
+    "círculos de tamanho proporcional à população",
+    "linhas tracejadas",
+    "apenas o nome das cidades"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um mapa com setas de espessuras diferentes saindo de um país para outros representa, provavelmente:",
+   "alternativas": [
+    "o relevo",
+    "os tipos de solo",
+    "fluxos, como exportações ou migrações",
+    "a temperatura média"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na anamorfose de população, qual região fictícia é a mais populosa?",
+   "alternativas": [
+    "W",
+    "X",
+    "Y",
+    "Z"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num mapa na escala 1 : 50 000, duas escolas estão a 4 cm de distância. Qual é a distância real?",
+   "linha": true,
+   "resposta": "200 000 cm = 2 km."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num mapa na escala 1 : 250 000, uma estrada mede 3 cm. Qual é o comprimento real?",
+   "alternativas": [
+    "750 m",
+    "7,5 km",
+    "75 km",
+    "25 km"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite três elementos que um mapa temático precisa ter para ser bem lido.",
+   "linha": true,
+   "resposta": "Três entre: título, legenda, escala, orientação e fonte dos dados."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um mapa publicado numa rede social pinta de vermelho forte as regiões com \"mais problemas\", mas não tem legenda nem fonte. Que cuidados um leitor crítico deve ter antes de confiar nele?",
+   "linhas": 3,
+   "resposta": "Verificar de onde vêm os dados (fonte), o que exatamente foi medido e em que período, o que cada cor significa e se a escolha das cores não exagera diferenças; sem legenda e fonte, o mapa não é confiável."
+  }
+ ]
+}

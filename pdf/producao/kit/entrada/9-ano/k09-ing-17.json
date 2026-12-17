@@ -1,0 +1,163 @@
+{
+ "id": "k09-ing-17",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Inglês",
+ "faixa": "Inglês · 9º ano",
+ "titulo": "Who am I? Identidades em um mundo conectado",
+ "resumo": "Ler apresentações de jovens de vários países em um fórum em inglês e refletir sobre identidade, diversidade e comunicação intercultural.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09LI19"
+ ],
+ "desenhos": {
+  "k09-ing-17-mapa": "<svg viewBox=\"0 0 460 274\"><rect x=\"2\" y=\"2\" width=\"456\" height=\"270\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"230\" y=\"24\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Identity map</text><line x1=\"230\" y1=\"130\" x2=\"230\" y2=\"236\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"230\" y1=\"130\" x2=\"380\" y2=\"190\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"230\" y1=\"130\" x2=\"80\" y2=\"190\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"230\" y1=\"130\" x2=\"370\" y2=\"62\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"230\" y1=\"130\" x2=\"90\" y2=\"62\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"230\" cy=\"130\" r=\"44\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"230\" y=\"126\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Amara</text><text x=\"230\" y=\"142\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">(Lagos)</text><ellipse cx=\"90\" cy=\"62\" rx=\"70\" ry=\"28\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"90\" y=\"59\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">languages:</text><text x=\"90\" y=\"75\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Yoruba, English</text><ellipse cx=\"370\" cy=\"62\" rx=\"70\" ry=\"28\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"370\" y=\"59\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">food:</text><text x=\"370\" y=\"75\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">jollof rice</text><ellipse cx=\"80\" cy=\"190\" rx=\"70\" ry=\"28\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"80\" y=\"187\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">hobby:</text><text x=\"80\" y=\"203\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">coding</text><ellipse cx=\"380\" cy=\"190\" rx=\"70\" ry=\"28\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"380\" y=\"187\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">dream:</text><text x=\"380\" y=\"203\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">engineer</text><ellipse cx=\"230\" cy=\"236\" rx=\"70\" ry=\"28\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"230\" y=\"233\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">family:</text><text x=\"230\" y=\"249\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">big and loud</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Nossa identidade (identity) é formada por muitas coisas: as línguas que falamos, a família, a comida, a música, os sonhos. Em um mundo conectado, o inglês permite conversar com jovens de outros países, e essa troca (intercultural communication) funciona melhor quando perguntamos em vez de supor e evitamos estereótipos, que são ideias prontas e generalizadas sobre um grupo. Exemplo: \"Are you from Nigeria? What languages do you speak?\" é melhor do que \"Everybody in Africa speaks the same language\", que é falso."
+  },
+  {
+   "t": "texto",
+   "titulo": "Global Teens Forum: introduce yourself!",
+   "paragrafos": [
+    "Amara, 15: Hi! I live in Lagos, Nigeria. At home, I speak Yoruba with my grandmother, and at school I speak English. I love jollof rice, and I am learning to code because I want to be an engineer. My family is big and loud, and I am proud of it!",
+    "Lucas, 14: Hello from Salvador, Brazil! My first language is Portuguese, and I am learning English to talk to people from other countries. I practice capoeira twice a week. Some people think all Brazilians play football well. Not true. I am terrible at football!",
+    "Priya, 15: Hi, everyone! I am from Pune, in India. I speak Marathi with my family and Hindi and English at school. In India, there are many languages, so speaking more than one is normal for me. I love dancing and science fiction books."
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k09-ing-17-mapa",
+   "legenda": "Mapa de identidade feito por Amara para se apresentar no fórum.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Onde Amara mora?",
+   "alternativas": [
+    "Em Salvador",
+    "Em Pune",
+    "Em Lagos, na Nigéria",
+    "Em Londres"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que línguas Amara fala? Em que situação ela usa cada uma?",
+   "linha": true,
+   "resposta": "Iorubá (Yoruba), com a avó em casa, e inglês, na escola."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que Amara está aprendendo a programar (to code)?",
+   "alternativas": [
+    "Porque quer ser engenheira",
+    "Porque a avó pediu",
+    "Porque não gosta de escola",
+    "Porque quer ser cozinheira"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe o mapa de identidade. Qual informação NÃO aparece nele?",
+   "alternativas": [
+    "As línguas de Amara",
+    "O sonho de Amara",
+    "A comida preferida de Amara",
+    "O esporte preferido de Amara"
+   ],
+   "correta": 3,
+   "fig": "k09-ing-17-mapa"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a primeira língua de Lucas e por que ele aprende inglês?",
+   "linha": true,
+   "resposta": "Português; ele aprende inglês para conversar com pessoas de outros países."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que estereótipo Lucas contesta em sua apresentação?",
+   "alternativas": [
+    "Que todos os brasileiros jogam futebol bem",
+    "Que os brasileiros não gostam de música",
+    "Que a capoeira é um esporte novo",
+    "Que Salvador fica no Sul"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na frase \"I am terrible at football\", Lucas quer dizer que:",
+   "alternativas": [
+    "joga futebol muito bem",
+    "joga futebol muito mal",
+    "nunca viu um jogo",
+    "é técnico de futebol"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas línguas Priya fala? Quais?",
+   "linha": true,
+   "resposta": "Três: marati (Marathi), híndi (Hindi) e inglês."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Priya diz que falar mais de uma língua é normal para ela. O que, no texto, explica isso?",
+   "linhas": 2,
+   "resposta": "Ela diz que na Índia há muitas línguas: ela fala marati em casa e híndi e inglês na escola."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A palavra \"proud\", em \"I am proud of it\", significa:",
+   "alternativas": [
+    "triste",
+    "orgulhoso(a)",
+    "cansado(a)",
+    "preocupado(a)"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que os três jovens têm em comum?",
+   "alternativas": [
+    "Moram no mesmo país",
+    "Falam mais de uma língua e usam o inglês para se comunicar no fórum",
+    "Têm a mesma comida favorita",
+    "Praticam capoeira"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual pergunta mostra boa comunicação intercultural?",
+   "alternativas": [
+    "Why is your country so strange?",
+    "Do you live in a tree?",
+    "What is a typical day like in your city?",
+    "Everybody there is poor, right?"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que estereótipos atrapalham a comunicação entre pessoas de culturas diferentes?",
+   "linhas": 3,
+   "resposta": "Porque generalizam e reduzem as pessoas a uma ideia pronta, muitas vezes falsa ou ofensiva, impedindo de conhecer quem a pessoa realmente é."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva, em inglês, uma apresentação de três frases para o fórum: onde você mora, que línguas fala e uma coisa de que você gosta.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: \"Hi! I live in Recife, Brazil. I speak Portuguese and a little English. I love reading comics.\""
+  }
+ ]
+}

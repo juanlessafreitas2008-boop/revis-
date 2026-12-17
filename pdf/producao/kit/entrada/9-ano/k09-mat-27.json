@@ -1,0 +1,176 @@
+{
+ "id": "k09-mat-27",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Pesquisa amostral: do planejamento ao relatório",
+ "resumo": "Planejar uma pesquisa amostral, escolher a amostra sem viés, analisar os resultados e saber o que vai no relatório.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EF09MA23"
+ ],
+ "desenhos": {
+  "k09-mat-27-amostra": "<svg viewBox=\"0 0 476 256\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"472\" height=\"252\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"16\" y=\"30\" width=\"250\" height=\"190\" rx=\"16\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"141\" y=\"22\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">População: 600 alunos</text><g fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"><circle cx=\"38\" cy=\"52\" r=\"8\"/><circle cx=\"84\" cy=\"52\" r=\"8\"/><circle cx=\"199\" cy=\"52\" r=\"8\"/><circle cx=\"222\" cy=\"52\" r=\"8\"/><circle cx=\"245\" cy=\"52\" r=\"8\"/><circle cx=\"38\" cy=\"81\" r=\"8\"/><circle cx=\"61\" cy=\"81\" r=\"8\"/><circle cx=\"84\" cy=\"81\" r=\"8\"/><circle cx=\"107\" cy=\"81\" r=\"8\"/><circle cx=\"176\" cy=\"81\" r=\"8\"/><circle cx=\"222\" cy=\"81\" r=\"8\"/><circle cx=\"38\" cy=\"110\" r=\"8\"/><circle cx=\"84\" cy=\"110\" r=\"8\"/><circle cx=\"222\" cy=\"110\" r=\"8\"/><circle cx=\"245\" cy=\"110\" r=\"8\"/><circle cx=\"130\" cy=\"139\" r=\"8\"/><circle cx=\"153\" cy=\"139\" r=\"8\"/><circle cx=\"38\" cy=\"168\" r=\"8\"/><circle cx=\"84\" cy=\"168\" r=\"8\"/><circle cx=\"107\" cy=\"168\" r=\"8\"/><circle cx=\"130\" cy=\"168\" r=\"8\"/><circle cx=\"153\" cy=\"168\" r=\"8\"/><circle cx=\"176\" cy=\"168\" r=\"8\"/><circle cx=\"38\" cy=\"197\" r=\"8\"/><circle cx=\"61\" cy=\"197\" r=\"8\"/><circle cx=\"130\" cy=\"197\" r=\"8\"/><circle cx=\"153\" cy=\"197\" r=\"8\"/><circle cx=\"199\" cy=\"197\" r=\"8\"/><circle cx=\"222\" cy=\"197\" r=\"8\"/><circle cx=\"245\" cy=\"197\" r=\"8\"/></g><g fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"><circle cx=\"61\" cy=\"52\" r=\"8\"/><circle cx=\"107\" cy=\"52\" r=\"8\"/><circle cx=\"176\" cy=\"52\" r=\"8\"/><circle cx=\"199\" cy=\"81\" r=\"8\"/><circle cx=\"245\" cy=\"81\" r=\"8\"/><circle cx=\"61\" cy=\"110\" r=\"8\"/><circle cx=\"107\" cy=\"110\" r=\"8\"/><circle cx=\"130\" cy=\"110\" r=\"8\"/><circle cx=\"199\" cy=\"110\" r=\"8\"/><circle cx=\"38\" cy=\"139\" r=\"8\"/><circle cx=\"61\" cy=\"139\" r=\"8\"/><circle cx=\"107\" cy=\"139\" r=\"8\"/><circle cx=\"176\" cy=\"139\" r=\"8\"/><circle cx=\"199\" cy=\"139\" r=\"8\"/><circle cx=\"222\" cy=\"139\" r=\"8\"/><circle cx=\"245\" cy=\"139\" r=\"8\"/><circle cx=\"199\" cy=\"168\" r=\"8\"/><circle cx=\"245\" cy=\"168\" r=\"8\"/><circle cx=\"84\" cy=\"197\" r=\"8\"/><circle cx=\"176\" cy=\"197\" r=\"8\"/></g><g fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"><circle cx=\"130\" cy=\"52\" r=\"8\"/><circle cx=\"153\" cy=\"52\" r=\"8\"/><circle cx=\"130\" cy=\"81\" r=\"8\"/><circle cx=\"153\" cy=\"81\" r=\"8\"/><circle cx=\"153\" cy=\"110\" r=\"8\"/><circle cx=\"176\" cy=\"110\" r=\"8\"/><circle cx=\"84\" cy=\"139\" r=\"8\"/><circle cx=\"61\" cy=\"168\" r=\"8\"/><circle cx=\"222\" cy=\"168\" r=\"8\"/><circle cx=\"107\" cy=\"197\" r=\"8\"/></g><text x=\"141\" y=\"238\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-style=\"italic\">cada bolinha = 10 alunos</text><line x1=\"274\" y1=\"125\" x2=\"322\" y2=\"125\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"322,125 314.8,128.5 314.8,121.5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"298\" y=\"112\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-style=\"italic\">sorteio</text><rect x=\"330\" y=\"60\" width=\"130\" height=\"130\" rx=\"16\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"395\" y=\"52\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Amostra: 60</text><circle cx=\"362\" cy=\"100\" r=\"11\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><circle cx=\"395\" cy=\"100\" r=\"11\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><circle cx=\"428\" cy=\"100\" r=\"11\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><circle cx=\"362\" cy=\"140\" r=\"11\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2.5\"/><circle cx=\"395\" cy=\"140\" r=\"11\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2.5\"/><circle cx=\"428\" cy=\"140\" r=\"11\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"395\" y=\"208\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-style=\"italic\">cada bolinha = 10</text><circle cx=\"318\" cy=\"238\" r=\"7\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"328\" y=\"243\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">manhã</text><circle cx=\"374\" cy=\"238\" r=\"7\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"384\" y=\"243\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">tarde</text><circle cx=\"430\" cy=\"238\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"440\" y=\"243\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">noite</text></svg>",
+  "k09-mat-27-grafico": "<svg viewBox=\"0 0 460 250\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"456\" height=\"246\" rx=\"14\" fill=\"#fff8ef\"/><line x1=\"60\" y1=\"220\" x2=\"440\" y2=\"220\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 4\"/><text x=\"50\" y=\"224\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">0</text><line x1=\"60\" y1=\"181\" x2=\"440\" y2=\"181\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 4\"/><text x=\"50\" y=\"185\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">6</text><line x1=\"60\" y1=\"142\" x2=\"440\" y2=\"142\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 4\"/><text x=\"50\" y=\"146\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">12</text><line x1=\"60\" y1=\"103\" x2=\"440\" y2=\"103\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 4\"/><text x=\"50\" y=\"107\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">18</text><line x1=\"60\" y1=\"64\" x2=\"440\" y2=\"64\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 4\"/><text x=\"50\" y=\"68\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">24</text><rect x=\"78\" y=\"64\" width=\"50\" height=\"156\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"103\" y=\"56\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">24</text><text x=\"103\" y=\"240\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">a pé</text><rect x=\"153\" y=\"103\" width=\"50\" height=\"117\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"178\" y=\"95\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">18</text><text x=\"178\" y=\"240\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">ônibus</text><rect x=\"228\" y=\"161.5\" width=\"50\" height=\"58.5\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"253\" y=\"153.5\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">9</text><text x=\"253\" y=\"240\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">bicicleta</text><rect x=\"303\" y=\"181\" width=\"50\" height=\"39\" rx=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"328\" y=\"173\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">6</text><text x=\"328\" y=\"240\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">carro</text><rect x=\"378\" y=\"200.5\" width=\"50\" height=\"19.5\" rx=\"4\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"403\" y=\"192.5\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">3</text><text x=\"403\" y=\"240\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">outros</text><line x1=\"60\" y1=\"220\" x2=\"440\" y2=\"220\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"220\" x2=\"60\" y2=\"52\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"250\" y=\"26\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Como você chega à escola? (amostra de 60 alunos)</text><text x=\"66\" y=\"46\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-style=\"italic\">nº de alunos</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Em uma pesquisa, a população é o grupo inteiro sobre o qual queremos saber algo, e a amostra é a parte desse grupo que realmente responde. Exemplo: uma escola inventada tem 600 alunos e quer saber como eles chegam à escola. Em vez de entrevistar todos, sorteia 60 alunos, isto é, 10% da população. Se a amostra for bem escolhida, o resultado dela representa bem a população: se 40% da amostra vem a pé, estimamos que cerca de 40% de 600, ou 240 alunos, vêm a pé."
+  },
+  {
+   "t": "figura",
+   "nome": "k09-mat-27-amostra",
+   "legenda": "A amostra mantém a mesma proporção de alunos de cada turno que existe na população.",
+   "grande": true
+  },
+  {
+   "t": "subtitulo",
+   "texto": "As etapas de uma pesquisa amostral"
+  },
+  {
+   "t": "passos",
+   "titulo": "Do planejamento ao relatório",
+   "itens": [
+    "Definir a pergunta da pesquisa e a população.",
+    "Decidir o tamanho da amostra e como ela será escolhida.",
+    "Coletar as respostas com um questionário igual para todos.",
+    "Organizar os dados em tabela e gráfico.",
+    "Analisar: calcular porcentagens e médias e tirar conclusões.",
+    "Escrever o relatório e apresentar os resultados."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Três jeitos de escolher a amostra",
+   "cab": [
+    "Tipo",
+    "Como funciona",
+    "Exemplo na escola"
+   ],
+   "linhas": [
+    [
+     "Casual simples",
+     "Sorteio entre todos da população",
+     "Sortear 60 nomes da lista de 600 alunos"
+    ],
+    [
+     "Sistemática",
+     "Sorteia o primeiro e segue um intervalo fixo",
+     "Sortear um número de 1 a 10 e pegar de 10 em 10 na lista"
+    ],
+    [
+     "Estratificada",
+     "Divide a população em grupos e tira de cada grupo a mesma proporção",
+     "10% dos alunos de cada turno"
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "Cuidado com a amostra que engana",
+   "paragrafos": [
+    "Uma amostra tem viés quando favorece um tipo de resposta. Se a pesquisa sobre transporte for feita só com quem espera o ônibus escolar, quase todos dirão que vêm de ônibus, e o resultado não representa a escola.",
+    "Também enganam as perguntas que induzem a resposta, como \"Você não acha que a cantina é cara demais?\". A pergunta deve ser neutra: \"Como você avalia o preço da cantina?\"."
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "O que não pode faltar no relatório",
+   "itens": [
+    "Objetivo e pergunta da pesquisa.",
+    "População, tamanho da amostra e como ela foi escolhida.",
+    "Tabelas e gráficos com título e fonte.",
+    "Análise dos resultados e conclusão, com os limites da pesquisa."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na pesquisa da dica, qual é a população?",
+   "alternativas": [
+    "Os 60 alunos sorteados",
+    "Os 600 alunos da escola",
+    "Os alunos que vêm a pé",
+    "Os professores da escola"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "E qual é a amostra?",
+   "linha": true,
+   "resposta": "Os 60 alunos sorteados."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os alunos da escola estão distribuídos assim: 300 de manhã, 200 à tarde e 100 à noite. Em uma amostra estratificada de 60 alunos, quantos devem ser da tarde?",
+   "alternativas": [
+    "10",
+    "30",
+    "15",
+    "20"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "figura",
+   "nome": "k09-mat-27-grafico",
+   "legenda": "Respostas da amostra de 60 alunos (dados inventados para o exercício).",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo gráfico, que porcentagem da amostra vai de ônibus?",
+   "linha": true,
+   "resposta": "30%, pois 18 ÷ 60 = 0,30."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com base na amostra, estime quantos dos 600 alunos da escola vão de bicicleta.",
+   "linha": true,
+   "resposta": "9 ÷ 60 = 15%, e 15% de 600 = 90 alunos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual forma de escolher a amostra causaria viés na pesquisa sobre transporte?",
+   "alternativas": [
+    "Entrevistar só os alunos que estão na fila do ônibus escolar",
+    "Sortear 60 nomes da lista de todos os alunos",
+    "Sortear 10% dos alunos de cada turno",
+    "Sortear um número de 1 a 10 e seguir de 10 em 10 na lista"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na amostragem sistemática, a lista tem 600 nomes e queremos 60. De quantos em quantos nomes devemos escolher?",
+   "linha": true,
+   "resposta": "De 10 em 10 (600 ÷ 60 = 10), começando por um número sorteado de 1 a 10."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destas perguntas é neutra, sem induzir a resposta?",
+   "alternativas": [
+    "Você concorda que o intervalo é curto demais?",
+    "Você não acha que a quadra está abandonada?",
+    "Quanto tempo você gasta para chegar à escola?",
+    "Você também prefere vir a pé, como a maioria?"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que, muitas vezes, pesquisamos uma amostra em vez da população inteira?",
+   "linhas": 2,
+   "resposta": "Porque entrevistar todos pode ser caro, demorado ou impossível. Uma amostra bem escolhida dá um resultado parecido com menos tempo e custo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Planeje uma pesquisa amostral sobre um tema da sua escola: escreva a pergunta, a população, o tamanho da amostra, o tipo de amostragem e o gráfico que usaria.",
+   "linhas": 4,
+   "resposta": "Resposta pessoal. Espera-se pergunta neutra, população definida, amostra com tamanho justificado, tipo de amostragem (casual, sistemática ou estratificada) e gráfico adequado aos dados."
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "id": "k12-mat-25",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Probabilidade condicional e eventos sucessivos",
+ "resumo": "Calcular probabilidades em etapas com árvores e tabelas, distinguir eventos dependentes e independentes e usar o resultado para tomar decisões.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT312",
+  "EM13MAT106"
+ ],
+ "desenhos": {
+  "k12-mat-25-arvore": "<svg viewBox=\"0 0 480 300\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"476\" height=\"296\" rx=\"14\" fill=\"#fff8ef\"/><text x=\"70\" y=\"22\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1ª retirada</text><text x=\"230\" y=\"22\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2ª retirada</text><text x=\"400\" y=\"22\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">resultado</text><rect x=\"8\" y=\"132\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2.5\"/><path d=\"M14,138 L18,164 L42,164 L46,138\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"156\" r=\"4\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1.2\"/><circle cx=\"25\" cy=\"148\" r=\"4\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1.2\"/><circle cx=\"30\" cy=\"156\" r=\"4\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1.2\"/><circle cx=\"35\" cy=\"148\" r=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"1.2\"/><circle cx=\"40\" cy=\"156\" r=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"1.2\"/><line x1=\"48\" y1=\"150\" x2=\"100\" y2=\"85\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"68\" y=\"111.5\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">3/5</text><circle cx=\"115\" cy=\"85\" r=\"15\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"115\" y=\"90\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#ffffff\" font-weight=\"bold\">V</text><line x1=\"130\" y1=\"85\" x2=\"225\" y2=\"53\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"180\" y=\"61\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2/4</text><circle cx=\"240\" cy=\"53\" r=\"15\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"240\" y=\"58\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#ffffff\" font-weight=\"bold\">V</text><line x1=\"258\" y1=\"53\" x2=\"300\" y2=\"53\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"308\" y=\"58\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\">VV: 3/5 × 2/4 = 6/20</text><line x1=\"130\" y1=\"85\" x2=\"225\" y2=\"117\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"180\" y=\"119\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2/4</text><circle cx=\"240\" cy=\"117\" r=\"15\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"240\" y=\"122\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A</text><line x1=\"258\" y1=\"117\" x2=\"300\" y2=\"117\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"308\" y=\"122\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\">VA: 3/5 × 2/4 = 6/20</text><line x1=\"48\" y1=\"150\" x2=\"100\" y2=\"215\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"68\" y=\"198.5\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2/5</text><circle cx=\"115\" cy=\"215\" r=\"15\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"115\" y=\"220\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A</text><line x1=\"130\" y1=\"215\" x2=\"225\" y2=\"183\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"180\" y=\"191\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">3/4</text><circle cx=\"240\" cy=\"183\" r=\"15\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"240\" y=\"188\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#ffffff\" font-weight=\"bold\">V</text><line x1=\"258\" y1=\"183\" x2=\"300\" y2=\"183\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"308\" y=\"188\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\">AV: 2/5 × 3/4 = 6/20</text><line x1=\"130\" y1=\"215\" x2=\"225\" y2=\"247\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"180\" y=\"249\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1/4</text><circle cx=\"240\" cy=\"247\" r=\"15\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"240\" y=\"252\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A</text><line x1=\"258\" y1=\"247\" x2=\"300\" y2=\"247\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"308\" y=\"252\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\">AA: 2/5 × 1/4 = 2/20</text><text x=\"240\" y=\"286\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">V = bola vermelha, A = bola azul, sem reposição</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Em experimentos com etapas, a probabilidade de \"A e depois B\" é P(A) × P(B dado A). Se o primeiro resultado não muda o segundo, os eventos são independentes e basta multiplicar. Se muda, como ao tirar bolas sem devolver, o segundo valor precisa ser recalculado. Exemplo: em duas moedas, P(cara e cara) = 1/2 × 1/2 = 1/4. Já numa urna com 3 bolas vermelhas e 2 azuis, sem reposição, P(vermelha e vermelha) = 3/5 × 2/4 = 6/20."
+  },
+  {
+   "t": "figura",
+   "nome": "k12-mat-25-arvore",
+   "legenda": "Árvore de probabilidades: em cada ramo, multiplicamos as chances do caminho.",
+   "grande": true
+  },
+  {
+   "t": "tabela",
+   "titulo": "Como 200 estudantes chegam à escola, por turno",
+   "cab": [
+    "Turno",
+    "Ônibus",
+    "A pé",
+    "Total"
+   ],
+   "linhas": [
+    [
+     "Manhã",
+     "60",
+     "40",
+     "100"
+    ],
+    [
+     "Tarde",
+     "30",
+     "70",
+     "100"
+    ],
+    [
+     "Total",
+     "90",
+     "110",
+     "200"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas moedas honestas são lançadas. Qual é a probabilidade de saírem duas caras?",
+   "alternativas": [
+    "1/2",
+    "1/4",
+    "1/3",
+    "2/4"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Lança-se uma moeda e um dado. Qual é a probabilidade de sair cara na moeda e 6 no dado?",
+   "linha": true,
+   "resposta": "1/12 (1/2 × 1/6)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na árvore, qual é a probabilidade de retirar duas bolas vermelhas?",
+   "alternativas": [
+    "9/25",
+    "3/10",
+    "3/5",
+    "1/2"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na árvore, qual é a probabilidade de retirar duas bolas azuis?",
+   "linha": true,
+   "resposta": "1/10 (2/5 × 1/4 = 2/20)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na árvore, qual é a probabilidade de as duas bolas terem cores diferentes?",
+   "alternativas": [
+    "3/5",
+    "3/10",
+    "2/5",
+    "1/2"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a primeira bola fosse devolvida à urna antes da segunda retirada (com reposição), a probabilidade de duas vermelhas seria:",
+   "alternativas": [
+    "6/20",
+    "3/5",
+    "9/25",
+    "6/25"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que, sem reposição, a chance da segunda retirada depende da primeira, e com reposição não depende.",
+   "linhas": 3,
+   "resposta": "Sem reposição, a urna muda depois da primeira retirada (fica com 4 bolas e uma cor a menos), então os eventos são dependentes. Com reposição, a urna volta a ter as mesmas 5 bolas, e os eventos são independentes."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na tabela, qual é a probabilidade de um estudante sorteado ao acaso ir de ônibus?",
+   "linha": true,
+   "resposta": "9/20 (90 em 200, ou 45%)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sorteando um estudante da MANHÃ, qual é a probabilidade de ele ir de ônibus?",
+   "alternativas": [
+    "3/10",
+    "9/20",
+    "2/3",
+    "3/5"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sorteando um estudante que vai de ÔNIBUS, qual é a probabilidade de ele ser da manhã?",
+   "alternativas": [
+    "2/3",
+    "3/5",
+    "3/10",
+    "1/2"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Comparando P(ônibus) = 0,45 com P(ônibus, dado que é da manhã) = 0,6, podemos concluir que:",
+   "alternativas": [
+    "os eventos \"ir de ônibus\" e \"estudar de manhã\" são independentes",
+    "o turno influencia o meio de transporte, então os eventos são dependentes",
+    "a tabela tem um erro de contagem",
+    "ninguém da tarde vai de ônibus"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma jogadora acerta 80% dos pênaltis, e cada cobrança é independente das outras. Qual é a probabilidade de ela acertar 3 cobranças seguidas?",
+   "linha": true,
+   "resposta": "0,512, ou 51,2% (0,8 × 0,8 × 0,8)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com a mesma jogadora, qual é a probabilidade de ela errar pelo menos uma das 3 cobranças?",
+   "alternativas": [
+    "0,2",
+    "0,488",
+    "0,512",
+    "0,6"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um sensor de alarme falha em 10% das vezes. Uma escola pensa em instalar um segundo sensor, que funciona de forma independente do primeiro. Calcule a chance de os dois falharem ao mesmo tempo e diga se vale a pena instalar o segundo.",
+   "linhas": 3,
+   "resposta": "P(os dois falham) = 0,1 × 0,1 = 0,01, ou 1%. A chance de falha cai de 10% para 1%, então o segundo sensor aumenta bastante a segurança."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma fábrica, 2% das peças têm defeito. Um inspetor marca 95% das peças com defeito, mas também marca, por engano, 5% das peças boas. Se uma peça foi marcada, a probabilidade de ela ter defeito é de aproximadamente:",
+   "alternativas": [
+    "95%",
+    "50%",
+    "2%",
+    "28%"
+   ],
+   "correta": 3
+  }
+ ]
+}

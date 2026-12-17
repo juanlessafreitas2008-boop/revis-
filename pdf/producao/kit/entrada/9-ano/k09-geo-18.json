@@ -1,0 +1,160 @@
+{
+ "id": "k09-geo-18",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Geografia",
+ "faixa": "Geografia · 9º ano",
+ "titulo": "Cadeias industriais: do minério ao produto",
+ "resumo": "Entender como funcionam as cadeias produtivas e os centros de inovação, e analisar os impactos do uso de recursos naturais pela indústria.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09GE18",
+  "EF09GE10"
+ ],
+ "desenhos": {
+  "k09-geo-18-cadeia": "<svg viewBox=\"0 0 470 210\"><rect x=\"2\" y=\"2\" width=\"466\" height=\"206\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"235\" y=\"24\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Cadeia produtiva do automóvel (simplificada)</text><rect x=\"14\" y=\"60\" width=\"76\" height=\"50\" rx=\"10\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><g font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\"><text x=\"52\" y=\"82\">minério</text><text x=\"52\" y=\"97\">de ferro</text></g><line x1=\"92\" y1=\"85\" x2=\"102\" y2=\"85\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polyline points=\"93.9,88.9 102,85 93.9,81.1\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"104\" y=\"60\" width=\"76\" height=\"50\" rx=\"10\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><g font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\"><text x=\"142\" y=\"82\">siderúrgica</text><text x=\"142\" y=\"97\">(aço)</text></g><line x1=\"182\" y1=\"85\" x2=\"192\" y2=\"85\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polyline points=\"183.9,88.9 192,85 183.9,81.1\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"194\" y=\"60\" width=\"76\" height=\"50\" rx=\"10\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><g font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\"><text x=\"232\" y=\"82\">fábrica</text><text x=\"232\" y=\"97\">de peças</text></g><line x1=\"272\" y1=\"85\" x2=\"282\" y2=\"85\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polyline points=\"273.9,88.9 282,85 273.9,81.1\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"284\" y=\"60\" width=\"76\" height=\"50\" rx=\"10\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><g font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\"><text x=\"322\" y=\"82\">montadora</text></g><line x1=\"362\" y1=\"85\" x2=\"372\" y2=\"85\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polyline points=\"363.9,88.9 372,85 363.9,81.1\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"374\" y=\"60\" width=\"76\" height=\"50\" rx=\"10\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><g font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\"><text x=\"412\" y=\"82\">loja</text></g><path d=\"M418 112 Q418 170 240 170 Q60 170 52 116\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"45,124 52,114 60,123\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"240\" y=\"162\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">reciclagem do aço de carros velhos</text><text x=\"52\" y=\"52\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">recurso natural</text><text x=\"240\" y=\"194\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Cada etapa pode acontecer em um país diferente.</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma cadeia produtiva é o caminho de um produto desde o recurso natural até o consumidor. A indústria de base transforma matérias-primas em materiais (como o aço); a indústria de bens intermediários faz peças; e a indústria de bens de consumo monta o produto final. Hoje, cada etapa pode acontecer em um país diferente: é a produção fragmentada, típica da globalização. Exemplo: um carro montado no Brasil pode ter aço feito aqui, peças eletrônicas vindas da Ásia e projeto feito na Europa."
+  },
+  {
+   "t": "figura",
+   "nome": "k09-geo-18-cadeia",
+   "legenda": "Etapas simplificadas da produção de um automóvel.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na cadeia do automóvel, qual etapa usa diretamente um recurso natural extraído da Terra?",
+   "alternativas": [
+    "A loja",
+    "A montadora",
+    "A mineração do minério de ferro",
+    "A fábrica de peças"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A siderúrgica, que transforma minério em aço, é um exemplo de:",
+   "alternativas": [
+    "indústria de base",
+    "indústria de bens de consumo",
+    "comércio",
+    "agricultura"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Classifique a montadora de carros: ela produz bens de consumo duráveis ou não duráveis?",
+   "linha": true,
+   "resposta": "Bens de consumo duráveis (o carro é usado por muitos anos)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes é um bem de consumo NÃO durável?",
+   "alternativas": [
+    "Geladeira",
+    "Automóvel",
+    "Iogurte",
+    "Televisão"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que significa dizer que a produção industrial hoje é \"fragmentada\" pelo mundo?",
+   "linhas": 3,
+   "resposta": "Que as etapas da produção de um mesmo produto (pesquisa, peças, montagem) são feitas em fábricas de vários países, que buscam custos menores, matérias-primas ou mão de obra especializada."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No esquema, a seta de volta mostra a reciclagem do aço. Por que reciclar metais diminui o impacto da indústria no ambiente?",
+   "linhas": 3,
+   "resposta": "Porque reduz a necessidade de extrair novo minério, poupa energia e água, diminui o lixo e evita a abertura de novas minas.",
+   "fig": "k09-geo-18-cadeia"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Coreia do Sul, Taiwan, Singapura e Hong Kong se industrializaram rapidamente a partir dos anos 1960 e 1970, com produtos voltados à exportação. Eles ficaram conhecidos como:",
+   "alternativas": [
+    "Tigres Asiáticos",
+    "Países Baixos",
+    "Bálcãs",
+    "Tigres Africanos"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um tecnopolo é:",
+   "alternativas": [
+    "uma mina de carvão",
+    "uma área que reúne universidades, centros de pesquisa e empresas de alta tecnologia",
+    "um porto de pesca",
+    "um grande shopping"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que os tecnopolos costumam ficar perto de universidades?",
+   "alternativas": [
+    "Porque as universidades formam pessoas qualificadas e produzem pesquisas que geram inovação",
+    "Porque é proibido ter fábricas longe delas",
+    "Porque as universidades vendem minério",
+    "Porque lá o aluguel é sempre de graça"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "A automação, com uso de robôs nas fábricas, tem como uma das consequências para os trabalhadores:",
+   "alternativas": [
+    "o aumento de vagas que exigem pouca qualificação",
+    "a redução de alguns empregos e a exigência de mais qualificação",
+    "o fim das fábricas",
+    "a volta do trabalho artesanal"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual impacto ambiental está mais ligado à etapa de mineração?",
+   "alternativas": [
+    "Barulho nas lojas",
+    "Desmatamento, abertura de crateras e risco para rios",
+    "Congestionamento de carros novos",
+    "Falta de propaganda"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Fábricas usam muita energia. Uma siderúrgica movida a carvão mineral, comparada a uma movida a energia elétrica de fonte eólica, tende a:",
+   "alternativas": [
+    "emitir mais gases que agravam o efeito estufa",
+    "emitir menos gases",
+    "não ter diferença nenhuma",
+    "não precisar de energia"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escolha um objeto do seu dia a dia (celular, caderno, tênis etc.) e descreva três etapas da cadeia produtiva dele, do recurso natural até você.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: caderno: árvores plantadas (recurso natural), fábrica de celulose e papel (indústria de base/intermediária), gráfica que corta e encaderna, loja que vende."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Proponha uma ação de uma empresa ou do governo para que uma cadeia industrial use menos recursos naturais. Explique como ela ajudaria.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplos: reciclagem e uso de material reciclado, energia renovável nas fábricas, reaproveitamento de água, produtos que duram mais e podem ser consertados."
+  }
+ ]
+}

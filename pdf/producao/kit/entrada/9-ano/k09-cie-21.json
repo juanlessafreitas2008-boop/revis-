@@ -1,0 +1,154 @@
+{
+ "id": "k09-cie-21",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Ciências",
+ "faixa": "Ciências · 9º ano",
+ "titulo": "Viagens espaciais: distâncias, tempos e desafios",
+ "resumo": "Usar distâncias astronômicas, velocidade e notação científica para discutir se a vida humana fora da Terra é viável.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09CI16",
+  "EF09CI14"
+ ],
+ "desenhos": {
+  "k09-cie-21-distancias": "<svg viewBox=\"0 0 460 242\"><rect x=\"2\" y=\"2\" width=\"456\" height=\"238\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"230\" y=\"24\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Quão longe fica?</text><circle cx=\"46\" cy=\"66\" r=\"13\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"46\" y=\"71\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">T</text><line x1=\"64\" y1=\"66\" x2=\"160\" y2=\"66\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"178\" cy=\"66\" r=\"15\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"204\" y=\"62\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">Lua</text><text x=\"204\" y=\"79\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">cerca de 384 000 km da Terra</text><text x=\"204\" y=\"95\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">a luz leva 1,3 s</text><circle cx=\"46\" cy=\"124\" r=\"13\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"46\" y=\"129\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">T</text><line x1=\"64\" y1=\"124\" x2=\"160\" y2=\"124\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"178\" cy=\"124\" r=\"15\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"204\" y=\"120\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">Sol</text><text x=\"204\" y=\"137\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">cerca de 150 milhões de km da Terra</text><text x=\"204\" y=\"153\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">a luz leva cerca de 8 min</text><circle cx=\"46\" cy=\"182\" r=\"13\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"46\" y=\"187\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">T</text><line x1=\"64\" y1=\"182\" x2=\"160\" y2=\"182\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"178\" cy=\"182\" r=\"15\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"204\" y=\"178\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">Proxima Centauri</text><text x=\"204\" y=\"195\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">cerca de 4,2 anos-luz da Terra</text><text x=\"204\" y=\"211\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">a luz leva cerca de 4,2 anos</text><text x=\"230\" y=\"228\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">T = Terra. As distâncias não estão em escala.</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "As distâncias no espaço são enormes. Por isso usamos notação científica e o ano-luz, que é a distância que a luz percorre em um ano: cerca de 9,5 trilhões de quilômetros. A luz viaja a cerca de 300 000 km por segundo. Para saber quanto tempo uma viagem leva, dividimos a distância pela velocidade. Exemplo: a Lua está a cerca de 384 000 km. A luz chega lá em 384 000 ÷ 300 000 = 1,28 segundo. Uma nave muito mais lenta leva dias."
+  },
+  {
+   "t": "figura",
+   "nome": "k09-cie-21-distancias",
+   "legenda": "Distância aproximada da Terra até a Lua, o Sol e a estrela mais próxima depois do Sol.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se escreve 384 000 km em notação científica?",
+   "alternativas": [
+    "3,84 x 10³ km",
+    "3,84 x 10⁵ km",
+    "38,4 x 10⁶ km",
+    "3,84 x 10⁸ km"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se escreve 150 milhões de km (150 000 000 km) em notação científica?",
+   "alternativas": [
+    "1,5 x 10⁶ km",
+    "15 x 10⁹ km",
+    "1,5 x 10⁸ km",
+    "1,5 x 10¹⁰ km"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O ano-luz é uma unidade de:",
+   "alternativas": [
+    "tempo",
+    "velocidade",
+    "massa",
+    "distância"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "A luz do Sol percorre cerca de 150 000 000 km até a Terra, a 300 000 km/s. Quantos segundos ela leva? Quanto é isso em minutos e segundos?",
+   "linha": true,
+   "resposta": "500 segundos, ou 8 minutos e 20 segundos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma nave imaginária viaja sempre a 40 000 km/h. Quantas horas ela levaria para chegar à Lua, a 384 000 km?",
+   "linha": true,
+   "resposta": "9,6 horas (384 000 ÷ 40 000)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A estrela Proxima Centauri está a cerca de 4,2 anos-luz. Isso significa que a luz que vemos dela hoje saiu de lá há cerca de:",
+   "alternativas": [
+    "4,2 minutos",
+    "4,2 dias",
+    "42 anos",
+    "4,2 anos"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um sinal de rádio viaja à velocidade da luz. Se Marte estiver a 180 milhões de km da Terra, quanto tempo leva uma mensagem para chegar lá?",
+   "alternativas": [
+    "10 minutos",
+    "1 minuto",
+    "60 minutos",
+    "10 segundos"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ainda com Marte a 180 milhões de km: um controlador na Terra manda uma pergunta ao robô em Marte, e o robô responde na hora. Depois de quanto tempo a resposta chega à Terra?",
+   "linha": true,
+   "resposta": "20 minutos (10 minutos para ir e 10 para voltar)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que um robô em Marte não pode ser dirigido \"ao vivo\", como um carrinho de controle remoto?",
+   "linhas": 2,
+   "resposta": "Porque os sinais demoram vários minutos para ir e voltar. Quando o comando chega, a situação pode já ter mudado; por isso o robô precisa tomar algumas decisões sozinho."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Marte tem uma atmosfera muito fina, formada principalmente de gás carbônico, e é muito frio. Qual necessidade humana ficaria mais difícil de atender lá?",
+   "alternativas": [
+    "Ter luz do Sol durante o dia",
+    "Respirar oxigênio ao ar livre",
+    "Encontrar rochas",
+    "Medir o tempo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na prática, uma viagem até Marte leva cerca de 7 meses. Uma missão gasta 7 meses na ida, fica 14 meses em Marte e gasta 7 meses na volta. Quantos meses dura a missão?",
+   "alternativas": [
+    "21 meses",
+    "28 meses",
+    "14 meses",
+    "35 meses"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite duas condições que a Terra oferece e que uma colônia em Marte teria de produzir ou trazer.",
+   "linhas": 2,
+   "resposta": "Duas entre: ar com oxigênio para respirar, água líquida, alimento, temperatura agradável, proteção contra a radiação do Sol (a atmosfera e o campo magnético da Terra) e pressão do ar adequada."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com a nave imaginária de 40 000 km/h, uma viagem até Proxima Centauri levaria mais de 100 mil anos. O que esse cálculo mostra?",
+   "alternativas": [
+    "Que viagens entre estrelas ainda estão muito além da tecnologia atual",
+    "Que é fácil morar perto de outra estrela",
+    "Que a luz é mais lenta que a nave",
+    "Que Proxima Centauri fica no Sistema Solar"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa disse: \"Se a Terra ficar ruim, é só a gente se mudar para outro planeta\". Você concorda? Use pelo menos dois dados desta atividade no seu argumento.",
+   "linhas": 4,
+   "resposta": "Resposta pessoal. Espera-se que o aluno use dados como o tempo de viagem (7 meses até Marte, milhares de anos até outra estrela), a falta de oxigênio e o frio de Marte, e conclua que cuidar da Terra é muito mais viável."
+  }
+ ]
+}

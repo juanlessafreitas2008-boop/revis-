@@ -1,0 +1,156 @@
+{
+ "id": "k11-cie-30",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Biologia: glândulas e hormônios do corpo humano",
+ "resumo": "Identificar as principais glândulas endócrinas, entender o controle da glicose pela insulina e pelo glucagon e discutir saúde e uso de hormônios.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT202",
+  "EM13CNT207"
+ ],
+ "desenhos": {
+  "k11-cie-30-glandulas": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"2\" y=\"2\" width=\"356\" height=\"256\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"180\" cy=\"46\" r=\"30\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"168\" y=\"74\" width=\"24\" height=\"18\" rx=\"4\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"130\" y=\"90\" width=\"100\" height=\"130\" rx=\"30\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"100\" y=\"98\" width=\"26\" height=\"100\" rx=\"12\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"234\" y=\"98\" width=\"26\" height=\"100\" rx=\"12\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"146\" y=\"212\" width=\"28\" height=\"40\" rx=\"10\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"186\" y=\"212\" width=\"28\" height=\"40\" rx=\"10\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"180\" cy=\"46\" r=\"6\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><polygon points=\"168,84 180,92 192,84 192,94 168,94\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><ellipse cx=\"160\" cy=\"156\" rx=\"10\" ry=\"14\" fill=\"#c9c9c9\" stroke=\"#16213f\" stroke-width=\"2\"/><ellipse cx=\"200\" cy=\"156\" rx=\"10\" ry=\"14\" fill=\"#c9c9c9\" stroke=\"#16213f\" stroke-width=\"2\"/><ellipse cx=\"160\" cy=\"140\" rx=\"9\" ry=\"5\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><ellipse cx=\"200\" cy=\"140\" rx=\"9\" ry=\"5\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><ellipse cx=\"184\" cy=\"126\" rx=\"26\" ry=\"7\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"166\" cy=\"196\" r=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"194\" cy=\"196\" r=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"186\" y1=\"46\" x2=\"262\" y2=\"30\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"266\" y=\"34\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">hipófise</text><line x1=\"192\" y1=\"88\" x2=\"262\" y2=\"74\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"266\" y=\"78\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">tireoide</text><line x1=\"208\" y1=\"126\" x2=\"262\" y2=\"118\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"266\" y=\"122\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">pâncreas</text><line x1=\"150\" y1=\"140\" x2=\"92\" y2=\"140\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"88\" y=\"136\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">suprarrenais</text><text x=\"88\" y=\"150\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">(sobre os rins)</text><line x1=\"160\" y1=\"196\" x2=\"92\" y2=\"212\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"88\" y=\"210\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">gônadas</text></svg>",
+  "k11-cie-30-glicemia": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\"><rect x=\"2\" y=\"2\" width=\"376\" height=\"206\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"50\" y1=\"160\" x2=\"350\" y2=\"160\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"160\" x2=\"50\" y2=\"24\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"50\" y=\"178\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">0 h</text><text x=\"120\" y=\"178\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">1 h</text><text x=\"190\" y=\"178\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">2 h</text><text x=\"260\" y=\"178\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">3 h</text><text x=\"330\" y=\"178\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">4 h</text><line x1=\"50\" y1=\"24\" x2=\"50\" y2=\"160\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"56\" y=\"34\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">refeição</text><path d=\"M50 110 C78.0 110 85.0 50 120 48 C155.0 46 176.0 104 225.0 110 L330 110\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 146 C92.0 146 106.0 84 134.0 82 C169.0 80 197.0 140 246.0 146 L330 146\" fill=\"none\" stroke=\"#3a52b5\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"281.0\" y=\"102\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#e0708c\">glicose no sangue</text><text x=\"281.0\" y=\"138\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#3a52b5\">insulina</text><text x=\"200\" y=\"200\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">tempo depois da refeição</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Hormônios são mensageiros químicos produzidos por glândulas endócrinas e lançados no sangue. Eles chegam a todo o corpo, mas agem só nos órgãos-alvo, que têm receptores para eles. Muitos são regulados por retroalimentação negativa: quando o efeito aparece, a produção diminui. Exemplo: depois de uma refeição, a glicose no sangue sobe; o pâncreas libera insulina, que faz as células absorverem glicose, e o nível volta ao normal. Entre as refeições, o glucagon faz o fígado liberar glicose."
+  },
+  {
+   "t": "figura",
+   "nome": "k11-cie-30-glandulas",
+   "legenda": "Principais glândulas endócrinas (esquema).",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é um hormônio?",
+   "alternativas": [
+    "Uma enzima que digere alimentos no estômago",
+    "Um mensageiro químico lançado no sangue que age em órgãos-alvo",
+    "Uma célula de defesa",
+    "Um tipo de neurônio"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença entre uma glândula endócrina e uma exócrina, como as glândulas salivares?",
+   "linha": true,
+   "resposta": "A endócrina lança sua secreção (hormônios) no sangue; a exócrina lança a secreção por ductos para fora do corpo ou para cavidades, como a boca."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual glândula, localizada na base do encéfalo, controla várias outras e por isso é chamada de \"glândula mestra\"?",
+   "alternativas": [
+    "Tireoide",
+    "Pâncreas",
+    "Suprarrenal",
+    "Hipófise"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que hormônio produzido pela hipófise estimula o crescimento do corpo?",
+   "linha": true,
+   "resposta": "O hormônio do crescimento (GH, somatotrofina)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os hormônios da tireoide regulam o metabolismo e precisam de um elemento químico para ser produzidos. Por isso o sal de cozinha recebe:",
+   "alternativas": [
+    "flúor",
+    "ferro",
+    "iodo",
+    "cálcio"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como se chama o aumento de volume da tireoide que pode ser causado pela falta de iodo na alimentação?",
+   "linha": true,
+   "resposta": "Bócio."
+  },
+  {
+   "t": "figura",
+   "nome": "k11-cie-30-glicemia",
+   "legenda": "Glicose e insulina no sangue depois de uma refeição (esquema sem escala).",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Descreva o que o gráfico mostra e explique por que a curva da insulina sobe logo depois da curva da glicose.",
+   "linhas": 3,
+   "resposta": "Depois da refeição a glicose no sangue sobe; o pâncreas responde liberando insulina, que faz as células absorverem a glicose; a glicose volta ao normal e, em seguida, a insulina também cai."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual hormônio do pâncreas faz a glicose do sangue aumentar quando a pessoa fica muito tempo sem comer?",
+   "alternativas": [
+    "Insulina",
+    "Glucagon",
+    "Adrenalina",
+    "Testosterona"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No diabetes tipo 1, o pâncreas quase não produz insulina. No tipo 2, que é o mais comum, em geral:",
+   "alternativas": [
+    "as células respondem mal à insulina, muitas vezes associado a sedentarismo e excesso de peso",
+    "o corpo produz insulina demais e a glicose fica baixa",
+    "a tireoide para de funcionar",
+    "não há relação com hábitos de vida"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num momento de perigo, as suprarrenais liberam um hormônio que acelera o coração e aumenta a glicose no sangue. Esse hormônio é a:",
+   "alternativas": [
+    "insulina",
+    "progesterona",
+    "adrenalina",
+    "tiroxina"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique o que é retroalimentação negativa usando a tireoide: a hipófise libera TSH, que estimula a tireoide a produzir seus hormônios.",
+   "linhas": 3,
+   "resposta": "Quando os hormônios da tireoide aumentam no sangue, eles inibem a liberação de TSH pela hipófise; com menos TSH, a tireoide produz menos. Se os hormônios caem, o TSH volta a subir. Assim o nível fica equilibrado."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na puberdade, o aumento de testosterona e de estrogênio no corpo está ligado:",
+   "alternativas": [
+    "à digestão de gorduras",
+    "ao aparecimento das características sexuais secundárias, como pelos e mudança da voz",
+    "à produção de anticorpos",
+    "ao controle da respiração"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Alguns jovens usam esteroides anabolizantes, sem receita, para ganhar músculos mais rápido. Por que essa prática é arriscada?",
+   "linhas": 2,
+   "resposta": "São hormônios que alteram o equilíbrio do corpo: podem causar problemas no fígado e no coração, alterações hormonais, acne, infertilidade e efeitos no humor; só devem ser usados com indicação médica."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite dois hábitos que ajudam a prevenir o diabetes tipo 2.",
+   "linhas": 2,
+   "resposta": "Alimentação equilibrada com pouco açúcar e ultraprocessados; atividade física regular; manter peso saudável; fazer exames de rotina."
+  }
+ ]
+}

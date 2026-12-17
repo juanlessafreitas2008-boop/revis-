@@ -1,0 +1,198 @@
+{
+ "id": "k12-cie-25",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Biologia: sistema imunitário, vacinas e soros",
+ "resumo": "Entender como o corpo se defende, a diferença entre vacina e soro e por que a vacinação protege a pessoa e a comunidade.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13CNT207",
+  "EM13CNT310"
+ ],
+ "desenhos": {
+  "k12-cie-25-resposta": "<svg viewBox=\"0 0 460 240\"><rect x=\"2\" y=\"2\" width=\"456\" height=\"236\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"230\" y=\"22\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Anticorpos no sangue após dois contatos</text><line x1=\"50\" y1=\"180\" x2=\"440\" y2=\"180\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"180\" x2=\"50\" y2=\"36\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"28\" y=\"110\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" transform=\"rotate(-90 28 110)\">anticorpos</text><polyline points=\"70,180.0 74,173.4 78,167.7 81,162.9 85,158.9 89,155.5 92,152.7 96,150.5 100,148.7 104,147.3 108,146.3 111,145.6 115,145.2 119,145.0 122,145.0 126,145.3 130,145.6 134,146.1 138,146.7 141,147.4 145,148.2 149,149.0 152,149.9 156,150.8 160,151.7 164,152.6 168,153.6 171,154.6 175,155.5 179,156.5 182,157.4 186,158.4 190,159.3 194,160.2 198,161.1 201,161.9 205,162.7 209,163.5 212,164.3 216,165.1 220,165.8\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polyline points=\"250,180.0 254,156.4 258,136.1 263,119.0 267,104.5 271,92.4 276,82.5 280,74.5 284,68.1 288,63.2 292,59.6 297,57.2 301,55.7 305,55.0 310,55.2 314,55.9 318,57.2 322,58.9 326,61.1 331,63.5 335,66.3 339,69.2 344,72.3 348,75.6 352,78.9 356,82.3 360,85.7 365,89.2 369,92.6 373,96.0 378,99.4 382,102.8 386,106.0 390,109.2 394,112.3 399,115.4 403,118.3 407,121.2 412,124.0 416,126.7 420,129.2\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"4\" stroke-linejoin=\"round\"/><line x1=\"80\" y1=\"200\" x2=\"80\" y2=\"186\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polyline points=\"84,193 80,186 76,193\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"80\" y=\"214\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1º contato</text><text x=\"80\" y=\"228\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">(vacina)</text><line x1=\"260\" y1=\"200\" x2=\"260\" y2=\"186\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polyline points=\"264,193 260,186 256,193\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"260\" y=\"214\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2º contato</text><text x=\"260\" y=\"228\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">(vírus ou reforço)</text><text x=\"140\" y=\"130\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">resposta primária:</text><text x=\"140\" y=\"144\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">lenta e fraca</text><text x=\"440\" y=\"150\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">resposta secundária:</text><text x=\"440\" y=\"164\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">rápida e forte</text><text x=\"440\" y=\"228\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">tempo</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O sistema imunitário reconhece moléculas estranhas, os antígenos, presentes em vírus, bactérias e toxinas. Os linfócitos B produzem anticorpos, proteínas que se ligam a um antígeno específico. Depois do primeiro contato, ficam células de memória. Exemplo: quem recebe a vacina contra o sarampo forma anticorpos e memória sem ficar doente; se o vírus aparecer depois, a defesa é rápida e a doença não se instala."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Duas linhas de defesa"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Imunidade inata e adquirida",
+   "cab": [
+    "",
+    "Inata",
+    "Adquirida (adaptativa)"
+   ],
+   "linhas": [
+    [
+     "Quando age",
+     "Logo, em minutos ou horas",
+     "Depois de alguns dias no 1º contato"
+    ],
+    [
+     "É específica?",
+     "Não: ataca qualquer invasor",
+     "Sim: cada anticorpo reconhece um antígeno"
+    ],
+    [
+     "Exemplos",
+     "Pele, muco, febre, fagócitos",
+     "Linfócitos B e T, anticorpos, células de memória"
+    ],
+    [
+     "Tem memória?",
+     "Não",
+     "Sim"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Vacina ou soro?"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Comparação",
+   "cab": [
+    "",
+    "Vacina",
+    "Soro"
+   ],
+   "linhas": [
+    [
+     "O que contém",
+     "Antígenos: agente enfraquecido, inativado ou partes dele",
+     "Anticorpos prontos"
+    ],
+    [
+     "Tipo de imunização",
+     "Ativa: o corpo produz os anticorpos",
+     "Passiva: recebe anticorpos de fora"
+    ],
+    [
+     "Rapidez",
+     "Protege depois de dias ou semanas",
+     "Age na hora"
+    ],
+    [
+     "Duração",
+     "Longa, graças à memória",
+     "Curta"
+    ],
+    [
+     "Uso típico",
+     "Prevenção (sarampo, pólio, HPV)",
+     "Tratamento urgente (picada de cobra, tétano)"
+    ]
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k12-cie-25-resposta",
+   "legenda": "A memória imunológica faz o segundo contato gerar uma resposta mais rápida e mais forte.",
+   "grande": true
+  },
+  {
+   "t": "texto",
+   "titulo": "Vacinar protege todo mundo",
+   "paragrafos": [
+    "Quando grande parte da população está vacinada, o agente infeccioso encontra poucas pessoas para infectar e circula menos. Assim ficam protegidos também os bebês, que ainda não tomaram todas as doses, e pessoas que não podem receber certas vacinas. Isso se chama imunidade coletiva.",
+    "No Brasil, o Programa Nacional de Imunizações (PNI) foi criado em 1973 e oferece vacinas gratuitas no SUS. A varíola foi declarada erradicada no mundo em 1980, graças à vacinação. Na adolescência e na juventude, é importante conferir a caderneta: há reforços e vacinas próprias dessa fase, como a do HPV, que previne cânceres causados por esse vírus."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma vacina contém:",
+   "alternativas": [
+    "anticorpos prontos retirados de cavalos",
+    "antibióticos que matam o vírus",
+    "antígenos, como o agente enfraquecido, inativado ou partes dele",
+    "células de memória de outra pessoa"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pessoa foi picada por uma serpente peçonhenta. O tratamento indicado é o soro antiofídico, porque ele:",
+   "alternativas": [
+    "traz anticorpos prontos que neutralizam o veneno na hora",
+    "faz o corpo produzir anticorpos em algumas semanas",
+    "mata as bactérias da ferida",
+    "cria memória para picadas futuras"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe o gráfico. Por que a resposta ao segundo contato é mais rápida e mais forte?",
+   "alternativas": [
+    "Porque o vírus ficou mais fraco",
+    "Porque o corpo guardou células de memória do primeiro contato",
+    "Porque os anticorpos da vacina nunca saem do sangue",
+    "Porque a pele ficou mais grossa"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "As células do sistema imunitário que produzem anticorpos são os:",
+   "linha": true,
+   "resposta": "Linfócitos B (plasmócitos)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O bebê recebe anticorpos pelo leite materno. Essa imunização é ativa ou passiva? Por quê?",
+   "linha": true,
+   "resposta": "Passiva (natural), porque o bebê recebe anticorpos prontos, produzidos pela mãe."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um jovem com gripe quer tomar antibiótico \"para melhorar mais rápido\". O que ele precisa saber?",
+   "alternativas": [
+    "Antibiótico cura qualquer infecção",
+    "Antibiótico funciona como vacina",
+    "Antibiótico age contra bactérias, não contra vírus, e o uso sem necessidade favorece bactérias resistentes",
+    "Antibiótico só faz efeito se tomado com leite"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é imunidade coletiva?",
+   "alternativas": [
+    "A proteção de quem tomou soro",
+    "A redução da circulação de um agente infeccioso quando grande parte da população está vacinada",
+    "A imunidade que só os adultos têm",
+    "A cura de uma doença por remédio caseiro"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A vacina contra o HPV é recomendada antes do início da vida sexual. Explique por que esse momento é o mais indicado.",
+   "linhas": 2,
+   "resposta": "Porque a vacina previne a infecção, mas não trata quem já tem o vírus. Aplicada antes de qualquer contato, ela garante que o corpo já tenha anticorpos e memória quando houver exposição."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Muitos adolescentes deixam de tomar as doses de reforço. Usando o gráfico, explique por que os reforços importam.",
+   "linhas": 2,
+   "resposta": "Cada nova dose funciona como um novo contato: aumenta a quantidade de anticorpos e de células de memória, deixando a proteção mais forte e mais duradoura."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um amigo compartilhou uma mensagem dizendo que \"vacinas causam a doença que deveriam prevenir\". Que passos você usaria para verificar essa informação antes de acreditar ou repassar?",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se: procurar a fonte original, consultar órgãos de saúde e pesquisadores confiáveis, verificar data e autor, desconfiar de mensagens alarmistas sem dados e lembrar que vacinas com agente inativado ou partes dele não causam a doença."
+  }
+ ]
+}

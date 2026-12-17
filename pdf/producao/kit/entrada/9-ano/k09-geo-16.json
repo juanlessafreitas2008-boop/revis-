@@ -1,0 +1,166 @@
+{
+ "id": "k09-geo-16",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Geografia",
+ "faixa": "Geografia · 9º ano",
+ "titulo": "Japão: vulcões, terremotos e ocupação do litoral",
+ "resumo": "Relacionar o relevo montanhoso e a localização do Japão no Círculo de Fogo do Pacífico ao modo como a população ocupa e usa o território.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09GE17",
+  "EF09GE04"
+ ],
+ "desenhos": {
+  "k09-geo-16-placas": "<svg viewBox=\"0 0 460 236\"><rect x=\"2\" y=\"2\" width=\"456\" height=\"232\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"230\" y=\"24\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Por que o Japão tem tantos terremotos?</text><path d=\"M20 120 L150 120 L250 150 L20 150 Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M20 150 L250 150 L360 220 L20 220 Z\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M250 150 L440 150 L440 220 L360 220 Z\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M196 120 L250 120 L300 70 L330 92 L360 48 L392 84 L440 80 L440 150 L250 150 Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M346 60 L360 48 L374 60\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M352 40 Q356 28 362 34 Q368 22 374 32\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"206\" y=\"108\" width=\"8\" height=\"12\" rx=\"1\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"216\" y=\"102\" width=\"8\" height=\"18\" rx=\"1\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"226\" y=\"108\" width=\"8\" height=\"12\" rx=\"1\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"236\" y=\"102\" width=\"8\" height=\"18\" rx=\"1\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"150\" y1=\"180\" x2=\"220\" y2=\"196\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polyline points=\"211.2,198 220,196 213,190.4\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"380\" y1=\"186\" x2=\"320\" y2=\"186\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polyline points=\"328.1,182.1 320,186 328.1,189.9\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\"><text x=\"80\" y=\"140\">oceano Pacífico</text><text x=\"120\" y=\"208\">placa oceânica</text><text x=\"392\" y=\"202\">placa continental</text><text x=\"226\" y=\"94\">cidade</text><text x=\"372\" y=\"128\">montanhas e vulcões</text></g><text x=\"332\" y=\"44\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">vulcão</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O Japão é um arquipélago no leste da Ásia, formado por quatro ilhas principais (Hokkaido, Honshu, Shikoku e Kyushu) e milhares de ilhas menores. Ele fica no Círculo de Fogo do Pacífico, onde placas tectônicas se encontram. Quando uma placa mergulha sob a outra, a pressão acumulada provoca terremotos, e o calor do interior da Terra forma vulcões. Exemplo: o monte Fuji, ponto mais alto do país, com 3 776 m, é um vulcão. Como a maior parte do território é montanhosa, a população se concentra nas planícies do litoral."
+  },
+  {
+   "t": "figura",
+   "nome": "k09-geo-16-placas",
+   "legenda": "Corte esquemático: a placa oceânica mergulha sob a placa continental, perto do Japão.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "O Japão é formado por:",
+   "alternativas": [
+    "um único bloco de terra",
+    "um arquipélago, com quatro ilhas principais e milhares de ilhas menores",
+    "duas penínsulas",
+    "uma ilha no oceano Atlântico"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que área de grande atividade sísmica e vulcânica o Japão está?",
+   "alternativas": [
+    "No Círculo de Fogo do Pacífico",
+    "No centro de uma placa tectônica, longe das bordas",
+    "Na Linha do Equador",
+    "No deserto de Gobi"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe o esquema. Explique por que o encontro de placas tectônicas causa terremotos no Japão.",
+   "linhas": 3,
+   "resposta": "A placa oceânica mergulha sob a placa continental. O atrito entre elas acumula tensão, que é liberada de repente em forma de tremores, os terremotos.",
+   "fig": "k09-geo-16-placas"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o ponto mais alto do Japão? Que tipo de montanha ele é?",
+   "linha": true,
+   "resposta": "O monte Fuji, com 3 776 m; é um vulcão."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a maior parte da população japonesa vive no litoral?",
+   "alternativas": [
+    "Porque o interior é um deserto",
+    "Porque a maior parte do território é montanhosa e as planícies ficam perto do mar",
+    "Porque é proibido morar nas montanhas",
+    "Porque o litoral é mais frio"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um tsunami é:",
+   "alternativas": [
+    "um vento forte de inverno",
+    "uma série de ondas gigantes causadas, por exemplo, por um terremoto no fundo do mar",
+    "uma erupção de vulcão em terra",
+    "uma enchente de rio"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em março de 2011, um forte terremoto seguido de tsunami atingiu o nordeste do Japão. Que tipo de usina foi gravemente danificada em Fukushima?",
+   "linha": true,
+   "resposta": "Uma usina nuclear."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite duas medidas que o Japão adota para diminuir os danos causados pelos terremotos.",
+   "linhas": 3,
+   "resposta": "Duas entre: prédios com estrutura antissísmica, treinamentos frequentes nas escolas e empresas, sistemas de alerta, barreiras e rotas de fuga contra tsunamis, regras rígidas de construção."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com pouca terra plana, o Japão construiu áreas sobre o mar, como ilhas artificiais para aeroportos. Esses espaços são chamados de:",
+   "alternativas": [
+    "aterros (terras conquistadas ao mar)",
+    "oásis",
+    "tundras",
+    "estepes"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nas encostas de morros, muitos agricultores japoneses cultivam arroz em degraus. Essa técnica se chama:",
+   "alternativas": [
+    "terraceamento",
+    "irrigação por pivô",
+    "rotação de culturas",
+    "queimada"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O mar é muito importante para a alimentação no Japão. Isso se relaciona principalmente a:",
+   "alternativas": [
+    "grande produção de trigo no interior",
+    "pesca forte e grande consumo de peixes e frutos do mar",
+    "falta de rios",
+    "clima desértico"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O Brasil quase não tem terremotos fortes. Usando a ideia de placas tectônicas, explique por que o Brasil é mais \"tranquilo\" que o Japão.",
+   "linhas": 3,
+   "resposta": "Porque o Brasil fica no meio da placa Sul-Americana, longe das bordas onde as placas se encontram. O Japão fica justamente no encontro de placas, onde há muita atividade sísmica."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O Japão é um país muito industrializado, mas tem poucos recursos minerais. Por isso, ele:",
+   "alternativas": [
+    "não tem indústrias",
+    "importa grande parte das matérias-primas e da energia que usa",
+    "exporta muito petróleo",
+    "usa só madeira das suas florestas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe o esquema: onde fica a cidade desenhada?",
+   "alternativas": [
+    "No fundo do oceano",
+    "No alto do vulcão",
+    "Na planície entre o mar e as montanhas",
+    "Dentro da placa oceânica"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Imagine que você vai morar em uma cidade japonesa. Que cuidados de segurança você gostaria de aprender logo ao chegar? Explique.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se que cite o que fazer durante um terremoto (proteger-se embaixo de mesas, longe de janelas), rotas de fuga para tsunami e kit de emergência."
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "id": "k11-mat-24",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Probabilidade binomial: repetir o mesmo experimento",
+ "resumo": "Calcular a chance de k sucessos em n tentativas iguais e independentes, com árvore e com a fórmula binomial.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT312",
+  "EM13MAT311"
+ ],
+ "desenhos": {
+  "k11-mat-24-arvore": "<svg viewBox=\"0 0 340 232\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"228\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"22\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Três lançamentos de uma moeda (C = cara, K = coroa)</text><path d=\"M38 130L100 80M38 130L100 180M118 80L180 55M118 80L180 105M118 180L180 155M118 180L180 205M198 55L250 43M198 55L250 68M198 105L250 93M198 105L250 118M198 155L250 143M198 155L250 168M198 205L250 193M198 205L250 218\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"30\" cy=\"130\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"100\" y=\"71\" width=\"20\" height=\"18\" rx=\"5\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"110\" y=\"85\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">C</text><rect x=\"100\" y=\"171\" width=\"20\" height=\"18\" rx=\"5\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"110\" y=\"185\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">K</text><rect x=\"180\" y=\"46\" width=\"20\" height=\"18\" rx=\"5\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"190\" y=\"60\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">C</text><rect x=\"180\" y=\"96\" width=\"20\" height=\"18\" rx=\"5\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"190\" y=\"110\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">K</text><rect x=\"180\" y=\"146\" width=\"20\" height=\"18\" rx=\"5\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"190\" y=\"160\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">C</text><rect x=\"180\" y=\"196\" width=\"20\" height=\"18\" rx=\"5\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"190\" y=\"210\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">K</text><rect x=\"250\" y=\"34\" width=\"20\" height=\"18\" rx=\"5\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"260\" y=\"48\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">C</text><rect x=\"250\" y=\"59\" width=\"20\" height=\"18\" rx=\"5\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"260\" y=\"73\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">K</text><rect x=\"250\" y=\"84\" width=\"20\" height=\"18\" rx=\"5\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"260\" y=\"98\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">C</text><rect x=\"250\" y=\"109\" width=\"20\" height=\"18\" rx=\"5\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"260\" y=\"123\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">K</text><rect x=\"250\" y=\"134\" width=\"20\" height=\"18\" rx=\"5\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"260\" y=\"148\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">C</text><rect x=\"250\" y=\"159\" width=\"20\" height=\"18\" rx=\"5\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"260\" y=\"173\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">K</text><rect x=\"250\" y=\"184\" width=\"20\" height=\"18\" rx=\"5\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"260\" y=\"198\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">C</text><rect x=\"250\" y=\"209\" width=\"20\" height=\"18\" rx=\"5\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"260\" y=\"223\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">K</text><text x=\"303\" y=\"48\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">CCC</text><rect x=\"276\" y=\"58\" width=\"54\" height=\"20\" rx=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"303\" y=\"73\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">CCK</text><rect x=\"276\" y=\"83\" width=\"54\" height=\"20\" rx=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"303\" y=\"98\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">CKC</text><text x=\"303\" y=\"123\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">CKK</text><rect x=\"276\" y=\"133\" width=\"54\" height=\"20\" rx=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"303\" y=\"148\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">KCC</text><text x=\"303\" y=\"173\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">KCK</text><text x=\"303\" y=\"198\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">KKC</text><text x=\"303\" y=\"223\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">KKK</text></svg>",
+  "k11-mat-24-barras": "<svg viewBox=\"0 0 340 220\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"216\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"22\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Número de caras em 4 lançamentos</text><line x1=\"50\" y1=\"190\" x2=\"320\" y2=\"190\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"190\" x2=\"50\" y2=\"40\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"190\" x2=\"50\" y2=\"190\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"42\" y=\"194\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"end\" fill=\"#16213f\">0</text><line x1=\"46\" y1=\"170\" x2=\"50\" y2=\"170\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"42\" y=\"174\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"end\" fill=\"#16213f\">1/16</text><line x1=\"46\" y1=\"150\" x2=\"50\" y2=\"150\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"42\" y=\"154\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"end\" fill=\"#16213f\">2/16</text><line x1=\"46\" y1=\"130\" x2=\"50\" y2=\"130\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"42\" y=\"134\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"end\" fill=\"#16213f\">3/16</text><line x1=\"46\" y1=\"110\" x2=\"50\" y2=\"110\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"42\" y=\"114\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"end\" fill=\"#16213f\">4/16</text><line x1=\"46\" y1=\"90\" x2=\"50\" y2=\"90\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"42\" y=\"94\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"end\" fill=\"#16213f\">5/16</text><line x1=\"46\" y1=\"70\" x2=\"50\" y2=\"70\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"42\" y=\"74\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"end\" fill=\"#16213f\">6/16</text><rect x=\"68\" y=\"170\" width=\"36\" height=\"20\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"86\" y=\"164\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1/16</text><text x=\"86\" y=\"208\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">0 caras</text><rect x=\"120\" y=\"110\" width=\"36\" height=\"80\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"138\" y=\"104\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">4/16</text><text x=\"138\" y=\"208\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">1 cara</text><rect x=\"172\" y=\"70\" width=\"36\" height=\"120\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"190\" y=\"64\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">6/16</text><text x=\"190\" y=\"208\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">2 caras</text><rect x=\"224\" y=\"110\" width=\"36\" height=\"80\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"242\" y=\"104\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">4/16</text><text x=\"242\" y=\"208\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">3 caras</text><rect x=\"276\" y=\"170\" width=\"36\" height=\"20\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"294\" y=\"164\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1/16</text><text x=\"294\" y=\"208\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">4 caras</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Quando repetimos n vezes o mesmo experimento, de forma independente, e em cada vez a chance de sucesso é sempre p, a probabilidade de ter exatamente k sucessos é P = C(n, k) · pᵏ · (1 − p)ⁿ⁻ᵏ. O número C(n, k) conta em quantas ordens os k sucessos podem aparecer. Exemplo: em 3 lançamentos de moeda, a chance de sair exatamente 2 caras é C(3, 2) · (1/2)² · (1/2)¹ = 3 · 1/8 = 3/8."
+  },
+  {
+   "t": "figura",
+   "nome": "k11-mat-24-arvore",
+   "legenda": "Árvore dos 3 lançamentos. Os 3 resultados em amarelo têm exatamente 2 caras.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela árvore, quantos resultados diferentes são possíveis em 3 lançamentos de uma moeda?",
+   "alternativas": [
+    "3",
+    "6",
+    "8",
+    "9"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos desses resultados têm exatamente 2 caras? Escreva quais são.",
+   "linha": true,
+   "resposta": "3 resultados: CCK, CKC e KCC."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de sair exatamente 2 caras em 3 lançamentos?",
+   "alternativas": [
+    "1/8",
+    "1/3",
+    "3/8",
+    "2/3"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de não sair nenhuma cara em 3 lançamentos?",
+   "linha": true,
+   "resposta": "1/8 (só o resultado KKK)"
+  },
+  {
+   "t": "figura",
+   "nome": "k11-mat-24-barras",
+   "legenda": "Distribuição do número de caras em 4 lançamentos de uma moeda. As alturas são 1, 4, 6, 4 e 1 em 16.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo gráfico, qual é a probabilidade de sair exatamente 2 caras em 4 lançamentos?",
+   "alternativas": [
+    "1/4",
+    "3/8",
+    "1/2",
+    "2/5"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo gráfico, qual é a probabilidade de sair pelo menos 3 caras em 4 lançamentos?",
+   "linha": true,
+   "resposta": "5/16 (4/16 + 1/16)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um dado comum é lançado 3 vezes. Qual é a probabilidade de sair o número 6 exatamente uma vez?",
+   "alternativas": [
+    "1/6",
+    "25/72",
+    "1/2",
+    "5/72"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma prova tem 5 questões, cada uma com 4 alternativas e só uma certa. Um aluno chuta todas. Qual é a probabilidade de acertar as 5?",
+   "alternativas": [
+    "1/20",
+    "1/256",
+    "1/1024",
+    "5/1024"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na mesma prova, qual é a probabilidade de o aluno errar as 5 questões?",
+   "linha": true,
+   "resposta": "243/1024 ((3/4)⁵ = 243/1024, cerca de 23,7%)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na mesma prova, qual é a probabilidade de acertar exatamente 1 questão?",
+   "alternativas": [
+    "81/1024",
+    "243/1024",
+    "405/1024",
+    "1/4"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma jogadora de basquete acerta 80% dos lances livres. Ela vai cobrar 2 lances. Qual é a probabilidade de acertar exatamente um deles?",
+   "linha": true,
+   "resposta": "32% (2 · 0,8 · 0,2 = 0,32)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa fábrica, 10% das peças saem com defeito. Escolhendo 3 peças ao acaso, de forma independente, qual é a probabilidade de nenhuma ter defeito?",
+   "alternativas": [
+    "27,1%",
+    "70%",
+    "72,9%",
+    "90%"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "E qual é a probabilidade de pelo menos uma das 3 peças ter defeito?",
+   "linha": true,
+   "resposta": "27,1% (1 − 0,729 = 0,271)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual situação a fórmula binomial pode ser usada?",
+   "alternativas": [
+    "Tirar 3 cartas de um baralho sem devolver, contando os ases",
+    "Lançar um dado 10 vezes e contar quantas vezes sai número par",
+    "Medir a altura de 10 alunos",
+    "Sortear 2 pessoas de uma sala de 5"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique com suas palavras por que o número C(n, k) aparece na fórmula da probabilidade binomial.",
+   "linhas": 3,
+   "resposta": "Porque os k sucessos podem acontecer em posições diferentes entre as n tentativas. C(n, k) conta quantas ordens diferentes existem, e todas têm a mesma probabilidade pᵏ(1 − p)ⁿ⁻ᵏ."
+  }
+ ]
+}

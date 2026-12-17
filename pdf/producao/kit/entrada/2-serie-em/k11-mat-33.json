@@ -1,0 +1,161 @@
+{
+ "id": "k11-mat-33",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Planilhas: orçamento, fórmulas e porcentagens",
+ "resumo": "Usar fórmulas de planilha para controlar um orçamento, calcular porcentagens e tomar decisões de consumo.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT203",
+  "EM13MAT104"
+ ],
+ "desenhos": {
+  "k11-mat-33-planilha": "<svg viewBox=\"0 0 340 242\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"238\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"6\" y=\"14\" width=\"326\" height=\"192\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"6\" y=\"14\" width=\"326\" height=\"24\" rx=\"6\" fill=\"#e8e4dc\" stroke=\"#16213f\" stroke-width=\"0\"/><text x=\"19\" y=\"31\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\"></text><text x=\"75\" y=\"31\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A</text><text x=\"151\" y=\"31\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">B</text><text x=\"217\" y=\"31\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">C</text><text x=\"291\" y=\"31\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">D</text><rect x=\"6\" y=\"38\" width=\"26\" height=\"168\" rx=\"0\" fill=\"#e8e4dc\" stroke=\"#16213f\" stroke-width=\"0\"/><rect x=\"32\" y=\"38\" width=\"300\" height=\"24\" rx=\"0\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"0\"/><text x=\"19\" y=\"55\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1</text><text x=\"38\" y=\"55\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">Item</text><text x=\"178\" y=\"55\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">Previsto</text><text x=\"244\" y=\"55\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">Gasto</text><text x=\"326\" y=\"55\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">Diferença</text><text x=\"19\" y=\"79\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2</text><text x=\"38\" y=\"79\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">Aluguel</text><text x=\"178\" y=\"79\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">900</text><text x=\"244\" y=\"79\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">900</text><text x=\"326\" y=\"79\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">0</text><text x=\"19\" y=\"103\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">3</text><text x=\"38\" y=\"103\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">Mercado</text><text x=\"178\" y=\"103\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">1 100</text><text x=\"244\" y=\"103\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">1 240</text><text x=\"326\" y=\"103\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#b8325a\">−140</text><text x=\"19\" y=\"127\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">4</text><text x=\"38\" y=\"127\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">Energia</text><text x=\"178\" y=\"127\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">180</text><text x=\"244\" y=\"127\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">150</text><text x=\"326\" y=\"127\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">30</text><text x=\"19\" y=\"151\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">5</text><text x=\"38\" y=\"151\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">Transporte</text><text x=\"178\" y=\"151\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">320</text><text x=\"244\" y=\"151\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">290</text><text x=\"326\" y=\"151\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">30</text><text x=\"19\" y=\"175\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">6</text><text x=\"38\" y=\"175\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">Lazer</text><text x=\"178\" y=\"175\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">200</text><text x=\"244\" y=\"175\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">260</text><text x=\"326\" y=\"175\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#b8325a\">−60</text><rect x=\"32\" y=\"182\" width=\"300\" height=\"24\" rx=\"0\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"0\"/><text x=\"19\" y=\"199\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">7</text><text x=\"38\" y=\"199\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">Total</text><text x=\"178\" y=\"199\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">2 700</text><text x=\"244\" y=\"199\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">2 840</text><text x=\"326\" y=\"199\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#b8325a\" font-weight=\"bold\">−140</text><path d=\"M32 14V206M118 14V206M184 14V206M250 14V206M6 38H332M6 62H332M6 86H332M6 110H332M6 134H332M6 158H332M6 182H332\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"6\" y=\"14\" width=\"326\" height=\"192\" rx=\"6\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"228\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Renda da família no mês: R$ 3 000</text></svg>",
+  "k11-mat-33-setores": "<svg viewBox=\"0 0 340 212\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"208\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"22\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Para onde foram os R$ 2 840 gastos</text><path d=\"M100 120L100 42A78 78 0 0 1 171.2 151.8Z\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"200\" y=\"44\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"226\" y=\"58\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">Aluguel: 900</text><path d=\"M100 120L171.2 151.8A78 78 0 0 1 22 118.3Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"200\" y=\"72\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"226\" y=\"86\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">Mercado: 1 240</text><path d=\"M100 120L22 118.3A78 78 0 0 1 26.8 93Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"200\" y=\"100\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"226\" y=\"114\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">Energia: 150</text><path d=\"M100 120L26.8 93A78 78 0 0 1 57.6 54.6Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"200\" y=\"128\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"226\" y=\"142\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">Transporte: 290</text><path d=\"M100 120L57.6 54.6A78 78 0 0 1 100 42Z\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"200\" y=\"156\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"226\" y=\"170\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">Lazer: 260</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Numa planilha, cada célula tem um endereço: a coluna (letra) e a linha (número), como C3. Uma fórmula começa com = e usa os endereços: =B3−C3 subtrai, =SOMA(C2:C6) soma de C2 até C6, e =C2/C7 divide. Se um valor muda, a planilha refaz as contas sozinha. Exemplo: se B3 = 1 100 e C3 = 1 240, a fórmula =B3−C3 em D3 dá −140, e o sinal negativo mostra que se gastou mais do que o previsto."
+  },
+  {
+   "t": "figura",
+   "nome": "k11-mat-33-planilha",
+   "legenda": "Planilha do orçamento de uma família num mês (valores em reais, inventados para o exercício). A coluna D tem a fórmula =B−C de cada linha.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o conteúdo da célula C3?",
+   "alternativas": [
+    "1 100",
+    "1 240",
+    "Mercado",
+    "−140"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual fórmula foi digitada em D5? Qual é o resultado?",
+   "linha": true,
+   "resposta": "=B5−C5, que dá 30."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual fórmula calcula o total gasto, na célula C7?",
+   "alternativas": [
+    "=C2+C6",
+    "=SOMA(B2:B6)",
+    "=SOMA(C2:C6)",
+    "=SOMA(C2:D6)"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em quais itens a família gastou mais do que tinha previsto?",
+   "alternativas": [
+    "Aluguel e Energia",
+    "Mercado e Lazer",
+    "Transporte e Lazer",
+    "Só no Mercado"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que porcentagem da renda de R$ 3 000 foi para o aluguel?",
+   "alternativas": [
+    "9%",
+    "25%",
+    "30%",
+    "32%"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto sobrou da renda no fim do mês?",
+   "linha": true,
+   "resposta": "R$ 160,00 (3 000 − 2 840)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A conta de energia deve subir 12% no mês que vem. Qual fórmula calcula o novo valor a partir de C4, e quanto ele dá?",
+   "alternativas": [
+    "=C4+12, que dá 162",
+    "=C4*1,12, que dá 168",
+    "=C4*12, que dá 1 800",
+    "=C4/1,12, que dá cerca de 134"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na célula E2 foi digitado =C2/$C$7, para calcular a fatia do aluguel no gasto total. Ao copiar essa fórmula para E3, o que aparece em E3?",
+   "alternativas": [
+    "=C2/$C$7",
+    "=C3/$C$8",
+    "=C3/$C$7",
+    "=D3/$C$7"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "figura",
+   "nome": "k11-mat-33-setores",
+   "legenda": "Gráfico de setores do gasto real de cada item.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "No gráfico de setores, qual item tem a maior fatia? Qual é o ângulo aproximado desse setor?",
+   "linha": true,
+   "resposta": "Mercado, com cerca de 157° (1 240 / 2 840 · 360°)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o gasto com mercado, de R$ 1 240, subir 5% por mês durante dois meses seguidos, para quanto vai?",
+   "alternativas": [
+    "R$ 1 302,00",
+    "R$ 1 364,00",
+    "R$ 1 367,10",
+    "R$ 1 488,00"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um produto teve 10% de desconto e, depois, 10% de aumento. Em relação ao preço inicial, o preço final é:",
+   "alternativas": [
+    "igual",
+    "1% menor",
+    "1% maior",
+    "10% menor"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a família guardar a sobra de R$ 160,00 todo mês, quanto terá guardado em 12 meses, sem contar juros?",
+   "linha": true,
+   "resposta": "R$ 1 920,00"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A família quer guardar pelo menos 10% da renda por mês. Se cortar o lazer para R$ 100,00 e o mercado para R$ 1 100,00, mantendo o resto, ela atinge a meta? Mostre as contas.",
+   "linhas": 3,
+   "resposta": "Sim. O gasto cai para 2 840 − 160 − 140 = R$ 2 540,00, e sobram 3 000 − 2 540 = R$ 460,00, mais que os R$ 300,00 da meta (10% de 3 000)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na planilha, a fórmula =SE(D2<0;\"acima\";\"ok\") escreve \"acima\" quando o gasto passou do previsto. Explique como ela funciona e diga o que aparece nas linhas 2 a 6.",
+   "linhas": 3,
+   "resposta": "A fórmula testa se a diferença em D é negativa. Se for, escreve \"acima\"; senão, \"ok\". Linhas 2 a 6: ok, acima, ok, ok, acima."
+  }
+ ]
+}

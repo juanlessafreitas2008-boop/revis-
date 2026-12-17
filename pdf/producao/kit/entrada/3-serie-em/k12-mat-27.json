@@ -1,0 +1,162 @@
+{
+ "id": "k12-mat-27",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Área da superfície: embalagens, pintura e revestimento",
+ "resumo": "Calcular a área total de prismas, cilindros, pirâmides e cones pelas planificações e estimar o gasto de material em situações reais.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT309",
+  "EM13MAT201"
+ ],
+ "desenhos": {
+  "k12-mat-27-caixa": "<svg viewBox=\"0 0 410 264\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"406\" height=\"260\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"62\" y=\"20\" width=\"112\" height=\"42\" rx=\"2\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"118\" y=\"46\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">trás 8 × 3</text><rect x=\"62\" y=\"62\" width=\"112\" height=\"70\" rx=\"2\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"118\" y=\"102\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">tampa 8 × 5</text><rect x=\"62\" y=\"132\" width=\"112\" height=\"42\" rx=\"2\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"118\" y=\"158\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">frente 8 × 3</text><rect x=\"62\" y=\"174\" width=\"112\" height=\"70\" rx=\"2\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"118\" y=\"214\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">fundo 8 × 5</text><rect x=\"20\" y=\"62\" width=\"42\" height=\"70\" rx=\"2\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2.5\"/><rect x=\"174\" y=\"62\" width=\"42\" height=\"70\" rx=\"2\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"41\" y=\"95\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">3 × 5</text><text x=\"195\" y=\"95\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">3 × 5</text><rect x=\"228\" y=\"70\" width=\"166\" height=\"96\" rx=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"311\" y=\"94\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Área total:</text><text x=\"311\" y=\"116\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">2 × (8×5 + 8×3 + 5×3)</text><text x=\"311\" y=\"138\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">= 2 × 79</text><text x=\"311\" y=\"158\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">= 158 cm²</text></svg>",
+  "k12-mat-27-cilindro": "<svg viewBox=\"0 0 400 276\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"272\" rx=\"14\" fill=\"#fff8ef\"/><circle cx=\"90\" cy=\"56\" r=\"30\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"90\" cy=\"236\" r=\"30\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"90\" y1=\"56\" x2=\"120\" y2=\"56\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"105\" y=\"50\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">r = 5</text><rect x=\"20\" y=\"86\" width=\"300\" height=\"120\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"122\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">lateral: 2πr × h</text><text x=\"170\" y=\"166\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">comprimento = 2πr (contorno da base)</text><line x1=\"170\" y1=\"182\" x2=\"24\" y2=\"182\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"24,182 30.3,179 30.3,185\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"170\" y1=\"182\" x2=\"316\" y2=\"182\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"316,182 309.7,185 309.7,179\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"332\" y1=\"146\" x2=\"332\" y2=\"88\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"332,88 335,94.3 329,94.3\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"332\" y1=\"146\" x2=\"332\" y2=\"204\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"332,204 329,197.7 335,197.7\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"340\" y=\"151\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">h = 10</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A área total de um sólido é a soma das áreas de todas as faces, que vemos bem quando o sólido é planificado (aberto no plano). Ela mede o material gasto em embalagens, pinturas e revestimentos. Exemplo: uma caixa de 10 cm × 6 cm × 4 cm tem três pares de faces iguais, então A = 2 × (60 + 40 + 24) = 248 cm². No cilindro, a lateral aberta vira um retângulo de comprimento 2πr, e A = 2πr² + 2πr × h."
+  },
+  {
+   "t": "figura",
+   "nome": "k12-mat-27-caixa",
+   "legenda": "Planificação de uma caixa de 8 cm × 5 cm × 3 cm.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área total de um cubo com aresta de 5 cm?",
+   "alternativas": [
+    "25 cm²",
+    "125 cm²",
+    "100 cm²",
+    "150 cm²"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando a planificação da caixa, explique de onde vem cada parcela da área total e confira o resultado.",
+   "linha": true,
+   "resposta": "Há duas faces 8 × 5 (40 cm² cada), duas 8 × 3 (24 cm²) e duas 5 × 3 (15 cm²): 2 × (40 + 24 + 15) = 158 cm²."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um cilindro tem raio 5 cm e altura 10 cm. Usando π = 3,14, sua área total é:",
+   "alternativas": [
+    "314 cm²",
+    "471 cm²",
+    "392,5 cm²",
+    "157 cm²"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na planificação do cilindro, qual é o comprimento do retângulo da lateral? Use π = 3,14.",
+   "linha": true,
+   "resposta": "31,4 cm (2 × 3,14 × 5).",
+   "fig": "k12-mat-27-cilindro"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um rótulo cobre toda a lateral de uma lata de raio 4 cm e altura 12 cm. Com π = 3,14, a área do rótulo é:",
+   "alternativas": [
+    "150,72 cm²",
+    "301,44 cm²",
+    "602,88 cm²",
+    "200,96 cm²"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma parede de 4 m por 2,5 m tem uma porta de 0,8 m por 2,1 m. Qual é a área a ser pintada?",
+   "linha": true,
+   "resposta": "8,32 m² (10 - 1,68)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A tinta escolhida rende 10 m² por litro e a parede da questão anterior receberá duas demãos. Se a tinta é vendida em latas de 1 litro, quantas latas devem ser compradas?",
+   "alternativas": [
+    "1 lata",
+    "3 latas",
+    "2 latas",
+    "4 latas"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma piscina de 8 m × 4 m com 1,5 m de profundidade será revestida com azulejos no fundo e nas quatro paredes. A área a revestir é:",
+   "alternativas": [
+    "32 m²",
+    "48 m²",
+    "68 m²",
+    "104 m²"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os azulejos da piscina medem 20 cm × 20 cm. Quantos azulejos são necessários, sem contar perdas?",
+   "linha": true,
+   "resposta": "1 700 azulejos (cada um tem 0,04 m²; 68 ÷ 0,04 = 1 700)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pirâmide de base quadrada tem lado da base 6 cm, e cada face lateral é um triângulo de altura 5 cm. A área total é:",
+   "alternativas": [
+    "96 cm²",
+    "66 cm²",
+    "60 cm²",
+    "126 cm²"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "A área lateral de um cone é π × r × g, em que g é a geratriz. Calcule a área lateral de um cone com r = 3 cm e g = 5 cm, usando π = 3,14.",
+   "linha": true,
+   "resposta": "47,1 cm² (3,14 × 3 × 5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa sem tampa tem 30 cm de comprimento, 20 cm de largura e 10 cm de altura. Quanto papelão é usado nela?",
+   "alternativas": [
+    "2 200 cm²",
+    "1 600 cm²",
+    "1 100 cm²",
+    "6 000 cm²"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se todas as medidas de uma caixa forem dobradas, a quantidade de material da superfície fica:",
+   "alternativas": [
+    "2 vezes maior",
+    "4 vezes maior",
+    "6 vezes maior",
+    "8 vezes maior"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A turma vai cercar com tela uma horta retangular de 6 m por 3 m. A tela é vendida em rolos de 5 m. Quantos rolos precisam ser comprados?",
+   "linha": true,
+   "resposta": "4 rolos (perímetro 18 m; 3 rolos dão só 15 m)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas latas guardam o mesmo volume: a lata A tem r = 4 cm e h = 9 cm; a lata B tem r = 3 cm e h = 16 cm. Calcule a área total de cada uma (π = 3,14) e diga qual gasta menos metal.",
+   "linhas": 3,
+   "resposta": "A: 2π × 16 + 2π × 4 × 9 = 104π ≈ 326,56 cm². B: 2π × 9 + 2π × 3 × 16 = 114π ≈ 357,96 cm². A lata A gasta menos metal."
+  }
+ ]
+}

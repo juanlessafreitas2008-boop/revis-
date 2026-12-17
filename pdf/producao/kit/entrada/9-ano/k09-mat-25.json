@@ -1,0 +1,156 @@
+{
+ "id": "k09-mat-25",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Localizando raízes na reta numérica",
+ "resumo": "Marcar √2, √5 e outras raízes na reta numérica com régua, compasso e o teorema de Pitágoras, e comparar números reais.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09MA01",
+  "EF09MA02"
+ ],
+ "desenhos": {
+  "k09-mat-25-reta": "<svg viewBox=\"0 0 480 280\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"476\" height=\"276\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"110\" y=\"50\" width=\"100\" height=\"100\" rx=\"2\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"110\" y1=\"150\" x2=\"210\" y2=\"50\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M 210 50 A 141.4 141.4 0 0 1 251.4 150\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"6 5\"/><polygon points=\"110,150 310,150 310,250\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M 310 250 A 223.6 223.6 0 0 0 333.6 150\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"6 5\"/><line x1=\"20\" y1=\"150\" x2=\"462\" y2=\"150\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"462,150 454.8,153.5 454.8,146.5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><line x1=\"10\" y1=\"143\" x2=\"10\" y2=\"157\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"10\" y=\"174\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">-1</text><line x1=\"110\" y1=\"143\" x2=\"110\" y2=\"157\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"101\" y=\"174\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">0</text><line x1=\"210\" y1=\"143\" x2=\"210\" y2=\"157\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"201\" y=\"174\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1</text><line x1=\"310\" y1=\"143\" x2=\"310\" y2=\"157\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"301\" y=\"138\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2</text><line x1=\"410\" y1=\"143\" x2=\"410\" y2=\"157\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"410\" y=\"174\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">3</text><circle cx=\"251.4\" cy=\"150\" r=\"5\" fill=\"#16213f\"/><text x=\"269.4\" y=\"138\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">√2</text><circle cx=\"333.6\" cy=\"150\" r=\"5\" fill=\"#16213f\"/><text x=\"341.6\" y=\"176\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">√5</text><text x=\"160\" y=\"42\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1</text><text x=\"198\" y=\"100\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1</text><text x=\"298\" y=\"206\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1</text><text x=\"142\" y=\"92\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\" font-style=\"italic\">d</text></svg>",
+  "k09-mat-25-espiral": "<svg viewBox=\"0 0 380 280\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"376\" height=\"276\" rx=\"14\" fill=\"#fff8ef\"/><polygon points=\"220,230 300,230 300,150\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"220,230 300,150 243.4,93.4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"220,230 243.4,93.4 164.6,79.9\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"220,230 164.6,79.9 89.5,107.6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"317.6\" y=\"186.2\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1</text><text x=\"283.1\" y=\"102.9\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1</text><text x=\"200.5\" y=\"60.1\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1</text><text x=\"106.6\" y=\"68.8\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1</text><rect x=\"253\" y=\"172\" width=\"30\" height=\"20\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"268\" y=\"187\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">√2</text><rect x=\"219.1\" y=\"138.1\" width=\"30\" height=\"20\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"234.1\" y=\"153.1\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">√3</text><rect x=\"171.8\" y=\"129.9\" width=\"30\" height=\"20\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"186.8\" y=\"144.9\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">√4</text><rect x=\"126.7\" y=\"146.6\" width=\"30\" height=\"20\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"141.7\" y=\"161.6\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">√5</text><text x=\"260\" y=\"248\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1</text><circle cx=\"220\" cy=\"230\" r=\"5\" fill=\"#16213f\"/><text x=\"230\" y=\"250\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">O</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Todo número real tem um ponto na reta numérica, até os irracionais. Para marcar √2, desenhamos um quadrado de lado 1 apoiado entre 0 e 1. Pelo teorema de Pitágoras, a diagonal d mede √(1² + 1²) = √2. Depois, com a ponta seca do compasso no 0 e abertura igual à diagonal, giramos até a reta: o arco toca a reta exatamente em √2. Para √5, usamos um triângulo retângulo de catetos 2 e 1, porque 2² + 1² = 5."
+  },
+  {
+   "t": "figura",
+   "nome": "k09-mat-25-reta",
+   "legenda": "Em cima, a diagonal do quadrado de lado 1 é levada até a reta e marca √2. Embaixo, a hipotenusa do triângulo de catetos 2 e 1 marca √5.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "No desenho, o quadrado azul tem lado 1. Quanto mede a sua diagonal d?",
+   "alternativas": [
+    "2",
+    "√2",
+    "1,5",
+    "√3"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que o ponto em que o arco toca a reta fica à mesma distância do 0 que o comprimento da diagonal?",
+   "linhas": 2,
+   "resposta": "Porque todos os pontos de um arco feito com o compasso ficam à mesma distância da ponta seca (o 0); essa distância é a abertura do compasso, igual à diagonal."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Entre quais números inteiros consecutivos fica o ponto √2? Justifique com quadrados.",
+   "linha": true,
+   "resposta": "Entre 1 e 2, pois 1² = 1 e 2² = 4, e 2 está entre 1 e 4."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para marcar √5, o desenho usa um triângulo retângulo com catetos de medidas:",
+   "alternativas": [
+    "1 e 1",
+    "1 e 4",
+    "2 e 1",
+    "2 e 3"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quais catetos inteiros você usaria para marcar √10 na reta?",
+   "linha": true,
+   "resposta": "3 e 1, pois 3² + 1² = 9 + 1 = 10."
+  },
+  {
+   "t": "questao",
+   "enunciado": "E para marcar √13?",
+   "linha": true,
+   "resposta": "3 e 2, pois 3² + 2² = 9 + 4 = 13."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo retângulo tem os dois catetos medindo 2. Que número a sua hipotenusa marca na reta?",
+   "alternativas": [
+    "4",
+    "√6",
+    "√4",
+    "√8"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes pontos fica mais perto de √5 na reta numérica?",
+   "alternativas": [
+    "2,2",
+    "2",
+    "2,3",
+    "2,5"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sabendo que 1,7² = 2,89 e 1,8² = 3,24, entre quais números com uma casa decimal fica √3?",
+   "linha": true,
+   "resposta": "Entre 1,7 e 1,8."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escreva em ordem crescente: √5, 2, √3 e 1,5.",
+   "linha": true,
+   "resposta": "1,5 < √3 < 2 < √5"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes números NÃO é irracional?",
+   "alternativas": [
+    "√7",
+    "√9",
+    "π",
+    "√2"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "figura",
+   "nome": "k09-mat-25-espiral",
+   "legenda": "Espiral de triângulos retângulos: cada novo triângulo tem um cateto 1 e o outro igual à hipotenusa do anterior."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na espiral, a hipotenusa de um triângulo vira cateto do próximo, e o outro cateto mede sempre 1. Qual hipotenusa é um número inteiro?",
+   "alternativas": [
+    "A do 1º triângulo",
+    "A do 2º triângulo",
+    "A do 4º triângulo",
+    "A do 3º triângulo"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a espiral continuasse, quanto mediria a hipotenusa do 8º triângulo? Ela seria racional ou irracional?",
+   "linha": true,
+   "resposta": "√9 = 3, um número racional (inteiro)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como você marcaria o ponto -√2 na reta usando o mesmo quadrado do desenho?",
+   "linhas": 2,
+   "resposta": "Com a ponta seca no 0 e a mesma abertura (a diagonal √2), giraria o compasso para o lado esquerdo do zero. O arco toca a reta em -√2."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Bia disse que √2 fica em 1,5, \"bem no meio entre 1 e 2\". Explique por que ela errou e dê uma aproximação melhor.",
+   "linhas": 3,
+   "resposta": "1,5² = 2,25, que é maior que 2, então √2 é menor que 1,5. Como 1,4² = 1,96 e 1,5² = 2,25, √2 fica entre 1,4 e 1,5 (cerca de 1,41)."
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "id": "k11-mat-31",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Projeções cartográficas: a matemática dos mapas",
+ "resumo": "Entender por que todo mapa deforma e calcular, com o cosseno, quanto a projeção de Mercator amplia as áreas.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13MAT509"
+ ],
+ "desenhos": {
+  "k11-mat-31-superficies": "<svg viewBox=\"0 0 340 186\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"182\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"60\" cy=\"96\" r=\"38\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"60\" cy=\"96\" rx=\"38\" ry=\"10.64\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"1.5\"/><ellipse cx=\"60\" cy=\"96\" rx=\"15.200000000000001\" ry=\"38\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"1.5\"/><rect x=\"22\" y=\"48\" width=\"76\" height=\"96\" fill=\"#f6c86e\" fill-opacity=\"0.55\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"60\" cy=\"48\" rx=\"38\" ry=\"9\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"60\" y=\"168\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">cilíndrica</text><circle cx=\"170\" cy=\"106\" r=\"38\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"170\" cy=\"106\" rx=\"38\" ry=\"10.64\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"1.5\"/><ellipse cx=\"170\" cy=\"106\" rx=\"15.200000000000001\" ry=\"38\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"1.5\"/><polygon points=\"170,30 121.5,114 218.5,114\" fill=\"#f6c86e\" fill-opacity=\"0.55\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse cx=\"170\" cy=\"114\" rx=\"48.5\" ry=\"9\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"170\" y=\"168\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">cônica</text><circle cx=\"280\" cy=\"104\" r=\"38\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"280\" cy=\"104\" rx=\"38\" ry=\"10.64\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"1.5\"/><ellipse cx=\"280\" cy=\"104\" rx=\"15.200000000000001\" ry=\"38\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"1.5\"/><polygon points=\"236,66 318,66 334,52 252,52\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"280\" cy=\"66\" r=\"3\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><text x=\"280\" y=\"168\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">plana (azimutal)</text></svg>",
+  "k11-mat-31-mercator": "<svg viewBox=\"0 0 340 240\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"236\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"22\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Círculos iguais na realidade, no mapa de Mercator</text><line x1=\"52\" y1=\"200\" x2=\"232\" y2=\"200\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"240\" y=\"204\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">0° (Equador)</text><line x1=\"52\" y1=\"161.3\" x2=\"232\" y2=\"161.3\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"240\" y=\"165.3\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">30°</text><line x1=\"52\" y1=\"138\" x2=\"232\" y2=\"138\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"240\" y=\"142\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">45°</text><line x1=\"52\" y1=\"107.3\" x2=\"232\" y2=\"107.3\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"240\" y=\"111.3\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">60°</text><line x1=\"52\" y1=\"77.8\" x2=\"232\" y2=\"77.8\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"240\" y=\"81.8\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">70°</text><line x1=\"52\" y1=\"77.8\" x2=\"52\" y2=\"200\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"97\" y1=\"77.8\" x2=\"97\" y2=\"200\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"142\" y1=\"77.8\" x2=\"142\" y2=\"200\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"187\" y1=\"77.8\" x2=\"187\" y2=\"200\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"232\" y1=\"77.8\" x2=\"232\" y2=\"200\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"74\" cy=\"200\" r=\"10\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"119\" cy=\"161.3\" r=\"11.5\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"187\" cy=\"107.3\" r=\"20\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"74\" y=\"228\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">× 1</text><text x=\"119\" y=\"228\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">× 1,33</text><text x=\"187\" y=\"228\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">× 4</text><text x=\"46\" y=\"228\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">área:</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Uma projeção cartográfica é um método matemático para passar a superfície da Terra, que é quase uma esfera, para um plano. Como uma esfera não pode ser planificada sem esticar ou rasgar, todo mapa deforma alguma coisa: ângulos, áreas, distâncias ou formas. Exemplo: numa projeção cilíndrica tangente ao Equador, o paralelo de 60° tem, na realidade, metade do comprimento do Equador (cos 60° = 0,5), mas no mapa ele aparece com o mesmo comprimento. Ele foi esticado 2 vezes."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Três superfícies de projeção"
+  },
+  {
+   "t": "figura",
+   "nome": "k11-mat-31-superficies",
+   "legenda": "O globo é projetado num cilindro, num cone ou num plano, que depois são abertos ou usados como mapa.",
+   "grande": true
+  },
+  {
+   "t": "tabela",
+   "titulo": "O que cada tipo conserva",
+   "cab": [
+    "Projeção",
+    "Conserva",
+    "Deforma"
+   ],
+   "linhas": [
+    [
+     "Conforme (ex.: Mercator)",
+     "os ângulos e as formas de áreas pequenas",
+     "as áreas, muito perto dos polos"
+    ],
+    [
+     "Equivalente (ex.: Peters)",
+     "as áreas, na proporção certa",
+     "as formas, que ficam esticadas"
+    ],
+    [
+     "Equidistante",
+     "as distâncias a partir de um ponto ou linha",
+     "áreas e formas, longe desse ponto"
+    ],
+    [
+     "Afilática",
+     "nenhuma propriedade de forma exata",
+     "tudo um pouco, para equilibrar"
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "titulo": "A matemática da deformação",
+   "paragrafos": [
+    "Numa projeção cilíndrica, todos os paralelos ficam com o comprimento do Equador. Um paralelo de latitude φ mede, na realidade, cos φ vezes o Equador. Por isso, no mapa, ele é esticado na horizontal 1 / cos φ vezes.",
+    "A projeção de Mercator, criada por Gerardus Mercator em 1569, estica também na vertical na mesma proporção, para não deformar os ângulos. Assim, a área fica multiplicada por (1 / cos φ)². A 60° de latitude, isso dá 2² = 4: uma região ali aparece com área 4 vezes maior do que apareceria no Equador. Por ser conforme, essa projeção foi muito usada na navegação, porque uma rota de rumo constante aparece como uma linha reta."
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k11-mat-31-mercator",
+   "legenda": "Na projeção de Mercator, os paralelos se afastam perto dos polos e círculos de mesmo tamanho real aparecem cada vez maiores.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que todo mapa plano tem alguma deformação?",
+   "alternativas": [
+    "Porque os satélites medem mal",
+    "Porque não é possível planificar uma esfera sem esticar ou rasgar a superfície",
+    "Porque os mapas são desenhados à mão",
+    "Porque a Terra gira"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa projeção cilíndrica tangente ao Equador, onde a deformação é menor?",
+   "alternativas": [
+    "Perto dos polos",
+    "Perto do Equador",
+    "Nos meridianos",
+    "É igual em todo o mapa"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A projeção de Mercator é conforme. Isso quer dizer que ela conserva:",
+   "alternativas": [
+    "as áreas",
+    "os ângulos",
+    "as distâncias entre quaisquer pontos",
+    "o tamanho dos países"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual tipo de projeção você escolheria para comparar o tamanho real de dois países?",
+   "alternativas": [
+    "Conforme",
+    "Equivalente",
+    "Plana centrada num polo",
+    "Qualquer uma, pois todas conservam áreas"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Considere o Equador com 40 000 km. Quanto mede, aproximadamente, o paralelo de 60°? (cos 60° = 0,5)",
+   "linha": true,
+   "resposta": "20 000 km (40 000 · 0,5)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela figura de Mercator, quantas vezes maior aparece a área de um círculo que está a 60° de latitude, comparado com um igual no Equador?",
+   "alternativas": [
+    "2 vezes",
+    "3 vezes",
+    "4 vezes",
+    "8 vezes"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A 30° de latitude, cos 30° ≈ 0,87. Quanto vale aproximadamente o fator de ampliação das áreas na projeção de Mercator?",
+   "linha": true,
+   "resposta": "Cerca de 1,33 (1 / 0,87 ≈ 1,15 e 1,15² ≈ 1,33)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para fazer um mapa da Antártida, em volta do Polo Sul, a superfície de projeção mais adequada é:",
+   "alternativas": [
+    "o cilindro tangente ao Equador",
+    "o plano tangente ao polo",
+    "o cone com vértice sobre o Equador",
+    "nenhuma, pois não se pode mapear o polo"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No mapa de Mercator, a Groenlândia parece ter quase o tamanho da África, mas a África tem área cerca de 14 vezes maior. Explique essa ilusão usando a ideia de fator de ampliação.",
+   "linhas": 3,
+   "resposta": "A Groenlândia fica em latitudes altas, onde o fator de ampliação das áreas, (1 / cos φ)², é muito grande. A África fica perto do Equador, onde o fator é próximo de 1. Por isso a Groenlândia aparece muito maior do que é."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um professor quer um mapa-múndi para mostrar a distribuição de florestas por área. Outro quer um mapa para traçar rotas de navio com rumo constante. Que tipo de projeção cada um deve usar? Justifique.",
+   "linhas": 3,
+   "resposta": "O primeiro deve usar uma projeção equivalente (como a de Peters), que conserva as áreas. O segundo deve usar uma projeção conforme, como a de Mercator, em que o rumo constante aparece como linha reta."
+  }
+ ]
+}

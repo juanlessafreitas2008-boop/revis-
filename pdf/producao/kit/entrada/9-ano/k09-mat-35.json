@@ -1,0 +1,151 @@
+{
+ "id": "k09-mat-35",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Demonstrando o teorema de Pitágoras com áreas",
+ "resumo": "Verificar e demonstrar o teorema de Pitágoras com áreas, reconhecer ternas pitagóricas e aplicar a recíproca.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09MA13",
+  "EF09MA14"
+ ],
+ "desenhos": {
+  "k09-mat-35-demonstracao": "<svg viewBox=\"0 0 300 290\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"296\" height=\"286\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"30\" y=\"24\" width=\"234\" height=\"234\" rx=\"2\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"30,24 114,24 30,174\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"114,24 264,24 264,108\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"264,108 264,258 180,258\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"180,258 30,258 30,174\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"114,24 264,108 180,258 30,174\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"155\" y=\"149\" font-family=\"Arial\" font-size=\"22\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">c²</text><text x=\"72\" y=\"18\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\" font-style=\"italic\">a</text><text x=\"189\" y=\"18\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\" font-style=\"italic\">b</text><text x=\"276\" y=\"71\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\" font-style=\"italic\">a</text><text x=\"276\" y=\"188\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\" font-style=\"italic\">b</text><text x=\"105\" y=\"276\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\" font-style=\"italic\">b</text><text x=\"222\" y=\"276\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\" font-style=\"italic\">a</text><text x=\"20\" y=\"104\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\" font-style=\"italic\">b</text><text x=\"20\" y=\"221\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\" font-style=\"italic\">a</text><text x=\"177\" y=\"82\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\" font-style=\"italic\">c</text></svg>",
+  "k09-mat-35-quadriculado": "<svg viewBox=\"0 0 310 280\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"306\" height=\"276\" rx=\"14\" fill=\"#fff8ef\"/><polygon points=\"115,186 187,186 187,258 115,258\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M133.0 186.0l-0.0 72.0M115.0 204.0l72.0 0.0M151.0 186.0l-0.0 72.0M115.0 222.0l72.0 0.0M169.0 186.0l-0.0 72.0M115.0 240.0l72.0 0.0\" stroke=\"#16213f\" stroke-width=\"1\" fill=\"none\"/><polygon points=\"115,132 115,186 61,186 61,132\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M115.0 150.0l-54.0 0.0M97.0 132.0l0.0 54.0M115.0 168.0l-54.0 0.0M79.0 132.0l0.0 54.0\" stroke=\"#16213f\" stroke-width=\"1\" fill=\"none\"/><polygon points=\"115,132 187,186 241,114 169,60\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M129.4 142.8l54.0 -72.0M125.8 117.6l72.0 54.0M143.8 153.6l54.0 -72.0M136.6 103.2l72.0 54.0M158.2 164.4l54.0 -72.0M147.4 88.8l72.0 54.0M172.6 175.2l54.0 -72.0M158.2 74.4l72.0 54.0\" stroke=\"#16213f\" stroke-width=\"1\" fill=\"none\"/><polygon points=\"115,186 187,186 115,132\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"135\" y=\"210\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"151\" y=\"228\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">16</text><rect x=\"72\" y=\"147\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"88\" y=\"165\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">9</text><rect x=\"162\" y=\"111\" width=\"32\" height=\"24\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"178\" y=\"129\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">25</text><polyline points=\"115,176 125,176 125,186\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O teorema de Pitágoras diz que, em todo triângulo retângulo, o quadrado da hipotenusa é igual à soma dos quadrados dos catetos: a² + b² = c². Verificar é testar em um exemplo, como contar quadradinhos no triângulo de lados 3, 4 e 5. Demonstrar é mostrar que vale sempre. Uma demonstração famosa usa áreas: dentro de um quadrado de lado a + b, colocamos quatro triângulos retângulos iguais, de catetos a e b e hipotenusa c. O espaço que sobra no meio é um quadrado de lado c. Comparando as áreas, chegamos ao teorema."
+  },
+  {
+   "t": "figura",
+   "nome": "k09-mat-35-demonstracao",
+   "legenda": "Quadrado de lado a + b com quatro triângulos retângulos iguais (amarelos) e, no meio, um quadrado de lado c.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual expressão representa a área do quadrado grande, de lado a + b?",
+   "alternativas": [
+    "a² + b²",
+    "(a + b)²",
+    "2(a + b)",
+    "a · b"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área de cada triângulo amarelo, em função de a e b?",
+   "linha": true,
+   "resposta": "a · b ÷ 2"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A área do quadrado grande também é a soma das áreas das peças. Qual igualdade mostra isso?",
+   "alternativas": [
+    "(a + b)² = c² + 4 · ab/2",
+    "(a + b)² = c² + ab",
+    "(a + b)² = 4c²",
+    "(a + b)² = c² - 2ab"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Desenvolva (a + b)² e termine a demonstração, mostrando que a² + b² = c².",
+   "linhas": 3,
+   "resposta": "(a + b)² = a² + 2ab + b². Como (a + b)² = c² + 2ab, temos a² + 2ab + b² = c² + 2ab. Tirando 2ab dos dois lados: a² + b² = c²."
+  },
+  {
+   "t": "figura",
+   "nome": "k09-mat-35-quadriculado",
+   "legenda": "Verificação no triângulo de catetos 3 e 4: os quadrados construídos sobre os lados têm 9, 16 e 25 quadradinhos."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na verificação com quadradinhos, que conta mostra que o teorema vale para o triângulo 3, 4, 5?",
+   "linha": true,
+   "resposta": "9 + 16 = 25 (3² + 4² = 5²)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a diferença entre a figura dos quadradinhos e a figura com os quatro triângulos?",
+   "linhas": 2,
+   "resposta": "A dos quadradinhos verifica o teorema em um caso (3, 4 e 5). A dos quatro triângulos usa letras a, b e c e por isso demonstra que vale para qualquer triângulo retângulo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual destes trios forma um triângulo retângulo?",
+   "alternativas": [
+    "4, 5, 6",
+    "5, 10, 13",
+    "5, 12, 13",
+    "6, 7, 9"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Multiplicando os lados 3, 4 e 5 por 2, obtemos 6, 8 e 10. Esse novo triângulo:",
+   "alternativas": [
+    "não é retângulo, porque 6 + 8 é diferente de 10",
+    "só é retângulo se for desenhado em papel quadriculado",
+    "é retângulo só quando os lados são ímpares",
+    "também é retângulo, porque 36 + 64 = 100"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os catetos de um triângulo retângulo medem 9 cm e 12 cm. Quanto mede a hipotenusa?",
+   "linha": true,
+   "resposta": "15 cm (81 + 144 = 225 = 15²)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O triângulo de lados 7 cm, 24 cm e 25 cm é retângulo? Mostre a conta.",
+   "linha": true,
+   "resposta": "Sim: 7² + 24² = 49 + 576 = 625 = 25²."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um pedreiro quer conferir se o canto entre duas paredes é reto. Ele marca 60 cm em uma parede e 80 cm na outra, a partir do canto, e mede a distância entre as marcas. Que medida ele deve encontrar e por quê?",
+   "linhas": 3,
+   "resposta": "100 cm, porque 60² + 80² = 3 600 + 6 400 = 10 000 = 100². Se a medida for 100 cm, o triângulo é retângulo e o canto é reto."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma rampa tem 5 m de comprimento e sobe 1,4 m de altura. Qual é a distância horizontal que ela ocupa no chão?",
+   "linha": true,
+   "resposta": "4,8 m (√(25 - 1,96) = √23,04 = 4,8)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa tem 3 cm de largura, 4 cm de comprimento e 12 cm de altura. Quanto mede a diagonal que vai de um canto do fundo ao canto oposto da tampa?",
+   "linha": true,
+   "resposta": "13 cm: a diagonal do fundo mede 5 cm (3, 4, 5) e depois √(5² + 12²) = √169 = 13."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a área de um quadrado cuja diagonal mede 10 cm?",
+   "alternativas": [
+    "100 cm²",
+    "50 cm²",
+    "20 cm²",
+    "25 cm²"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os lados de um triângulo medem 6 cm, 7 cm e 9 cm. Ele é retângulo? Justifique.",
+   "linha": true,
+   "resposta": "Não, pois 6² + 7² = 36 + 49 = 85, que é diferente de 9² = 81."
+  }
+ ]
+}

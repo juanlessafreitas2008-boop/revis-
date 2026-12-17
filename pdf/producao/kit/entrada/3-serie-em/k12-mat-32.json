@@ -1,0 +1,192 @@
+{
+ "id": "k12-mat-32",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Algoritmos e fluxogramas: passo a passo para resolver problemas",
+ "resumo": "Ler, executar e escrever algoritmos em linguagem comum, pseudocódigo, fluxograma e um pouco de Python, com decisões e repetições.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT315",
+  "EM13MAT405"
+ ],
+ "desenhos": {
+  "k12-mat-32-media": "<svg viewBox=\"0 0 490 420\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"486\" height=\"416\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"75\" y=\"11\" width=\"110\" height=\"30\" rx=\"15\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"130\" y=\"31\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">início</text><line x1=\"130\" y1=\"41\" x2=\"130\" y2=\"60\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"130,60 127,53.7 133,53.7\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"67,60 217,60 193,92 43,92\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"130\" y=\"81\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">ler N1 e N2</text><line x1=\"130\" y1=\"92\" x2=\"130\" y2=\"110\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"130,110 127,103.7 133,103.7\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"55\" y=\"110\" width=\"150\" height=\"32\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"130\" y=\"131\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">M = (N1 + N2) ÷ 2</text><line x1=\"130\" y1=\"142\" x2=\"130\" y2=\"162\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"130,162 127,155.7 133,155.7\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"130,162 190,190 130,218 70,190\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"130\" y=\"195\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">M ≥ 6?</text><line x1=\"190\" y1=\"190\" x2=\"292\" y2=\"190\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"292,190 285.7,193 285.7,187\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"214\" y=\"183\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">sim</text><rect x=\"292\" y=\"174\" width=\"160\" height=\"32\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"372\" y=\"195\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">escrever \"aprovado\"</text><line x1=\"130\" y1=\"218\" x2=\"130\" y2=\"244\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"130,244 127,237.7 133,237.7\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"138\" y=\"236\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">não</text><polygon points=\"130,244 190,272 130,300 70,272\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"130\" y=\"277\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">M ≥ 4?</text><line x1=\"190\" y1=\"272\" x2=\"292\" y2=\"272\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"292,272 285.7,275 285.7,269\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"214\" y=\"265\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">sim</text><rect x=\"292\" y=\"256\" width=\"160\" height=\"32\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"372\" y=\"277\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">escrever \"recuperação\"</text><line x1=\"130\" y1=\"300\" x2=\"130\" y2=\"324\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"130,324 127,317.7 133,317.7\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"138\" y=\"316\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">não</text><rect x=\"55\" y=\"324\" width=\"150\" height=\"32\" rx=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"130\" y=\"345\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">escrever \"reprovado\"</text><line x1=\"130\" y1=\"356\" x2=\"130\" y2=\"378\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"130,378 127,371.7 133,371.7\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"75\" y=\"379\" width=\"110\" height=\"30\" rx=\"15\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"130\" y=\"399\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">fim</text><polyline points=\"452,190 470,190 470,394 186,394\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"452\" y1=\"272\" x2=\"470\" y2=\"272\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"186,394 193,390 193,398\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+  "k12-mat-32-laco": "<svg viewBox=\"0 0 400 280\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"276\" rx=\"14\" fill=\"#fff8ef\"/><polygon points=\"72,8 172,8 148,40 48,40\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"110\" y=\"29\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">ler n</text><line x1=\"110\" y1=\"40\" x2=\"110\" y2=\"58\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"110,58 107,51.7 113,51.7\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"40\" y=\"58\" width=\"140\" height=\"32\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"110\" y=\"79\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">S = 0 e i = 1</text><line x1=\"110\" y1=\"90\" x2=\"110\" y2=\"110\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"110,110 107,103.7 113,103.7\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"110,110 165,138 110,166 55,138\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"110\" y=\"143\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">i ≤ n?</text><line x1=\"110\" y1=\"166\" x2=\"110\" y2=\"186\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"110,186 107,179.7 113,179.7\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"118\" y=\"180\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">sim</text><rect x=\"50\" y=\"186\" width=\"120\" height=\"32\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"110\" y=\"207\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">S = S + i</text><line x1=\"110\" y1=\"218\" x2=\"110\" y2=\"236\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"110,236 107,229.7 113,229.7\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"50\" y=\"236\" width=\"120\" height=\"32\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"110\" y=\"257\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">i = i + 1</text><polyline points=\"50,252 24,252 24,138 47,138\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"55,138 47,134 47,142\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"165\" y1=\"138\" x2=\"236\" y2=\"138\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"236,138 229.7,141 229.7,135\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"186\" y=\"131\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">não</text><rect x=\"237\" y=\"122\" width=\"106\" height=\"32\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"290\" y=\"143\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">escrever S</text><rect x=\"186\" y=\"196\" width=\"200\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"286\" y=\"218\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Com n = 3:</text><text x=\"286\" y=\"238\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">S = 0 + 1 + 2 + 3</text><text x=\"286\" y=\"256\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">escreve 6</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Algoritmo é uma sequência finita de instruções claras que resolve um problema. Ele pode ser escrito em linguagem comum, em pseudocódigo, em uma linguagem de programação ou desenhado como fluxograma. No fluxograma, o oval marca início e fim, o paralelogramo é entrada ou saída de dados, o retângulo é um cálculo e o losango é uma decisão com respostas sim ou não. Exemplo: para N1 = 8 e N2 = 6, a média M = 7 e, como M ≥ 6, o algoritmo da figura escreve \"aprovado\"."
+  },
+  {
+   "t": "figura",
+   "nome": "k12-mat-32-media",
+   "legenda": "Fluxograma que decide a situação de um estudante pela média de duas notas.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um fluxograma, qual forma representa uma decisão, com saídas \"sim\" e \"não\"?",
+   "alternativas": [
+    "Retângulo",
+    "Oval",
+    "Losango",
+    "Paralelogramo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "No fluxograma da média, o que é escrito para N1 = 7 e N2 = 4?",
+   "alternativas": [
+    "aprovado",
+    "reprovado",
+    "recuperação",
+    "nada é escrito"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "E para N1 = 3 e N2 = 4, o que o algoritmo escreve? Mostre a média.",
+   "linha": true,
+   "resposta": "M = 3,5. Como não é ≥ 6 nem ≥ 4, escreve \"reprovado\"."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com qual par de notas o algoritmo escreve \"aprovado\"?",
+   "alternativas": [
+    "N1 = 5 e N2 = 6",
+    "N1 = 9 e N2 = 3",
+    "N1 = 4 e N2 = 7",
+    "N1 = 2 e N2 = 9"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Siga o fluxograma de repetição com n = 4. Qual valor de S é escrito?",
+   "linha": true,
+   "resposta": "S = 10 (0 + 1 + 2 + 3 + 4).",
+   "fig": "k12-mat-32-laco"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Com n = 4, quantas vezes o passo \"S = S + i\" é executado?",
+   "alternativas": [
+    "3 vezes",
+    "4 vezes",
+    "5 vezes",
+    "1 vez"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Execute o pseudocódigo: comece com x = 5 e repita 3 vezes a instrução x = 2 × x - 1. Qual é o valor final de x?",
+   "linha": true,
+   "resposta": "x = 33 (5, depois 9, 17 e 33)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O algoritmo de Euclides calcula o MDC dividindo e usando o resto: mdc(a, b) = mdc(b, resto de a por b), até o resto ser 0. Qual é o mdc(48, 18)?",
+   "alternativas": [
+    "3",
+    "9",
+    "12",
+    "6"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual instrução NÃO serve para um algoritmo, por ser ambígua?",
+   "alternativas": [
+    "Some 15 ao valor de x",
+    "Coloque sal a gosto",
+    "Se x for maior que 10, escreva \"grande\"",
+    "Repita o passo 2 cinco vezes"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "No pseudocódigo \"se o resto de n por 2 for 0, escreva par; senão, escreva ímpar\", o que aparece para n = 17?",
+   "alternativas": [
+    "par",
+    "ímpar",
+    "8",
+    "1"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Execute: x = 2; enquanto x < 100, faça x = 3 × x. Qual é o valor final de x?",
+   "alternativas": [
+    "54",
+    "100",
+    "162",
+    "486"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um algoritmo deveria calcular a média de três números, mas foi escrito M = a + b + c ÷ 3. Qual é a correção?",
+   "alternativas": [
+    "M = (a + b + c) ÷ 3",
+    "M = a + b + (c ÷ 3)",
+    "M = 3 ÷ (a + b + c)",
+    "M = a × b × c ÷ 3"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "tabela",
+   "titulo": "Um programa em Python",
+   "cab": [
+    "Linha",
+    "Código",
+    "O que faz"
+   ],
+   "linhas": [
+    [
+     "1",
+     "total = 0",
+     "começa o total em zero"
+    ],
+    [
+     "2",
+     "for k in range(1, 6):",
+     "repete para k = 1, 2, 3, 4 e 5"
+    ],
+    [
+     "3",
+     "    total = total + k * k",
+     "dentro da repetição: soma k ao quadrado"
+    ],
+    [
+     "4",
+     "print(total)",
+     "mostra o total na tela"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual número o programa em Python da tabela mostra na tela?",
+   "linha": true,
+   "resposta": "55 (1 + 4 + 9 + 16 + 25; range(1, 6) vai de 1 a 5)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ano é bissexto se for divisível por 4 e não por 100, ou se for divisível por 400. Escreva um algoritmo (em passos ou pseudocódigo) que leia um ano e diga se ele é bissexto, e teste com 2024 e 1900.",
+   "linhas": 4,
+   "resposta": "Exemplo: 1. Ler A. 2. Se o resto de A por 400 for 0, escrever \"bissexto\". 3. Senão, se o resto de A por 100 for 0, escrever \"não bissexto\". 4. Senão, se o resto de A por 4 for 0, escrever \"bissexto\". 5. Senão, escrever \"não bissexto\". Testes: 2024 é bissexto; 1900 não é."
+  }
+ ]
+}

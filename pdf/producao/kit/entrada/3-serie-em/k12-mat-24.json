@@ -1,0 +1,192 @@
+{
+ "id": "k12-mat-24",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Probabilidade: espaço amostral e eventos",
+ "resumo": "Descrever espaços amostrais, calcular probabilidades com contagem e com medidas e reconhecer quando os resultados não são equiprováveis.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13MAT311",
+  "EM13MAT511"
+ ],
+ "desenhos": {
+  "k12-mat-24-grade": "<svg viewBox=\"0 0 480 312\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"476\" height=\"308\" rx=\"14\" fill=\"#fff8ef\"/><text x=\"205\" y=\"22\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">dado azul</text><text x=\"24\" y=\"175\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\" transform=\"rotate(-90 24 175)\">dado rosa</text><rect x=\"88\" y=\"32\" width=\"34\" height=\"22\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"128\" y=\"32\" width=\"34\" height=\"22\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"168\" y=\"32\" width=\"34\" height=\"22\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"208\" y=\"32\" width=\"34\" height=\"22\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"248\" y=\"32\" width=\"34\" height=\"22\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"288\" y=\"32\" width=\"34\" height=\"22\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"44\" y=\"64\" width=\"34\" height=\"28\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"44\" y=\"104\" width=\"34\" height=\"28\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"44\" y=\"144\" width=\"34\" height=\"28\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"44\" y=\"184\" width=\"34\" height=\"28\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"44\" y=\"224\" width=\"34\" height=\"28\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"44\" y=\"264\" width=\"34\" height=\"28\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><g font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\"><text x=\"105\" y=\"48\">1</text><text x=\"145\" y=\"48\">2</text><text x=\"185\" y=\"48\">3</text><text x=\"225\" y=\"48\">4</text><text x=\"265\" y=\"48\">5</text><text x=\"305\" y=\"48\">6</text><text x=\"61\" y=\"83\">1</text><text x=\"61\" y=\"123\">2</text><text x=\"61\" y=\"163\">3</text><text x=\"61\" y=\"203\">4</text><text x=\"61\" y=\"243\">5</text><text x=\"61\" y=\"283\">6</text></g><rect x=\"85\" y=\"58\" width=\"240\" height=\"240\" rx=\"4\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"285\" y=\"58\" width=\"40\" height=\"40\" fill=\"#f6c86e\"/><rect x=\"245\" y=\"98\" width=\"40\" height=\"40\" fill=\"#f6c86e\"/><rect x=\"205\" y=\"138\" width=\"40\" height=\"40\" fill=\"#f6c86e\"/><rect x=\"165\" y=\"178\" width=\"40\" height=\"40\" fill=\"#f6c86e\"/><rect x=\"125\" y=\"218\" width=\"40\" height=\"40\" fill=\"#f6c86e\"/><rect x=\"85\" y=\"258\" width=\"40\" height=\"40\" fill=\"#f6c86e\"/><line x1=\"125\" y1=\"58\" x2=\"125\" y2=\"298\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"85\" y1=\"98\" x2=\"325\" y2=\"98\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"165\" y1=\"58\" x2=\"165\" y2=\"298\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"85\" y1=\"138\" x2=\"325\" y2=\"138\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"205\" y1=\"58\" x2=\"205\" y2=\"298\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"85\" y1=\"178\" x2=\"325\" y2=\"178\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"245\" y1=\"58\" x2=\"245\" y2=\"298\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"85\" y1=\"218\" x2=\"325\" y2=\"218\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"285\" y1=\"58\" x2=\"285\" y2=\"298\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"85\" y1=\"258\" x2=\"325\" y2=\"258\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linecap=\"round\"/><g font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\"><text x=\"105\" y=\"83\">2</text><text x=\"145\" y=\"83\">3</text><text x=\"185\" y=\"83\">4</text><text x=\"225\" y=\"83\">5</text><text x=\"265\" y=\"83\">6</text><text x=\"305\" y=\"83\">7</text><text x=\"105\" y=\"123\">3</text><text x=\"145\" y=\"123\">4</text><text x=\"185\" y=\"123\">5</text><text x=\"225\" y=\"123\">6</text><text x=\"265\" y=\"123\">7</text><text x=\"305\" y=\"123\">8</text><text x=\"105\" y=\"163\">4</text><text x=\"145\" y=\"163\">5</text><text x=\"185\" y=\"163\">6</text><text x=\"225\" y=\"163\">7</text><text x=\"265\" y=\"163\">8</text><text x=\"305\" y=\"163\">9</text><text x=\"105\" y=\"203\">5</text><text x=\"145\" y=\"203\">6</text><text x=\"185\" y=\"203\">7</text><text x=\"225\" y=\"203\">8</text><text x=\"265\" y=\"203\">9</text><text x=\"305\" y=\"203\">10</text><text x=\"105\" y=\"243\">6</text><text x=\"145\" y=\"243\">7</text><text x=\"185\" y=\"243\">8</text><text x=\"225\" y=\"243\">9</text><text x=\"265\" y=\"243\">10</text><text x=\"305\" y=\"243\">11</text><text x=\"105\" y=\"283\">7</text><text x=\"145\" y=\"283\">8</text><text x=\"185\" y=\"283\">9</text><text x=\"225\" y=\"283\">10</text><text x=\"265\" y=\"283\">11</text><text x=\"305\" y=\"283\">12</text></g><rect x=\"340\" y=\"120\" width=\"120\" height=\"92\" rx=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"400\" y=\"145\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">36 resultados</text><text x=\"400\" y=\"168\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">soma 7: 6 casas</text><text x=\"400\" y=\"194\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">P = 6/36 = 1/6</text></svg>",
+  "k12-mat-24-roleta": "<svg viewBox=\"0 0 390 214\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"386\" height=\"210\" rx=\"14\" fill=\"#fff8ef\"/><path d=\"M110,110 L110,25 A85,85 0 0 1 110,195 Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M110,110 L110,195 A85,85 0 0 1 25,110 Z\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M110,110 L25,110 A85,85 0 0 1 110,25 Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"150\" y=\"115\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">azul</text><text x=\"72\" y=\"150\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">rosa</text><text x=\"72\" y=\"85\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">amarelo</text><circle cx=\"110\" cy=\"110\" r=\"7\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"2.5\"/><polygon points=\"110,14 101,4 119,4\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"220\" y=\"40\" width=\"150\" height=\"120\" rx=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"295\" y=\"64\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">3 cores, mas</text><text x=\"295\" y=\"82\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">áreas diferentes:</text><text x=\"295\" y=\"108\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">azul: 1/2</text><text x=\"295\" y=\"128\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">rosa: 1/4</text><text x=\"295\" y=\"148\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">amarelo: 1/4</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Probabilidade mede a chance de um evento acontecer em um experimento aleatório. O espaço amostral é o conjunto de todos os resultados possíveis; o evento é a parte dele que nos interessa. Quando todos os resultados têm a mesma chance (equiprováveis), P = número de casos favoráveis ÷ número de casos possíveis. Exemplo: em um dado, o evento \"sair número par\" é {2, 4, 6}, então P = 3/6 = 1/2."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Montando o espaço amostral"
+  },
+  {
+   "t": "texto",
+   "titulo": "Dois dados lançados juntos",
+   "paragrafos": [
+    "Quando dois dados são lançados, cada resultado é um par (dado rosa, dado azul). Como cada dado tem 6 faces, pelo princípio multiplicativo há 6 × 6 = 36 pares, todos com a mesma chance. A grade abaixo mostra a soma de cada par: ela é o espaço amostral organizado.",
+    "Repare que a soma 7 aparece 6 vezes e a soma 2 aparece só 1 vez. Por isso, as somas NÃO são equiprováveis, embora os 36 pares sejam."
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k12-mat-24-grade",
+   "legenda": "Os 36 resultados de dois dados; em amarelo, os 6 pares de soma 7.",
+   "grande": true
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Propriedades que ajudam"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Regras básicas",
+   "cab": [
+    "Regra",
+    "O que diz",
+    "Exemplo com um dado"
+   ],
+   "linhas": [
+    [
+     "Limites",
+     "0 ≤ P(A) ≤ 1",
+     "P(sair 7) = 0; P(sair de 1 a 6) = 1"
+    ],
+    [
+     "Complementar",
+     "P(não A) = 1 - P(A)",
+     "P(não sair 6) = 1 - 1/6 = 5/6"
+    ],
+    [
+     "União",
+     "P(A ou B) = P(A) + P(B) - P(A e B)",
+     "P(par ou maior que 4) = 3/6 + 2/6 - 1/6 = 4/6"
+    ]
+   ]
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Nem todo espaço amostral é equiprovável"
+  },
+  {
+   "t": "texto",
+   "titulo": "A roleta de cores",
+   "paragrafos": [
+    "Na roleta abaixo há três cores, mas isso não quer dizer que cada uma tenha chance 1/3. A probabilidade depende do tamanho de cada setor: o azul ocupa metade do círculo. Em situações assim, usamos a medida (ângulo, área, comprimento) no lugar da simples contagem de casos. O mesmo vale quando o espaço amostral é contínuo, como escolher um ponto ao acaso num segmento."
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k12-mat-24-roleta",
+   "legenda": "Roleta com setores de tamanhos diferentes.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma moeda é lançada duas vezes. Escreva o espaço amostral, usando C para cara e K para coroa.",
+   "linha": true,
+   "resposta": "{CC, CK, KC, KK}: 4 resultados."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ao lançar um dado comum, qual é a probabilidade de sair um número maior que 4?",
+   "alternativas": [
+    "1/6",
+    "1/3",
+    "1/2",
+    "2/3"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Usando a grade dos dois dados, qual é a probabilidade de a soma ser 7?",
+   "alternativas": [
+    "1/6",
+    "7/36",
+    "1/12",
+    "1/11"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de a soma dos dois dados ser 12?",
+   "linha": true,
+   "resposta": "1/36 (só o par (6, 6))."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual soma de dois dados é a mais provável?",
+   "alternativas": [
+    "6",
+    "12",
+    "7",
+    "Todas têm a mesma chance"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a probabilidade de NÃO sair o número 6 em um lançamento de dado?",
+   "linha": true,
+   "resposta": "5/6 (complementar: 1 - 1/6)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na roleta da figura, qual é a probabilidade de o ponteiro parar no azul?",
+   "alternativas": [
+    "1/3",
+    "1/4",
+    "2/3",
+    "1/2"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um colega disse: \"A roleta tem 3 cores, então a chance de parar no rosa é 1/3\". Explique o erro dele e dê a probabilidade correta.",
+   "linhas": 2,
+   "resposta": "As cores não são equiprováveis: a chance depende do tamanho do setor. O rosa ocupa 1/4 do círculo, então P(rosa) = 1/4."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma urna tem 5 bolas vermelhas, 3 azuis e 2 brancas. Sorteando uma bola, qual é a probabilidade de ela NÃO ser vermelha?",
+   "alternativas": [
+    "3/10",
+    "1/2",
+    "1/5",
+    "2/5"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Sorteia-se um número inteiro de 1 a 20. Qual é a probabilidade de ele ser múltiplo de 3 ou de 5?",
+   "linha": true,
+   "resposta": "9/20 (6 múltiplos de 3 + 4 múltiplos de 5 - 1 múltiplo de 15 = 9)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um ponto é escolhido ao acaso em um segmento AB de 10 cm. Qual é a probabilidade de ele cair nos primeiros 4 cm a partir de A?",
+   "alternativas": [
+    "0,04",
+    "0,25",
+    "0,4",
+    "0,6"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um casal planeja ter 3 filhos. Supondo que menino e menina tenham a mesma chance, qual é a probabilidade de terem exatamente 2 meninas? Mostre o espaço amostral.",
+   "linhas": 3,
+   "resposta": "3/8. Espaço amostral com 8 sequências: MMM, MMF, MFM, FMM, MFF, FMF, FFM, FFF; exatamente 2 meninas (F) em MFF, FMF, FFM."
+  }
+ ]
+}

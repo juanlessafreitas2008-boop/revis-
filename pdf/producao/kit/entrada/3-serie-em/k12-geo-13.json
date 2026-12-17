@@ -1,0 +1,160 @@
+{
+ "id": "k12-geo-13",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Geografia",
+ "faixa": "Geografia · 3ª série EM",
+ "titulo": "Cartografia e geotecnologias: escalas, projeções e GPS",
+ "resumo": "Calcular distâncias com escalas, comparar projeções cartográficas e entender como GPS, satélites e SIG ajudam a ler o espaço.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CHS106"
+ ],
+ "desenhos": {
+  "k12-geo-13-mapa": "<svg viewBox=\"0 0 460 252\"><rect x=\"2\" y=\"2\" width=\"456\" height=\"248\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"230\" y=\"22\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Mapa de uma cidade fictícia</text><rect x=\"20\" y=\"34\" width=\"420\" height=\"170\" rx=\"10\" fill=\"#eef6e8\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M20 150 q120 -30 220 0 q100 30 200 0\" fill=\"none\" stroke=\"#4a9ad0\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"330\" y=\"186\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-style=\"italic\">rio</text><circle cx=\"80\" cy=\"80\" r=\"10\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"80\" y=\"62\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Escola</text><circle cx=\"280\" cy=\"80\" r=\"10\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"280\" y=\"62\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Praça</text><circle cx=\"380\" cy=\"80\" r=\"10\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"380\" y=\"62\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Hospital</text><line x1=\"90\" y1=\"80\" x2=\"270\" y2=\"80\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"290\" y1=\"80\" x2=\"370\" y2=\"80\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"420\" y1=\"120\" x2=\"420\" y2=\"96\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polyline points=\"424,103 420,96 416,103\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"420\" y=\"136\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">N</text><rect x=\"40\" y=\"216\" width=\"100\" height=\"10\" rx=\"0\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><rect x=\"140\" y=\"216\" width=\"100\" height=\"10\" rx=\"0\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"40\" y=\"242\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">0</text><text x=\"140\" y=\"242\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">1 km</text><text x=\"240\" y=\"242\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">2 km</text><text x=\"380\" y=\"236\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">escala gráfica</text></svg>",
+  "k12-geo-13-projecoes": "<svg viewBox=\"0 0 480 188\"><rect x=\"2\" y=\"2\" width=\"476\" height=\"184\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"240\" y=\"20\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Três famílias de projeções</text><circle cx=\"80\" cy=\"92\" r=\"34\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"80\" cy=\"92\" rx=\"34\" ry=\"10\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"40\" y=\"46\" width=\"80\" height=\"92\" rx=\"2\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"3\"/><text x=\"80\" y=\"160\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Cilíndrica</text><text x=\"80\" y=\"176\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">ex.: Mercator</text><circle cx=\"240\" cy=\"92\" r=\"34\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"240\" cy=\"92\" rx=\"34\" ry=\"10\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M240 30 L194 120 M240 30 L286 120\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"240\" y=\"160\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Cônica</text><text x=\"240\" y=\"176\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">latitudes médias</text><circle cx=\"400\" cy=\"92\" r=\"34\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"400\" cy=\"92\" rx=\"34\" ry=\"10\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"350\" y1=\"56\" x2=\"450\" y2=\"56\" stroke=\"#e0708c\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"400\" y=\"160\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Plana (azimutal)</text><text x=\"400\" y=\"176\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">regiões polares</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A escala mostra quantas vezes o espaço real foi reduzido no mapa. Na escala 1:50 000, 1 cm no mapa representa 50 000 cm no terreno, isto é, 500 m. Exemplo: duas cidades separadas por 4 cm nesse mapa estão a 4 × 500 = 2 000 m, ou 2 km. Já a projeção cartográfica é o método de passar a superfície curva da Terra para o papel plano; toda projeção distorce alguma coisa: áreas, formas, distâncias ou ângulos."
+  },
+  {
+   "t": "figura",
+   "nome": "k12-geo-13-mapa",
+   "legenda": "Mapa fictício com escala gráfica: cada trecho da barra vale 1 km.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Use a escala gráfica: qual é a distância em linha reta entre a escola e a praça?",
+   "linha": true,
+   "resposta": "2 km."
+  },
+  {
+   "t": "questao",
+   "enunciado": "E entre a escola e o hospital, em linha reta?",
+   "alternativas": [
+    "1 km",
+    "2 km",
+    "3 km",
+    "4 km"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Num mapa de escala 1:25 000, duas praças estão a 6 cm uma da outra. Qual é a distância real?",
+   "alternativas": [
+    "1,5 km",
+    "150 m",
+    "15 km",
+    "25 km"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma trilha real tem 3 km. Quantos centímetros ela terá num mapa de escala 1:50 000?",
+   "linha": true,
+   "resposta": "6 cm (3 km = 300 000 cm; 300 000 ÷ 50 000 = 6)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual mapa mostra mais detalhes de um bairro: um de escala 1:5 000 ou um de 1:5 000 000?",
+   "alternativas": [
+    "O de 1:5 000 000, porque o número é maior",
+    "Os dois mostram o mesmo",
+    "O de 1:5 000, que é uma escala grande",
+    "Nenhum dos dois"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "figura",
+   "nome": "k12-geo-13-projecoes",
+   "legenda": "A superfície do globo é \"projetada\" num cilindro, num cone ou num plano.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na projeção de Mercator, a Groenlândia parece quase do tamanho da África, mas a África é cerca de 14 vezes maior. Isso acontece porque essa projeção:",
+   "alternativas": [
+    "preserva as áreas e distorce as formas",
+    "aumenta muito as áreas perto dos polos",
+    "foi feita com dados errados",
+    "só mostra o hemisfério sul"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A projeção de Peters foi divulgada como alternativa à de Mercator porque:",
+   "alternativas": [
+    "preserva os ângulos, ideal para navegação",
+    "é uma projeção plana dos polos",
+    "mantém a proporção correta entre as áreas, mostrando o tamanho real dos países do Sul",
+    "não tem nenhuma distorção"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a projeção de Mercator foi tão usada pelos navegadores a partir do século XVI?",
+   "linha": true,
+   "resposta": "Porque preserva os ângulos (é conforme): uma rota com direção constante aparece como linha reta, o que facilitava a navegação com bússola."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O GPS determina a posição de um aparelho na Terra usando:",
+   "alternativas": [
+    "sinais de rádio de satélites em órbita",
+    "ondas sonoras do subsolo",
+    "imagens de câmeras de rua",
+    "a direção do vento"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma cidade está em 45° O e outra em 15° O. Como a Terra gira 15° por hora, a diferença de fuso entre elas é de:",
+   "alternativas": [
+    "1 hora",
+    "3 horas",
+    "30 horas",
+    "2 horas"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na questão anterior, qual das duas cidades tem o horário mais adiantado?",
+   "linha": true,
+   "resposta": "A cidade em 15° O, que fica mais a leste."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O monitoramento do desmatamento da Amazônia por imagens de satélite é um exemplo de:",
+   "alternativas": [
+    "sensoriamento remoto",
+    "escala gráfica",
+    "projeção cônica",
+    "curva de nível"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um Sistema de Informação Geográfica (SIG) cruza \"camadas\" de dados num mapa. Dê um exemplo de como a prefeitura poderia usar um SIG para decidir onde construir um posto de saúde.",
+   "linhas": 3,
+   "resposta": "Sobrepondo camadas de população por bairro, postos de saúde existentes, ruas e transporte público, a prefeitura vê onde há muita gente e pouco atendimento e escolhe um local de fácil acesso."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Todo mapa é uma escolha. Por que é importante perguntar quem fez um mapa, com que projeção e com que objetivo?",
+   "linhas": 2,
+   "resposta": "Porque a projeção, a escala, o centro do mapa e o que se escolhe mostrar mudam a imagem do mundo e podem valorizar alguns lugares e diminuir outros. Ler o mapa de forma crítica evita aceitar essa visão como neutra."
+  }
+ ]
+}

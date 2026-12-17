@@ -1,0 +1,156 @@
+{
+ "id": "k12-cie-28",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Química: ácidos, bases, pH e chuva ácida",
+ "resumo": "Usar a escala de pH, calcular pH a partir da concentração de H⁺ e avaliar riscos de produtos ácidos e básicos e da chuva ácida.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT104",
+  "EM13CNT105"
+ ],
+ "desenhos": {
+  "k12-cie-28-escala": "<svg viewBox=\"0 0 500 204\"><rect x=\"2\" y=\"2\" width=\"496\" height=\"200\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"250\" y=\"22\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Escala de pH (a 25 °C)</text><rect x=\"25\" y=\"70\" width=\"30\" height=\"30\" rx=\"2\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"40\" y=\"90\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">0</text><rect x=\"55\" y=\"70\" width=\"30\" height=\"30\" rx=\"2\" fill=\"#f08a7a\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"70\" y=\"90\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">1</text><rect x=\"85\" y=\"70\" width=\"30\" height=\"30\" rx=\"2\" fill=\"#f5a46c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"100\" y=\"90\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">2</text><rect x=\"115\" y=\"70\" width=\"30\" height=\"30\" rx=\"2\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"130\" y=\"90\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">3</text><rect x=\"145\" y=\"70\" width=\"30\" height=\"30\" rx=\"2\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"160\" y=\"90\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">4</text><rect x=\"175\" y=\"70\" width=\"30\" height=\"30\" rx=\"2\" fill=\"#f0d870\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"190\" y=\"90\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">5</text><rect x=\"205\" y=\"70\" width=\"30\" height=\"30\" rx=\"2\" fill=\"#d6e080\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"220\" y=\"90\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">6</text><rect x=\"235\" y=\"70\" width=\"30\" height=\"30\" rx=\"2\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"250\" y=\"90\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">7</text><rect x=\"265\" y=\"70\" width=\"30\" height=\"30\" rx=\"2\" fill=\"#94d8b8\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"280\" y=\"90\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">8</text><rect x=\"295\" y=\"70\" width=\"30\" height=\"30\" rx=\"2\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"310\" y=\"90\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">9</text><rect x=\"325\" y=\"70\" width=\"30\" height=\"30\" rx=\"2\" fill=\"#a8c8f0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"340\" y=\"90\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">10</text><rect x=\"355\" y=\"70\" width=\"30\" height=\"30\" rx=\"2\" fill=\"#b8b0f8\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"370\" y=\"90\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">11</text><rect x=\"385\" y=\"70\" width=\"30\" height=\"30\" rx=\"2\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"400\" y=\"90\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">12</text><rect x=\"415\" y=\"70\" width=\"30\" height=\"30\" rx=\"2\" fill=\"#b890f0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"430\" y=\"90\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">13</text><rect x=\"445\" y=\"70\" width=\"30\" height=\"30\" rx=\"2\" fill=\"#a880e0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"460\" y=\"90\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">14</text><text x=\"115\" y=\"190\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">← mais ácido</text><text x=\"250\" y=\"190\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">neutro</text><text x=\"385\" y=\"190\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">mais básico →</text><line x1=\"100\" y1=\"68\" x2=\"100\" y2=\"56\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"100\" y=\"40\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">suco de</text><text x=\"100\" y=\"54\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">limão</text><line x1=\"130\" y1=\"102\" x2=\"130\" y2=\"132\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"130\" y=\"146\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">vinagre</text><line x1=\"208.0\" y1=\"68\" x2=\"208.0\" y2=\"56\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"208.0\" y=\"40\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">chuva</text><text x=\"208.0\" y=\"54\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">normal</text><line x1=\"250\" y1=\"102\" x2=\"250\" y2=\"132\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"250\" y=\"146\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">água</text><text x=\"250\" y=\"160\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">pura</text><line x1=\"262.0\" y1=\"68\" x2=\"262.0\" y2=\"56\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"262.0\" y=\"40\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">sangue</text><line x1=\"289.0\" y1=\"102\" x2=\"289.0\" y2=\"132\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"289.0\" y=\"146\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">bicarbo-</text><text x=\"289.0\" y=\"160\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">nato</text><line x1=\"340\" y1=\"68\" x2=\"340\" y2=\"56\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"340\" y=\"40\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">sabão</text><line x1=\"400\" y1=\"102\" x2=\"400\" y2=\"132\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"400\" y=\"146\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">água</text><text x=\"400\" y=\"160\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">sanitária</text></svg>",
+  "k12-cie-28-chuva": "<svg viewBox=\"0 0 440 230\"><rect x=\"2\" y=\"2\" width=\"436\" height=\"226\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"220\" y=\"20\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Como se forma a chuva ácida</text><rect x=\"20\" y=\"120\" width=\"50\" height=\"70\" rx=\"4\" fill=\"#d9dde8\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"30\" y=\"80\" width=\"14\" height=\"42\" rx=\"3\" fill=\"#d9dde8\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"40\" cy=\"62\" r=\"10\" fill=\"#e5e5e5\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"54\" cy=\"48\" r=\"12\" fill=\"#e5e5e5\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"90\" y=\"160\" width=\"60\" height=\"24\" rx=\"8\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"104\" cy=\"186\" r=\"7\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"136\" cy=\"186\" r=\"7\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"84\" cy=\"168\" r=\"5\" fill=\"#e5e5e5\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"95\" y=\"120\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">SO₂ e NOₓ</text><line x1=\"70\" y1=\"100\" x2=\"150\" y2=\"70\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polyline points=\"145,76 150,70 142,69\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M170 72 q-6 -26 22 -26 q8 -18 34 -8 q20 -14 38 6 q24 0 20 24 z\" fill=\"#cfd8e8\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"230\" y=\"64\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">nuvem</text><text x=\"310\" y=\"54\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">H₂SO₄ e HNO₃</text><text x=\"310\" y=\"70\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">na água da chuva</text><line x1=\"190\" y1=\"86\" x2=\"184\" y2=\"104\" stroke=\"#4a7fd0\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"202\" y1=\"92\" x2=\"196\" y2=\"110\" stroke=\"#4a7fd0\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"214\" y1=\"86\" x2=\"208\" y2=\"104\" stroke=\"#4a7fd0\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"226\" y1=\"92\" x2=\"220\" y2=\"110\" stroke=\"#4a7fd0\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"238\" y1=\"86\" x2=\"232\" y2=\"104\" stroke=\"#4a7fd0\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"250\" y1=\"92\" x2=\"244\" y2=\"110\" stroke=\"#4a7fd0\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M180 188 q40 -16 80 0 q40 16 80 0 v14 h-160 z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"260\" y=\"220\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">lago com pH baixo</text><rect x=\"360\" y=\"130\" width=\"50\" height=\"58\" rx=\"4\" fill=\"#efe9dc\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"356,130 385,108 414,130\" fill=\"#efe9dc\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"385\" y=\"204\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">mármore</text><text x=\"385\" y=\"216\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">corroído</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O pH mede a acidez de uma solução aquosa: pH = −log [H⁺]. A 25 °C, pH 7 é neutro, abaixo de 7 é ácido e acima de 7 é básico. Cada unidade a menos de pH significa 10 vezes mais íons H⁺. Exemplo: se [H⁺] = 10⁻³ mol/L, o pH é 3. Uma solução de pH 3 tem 10 vezes mais H⁺ que uma de pH 4 e 100 vezes mais que uma de pH 5."
+  },
+  {
+   "t": "figura",
+   "nome": "k12-cie-28-escala",
+   "legenda": "Valores aproximados de pH de materiais do dia a dia.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela escala, o vinagre e o suco de limão são:",
+   "alternativas": [
+    "básicos",
+    "neutros",
+    "ácidos",
+    "sais"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma solução de pH 3 é quantas vezes mais ácida (em [H⁺]) que uma de pH 5?",
+   "alternativas": [
+    "2 vezes",
+    "100 vezes",
+    "15 vezes",
+    "1 000 vezes"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o pH de uma solução com [H⁺] = 10⁻⁴ mol/L?",
+   "linha": true,
+   "resposta": "pH = 4."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A 25 °C, pH + pOH = 14. Qual é o pOH de uma solução de pH 9?",
+   "linha": true,
+   "resposta": "pOH = 5."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A fenolftaleína é incolor em meio ácido e fica rosa em meio básico. Gotas dela ficarão rosa em:",
+   "alternativas": [
+    "suco de limão",
+    "vinagre",
+    "água pura",
+    "água com sabão"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual equação representa uma neutralização?",
+   "alternativas": [
+    "HCl + NaOH → NaCl + H₂O",
+    "2 H₂ + O₂ → 2 H₂O",
+    "CH₄ + 2 O₂ → CO₂ + 2 H₂O",
+    "Fe + S → FeS"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Mesmo sem poluição, a chuva é levemente ácida (pH perto de 5,6). Que gás do ar causa essa acidez?",
+   "linha": true,
+   "resposta": "O gás carbônico (CO₂), que reage com a água e forma ácido carbônico."
+  },
+  {
+   "t": "figura",
+   "nome": "k12-cie-28-chuva",
+   "legenda": "Gases de chaminés e escapamentos reagem com a água das nuvens.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe o esquema. Quais gases são os principais responsáveis pela chuva ácida?",
+   "alternativas": [
+    "Oxigênio e nitrogênio",
+    "Dióxido de enxofre e óxidos de nitrogênio",
+    "Hélio e neônio",
+    "Vapor de água e ozônio"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Estátuas de mármore (carbonato de cálcio) se desgastam em cidades com chuva ácida porque:",
+   "alternativas": [
+    "o mármore é uma base forte",
+    "a chuva ácida é muito quente",
+    "o ácido reage com o carbonato de cálcio, dissolvendo a pedra aos poucos",
+    "o mármore absorve oxigênio"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Agricultores espalham calcário em solos muito ácidos. Qual é o objetivo dessa prática, chamada calagem?",
+   "linha": true,
+   "resposta": "Neutralizar a acidez e elevar o pH do solo, deixando-o melhor para as plantas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para aliviar a azia (excesso de ácido no estômago), usa-se um antiácido. Ele deve ser:",
+   "alternativas": [
+    "uma substância levemente básica, como o hidróxido de magnésio",
+    "um ácido forte",
+    "vinagre",
+    "água sanitária"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O aumento de CO₂ na atmosfera também deixa os oceanos mais ácidos. Explique por que isso prejudica corais, moluscos e outros seres com concha.",
+   "linhas": 3,
+   "resposta": "Parte do CO₂ se dissolve na água do mar e forma ácido carbônico, baixando o pH. Em água mais ácida, fica mais difícil formar e manter estruturas de carbonato de cálcio, como conchas e esqueletos de corais."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite duas medidas que reduzem a emissão dos gases que causam a chuva ácida.",
+   "linhas": 2,
+   "resposta": "Duas entre: filtros e lavadores de gases nas chaminés; catalisadores nos carros; combustíveis com menos enxofre; troca de combustíveis fósseis por fontes renováveis; uso de transporte coletivo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Os rótulos de água sanitária avisam para não misturá-la com produtos ácidos. Por que essa mistura é perigosa?",
+   "linhas": 2,
+   "resposta": "O hipoclorito da água sanitária reage com ácidos e libera gás cloro, que é tóxico e irrita olhos, nariz e pulmões. Produtos de limpeza devem ser usados separados e em local ventilado."
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "id": "k12-cie-24",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 3ª série EM",
+ "titulo": "Física: gravitação universal e as leis de Kepler",
+ "resumo": "Usar a lei da gravitação de Newton e as leis de Kepler para prever forças, períodos de órbitas e o peso em outros astros.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT204"
+ ],
+ "desenhos": {
+  "k12-cie-24-orbita": "<svg viewBox=\"0 0 460 274\"><rect x=\"2\" y=\"2\" width=\"456\" height=\"270\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"230\" y=\"22\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Órbita de um planeta (exagerada)</text><polygon points=\"362,150 283.6,65.2 299.9,69.0 317.5,74.6 336.6,82.9 357.3,95.5 378.2,116.0 390.0,150.0 378.2,184.0 357.3,204.5 336.6,217.1 317.5,225.4 299.9,231.0 283.6,234.8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"362,150 74.9,172.0 73.4,168.4 72.2,164.7 71.2,161.1 70.5,157.4 70.1,153.7 70.0,150.0 70.1,146.3 70.5,142.6 71.2,138.9 72.2,135.3 73.4,131.6 74.9,128.0\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><ellipse cx=\"230\" cy=\"150\" rx=\"160\" ry=\"90\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"362.28756555322957\" cy=\"150\" r=\"14\" fill=\"#ffd25a\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"358.28756555322957\" y=\"184\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Sol</text><circle cx=\"390\" cy=\"150\" r=\"7\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"70\" cy=\"150\" r=\"7\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"448\" y=\"44\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">periélio:</text><text x=\"448\" y=\"58\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">mais rápido</text><line x1=\"420\" y1=\"64\" x2=\"396\" y2=\"140\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polyline points=\"394,132 396,140 402,134\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"16\" y=\"44\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">afélio:</text><text x=\"16\" y=\"58\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">mais lento</text><line x1=\"40\" y1=\"64\" x2=\"66\" y2=\"140\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polyline points=\"60,135 66,140 67,132\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"230\" y=\"262\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Em tempos iguais, as áreas coloridas são iguais.</text></svg>",
+  "k12-cie-24-distancia": "<svg viewBox=\"0 0 420 130\"><rect x=\"2\" y=\"2\" width=\"416\" height=\"126\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"210\" y=\"22\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Distância dobrou: força 4 vezes menor</text><circle cx=\"50\" cy=\"66\" r=\"16\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"170\" cy=\"66\" r=\"16\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"66\" y1=\"66\" x2=\"104\" y2=\"66\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><polyline points=\"97,70 104,66 97,62\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"154\" y1=\"66\" x2=\"116\" y2=\"66\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><polyline points=\"123,62 116,66 123,70\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"85\" y=\"56\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">F</text><text x=\"136\" y=\"56\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">F</text><path d=\"M50 94 v6 h120 v-6\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"110\" y=\"116\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">d</text><circle cx=\"230\" cy=\"66\" r=\"16\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"380\" cy=\"66\" r=\"16\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"246\" y1=\"66\" x2=\"262\" y2=\"66\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polyline points=\"255,70 262,66 255,62\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"364\" y1=\"66\" x2=\"348\" y2=\"66\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polyline points=\"355,62 348,66 355,70\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"270\" y=\"56\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">F/4</text><text x=\"340\" y=\"56\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">F/4</text><path d=\"M230 94 v6 h150 v-6\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"305\" y=\"116\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2d</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Para Newton, dois corpos quaisquer se atraem com uma força proporcional ao produto das massas e inversamente proporcional ao quadrado da distância entre eles: F = G · m₁ · m₂ / d². Exemplo: se a distância entre dois corpos dobra, d² fica 4 vezes maior e a força fica 4 vezes menor. Kepler, antes de Newton, descreveu as órbitas: elas são elipses com o Sol em um dos focos, o planeta é mais rápido perto do Sol e T²/a³ é igual para todos os planetas."
+  },
+  {
+   "t": "figura",
+   "nome": "k12-cie-24-orbita",
+   "legenda": "Primeira e segunda leis de Kepler: órbita elíptica e áreas iguais em tempos iguais.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Segundo a lei da gravitação universal, a força de atração entre dois corpos:",
+   "alternativas": [
+    "depende só da massa do corpo maior",
+    "aumenta quando a distância aumenta",
+    "é proporcional ao produto das massas e diminui com o quadrado da distância",
+    "só existe entre planetas e estrelas"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe a figura das esferas. Se a distância entre dois corpos dobra, a força gravitacional entre eles:",
+   "alternativas": [
+    "cai para 1/4 do valor",
+    "cai pela metade",
+    "dobra",
+    "não muda"
+   ],
+   "correta": 0,
+   "fig": "k12-cie-24-distancia"
+  },
+  {
+   "t": "questao",
+   "enunciado": "E se a distância entre os corpos ficar 3 vezes maior?",
+   "alternativas": [
+    "A força fica 3 vezes menor",
+    "A força fica 9 vezes menor",
+    "A força fica 6 vezes menor",
+    "A força fica 3 vezes maior"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "As massas de dois corpos dobram e a distância entre eles não muda. O que acontece com a força gravitacional?",
+   "linha": true,
+   "resposta": "Fica 4 vezes maior (2 × 2 = 4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "De acordo com a primeira lei de Kepler, as órbitas dos planetas são:",
+   "alternativas": [
+    "círculos com o Sol no centro",
+    "retas que passam pelo Sol",
+    "círculos com a Terra no centro",
+    "elipses com o Sol em um dos focos"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na figura da órbita, em que ponto o planeta anda mais depressa?",
+   "alternativas": [
+    "No periélio, mais perto do Sol",
+    "No afélio, mais longe do Sol",
+    "A velocidade é igual em toda a órbita",
+    "Só quando está parado"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela terceira lei de Kepler (T² = a³, com T em anos e a em unidades astronômicas), qual é o período de um planeta cuja órbita tem a = 4 UA?",
+   "linha": true,
+   "resposta": "8 anos (T² = 4³ = 64, logo T = 8)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um asteroide tem órbita com a = 9 UA. Qual é o seu período? Use T² = a³.",
+   "alternativas": [
+    "3 anos",
+    "9 anos",
+    "27 anos",
+    "81 anos"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma astronauta tem massa de 60 kg. Na Lua, onde g ≈ 1,6 m/s², qual é a sua massa e o seu peso?",
+   "alternativas": [
+    "Massa 9,6 kg e peso 60 N",
+    "Massa 60 kg e peso 96 N",
+    "Massa 60 kg e peso 600 N",
+    "Massa 96 kg e peso 96 N"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na superfície da Terra, g ≈ 10 m/s². Quanto vale g num ponto cuja distância ao centro da Terra é o dobro do raio terrestre?",
+   "linha": true,
+   "resposta": "2,5 m/s² (a distância dobrou, então g fica 4 vezes menor: 10 ÷ 4)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na estação espacial, os astronautas flutuam. A explicação correta é:",
+   "alternativas": [
+    "lá não existe gravidade",
+    "a Lua puxa os astronautas para cima",
+    "o ar da estação sustenta os corpos",
+    "a estação e os astronautas estão em queda livre contínua ao redor da Terra"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um satélite geoestacionário parece parado no céu para quem está na Terra. Isso acontece porque ele:",
+   "alternativas": [
+    "está parado no espaço",
+    "dá uma volta a cada 24 horas, acima da linha do equador, acompanhando a rotação da Terra",
+    "gira no sentido contrário ao da Terra",
+    "fica preso por cabos invisíveis"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule a força gravitacional entre duas esferas de 1 000 kg cada, separadas por 1 m. Use G = 6,67 × 10⁻¹¹ N·m²/kg².",
+   "linha": true,
+   "resposta": "6,67 × 10⁻⁵ N (F = 6,67 × 10⁻¹¹ × 1 000 × 1 000 ÷ 1²), uma força muito pequena."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique por que as marés oceânicas estão ligadas à Lua.",
+   "linhas": 2,
+   "resposta": "A Lua atrai a água dos oceanos com intensidade diferente em lados opostos da Terra. Isso forma \"bojos\" de água; com a rotação da Terra, cada lugar passa por marés altas e baixas."
+  },
+  {
+   "t": "questao",
+   "enunciado": "\"Se a Terra atrai a Lua, por que a Lua não cai na Terra?\" Responda usando a ideia de Newton de que a Lua está sempre caindo.",
+   "linhas": 3,
+   "resposta": "A Lua cai em direção à Terra o tempo todo, mas também se move de lado com grande velocidade. A combinação faz com que ela fique \"caindo em volta\" da Terra, descrevendo uma órbita, sem nunca chegar ao chão."
+  }
+ ]
+}

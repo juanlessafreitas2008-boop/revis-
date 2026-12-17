@@ -1,0 +1,163 @@
+{
+ "id": "k11-cie-29",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "faixa": "Ciências · 2ª série EM",
+ "titulo": "Física: decibéis, ruído e saúde auditiva",
+ "resumo": "Ler a escala de decibéis, relacionar nível sonoro e intensidade e avaliar riscos de fones, shows e ruído no trabalho.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CNT306",
+  "EM13CNT303"
+ ],
+ "desenhos": {
+  "k11-cie-29-escala": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\"><rect x=\"2\" y=\"2\" width=\"356\" height=\"196\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"60\" y=\"20\" width=\"28\" height=\"162\" rx=\"12\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"64\" y=\"24.0\" width=\"20\" height=\"154.0\" rx=\"8\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"0\"/><line x1=\"88\" y1=\"141.0\" x2=\"104\" y2=\"141.0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"52\" y=\"145.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">30 dB</text><circle cx=\"118\" cy=\"141.0\" r=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"132\" y=\"145.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">sussurro</text><line x1=\"88\" y1=\"102.0\" x2=\"104\" y2=\"102.0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"52\" y=\"106.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">60 dB</text><circle cx=\"118\" cy=\"102.0\" r=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"132\" y=\"106.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">conversa</text><line x1=\"88\" y1=\"76.0\" x2=\"104\" y2=\"76.0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"52\" y=\"80.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">80 dB</text><circle cx=\"118\" cy=\"76.0\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"132\" y=\"80.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">trânsito intenso</text><line x1=\"88\" y1=\"63.0\" x2=\"104\" y2=\"63.0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"52\" y=\"67.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">90 dB</text><circle cx=\"118\" cy=\"63.0\" r=\"6\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"132\" y=\"67.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">liquidificador</text><line x1=\"88\" y1=\"37.0\" x2=\"104\" y2=\"37.0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"52\" y=\"41.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">110 dB</text><circle cx=\"118\" cy=\"37.0\" r=\"6\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"132\" y=\"41.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">show de música alta</text><line x1=\"88\" y1=\"24.0\" x2=\"104\" y2=\"24.0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"52\" y=\"28.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\">120 dB</text><circle cx=\"118\" cy=\"24.0\" r=\"6\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"132\" y=\"28.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">limiar da dor</text><text x=\"250\" y=\"186\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">valores aproximados</text></svg>",
+  "k11-cie-29-exposicao": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\"><rect x=\"2\" y=\"2\" width=\"376\" height=\"206\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"50\" y1=\"160\" x2=\"360\" y2=\"160\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"160\" x2=\"50\" y2=\"20\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"62\" y=\"48.0\" width=\"36\" height=\"112.0\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"80\" y=\"178\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">85 dB</text><text x=\"80\" y=\"42.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">8 h</text><rect x=\"112\" y=\"104.0\" width=\"36\" height=\"56.0\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"130\" y=\"178\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">88 dB</text><text x=\"130\" y=\"98.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">4 h</text><rect x=\"162\" y=\"132.0\" width=\"36\" height=\"28.0\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"180\" y=\"178\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">91 dB</text><text x=\"180\" y=\"126.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">2 h</text><rect x=\"212\" y=\"146.0\" width=\"36\" height=\"14.0\" rx=\"4\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"230\" y=\"178\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">94 dB</text><text x=\"230\" y=\"140.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">1 h</text><rect x=\"262\" y=\"153.0\" width=\"36\" height=\"7.0\" rx=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"280\" y=\"178\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">97 dB</text><text x=\"280\" y=\"147.0\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">30 min</text><rect x=\"312\" y=\"156.5\" width=\"36\" height=\"3.5\" rx=\"4\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"330\" y=\"178\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">100 dB</text><text x=\"330\" y=\"150.5\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">15 min</text><text x=\"205\" y=\"200\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">nível sonoro</text><text x=\"60\" y=\"16\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">tempo máximo de exposição por dia</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O nível sonoro é medido em decibéis (dB), numa escala logarítmica: cada aumento de 10 dB significa intensidade 10 vezes maior; 20 dB a mais, 100 vezes; e cerca de 3 dB a mais, o dobro. O ouvido é muito sensível, e sons fortes por muito tempo lesam as células ciliadas da cóclea, que não se regeneram. Uma recomendação muito usada em saúde do trabalho é de no máximo 8 horas por dia a 85 dB; a cada 3 dB a mais, o tempo cai pela metade. Exemplo: a 88 dB, 4 horas; a 91 dB, 2 horas."
+  },
+  {
+   "t": "figura",
+   "nome": "k11-cie-29-escala",
+   "legenda": "Níveis sonoros aproximados de algumas fontes.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a unidade usada para medir o nível sonoro?",
+   "alternativas": [
+    "Hertz",
+    "Decibel",
+    "Watt",
+    "Newton"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela escala, qual som tem nível maior: o trânsito intenso ou uma conversa? Quantos decibéis a mais?",
+   "linha": true,
+   "resposta": "O trânsito intenso, com cerca de 20 dB a mais (80 dB contra 60 dB)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se o nível sonoro aumenta 10 dB, a intensidade do som fica:",
+   "alternativas": [
+    "10 dB vezes maior",
+    "2 vezes maior",
+    "10 vezes maior",
+    "igual"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas vezes a intensidade do som do trânsito intenso (80 dB) é maior que a de uma conversa (60 dB)?",
+   "linha": true,
+   "resposta": "100 vezes (20 dB a mais = 10 · 10)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Dois aparelhos iguais tocam juntos, cada um a 80 dB. O nível sonoro total fica perto de:",
+   "alternativas": [
+    "160 dB",
+    "83 dB",
+    "80 dB",
+    "90 dB"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "figura",
+   "nome": "k11-cie-29-exposicao",
+   "legenda": "Tempo máximo de exposição por dia, segundo a regra dos 3 dB a partir de 85 dB.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo gráfico, quanto tempo por dia uma pessoa pode ficar exposta a 94 dB?",
+   "alternativas": [
+    "8 horas",
+    "2 horas",
+    "30 minutos",
+    "1 hora"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Continue a regra do gráfico: qual seria o tempo máximo a 103 dB?",
+   "linha": true,
+   "resposta": "7,5 minutos (a 100 dB são 15 min; 3 dB a mais, metade)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um estudante ouve música no fone a cerca de 97 dB durante 2 horas seguidas todos os dias. Pela regra do gráfico, esse hábito é seguro? Justifique.",
+   "linhas": 2,
+   "resposta": "Não. A 97 dB o tempo máximo é de 30 minutos por dia; 2 horas é 4 vezes mais que o recomendado."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em campo aberto, ao dobrar a distância até uma caixa de som, o nível sonoro cai cerca de 6 dB. Se a 10 m o som chega a 110 dB, a 20 m chega a aproximadamente:",
+   "alternativas": [
+    "104 dB",
+    "55 dB",
+    "116 dB",
+    "107 dB"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que a perda auditiva causada por ruído costuma ser permanente?",
+   "alternativas": [
+    "Porque o tímpano não se regenera nunca",
+    "Porque as células ciliadas da cóclea lesadas não se regeneram",
+    "Porque o nervo óptico é afetado",
+    "Porque o cerúmen endurece"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Depois de um show, uma pessoa fica com zumbido no ouvido. O que esse sinal indica?",
+   "linha": true,
+   "resposta": "Que o ouvido foi exposto a som intenso demais e sofreu agressão; é um sinal de alerta para dano auditivo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O nível sonoro, em decibéis, está ligado a qual qualidade do som?",
+   "alternativas": [
+    "Altura (grave ou agudo)",
+    "Timbre",
+    "Intensidade (forte ou fraco)",
+    "Velocidade"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "texto",
+   "titulo": "Leia o trecho",
+   "paragrafos": [
+    "\"Um blog afirma: 'Ouvir fone no volume máximo não faz mal, porque o ouvido se acostuma. Eu faço isso há anos e escuto muito bem.' O texto não cita pesquisas nem especialistas.\""
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Avalie o argumento do trecho: ele é confiável? Use o que você estudou sobre o ouvido.",
+   "linhas": 3,
+   "resposta": "Não é confiável: baseia-se só na experiência de uma pessoa, sem dados; \"acostumar\" pode ser justamente perda de sensibilidade, e a lesão das células ciliadas é progressiva e permanente, muitas vezes percebida tarde."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Proponha duas regras práticas para usar fone de ouvido sem prejudicar a audição.",
+   "linhas": 2,
+   "resposta": "Exemplos: manter o volume abaixo da metade, fazer pausas, limitar o tempo de uso diário, preferir fones que isolam o ruído externo para não precisar aumentar o volume."
+  }
+ ]
+}

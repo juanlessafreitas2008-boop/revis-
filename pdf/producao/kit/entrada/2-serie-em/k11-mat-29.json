@@ -1,0 +1,161 @@
+{
+ "id": "k11-mat-29",
+ "colecao": "Kit de atividades",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 2ª série EM",
+ "titulo": "Homotetia: ampliar e reduzir figuras",
+ "resumo": "Ampliar e reduzir figuras pela razão k e prever o que acontece com comprimentos, áreas e volumes.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT105",
+  "EM13MAT308"
+ ],
+ "desenhos": {
+  "k11-mat-29-homotetia": "<svg viewBox=\"0 0 340 196\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"192\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"50\" y1=\"22\" x2=\"50\" y2=\"176\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"74\" y1=\"22\" x2=\"74\" y2=\"176\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"98\" y1=\"22\" x2=\"98\" y2=\"176\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"22\" x2=\"122\" y2=\"176\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"22\" x2=\"146\" y2=\"176\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"170\" y1=\"22\" x2=\"170\" y2=\"176\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"194\" y1=\"22\" x2=\"194\" y2=\"176\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"218\" y1=\"22\" x2=\"218\" y2=\"176\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"242\" y1=\"22\" x2=\"242\" y2=\"176\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"266\" y1=\"22\" x2=\"266\" y2=\"176\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"290\" y1=\"22\" x2=\"290\" y2=\"176\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"176\" x2=\"290\" y2=\"176\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"152\" x2=\"290\" y2=\"152\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"128\" x2=\"290\" y2=\"128\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"104\" x2=\"290\" y2=\"104\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"80\" x2=\"290\" y2=\"80\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"56\" x2=\"290\" y2=\"56\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"32\" x2=\"290\" y2=\"32\" stroke=\"#d9d3c7\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"176\" x2=\"242\" y2=\"128\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"50\" y1=\"176\" x2=\"146\" y2=\"32\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"50\" y1=\"176\" x2=\"146\" y2=\"128\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polygon points=\"146,128 242,128 146,32\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"98,152 146,152 98,104\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"50\" cy=\"176\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"40\" y=\"192\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">O</text><text x=\"92\" y=\"157\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">A</text><text x=\"152\" y=\"166\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">B</text><text x=\"92\" y=\"108\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">C</text><text x=\"142\" y=\"122\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">A'</text><text x=\"248\" y=\"144\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">B'</text><text x=\"140\" y=\"36\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">C'</text></svg>",
+  "k11-mat-29-cubos": "<svg viewBox=\"0 0 340 196\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"192\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"40\" y=\"128\" width=\"30\" height=\"30\" rx=\"2\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"40,128 53.5,114.5 83.5,114.5 70,128\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"70,128 83.5,114.5 83.5,144.5 70,158\" fill=\"#d9d3c7\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"55\" y=\"182\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">aresta 2 cm</text><rect x=\"170\" y=\"68\" width=\"90\" height=\"90\" rx=\"2\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"170,68 210.5,27.5 300.5,27.5 260,68\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"260,68 300.5,27.5 300.5,117.5 260,158\" fill=\"#d9d3c7\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"215\" y=\"182\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">aresta 6 cm</text><line x1=\"84\" y1=\"118\" x2=\"156\" y2=\"100\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"156,100 149.9,105.1 148.2,98.4\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"120\" y=\"92\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">k = 3</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Homotetia é a transformação que amplia ou reduz uma figura a partir de um ponto fixo O, o centro. Cada ponto A vai para A', na mesma reta OA, com OA' = k · OA. O número k é a razão. Se k > 1, a figura aumenta; se 0 < k < 1, diminui. A forma não muda: os ângulos se mantêm, os comprimentos ficam multiplicados por k, as áreas por k² e os volumes por k³. Exemplo: um triângulo de lados 3, 4 e 5 cm e área 6 cm², com k = 2, passa a ter lados 6, 8 e 10 cm e área 6 · 4 = 24 cm²."
+  },
+  {
+   "t": "figura",
+   "nome": "k11-mat-29-homotetia",
+   "legenda": "O triângulo ABC (amarelo) foi ampliado pela homotetia de centro O, gerando A'B'C' (azul). Cada quadradinho tem 1 cm de lado.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe o quadriculado. Qual é a razão k da homotetia que leva ABC em A'B'C'?",
+   "alternativas": [
+    "1/2",
+    "2",
+    "3",
+    "4"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quanto mede o lado AB? E o lado A'B'?",
+   "linha": true,
+   "resposta": "AB = 2 cm e A'B' = 4 cm."
+  },
+  {
+   "t": "questao",
+   "enunciado": "A área do triângulo ABC é 2 cm². Qual é a área de A'B'C'?",
+   "alternativas": [
+    "4 cm²",
+    "6 cm²",
+    "8 cm²",
+    "16 cm²"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma foto de 10 cm por 15 cm é ampliada com razão k = 3. Quais são as novas medidas?",
+   "linha": true,
+   "resposta": "30 cm por 45 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "A área dessa foto passou de 150 cm² para:",
+   "alternativas": [
+    "450 cm²",
+    "900 cm²",
+    "1 350 cm²",
+    "4 050 cm²"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "figura",
+   "nome": "k11-mat-29-cubos",
+   "legenda": "O cubo pequeno, de aresta 2 cm, foi ampliado com razão 3.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o volume do cubo grande da figura?",
+   "alternativas": [
+    "18 cm³",
+    "54 cm³",
+    "108 cm³",
+    "216 cm³"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantas vezes o volume do cubo grande é maior que o do pequeno? E a área total?",
+   "linha": true,
+   "resposta": "O volume é 27 vezes maior (3³) e a área total é 9 vezes maior (3²)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na maquete de uma casa, na escala 1 : 50, uma parede de 6 m de comprimento aparece com:",
+   "alternativas": [
+    "3 cm",
+    "12 cm",
+    "30 cm",
+    "120 cm"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Nessa mesma maquete, o piso de um quarto ocupa 20 cm². Qual é a área real do quarto?",
+   "alternativas": [
+    "10 m²",
+    "1 m²",
+    "5 m²",
+    "50 m²"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma homotetia de centro O e razão k = −1 produz o mesmo efeito que:",
+   "alternativas": [
+    "uma translação",
+    "uma reflexão numa reta",
+    "uma rotação de 180° em torno de O",
+    "uma ampliação de 2 vezes"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa homotetia de razão k = 1/2, um ponto A está a 8 cm do centro O. A que distância de O fica A'?",
+   "linha": true,
+   "resposta": "4 cm"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um triângulo de área 50 cm² é reduzido por homotetia e passa a ter área 8 cm². Qual foi a razão k?",
+   "alternativas": [
+    "0,16",
+    "0,4",
+    "0,6",
+    "6,25"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um projetor amplia um quadro de 3 cm de largura para uma imagem de 1,2 m de largura. Se o quadro tem 2 cm de altura, qual é a altura da imagem projetada?",
+   "linha": true,
+   "resposta": "80 cm (k = 120 ÷ 3 = 40; 2 · 40 = 80)"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pizzaria vende a pizza pequena, de 20 cm de diâmetro, por R$ 20,00 e a grande, de 40 cm, por R$ 60,00. Qual compensa mais? Justifique usando a razão das áreas.",
+   "linhas": 3,
+   "resposta": "A grande compensa mais. O diâmetro dobra (k = 2), então a área fica 4 vezes maior, mas o preço só triplica. A grande sai por R$ 15,00 a cada área de uma pizza pequena."
+  }
+ ]
+}

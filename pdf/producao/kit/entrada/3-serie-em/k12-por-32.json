@@ -1,0 +1,160 @@
+{
+ "id": "k12-por-32",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Português",
+ "faixa": "Português · 3ª série EM",
+ "titulo": "Algoritmos e bolhas: quem escolhe o que aparece no seu feed",
+ "resumo": "Entender a curadoria humana e automática nas redes, o efeito bolha e as câmaras de eco, e agir de forma ética e crítica no ambiente digital.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13LP41",
+  "EM13LP43"
+ ],
+ "desenhos": {
+  "k12-por-32-ciclo": "<svg viewBox=\"0 0 500 300\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"496\" height=\"296\" rx=\"14\" fill=\"#fff8ef\"/><ellipse cx=\"250\" cy=\"150\" rx=\"60\" ry=\"44\" fill=\"#e8f7f9\" stroke=\"#3a8fa0\" stroke-width=\"2.5\" stroke-dasharray=\"6 5\"/><text x=\"250\" y=\"146\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#3a8fa0\" font-weight=\"bold\">bolha</text><text x=\"250\" y=\"164\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#3a8fa0\">mais do mesmo</text><rect x=\"168\" y=\"21\" width=\"164\" height=\"48\" rx=\"12\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"250\" y=\"42\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">você curte, assiste</text><text x=\"250\" y=\"59\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">e compartilha</text><rect x=\"320.2\" y=\"126\" width=\"164\" height=\"48\" rx=\"12\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"402.2\" y=\"147\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">a plataforma</text><text x=\"402.2\" y=\"164\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">registra tudo</text><rect x=\"168\" y=\"231\" width=\"164\" height=\"48\" rx=\"12\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"250\" y=\"252\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">o algoritmo recomenda</text><text x=\"250\" y=\"269\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">conteúdo parecido</text><rect x=\"15.8\" y=\"126\" width=\"164\" height=\"48\" rx=\"12\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"97.8\" y=\"147\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">você vê cada vez</text><text x=\"97.8\" y=\"164\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">menos o diferente</text><path d=\"M332,45 Q392.2,45 402.2,124\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"402.2,124 397.9,116.1 406.6,116.1\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M402.2,176 Q402.2,245 334,255\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"334,255 341.9,250.7 341.9,259.3\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M168,255 Q107.8,255 97.8,176\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"97.8,176 102.1,183.9 93.4,183.9\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M97.8,124 Q97.8,55 166,45\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"166,45 158.1,49.3 158.1,40.7\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+  "k12-por-32-feeds": "<svg viewBox=\"0 0 500 344\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"496\" height=\"340\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"16\" y=\"12\" width=\"210\" height=\"300\" rx=\"22\" fill=\"#2a3352\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"28\" y=\"38\" width=\"186\" height=\"250\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"121\" y=\"30\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#ffffff\" font-weight=\"bold\">feed da Ana</text><rect x=\"36\" y=\"48\" width=\"170\" height=\"68\" rx=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"52\" cy=\"64\" r=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"66\" y=\"68\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">Praça nova!</text><text x=\"44\" y=\"92\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">Lindo espaço para a família</text><rect x=\"36\" y=\"126\" width=\"170\" height=\"68\" rx=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"52\" cy=\"142\" r=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"66\" y=\"146\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">Moradores</text><text x=\"44\" y=\"170\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">aprovam a nova praça</text><rect x=\"36\" y=\"204\" width=\"170\" height=\"68\" rx=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"52\" cy=\"220\" r=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"66\" y=\"224\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">Vídeo:</text><text x=\"44\" y=\"248\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">crianças brincando na praça</text><rect x=\"274\" y=\"12\" width=\"210\" height=\"300\" rx=\"22\" fill=\"#2a3352\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"286\" y=\"38\" width=\"186\" height=\"250\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"379\" y=\"30\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#ffffff\" font-weight=\"bold\">feed do Caio</text><rect x=\"294\" y=\"48\" width=\"170\" height=\"68\" rx=\"8\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"310\" cy=\"64\" r=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"324\" y=\"68\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">Praça nova?</text><text x=\"302\" y=\"92\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">Obra atrasou oito meses</text><rect x=\"294\" y=\"126\" width=\"170\" height=\"68\" rx=\"8\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"310\" cy=\"142\" r=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"324\" y=\"146\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">Vizinhos</text><text x=\"302\" y=\"170\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">reclamam do barulho</text><rect x=\"294\" y=\"204\" width=\"170\" height=\"68\" rx=\"8\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"310\" cy=\"220\" r=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"324\" y=\"224\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">Vídeo:</text><text x=\"302\" y=\"248\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">lixo acumulado na praça</text><text x=\"250\" y=\"330\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">O mesmo assunto, dois mundos diferentes</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Curadoria é selecionar e organizar conteúdos para alguém. Nos jornais, ela é feita por editores; nas redes sociais e plataformas de vídeo, quase toda é automática, feita por algoritmos, que escolhem o que aparece no seu feed a partir do que você curte, assiste e compartilha. O objetivo principal é manter você mais tempo conectado. O risco é a bolha: ver só conteúdos que confirmam o que você já pensa. Exemplo: quem assiste a vários vídeos contra uma ideia passa a receber cada vez mais vídeos contra ela, e quase nenhum a favor."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Como o algoritmo aprende com você"
+  },
+  {
+   "t": "texto",
+   "titulo": "Um ciclo que se repete",
+   "paragrafos": [
+    "Cada clique, curtida, comentário e segundo parado diante de um vídeo vira dado. A plataforma usa esses dados para prever o que vai prender a sua atenção e mostra mais disso. Quanto mais você interage, mais o ciclo se fecha.",
+    "Esse processo não é neutro: ele foi programado por pessoas, com objetivos comerciais, já que mais tempo de uso significa mais anúncios exibidos."
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k12-por-32-ciclo",
+   "legenda": "O ciclo da curadoria automática e a formação da bolha.",
+   "grande": true
+  },
+  {
+   "t": "subtitulo",
+   "texto": "Câmaras de eco e polarização"
+  },
+  {
+   "t": "texto",
+   "titulo": "Cada um no seu mundo",
+   "paragrafos": [
+    "Quando grupos só recebem informações que reforçam suas opiniões, formam-se câmaras de eco: as mesmas ideias ecoam e parecem ser a opinião de todos. Com isso, aumenta a polarização, e fica mais difícil dialogar com quem pensa diferente. No exemplo abaixo, duas pessoas do mesmo bairro fictício veem a mesma praça de formas opostas."
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k12-por-32-feeds",
+   "legenda": "Feeds fictícios de dois moradores sobre a mesma praça.",
+   "grande": true
+  },
+  {
+   "t": "lista",
+   "titulo": "Como furar a bolha",
+   "itens": [
+    "Seguir fontes com pontos de vista diferentes e veículos jornalísticos variados.",
+    "Buscar o assunto diretamente, em vez de esperar que ele apareça no feed.",
+    "Desconfiar quando tudo o que aparece concorda com você.",
+    "Pensar antes de curtir e compartilhar: cada interação ensina o algoritmo."
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é curadoria automática de conteúdo?",
+   "alternativas": [
+    "A seleção feita por algoritmos, com base nos dados de comportamento de cada usuário",
+    "A revisão de textos feita por professores",
+    "A escolha de notícias feita por um editor de jornal",
+    "O sorteio aleatório de publicações"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite três tipos de dados que o algoritmo usa para decidir o que mostrar.",
+   "linha": true,
+   "resposta": "Três entre: curtidas, comentários, compartilhamentos, tempo assistindo, buscas, perfis seguidos e cliques."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que as plataformas priorizam conteúdos que geram muito engajamento?",
+   "alternativas": [
+    "Porque a lei exige",
+    "Porque mais tempo de uso permite exibir mais anúncios e gerar mais lucro",
+    "Porque esses conteúdos são sempre verdadeiros",
+    "Porque os usuários pedem isso por escrito"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Ana e Caio moram no mesmo bairro, mas têm visões opostas sobre a praça. Segundo o texto, uma consequência desse tipo de situação é:",
+   "alternativas": [
+    "o aumento do diálogo entre os vizinhos",
+    "a polarização, com cada um achando que todos pensam como ele",
+    "o fim das redes sociais",
+    "a melhoria automática da praça"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique, com suas palavras, o que é o efeito bolha.",
+   "linha": true,
+   "resposta": "É quando a pessoa passa a receber quase só conteúdos parecidos com o que já gosta ou pensa, ficando isolada de outras informações e pontos de vista."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é um exemplo de curadoria humana?",
+   "alternativas": [
+    "Os vídeos recomendados automaticamente após um vídeo",
+    "A capa de um jornal montada pela equipe de editores",
+    "Os anúncios que aparecem conforme suas buscas",
+    "As sugestões de amizade de uma rede social"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual atitude ajuda a furar a bolha?",
+   "alternativas": [
+    "Seguir apenas quem concorda com você",
+    "Bloquear todas as notícias",
+    "Procurar fontes confiáveis com pontos de vista diferentes sobre o mesmo assunto",
+    "Curtir tudo o que aparece no feed"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um colega recebe um meme que ridiculariza outro estudante da escola. A atitude mais ética é:",
+   "alternativas": [
+    "compartilhar, porque todo mundo já viu",
+    "não compartilhar e, se possível, avisar que o conteúdo expõe e machuca o colega",
+    "editar o meme para ficar mais engraçado",
+    "comentar com risadas para engajar"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O algoritmo de uma rede social é neutro? Justifique com base no texto.",
+   "linhas": 3,
+   "resposta": "Não. Ele foi programado por pessoas, com objetivos comerciais (manter o usuário conectado e exibir anúncios), e por isso privilegia certos conteúdos, como os que geram mais engajamento, em vez de mostrar tudo de forma equilibrada."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe o seu próprio feed (ou imagine o de alguém da sua idade). Ele mostra pontos de vista variados? O que você poderia fazer para diversificá-lo?",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se que o aluno reflita sobre a variedade de fontes e cite ações como seguir veículos diversos, buscar assuntos diretamente e interagir de forma consciente."
+  }
+ ]
+}

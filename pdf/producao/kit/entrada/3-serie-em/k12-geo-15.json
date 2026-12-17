@@ -1,0 +1,161 @@
+{
+ "id": "k12-geo-15",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Geografia",
+ "faixa": "Geografia · 3ª série EM",
+ "titulo": "Resíduos sólidos, consumo e economia circular",
+ "resumo": "Problematizar a produção e o descarte de lixo, conhecer a Política Nacional de Resíduos Sólidos e propor práticas de consumo responsável.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CHS301",
+  "EM13CHS303"
+ ],
+ "desenhos": {
+  "k12-geo-15-prioridade": "<svg viewBox=\"0 0 500 240\"><rect x=\"2\" y=\"2\" width=\"496\" height=\"236\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"280\" y=\"20\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Ordem de prioridade (Lei 12.305/2010)</text><polygon points=\"90,34 470,34 457,62 103,62\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"280\" y=\"53\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Não gerar</text><polygon points=\"116,64 444,64 431,92 129,92\" fill=\"#bfe6a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"280\" y=\"83\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Reduzir</text><polygon points=\"142,94 418,94 405,122 155,122\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"280\" y=\"113\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Reutilizar</text><polygon points=\"168,124 392,124 379,152 181,152\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"280\" y=\"143\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Reciclar</text><polygon points=\"194,154 366,154 353,182 207,182\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"280\" y=\"173\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Tratar</text><polygon points=\"220,184 340,184 327,212 233,212\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"280\" y=\"203\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Disposição final</text><text x=\"44\" y=\"36\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">mais</text><text x=\"44\" y=\"50\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">desejável</text><line x1=\"44\" y1=\"56\" x2=\"44\" y2=\"196\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polyline points=\"40,189 44,196 48,189\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"44\" y=\"214\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">menos</text><text x=\"44\" y=\"228\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">desejável</text></svg>",
+  "k12-geo-15-aterro": "<svg viewBox=\"0 0 460 246\"><rect x=\"2\" y=\"2\" width=\"456\" height=\"242\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"230\" y=\"20\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Lixão x aterro sanitário</text><path d=\"M20 150 h190\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"40,150 80,108 140,112 190,150\" fill=\"#c8b89a\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"115\" y=\"216\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">lixão: lixo a céu aberto;</text><text x=\"115\" y=\"230\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">chorume contamina o solo</text><path d=\"M90 150 q4 20 -6 40\" fill=\"none\" stroke=\"#7a5a2a\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M150 150 q6 22 -2 44\" fill=\"none\" stroke=\"#7a5a2a\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M250 150 h190\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"262\" y=\"110\" width=\"166\" height=\"40\" rx=\"6\" fill=\"#c8b89a\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"262\" y=\"150\" width=\"166\" height=\"10\" rx=\"2\" fill=\"#333a55\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"300\" y1=\"110\" x2=\"300\" y2=\"80\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"300\" cy=\"74\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"312\" y=\"78\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">biogás</text><line x1=\"400\" y1=\"160\" x2=\"400\" y2=\"186\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"384\" y=\"186\" width=\"32\" height=\"14\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"380\" y=\"196\" font-family=\"Arial\" font-size=\"10\" text-anchor=\"end\" fill=\"#16213f\">chorume tratado</text><text x=\"345\" y=\"216\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">aterro: manta impermeável,</text><text x=\"345\" y=\"230\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">drenos e cobertura diária</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A Política Nacional de Resíduos Sólidos (Lei 12.305/2010) define uma ordem de prioridade: primeiro não gerar, depois reduzir, reutilizar, reciclar, tratar e, só no fim, dispor os rejeitos em aterro sanitário. Exemplo de cálculo: uma família fictícia que produz 4 kg de lixo por dia gera 4 × 365 = 1 460 kg por ano; se reduzir 25%, passa a gerar 1 095 kg por ano. Reciclar é bom, mas evitar o lixo é ainda melhor."
+  },
+  {
+   "t": "figura",
+   "nome": "k12-geo-15-prioridade",
+   "legenda": "Quanto mais alto na ordem, menos recursos e menos poluição.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela ordem da lei, qual é a atitude PRIORITÁRIA?",
+   "alternativas": [
+    "Reciclar",
+    "Levar ao aterro",
+    "Não gerar resíduos",
+    "Queimar o lixo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Levar a própria garrafa para a escola em vez de comprar água em garrafinha descartável é um exemplo de:",
+   "alternativas": [
+    "reciclagem",
+    "disposição final",
+    "logística reversa",
+    "redução e reutilização"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma família fictícia produz 3 kg de lixo por dia. Quanto ela gera em um ano de 365 dias?",
+   "linha": true,
+   "resposta": "1 095 kg (3 × 365)."
+  },
+  {
+   "t": "figura",
+   "nome": "k12-geo-15-aterro",
+   "legenda": "Comparação entre lixão e aterro sanitário.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe o desenho. Por que o lixão é tão prejudicial?",
+   "alternativas": [
+    "Porque o lixo fica exposto e o chorume penetra no solo e na água subterrânea, além de atrair animais que transmitem doenças",
+    "Porque produz energia elétrica",
+    "Porque recicla todo o material",
+    "Porque fica longe das cidades"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite duas estruturas do aterro sanitário que reduzem a poluição.",
+   "linha": true,
+   "resposta": "Duas entre: manta impermeável no fundo; drenos e tratamento do chorume; captação do biogás; cobertura diária com terra."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que é logística reversa?",
+   "alternativas": [
+    "O transporte do lixo para outro país",
+    "A obrigação de fabricantes e comerciantes recolherem produtos após o uso, como pilhas, pneus e eletrônicos",
+    "A queima de lixo em fornos",
+    "A venda de produtos usados"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A obsolescência programada é:",
+   "alternativas": [
+    "a garantia de que um produto dura para sempre",
+    "o conserto gratuito de aparelhos",
+    "a fabricação de produtos para durarem pouco ou ficarem ultrapassados logo, estimulando nova compra",
+    "a reciclagem de celulares"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Que destino é mais adequado para restos de comida, cascas e folhas?",
+   "alternativas": [
+    "Compostagem, que produz adubo",
+    "Queima a céu aberto",
+    "Jogar no rio",
+    "Misturar com pilhas"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o papel das cooperativas de catadores na gestão do lixo urbano?",
+   "linha": true,
+   "resposta": "Separar, triar e vender materiais recicláveis, aumentando a reciclagem e gerando renda; a lei prevê a inclusão desses trabalhadores."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na economia circular, os produtos são pensados para:",
+   "alternativas": [
+    "ser usados uma vez e descartados",
+    "durar, ser consertados, reaproveitados e ter seus materiais de volta à produção",
+    "gerar mais lixo",
+    "ser vendidos só em outros países"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "A publicidade e a indústria cultural muitas vezes estimulam o consumismo ao:",
+   "alternativas": [
+    "ensinar a consertar objetos",
+    "mostrar o impacto ambiental de cada produto",
+    "associar a compra de produtos novos à felicidade, ao sucesso e à aceitação social",
+    "proibir lançamentos"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O lixo eletrônico (celulares, baterias, computadores) exige cuidado especial. Explique por quê.",
+   "linhas": 2,
+   "resposta": "Porque contém metais pesados e substâncias tóxicas, como chumbo e mercúrio, que contaminam solo e água se descartadas no lixo comum. Também tem metais valiosos que podem ser recuperados por reciclagem adequada."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Muitos bairros periféricos têm coleta de lixo irregular, enquanto bairros centrais têm coleta diária. Que consequências essa diferença traz para os moradores?",
+   "linhas": 2,
+   "resposta": "Acúmulo de lixo nas ruas e terrenos, entupimento de bueiros e enchentes, mau cheiro e proliferação de ratos, baratas e mosquitos, aumentando doenças. É uma forma de desigualdade socioambiental."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Proponha uma campanha para sua escola reduzir o lixo. Diga a ação principal e como medir se deu certo.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: trocar copos descartáveis por canecas e pesar o lixo da escola antes e depois da campanha para comparar."
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "id": "k12-mat-26",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Volumes de prismas, pirâmides, cilindros e cones",
+ "resumo": "Calcular volumes de sólidos geométricos, compreender o princípio de Cavalieri e a terça parte da pirâmide e do cone, e converter em litros.",
+ "tipo": "explicacao",
+ "bncc": [
+  "EM13MAT504",
+  "EM13MAT309"
+ ],
+ "desenhos": {
+  "k12-mat-26-cavalieri": "<svg viewBox=\"0 0 400 250\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"246\" rx=\"14\" fill=\"#fff8ef\"/><ellipse cx=\"90\" cy=\"160\" rx=\"46\" ry=\"9\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><ellipse cx=\"290\" cy=\"160\" rx=\"46\" ry=\"9\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><ellipse cx=\"90\" cy=\"148\" rx=\"46\" ry=\"9\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><ellipse cx=\"295\" cy=\"148\" rx=\"46\" ry=\"9\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><ellipse cx=\"90\" cy=\"136\" rx=\"46\" ry=\"9\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><ellipse cx=\"300\" cy=\"136\" rx=\"46\" ry=\"9\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><ellipse cx=\"90\" cy=\"124\" rx=\"46\" ry=\"9\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><ellipse cx=\"305\" cy=\"124\" rx=\"46\" ry=\"9\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><ellipse cx=\"90\" cy=\"112\" rx=\"46\" ry=\"9\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><ellipse cx=\"310\" cy=\"112\" rx=\"46\" ry=\"9\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><ellipse cx=\"90\" cy=\"100\" rx=\"46\" ry=\"9\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><ellipse cx=\"315\" cy=\"100\" rx=\"46\" ry=\"9\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><ellipse cx=\"90\" cy=\"88\" rx=\"46\" ry=\"9\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><ellipse cx=\"320\" cy=\"88\" rx=\"46\" ry=\"9\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><ellipse cx=\"90\" cy=\"76\" rx=\"46\" ry=\"9\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><ellipse cx=\"325\" cy=\"76\" rx=\"46\" ry=\"9\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><ellipse cx=\"90\" cy=\"64\" rx=\"46\" ry=\"9\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><ellipse cx=\"330\" cy=\"64\" rx=\"46\" ry=\"9\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><ellipse cx=\"90\" cy=\"52\" rx=\"46\" ry=\"9\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><ellipse cx=\"335\" cy=\"52\" rx=\"46\" ry=\"9\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"185\" y1=\"165\" x2=\"185\" y2=\"52\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"5 5\"/><text x=\"90\" y=\"196\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">pilha reta</text><text x=\"312\" y=\"196\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">pilha inclinada</text><text x=\"185\" y=\"40\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">mesma altura</text><text x=\"200\" y=\"220\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Em cada altura, os cortes têm a mesma área:</text><text x=\"200\" y=\"236\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">os volumes são iguais.</text></svg>",
+  "k12-mat-26-solidos": "<svg viewBox=\"0 0 560 244\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"556\" height=\"240\" rx=\"14\" fill=\"#fff8ef\"/><polygon points=\"30,170 110,170 140,145 60,145\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"30,170 30,60 110,60 110,170\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"110,170 110,60 140,35 140,145\" fill=\"#bfe9ee\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"30,60 110,60 140,35 60,35\" fill=\"#dff4f6\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"170,170 250,170 280,145 200,145\" fill=\"#ffd9ec\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polygon points=\"170,170 250,170 225,45\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polygon points=\"250,170 280,145 225,45\" fill=\"#ffc3e1\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"225\" y1=\"45\" x2=\"225\" y2=\"158\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"219\" y=\"120\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">h</text><text x=\"85\" y=\"196\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">prisma: Ab × h</text><text x=\"225\" y=\"196\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">pirâmide: Ab × h ÷ 3</text><path d=\"M335,60 L335,170 A40,12 0 0 0 415,170 L415,60\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"375\" cy=\"60\" rx=\"40\" ry=\"12\" fill=\"#d6f2d2\" stroke=\"#16213f\" stroke-width=\"2.5\"/><ellipse cx=\"495\" cy=\"170\" rx=\"40\" ry=\"12\" fill=\"#fde3b0\" stroke=\"#16213f\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><path d=\"M455,170 A40,12 0 0 0 535,170 L495,45 Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"375\" y=\"196\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">cilindro: πr² × h</text><text x=\"495\" y=\"196\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">cone: πr² × h ÷ 3</text><text x=\"280\" y=\"228\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">Mesma base e mesma altura: pirâmide e cone têm 1/3 do volume.</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Volume é o espaço que um sólido ocupa. Para prismas e cilindros, V = área da base × altura. Exemplo: uma caixa com base de 20 cm por 10 cm e altura de 5 cm tem V = (20 × 10) × 5 = 1 000 cm³, que é 1 litro, pois 1 dm³ = 1 000 cm³ = 1 L. Para pirâmides e cones, que se afinam até um ponto, o volume é a terça parte: V = (área da base × altura) ÷ 3."
+  },
+  {
+   "t": "subtitulo",
+   "texto": "O princípio de Cavalieri"
+  },
+  {
+   "t": "texto",
+   "titulo": "Pilhas de moedas",
+   "paragrafos": [
+    "Imagine duas pilhas com as mesmas moedas, uma reta e outra inclinada. A forma mudou, mas o espaço ocupado é o mesmo, porque em qualquer altura o corte de uma pilha tem a mesma área que o corte da outra.",
+    "O matemático italiano Bonaventura Cavalieri, no século XVII, enunciou essa ideia: dois sólidos de mesma altura, cujos cortes paralelos à base, feitos na mesma altura, têm sempre áreas iguais, têm volumes iguais. É por isso que um prisma oblíquo e um prisma reto com mesma base e altura têm o mesmo volume."
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k12-mat-26-cavalieri",
+   "legenda": "Princípio de Cavalieri: mesma altura e mesmas áreas nos cortes, mesmo volume.",
+   "grande": true
+  },
+  {
+   "t": "subtitulo",
+   "texto": "A terça parte da pirâmide e do cone"
+  },
+  {
+   "t": "texto",
+   "titulo": "Por que dividir por 3?",
+   "paragrafos": [
+    "Se enchermos de areia uma pirâmide oca e despejarmos no prisma de mesma base e mesma altura, precisaremos de 3 pirâmides cheias para completar o prisma. O mesmo acontece entre o cone e o cilindro."
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k12-mat-26-solidos",
+   "legenda": "Prisma e pirâmide, cilindro e cone, com as fórmulas de volume.",
+   "grande": true
+  },
+  {
+   "t": "tabela",
+   "titulo": "Fórmulas de volume (Ab = área da base, h = altura, r = raio)",
+   "cab": [
+    "Sólido",
+    "Volume",
+    "Exemplo"
+   ],
+   "linhas": [
+    [
+     "Prisma",
+     "Ab × h",
+     "base 3 cm × 4 cm, h = 5 cm: 60 cm³"
+    ],
+    [
+     "Cilindro",
+     "π × r² × h",
+     "r = 2 cm, h = 5 cm: 20π ≈ 62,8 cm³"
+    ],
+    [
+     "Pirâmide",
+     "Ab × h ÷ 3",
+     "base 3 cm × 4 cm, h = 5 cm: 20 cm³"
+    ],
+    [
+     "Cone",
+     "π × r² × h ÷ 3",
+     "r = 2 cm, h = 5 cm: 20π ÷ 3 ≈ 20,9 cm³"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma caixa d'água tem forma de cubo com aresta de 2 m. Quantos litros ela comporta quando cheia?",
+   "alternativas": [
+    "800 L",
+    "4 000 L",
+    "8 000 L",
+    "6 000 L"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um prisma tem como base um triângulo de base 6 cm e altura 4 cm. A altura do prisma é 10 cm. Qual é o volume?",
+   "linha": true,
+   "resposta": "120 cm³ (área da base 6 × 4 ÷ 2 = 12 cm²; 12 × 10 = 120)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma lata cilíndrica tem raio 3 cm e altura 10 cm. Usando π = 3,14, o volume é:",
+   "alternativas": [
+    "94,2 cm³",
+    "188,4 cm³",
+    "282,6 cm³",
+    "942 cm³"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um cone tem a mesma base e a mesma altura da lata da questão anterior. Qual é o volume do cone?",
+   "linha": true,
+   "resposta": "94,2 cm³ (282,6 ÷ 3)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma pirâmide de base quadrada tem lado da base 6 m e altura 4 m. Seu volume é:",
+   "alternativas": [
+    "144 m³",
+    "48 m³",
+    "72 m³",
+    "24 m³"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Duas pilhas com 10 moedas iguais cada uma têm a mesma altura, mas uma está reta e a outra inclinada, como na figura. Sobre os volumes, é correto dizer que:",
+   "alternativas": [
+    "a pilha inclinada tem volume maior",
+    "a pilha reta tem volume maior",
+    "os volumes são iguais, pelo princípio de Cavalieri",
+    "não dá para comparar sem medir cada moeda"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um copo cilíndrico tem raio 4 cm e altura 10 cm. Quantos copos cheios é possível servir com uma jarra de 2 litros? Use π = 3,14.",
+   "linha": true,
+   "resposta": "3 copos cheios (cada copo tem 3,14 × 16 × 10 = 502,4 cm³; 2 000 ÷ 502,4 ≈ 3,98, sobra um pouco para o 4º)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se dobrarmos o raio de um cilindro e mantivermos a altura, o volume fica:",
+   "alternativas": [
+    "2 vezes maior",
+    "3 vezes maior",
+    "4 vezes maior",
+    "8 vezes maior"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma piscina tem forma de bloco retangular com 8 m de comprimento, 4 m de largura e 1,5 m de profundidade. Quantos litros de água cabem nela?",
+   "linha": true,
+   "resposta": "48 000 L (8 × 4 × 1,5 = 48 m³, e 1 m³ = 1 000 L)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um funil tem forma de cone com raio 6 cm e altura 10 cm. Usando π = 3,14, o volume aproximado é:",
+   "alternativas": [
+    "376,8 cm³",
+    "1 130,4 cm³",
+    "188,4 cm³",
+    "125,6 cm³"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma empresa quer escolher a embalagem que guarda mais produto: um cilindro com raio 5 cm e altura 12 cm ou uma caixa de base quadrada com lado 10 cm e altura 12 cm. Calcule os dois volumes (π = 3,14) e diga qual guarda mais.",
+   "linhas": 3,
+   "resposta": "Cilindro: 3,14 × 25 × 12 = 942 cm³. Caixa: 10 × 10 × 12 = 1 200 cm³. A caixa guarda mais (o cilindro cabe dentro dela)."
+  }
+ ]
+}

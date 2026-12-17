@@ -1,0 +1,155 @@
+{
+ "id": "k09-mat-36",
+ "colecao": "Kit de atividades",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "faixa": "Matemática · 9º ano",
+ "titulo": "Conta de luz: potência, tempo e kWh",
+ "resumo": "Calcular o consumo de energia de aparelhos com a razão entre potência e tempo, ler uma conta de luz e propor economia.",
+ "tipo": "lista",
+ "bncc": [
+  "EF09MA07"
+ ],
+ "desenhos": {
+  "k09-mat-36-conta": "<svg viewBox=\"0 0 380 252\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"376\" height=\"248\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"20\" y=\"16\" width=\"340\" height=\"220\" rx=\"14\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"20\" y=\"16\" width=\"340\" height=\"38\" rx=\"14\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"190\" y=\"41\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">CONTA DE ENERGIA (modelo)</text><text x=\"44\" y=\"82\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\">Leitura anterior</text><text x=\"336\" y=\"82\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"end\" fill=\"#16213f\">3 250 kWh</text><text x=\"44\" y=\"116\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\">Leitura atual</text><text x=\"336\" y=\"116\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"end\" fill=\"#16213f\">3 400 kWh</text><rect x=\"34\" y=\"130\" width=\"312\" height=\"28\" rx=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"44\" y=\"150\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">Consumo do mês</text><text x=\"336\" y=\"150\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">? kWh</text><text x=\"44\" y=\"184\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\">Tarifa</text><text x=\"336\" y=\"184\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"end\" fill=\"#16213f\">R$ 0,80 por kWh</text><rect x=\"34\" y=\"198\" width=\"312\" height=\"28\" rx=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"44\" y=\"218\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">Valor a pagar</text><text x=\"336\" y=\"218\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\">R$ ?</text></svg>",
+  "k09-mat-36-grafico": "<svg viewBox=\"0 0 450 284\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"446\" height=\"280\" rx=\"14\" fill=\"#fff8ef\"/><path d=\"M60 252V63M120 252V63M180 252V63M240 252V63M300 252V63M360 252V63M420 252V63M60 252H420M60 207H420M60 162H420M60 117H420M60 72H420\" stroke=\"#c9c2b8\" stroke-width=\"1\" fill=\"none\"/><line x1=\"54\" y1=\"252\" x2=\"438\" y2=\"252\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"438,252 430.8,255.5 430.8,248.5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><line x1=\"60\" y1=\"258\" x2=\"60\" y2=\"45\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"60,45 63.5,52.2 56.5,52.2\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"440\" y=\"244\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"end\" fill=\"#16213f\" font-weight=\"bold\" font-style=\"italic\"></text><text x=\"68\" y=\"53\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\" font-style=\"italic\">kWh</text><g font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"end\"><text x=\"52\" y=\"211\">50</text><text x=\"52\" y=\"166\">100</text><text x=\"52\" y=\"121\">150</text><text x=\"52\" y=\"76\">200</text></g><rect x=\"74\" y=\"72\" width=\"34\" height=\"180\" rx=\"4\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"91\" y=\"65\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">200</text><text x=\"91\" y=\"270\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">jan</text><rect x=\"134\" y=\"81\" width=\"34\" height=\"171\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"151\" y=\"74\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">190</text><text x=\"151\" y=\"270\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">fev</text><rect x=\"194\" y=\"99\" width=\"34\" height=\"153\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"211\" y=\"92\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">170</text><text x=\"211\" y=\"270\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">mar</text><rect x=\"254\" y=\"108\" width=\"34\" height=\"144\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"271\" y=\"101\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">160</text><text x=\"271\" y=\"270\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">abr</text><rect x=\"314\" y=\"117\" width=\"34\" height=\"135\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"331\" y=\"110\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">150</text><text x=\"331\" y=\"270\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">mai</text><rect x=\"374\" y=\"117\" width=\"34\" height=\"135\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"391\" y=\"110\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">150</text><text x=\"391\" y=\"270\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">jun</text><text x=\"250\" y=\"22\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Consumo de energia de uma casa (dados inventados)</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "A energia elétrica gasta por um aparelho depende da sua potência e do tempo de uso: energia = potência × tempo. A potência vem em watts (W) ou quilowatts (1 kW = 1 000 W), e a energia na conta vem em quilowatt-hora (kWh). Exemplo: um chuveiro de 5 000 W (5 kW) ligado 30 minutos (0,5 h) por dia gasta 5 × 0,5 = 2,5 kWh por dia, e 2,5 × 30 = 75 kWh em 30 dias. Com uma tarifa inventada de R$ 0,80 por kWh, isso custa 75 × 0,80 = R$ 60,00."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um chuveiro tem potência de 5 000 W. Quanto é isso em quilowatts?",
+   "alternativas": [
+    "5 kW",
+    "50 kW",
+    "0,5 kW",
+    "500 kW"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "O quilowatt-hora (kWh), que aparece na conta de luz, é uma unidade de:",
+   "alternativas": [
+    "potência",
+    "tempo",
+    "energia",
+    "corrente elétrica"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma lâmpada de 10 W fica acesa 6 horas por dia. Quantos kWh ela gasta em 30 dias?",
+   "linha": true,
+   "resposta": "1,8 kWh (10 W × 6 h × 30 = 1 800 Wh = 1,8 kWh)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma TV de 100 W fica ligada 5 horas por dia. Com tarifa de R$ 0,80 por kWh, quanto custa o seu uso em 30 dias?",
+   "alternativas": [
+    "R$ 15,00",
+    "R$ 12,00",
+    "R$ 120,00",
+    "R$ 40,00"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em uma família de 4 pessoas, cada uma toma um banho de 15 minutos por dia em um chuveiro de 5 kW. Quantos kWh o chuveiro gasta em 30 dias?",
+   "linha": true,
+   "resposta": "150 kWh (4 × 0,25 h × 5 kW × 30 = 150)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se cada banho dessa família passar a durar 10 minutos, quanto ela economiza por mês, em kWh e em reais (tarifa de R$ 0,80)?",
+   "linha": true,
+   "resposta": "O gasto cai para 100 kWh: economia de 50 kWh, ou R$ 40,00."
+  },
+  {
+   "t": "figura",
+   "nome": "k09-mat-36-conta",
+   "legenda": "Parte de uma conta de energia simplificada, com dados inventados."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela conta, qual foi o consumo do mês?",
+   "alternativas": [
+    "3 400 kWh",
+    "6 650 kWh",
+    "250 kWh",
+    "150 kWh"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o valor a pagar nessa conta?",
+   "linha": true,
+   "resposta": "R$ 120,00 (150 × 0,80)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Se a tarifa subir para R$ 0,90 por kWh e o consumo continuar igual, de quanto será o aumento na conta?",
+   "linha": true,
+   "resposta": "R$ 15,00 (150 × 0,90 = 135; 135 - 120 = 15)."
+  },
+  {
+   "t": "figura",
+   "nome": "k09-mat-36-grafico",
+   "legenda": "Consumo mensal de energia de uma casa no 1º semestre (dados inventados).",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em que mês a casa teve o maior consumo?",
+   "alternativas": [
+    "Junho",
+    "Janeiro",
+    "Março",
+    "Maio"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual foi o consumo médio mensal no semestre?",
+   "linha": true,
+   "resposta": "170 kWh (1 020 ÷ 6)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Considerando que junho tem 30 dias, qual foi o consumo médio por dia nesse mês?",
+   "linha": true,
+   "resposta": "5 kWh por dia (150 ÷ 30)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "De quantos por cento o consumo caiu de janeiro para junho?",
+   "linha": true,
+   "resposta": "25% (200 - 150 = 50, e 50 ÷ 200 = 0,25)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que gasta mais energia em um mês de 4 semanas: uma lâmpada de 10 W acesa 10 horas por dia, todos os 30 dias, ou um ferro de passar de 1 000 W usado 2 horas por semana?",
+   "alternativas": [
+    "A lâmpada, com 30 kWh",
+    "Os dois gastam o mesmo",
+    "O ferro, com 8 kWh contra 3 kWh da lâmpada",
+    "A lâmpada, com 8 kWh"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Proponha duas atitudes para diminuir o consumo de energia em casa e calcule a economia mensal de uma delas, usando dados que você inventar.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplos: reduzir o tempo de banho, desligar aparelhos sem uso, trocar lâmpadas. O cálculo deve usar energia = potência × tempo."
+  }
+ ]
+}

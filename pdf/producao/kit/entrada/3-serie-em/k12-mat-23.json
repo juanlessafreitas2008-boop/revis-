@@ -1,0 +1,192 @@
+{
+ "id": "k12-mat-23",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "faixa": "Matemática · 3ª série EM",
+ "titulo": "Contagem: princípio multiplicativo, arranjos e combinações",
+ "resumo": "Contar possibilidades com árvores e com o princípio multiplicativo, distinguir arranjo de combinação e calcular anagramas.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13MAT310"
+ ],
+ "desenhos": {
+  "k12-mat-23-arvore": "<svg viewBox=\"0 0 500 352\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"496\" height=\"348\" rx=\"14\" fill=\"#fff8ef\"/><text x=\"75\" y=\"24\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">camiseta</text><text x=\"250\" y=\"24\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">bermuda</text><text x=\"410\" y=\"24\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">combinação</text><circle cx=\"20\" cy=\"162\" r=\"9\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2.5\"/><line x1=\"29\" y1=\"162\" x2=\"40\" y2=\"72\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"40\" y=\"58\" width=\"70\" height=\"28\" rx=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"75\" y=\"77\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">branca</text><line x1=\"110\" y1=\"72\" x2=\"210\" y2=\"52\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"210\" y=\"39\" width=\"80\" height=\"26\" rx=\"8\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"250\" y=\"57\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">jeans</text><line x1=\"290\" y1=\"52\" x2=\"330\" y2=\"52\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"338\" y=\"57\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">1) branca + jeans</text><line x1=\"110\" y1=\"72\" x2=\"210\" y2=\"92\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"210\" y=\"79\" width=\"80\" height=\"26\" rx=\"8\" fill=\"#9aa0b5\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"250\" y=\"97\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">preta</text><line x1=\"290\" y1=\"92\" x2=\"330\" y2=\"92\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"338\" y=\"97\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">2) branca + preta</text><line x1=\"29\" y1=\"162\" x2=\"40\" y2=\"162\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"40\" y=\"148\" width=\"70\" height=\"28\" rx=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"75\" y=\"167\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">azul</text><line x1=\"110\" y1=\"162\" x2=\"210\" y2=\"142\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"210\" y=\"129\" width=\"80\" height=\"26\" rx=\"8\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"250\" y=\"147\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">jeans</text><line x1=\"290\" y1=\"142\" x2=\"330\" y2=\"142\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"338\" y=\"147\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">3) azul + jeans</text><line x1=\"110\" y1=\"162\" x2=\"210\" y2=\"182\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"210\" y=\"169\" width=\"80\" height=\"26\" rx=\"8\" fill=\"#9aa0b5\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"250\" y=\"187\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">preta</text><line x1=\"290\" y1=\"182\" x2=\"330\" y2=\"182\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"338\" y=\"187\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">4) azul + preta</text><line x1=\"29\" y1=\"162\" x2=\"40\" y2=\"252\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"40\" y=\"238\" width=\"70\" height=\"28\" rx=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"75\" y=\"257\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">amarela</text><line x1=\"110\" y1=\"252\" x2=\"210\" y2=\"232\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"210\" y=\"219\" width=\"80\" height=\"26\" rx=\"8\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"250\" y=\"237\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">jeans</text><line x1=\"290\" y1=\"232\" x2=\"330\" y2=\"232\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"338\" y=\"237\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">5) amarela + jeans</text><line x1=\"110\" y1=\"252\" x2=\"210\" y2=\"272\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"210\" y=\"259\" width=\"80\" height=\"26\" rx=\"8\" fill=\"#9aa0b5\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"250\" y=\"277\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">preta</text><line x1=\"290\" y1=\"272\" x2=\"330\" y2=\"272\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"338\" y=\"277\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">6) amarela + preta</text><rect x=\"140\" y=\"308\" width=\"220\" height=\"30\" rx=\"10\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2.5\"/><text x=\"250\" y=\"328\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">3 × 2 = 6 possibilidades</text></svg>",
+  "k12-mat-23-senha": "<svg viewBox=\"0 0 380 164\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"2\" width=\"376\" height=\"160\" rx=\"14\" fill=\"#fff8ef\"/><rect x=\"20\" y=\"30\" width=\"62\" height=\"62\" rx=\"10\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"51\" y=\"70\" font-family=\"Arial\" font-size=\"22\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">10</text><text x=\"51\" y=\"112\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">1º dígito</text><text x=\"97\" y=\"70\" font-family=\"Arial\" font-size=\"20\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">×</text><rect x=\"112\" y=\"30\" width=\"62\" height=\"62\" rx=\"10\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"143\" y=\"70\" font-family=\"Arial\" font-size=\"22\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">9</text><text x=\"143\" y=\"112\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">2º dígito</text><text x=\"189\" y=\"70\" font-family=\"Arial\" font-size=\"20\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">×</text><rect x=\"204\" y=\"30\" width=\"62\" height=\"62\" rx=\"10\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"235\" y=\"70\" font-family=\"Arial\" font-size=\"22\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">8</text><text x=\"235\" y=\"112\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">3º dígito</text><text x=\"281\" y=\"70\" font-family=\"Arial\" font-size=\"20\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">×</text><rect x=\"296\" y=\"30\" width=\"62\" height=\"62\" rx=\"10\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"327\" y=\"70\" font-family=\"Arial\" font-size=\"22\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">7</text><text x=\"327\" y=\"112\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">4º dígito</text><text x=\"190\" y=\"146\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">10 × 9 × 8 × 7 = 5 040 senhas sem repetir</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "O princípio multiplicativo diz: se uma decisão tem m opções e, depois dela, outra decisão tem n opções, o total de resultados é m × n. Exemplo: com 3 camisetas e 2 bermudas, há 3 × 2 = 6 maneiras de se vestir. Quando escolhemos elementos e a ORDEM muda o resultado (pódio, senha), temos um arranjo; quando a ordem não muda (comissão, grupo de amigos), temos uma combinação, e dividimos pelas repetições."
+  },
+  {
+   "t": "figura",
+   "nome": "k12-mat-23-arvore",
+   "legenda": "Árvore de possibilidades: cada camiseta se combina com cada bermuda.",
+   "grande": true
+  },
+  {
+   "t": "tabela",
+   "titulo": "Fórmulas úteis",
+   "cab": [
+    "Situação",
+    "A ordem importa?",
+    "Como contar"
+   ],
+   "linhas": [
+    [
+     "Permutação de n elementos",
+     "Sim",
+     "n! = n × (n - 1) × ... × 1"
+    ],
+    [
+     "Arranjo de n tomados p a p",
+     "Sim",
+     "n! ÷ (n - p)!"
+    ],
+    [
+     "Combinação de n tomados p a p",
+     "Não",
+     "n! ÷ [p! × (n - p)!]"
+    ],
+    [
+     "Permutação com repetição",
+     "Sim, com letras repetidas",
+     "n! ÷ (a! × b! × ...)"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma lanchonete oferece 4 tipos de sanduíche e 3 tipos de suco. Quantos combos diferentes de 1 sanduíche e 1 suco podem ser montados?",
+   "alternativas": [
+    "7",
+    "12",
+    "16",
+    "24"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Observe a árvore do início. Se a pessoa comprar mais uma bermuda (branca), quantas combinações de camiseta e bermuda passará a ter?",
+   "linha": true,
+   "resposta": "9 combinações (3 × 3 = 9)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma senha tem 4 dígitos de 0 a 9, e os dígitos podem se repetir. Quantas senhas são possíveis?",
+   "alternativas": [
+    "40",
+    "5 040",
+    "10 000",
+    "6 561"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Agora os 4 dígitos da senha precisam ser diferentes. Quantas senhas são possíveis? Use o esquema.",
+   "linha": true,
+   "resposta": "5 040 senhas (10 × 9 × 8 × 7).",
+   "fig": "k12-mat-23-senha"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma placa de carro tem 3 letras (26 opções cada) seguidas de 4 algarismos (10 opções cada), podendo repetir. O total de placas é:",
+   "alternativas": [
+    "26 × 3 + 10 × 4",
+    "26^3 × 10^4",
+    "3^26 × 4^10",
+    "26 × 25 × 24 × 10 × 9 × 8 × 7"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Calcule 5!.",
+   "linha": true,
+   "resposta": "120 (5 × 4 × 3 × 2 × 1)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos anagramas tem a palavra AMOR?",
+   "alternativas": [
+    "4",
+    "16",
+    "24",
+    "256"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos anagramas tem a palavra BANANA? (Atenção às letras repetidas: três A e dois N.)",
+   "alternativas": [
+    "720",
+    "120",
+    "60",
+    "36"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Oito atletas disputam uma corrida. De quantas maneiras pode ser formado o pódio com 1º, 2º e 3º lugares?",
+   "alternativas": [
+    "24",
+    "56",
+    "336",
+    "512"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma turma precisa escolher 3 representantes, com a mesma função, entre 7 candidatos. Quantas comissões diferentes podem ser formadas?",
+   "linha": true,
+   "resposta": "35 comissões (7! ÷ (3! × 4!) = 35)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual situação a ordem dos escolhidos NÃO importa?",
+   "alternativas": [
+    "Escolher presidente e vice de um grêmio",
+    "Formar uma senha de banco",
+    "Escolher 2 sabores de sorvete para uma casquinha mista",
+    "Definir a ordem de apresentação de 5 grupos"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Numa reunião com 10 pessoas, cada uma aperta a mão de todas as outras uma única vez. Quantos apertos de mão acontecem?",
+   "alternativas": [
+    "20",
+    "45",
+    "90",
+    "100"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Para ir de uma cidade A até uma cidade B, Rafaela pode escolher uma de 3 linhas de ônibus ou uma de 2 linhas de trem. De quantas maneiras ela pode fazer a viagem?",
+   "linha": true,
+   "resposta": "5 maneiras (princípio aditivo: 3 + 2, porque ela escolhe ônibus OU trem)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em um sorteio da escola, são escolhidos 4 números diferentes de 1 a 20, sem importar a ordem. Quantos resultados diferentes são possíveis?",
+   "linha": true,
+   "resposta": "4 845 resultados (C(20, 4) = 4 845)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Quantos anagramas da palavra ESCOLA começam por vogal? Explique seu raciocínio.",
+   "linhas": 3,
+   "resposta": "São 360. A primeira letra pode ser E, O ou A (3 opções) e as outras 5 letras se permutam em 5! = 120 maneiras: 3 × 120 = 360."
+  }
+ ]
+}
