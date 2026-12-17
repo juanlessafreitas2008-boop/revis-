@@ -1,0 +1,60 @@
+{
+ "id": "pl12-mat-07",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "titulo": "Jogo dos dados: PA contra PG na corrida das sequências",
+ "bncc": [
+  "EM13MAT507",
+  "EM13MAT508"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Jogo",
+ "objetivos": [
+  "Calcular termos e somas de progressões aritméticas e geométricas usando as fórmulas do termo geral e da soma",
+  "Associar a PA a uma função afim de domínio discreto e a PG a uma função exponencial de domínio discreto",
+  "Comparar o crescimento das duas progressões em uma situação de escolha"
+ ],
+ "materiais": [
+  "2 dados de cores diferentes por equipe (ou dados de papel montados com molde)",
+  "Cartas 'PA' e 'PG' (4 de cada) por equipe",
+  "Calculadora",
+  "Gráfico do desenho no quadro",
+  "Placar"
+ ],
+ "preparo": "Organize 4 ou 5 equipes. Recorte as cartas PA e PG. Escreva no quadro as quatro fórmulas: termo geral da PA (an = a1 + (n - 1) . r), soma da PA (Sn = (a1 + an) . n / 2), termo geral da PG (an = a1 . q elevado a n - 1) e soma da PG (Sn = a1 . (q elevado a n - 1) / (q - 1)). Ensaie uma rodada sozinha para medir o tempo.",
+ "etapas": [
+  {
+   "nome": "A mesada maluca",
+   "min": 7,
+   "texto": "Proponha: durante 30 dias, você prefere ganhar R$ 100 no primeiro dia, R$ 200 no segundo, R$ 300 no terceiro e assim por diante, ou 1 centavo no primeiro dia, 2 no segundo, 4 no terceiro, sempre dobrando? Faça a votação e anote. Quase todos escolhem a primeira. Diga que até o fim da aula a turma terá as contas para decidir e que a primeira proposta é uma PA e a segunda uma PG."
+  },
+  {
+   "nome": "Duas máquinas",
+   "min": 10,
+   "texto": "Apresente o desenho: as duas sequências começam em 3, mas a PA soma 2 a cada passo e a PG multiplica por 2. Peça que a turma confira os termos e as somas dos 5 primeiros: 35 na PA e 93 na PG (3 . (32 - 1) / 1). Mostre que os pontos da PA ficam alinhados, como numa função afim, só que definidos apenas para n inteiro; os da PG sobem cada vez mais rápido, como numa função exponencial. Deduza a soma da PA juntando o primeiro com o último termo, o segundo com o penúltimo, e assim por diante.",
+   "fig": "pl12-mat-07-maquinas",
+   "legenda": "PA de razão 2 e PG de razão 2 começando em 3: pontos alinhados contra pontos que disparam."
+  },
+  {
+   "nome": "Corrida dos dados",
+   "min": 20,
+   "texto": "Regras: na sua vez, a equipe sorteia uma carta (PA ou PG) e joga os dois dados. O dado vermelho dá o primeiro termo. Na PA, o dado azul dá a razão; na PG, a razão é 2 se o dado azul der par e 3 se der ímpar. A equipe tem 90 segundos para calcular o 6º termo (2 pontos) e a soma dos 6 primeiros (2 pontos). A equipe seguinte confere; se achar erro e corrigir, rouba os pontos. Exemplo para mostrar antes: PA com a1 = 4 e r = 5 dá a6 = 29 e S6 = 99; PG com a1 = 4 e q = 3 dá a6 = 972 e S6 = 1.456. Jogue quantas rodadas couberem."
+  },
+  {
+   "nome": "Decidindo a mesada",
+   "min": 10,
+   "texto": "Volte à proposta inicial e peça que cada equipe calcule. PA: a30 = 100 + 29 . 100 = 3.000 e S30 = (100 + 3.000) . 30 / 2 = R$ 46.500. PG: S30 = 0,01 . (2 elevado a 30 - 1), cerca de R$ 10.737.418,23. Pergunte em que dia o total da PG passa o da PA: no dia 21 a PA ainda ganha, mas no dia 22 a PG já soma cerca de R$ 41.943 contra R$ 25.300. Deixe que se surpreendam e relacionem com os juros compostos."
+  },
+  {
+   "nome": "Ganhador e moral da história",
+   "min": 3,
+   "texto": "Some o placar e anuncie a equipe campeã. Feche com a frase para o caderno: na PA somamos sempre o mesmo valor e os pontos ficam numa reta; na PG multiplicamos sempre pelo mesmo fator e o crescimento, quando a razão é maior que 1, acaba vencendo qualquer PA."
+  }
+ ],
+ "avaliacao": "Use o placar e recolha a folha de cálculos de cada equipe. Critérios: uso correto das fórmulas do termo geral e da soma, conferência das contas do adversário e explicação, por escrito, de por que a PG ultrapassa a PA na mesada.",
+ "adaptacao": "Para estudantes com dificuldade de cálculo, permita listar os 6 termos um a um em vez de usar a fórmula e somar no fim. Para estudantes com deficiência visual, use dados com pontos em relevo (todos os dados comuns têm) e leia as cartas em voz alta. Em turma grande, faça duas mesas de jogo com a professora circulando como juíza. Para quem quer mais desafio, introduza razão negativa ou fracionária.",
+ "casa": "Inventar uma situação real que seja PA (por exemplo, economizar a mesma quantia a cada semana) e outra que seja PG (por exemplo, uma mensagem repassada para 3 pessoas que repassam para mais 3) e calcular o 10º termo de cada uma.",
+ "desenhos": {
+  "pl12-mat-07-maquinas": "<svg viewBox=\"0 0 400 246\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"242\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"200\" y=\"22\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Mesmo começo (3), máquinas diferentes</text><line x1=\"40\" y1=\"196\" x2=\"320\" y2=\"196\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"196\" x2=\"40\" y2=\"36\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"34\" y=\"200\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">0</text><text x=\"34\" y=\"164\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">12</text><line x1=\"40\" y1=\"160\" x2=\"316\" y2=\"160\" stroke=\"#c9c2b4\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"34\" y=\"128\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">24</text><line x1=\"40\" y1=\"124\" x2=\"316\" y2=\"124\" stroke=\"#c9c2b4\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"34\" y=\"56\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">48</text><line x1=\"40\" y1=\"52\" x2=\"316\" y2=\"52\" stroke=\"#c9c2b4\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><polyline points=\"90,187 140,181 190,175 240,169 290,163\" fill=\"none\" stroke=\"#94dbe3\" stroke-width=\"3\" stroke-dasharray=\"5 4\"/><polyline points=\"90,187 140,178 190,160 240,124 290,52\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"3\" stroke-dasharray=\"5 4\"/><circle cx=\"90\" cy=\"187\" r=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"187\" r=\"6\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"90\" y=\"212\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">n = 1</text><circle cx=\"140\" cy=\"181\" r=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"140\" cy=\"178\" r=\"6\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"140\" y=\"212\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">n = 2</text><circle cx=\"190\" cy=\"175\" r=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"190\" cy=\"160\" r=\"6\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"190\" y=\"212\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">n = 3</text><circle cx=\"240\" cy=\"169\" r=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"124\" r=\"6\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"240\" y=\"212\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">n = 4</text><circle cx=\"290\" cy=\"163\" r=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"290\" cy=\"52\" r=\"6\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"290\" y=\"212\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">n = 5</text><rect x=\"56\" y=\"40\" width=\"176\" height=\"60\" rx=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"66\" y=\"58\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" font-weight=\"bold\">PA, soma 2:</text><text x=\"140\" y=\"58\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">3, 5, 7, 9, 11</text><text x=\"66\" y=\"75\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" font-weight=\"bold\">PG, vezes 2:</text><text x=\"140\" y=\"75\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">3, 6, 12, 24, 48</text><text x=\"66\" y=\"92\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">Somas dos 5: 35 contra 93</text><text x=\"110\" y=\"234\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">PA: aₙ = a₁ + (n - 1) . r</text><text x=\"290\" y=\"234\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">PG: aₙ = a₁ . qⁿ⁻¹</text></svg>"
+ }
+}

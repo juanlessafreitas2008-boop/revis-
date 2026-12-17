@@ -1,0 +1,59 @@
+{
+ "id": "pl01-mat-01",
+ "serie": "1º ano",
+ "materia": "Matemática",
+ "titulo": "Desafio do punhado: quem tem mais tampinhas? Estimar, parear e comparar",
+ "bncc": [
+  "EF01MA03",
+  "EF01MA05"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Desafio em equipes",
+ "objetivos": [
+  "Estimar a quantidade de objetos de uma coleção de até 20 elementos",
+  "Comparar duas coleções por correspondência um a um e dizer quem tem mais, menos ou a mesma quantidade",
+  "Comparar números de até duas ordens usando as expressões maior que e menor que"
+ ],
+ "materiais": [
+  "Um saco com cerca de 80 tampinhas de garrafa de duas cores",
+  "Barbante ou fita crepe para fazer duas linhas paralelas no chão",
+  "Quadro para o placar",
+  "Reta numérica de 0 a 20 desenhada numa tira de papel"
+ ],
+ "preparo": "Separe as tampinhas por cor em dois potes. Faça no chão, com fita crepe, duas linhas paralelas de uns 2 metros, a um palmo de distância uma da outra. Desenhe a reta numérica de 0 a 20 numa tira longa e prenda no quadro. Forme equipes de 4 ou 5 crianças e organize os pares de equipes que vão se desafiar.",
+ "etapas": [
+  {
+   "nome": "Chute esperto",
+   "min": 8,
+   "texto": "Pegue um punhado de tampinhas, mostre por 3 segundos e esconda. Pergunte: 'Quantas vocês acham que eu peguei?'. Anote alguns chutes no quadro. Depois conte junto com a turma, uma a uma, colocando em fila. Compare: quem chegou mais perto? Explique que chutar com cuidado se chama estimar, e que hoje as equipes vão estimar e depois descobrir quem tem mais sem precisar contar tudo de uma vez."
+  },
+  {
+   "nome": "O desafio do punhado",
+   "min": 15,
+   "texto": "Duas equipes se desafiam: um aluno de cada equipe pega um punhado de tampinhas do seu pote (azul ou rosa). Cada equipe estima quantas tem e o palpite vai para o placar. Depois, as equipes colocam as tampinhas nas linhas do chão formando pares: uma azul em frente a uma rosa. A pergunta é: 'Sobrou tampinha sem par? De que cor?'. A cor que sobrou tem mais. Se não sobrar nenhuma, as duas têm a mesma quantidade. Faça rodadas trocando os desafiantes.",
+   "fig": "pl01-mat-01-pares",
+   "legenda": "Exemplo de rodada: 7 tampinhas azuis e 9 rosas. Ao formar pares, sobram 2 rosas, então a equipe rosa tem mais."
+  },
+  {
+   "nome": "Agora conta!",
+   "min": 12,
+   "texto": "Depois de parear, cada equipe conta as suas tampinhas e escreve o número no placar, ao lado da estimativa. Com o exemplo do desenho, a equipe azul escreve 7 e a rosa escreve 9. Leve uma criança até a reta numérica para marcar os dois números com o dedo e pergunte: 'Qual está mais longe do zero?'. O 9 está depois do 7, então 9 é maior que 7. Registre no quadro a frase de cada rodada usando as palavras MAIOR QUE e MENOR QUE."
+  },
+  {
+   "nome": "Desafio da mesma quantidade",
+   "min": 10,
+   "texto": "Novo desafio: a equipe que tiver menos tampinhas precisa pegar exatamente as que faltam para empatar. No exemplo, a equipe azul tem 7 e a rosa tem 9, então a azul precisa pegar 2. As crianças podem descobrir olhando os pares vazios na linha, contando nos dedos ou na reta numérica, andando de 7 até 9. Depois conferem formando os pares de novo: se não sobrar nenhuma, conseguiram."
+  },
+  {
+   "nome": "Conversa final",
+   "min": 5,
+   "texto": "Pergunte: 'Para saber quem tem mais, precisamos contar tudo ou dá para descobrir de outro jeito?'. Valorize a estratégia dos pares. Faça a última pergunta de saída: escreva 12 e 15 no quadro e peça que todos mostrem com o polegar para cima o número maior."
+  }
+ ],
+ "avaliacao": "Observe se cada criança diz corretamente quem tem mais ao ver os pares e se usa MAIOR QUE e MENOR QUE ao comparar os números do placar. Considere também se as estimativas foram ficando mais próximas da contagem ao longo das rodadas.",
+ "adaptacao": "Para crianças com deficiência visual, use tampinhas de tamanhos ou texturas diferentes e faça os pares sobre uma régua com divisões em relevo. Em turma grande, organize vários desafios ao mesmo tempo com linhas feitas em folhas de papel sobre as carteiras. Sem tampinhas, use grãos de feijão grandes, palitos ou bolinhas de papel.",
+ "casa": "Com alguém da família, pegar um punhado de feijões cada um, formar pares e descobrir quem pegou mais. Desenhar o resultado no caderno.",
+ "desenhos": {
+  "pl01-mat-01-pares": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 232\"><rect x=\"2\" y=\"2\" width=\"476\" height=\"228\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"16\" y=\"55\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">AZUL: 7</text><text x=\"16\" y=\"115\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">ROSA: 9</text><circle cx=\"110\" cy=\"50\" r=\"15\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"110\" y1=\"66\" x2=\"110\" y2=\"94\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"110\" cy=\"110\" r=\"15\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"150\" cy=\"50\" r=\"15\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"150\" y1=\"66\" x2=\"150\" y2=\"94\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"150\" cy=\"110\" r=\"15\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"190\" cy=\"50\" r=\"15\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"190\" y1=\"66\" x2=\"190\" y2=\"94\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"190\" cy=\"110\" r=\"15\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"230\" cy=\"50\" r=\"15\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"230\" y1=\"66\" x2=\"230\" y2=\"94\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"230\" cy=\"110\" r=\"15\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"270\" cy=\"50\" r=\"15\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"270\" y1=\"66\" x2=\"270\" y2=\"94\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"270\" cy=\"110\" r=\"15\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"310\" cy=\"50\" r=\"15\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"310\" y1=\"66\" x2=\"310\" y2=\"94\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"310\" cy=\"110\" r=\"15\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"350\" cy=\"50\" r=\"15\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"350\" y1=\"66\" x2=\"350\" y2=\"94\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><circle cx=\"350\" cy=\"110\" r=\"15\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"390\" cy=\"110\" r=\"15\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"430\" cy=\"110\" r=\"15\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"368\" y=\"88\" width=\"84\" height=\"44\" rx=\"22\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/><text x=\"410\" y=\"154\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">sobraram 2</text><text x=\"240\" y=\"186\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Cada tampinha azul ganha um par rosa. Sobrou rosa: a equipe rosa tem mais.</text><text x=\"140\" y=\"212\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">7 é menor que 9</text><text x=\"340\" y=\"212\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">9 é maior que 7</text></svg>"
+ }
+}

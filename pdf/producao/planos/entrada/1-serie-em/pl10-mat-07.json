@@ -1,0 +1,61 @@
+{
+ "id": "pl10-mat-07",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "titulo": "Pesquisa da turma: quanto tempo levamos até a escola?",
+ "bncc": [
+  "EM13MAT316",
+  "EM13MAT202"
+ ],
+ "duracao": "100 min",
+ "dinamica": "Entrevista e pesquisa",
+ "objetivos": [
+  "Planejar e realizar uma pesquisa amostral simples com pergunta clara",
+  "Calcular média, moda, mediana, amplitude e desvio padrão de um conjunto de dados",
+  "Interpretar o efeito de valores extremos sobre a média e a mediana",
+  "Comunicar os resultados em tabela, gráfico e texto curto"
+ ],
+ "materiais": [
+  "Quadro",
+  "Papel quadriculado",
+  "Ficha de coleta (uma por dupla)",
+  "Calculadora do celular",
+  "Cartolina para o cartaz de resultados"
+ ],
+ "preparo": "Combine com outra turma ou com a coordenação 20 minutos de entrevistas no intervalo ou na troca de aula, para que os alunos ouçam estudantes de outras salas. Prepare a ficha de coleta com espaço para 10 respostas. Copie no quadro, antes da aula, os 15 dados de exemplo da etapa 2.",
+ "etapas": [
+  {
+   "nome": "Afinando a pergunta",
+   "min": 15,
+   "texto": "Proponha a questão: quanto tempo os estudantes da escola levam de casa até aqui? Peça que a turma escreva a pergunta da entrevista e teste se ela é clara. \"Você mora longe?\" não serve (cada um entende de um jeito); \"Quantos minutos você leva, em média, de casa até a escola?\" é melhor. Discuta a amostra: quem vamos entrevistar? Se só a nossa turma, os resultados valem para a escola toda? Combine que cada dupla entrevista até 10 estudantes de turmas diferentes, sem anotar nomes, e registre também o meio de transporte."
+  },
+  {
+   "nome": "Treino com dados de exemplo",
+   "min": 20,
+   "texto": "Antes de sair, treine os cálculos com 15 respostas inventadas, em minutos: 5, 8, 10, 10, 12, 15, 15, 15, 20, 20, 25, 30, 35, 40, 60. Calcule com a turma: soma 320, média 320 ÷ 15 = 21,3 min; moda 15 (aparece 3 vezes); mediana 15 (o 8º valor da lista ordenada); amplitude 60 menos 5 = 55. Para o desvio padrão, mostre a ideia (quanto os dados se afastam da média, em média) e calcule com a calculadora do celular: cerca de 14,2 min. Mostre o diagrama de pontos e pergunte por que a média ficou maior que a mediana. Tire o 60 e recalcule: a média cai para 18,6 e a mediana continua 15.",
+   "fig": "pl10-mat-07-pontos",
+   "legenda": "Diagrama de pontos dos dados de exemplo: o valor 60 puxa a média para cima, mas não mexe na mediana."
+  },
+  {
+   "nome": "Entrevistas",
+   "min": 20,
+   "texto": "As duplas saem para entrevistar, com a ficha e a pergunta combinada. Regras: apresentar-se, explicar que é uma pesquisa de Matemática, não anotar nomes e agradecer. Quem não quiser responder não responde. Na volta, cada dupla ordena seus dados e passa para a lista geral no quadro, montada por um aluno escriba."
+  },
+  {
+   "nome": "Tratamento dos dados",
+   "min": 25,
+   "texto": "Em grupos de 6 (três duplas), os alunos calculam média, moda, mediana, amplitude e desvio padrão da lista geral, montam uma tabela de frequências por classes de 10 minutos (0 a 9, 10 a 19, 20 a 29...) e desenham um histograma ou diagrama de pontos no quadriculado. Cada grupo responde: qual medida representa melhor o estudante típico da escola, a média ou a mediana? Há valores extremos? O meio de transporte muda o tempo? Circule ajudando com a ordenação, onde mais aparecem erros na mediana."
+  },
+  {
+   "nome": "Relatório em cartaz",
+   "min": 20,
+   "texto": "Cada grupo escreve em cartolina um relatório curto: pergunta, quantas pessoas responderam, tabela, gráfico, as medidas calculadas e uma conclusão de 3 linhas. Dois grupos apresentam em 3 minutos cada. Feche discutindo os limites da pesquisa: amostra pequena, pessoas que estavam no pátio naquele horário, respostas aproximadas. Combine onde os cartazes serão expostos para a escola ver."
+  }
+ ],
+ "avaliacao": "Avalie o cartaz do grupo com critérios: pergunta clara e amostra descrita (2 pontos), medidas corretas (3), gráfico adequado com título e eixos (2), conclusão que usa média ou mediana com justificativa (2), menção a um limite da pesquisa (1). Observe individualmente, no treino, quem calcula a mediana corretamente.",
+ "adaptacao": "Estudantes tímidos podem ser os escribas e organizar os dados enquanto a dupla entrevista. Para quem tem dificuldade de locomoção, organize entrevistas na própria sala com visitantes de outra turma. Estudantes surdos podem entrevistar por escrito, com a pergunta impressa. Permita calculadora para todos.",
+ "casa": "Perguntar a 5 pessoas da família ou vizinhança quanto tempo levam até o trabalho ou a escola, calcular média e mediana e comparar com os resultados da turma.",
+ "desenhos": {
+  "pl10-mat-07-pontos": "<svg viewBox=\"0 0 350 196\"><rect x=\"2\" y=\"2\" width=\"346\" height=\"192\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><g font-family=\"Arial\" fill=\"#16213f\"><line x1=\"24\" y1=\"150\" x2=\"340\" y2=\"150\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"30\" y1=\"146\" x2=\"30\" y2=\"154\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"30\" y=\"170\" font-size=\"11\" text-anchor=\"middle\">0</text><line x1=\"80\" y1=\"146\" x2=\"80\" y2=\"154\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"80\" y=\"170\" font-size=\"11\" text-anchor=\"middle\">10</text><line x1=\"130\" y1=\"146\" x2=\"130\" y2=\"154\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"130\" y=\"170\" font-size=\"11\" text-anchor=\"middle\">20</text><line x1=\"180\" y1=\"146\" x2=\"180\" y2=\"154\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"180\" y=\"170\" font-size=\"11\" text-anchor=\"middle\">30</text><line x1=\"230\" y1=\"146\" x2=\"230\" y2=\"154\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"230\" y=\"170\" font-size=\"11\" text-anchor=\"middle\">40</text><line x1=\"280\" y1=\"146\" x2=\"280\" y2=\"154\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"280\" y=\"170\" font-size=\"11\" text-anchor=\"middle\">50</text><line x1=\"330\" y1=\"146\" x2=\"330\" y2=\"154\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"330\" y=\"170\" font-size=\"11\" text-anchor=\"middle\">60</text><circle cx=\"55\" cy=\"139\" r=\"4.6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"139\" r=\"4.6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"139\" r=\"4.6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"128\" r=\"4.6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"139\" r=\"4.6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"105\" cy=\"139\" r=\"4.6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"105\" cy=\"128\" r=\"4.6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"105\" cy=\"117\" r=\"4.6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"139\" r=\"4.6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"128\" r=\"4.6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"155\" cy=\"139\" r=\"4.6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"139\" r=\"4.6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"205\" cy=\"139\" r=\"4.6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"230\" cy=\"139\" r=\"4.6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"330\" cy=\"139\" r=\"4.6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"105\" y1=\"52\" x2=\"105\" y2=\"150\" stroke=\"#3a9a52\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><line x1=\"136.64999999999998\" y1=\"52\" x2=\"136.64999999999998\" y2=\"150\" stroke=\"#e0708c\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><rect x=\"35\" y=\"28\" width=\"72\" height=\"22\" rx=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"71\" y=\"43\" font-size=\"11\" text-anchor=\"middle\">mediana 15</text><rect x=\"140.64999999999998\" y=\"28\" width=\"78\" height=\"22\" rx=\"8\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"179.64999999999998\" y=\"43\" font-size=\"11\" text-anchor=\"middle\">média 21,3</text><text x=\"196\" y=\"96\" font-size=\"11\">o 60 puxa a média</text><text x=\"196\" y=\"110\" font-size=\"11\">para a direita</text><line x1=\"260\" y1=\"116\" x2=\"328\" y2=\"136\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"328,136 320,137 322,131\" fill=\"#16213f\"/><text x=\"180\" y=\"188\" font-size=\"11\" text-anchor=\"middle\">tempo de casa até a escola (min)</text></g></svg>"
+ }
+}

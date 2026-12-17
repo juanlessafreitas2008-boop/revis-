@@ -1,0 +1,59 @@
+{
+ "id": "pl02-mat-08",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "titulo": "O saco das tampinhas: é provável, pouco provável ou impossível?",
+ "bncc": [
+  "EF02MA21",
+  "EF02MA22"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Experimento",
+ "objetivos": [
+  "Classificar eventos como muito prováveis, pouco prováveis, improváveis ou impossíveis",
+  "Fazer um experimento de sorteio, registrar os resultados e comparar com a previsão",
+  "Ler e comparar resultados numa tabela de dupla entrada e num gráfico de colunas"
+ ],
+ "materiais": [
+  "Um saquinho opaco (de pano ou papel) por grupo",
+  "8 tampinhas azuis e 2 vermelhas por grupo (ou papeizinhos coloridos dobrados)",
+  "Folha de registro com tracinhos para cada grupo",
+  "Papel quadriculado ou cartolina para o gráfico coletivo"
+ ],
+ "preparo": "Monte um saquinho por grupo com 8 tampinhas azuis e 2 vermelhas (se não houver tampinhas dessas cores, pinte papeizinhos). Desenhe no quadro a tabela de dupla entrada: nas linhas os grupos, nas colunas azul, vermelha e verde. Prepare o eixo do gráfico de colunas na cartolina, de 0 a 20 de 5 em 5.",
+ "etapas": [
+  {
+   "nome": "Será que acontece?",
+   "min": 8,
+   "texto": "Leia situações e peça que a turma classifique levantando cartões ou braços: braço lá no alto para muito provável, na altura do ombro para pouco provável, braço abaixado para impossível. Exemplos: ter recreio hoje; tirar 7 jogando um dado comum (impossível, o dado vai só até 6); a professora vir de pijama amanhã (improvável, quase não acontece); alguém da turma fazer aniversário este mês. Peça que expliquem as escolhas."
+  },
+  {
+   "nome": "O saco misterioso",
+   "min": 7,
+   "texto": "Mostre aberto o saquinho com 8 azuis e 2 vermelhas e feche. Pergunte: se eu tirar uma sem olhar, que cor deve sair? É possível sair vermelha? E verde? Registre as previsões no quadro: azul é muito provável, vermelha é pouco provável, verde é impossível porque não há nenhuma verde no saco. Pergunte quantas azuis e quantas vermelhas a turma acha que vão sair em 20 sorteios.",
+   "fig": "pl02-mat-08-sorteio",
+   "legenda": "O saco com 8 azuis e 2 vermelhas e um gráfico de exemplo com 20 sorteios. Os números da sua turma serão diferentes, mas o azul tende a ganhar."
+  },
+  {
+   "nome": "Experimento dos 20 sorteios",
+   "min": 20,
+   "texto": "Em grupos de 4, cada criança tira uma tampinha sem olhar, mostra, o anotador faz um tracinho na cor certa e a tampinha volta para o saco, que é sacudido antes do próximo sorteio. Repetem até completar 20 sorteios, passando o saco de mão em mão. No fim, contam os tracinhos e escrevem os totais. Lembre que sempre devolver a tampinha é importante: assim o saco continua com 8 azuis e 2 vermelhas em todos os sorteios."
+  },
+  {
+   "nome": "Tabela e gráfico",
+   "min": 10,
+   "texto": "Cada grupo escreve seus totais na tabela de dupla entrada do quadro. Leiam juntos: qual grupo tirou mais vermelhas? Em algum grupo a vermelha ganhou? Depois, cada grupo pinta uma coluna no gráfico coletivo com o seu número de azuis, ou a turma faz um gráfico com a soma de todos. Pergunte: o que o gráfico mostra que a tabela também mostra? O que fica mais fácil de ver no gráfico?"
+  },
+  {
+   "nome": "A previsão acertou?",
+   "min": 5,
+   "texto": "Compare os resultados com as previsões do início. Feche com três ideias: a azul saiu mais porque havia mais azuis; a vermelha saiu menos, mas saiu, porque era pouco provável e não impossível; a verde não saiu nenhuma vez, porque era impossível. Pergunte: o que precisaríamos mudar no saco para a vermelha ficar muito provável?"
+  }
+ ],
+ "avaliacao": "Observe na primeira etapa se a criança justifica a classificação dos eventos. Recolha a folha de registro de cada grupo e confira se os tracinhos somam 20 e se os totais foram copiados certo na tabela. Na última etapa, verifique quem consegue explicar por que a verde era impossível e a vermelha só pouco provável.",
+ "adaptacao": "Para estudantes cegos, use objetos com texturas diferentes no lugar das cores (tampinha lisa e tampinha com fita crepe). Quem tem dificuldade de registro pode ser o sorteador, enquanto um colega anota. Em turma grande, reduza para 10 sorteios por grupo e some os resultados no quadro para chegar a números maiores.",
+ "casa": "Colocar num pote 3 objetos de um tipo e 1 de outro (por exemplo, 3 colheres e 1 garfo), pedir para alguém da família tirar sem olhar 10 vezes, devolvendo sempre, e anotar com tracinhos o que saiu.",
+ "desenhos": {
+  "pl02-mat-08-sorteio": "<svg viewBox=\"0 0 400 230\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"226\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M30 70 q-10 70 20 110 h80 q30 -40 20 -110 z\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M40 70 q30 -14 60 0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"48\" cy=\"104\" r=\"9\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"72\" cy=\"98\" r=\"9\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"96\" cy=\"106\" r=\"9\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"56\" cy=\"126\" r=\"9\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"124\" r=\"9\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"102\" cy=\"132\" r=\"9\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"48\" cy=\"148\" r=\"9\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"72\" cy=\"150\" r=\"9\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"96\" cy=\"156\" r=\"9\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"170\" r=\"9\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"75\" y=\"214\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">8 azuis e 2 vermelhas</text><line x1=\"188\" y1=\"40\" x2=\"188\" y2=\"190\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"188\" y1=\"190\" x2=\"386\" y2=\"190\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"178\" y=\"194\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">0</text><line x1=\"188\" y1=\"190\" x2=\"192\" y2=\"190\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"178\" y=\"159\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">5</text><line x1=\"188\" y1=\"155\" x2=\"192\" y2=\"155\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"178\" y=\"124\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">10</text><line x1=\"188\" y1=\"120\" x2=\"192\" y2=\"120\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"178\" y=\"89\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">15</text><line x1=\"188\" y1=\"85\" x2=\"192\" y2=\"85\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"178\" y=\"54\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">20</text><line x1=\"188\" y1=\"50\" x2=\"192\" y2=\"50\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"212\" y=\"85\" width=\"40\" height=\"105\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"232\" y=\"79\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">15</text><text x=\"232\" y=\"206\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">azul</text><rect x=\"272\" y=\"155\" width=\"40\" height=\"35\" rx=\"3\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"292\" y=\"149\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">5</text><text x=\"292\" y=\"206\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">vermelha</text><text x=\"352\" y=\"184\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">0</text><text x=\"352\" y=\"206\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">verde</text><text x=\"278\" y=\"26\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">20 sorteios (exemplo)</text></svg>"
+ }
+}

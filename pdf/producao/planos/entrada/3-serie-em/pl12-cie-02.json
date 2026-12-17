@@ -1,0 +1,59 @@
+{
+ "id": "pl12-cie-02",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "titulo": "Biologia: júri simulado sobre a edição de genes humanos",
+ "bncc": [
+  "EM13CNT304",
+  "EM13CNT302"
+ ],
+ "duracao": "100 min",
+ "dinamica": "Júri simulado",
+ "objetivos": [
+  "Explicar, em linhas gerais, como funciona a edição gênica com uma enzima guiada por RNA",
+  "Diferenciar a edição em células somáticas da edição em embriões e gametas, e suas consequências para as próximas gerações",
+  "Construir argumentos científicos, éticos e legais sobre uma situação controversa e respeitar posições diferentes"
+ ],
+ "materiais": [
+  "Desenho da tesoura molecular projetado ou no quadro",
+  "4 dossiês impressos (acusação, defesa, testemunhas e júri)",
+  "Crachás dos papéis",
+  "Folha de veredito para os jurados"
+ ],
+ "preparo": "Escreva o caso fictício: um laboratório pede autorização para editar embriões de casais que carregam o gene de uma doença grave, para que os bebês nasçam sem ela. Monte os dossiês com informações conferidas no livro didático: a técnica de edição com RNA-guia e enzima de corte (conhecida como CRISPR) foi premiada com o Nobel de Química de 2020; terapias de edição em células do sangue de pacientes com anemia falciforme foram aprovadas em alguns países em 2023; em 2018, um pesquisador na China anunciou o nascimento de bebês a partir de embriões editados, foi condenado pela comunidade científica e pela justiça do país; no Brasil, a Lei de Biossegurança (Lei 11.105/2005) proíbe a engenharia genética em embrião humano. Papéis: juíza, 3 na acusação (contra o pedido), 3 na defesa (a favor), 4 testemunhas (geneticista, médica, especialista em bioética e mãe de uma criança com doença genética, todos personagens), 7 jurados e imprensa.",
+ "etapas": [
+  {
+   "nome": "A tesoura do DNA",
+   "min": 15,
+   "texto": "Comece perguntando: se fosse possível corrigir uma letra errada do DNA, vocês corrigiriam? Em quem? Apresente o desenho: um RNA-guia reconhece uma sequência específica do DNA e leva até ela uma enzima que corta as duas fitas; a célula conserta o corte e, nesse conserto, a sequência pode ser alterada. Depois mostre a diferença decisiva: editar células somáticas (por exemplo, do sangue) trata a pessoa e não passa aos filhos; editar um embrião muda todas as células do futuro bebê, inclusive as reprodutivas, e a mudança passa às próximas gerações.",
+   "fig": "pl12-cie-02-tesoura",
+   "legenda": "A edição gênica corta o DNA num endereço escolhido; editar células do corpo é diferente de editar um embrião."
+  },
+  {
+   "nome": "Estudo dos dossiês",
+   "min": 25,
+   "texto": "Distribua papéis e dossiês. Acusação prepara argumentos contra o pedido: riscos de cortes fora do alvo, efeitos desconhecidos nas gerações seguintes, a proibição na lei brasileira, o risco de uso para 'melhorar' características e aumentar desigualdades. Defesa prepara argumentos a favor: evitar sofrimento de famílias, avanços já aprovados em células somáticas, possibilidade de regras rígidas. Testemunhas estudam o que seu personagem sabe e combinam com o lado que as chamou. Jurados leem os dois resumos e escrevem perguntas. Circule cobrando que cada argumento tenha uma informação científica ou legal como apoio."
+  },
+  {
+   "nome": "Sessão do júri",
+   "min": 35,
+   "texto": "Roteiro cronometrado: abertura da acusação e da defesa (3 min cada); depoimento das 4 testemunhas, com 2 minutos cada e 2 minutos de perguntas do lado contrário (16 min); réplica e tréplica (3 min cada); perguntas dos jurados (4 min); deliberação dos jurados (3 min). Como juíza, interrompa afirmações sem base e pergunte: de onde vem essa informação? Lembre a todos que estão defendendo papéis, não opiniões pessoais."
+  },
+  {
+   "nome": "Veredito e saída dos papéis",
+   "min": 15,
+   "texto": "Os jurados leem o veredito e a justificativa. Em seguida, todos tiram os crachás e conversam livremente: houve diferença entre o que os papéis defenderam e o que cada um pensa? A edição somática para tratar uma doença levanta as mesmas questões que a edição de embriões? Quem deve decidir sobre isso: cientistas, governos, famílias, a sociedade? Registre no quadro os critérios que a turma considera importantes (segurança, consentimento, justiça no acesso, efeitos nas próximas gerações)."
+  },
+  {
+   "nome": "Posição por escrito",
+   "min": 10,
+   "texto": "Cada estudante escreve um parágrafo respondendo: o pedido do laboratório deveria ser aceito? A resposta precisa usar a diferença entre célula somática e embrião, citar ao menos um argumento científico e um ético ou legal, e reconhecer um argumento do lado contrário. Recolha os parágrafos ao final."
+  }
+ ],
+ "avaliacao": "Avalie a participação no papel (uso de informações dos dossiês, respeito às regras e ao tempo) e o parágrafo final. Critérios do parágrafo: distinção correta entre edição somática e de embrião, pelo menos um argumento científico e um ético ou legal, e reconhecimento de um argumento contrário.",
+ "adaptacao": "Para estudantes com deficiência auditiva, garanta intérprete e organize falas uma de cada vez, com o roteiro no quadro. Para quem tem dificuldade de leitura, entregue dossiês com tópicos curtos e marque em cor os trechos principais. Estudantes que não querem falar em público podem compor a imprensa, que escreve uma notícia sobre o julgamento. Em turma grande, crie dois júris paralelos com o mesmo caso e compare os vereditos.",
+ "casa": "Conversar com alguém da família sobre o caso e anotar a opinião dela e os motivos; depois, escrever três linhas comparando com o veredito da turma.",
+ "desenhos": {
+  "pl12-cie-02-tesoura": "<svg viewBox=\"0 0 424 242\"><rect x=\"2\" y=\"2\" width=\"420\" height=\"238\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"210\" y=\"22\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Edição gênica: uma tesoura guiada</text><rect x=\"24\" y=\"44\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"24\" y=\"70\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"42\" y=\"44\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"42\" y=\"70\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"60\" y=\"44\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"60\" y=\"70\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"78\" y=\"44\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"78\" y=\"70\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"96\" y=\"44\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"96\" y=\"70\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"114\" y=\"44\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"114\" y=\"70\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"132\" y=\"44\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"132\" y=\"70\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"150\" y=\"44\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"150\" y=\"70\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"168\" y=\"44\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"168\" y=\"70\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"186\" y=\"44\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"186\" y=\"70\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"204\" y=\"44\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"204\" y=\"70\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"222\" y=\"44\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"222\" y=\"70\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"240\" y=\"44\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"240\" y=\"70\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"258\" y=\"44\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"258\" y=\"70\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"146\" y=\"114\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">DNA: o trecho escuro tem o erro</text><path d=\"M131 32 v68\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-dasharray=\"5 3\"/><path d=\"M185 32 v68\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-dasharray=\"5 3\"/><line x1=\"290\" y1=\"70\" x2=\"192\" y2=\"38\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"192,38 200,37 198,44\" fill=\"#16213f\"/><text x=\"158\" y=\"34\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">cortes</text><rect x=\"292\" y=\"40\" width=\"112\" height=\"60\" rx=\"10\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"348\" y=\"58\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">RNA-guia acha</text><text x=\"348\" y=\"74\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">o endereço; a</text><text x=\"348\" y=\"90\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">enzima corta</text><rect x=\"20\" y=\"124\" width=\"186\" height=\"86\" rx=\"10\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"113\" y=\"144\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">célula somática</text><text x=\"113\" y=\"162\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">trata o corpo da pessoa</text><text x=\"113\" y=\"178\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">(ex.: sangue)</text><text x=\"113\" y=\"198\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">não passa aos filhos</text><rect x=\"214\" y=\"124\" width=\"190\" height=\"86\" rx=\"10\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"309\" y=\"144\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">embrião ou gameta</text><text x=\"309\" y=\"162\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">muda todas as células</text><text x=\"309\" y=\"178\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">do futuro bebê</text><text x=\"309\" y=\"198\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">passa às gerações</text><text x=\"212\" y=\"230\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">No Brasil, a Lei 11.105/2005 proíbe editar embrião humano.</text></svg>"
+ }
+}

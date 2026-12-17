@@ -1,0 +1,58 @@
+{
+ "id": "pl12-cie-03",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "titulo": "Química: jogo da viagem de um átomo de carbono",
+ "bncc": [
+  "EM13CNT105"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Jogo",
+ "objetivos": [
+  "Descrever os reservatórios e os processos do ciclo do carbono (fotossíntese, respiração, decomposição, dissolução, combustão)",
+  "Simular com dados a passagem do carbono entre reservatórios e registrar a trajetória",
+  "Interpretar o efeito da queima de combustíveis fósseis e do desmatamento sobre a quantidade de CO₂ na atmosfera"
+ ],
+ "materiais": [
+  "6 cartazes de estação com as tabelas do dado",
+  "6 dados (um por estação)",
+  "Passaporte do átomo (tira de papel para anotar a trajetória), um por estudante",
+  "Tabuleiro do desenho no quadro"
+ ],
+ "preparo": "Faça os 6 cartazes e espalhe pela sala. Regras da rodada 1 (natural): Atmosfera: 1 ou 2 vai para Plantas (fotossíntese), 3 vai para Oceano (dissolução), 4 a 6 fica. Plantas: 1 vai para Animais (alimentação), 2 vai para Atmosfera (respiração), 3 vai para Solo (folhas e restos mortos), 4 a 6 fica (vira madeira). Animais: 1 ou 2 vai para Atmosfera (respiração), 3 vai para Solo (fezes e morte), 4 a 6 fica. Oceano: 1 vai para Atmosfera (liberação de gás), 2 vai para Subsolo (conchas que viram sedimento), 3 a 6 fica. Solo: 1 ou 2 vai para Atmosfera (respiração dos decompositores), 3 vai para Subsolo (soterramento ao longo de milhões de anos), 4 a 6 fica. Subsolo: 1 vai para Atmosfera (vulcões), 2 a 6 fica. Para a rodada 2, prepare tiras para colar por cima: Subsolo, 1 a 4 vai para Atmosfera (queima de carvão, petróleo e gás); Plantas, 1 ou 2 vai para Atmosfera (queimadas e desmatamento). Avise que as tabelas são um modelo simplificado para o jogo, não medidas reais.",
+ "etapas": [
+  {
+   "nome": "De onde veio o seu carbono?",
+   "min": 5,
+   "texto": "Pergunte: o carbono que está agora no seu braço, onde estava há um ano? E há mil anos? Deixe a turma levantar hipóteses (no arroz que comi, numa planta, no ar). Explique que os átomos de carbono não somem nem são criados: circulam entre reservatórios, e hoje cada estudante vai ser um átomo de carbono viajando por esse ciclo."
+  },
+  {
+   "nome": "O tabuleiro do ciclo",
+   "min": 8,
+   "texto": "Apresente o desenho e nomeie cada processo com a equação simplificada quando fizer sentido: na fotossíntese, CO₂ e água viram glicose e oxigênio com energia da luz; na respiração, o caminho é o inverso e o CO₂ volta ao ar; na combustão, materiais com carbono reagem com oxigênio e liberam CO₂. Mostre que o subsolo guarda carbono por milhões de anos. Explique as regras: em cada estação, o estudante joga o dado, consulta a tabela, anota no passaporte o processo e a estação seguinte e se move (ou fica).",
+   "fig": "pl12-cie-03-tabuleiro",
+   "legenda": "Tabuleiro do jogo: os seis reservatórios de carbono e os processos que levam o átomo de um a outro."
+  },
+  {
+   "nome": "Rodada 1: ciclo natural",
+   "min": 12,
+   "texto": "Distribua os estudantes igualmente entre as 6 estações. A cada palma, todos jogam o dado uma vez e seguem a tabela. Façam 8 jogadas. Ao final, conte quantos átomos estão em cada estação e registre no quadro, com destaque para a Atmosfera. Pergunte a alguns estudantes como foi a viagem: quem ficou preso no subsolo? Quem deu muitas voltas entre atmosfera e plantas?"
+  },
+  {
+   "nome": "Rodada 2: era industrial",
+   "min": 12,
+   "texto": "Redistribua os estudantes igualmente, cole as tiras novas no Subsolo e nas Plantas e explique que agora a sociedade queima combustíveis fósseis e desmata. Façam de novo 8 jogadas e contem os átomos por estação. Compare as duas contagens no quadro. Pergunte: o que aconteceu com a Atmosfera? Por que mudar só duas tabelas alterou o ciclo inteiro? Relacione o CO₂ a mais na atmosfera com a intensificação do efeito estufa."
+  },
+  {
+   "nome": "Do jogo à realidade",
+   "min": 13,
+   "texto": "Discuta os limites do modelo: os números do dado foram inventados, mas a ideia de que a queima de fósseis devolve depressa ao ar um carbono guardado por milhões de anos é real. Em grupos de 4, a turma propõe ações que mexeriam nas tabelas a favor do equilíbrio (reflorestar aumenta a saída da atmosfera para as plantas; trocar fontes de energia diminui a combustão de fósseis; compostagem devolve carbono ao solo). Cada grupo escreve uma regra nova de tabela e explica o processo real por trás dela."
+  }
+ ],
+ "avaliacao": "Recolha o passaporte do átomo e a regra proposta pelo grupo. Critérios: processos nomeados corretamente a cada mudança de estação, explicação da diferença entre as rodadas 1 e 2 e uma ação proposta coerente com o processo real que ela altera.",
+ "adaptacao": "Estudantes com mobilidade reduzida podem ficar fixos numa estação como 'guardiões' que jogam o dado pelos colegas e conferem a tabela, ou podem mover uma ficha num tabuleiro de papel em vez de andar. Para estudantes com deficiência visual, use dados com pontos em relevo e leia as tabelas em voz alta. Em turma grande, faça duas trilhas de estações. Sem espaço para circular, jogue com fichas num tabuleiro desenhado em cartolina sobre a mesa.",
+ "casa": "Escrever a biografia de um átomo de carbono em 8 a 10 linhas, a partir do próprio passaporte, contando por onde passou e que processo o levou de um lugar a outro.",
+ "desenhos": {
+  "pl12-cie-03-tabuleiro": "<svg viewBox=\"0 0 420 268\"><rect x=\"2\" y=\"2\" width=\"416\" height=\"264\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"150\" y=\"34\" width=\"120\" height=\"44\" rx=\"10\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"210\" y=\"53\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">ATMOSFERA</text><text x=\"210\" y=\"69\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">CO₂</text><rect x=\"16\" y=\"104\" width=\"120\" height=\"44\" rx=\"10\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"76\" y=\"123\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">PLANTAS</text><text x=\"76\" y=\"139\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">e algas</text><rect x=\"16\" y=\"194\" width=\"120\" height=\"44\" rx=\"10\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"76\" y=\"213\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">ANIMAIS</text><rect x=\"284\" y=\"104\" width=\"120\" height=\"44\" rx=\"10\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"344\" y=\"123\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">OCEANO</text><text x=\"344\" y=\"139\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">CO₂ dissolvido</text><rect x=\"150\" y=\"194\" width=\"120\" height=\"44\" rx=\"10\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"210\" y=\"213\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">SOLO</text><text x=\"210\" y=\"229\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">decompositores</text><rect x=\"284\" y=\"194\" width=\"120\" height=\"44\" rx=\"10\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"344\" y=\"213\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">SUBSOLO</text><text x=\"344\" y=\"229\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">rochas e fósseis</text><line x1=\"150\" y1=\"48\" x2=\"84\" y2=\"104\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"84,104 87,97 92,102\" fill=\"#16213f\"/><text x=\"20\" y=\"74\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" font-weight=\"bold\">fotossíntese</text><line x1=\"120\" y1=\"104\" x2=\"166\" y2=\"80\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"166,80 161,86 158,80\" fill=\"#16213f\"/><line x1=\"136\" y1=\"204\" x2=\"172\" y2=\"80\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"172,80 173,88 167,86\" fill=\"#16213f\"/><text x=\"176\" y=\"126\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" font-weight=\"bold\">respiração</text><line x1=\"76\" y1=\"148\" x2=\"76\" y2=\"194\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"76,194 73,187 79,187\" fill=\"#16213f\"/><text x=\"82\" y=\"176\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" font-weight=\"bold\">alimento</text><line x1=\"270\" y1=\"50\" x2=\"330\" y2=\"104\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"330,104 322,102 327,97\" fill=\"#16213f\"/><text x=\"318\" y=\"70\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" font-weight=\"bold\">dissolução</text><line x1=\"136\" y1=\"216\" x2=\"150\" y2=\"216\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"150,216 143,219 143,213\" fill=\"#16213f\"/><line x1=\"270\" y1=\"216\" x2=\"284\" y2=\"216\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"284,216 277,219 277,213\" fill=\"#16213f\"/><line x1=\"250\" y1=\"194\" x2=\"250\" y2=\"80\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"250,80 253,87 247,87\" fill=\"#16213f\"/><text x=\"244\" y=\"176\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\" font-weight=\"bold\">decomposição</text><line x1=\"384\" y1=\"148\" x2=\"384\" y2=\"194\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"384,194 381,187 387,187\" fill=\"#16213f\"/><text x=\"378\" y=\"186\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\" font-weight=\"bold\">sedimento</text><line x1=\"288\" y1=\"194\" x2=\"262\" y2=\"80\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"262,80 267,86 260,88\" fill=\"#16213f\"/><text x=\"290\" y=\"166\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" font-weight=\"bold\">combustão</text><text x=\"204\" y=\"256\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">Cada estação tem uma tabela do dado que diz para onde o átomo vai.</text></svg>"
+ }
+}

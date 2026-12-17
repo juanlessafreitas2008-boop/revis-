@@ -1,0 +1,64 @@
+{
+ "id": "pl08-mat-03",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "titulo": "Construindo o litro: um cubo de cartolina e a escada dos volumes",
+ "bncc": [
+  "EF08MA20",
+  "EF08MA21"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Mão na massa",
+ "objetivos": [
+  "Construir um cubo de 10 cm de aresta e verificar que ele comporta 1 litro",
+  "Relacionar cm³ com mL, dm³ com litro e m³ com 1000 litros",
+  "Calcular o volume e a capacidade de recipientes em forma de bloco retangular"
+ ],
+ "materiais": [
+  "Cartolina ou papelão de caixa (uma folha por grupo)",
+  "Régua, lápis, tesoura e fita adesiva larga",
+  "Saco plástico fino de 1 litro ou mais",
+  "Garrafa de 1 litro com água ou com arroz",
+  "Uma caixa de papelão qualquer para medir",
+  "Calculadora ou celular"
+ ],
+ "preparo": "Teste antes: monte um cubo de 10 cm, forre por dentro com o saco plástico e despeje 1 litro de água ou de arroz para ver se enche. Prepare uma folha com a planificação desenhada para mostrar no quadro e deixe a garrafa de 1 litro cheia na mesa. Organize grupos de 4 alunos.",
+ "etapas": [
+  {
+   "nome": "Quanto cabe aqui?",
+   "min": 5,
+   "texto": "Mostre a garrafa de 1 litro e uma caixa de sapato. Pergunte: quantas garrafas de 1 litro caberiam nessa caixa se ela fosse à prova de água? Ouça palpites e anote. Diga que hoje a turma vai construir um litro para entender de onde vem a resposta."
+  },
+  {
+   "nome": "Fábrica de cubos",
+   "min": 15,
+   "texto": "Cada grupo desenha na cartolina a planificação do cubo, em forma de cruz, com seis quadrados de 10 cm e abas de 1 cm para colar. Mostre o modelo e lembre: medir com cuidado, porque um erro de meio centímetro muda o volume. Os grupos recortam, dobram e fecham com fita, deixando uma face aberta como tampa. Enquanto montam, pergunte: quantos cubinhos de 1 cm de aresta caberiam no fundo? (10 × 10 = 100). Quantas camadas? (10). Então quantos ao todo? (1000 cm³).",
+   "fig": "pl08-mat-03-planificacao",
+   "legenda": "Planificação do cubo de 10 cm de aresta: 10 × 10 × 10 = 1000 cm³, que é 1 dm³ ou 1 litro."
+  },
+  {
+   "nome": "O teste do litro",
+   "min": 8,
+   "texto": "Escolha dois cubos bem montados. Forre um por dentro com o saco plástico e, na frente da turma, despeje a garrafa de 1 litro (água ou arroz). O cubo enche até a boca. Registre no quadro: 1 dm³ = 1 L = 1000 cm³, e portanto 1 cm³ = 1 mL. Pergunte: um remédio de 5 mL ocupa quantos cm³? (5 cm³). Se o cubo de algum grupo não encheu ou transbordou, discuta o que pode ter acontecido com as medidas."
+  },
+  {
+   "nome": "Subindo a escada até o metro cúbico",
+   "min": 12,
+   "texto": "Peça que 4 alunos marquem no chão, com fita ou giz, um quadrado de 1 m por 1 m e imaginem um cubo de 1 m de altura sobre ele. Quantos cubos de 1 litro cabem? 10 em cada fileira, 10 fileiras, 10 camadas: 1000. Logo 1 m³ = 1000 L. Mostre a escada das equivalências e resolva com a turma: uma caixa d'água com 2 m de comprimento, 1,5 m de largura e 1 m de altura guarda 3 m³, ou seja, 3000 litros; se uma casa usar, como exemplo, 600 litros por dia, a água dura 5 dias sem reabastecer.",
+   "fig": "pl08-mat-03-escada",
+   "legenda": "Cada degrau multiplica por 1000: 1 cm³ = 1 mL, 1 dm³ = 1 L, 1 m³ = 1000 L."
+  },
+  {
+   "nome": "Medir a caixa misteriosa",
+   "min": 10,
+   "texto": "Cada grupo mede uma caixa de papelão (ou a própria caixa da merenda) em centímetros, calcula o volume em cm³ e converte para litros. Exemplo para conferir no quadro: um aquário de 50 cm por 30 cm por 40 cm tem 60000 cm³, que são 60 litros. Volte à pergunta da caixa de sapato do início e compare com os palpites. Cada grupo registra o cálculo numa ficha com desenho da caixa e as três medidas."
+  }
+ ],
+ "avaliacao": "Cubo montado com arestas de 10 cm (tolerância de meio centímetro). Ficha com o volume da caixa calculado corretamente e convertido para litros. Observe se o aluno explica por que 1 m³ tem 1000 litros, e não 100.",
+ "adaptacao": "Estudantes com dificuldade motora podem receber a planificação já desenhada e trabalhar dobrando e colando. Para estudantes cegos, o cubo pronto e cubinhos de material dourado ajudam a sentir as camadas. Sem cartolina, use caixas de leite cortadas e meça o volume real delas.",
+ "casa": "Escolher uma embalagem em forma de bloco retangular em casa, medir as três dimensões, calcular o volume em cm³ e comparar com o que está escrito na embalagem (em mL ou L), se houver.",
+ "desenhos": {
+  "pl08-mat-03-planificacao": "<svg viewBox=\"0 0 380 176\"><rect x=\"2\" y=\"2\" width=\"376\" height=\"172\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/>\n<polygon points=\"58,26 50,32 50,46 58,52\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><polygon points=\"92,26 100,32 100,46 92,52\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><polygon points=\"28,56 34,48 48,48 54,56\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><polygon points=\"28,90 34,98 48,98 54,90\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><polygon points=\"96,56 102,48 116,48 122,56\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><polygon points=\"96,90 102,98 116,98 122,90\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><polygon points=\"58,94 50,100 50,114 58,120\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><polygon points=\"92,94 100,100 100,114 92,120\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"58\" y=\"22\" width=\"34\" height=\"34\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"24\" y=\"56\" width=\"34\" height=\"34\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"58\" y=\"56\" width=\"34\" height=\"34\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"92\" y=\"56\" width=\"34\" height=\"34\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"126\" y=\"56\" width=\"34\" height=\"34\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"58\" y=\"90\" width=\"34\" height=\"34\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/>\n<g font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\">\n<line x1=\"58\" y1=\"132\" x2=\"92\" y2=\"132\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"75\" y=\"148\" text-anchor=\"middle\">10 cm</text>\n<text x=\"176\" y=\"44\">Planificação do cubo de 1 dm³</text>\n<text x=\"176\" y=\"66\">6 faces quadradas de 10 cm</text>\n<text x=\"176\" y=\"84\">abas amarelas: cola ou fita</text>\n<text x=\"176\" y=\"106\">V = 10 × 10 × 10 = 1000 cm³</text>\n<text x=\"176\" y=\"128\" font-weight=\"bold\">1000 cm³ = 1 dm³ = 1 litro</text>\n<text x=\"176\" y=\"150\">(desenho fora de escala)</text>\n</g></svg>",
+  "pl08-mat-03-escada": "<svg viewBox=\"0 0 380 170\"><rect x=\"2\" y=\"2\" width=\"376\" height=\"166\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/>\n<text x=\"190\" y=\"24\" font-family=\"Arial\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">Escada das equivalências</text>\n<rect x=\"26\" y=\"114\" width=\"12\" height=\"12\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/>\n<rect x=\"118\" y=\"86\" width=\"40\" height=\"40\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"118,86 130,74 170,74 158,86\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><polygon points=\"158,86 170,74 170,114 158,126\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/>\n<rect x=\"240\" y=\"50\" width=\"76\" height=\"76\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"240,50 262,32 338,32 316,50\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><polygon points=\"316,50 338,32 338,108 316,126\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/>\n<g font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">\n<text x=\"32\" y=\"146\">1 cm³</text><text x=\"32\" y=\"161\">= 1 mL</text>\n<text x=\"144\" y=\"146\">1 dm³ = 1 L</text><text x=\"144\" y=\"161\">= 1000 cm³</text>\n<text x=\"288\" y=\"146\">1 m³ = 1000 L</text><text x=\"288\" y=\"161\">= 1000 dm³</text>\n<text x=\"82\" y=\"104\">× 1000</text><text x=\"204\" y=\"104\">× 1000</text>\n</g></svg>"
+ }
+}

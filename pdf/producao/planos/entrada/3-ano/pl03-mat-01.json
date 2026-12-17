@@ -1,0 +1,59 @@
+{
+ "id": "pl03-mat-01",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "titulo": "Gincana da reta numérica: saltos, sequências e fatos",
+ "bncc": [
+  "EF03MA04",
+  "EF03MA10"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Gincana",
+ "objetivos": [
+  "Localizar números naturais na reta numérica e ordená-los",
+  "Relacionar adição e subtração a deslocamentos para a direita e para a esquerda na reta",
+  "Descobrir a regra de sequências formadas por adições ou subtrações sucessivas e completar os termos que faltam"
+ ],
+ "materiais": [
+  "Fita crepe e caneta para fazer uma reta de 0 a 30 no chão (corredor ou pátio)",
+  "31 cartões numerados de 0 a 30",
+  "Cartões de missão para as provas (texto no preparo)",
+  "Placar no quadro e um apito ou palmas"
+ ],
+ "preparo": "Cole no chão uma reta de fita crepe com 31 marcas a cada 30 cm (cerca de 9 m), escrevendo só 0, 5, 10, 15, 20, 25 e 30. Escreva os cartões de missão. Prova 2: comece no 7 e pule +5 três vezes; comece no 28 e volte 4 duas vezes. Prova 3: 3, 7, 11, __, __ e 30, 27, 24, __, __. Prova 4: 8 + 6 e 23 menos 5. Divida a turma em 4 equipes com cores ou nomes.",
+ "etapas": [
+  {
+   "nome": "Aquecimento na reta",
+   "min": 8,
+   "texto": "Reúna a turma ao lado da reta e pergunte: onde moram os números que não estão escritos? Peça que uma criança caminhe do 0 ao 10 contando as marcas em voz alta. Pergunte: andar para a direita faz o número crescer ou diminuir? E para a esquerda? Combine as regras da gincana: cada prova vale até 3 pontos, toda a equipe precisa concordar antes de responder, e quem anda na reta muda a cada missão."
+  },
+  {
+   "nome": "Provas 1 e 2: onde mora e saltos",
+   "min": 15,
+   "texto": "Prova 1: entregue 5 cartões numerados a cada equipe (por exemplo, 3, 9, 14, 21, 28). Ao sinal, a equipe coloca cada cartão na marca certa; vale 1 ponto por número no lugar, conferido contando a partir da dezena mais próxima. Prova 2: um representante fica no 7 e dá saltos de 5 marcas, três vezes, enquanto a equipe conta em voz alta. Onde parou? No 22. A professora registra no quadro 7 + 5 + 5 + 5 = 22. Depois, outro representante sai do 28 e volta 4 marcas duas vezes, parando no 20, e a turma escreve 28 menos 4 menos 4 igual a 20.",
+   "fig": "pl03-mat-01-saltos",
+   "legenda": "A reta de 0 a 30 com os três saltos de +5 que levam do 7 ao 22."
+  },
+  {
+   "nome": "Prova 3: sequência secreta",
+   "min": 12,
+   "texto": "Leia a sequência 3, 7, 11 e peça que a equipe encontre os dois próximos números andando na reta. Ganha ponto quem disser os números (15 e 19) e a regra (somar 4 cada vez). Em seguida, a sequência 30, 27, 24: os próximos são 21 e 18, e a regra é tirar 3. Para o desempate, cada equipe inventa uma sequência com 4 números e uma lacuna no meio para a equipe adversária completar, dizendo a regra."
+  },
+  {
+   "nome": "Prova 4: fato pela reta",
+   "min": 10,
+   "texto": "Mostre uma estratégia de cálculo com a reta: para 8 + 6, pule do 8 até o 10 (2 marcas) e depois mais 4, chegando a 14. Para 23 menos 5, volte do 23 ao 20 (3 marcas) e depois mais 2, chegando a 18. Cada equipe recebe dois novos cálculos (por exemplo, 9 + 7 e 26 menos 8) e precisa explicar em voz alta o caminho na reta, passando pela dezena. Vale ponto o resultado certo e o caminho explicado."
+  },
+  {
+   "nome": "Placar e registro",
+   "min": 5,
+   "texto": "Some o placar com a turma usando a própria reta: cada equipe anda os pontos que fez a partir do 0, e quem chegar mais longe vence. De volta à sala, cada criança desenha no caderno uma reta de 0 a 20 e registra um salto que fez na gincana, com a conta correspondente."
+  }
+ ],
+ "avaliacao": "Observe se a criança localiza números entre as marcas escritas, explica o deslocamento (direita soma, esquerda tira) e descobre a regra de pelo menos uma sequência. Recolha o registro no caderno: a reta deve ter marcas com espaços iguais e o salto deve corresponder à conta escrita.",
+ "adaptacao": "Para crianças cadeirantes, faça a reta com espaço largo ou use uma reta de papel na mesa, com uma tampinha como peão. Crianças com deficiência visual podem tocar marcas em relevo feitas com cola ou barbante. Quem ainda conta de um em um pode andar com um colega que conta junto. Sem espaço no corredor, use a reta desenhada no quadro com saltos em giz colorido.",
+ "casa": "Desenhar uma reta de 0 a 40 e marcar a sequência que começa no 5 e sobe de 10 em 10, escrevendo a regra embaixo.",
+ "desenhos": {
+  "pl03-mat-01-saltos": "<svg viewBox=\"0 0 380 224\"><rect x=\"2\" y=\"2\" width=\"376\" height=\"220\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"190\" y=\"26\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Saltos na reta: começa no 7, pula +5 três vezes</text><line x1=\"14\" y1=\"120\" x2=\"356\" y2=\"120\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"20\" y1=\"110\" x2=\"20\" y2=\"130\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"20\" y=\"148\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">0</text><line x1=\"31\" y1=\"115\" x2=\"31\" y2=\"125\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"42\" y1=\"115\" x2=\"42\" y2=\"125\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"53\" y1=\"115\" x2=\"53\" y2=\"125\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"64\" y1=\"115\" x2=\"64\" y2=\"125\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"75\" y1=\"110\" x2=\"75\" y2=\"130\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"75\" y=\"148\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">5</text><line x1=\"86\" y1=\"115\" x2=\"86\" y2=\"125\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"97\" y1=\"115\" x2=\"97\" y2=\"125\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"108\" y1=\"115\" x2=\"108\" y2=\"125\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"119\" y1=\"115\" x2=\"119\" y2=\"125\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"130\" y1=\"110\" x2=\"130\" y2=\"130\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"130\" y=\"148\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">10</text><line x1=\"141\" y1=\"115\" x2=\"141\" y2=\"125\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"152\" y1=\"115\" x2=\"152\" y2=\"125\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"163\" y1=\"115\" x2=\"163\" y2=\"125\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"174\" y1=\"115\" x2=\"174\" y2=\"125\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"185\" y1=\"110\" x2=\"185\" y2=\"130\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"185\" y=\"148\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">15</text><line x1=\"196\" y1=\"115\" x2=\"196\" y2=\"125\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"207\" y1=\"115\" x2=\"207\" y2=\"125\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"218\" y1=\"115\" x2=\"218\" y2=\"125\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"229\" y1=\"115\" x2=\"229\" y2=\"125\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"240\" y1=\"110\" x2=\"240\" y2=\"130\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"240\" y=\"148\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">20</text><line x1=\"251\" y1=\"115\" x2=\"251\" y2=\"125\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"262\" y1=\"115\" x2=\"262\" y2=\"125\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"273\" y1=\"115\" x2=\"273\" y2=\"125\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"284\" y1=\"115\" x2=\"284\" y2=\"125\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"295\" y1=\"110\" x2=\"295\" y2=\"130\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"295\" y=\"148\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">25</text><line x1=\"306\" y1=\"115\" x2=\"306\" y2=\"125\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"317\" y1=\"115\" x2=\"317\" y2=\"125\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"328\" y1=\"115\" x2=\"328\" y2=\"125\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"339\" y1=\"115\" x2=\"339\" y2=\"125\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"350\" y1=\"110\" x2=\"350\" y2=\"130\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"350\" y=\"148\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">30</text><path d=\"M97 112 Q124.5 64 152 112\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"3\"/><text x=\"124.5\" y=\"80\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">+5</text><path d=\"M152 112 Q179.5 64 207 112\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"3\"/><text x=\"179.5\" y=\"80\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">+5</text><path d=\"M207 112 Q234.5 64 262 112\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"3\"/><text x=\"234.5\" y=\"80\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">+5</text><circle cx=\"97\" cy=\"120\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"262\" cy=\"120\" r=\"7\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"97\" y=\"168\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">7</text><text x=\"262\" y=\"168\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">22</text><rect x=\"70\" y=\"182\" width=\"240\" height=\"28\" rx=\"14\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"190\" y=\"201\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">7 + 5 + 5 + 5 = 22</text></svg>"
+ }
+}

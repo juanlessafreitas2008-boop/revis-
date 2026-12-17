@@ -1,0 +1,63 @@
+{
+ "id": "pl04-cie-04",
+ "serie": "4º ano",
+ "materia": "Ciências",
+ "titulo": "Caçadores de sombra: pontos cardeais com uma vara",
+ "bncc": [
+  "EF04CI09",
+  "EF04CI10"
+ ],
+ "duracao": "100 min",
+ "dinamica": "Ao ar livre",
+ "objetivos": [
+  "Registrar a posição da ponta da sombra de uma vara (gnômon) em diferentes horários",
+  "Encontrar as direções leste, oeste, norte e sul a partir das marcas da sombra",
+  "Comparar as direções obtidas com o gnômon com as indicadas por uma bússola"
+ ],
+ "materiais": [
+  "Uma vara reta de cerca de 1 metro por grupo (cabo de vassoura) e um balde com areia ou terra para firmá-la",
+  "Barbante com uma pedrinha amarrada (fio de prumo)",
+  "Giz ou pedrinhas numeradas",
+  "Fita métrica",
+  "Barbante comprido",
+  "Esquadro de papel ou canto de uma cartolina",
+  "Bússola ou aplicativo de bússola no celular da professora",
+  "Tabela de registro: horário e comprimento da sombra"
+ ],
+ "preparo": "Escolha um lugar do pátio com sol durante toda a aula e chão plano. Se possível, marque a aula para o meio da manhã, com as duas aulas seguidas. Teste antes se a vara fica em pé no balde e se a bússola ou o aplicativo funcionam longe de grades de ferro. Divida a turma em grupos de 5 e combine o uso de boné e água.",
+ "etapas": [
+  {
+   "nome": "De onde vem o Sol?",
+   "min": 10,
+   "texto": "Na sala, pergunte: de que lado da escola o Sol aparece de manhã? E de que lado ele se põe? Conte que o Sol nasce do lado leste e se põe do lado oeste (aproximadamente, porque o ponto exato muda um pouco ao longo do ano). Mostre que a sombra fica sempre do lado oposto ao Sol. Pergunte: se o Sol vai de leste para oeste durante o dia, para onde caminha a sombra? Anote os palpites."
+  },
+  {
+   "nome": "Montando o gnômon",
+   "min": 15,
+   "texto": "No pátio, cada grupo firma a vara no balde e usa o fio de prumo para conferir se ela está bem em pé: o barbante com a pedrinha deve ficar paralelo à vara. Marquem com giz a posição da base. Em seguida, coloquem uma pedrinha numerada com 1 exatamente na ponta da sombra, anotem o horário e meçam o comprimento da sombra com a fita métrica."
+  },
+  {
+   "nome": "Uma marca a cada 15 minutos",
+   "min": 40,
+   "texto": "A cada 15 minutos, o grupo faz uma nova marca na ponta da sombra (2, 3, 4), anota o horário e mede o comprimento. Entre uma marca e outra, a turma faz desenhos de observação: a vara, a sombra, a posição do Sol no céu (sem olhar diretamente para ele) e uma árvore ou prédio de referência. Pergunte a cada medição: a sombra está ficando mais curta ou mais comprida? Perto do meio-dia ela fica mais curta, porque o Sol está mais alto. Peça que observem que as marcas formam um caminho."
+  },
+  {
+   "nome": "Achando os pontos cardeais",
+   "min": 20,
+   "texto": "Com barbante, ligue a primeira marca à última. A primeira marca, feita mais cedo, fica do lado oeste; a última, do lado leste, porque a sombra caminha de oeste para leste enquanto o Sol vai de leste para oeste. Com o esquadro de papel, trace no chão uma linha que cruze o barbante em ângulo reto, passando perto da base da vara: ela indica norte e sul. Para saber qual lado é o norte, um aluno fica de pé com o braço direito apontando para a última marca (leste) e o esquerdo para a primeira (oeste): a frente dele é o norte e as costas, o sul. Escrevam N, S, L e O com giz.",
+   "fig": "pl04-cie-04-sombra",
+   "legenda": "As marcas da ponta da sombra formam a linha oeste e leste; a linha norte e sul cruza essa linha em ângulo reto."
+  },
+  {
+   "nome": "E a bússola, concorda?",
+   "min": 15,
+   "texto": "Coloque a bússola ou o celular no chão, no meio das linhas, longe de objetos de ferro, e espere a agulha parar. A ponta colorida indica o norte. Os grupos comparam com o N de giz: ficou parecido? Explique que a bússola aponta para o norte magnético, que fica um pouco desviado do norte geográfico, e que o método da sombra também é aproximado, por isso pequenas diferenças são esperadas. Feche perguntando: como os navegadores antigos se orientavam sem celular?"
+  }
+ ],
+ "avaliacao": "Recolha a tabela do grupo e um desenho individual das marcas com os quatro pontos cardeais. Critérios: pelo menos 4 marcas com horário e comprimento registrados, leste e oeste identificados pela ordem das marcas, norte e sul traçados em ângulo reto e uma frase comparando o resultado com a bússola.",
+ "adaptacao": "Estudantes com mobilidade reduzida podem ser os responsáveis pela tabela e pelas medições com fita, com o grupo trabalhando próximo a eles. Para estudantes com deficiência visual, use pedrinhas grandes e barbante esticado para que acompanhem as marcas pelo tato. Em dia nublado, faça a simulação na sala com uma lanterna se movendo em arco sobre um lápis em pé, e repita no pátio num dia de sol.",
+ "casa": "Observar em casa, numa manhã e num fim de tarde, para que lado fica a sombra de um poste, árvore ou da própria pessoa, e registrar com um desenho indicando onde o Sol estava.",
+ "desenhos": {
+  "pl04-cie-04-sombra": "<svg viewBox=\"0 0 340 224\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"220\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"24\" font-family=\"Arial\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">Sombra da vara vista de cima</text><rect x=\"20\" y=\"36\" width=\"300\" height=\"148\" rx=\"12\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"52\" y1=\"98\" x2=\"268\" y2=\"90\" stroke=\"#e0708c\" stroke-width=\"3\" stroke-dasharray=\"7 5\"/><line x1=\"157\" y1=\"44\" x2=\"161\" y2=\"176\" stroke=\"#c9a8ff\" stroke-width=\"3\" stroke-dasharray=\"7 5\"/><line x1=\"170\" y1=\"150\" x2=\"92\" y2=\"96\" stroke=\"#16213f\" stroke-width=\"5\" stroke-linecap=\"round\" opacity=\"0.35\"/><circle cx=\"92\" cy=\"96\" r=\"9\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"92\" y=\"100\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">1</text><line x1=\"170\" y1=\"150\" x2=\"150\" y2=\"84\" stroke=\"#16213f\" stroke-width=\"5\" stroke-linecap=\"round\" opacity=\"0.35\"/><circle cx=\"150\" cy=\"84\" r=\"9\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"150\" y=\"88\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">2</text><line x1=\"170\" y1=\"150\" x2=\"214\" y2=\"92\" stroke=\"#16213f\" stroke-width=\"5\" stroke-linecap=\"round\" opacity=\"0.35\"/><circle cx=\"214\" cy=\"92\" r=\"9\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"214\" y=\"96\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">3</text><circle cx=\"170\" cy=\"150\" r=\"7\" fill=\"#16213f\"/><text x=\"182\" y=\"166\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">vara</text><text x=\"36\" y=\"102\" font-family=\"Arial\" font-size=\"14\" font-weight=\"bold\" fill=\"#16213f\">O</text><text x=\"274\" y=\"96\" font-family=\"Arial\" font-size=\"14\" font-weight=\"bold\" fill=\"#16213f\">L</text><text x=\"166\" y=\"56\" font-family=\"Arial\" font-size=\"14\" font-weight=\"bold\" fill=\"#16213f\">N</text><text x=\"166\" y=\"178\" font-family=\"Arial\" font-size=\"14\" font-weight=\"bold\" fill=\"#16213f\">S</text><circle cx=\"292\" cy=\"150\" r=\"20\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"292,134 287,150 297,150\" fill=\"#e0708c\"/><polygon points=\"292,166 287,150 297,150\" fill=\"#94dbe3\"/><text x=\"248\" y=\"174\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">bússola</text><text x=\"170\" y=\"200\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">Marca 1 (mais cedo) fica a oeste; a última marca fica a leste.</text><text x=\"170\" y=\"214\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">A linha de norte a sul cruza essa linha em ângulo reto.</text></svg>"
+ }
+}

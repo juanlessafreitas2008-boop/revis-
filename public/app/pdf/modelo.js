@@ -243,15 +243,18 @@
   function lista(xs) { return "<ul>" + (xs || []).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>"; }
   function plano(a, o) {
     var bl = [];
+    registrar(a.desenhos);
     var num = a.numero != null ? String(a.numero).padStart(2, "0") : "";
-    var chips = [a.serie, a.materia, a.duracao].filter(Boolean).map(function (c) { return "<span>" + esc(c) + "</span>"; }).join("") +
+    var chips = [a.serie, a.materia, a.duracao, a.dinamica ? "Dinâmica: " + a.dinamica : ""].filter(Boolean).map(function (c) { return "<span>" + esc(c) + "</span>"; }).join("") +
       (bnccTxt(a.bncc) ? '<span class="bncc">' + esc(bnccTxt(a.bncc)) + "</span>" : "");
     bl.push(cabecalho(["Plano de aula", a.serie, a.materia].filter(Boolean).join(" · ")) +
       '<div class="topo">' + (num ? '<span class="big">' + num + "</span>" : "") + '<div><h1 class="h1p">' + esc(a.titulo) + '</h1><div class="chips">' + chips + "</div></div></div>" +
       '<div class="dados"><span>Escola <i>' + esc(a.escola || "") + '</i></span><span class="d">Prof.(a) <i>' + esc(a.professor || "") + "</i></span></div>");
     bl.push('<div class="duas"><div class="cx2"><p class="rot">Objetivos</p>' + lista(a.objetivos) + '</div><div class="cx2"><p class="rot">Materiais</p>' + lista(a.materiais) + "</div></div>");
+    if (a.preparo) bl.push('<div class="cx2" style="margin-top:3mm"><p class="rot">Antes da aula</p><p>' + esc(a.preparo) + "</p></div>");
     (a.etapas || []).forEach(function (s, i) {
-      var et = '<div class="et"><div class="et__m"><b>' + esc(s.min) + '</b><small>MIN</small></div><div><b>' + esc(s.nome) + ".</b> " + esc(s.texto) + "</div></div>";
+      var et = '<div class="et"><div class="et__m"><b>' + esc(s.min) + '</b><small>MIN</small></div><div><b>' + esc(s.nome) + ".</b> " + esc(s.texto) + "</div></div>" +
+        (s.fig && a.desenhos && a.desenhos[s.fig] ? '<div class="fig fig-g">' + figura(s.fig) + (s.legenda ? "<p>" + esc(s.legenda) + "</p>" : "") + "</div>" : "");
       bl.push(i === 0 ? '<h2 class="h2p"><i></i>Desenvolvimento</h2>' + et : et);
     });
     var tres = [["Avaliação", a.avaliacao], ["Adaptação e inclusão", a.adaptacao], ["Tarefa de casa", a.casa]].filter(function (x) { return x[1]; });

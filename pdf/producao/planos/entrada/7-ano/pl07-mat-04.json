@@ -1,0 +1,58 @@
+{
+ "id": "pl07-mat-04",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "titulo": "Caçadores de pi: medindo tampas, latas e pratos com barbante",
+ "bncc": [
+  "EF07MA33"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Experimento",
+ "objetivos": [
+  "Medir o comprimento da circunferência e o diâmetro de objetos redondos",
+  "Reconhecer o número pi como a razão entre o comprimento da circunferência e o diâmetro",
+  "Usar a relação C = π x d para resolver problemas"
+ ],
+ "materiais": [
+  "Objetos redondos trazidos pelos alunos ou pela escola: latas, tampas de panela, pratos, copos, moedas, baldes",
+  "Barbante ou linha (cerca de 2 metros por grupo) e tesoura",
+  "Régua de 30 cm ou fita métrica",
+  "Calculadora ou celular (um por grupo) e tabela de registro"
+ ],
+ "preparo": "Na aula anterior, peça que cada grupo traga 3 objetos redondos de tamanhos bem diferentes. Leve alguns extras. Copie no quadro uma tabela grande com as colunas: objeto, diâmetro (d), comprimento da circunferência (C) e C ÷ d. Grupos de 4: um segura o objeto, um passa o barbante, um mede e um anota.",
+ "etapas": [
+  {
+   "nome": "Pergunta inicial",
+   "min": 6,
+   "texto": "Mostre uma lata e uma tampa de panela e pergunte: se eu passar um barbante em volta de cada uma, o barbante vai dar quantas vezes o diâmetro? Explique os termos: circunferência é a linha da borda; diâmetro é o segmento que passa pelo centro e liga dois pontos da borda. Anote os palpites, que costumam variar de 2 a 4 vezes."
+  },
+  {
+   "nome": "Mão no barbante",
+   "min": 18,
+   "texto": "Os grupos medem os 3 objetos. Para o comprimento da circunferência, passam o barbante bem justo em volta da borda, marcam o ponto onde ele se encontra, esticam o barbante na régua e anotam em centímetros. Para o diâmetro, medem a maior distância de um lado ao outro passando pelo centro. Em seguida dividem C por d na calculadora e escrevem o resultado com duas casas decimais. Circule pelos grupos lembrando de não esticar demais o barbante e de medir o diâmetro pela parte mais larga.",
+   "fig": "pl07-mat-04-barbante",
+   "legenda": "Os três passos do experimento e uma tabela com medidas de exemplo: a divisão sempre dá perto de 3,14."
+  },
+  {
+   "nome": "A tabela da turma",
+   "min": 10,
+   "texto": "Cada grupo dita para a tabela do quadro o resultado de C ÷ d de seus objetos. A turma observa: objetos tão diferentes quanto uma moeda e um balde deram resultados parecidos, por volta de 3,1. Pergunte por que não deu exatamente igual (erros de medida no barbante e na régua). Conte que esse número é sempre o mesmo para qualquer circunferência, recebe o nome da letra grega pi (π) e vale aproximadamente 3,14; ele tem infinitas casas decimais sem repetição. Calcule com a turma a média dos resultados do quadro e compare com 3,14."
+  },
+  {
+   "nome": "Usando o pi",
+   "min": 12,
+   "texto": "Escreva a relação C = π x d e resolva 3 problemas com a turma, usando 3,14. Primeiro: uma roda de 60 cm de diâmetro anda quanto em uma volta? (3,14 x 60 = 188,4 cm.) Segundo: em 100 voltas, quantos metros? (18 840 cm, ou seja, 188,4 m.) Terceiro, o caminho inverso: um círculo de giz desenhado no pátio tem 31,4 m de contorno; qual o diâmetro? (31,4 ÷ 3,14 = 10 m.) Peça que os grupos confiram com a calculadora e expliquem qual conta fizeram em cada caso."
+  },
+  {
+   "nome": "Conclusão do experimento",
+   "min": 4,
+   "texto": "Cada aluno escreve no caderno a conclusão em uma frase, completando: em qualquer circunferência, o comprimento é cerca de ___ vezes o diâmetro. Compare com os palpites do início."
+  }
+ ],
+ "avaliacao": "Recolha a tabela de cada grupo. Critérios: as medidas estão em centímetros, a divisão C ÷ d foi feita para os 3 objetos e os resultados estão entre 2,9 e 3,3; na etapa dos problemas, o aluno escolhe corretamente entre multiplicar e dividir por 3,14.",
+ "adaptacao": "Estudantes com dificuldade motora podem ficar com a função de anotar e calcular. Para estudantes cegos, use objetos grandes, barbante grosso e régua com marcas em relevo (pequenos cortes a cada centímetro). Sem calculadora suficiente, faça as divisões com a turma usando o celular da professora ou arredonde as medidas para números inteiros.",
+ "casa": "Escolher 2 objetos redondos de casa, medir com barbante o contorno e com régua o diâmetro e calcular C ÷ d. Trazer as medidas para completar a tabela da turma.",
+ "desenhos": {
+  "pl07-mat-04-barbante": "<svg viewBox=\"0 0 400 220\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"216\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"64\" cy=\"70\" r=\"40\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"64\" cy=\"70\" r=\"44\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/><line x1=\"24\" y1=\"70\" x2=\"104\" y2=\"70\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"64\" y=\"64\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">d</text><text x=\"70\" y=\"130\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">1) contorne com</text><text x=\"70\" y=\"144\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">o barbante</text><text x=\"70\" y=\"162\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">2) meça o diâmetro</text><path d=\"M124 70 h18\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M136 64 l8 6 l-8 6\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"156\" y=\"58\" width=\"228\" height=\"22\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"164\" y1=\"58\" x2=\"164\" y2=\"66\" stroke=\"#16213f\" stroke-width=\"1.5\"/><line x1=\"183\" y1=\"58\" x2=\"183\" y2=\"66\" stroke=\"#16213f\" stroke-width=\"1.5\"/><line x1=\"202\" y1=\"58\" x2=\"202\" y2=\"66\" stroke=\"#16213f\" stroke-width=\"1.5\"/><line x1=\"221\" y1=\"58\" x2=\"221\" y2=\"66\" stroke=\"#16213f\" stroke-width=\"1.5\"/><line x1=\"240\" y1=\"58\" x2=\"240\" y2=\"66\" stroke=\"#16213f\" stroke-width=\"1.5\"/><line x1=\"259\" y1=\"58\" x2=\"259\" y2=\"66\" stroke=\"#16213f\" stroke-width=\"1.5\"/><line x1=\"278\" y1=\"58\" x2=\"278\" y2=\"66\" stroke=\"#16213f\" stroke-width=\"1.5\"/><line x1=\"297\" y1=\"58\" x2=\"297\" y2=\"66\" stroke=\"#16213f\" stroke-width=\"1.5\"/><line x1=\"316\" y1=\"58\" x2=\"316\" y2=\"66\" stroke=\"#16213f\" stroke-width=\"1.5\"/><line x1=\"335\" y1=\"58\" x2=\"335\" y2=\"66\" stroke=\"#16213f\" stroke-width=\"1.5\"/><line x1=\"354\" y1=\"58\" x2=\"354\" y2=\"66\" stroke=\"#16213f\" stroke-width=\"1.5\"/><line x1=\"373\" y1=\"58\" x2=\"373\" y2=\"66\" stroke=\"#16213f\" stroke-width=\"1.5\"/><line x1=\"164\" y1=\"50\" x2=\"372\" y2=\"50\" stroke=\"#e0708c\" stroke-width=\"3\"/><text x=\"268\" y=\"42\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">barbante esticado = C</text><text x=\"270\" y=\"98\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">3) divida C por d</text><rect x=\"156\" y=\"110\" width=\"228\" height=\"96\" rx=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"196\" y=\"128\" font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">objeto</text><text x=\"250\" y=\"128\" font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">d (cm)</text><text x=\"300\" y=\"128\" font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">C (cm)</text><text x=\"350\" y=\"128\" font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">C ÷ d</text><text x=\"196\" y=\"150\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">lata</text><text x=\"250\" y=\"150\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">10</text><text x=\"300\" y=\"150\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">31,5</text><text x=\"350\" y=\"150\" font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">3,15</text><text x=\"196\" y=\"170\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">prato</text><text x=\"250\" y=\"170\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">22</text><text x=\"300\" y=\"170\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">69</text><text x=\"350\" y=\"170\" font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">3,14</text><text x=\"196\" y=\"190\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">moeda</text><text x=\"250\" y=\"190\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">2,5</text><text x=\"300\" y=\"190\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">7,9</text><text x=\"350\" y=\"190\" font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">3,16</text><text x=\"72\" y=\"190\" font-family=\"Arial\" font-size=\"14\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">C ÷ d ≈ 3,14</text><text x=\"72\" y=\"207\" font-family=\"Arial\" font-size=\"10\" fill=\"#16213f\" text-anchor=\"middle\">(medidas de exemplo)</text></svg>"
+ }
+}

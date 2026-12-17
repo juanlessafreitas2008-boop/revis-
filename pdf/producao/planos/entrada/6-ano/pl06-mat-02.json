@@ -1,0 +1,58 @@
+{
+ "id": "pl06-mat-02",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "titulo": "Gincana dos descontos: porcentagem sem regra de três",
+ "bncc": [
+  "EF06MA13"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Gincana",
+ "objetivos": [
+  "Calcular 50%, 25%, 10%, 5% e combinações dessas porcentagens por cálculo mental",
+  "Resolver problemas de desconto e comparar ofertas em situações de educação financeira",
+  "Explicar oralmente a estratégia usada, sem recorrer à regra de três"
+ ],
+ "materiais": [
+  "Envelopes com as 5 provas da gincana (uma cópia por equipe)",
+  "Etiquetas de papel com preços para a prova 2",
+  "Uma calculadora ou celular por equipe (só na prova 5)",
+  "Quadro para o placar"
+ ],
+ "preparo": "Escreva as 5 provas em tiras e coloque em envelopes numerados, um jogo por equipe. Faça 4 etiquetas de preço (tênis R$ 120, mochila R$ 80, boné R$ 40, caderno R$ 15). Divida a turma em 5 equipes e escolha um nome para cada no placar.",
+ "etapas": [
+  {
+   "nome": "As porcentagens amigas",
+   "min": 8,
+   "texto": "Desenhe as barras no quadro e conte a história: uma mochila custa R$ 80. Pergunte: quanto é 100% do preço? E 50%? Mostre que 50% é a metade (R$ 40), 25% é a metade da metade (R$ 20), 10% é dividir por 10 (R$ 8) e 5% é a metade de 10% (R$ 4). Desafie: e 75%? A turma deve chegar a 50% + 25%, ou seja, R$ 60. E 15%? 10% + 5%, R$ 12. Explique que, combinando essas porcentagens amigas, dá para calcular quase tudo de cabeça.",
+   "fig": "pl06-mat-02-barras",
+   "legenda": "As porcentagens amigas calculadas sobre o preço de R$ 80."
+  },
+  {
+   "nome": "Provas 1 a 3 da gincana",
+   "min": 18,
+   "texto": "Cada prova dura 6 minutos e a equipe entrega a resposta numa tira com o nome do grupo. Prova 1, bate-pronto: 10% de 50, 10% de 120, 50% de 36, 25% de 80 e 5% de 60 (respostas: 5, 12, 18, 20, 3; 1 ponto cada). Prova 2, etiquetas: calcular o preço final de tênis de R$ 120 com 25% de desconto (R$ 90), mochila de R$ 80 com 10% (R$ 72), boné de R$ 40 com 50% (R$ 20) e caderno de R$ 15 com 20% (R$ 12); 2 pontos cada. Prova 3, a melhor oferta: Loja A vende um jogo por R$ 60 com 20% de desconto (R$ 48); Loja B vende o mesmo jogo por R$ 50 com 10% de desconto (R$ 45). Qual compensa? A Loja B; 3 pontos com a justificativa."
+  },
+  {
+   "nome": "Provas 4 e 5 da gincana",
+   "min": 12,
+   "texto": "Prova 4, pesquisa da turma: numa sala de 30 alunos, 40% vão a pé para a escola. Quantos alunos são? A estratégia esperada é 10% de 30 = 3, então 40% = 4 x 3 = 12 alunos (3 pontos). Depois a equipe responde: quantos não vão a pé e qual porcentagem isso representa (18 alunos, 60%). Prova 5, com calculadora: calcular 15% de R$ 260 de dois jeitos, primeiro de cabeça (10% = 26, 5% = 13, total 39) e depois conferindo na calculadora com 260 x 15 ÷ 100. Se os dois resultados batem, a equipe ganha 3 pontos."
+  },
+  {
+   "nome": "Correção com estratégias",
+   "min": 7,
+   "texto": "Corrija prova por prova pedindo que uma equipe diferente explique a estratégia de cada resposta. Valorize caminhos diferentes: para 25% de 120, uns dividem por 4, outros fazem a metade da metade. Na prova 3, pergunte: a loja que dá o maior desconto em porcentagem é sempre a mais barata? Mostre que não, porque o preço de partida também importa. Some o placar."
+  },
+  {
+   "nome": "Educação financeira",
+   "min": 5,
+   "texto": "Feche com uma pergunta para a vida: quando uma loja anuncia \"até 50% de desconto\", o que isso garante? Discuta que \"até\" quer dizer que alguns produtos podem ter desconto bem menor. Peça que cada aluno registre no caderno as porcentagens amigas e um exemplo de cada com o preço de R$ 80."
+  }
+ ],
+ "avaliacao": "Recolha as tiras de resposta das equipes e registre os acertos. No registro individual, verifique se o aluno calcula 50%, 25%, 10% e 5% de R$ 80 corretamente e se explica como combinar porcentagens (75% = 50% + 25%, 15% = 10% + 5%). Observe na correção quem consegue justificar a melhor oferta da prova 3.",
+ "adaptacao": "Para quem tem dificuldade com divisão, ofereça dinheiro de papel (notas e moedas de brincadeira) para repartir fisicamente a metade e a metade da metade. Estudantes com deficiência visual podem trabalhar com barras de papelão divididas em partes que dá para sentir. Em turma grande, use 6 a 8 equipes e peça um porta-voz para cada. Se não houver calculadora, a prova 5 é conferida pela conta armada.",
+ "casa": "Procurar em um encarte, site ou vitrine um produto com desconto em porcentagem, anotar o preço original e calcular o novo preço usando as porcentagens amigas.",
+ "desenhos": {
+  "pl06-mat-02-barras": "<svg viewBox=\"0 0 360 214\"><rect x=\"2\" y=\"2\" width=\"356\" height=\"210\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"180\" y=\"24\" font-family=\"Arial\" font-size=\"14\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">Uma mochila de R$ 80</text><text x=\"52\" y=\"50\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"end\">100%</text><rect x=\"60\" y=\"36\" width=\"180\" height=\"20\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"60\" y=\"36\" width=\"180\" height=\"20\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"248\" y=\"50\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#16213f\">R$ 80</text><text x=\"248\" y=\"64\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">tudo</text><text x=\"52\" y=\"84\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"end\">50%</text><rect x=\"60\" y=\"70\" width=\"180\" height=\"20\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"60\" y=\"70\" width=\"90\" height=\"20\" rx=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"248\" y=\"84\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#16213f\">R$ 40</text><text x=\"248\" y=\"98\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">metade</text><text x=\"52\" y=\"118\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"end\">25%</text><rect x=\"60\" y=\"104\" width=\"180\" height=\"20\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"60\" y=\"104\" width=\"45\" height=\"20\" rx=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"248\" y=\"118\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#16213f\">R$ 20</text><text x=\"248\" y=\"132\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">metade da metade</text><text x=\"52\" y=\"152\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"end\">10%</text><rect x=\"60\" y=\"138\" width=\"180\" height=\"20\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"60\" y=\"138\" width=\"18\" height=\"20\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"248\" y=\"152\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#16213f\">R$ 8</text><text x=\"248\" y=\"166\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">dividir por 10</text><text x=\"52\" y=\"186\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"end\">5%</text><rect x=\"60\" y=\"172\" width=\"180\" height=\"20\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><rect x=\"60\" y=\"172\" width=\"9\" height=\"20\" rx=\"6\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"248\" y=\"186\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#16213f\">R$ 4</text><text x=\"248\" y=\"200\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">metade de 10%</text></svg>"
+ }
+}

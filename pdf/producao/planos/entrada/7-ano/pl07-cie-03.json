@@ -1,0 +1,59 @@
+{
+ "id": "pl07-cie-03",
+ "serie": "7º ano",
+ "materia": "Ciências",
+ "titulo": "Detetives da Pangeia: pistas da deriva dos continentes",
+ "bncc": [
+  "EF07CI16",
+  "EF07CI15"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Investigação",
+ "objetivos": [
+  "Reconstruir a união dos continentes usando o formato das costas e a distribuição de fósseis como evidências",
+  "Explicar a teoria da deriva continental e o movimento das placas tectônicas",
+  "Relacionar os limites das placas à ocorrência de terremotos e vulcões"
+ ],
+ "materiais": [
+  "Um jogo de continentes recortados por grupo (América do Sul, África, Antártida, Índia, Austrália), desenhados a partir de um mapa-múndi do livro",
+  "Lápis de cor e cola",
+  "Cartões-pista com os fósseis (Mesossauro, Glossopteris, Listrossauro)",
+  "Mapa-múndi do livro didático ou do atlas da escola"
+ ],
+ "preparo": "Contorne no papel os continentes do mapa-múndi do livro, recorte e monte um envelope por grupo de 4. Em cada peça, desenhe com lápis de cor os símbolos dos fósseis onde eles foram encontrados: Mesossauro, um réptil pequeno de água doce, no sul da América do Sul e no sul da África; Glossopteris, uma planta antiga, na América do Sul, África, Índia, Antártida e Austrália; Listrossauro, um réptil terrestre, na África, Índia e Antártida. Deixe as peças misturadas e sem nome, só com a cor.",
+ "etapas": [
+  {
+   "nome": "O caso misterioso",
+   "min": 7,
+   "texto": "Conte o caso: fósseis do mesmo réptil de água doce, o Mesossauro, foram achados no Brasil e no sul da África, separados por um oceano de milhares de quilômetros. Ele não nadava no mar aberto. Como pode? Deixe a turma levantar hipóteses (uma ponte de terra? alguém levou?) e anote no quadro. Diga que um cientista alemão, Alfred Wegener, fez essa mesma pergunta e apresentou em 1912 a ideia de que os continentes já estiveram unidos."
+  },
+  {
+   "nome": "Montando o quebra-cabeça",
+   "min": 15,
+   "texto": "Os grupos recebem o envelope e têm a missão de juntar as peças usando duas pistas: o encaixe das costas e os símbolos de fósseis, que precisam formar faixas contínuas quando as peças estão no lugar certo. Circule e pergunte: que parte da América do Sul encaixa na África? (A quina do Nordeste brasileiro entra no golfo da costa oeste africana.) Os símbolos do Mesossauro ficaram lado a lado? Quando o grupo achar que acertou, cola as peças numa folha e dá um nome ao supercontinente.",
+   "fig": "pl07-cie-03-pistas",
+   "legenda": "Esquema das pistas de Wegener: a costa da América do Sul encaixa na da África e os mesmos fósseis aparecem dos dois lados."
+  },
+  {
+   "nome": "Do quebra-cabeça às placas",
+   "min": 13,
+   "texto": "Os grupos mostram suas montagens e comparam. Explique que o conjunto recebeu o nome de Pangeia e que ele começou a se separar há cerca de 200 milhões de anos. Conte que Wegener não conseguiu explicar o que movia os continentes, e por isso a ideia foi rejeitada por muitos cientistas da época. Décadas depois, estudos do fundo do mar mostraram que a camada externa da Terra é dividida em placas tectônicas que se movem poucos centímetros por ano, levando os continentes. Desenhe no quadro duas placas se afastando, duas se chocando e duas deslizando lado a lado."
+  },
+  {
+   "nome": "Terremotos e vulcões no mapa",
+   "min": 10,
+   "texto": "No mapa-múndi do livro, os grupos localizam o Japão, o Chile e a Indonésia e conversam: por que esses lugares têm tantos terremotos e vulcões? Mostre que eles estão em limites entre placas, onde elas se chocam ou deslizam. Pergunte: e o Brasil? O Brasil fica no meio da Placa Sul-Americana, longe dos limites, por isso tem tremores raros e fracos e não tem vulcões ativos. Cada grupo escreve uma frase ligando a posição de um país no mapa ao risco de terremotos."
+  },
+  {
+   "nome": "Relatório do detetive",
+   "min": 5,
+   "texto": "Cada aluno completa no caderno: As pistas que mostram que os continentes já estiveram unidos são ___ e ___. Os continentes se movem porque ___. Terremotos e vulcões são mais comuns ___. Volte às hipóteses do início e veja quais foram descartadas."
+  }
+ ],
+ "avaliacao": "Observe se o grupo usou as duas pistas (encaixe e fósseis) para montar o quebra-cabeça. No relatório do detetive, o aluno atinge o objetivo se cita pelo menos uma evidência de cada tipo, explica que os continentes estão sobre placas que se movem e associa terremotos e vulcões aos limites entre placas.",
+ "adaptacao": "Para estudantes cegos, recorte as peças em papelão e marque os fósseis com relevo (cola com areia ou botões), para que possam encaixar pelo tato. Quem tem dificuldade de leitura pode responder o relatório oralmente. Sem mapa-múndi para todos, projete ou desenhe um mapa simplificado no quadro com os limites das placas.",
+ "casa": "Fazer com ajuda de um adulto o experimento do biscoito recheado: separar as duas metades devagar, deslizar uma sobre a outra e empurrar uma contra a outra, e desenhar o que acontece com o recheio em cada movimento, comparando com os tipos de limite entre placas.",
+ "desenhos": {
+  "pl07-cie-03-pistas": "<svg viewBox=\"0 0 400 240\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"236\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M60 40 Q90 26 120 34 Q140 44 150 60 L172 74 Q170 92 158 104 Q146 124 130 144 Q114 168 100 196 Q92 208 88 196 Q84 168 76 140 Q64 110 56 80 Q52 56 60 40z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M228 30 Q262 18 300 30 Q326 44 334 70 Q330 88 320 96 Q314 128 298 156 Q284 184 270 190 Q258 186 252 160 Q244 134 236 112 Q232 98 216 96 L196 82 Q192 64 204 48 Q214 34 228 30z\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M110 150 q6 -6 12 -2 q8 -2 12 2 q-6 5 -12 2 q-6 3 -12 -2z M118 151 l-3 5 M126 151 l3 5\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"1.5\"/><path d=\"M250 150 q6 -6 12 -2 q8 -2 12 2 q-6 5 -12 2 q-6 3 -12 -2z M258 151 l-3 5 M266 151 l3 5\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"1.5\"/><path d=\"M100 180 q-8 -8 0 -16 q8 8 0 16z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"1.5\"/><path d=\"M276 180 q-8 -8 0 -16 q8 8 0 16z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"1.5\"/><path d=\"M176 86 h12\" stroke=\"#16213f\" stroke-width=\"2\" stroke-dasharray=\"3 3\"/><path d=\"M136 150 q56 -8 112 0\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"100\" y=\"110\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">América</text><text x=\"100\" y=\"124\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">do Sul</text><text x=\"290\" y=\"76\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">África</text><path d=\"M28 222 q6 -6 12 -2 q8 -2 12 2 q-6 5 -12 2 q-6 3 -12 -2z M36 223 l-3 5 M44 223 l3 5\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"56\" y=\"226\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"start\">fóssil de Mesossauro</text><path d=\"M228 226 q-8 -8 0 -16 q8 8 0 16z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"240\" y=\"226\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"start\">fóssil de Glossopteris</text><text x=\"200\" y=\"202\" font-family=\"Arial\" font-size=\"10\" fill=\"#16213f\" text-anchor=\"middle\">esquema simplificado, fora de escala</text></svg>"
+ }
+}

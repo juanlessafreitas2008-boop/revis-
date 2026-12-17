@@ -1,0 +1,58 @@
+{
+ "id": "pl10-mat-04",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "titulo": "Sala invertida da conta de água: funções definidas por faixas",
+ "bncc": [
+  "EM13MAT404"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Sala invertida",
+ "objetivos": [
+  "Interpretar uma tarifa em faixas como função definida por mais de uma sentença",
+  "Calcular valores da função e resolver o problema inverso (do valor para o consumo)",
+  "Representar graficamente a função e relacionar a inclinação de cada trecho ao preço por m³"
+ ],
+ "materiais": [
+  "Folheto da tarifa inventada, entregue na aula anterior",
+  "Quadro",
+  "Papel quadriculado",
+  "Calculadora do celular"
+ ],
+ "preparo": "Na aula anterior, entregue o folheto com a tarifa inventada da Companhia Águas do Vale (não é tarifa real): até 10 m³ por mês, valor fixo de R$ 40,00; de 10 m³ até 20 m³, R$ 5,00 por m³ que passar de 10; acima de 20 m³, R$ 8,00 por m³ que passar de 20. Junto, um parágrafo explicando que 1 m³ são 1 000 litros e três perguntas para casa: quanto paga quem gasta 8 m³? E 15 m³? E 26 m³? Peça que cada aluno traga as respostas e uma dúvida escrita.",
+ "etapas": [
+  {
+   "nome": "Termômetro de dúvidas",
+   "min": 8,
+   "texto": "Recolha rapidamente as dúvidas escritas e leia algumas em voz alta. Confira as respostas de casa por votação: 8 m³ custa R$ 40 (está dentro do valor fixo); 15 m³ custa 40 + 5 × 5 = R$ 65. Para 26 m³, é comum aparecer R$ 208, de quem multiplicou tudo por 8. Não corrija ainda: pergunte à turma qual raciocínio está certo e deixe dois alunos defenderem respostas diferentes."
+  },
+  {
+   "nome": "Casos das famílias",
+   "min": 15,
+   "texto": "Em grupos de 4, cada grupo recebe três famílias inventadas: Família Silva, 12 m³; Família Oliveira, 20 m³; Família Santos, 26 m³. Pedido: calcular cada conta mostrando o cálculo faixa por faixa e escrever a regra geral para cada faixa. Respostas: 12 m³ dá 40 + 2 × 5 = R$ 50; 20 m³ dá 40 + 10 × 5 = R$ 90; 26 m³ dá 90 + 6 × 8 = R$ 138. Resolva a polêmica do início: o preço de R$ 8 vale só para o que passa de 20 m³. Formalize no quadro: f(x) = 40 se x ≤ 10; f(x) = 40 + 5(x menos 10) se 10 < x ≤ 20; f(x) = 90 + 8(x menos 20) se x > 20."
+  },
+  {
+   "nome": "O gráfico em três trechos",
+   "min": 12,
+   "texto": "Cada grupo desenha no papel quadriculado os três trechos. Mostre o desenho para conferir e pergunte: por que o primeiro trecho é horizontal? (o valor não muda até 10 m³). Por que o terceiro é mais inclinado que o segundo? (cada m³ custa mais). Relacione a inclinação ao preço por m³ e mostre que o gráfico não dá saltos nas mudanças de faixa: em 10 m³ as duas regras dão R$ 40 e em 20 m³ as duas dão R$ 90. Domínio: consumo de 0 em diante; imagem: valores a partir de R$ 40.",
+   "fig": "pl10-mat-04-faixas",
+   "legenda": "Gráfico da tarifa inventada: um trecho constante e dois trechos de inclinações diferentes."
+  },
+  {
+   "nome": "Desafio de trás para a frente",
+   "min": 10,
+   "texto": "Proponha: uma conta veio de R$ 106. Quanto a família consumiu? Os grupos precisam descobrir primeiro a faixa (mais de R$ 90, então mais de 20 m³) e resolver 90 + 8(x menos 20) = 106, chegando a x = 22 m³. Depois, pergunte: uma família quer pagar no máximo R$ 65. Até quantos m³ pode gastar? (15 m³). Discuta por que tarifas em faixas cobram mais caro de quem gasta muito: é uma forma de estimular a economia de água."
+  },
+  {
+   "nome": "Para levar",
+   "min": 5,
+   "texto": "Lembre que contas reais de água, luz e o Imposto de Renda usam a mesma ideia de faixas, cada lugar com seus valores. Cada aluno escreve uma frase explicando a diferença entre \"pagar R$ 8 por todo o consumo\" e \"pagar R$ 8 pelo que passa de 20 m³\"."
+  }
+ ],
+ "avaliacao": "Recolha a folha dos grupos com os três casos e o gráfico. Considere atingido quando os valores estão corretos, a lei da função tem as três sentenças com os intervalos certos e o gráfico mostra o trecho constante e as duas inclinações. A frase final mostra individualmente se o aluno superou o erro de aplicar a última faixa a todo o consumo.",
+ "adaptacao": "Para quem não fez a tarefa de casa, forme um pequeno grupo no início com o folheto e um caso resolvido junto com você. Permita calculadora para todos. Para estudantes com baixa visão, ofereça o folheto ampliado e o quadriculado com linhas reforçadas.",
+ "casa": "Com ajuda da família, olhar uma conta de água ou de luz de casa (sem levar para a escola) e anotar se ela usa faixas de consumo e quais são os limites de cada faixa.",
+ "desenhos": {
+  "pl10-mat-04-faixas": "<svg viewBox=\"0 0 330 198\"><rect x=\"2\" y=\"2\" width=\"326\" height=\"194\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><g font-family=\"Arial\" fill=\"#16213f\"><line x1=\"46\" y1=\"170\" x2=\"312\" y2=\"170\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"312,170 305,173 305,167\" fill=\"#16213f\"/><line x1=\"46\" y1=\"170\" x2=\"46\" y2=\"12\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"46,12 49,19 43,19\" fill=\"#16213f\"/><text x=\"52\" y=\"20\" font-size=\"11\">valor (R$)</text><text x=\"56\" y=\"160\" font-size=\"11\">consumo (m³)</text><line x1=\"42\" y1=\"136.0\" x2=\"300\" y2=\"136.0\" stroke=\"#c9c2b8\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"16\" y=\"140.0\" font-size=\"11\">40</text><line x1=\"42\" y1=\"93.5\" x2=\"300\" y2=\"93.5\" stroke=\"#c9c2b8\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"16\" y=\"97.5\" font-size=\"11\">90</text><line x1=\"42\" y1=\"59.5\" x2=\"300\" y2=\"59.5\" stroke=\"#c9c2b8\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"16\" y=\"63.5\" font-size=\"11\">130</text><line x1=\"42\" y1=\"25.5\" x2=\"300\" y2=\"25.5\" stroke=\"#c9c2b8\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"16\" y=\"29.5\" font-size=\"11\">170</text><line x1=\"126\" y1=\"166\" x2=\"126\" y2=\"174\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"126\" y=\"186\" font-size=\"11\" text-anchor=\"middle\">10</text><line x1=\"206\" y1=\"166\" x2=\"206\" y2=\"174\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"206\" y=\"186\" font-size=\"11\" text-anchor=\"middle\">20</text><line x1=\"286\" y1=\"166\" x2=\"286\" y2=\"174\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"286\" y=\"186\" font-size=\"11\" text-anchor=\"middle\">30</text><line x1=\"46\" y1=\"136.0\" x2=\"126\" y2=\"136.0\" stroke=\"#3f8fa0\" stroke-width=\"4\"/><line x1=\"126\" y1=\"136.0\" x2=\"206\" y2=\"93.5\" stroke=\"#d98a3a\" stroke-width=\"4\"/><line x1=\"206\" y1=\"93.5\" x2=\"286\" y2=\"25.5\" stroke=\"#e0708c\" stroke-width=\"4\"/><circle cx=\"254\" cy=\"52.7\" r=\"5\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"156\" y=\"56.7\" font-size=\"11\" font-weight=\"bold\">26 m³: R$ 138</text><rect x=\"186\" y=\"104\" width=\"134\" height=\"58\" rx=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"194\" y=\"120\" font-size=\"11\">até 10 m³: R$ 40</text><text x=\"194\" y=\"136\" font-size=\"11\">10 a 20: + R$ 5/m³</text><text x=\"194\" y=\"152\" font-size=\"11\">acima de 20: + R$ 8/m³</text></g></svg>"
+ }
+}

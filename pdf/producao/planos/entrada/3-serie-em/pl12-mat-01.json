@@ -1,0 +1,59 @@
+{
+ "id": "pl12-mat-01",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "titulo": "Consultoria financeira: o desafio dos juros simples e compostos",
+ "bncc": [
+  "EM13MAT303",
+  "EM13MAT203"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Desafio em equipes",
+ "objetivos": [
+  "Calcular montantes a juros simples e a juros compostos e organizar os resultados em tabela",
+  "Comparar o crescimento linear dos juros simples com o crescimento exponencial dos juros compostos",
+  "Aplicar os cálculos para aconselhar decisões de compra, dívida e aplicação"
+ ],
+ "materiais": [
+  "Gráfico do desenho projetado ou copiado no quadro",
+  "Calculadora (do celular ou da escola), uma por equipe",
+  "Ficha de desafios por equipe (tabela de 0 a 12 meses e 3 casos de clientes)",
+  "Placar no quadro"
+ ],
+ "preparo": "Imprima ou copie no quadro a ficha com a tabela em branco (mês, juros simples, juros compostos) e os 3 casos de clientes da etapa 4. Os números da aula usam uma taxa de exemplo de 10% ao mês, escolhida para facilitar as contas; avise a turma que taxas reais variam e mudam com o tempo. Forme 4 ou 5 equipes, que serão 'consultorias' com nome inventado.",
+ "etapas": [
+  {
+   "nome": "A aposta da dívida",
+   "min": 6,
+   "texto": "Pergunte: uma pessoa deve R$ 1.000, com juros de 10% ao mês, e só vai pagar daqui a 12 meses. Quanto ela vai pagar? Deixe cada equipe dar um palpite e anote no quadro. Muitos dirão R$ 2.200 (10% de 1.000 é 100, vezes 12 meses). Não corrija: diga que até o fim da aula as consultorias vão descobrir se esse palpite está certo e de que depende."
+  },
+  {
+   "nome": "Duas regras de cobrança",
+   "min": 10,
+   "texto": "Explique as duas regras com os três primeiros meses. Juros simples: os juros são sempre 10% do valor inicial, R$ 100 por mês, então M = 1000 . (1 + 0,1 . n): 1.100, 1.200, 1.300. Juros compostos: os juros de cada mês incidem sobre o saldo do mês anterior, então M = 1000 . 1,1 elevado a n: 1.100, 1.210, 1.331. Mostre o gráfico: a reta azul cresce sempre o mesmo valor; a curva vermelha cresce cada vez mais. Pergunte: qual dos dois modelos uma dívida de cartão costuma seguir?",
+   "fig": "pl12-mat-01-curvas",
+   "legenda": "Montante de uma dívida de R$ 1.000 a 10% ao mês: reta dos juros simples e curva dos juros compostos."
+  },
+  {
+   "nome": "Desafios 1 e 2: tabela e dobro",
+   "min": 14,
+   "texto": "Desafio 1: completar a tabela do mês 0 ao 12 nas duas regras, com centavos. A primeira equipe com a tabela certa ganha 3 pontos. Respostas para conferir: no mês 6, 1.600,00 e 1.771,56; no mês 12, 2.200,00 e 3.138,43. Desafio 2: em que mês a dívida passa do dobro em cada regra? Nos simples, chega a exatamente 2.000 no mês 10; nos compostos, passa de 2.000 já no mês 8 (2.143,59). Peça que a equipe explique por que os compostos ultrapassam o dobro antes."
+  },
+  {
+   "nome": "Desafio 3: os clientes",
+   "min": 14,
+   "texto": "Cada equipe atende 3 clientes e escreve um conselho de duas linhas para cada. Cliente A: celular por R$ 1.200 à vista ou 12 parcelas de R$ 120 (a prazo paga R$ 1.440, ou seja, 20% a mais). Cliente B: aplica R$ 500 a 1% ao mês por 12 meses (juros compostos dão R$ 563,41; juros simples dariam R$ 560,00). Cliente C: deixou R$ 300 de dívida rodando 6 meses a 10% ao mês compostos (vira R$ 531,47). As equipes apresentam o conselho mais convincente; vale 2 pontos o cálculo certo e 1 ponto o argumento claro."
+  },
+  {
+   "nome": "Reta contra curva",
+   "min": 6,
+   "texto": "Volte aos palpites do início: R$ 2.200 só vale para juros simples; nos compostos são R$ 3.138,43, mais que o triplo. Relacione: juros simples formam uma função afim (crescimento linear) e juros compostos formam uma função exponencial. Pergunte: por que é tão difícil sair de uma dívida que cresce em curva? E por que vale começar a guardar dinheiro cedo? Anuncie a consultoria vencedora."
+  }
+ ],
+ "avaliacao": "Recolha a ficha da equipe. Critérios: tabela correta nas duas regras, resposta do desafio do dobro com justificativa e, nos clientes, cálculo certo acompanhado de conselho coerente. Observe quem consegue explicar com as próprias palavras a diferença entre crescer somando e crescer multiplicando.",
+ "adaptacao": "Para estudantes com discalculia ou dificuldade nas contas, entregue a tabela com os meses ímpares já preenchidos e permita o uso livre da calculadora, focando na comparação. Para estudantes com deficiência visual, use a tabela em fonte ampliada e descreva o gráfico em palavras (a curva começa junto da reta e se afasta cada vez mais). Em turma grande, divida em mais equipes e repita os clientes. Sem calculadora, reduza a tabela a 6 meses.",
+ "casa": "Procurar, em um anúncio de loja ou panfleto, uma compra com preço à vista e parcelado, calcular quanto se paga a mais no parcelado em reais e em porcentagem e trazer o resultado.",
+ "desenhos": {
+  "pl12-mat-01-curvas": "<svg viewBox=\"0 0 360 240\"><rect x=\"2\" y=\"2\" width=\"356\" height=\"236\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"200\" y=\"22\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">R$ 1.000 a 10% ao mês, durante 12 meses</text><line x1=\"56\" y1=\"196\" x2=\"340\" y2=\"196\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"196\" x2=\"56\" y2=\"34\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"196.0\" x2=\"340\" y2=\"196.0\" stroke=\"#c9c2b4\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"50\" y=\"200.0\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">1.000</text><line x1=\"52\" y1=\"127.81818181818183\" x2=\"340\" y2=\"127.81818181818183\" stroke=\"#c9c2b4\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"50\" y=\"131.8181818181818\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">2.000</text><line x1=\"52\" y1=\"59.636363636363654\" x2=\"340\" y2=\"59.636363636363654\" stroke=\"#c9c2b4\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"50\" y=\"63.636363636363654\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">3.000</text><text x=\"56\" y=\"212\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">0</text><text x=\"125\" y=\"212\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">3</text><text x=\"194\" y=\"212\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">6</text><text x=\"263\" y=\"212\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">9</text><text x=\"332\" y=\"212\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">12</text><text x=\"198\" y=\"228\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">meses</text><polyline points=\"56,196 79,189 102,182 125,176 148,169 171,162 194,155 217,148 240,141 263,135 286,128 309,121 332,114\" fill=\"none\" stroke=\"#94dbe3\" stroke-width=\"4\"/><polyline points=\"56,196 79,189 102,182 125,173 148,164 171,154 194,143 217,131 240,118 263,103 286,87 309,70 332,50\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"4\"/><circle cx=\"56\" cy=\"196.0\" r=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"56\" cy=\"196.0\" r=\"3\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"102\" cy=\"182.36363636363637\" r=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"102\" cy=\"181.68181818181816\" r=\"3\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"148\" cy=\"168.72727272727272\" r=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"148\" cy=\"164.35681818181814\" r=\"3\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"194\" cy=\"155.0909090909091\" r=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"194\" cy=\"143.39356818181813\" r=\"3\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"141.45454545454544\" r=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"118.02803568181808\" r=\"3\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"286\" cy=\"127.81818181818183\" r=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"286\" cy=\"87.335741356818\" r=\"3\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"332\" cy=\"114.18181818181819\" r=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"332\" cy=\"50.198065223567966\" r=\"3\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"70\" y=\"40\" width=\"150\" height=\"44\" rx=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"80\" y1=\"54\" x2=\"100\" y2=\"54\" stroke=\"#e0708c\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"106\" y=\"58\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">compostos: 3.138,43</text><line x1=\"80\" y1=\"74\" x2=\"100\" y2=\"74\" stroke=\"#94dbe3\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"106\" y=\"78\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">simples: 2.200,00</text></svg>"
+ }
+}

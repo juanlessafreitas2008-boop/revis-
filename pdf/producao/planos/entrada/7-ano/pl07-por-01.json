@@ -1,0 +1,60 @@
+{
+ "id": "pl07-por-01",
+ "serie": "7º ano",
+ "materia": "Português",
+ "titulo": "Fábrica de palavras: jogo de cartas com prefixos e sufixos",
+ "bncc": [
+  "EF07LP03",
+  "EF67LP34",
+  "EF67LP35"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Jogo",
+ "objetivos": [
+  "Formar palavras derivadas juntando prefixos e sufixos produtivos a palavras primitivas",
+  "Criar antônimos com prefixos de negação (des-, in-, im-, i-)",
+  "Diferenciar palavra derivada de palavra composta"
+ ],
+ "materiais": [
+  "Cartões de papel em 3 cores (um jogo por grupo de 4): 12 palavras primitivas, 8 prefixos e 8 sufixos",
+  "6 cartões extras com palavras compostas para a rodada final",
+  "Folha de pontuação por grupo e lápis",
+  "Um dicionário por grupo, se a escola tiver (ou o celular da professora para consulta)"
+ ],
+ "preparo": "Recorte os cartões em 3 cores. Primitivas (azul): pedra, livro, jardim, papel, leal, feliz, possível, legal, certo, fazer, ver, real. Prefixos (rosa): des, des, in, im, i, re, re, pre. Sufixos (amarelo): eiro, aria, mente, dade, eza, agem, ada, izar. Separe à parte os cartões de compostas: guarda-chuva, girassol, passatempo, couve-flor, beija-flor, pontapé. Monte um envelope por grupo e copie no quadro o tabuleiro da fábrica.",
+ "etapas": [
+  {
+   "nome": "Como nasce uma palavra",
+   "min": 8,
+   "texto": "Escreva no quadro: pedra, pedreiro, pedreira, pedregulho. Pergunte: qual delas veio primeiro? O que as outras ganharam? Mostre que pedra é a palavra primitiva e que as outras são derivadas, porque receberam um pedaço no fim (sufixo). Faça o mesmo com fazer, desfazer, refazer para mostrar o pedaço que entra no começo (prefixo). Deixe registrado: prefixo vem antes do radical, sufixo vem depois, e os dois juntos se chamam afixos.",
+   "fig": "pl07-por-01-fabrica",
+   "legenda": "O tabuleiro da fábrica: des + leal + dade forma deslealdade, que vale 2 pontos."
+  },
+  {
+   "nome": "Regras da fábrica",
+   "min": 5,
+   "texto": "Explique o jogo com o desenho projetado ou copiado. Cada grupo de 4 vira as primitivas para baixo no centro e distribui prefixos e sufixos entre os jogadores. Na sua vez, o aluno compra uma primitiva e tenta montar uma palavra que exista usando cartões da sua mão. Vale 1 ponto por afixo usado (livraria vale 1, deslealdade vale 2). Se a palavra formada for o contrário da primitiva (feliz e infeliz, possível e impossível, legal e ilegal), ganha 1 ponto de bônus. Se não conseguir, passa a vez e devolve a primitiva para o fim do monte."
+  },
+  {
+   "nome": "Rodadas de produção",
+   "min": 20,
+   "texto": "Os grupos jogam por 20 minutos. O secretário do grupo anota cada palavra aceita na folha de pontuação. Quando houver dúvida se a palavra existe, o grupo consulta o dicionário ou chama a professora: é o momento de conversar sobre ajustes de grafia, como feliz que vira felic em felicidade ou real que pede o i em irreal com dois erres. Circule pelos grupos e faça perguntas: por que im em impossível e não in? (antes de p e b se escreve m). O que o des muda em desfazer? O que o sufixo eiro indica em jardineiro e pedreiro? (profissão)."
+  },
+  {
+   "nome": "Rodada do intruso",
+   "min": 10,
+   "texto": "Entregue a cada grupo os 6 cartões de compostas misturados com 6 derivadas que eles mesmos formaram. O desafio é separar em duas pilhas em 3 minutos: derivadas (uma palavra primitiva com afixo) e compostas (duas palavras que já existem sozinhas, como guarda e chuva). Cada grupo apresenta uma palavra de cada pilha e explica a escolha. Discuta o caso de girassol e passatempo, que se juntaram sem hífen e mesmo assim são compostas, porque gira, sol, passa e tempo existem sozinhas."
+  },
+  {
+   "nome": "Placar e regra da turma",
+   "min": 7,
+   "texto": "Some os pontos e anuncie o grupo vencedor. Depois, peça que cada grupo dite a palavra de que mais gostou para formar no quadro uma lista coletiva separada em três colunas: com prefixo, com sufixo, com os dois. Feche escrevendo com a turma uma regra em uma frase, por exemplo: derivada é a palavra que nasce de outra com prefixo, sufixo ou os dois; composta junta duas palavras que já existem."
+  }
+ ],
+ "avaliacao": "Recolha as folhas de pontuação e confira se o grupo formou pelo menos 8 palavras existentes, com grafia correta, e se usou ao menos 2 prefixos de negação. Na rodada do intruso, observe se o grupo justifica a separação apontando as duas palavras que formam a composta.",
+ "adaptacao": "Para estudantes com dificuldade de leitura, deixe as primitivas com um desenho pequeno ao lado da palavra e permita que joguem em dupla. Em turma grande, faça grupos de 5 com um juiz que confere as palavras no dicionário. Sem cartolina colorida, marque as categorias com um símbolo (círculo, triângulo, quadrado) em papel comum.",
+ "casa": "Escolher 3 palavras primitivas da própria casa (por exemplo, porta, panela, cama) e escrever duas derivadas de cada uma, marcando com lápis de cor o prefixo ou o sufixo.",
+ "desenhos": {
+  "pl07-por-01-fabrica": "<svg viewBox=\"0 0 340 190\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"186\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"26\" font-family=\"Arial\" font-size=\"15\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">Fábrica de palavras</text><text x=\"62\" y=\"50\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">prefixo</text><text x=\"170\" y=\"50\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">palavra primitiva</text><text x=\"278\" y=\"50\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">sufixo</text><rect x=\"22\" y=\"58\" width=\"80\" height=\"44\" rx=\"10\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"62\" y=\"86\" font-family=\"Arial\" font-size=\"16\" fill=\"#16213f\" text-anchor=\"middle\">des</text><rect x=\"122\" y=\"58\" width=\"96\" height=\"44\" rx=\"10\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"86\" font-family=\"Arial\" font-size=\"16\" fill=\"#16213f\" text-anchor=\"middle\">leal</text><rect x=\"238\" y=\"58\" width=\"80\" height=\"44\" rx=\"10\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"278\" y=\"86\" font-family=\"Arial\" font-size=\"16\" fill=\"#16213f\" text-anchor=\"middle\">dade</text><text x=\"111\" y=\"86\" font-family=\"Arial\" font-size=\"16\" fill=\"#16213f\" text-anchor=\"middle\">+</text><text x=\"228\" y=\"86\" font-family=\"Arial\" font-size=\"16\" fill=\"#16213f\" text-anchor=\"middle\">+</text><path d=\"M170 108 v14\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M163 118 l7 8 l7 -8\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"95\" y=\"130\" width=\"150\" height=\"30\" rx=\"10\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"150\" font-family=\"Arial\" font-size=\"15\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">deslealdade</text><text x=\"170\" y=\"178\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">1 ponto por afixo: aqui são 2 pontos</text></svg>"
+ }
+}

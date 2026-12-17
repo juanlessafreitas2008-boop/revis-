@@ -1,0 +1,59 @@
+{
+ "id": "pl11-mat-05",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "titulo": "Estações das escalas: pH, decibéis e terremotos com logaritmos",
+ "bncc": [
+  "EM13MAT305",
+  "EM13MAT403"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Estações",
+ "objetivos": [
+  "Reconhecer escalas logarítmicas em contextos reais (pH, nível sonoro e magnitude de terremotos)",
+  "Calcular razões entre grandezas a partir da diferença de seus logaritmos",
+  "Explicar por que escalas logarítmicas são úteis para representar valores muito diferentes entre si"
+ ],
+ "materiais": [
+  "4 fichas de estação em papel",
+  "Fita de papel de 1 m e régua, para a estação 4",
+  "Calculadora científica ou celular",
+  "Folha de respostas, uma por grupo"
+ ],
+ "preparo": "Monte 4 estações. Estação 1 (pH): tabela com valores aproximados, como suco de limão perto de 2, vinagre perto de 3, leite perto de 6,5, água pura 7 e água sanitária perto de 12, e a informação de que cada unidade a menos no pH significa 10 vezes mais íons de hidrogênio. Estação 2 (som): a fórmula do nível sonoro L = 10 x log(I / I0), em decibéis, e situações de exemplo com valores aproximados (conversa por volta de 60 dB, trânsito pesado por volta de 80 dB). Estação 3 (terremotos): na escala de magnitude Richter, cada grau a mais corresponde a uma amplitude 10 vezes maior no sismógrafo e a cerca de 32 vezes mais energia. Estação 4 (régua): fita de papel para construir uma régua logarítmica. Divida a turma em 4 grupos.",
+ "etapas": [
+  {
+   "nome": "Um problema de tamanho",
+   "min": 7,
+   "texto": "Pergunte: \"Como colocar num mesmo gráfico o peso de uma formiga, de uma pessoa e de uma baleia?\". Deixe a turma perceber que, numa régua comum, a formiga e a pessoa ficariam grudadas no zero. Mostre o desenho e explique: na régua logarítmica, cada passo multiplica por 10, e a posição de cada número é o seu logaritmo na base 10. Faça no quadro: log 1.000 = 3 porque 10^3 = 1.000.",
+   "fig": "pl11-mat-05-reguas",
+   "legenda": "Na régua comum cada passo soma; na logarítmica cada passo multiplica por 10. Abaixo, as três escalas das estações."
+  },
+  {
+   "nome": "Rodízio das estações",
+   "min": 28,
+   "texto": "Cada grupo passa 7 minutos em cada estação e responde na folha. Estação 1: quantas vezes o suco de limão (pH 2) tem mais íons de hidrogênio que a água pura (pH 7)? Resposta: 10^5 = 100.000 vezes. Estação 2: um som de 70 dB tem quantas vezes a intensidade de um de 50 dB? Como a diferença é 20 dB, a razão é 10^2 = 100. Estação 3: comparando terremotos de magnitude 6 e 4, quantas vezes maior é a amplitude e quantas vezes mais energia? Amplitude 10^2 = 100 vezes; energia cerca de 32 x 32, ou seja, perto de 1.000 vezes. Estação 4: marcar numa fita de 1 m os números 1, 10, 100 e 1.000 a cada 25 cm e, usando a calculadora, posicionar 2 (log 2 é cerca de 0,30, então 7,5 cm depois do 1) e 500 (log 500 é cerca de 2,70, ou seja, 67,5 cm)."
+  },
+  {
+   "nome": "Plenária das razões",
+   "min": 8,
+   "texto": "Cada grupo corrige uma estação no quadro. Insista na regra comum às três: quando a escala é logarítmica, subtrair os valores da escala corresponde a dividir as grandezas. Pergunte por que a notícia de um terremoto \"só um ponto maior\" pode esconder uma destruição muito maior, e por que o aumento de 10 dB no fone de ouvido não é \"um pouquinho\" mais de som."
+  },
+  {
+   "nome": "Exposição das réguas",
+   "min": 4,
+   "texto": "Os grupos colam as réguas logarítmicas no quadro, lado a lado. Compare: os números ficam mais apertados perto do 10, do 100 e do 1.000. Pergunte onde ficaria o 5 e peça que estimem antes de conferir na calculadora (log 5 é cerca de 0,70)."
+  },
+  {
+   "nome": "Bilhete de saída",
+   "min": 3,
+   "texto": "Cada aluno responde: \"Um som de 90 dB tem quantas vezes a intensidade de um de 60 dB?\" (resposta: 1.000 vezes). Recolha na saída para ver quem precisa de reforço."
+  }
+ ],
+ "avaliacao": "Na folha de respostas, considere as quatro estações corretas quando o grupo usa a diferença dos valores da escala como expoente de 10. No bilhete de saída, a resposta 1.000 vezes com a conta 10^3 indica que o aluno entendeu a relação.",
+ "adaptacao": "Para estudantes com baixa visão, faça a régua logarítmica com marcas em relevo (cola quente ou barbante). Quem tem dificuldade com potências pode usar uma tabela pronta de potências de 10. Sem calculadora científica, use o celular em modo científico ou forneça os valores de log 2 e log 5.",
+ "casa": "Pesquisar o nível sonoro aproximado de três situações do dia a dia (sala de aula, ônibus, fone no volume máximo) e calcular quantas vezes a maior intensidade é maior que a menor.",
+ "desenhos": {
+  "pl11-mat-05-reguas": "<svg viewBox=\"0 0 500 286\"><rect x=\"2\" y=\"2\" width=\"496\" height=\"282\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"250\" y=\"24\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Régua comum x régua logarítmica</text><text x=\"30\" y=\"52\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" font-weight=\"bold\">Linear: cada passo SOMA 100</text><rect x=\"30\" y=\"60\" width=\"440\" height=\"26\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M48 60v10 M88 60v10 M128 60v10 M168 60v10 M208 60v10 M248 60v10 M288 60v10 M328 60v10 M368 60v10 M408 60v10 M448 60v10\" stroke=\"#16213f\" stroke-width=\"2\"/><text font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\"><tspan x=\"48\" y=\"82\">0</tspan><tspan x=\"128\" y=\"82\">200</tspan><tspan x=\"208\" y=\"82\">400</tspan><tspan x=\"288\" y=\"82\">600</tspan><tspan x=\"368\" y=\"82\">800</tspan><tspan x=\"448\" y=\"82\">1000</tspan></text><text x=\"30\" y=\"116\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" font-weight=\"bold\">Logarítmica: cada passo MULTIPLICA por 10</text><rect x=\"30\" y=\"124\" width=\"440\" height=\"26\" rx=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"52\" y1=\"124\" x2=\"52\" y2=\"134\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"52\" y=\"146\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">1</text><line x1=\"128\" y1=\"124\" x2=\"128\" y2=\"134\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"128\" y=\"146\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">10</text><line x1=\"204\" y1=\"124\" x2=\"204\" y2=\"134\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"204\" y=\"146\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">100</text><line x1=\"280\" y1=\"124\" x2=\"280\" y2=\"134\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"280\" y=\"146\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">1.000</text><line x1=\"356\" y1=\"124\" x2=\"356\" y2=\"134\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"356\" y=\"146\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">10.000</text><line x1=\"432\" y1=\"124\" x2=\"432\" y2=\"134\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"432\" y=\"146\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">100.000</text><text x=\"250\" y=\"180\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">Na escala log, a posição é o expoente:</text><text x=\"250\" y=\"198\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">log 1 = 0, log 10 = 1, log 100 = 2, log 1.000 = 3</text><rect x=\"30\" y=\"212\" width=\"140\" height=\"62\" rx=\"10\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"100\" y=\"230\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">pH</text><text x=\"100\" y=\"248\" font-family=\"Arial\" font-size=\"10\" fill=\"#16213f\" text-anchor=\"middle\">pH 2: 100.000 vezes</text><text x=\"100\" y=\"264\" font-family=\"Arial\" font-size=\"10\" fill=\"#16213f\" text-anchor=\"middle\">mais ácido que pH 7</text><rect x=\"180\" y=\"212\" width=\"140\" height=\"62\" rx=\"10\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"250\" y=\"230\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Decibéis</text><text x=\"250\" y=\"248\" font-family=\"Arial\" font-size=\"10\" fill=\"#16213f\" text-anchor=\"middle\">+10 dB = intensidade</text><text x=\"250\" y=\"264\" font-family=\"Arial\" font-size=\"10\" fill=\"#16213f\" text-anchor=\"middle\">x 10</text><rect x=\"330\" y=\"212\" width=\"140\" height=\"62\" rx=\"10\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"400\" y=\"230\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Richter</text><text x=\"400\" y=\"248\" font-family=\"Arial\" font-size=\"10\" fill=\"#16213f\" text-anchor=\"middle\">+1 grau = amplitude</text><text x=\"400\" y=\"264\" font-family=\"Arial\" font-size=\"10\" fill=\"#16213f\" text-anchor=\"middle\">x 10</text></svg>"
+ }
+}

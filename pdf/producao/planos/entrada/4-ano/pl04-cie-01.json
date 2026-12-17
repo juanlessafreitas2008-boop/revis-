@@ -1,0 +1,59 @@
+{
+ "id": "pl04-cie-01",
+ "serie": "4º ano",
+ "materia": "Ciências",
+ "titulo": "Teia de barbante: quem depende de quem na natureza",
+ "bncc": [
+  "EF04CI04",
+  "EF04CI05"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Jogo",
+ "objetivos": [
+  "Construir cadeias alimentares simples identificando produtores, consumidores e decompositores",
+  "Reconhecer o Sol como a fonte primária de energia das cadeias alimentares",
+  "Diferenciar o ciclo da matéria, que volta ao solo, do fluxo de energia, que segue num sentido só"
+ ],
+ "materiais": [
+  "Um rolo de barbante",
+  "Crachás de papel com o nome e o desenho de um ser vivo ou do Sol (um por aluno)",
+  "Fita adesiva",
+  "Cartaz com a cadeia do desenho"
+ ],
+ "preparo": "Faça os crachás: Sol, capim, milho, árvore frutífera, gafanhoto, lagarta, rato, preá, passarinho, sapo, cobra, gavião, coruja, minhoca, fungos e bactérias (repita alguns para ter um por aluno). Arraste as mesas para abrir uma roda no meio da sala ou leve a turma para o pátio.",
+ "etapas": [
+  {
+   "nome": "Quem come quem?",
+   "min": 7,
+   "texto": "Pergunte: o que o sapo come? E quem come o sapo? E a planta, come o quê? Deixe surgir a ideia de que a planta não come outro ser vivo: ela produz o próprio alimento usando a luz do Sol, a água e o gás carbônico do ar. Por isso as plantas são chamadas de produtoras, e os animais, de consumidores."
+  },
+  {
+   "nome": "A cadeia no quadro",
+   "min": 8,
+   "texto": "Mostre o desenho e leia a cadeia com a turma: o Sol ilumina o capim, o capim serve de alimento para o gafanhoto, que serve de alimento para o sapo, que serve para a cobra, que serve para o gavião. Insista no sentido da seta: ela aponta para quem come, mostrando por onde a energia passa. Apresente os decompositores: fungos e bactérias transformam restos de plantas e animais em nutrientes do solo.",
+   "fig": "pl04-cie-01-cadeia",
+   "legenda": "Cadeia alimentar com o Sol como fonte de energia e os decompositores devolvendo a matéria ao solo."
+  },
+  {
+   "nome": "Teia de barbante",
+   "min": 20,
+   "texto": "Os alunos ficam em roda com os crachás. Quem é o Sol segura a ponta do barbante e passa o rolo para um produtor, dizendo \"eu dou energia para você\". O produtor passa para quem se alimenta dele, explicando a ligação (\"o milho serve de alimento para o rato\"), e assim por diante, sempre com ligações verdadeiras. Quando chegar a um consumidor do topo, o rolo vai para fungos e bactérias, que passam para um produtor (\"devolvo nutrientes ao solo para você\"). No fim, a turma segura uma teia cheia de fios. Rodada da surpresa: o gafanhoto solta o barbante. Quem sentiu o fio afrouxar? Discuta o que aconteceria com os sapos e com o capim se os gafanhotos sumissem."
+  },
+  {
+   "nome": "Matéria volta, energia segue",
+   "min": 10,
+   "texto": "Ainda na roda, pergunte: o barbante que saiu do Sol voltou para o Sol? (não). E o fio dos decompositores, para onde foi? (para as plantas, de novo). Conclua com a turma: a energia entra pelo Sol e passa de um ser para outro num sentido só; a cada passagem, parte dela é usada pelo próprio ser para viver e não segue adiante. Já a matéria dos restos volta ao solo e é usada de novo pelas plantas, num ciclo. Escreva as duas frases no quadro."
+  },
+  {
+   "nome": "Minha cadeia",
+   "min": 5,
+   "texto": "Cada aluno desenha no caderno uma cadeia com pelo menos 4 seres que apareceram na teia, começando pelo Sol, com setas no sentido certo, e indica produtor, consumidores e decompositores."
+  }
+ ],
+ "avaliacao": "Recolha a cadeia desenhada. Critérios: começa pelo Sol e por um produtor, setas apontando para quem come, pelo menos dois consumidores, decompositores incluídos, e uma frase que diferencie a energia (sentido único) da matéria (volta ao solo).",
+ "adaptacao": "Para estudantes com deficiência visual, use crachás com textura e diga o nome de quem recebe o barbante em voz alta. Estudantes cadeirantes participam da roda normalmente, com o barbante passado à altura da mão. Em turma muito grande, faça duas teias ao mesmo tempo, uma de campo e uma de mata.",
+ "casa": "Observar no quintal, na praça ou numa planta de vaso um ser vivo comendo outro (formiga levando folha, passarinho comendo fruta) e desenhar a cadeia alimentar de que ele faz parte.",
+ "desenhos": {
+  "pl04-cie-01-cadeia": "<svg viewBox=\"0 0 362 220\"><rect x=\"2\" y=\"2\" width=\"358\" height=\"216\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"181\" y=\"22\" font-family=\"Arial\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">Energia vem do Sol, matéria volta ao solo</text><text x=\"181\" y=\"40\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">a seta quer dizer: serve de alimento para</text><circle cx=\"30\" cy=\"81\" r=\"18\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"30\" y=\"85\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">Sol</text><path d=\"M50 81 h5 m-5 -4 l5 4 l-5 4\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"3\"/><text x=\"85\" y=\"58\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">produtor</text><path d=\"M120 60 v-6 h230 v6\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"1.5\"/><rect x=\"198\" y=\"47\" width=\"78\" height=\"12\" fill=\"#fff8ef\"/><text x=\"237\" y=\"57\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">consumidores</text><rect x=\"58\" y=\"64\" width=\"54\" height=\"34\" rx=\"9\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"85\" y=\"85\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">capim</text><rect x=\"118\" y=\"64\" width=\"54\" height=\"34\" rx=\"9\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"145\" y=\"85\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">gafanhoto</text><path d=\"M112 81 h5 m-5 -4 l5 4 l-5 4\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"178\" y=\"64\" width=\"54\" height=\"34\" rx=\"9\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"205\" y=\"85\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">sapo</text><path d=\"M172 81 h5 m-5 -4 l5 4 l-5 4\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"238\" y=\"64\" width=\"54\" height=\"34\" rx=\"9\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"265\" y=\"85\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">cobra</text><path d=\"M232 81 h5 m-5 -4 l5 4 l-5 4\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"298\" y=\"64\" width=\"54\" height=\"34\" rx=\"9\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"325\" y=\"85\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">gavião</text><path d=\"M292 81 h5 m-5 -4 l5 4 l-5 4\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"120\" y=\"140\" width=\"150\" height=\"32\" rx=\"10\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"195\" y=\"160\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">fungos e bactérias</text><path d=\"M325 100 q5 56 -55 56\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><path d=\"M120 156 q-35 0 -35 -54\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><path d=\"M80 108 l5 -7 l5 7\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"20\" y=\"184\" width=\"322\" height=\"26\" rx=\"10\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"181\" y=\"201\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">Os restos viram nutrientes que o capim usa de novo.</text></svg>"
+ }
+}

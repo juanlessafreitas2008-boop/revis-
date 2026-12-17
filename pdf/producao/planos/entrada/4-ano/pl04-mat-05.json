@@ -1,0 +1,60 @@
+{
+ "id": "pl04-mat-05",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "titulo": "Canteiros de giz no pátio: mesma área, outro contorno",
+ "bncc": [
+  "EF04MA21",
+  "EF04MA20"
+ ],
+ "duracao": "100 min",
+ "dinamica": "Ao ar livre",
+ "objetivos": [
+  "Medir a área de figuras pela contagem de quadradinhos e de metades de quadradinho",
+  "Perceber que figuras de formatos diferentes podem ter a mesma área",
+  "Medir perímetros com barbante e fita métrica e comparar com a área"
+ ],
+ "materiais": [
+  "Giz de várias cores",
+  "Um barbante de 50 cm por equipe, para servir de molde do lado do quadradinho",
+  "Barbante comprido e fita métrica ou trena",
+  "Folha de malha quadriculada por aluno",
+  "Prancheta ou caderno de capa dura para registrar no pátio"
+ ],
+ "preparo": "Escolha um trecho liso do pátio ou da quadra. Se o piso tiver lajotas quadradas, elas podem servir de malha pronta; se não, desenhe antes, com giz, uma malha de quadrados de 50 cm por 50 cm para cada equipe (cerca de 8 por 5 quadrados). Separe a turma em 5 equipes e combine as regras de segurança do pátio.",
+ "etapas": [
+  {
+   "nome": "O problema da horta",
+   "min": 10,
+   "texto": "Ainda na sala, conte: a escola tem terra para cobrir exatamente 12 quadradinhos de canteiro, cada um com 50 cm de lado. A cerca será feita com barbante em volta. Pergunte: todo canteiro com 12 quadradinhos vai gastar a mesma quantidade de cerca? Anote os palpites no quadro e explique a diferença entre área (o que fica dentro, contado em quadradinhos) e perímetro (o contorno, medido em comprimento)."
+  },
+  {
+   "nome": "Canteiros de giz",
+   "min": 30,
+   "texto": "No pátio, cada equipe desenha na sua malha, com giz, pelo menos 3 canteiros diferentes, todos com 12 quadradinhos, e pinta cada um de uma cor. Vale retângulo comprido, retângulo mais gordinho, formato de L, escada. Depois de cada canteiro, a equipe confere a área contando os quadradinhos um a um e marcando com um risquinho. Circule perguntando: se eu tirar um quadradinho daqui e colocar ali, a área muda?"
+  },
+  {
+   "nome": "Medindo a cerca",
+   "min": 25,
+   "texto": "Agora cada equipe mede o perímetro de seus canteiros de dois jeitos. Primeiro, contando os lados de quadradinho do contorno. Depois, com o barbante comprido: contornam o canteiro, esticam o barbante e medem com a fita métrica. Exemplos do desenho: o canteiro A (2 por 6) tem 16 lados, que dão 8 metros de cerca; o B (3 por 4) tem 14 lados, 7 metros; o C, em L, tem 22 lados, 11 metros. A equipe registra na prancheta: área, lados contados e metros medidos.",
+   "fig": "pl04-mat-05-canteiros",
+   "legenda": "Quatro canteiros na malha: A, B e C têm a mesma área e perímetros diferentes; D tem metades de quadradinho."
+  },
+  {
+   "nome": "Metades contam",
+   "min": 15,
+   "texto": "Desenhe com giz o canteiro triangular D do desenho, cortando quadradinhos pela diagonal. Pergunte: como contar a área se há pedaços? Os alunos contam 6 quadradinhos inteiros e 4 metades; duas metades formam 1 quadradinho, então 4 metades são 2, e a área é 6 + 2 = 8. Cada equipe desenha um canteiro com metades e calcula a área do mesmo jeito."
+  },
+  {
+   "nome": "Qual canteiro gasta menos cerca?",
+   "min": 20,
+   "texto": "De volta à sala, monte no quadro uma tabela com os canteiros de todas as equipes (área e perímetro). A turma procura o que gasta menos cerca e o que gasta mais. Concluam juntos: com a mesma área, o canteiro mais parecido com um quadrado gasta menos cerca, e o mais comprido e fino gasta mais (1 por 12 gastaria 26 lados, 13 metros). Cada aluno copia, na sua malha, o canteiro de que mais gostou e escreve sua área e seu perímetro."
+  }
+ ],
+ "avaliacao": "Recolha a malha individual e o registro da equipe. Critério: áreas contadas corretamente, inclusive com metades; perímetro contado em lados de quadradinho e medido em metros com coerência (cada lado vale 50 cm); frase explicando que formatos diferentes podem ter a mesma área.",
+ "adaptacao": "Estudantes com mobilidade reduzida podem ser os registradores da equipe ou desenhar com giz preso a um cabo de vassoura. Para estudantes com deficiência visual, faça a malha também com barbante colado ou fita no chão, para contar pelo tato. Em dia de chuva, faça a atividade na sala com malha de papel e barbante pequeno, usando 1 cm de lado.",
+ "casa": "Desenhar na malha quadriculada duas figuras diferentes com área 10 quadradinhos e escrever o perímetro de cada uma.",
+ "desenhos": {
+  "pl04-mat-05-canteiros": "<svg viewBox=\"0 0 300 260\"><rect x=\"2\" y=\"2\" width=\"296\" height=\"256\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"150\" y=\"26\" font-family=\"Arial\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">Mesma área, contornos diferentes</text><rect x=\"24\" y=\"38\" width=\"18\" height=\"18\" fill=\"#94dbe3\"/><rect x=\"42\" y=\"38\" width=\"18\" height=\"18\" fill=\"#94dbe3\"/><rect x=\"60\" y=\"38\" width=\"18\" height=\"18\" fill=\"#94dbe3\"/><rect x=\"78\" y=\"38\" width=\"18\" height=\"18\" fill=\"#94dbe3\"/><rect x=\"96\" y=\"38\" width=\"18\" height=\"18\" fill=\"#94dbe3\"/><rect x=\"114\" y=\"38\" width=\"18\" height=\"18\" fill=\"#94dbe3\"/><rect x=\"24\" y=\"56\" width=\"18\" height=\"18\" fill=\"#94dbe3\"/><rect x=\"42\" y=\"56\" width=\"18\" height=\"18\" fill=\"#94dbe3\"/><rect x=\"60\" y=\"56\" width=\"18\" height=\"18\" fill=\"#94dbe3\"/><rect x=\"78\" y=\"56\" width=\"18\" height=\"18\" fill=\"#94dbe3\"/><rect x=\"96\" y=\"56\" width=\"18\" height=\"18\" fill=\"#94dbe3\"/><rect x=\"114\" y=\"56\" width=\"18\" height=\"18\" fill=\"#94dbe3\"/><rect x=\"150\" y=\"38\" width=\"18\" height=\"18\" fill=\"#a8e0a0\"/><rect x=\"168\" y=\"38\" width=\"18\" height=\"18\" fill=\"#a8e0a0\"/><rect x=\"186\" y=\"38\" width=\"18\" height=\"18\" fill=\"#a8e0a0\"/><rect x=\"204\" y=\"38\" width=\"18\" height=\"18\" fill=\"#a8e0a0\"/><rect x=\"150\" y=\"56\" width=\"18\" height=\"18\" fill=\"#a8e0a0\"/><rect x=\"168\" y=\"56\" width=\"18\" height=\"18\" fill=\"#a8e0a0\"/><rect x=\"186\" y=\"56\" width=\"18\" height=\"18\" fill=\"#a8e0a0\"/><rect x=\"204\" y=\"56\" width=\"18\" height=\"18\" fill=\"#a8e0a0\"/><rect x=\"150\" y=\"74\" width=\"18\" height=\"18\" fill=\"#a8e0a0\"/><rect x=\"168\" y=\"74\" width=\"18\" height=\"18\" fill=\"#a8e0a0\"/><rect x=\"186\" y=\"74\" width=\"18\" height=\"18\" fill=\"#a8e0a0\"/><rect x=\"204\" y=\"74\" width=\"18\" height=\"18\" fill=\"#a8e0a0\"/><rect x=\"24\" y=\"110\" width=\"18\" height=\"18\" fill=\"#f6c86e\"/><rect x=\"42\" y=\"110\" width=\"18\" height=\"18\" fill=\"#f6c86e\"/><rect x=\"24\" y=\"128\" width=\"18\" height=\"18\" fill=\"#f6c86e\"/><rect x=\"42\" y=\"128\" width=\"18\" height=\"18\" fill=\"#f6c86e\"/><rect x=\"24\" y=\"146\" width=\"18\" height=\"18\" fill=\"#f6c86e\"/><rect x=\"42\" y=\"146\" width=\"18\" height=\"18\" fill=\"#f6c86e\"/><rect x=\"60\" y=\"146\" width=\"18\" height=\"18\" fill=\"#f6c86e\"/><rect x=\"78\" y=\"146\" width=\"18\" height=\"18\" fill=\"#f6c86e\"/><rect x=\"96\" y=\"146\" width=\"18\" height=\"18\" fill=\"#f6c86e\"/><rect x=\"114\" y=\"146\" width=\"18\" height=\"18\" fill=\"#f6c86e\"/><rect x=\"132\" y=\"146\" width=\"18\" height=\"18\" fill=\"#f6c86e\"/><rect x=\"150\" y=\"146\" width=\"18\" height=\"18\" fill=\"#f6c86e\"/><polygon points=\"204,92 204,164 276,164\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><g stroke=\"#16213f\" stroke-width=\"0.8\" opacity=\"0.5\"><line x1=\"24\" y1=\"38\" x2=\"24\" y2=\"164\"/><line x1=\"42\" y1=\"38\" x2=\"42\" y2=\"164\"/><line x1=\"60\" y1=\"38\" x2=\"60\" y2=\"164\"/><line x1=\"78\" y1=\"38\" x2=\"78\" y2=\"164\"/><line x1=\"96\" y1=\"38\" x2=\"96\" y2=\"164\"/><line x1=\"114\" y1=\"38\" x2=\"114\" y2=\"164\"/><line x1=\"132\" y1=\"38\" x2=\"132\" y2=\"164\"/><line x1=\"150\" y1=\"38\" x2=\"150\" y2=\"164\"/><line x1=\"168\" y1=\"38\" x2=\"168\" y2=\"164\"/><line x1=\"186\" y1=\"38\" x2=\"186\" y2=\"164\"/><line x1=\"204\" y1=\"38\" x2=\"204\" y2=\"164\"/><line x1=\"222\" y1=\"38\" x2=\"222\" y2=\"164\"/><line x1=\"240\" y1=\"38\" x2=\"240\" y2=\"164\"/><line x1=\"258\" y1=\"38\" x2=\"258\" y2=\"164\"/><line x1=\"276\" y1=\"38\" x2=\"276\" y2=\"164\"/><line x1=\"24\" y1=\"38\" x2=\"276\" y2=\"38\"/><line x1=\"24\" y1=\"56\" x2=\"276\" y2=\"56\"/><line x1=\"24\" y1=\"74\" x2=\"276\" y2=\"74\"/><line x1=\"24\" y1=\"92\" x2=\"276\" y2=\"92\"/><line x1=\"24\" y1=\"110\" x2=\"276\" y2=\"110\"/><line x1=\"24\" y1=\"128\" x2=\"276\" y2=\"128\"/><line x1=\"24\" y1=\"146\" x2=\"276\" y2=\"146\"/><line x1=\"24\" y1=\"164\" x2=\"276\" y2=\"164\"/></g><rect x=\"24\" y=\"38\" width=\"108\" height=\"36\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"150\" y=\"38\" width=\"72\" height=\"54\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"24,110 60,110 60,146 168,146 168,164 24,164\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"78\" y=\"61\" font-family=\"Arial\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">A</text><text x=\"186\" y=\"70\" font-family=\"Arial\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">B</text><text x=\"42\" y=\"142\" font-family=\"Arial\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">C</text><text x=\"225\" y=\"154\" font-family=\"Arial\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">D</text><text x=\"24\" y=\"184\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">A: área 12, perímetro 16</text><text x=\"24\" y=\"199\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">B: área 12, perímetro 14</text><text x=\"24\" y=\"214\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">C: área 12, perímetro 22</text><text x=\"24\" y=\"229\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">D: 6 inteiros + 4 metades = 8</text><text x=\"150\" y=\"248\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">Medidas em quadradinhos e em lados de quadradinho.</text></svg>"
+ }
+}

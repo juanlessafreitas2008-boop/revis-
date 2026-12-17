@@ -29,7 +29,7 @@ Versões travadas: vite 8.3.3, gsap 3.15.0, @fontsource-variable/archivo 5.3.0, 
 | `src/motion/*.js` | `grao` (ruído), `letras` (nome letra a letra + ajuste), `ilha`, `nuvens` (deriva em loop pelos atributos), `hud`, `entrada` (tabela `ENTRADA`), `palco` (parallax + saída, tabela `SAIDA`), `nav` |
 | `public/img/` | `ilha-escola.webp` (1261×1323, recorte transparente) e as nuvens `nuvem-1..7` (sem a 5) |
 | `public/app/index.html` | **app inteiro** (família, criança com PIN, professor), sem build: edite direto |
-| `public/app/biblioteca.json` | novidades da BNCC + aulas prontas (carrega só ao abrir a aba) |
+| `public/app/biblioteca.json` | novidades da BNCC + resumo das aulas prontas (carrega só ao abrir a aba); a aula completa fica em `aulas/<série>-<matéria>.json` e baixa ao abrir. Planos novos (dinâmicos, com desenhos): `pdf/producao/planos/` (guia PLANOS-LEIA.md, `validar_planos.py`, `montar_planos.py`, depois `montar_pacotes.py`) |
 | `public/app/bncc.json` | **BNCC completa**: 1.617 habilidades oficiais (EF, EM e Computação), formato `{c, s:[séries], m:[matérias], d, u, o}`. Gerada a partir de **bncc-dados** (bncc.dev, mantido pela Profy, CC BY 4.0: dar o crédito, já está em Configurações do app) |
 | `public/app/apostilas/*.json` | apostilas da biblioteca (PDF pelo tipo `"apostila"` do modelo: estilo **editorial misto** na personalizada) |
 | `public/app/pdf/modelo.js` | **modelo único dos PDFs** (revisão, plano de aula, material do professor), versões *personalizada* (colagem: papel, jornal, estrelas, ondas e a Nuvi) e *simples* (família: papel branco com a Nuvi; professor: ABNT). Divide as páginas sozinho. Texturas: `papel.jpg`, `jornal.jpg` (carregam só ao gerar) |

@@ -1,0 +1,64 @@
+{
+ "id": "pl08-cie-01",
+ "serie": "8º ano",
+ "materia": "Ciências",
+ "titulo": "Detetives do consumo: qual aparelho pesa mais na conta de luz?",
+ "bncc": [
+  "EF08CI04",
+  "EF08CI03",
+  "EF08CI05"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Investigação",
+ "objetivos": [
+  "Calcular o consumo mensal de aparelhos em kWh a partir da potência e do tempo de uso",
+  "Classificar aparelhos elétricos pela transformação de energia que realizam",
+  "Identificar os aparelhos que mais pesam no consumo e propor hábitos de economia"
+ ],
+ "materiais": [
+  "Fichas de pista: uma por aparelho, com potência em watts e tempo de uso da família de exemplo",
+  "Calculadora ou celular",
+  "Uma conta de luz antiga (sem nome e endereço, ou com eles cobertos)",
+  "Papel quadriculado para o gráfico",
+  "Etiquetas de cores para a classificação"
+ ],
+ "preparo": "Monte as fichas da \"Família de exemplo\", deixando claro que as potências são valores comuns em aparelhos, mas que cada aparelho real traz a sua na plaqueta: chuveiro de 5500 W ligado 40 minutos por dia (soma de todos os banhos); TV de 100 W por 4 horas por dia; 4 lâmpadas LED de 9 W por 5 horas por dia; ventilador de 60 W por 8 horas por dia; ferro de 1000 W por 4 horas no mês; carregador de celular de 10 W por 3 horas por dia. Peça, na aula anterior, que os alunos olhem a plaqueta de um aparelho de casa e anotem a potência.",
+ "etapas": [
+  {
+   "nome": "O caso da conta alta",
+   "min": 7,
+   "texto": "Mostre a conta de luz antiga, com os dados pessoais cobertos, e aponte onde aparece o consumo em kWh. Apresente o caso: \"A família de exemplo levou um susto com a conta. Quem é o vilão?\". Ouça palpites (geladeira, TV, celular). Explique a unidade: 1 kWh é a energia gasta por um aparelho de 1000 W ligado durante 1 hora. Escreva a fórmula: consumo em kWh = potência em W × horas por dia × número de dias ÷ 1000."
+  },
+  {
+   "nome": "Investigação nas fichas",
+   "min": 15,
+   "texto": "Cada grupo recebe duas fichas e calcula o consumo em 30 dias. Exemplos para conferir: chuveiro, 5500 × 2/3 de hora × 30 ÷ 1000 = 110 kWh; TV, 100 × 4 × 30 ÷ 1000 = 12 kWh; lâmpadas, 4 × 9 × 5 × 30 ÷ 1000 = 5,4 kWh; ventilador, 60 × 8 × 30 ÷ 1000 = 14,4 kWh; ferro, 1000 × 4 ÷ 1000 = 4 kWh no mês; carregador, 10 × 3 × 30 ÷ 1000 = 0,9 kWh. Cuidado com o tempo do chuveiro: 40 minutos são 2/3 de hora. Os grupos escrevem o resultado no quadro, e a turma soma: 146,7 kWh no mês. Pergunte: quem acertou o vilão?",
+   "fig": "pl08-cie-01-grafico",
+   "legenda": "Consumo mensal dos aparelhos da família de exemplo: o chuveiro sozinho responde por cerca de 75% do total."
+  },
+  {
+   "nome": "Para onde vai a energia?",
+   "min": 10,
+   "texto": "Mostre o esquema das transformações. Cada grupo cola etiquetas coloridas nas fichas: vermelho para energia elétrica que vira térmica, azul para mecânica (movimento), roxo para sonora e verde para luminosa. Discuta os casos com mais de uma: a TV produz luz e som (e um pouco de calor); a lâmpada produz luz e também calor. Pergunte: por que os aparelhos que esquentam, como chuveiro e ferro, costumam ter potências tão altas?",
+   "fig": "pl08-cie-01-transforma",
+   "legenda": "A energia elétrica se transforma em térmica, mecânica, sonora ou luminosa, conforme o aparelho."
+  },
+  {
+   "nome": "Plano de economia",
+   "min": 12,
+   "texto": "Desafio: reduzir o consumo da família de exemplo sem deixar ninguém sem banho. Os grupos testam cenários com a fórmula. Se o tempo total de chuveiro cair de 40 para 20 minutos por dia, o consumo dele cai de 110 para 55 kWh, uma economia de 55 kWh; com uma tarifa de exemplo de R$ 0,80 por kWh, são R$ 44 a menos por mês. Compare também 4 lâmpadas incandescentes de 60 W (36 kWh no mês) com as 4 LED de 9 W (5,4 kWh). Cada grupo escreve três ações para a família e uma para a escola, como desligar luzes e ventiladores de salas vazias."
+  },
+  {
+   "nome": "Relatório do detetive",
+   "min": 6,
+   "texto": "Cada grupo lê o seu \"relatório do detetive\" em uma frase: quem é o vilão, quanto consome e qual a ação mais eficiente. A professora reúne as ações para a escola num cartaz que pode ser levado à direção. Retome os palpites iniciais e pergunte por que o celular, que fica tanto tempo na mão, consome tão pouco."
+  }
+ ],
+ "avaliacao": "Cálculos do grupo corretos (com atenção à conversão de minutos em horas), classificação das transformações de energia e plano de economia com pelo menos uma ação baseada em número calculado. Individualmente, peça que o aluno calcule o consumo de um aparelho novo, como um secador de 1200 W usado 15 minutos por dia (1200 × 0,25 × 30 ÷ 1000 = 9 kWh).",
+ "adaptacao": "Para estudantes com dificuldade em cálculo, entregue a fórmula em tabela com espaços para preencher e permita calculadora. Estudantes com deficiência visual podem trabalhar com fichas em letra ampliada e um colega leitor. Sem conta de luz disponível, desenhe no quadro o campo de consumo com um número de exemplo.",
+ "casa": "Ler a potência de dois aparelhos de casa na plaqueta ou no manual, estimar com a família o tempo de uso por dia e calcular o consumo mensal de cada um.",
+ "desenhos": {
+  "pl08-cie-01-grafico": "<svg viewBox=\"0 0 380 238\"><rect x=\"2\" y=\"2\" width=\"376\" height=\"234\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/>\n<text x=\"16\" y=\"22\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#16213f\">Família de exemplo: kWh por mês (30 dias)</text>\n<g font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\"><text x=\"86\" y=\"46\" text-anchor=\"end\">chuveiro</text><rect x=\"92\" y=\"32\" width=\"220.0\" height=\"20\" rx=\"4\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"318.0\" y=\"46\">110,0</text><text x=\"86\" y=\"72\" text-anchor=\"end\">ventilador</text><rect x=\"92\" y=\"58\" width=\"28.8\" height=\"20\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"126.8\" y=\"72\">14,4</text><text x=\"86\" y=\"98\" text-anchor=\"end\">TV</text><rect x=\"92\" y=\"84\" width=\"24.0\" height=\"20\" rx=\"4\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"122.0\" y=\"98\">12,0</text><text x=\"86\" y=\"124\" text-anchor=\"end\">lâmpadas</text><rect x=\"92\" y=\"110\" width=\"10.8\" height=\"20\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"108.8\" y=\"124\">5,4</text><text x=\"86\" y=\"150\" text-anchor=\"end\">ferro</text><rect x=\"92\" y=\"136\" width=\"8.0\" height=\"20\" rx=\"4\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"106.0\" y=\"150\">4,0</text><text x=\"86\" y=\"176\" text-anchor=\"end\">carregador</text><rect x=\"92\" y=\"162\" width=\"3.0\" height=\"20\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"101.0\" y=\"176\">0,9</text>\n<text x=\"16\" y=\"206\">Total: 146,7 kWh. O chuveiro sozinho gasta 110 kWh (75%).</text>\n<text x=\"16\" y=\"224\" font-size=\"11\">kWh = potência (W) × horas por dia × dias ÷ 1000</text></g>\n</svg>",
+  "pl08-cie-01-transforma": "<svg viewBox=\"0 0 380 200\"><rect x=\"2\" y=\"2\" width=\"376\" height=\"196\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/>\n<rect x=\"135\" y=\"70\" width=\"110\" height=\"60\" rx=\"10\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/>\n<path d=\"M190 78 l-10 22 h12 l-8 22 l20 -28 h-12 l8 -16z\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/>\n<g font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">\n<text x=\"190\" y=\"146\">energia elétrica</text>\n<rect x=\"14\" y=\"14\" width=\"110\" height=\"60\" rx=\"10\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"69\" y=\"34\" font-weight=\"bold\">térmica</text><text x=\"69\" y=\"51\">chuveiro, ferro,</text><text x=\"69\" y=\"66\">sanduicheira</text>\n<rect x=\"256\" y=\"14\" width=\"110\" height=\"60\" rx=\"10\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"311\" y=\"34\" font-weight=\"bold\">mecânica</text><text x=\"311\" y=\"51\">ventilador,</text><text x=\"311\" y=\"66\">liquidificador</text>\n<rect x=\"14\" y=\"126\" width=\"110\" height=\"60\" rx=\"10\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"69\" y=\"146\" font-weight=\"bold\">sonora</text><text x=\"69\" y=\"163\">rádio, caixa</text><text x=\"69\" y=\"178\">de som, TV</text>\n<rect x=\"256\" y=\"126\" width=\"110\" height=\"60\" rx=\"10\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"311\" y=\"146\" font-weight=\"bold\">luminosa</text><text x=\"311\" y=\"163\">lâmpada,</text><text x=\"311\" y=\"178\">tela da TV</text>\n</g>\n<path d=\"M135 84 L126 62 M245 84 L254 62 M135 118 L126 138 M245 118 L254 138\" stroke=\"#16213f\" stroke-width=\"3\"/>\n</svg>"
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "id": "pl02-mat-07",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "titulo": "Mercadinho da turma: comprar, pagar e dar troco",
+ "bncc": [
+  "EF02MA20",
+  "EF02MA06"
+ ],
+ "duracao": "100 min",
+ "dinamica": "Dramatização",
+ "objetivos": [
+  "Reconhecer cédulas e moedas do real e estabelecer equivalências entre elas",
+  "Resolver situações de compra com adição e subtração, incluindo o troco",
+  "Representar papéis de vendedor e cliente com cuidado nas contas e respeito na conversa"
+ ],
+ "materiais": [
+  "Cédulas e moedas de papel feitas pela turma ou impressas (cédulas de 2, 5, 10 e 20 reais e moedas de 1 real)",
+  "Embalagens vazias limpas trazidas de casa (sem marca à mostra: cubra o rótulo com papel)",
+  "Etiquetas de preço",
+  "Caixinhas para ser o caixa de cada barraca",
+  "Folha de registro de compras por criança"
+ ],
+ "preparo": "Peça com antecedência embalagens vazias e limpas e cubra os rótulos com papel, escrevendo só o nome do produto (feijão, suco, sabonete). Prepare o dinheiro de papel: para cada cliente, uma carteira com 1 cédula de 10, 1 de 5, 2 de 2 e 1 moeda de 1 real, total de 20 reais. Os preços são de faz de conta, por exemplo: banana 3 reais, pão 1 real, feijão 7 reais, suco 4 reais, sabonete 2 reais. Monte 4 barracas com mesas.",
+ "etapas": [
+  {
+   "nome": "Conhecendo o dinheiro",
+   "min": 15,
+   "texto": "Mostre as cédulas e a moeda de papel e pergunte quais as crianças já viram. Organize no quadro do menor para o maior valor: moeda de 1 real, cédulas de 2, 5, 10 e 20 reais. Conte que no Brasil também existem moedas de centavos e cédulas de 50, 100 e 200 reais, que hoje ficam de fora da brincadeira. Peça que cada criança separe a própria carteira por valor e confira quanto tem: 10 + 5 + 2 + 2 + 1 = 20 reais."
+  },
+  {
+   "nome": "Jeitos de pagar 10 reais",
+   "min": 15,
+   "texto": "Mostre o desenho e pergunte: de quantos jeitos dá para pagar 10 reais? Com uma cédula de 10, com duas de 5, com cinco de 2, ou com uma de 5, uma de 2 e três moedas de 1. As crianças montam os jeitos com o dinheiro de papel em duplas e descobrem outros (duas de 2 e seis moedas de 1, por exemplo). Pergunte: e se eu tiver uma cédula de 10 e quiser trocar por cédulas de 2, quantas recebo?",
+   "fig": "pl02-mat-07-dinheiro",
+   "legenda": "Quatro jeitos de pagar 10 reais e a tabela de preços de faz de conta do mercadinho."
+  },
+  {
+   "nome": "Abrindo o mercadinho",
+   "min": 15,
+   "texto": "Divida os papéis: em cada barraca, um vendedor e um ajudante de caixa; os outros são clientes. Combine as falas: bom dia, quanto custa? Vou levar. Aqui está o dinheiro. Aqui está o seu troco, obrigado. Cada cliente recebe uma lista de compras com 2 produtos e a folha de registro, onde vai escrever o que comprou, quanto pagou e quanto recebeu de troco."
+  },
+  {
+   "nome": "Compra e venda",
+   "min": 35,
+   "texto": "Comece com uma cena de modelo feita pela professora: a cliente compra feijão (7 reais) e suco (4 reais), soma 11 reais, paga com uma cédula de 10 e uma de 2 e recebe 1 real de troco, porque 12 - 11 = 1. Depois as crianças dramatizam as compras. A cada 10 minutos, toque um sinal e troque os papéis, para que todos sejam vendedor e cliente. Circule perguntando: como você sabe que o troco está certo? Dá para pagar sem precisar de troco?"
+  },
+  {
+   "nome": "Fechando o caixa",
+   "min": 12,
+   "texto": "Cada barraca conta quanto dinheiro entrou, separando por valor, e escreve o total numa folha. Cada cliente confere na sua folha: quanto gastou e quanto sobrou na carteira. Escolha duas folhas para conferir no quadro com a turma: se começou com 20 e gastou 11, deveria ter 9 na carteira. A carteira confere?"
+  },
+  {
+   "nome": "Roda do mercadinho",
+   "min": 8,
+   "texto": "Converse sobre a experiência: qual foi a conta mais difícil? Alguém se enganou no troco? Como descobriu? Reforce que conferir o troco é um cuidado importante e que o vendedor e o cliente fazem a conta juntos. Guarde o dinheiro de papel para usar em outras aulas."
+  }
+ ],
+ "avaliacao": "Recolha as folhas de registro e verifique, em cada compra, se a soma dos preços e o troco estão corretos. Durante a dramatização, observe se a criança reconhece o valor de cada cédula e se consegue formar o mesmo valor de jeitos diferentes. Critério: acertar a soma e o troco em pelo menos 2 compras.",
+ "adaptacao": "Para estudantes com deficiência visual, faça as cédulas de papel em tamanhos diferentes e com uma marca em relevo para cada valor. Crianças que ainda têm dificuldade com contas podem usar uma folha com desenhos de tampinhas para contar. Em turma grande, aumente para 6 barracas e reduza a lista de compras para um produto na primeira rodada.",
+ "casa": "Olhar com alguém da família o preço de 3 produtos (no mercado, na feira ou num folheto) e desenhar com que cédulas e moedas daria para pagar cada um.",
+ "desenhos": {
+  "pl02-mat-07-dinheiro": "<svg viewBox=\"0 0 400 230\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"226\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"14\" y=\"28\" font-family=\"Arial\" font-size=\"14\" font-weight=\"bold\" fill=\"#16213f\">Jeitos de pagar 10 reais</text><rect x=\"20\" y=\"40\" width=\"40\" height=\"24\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"40\" y=\"57\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">10</text><text x=\"250\" y=\"57\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\">= 10 reais</text><rect x=\"20\" y=\"74\" width=\"40\" height=\"24\" rx=\"4\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"40\" y=\"91\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">5</text><rect x=\"64\" y=\"74\" width=\"40\" height=\"24\" rx=\"4\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"84\" y=\"91\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">5</text><text x=\"250\" y=\"91\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\">= 10 reais</text><rect x=\"20\" y=\"108\" width=\"40\" height=\"24\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"40\" y=\"125\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">2</text><rect x=\"64\" y=\"108\" width=\"40\" height=\"24\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"84\" y=\"125\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">2</text><rect x=\"108\" y=\"108\" width=\"40\" height=\"24\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"128\" y=\"125\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">2</text><rect x=\"152\" y=\"108\" width=\"40\" height=\"24\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"172\" y=\"125\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">2</text><rect x=\"196\" y=\"108\" width=\"40\" height=\"24\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"216\" y=\"125\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">2</text><text x=\"250\" y=\"125\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\">= 10 reais</text><rect x=\"20\" y=\"142\" width=\"40\" height=\"24\" rx=\"4\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"40\" y=\"159\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">5</text><rect x=\"64\" y=\"142\" width=\"40\" height=\"24\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"84\" y=\"159\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">2</text><circle cx=\"119\" cy=\"154\" r=\"11\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"119\" y=\"159\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">1</text><circle cx=\"143\" cy=\"154\" r=\"11\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"143\" y=\"159\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">1</text><circle cx=\"167\" cy=\"154\" r=\"11\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"167\" y=\"159\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">1</text><text x=\"250\" y=\"159\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\">= 10 reais</text><rect x=\"14\" y=\"182\" width=\"372\" height=\"36\" rx=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"52\" y=\"198\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">banana</text><text x=\"52\" y=\"213\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">R$ 3,00</text><text x=\"126\" y=\"198\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">pão</text><text x=\"126\" y=\"213\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">R$ 1,00</text><text x=\"200\" y=\"198\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">feijão</text><text x=\"200\" y=\"213\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">R$ 7,00</text><text x=\"274\" y=\"198\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">suco</text><text x=\"274\" y=\"213\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">R$ 4,00</text><text x=\"348\" y=\"198\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">sabonete</text><text x=\"348\" y=\"213\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">R$ 2,00</text></svg>"
+ }
+}

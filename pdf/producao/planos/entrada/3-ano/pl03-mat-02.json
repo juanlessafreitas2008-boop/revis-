@@ -1,0 +1,60 @@
+{
+ "id": "pl03-mat-02",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "titulo": "Jogo dos canteiros: multiplicar fileiras na horta",
+ "bncc": [
+  "EF03MA07",
+  "EF03MA03"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Jogo",
+ "objetivos": [
+  "Resolver problemas de multiplicação por 2, 3, 4, 5 e 10 usando a disposição retangular",
+  "Relacionar a multiplicação à adição de parcelas iguais",
+  "Perceber que girar o canteiro não muda o total (3 × 4 = 4 × 3)",
+  "Elaborar um problema de multiplicação a partir de um canteiro desenhado"
+ ],
+ "materiais": [
+  "Folha quadriculada com um quadro de 10 por 10 quadradinhos (a horta), uma por dupla",
+  "Um dado comum por dupla",
+  "Um dado de fileiras por dupla, feito de papel, com as faces 2, 3, 4, 5, 10 e 2",
+  "Lápis de cor de duas cores por dupla e 12 tampinhas para a demonstração"
+ ],
+ "preparo": "Desenhe e copie o quadro 10 por 10 (pode ser no caderno quadriculado, contornando 10 por 10). Monte os dados de fileiras com o molde de cubo de papel ou escreva os números em uma tampa de caixa com 6 setores e use um clipe como roleta. Separe as tampinhas para montar o primeiro canteiro na mesa da frente.",
+ "etapas": [
+  {
+   "nome": "A horta da escola",
+   "min": 8,
+   "texto": "Monte na mesa da frente 3 fileiras de 4 tampinhas e conte a história: a turma vai plantar alfaces num canteiro com 3 fileiras e 4 mudas em cada fileira. Quantas mudas precisa comprar? Deixe as crianças contarem como quiserem e registre as estratégias no quadro: contar um por um, contar de 4 em 4 (4, 8, 12), somar 4 + 4 + 4. Valorize a contagem por grupos, porque é ela que leva à multiplicação."
+  },
+  {
+   "nome": "Dois jeitos de escrever",
+   "min": 8,
+   "texto": "Escreva no quadro: 4 + 4 + 4 = 12 e 3 × 4 = 12, lendo: 3 vezes 4, ou seja, 3 fileiras de 4. Gire as tampinhas para formar 4 fileiras de 3 e pergunte: mudou a quantidade de mudas? Não, continuam 12. Registre 4 × 3 = 12 ao lado. Mostre o desenho dos dois canteiros e deixe a turma explicar com as próprias palavras por que o total é o mesmo.",
+   "fig": "pl03-mat-02-canteiros",
+   "legenda": "O mesmo canteiro de 12 mudas, em pé e deitado: 3 × 4 e 4 × 3 dão o mesmo total."
+  },
+  {
+   "nome": "Jogo dos canteiros",
+   "min": 22,
+   "texto": "Em duplas, cada jogador tem uma cor. Na sua vez, a criança joga os dois dados: o dado de fileiras diz quantas fileiras; o dado comum diz quantas mudas em cada fileira. Ela pinta na horta um retângulo com essas medidas, sem sobrepor canteiros já pintados, e escreve dentro a multiplicação e o total (por exemplo, 5 × 3 = 15). O colega confere contando por fileiras. Se o canteiro não couber em pé, pode ser pintado deitado. Se não couber de jeito nenhum, a vez passa. O jogo termina quando os dois passam a vez seguida ou o tempo acaba; vence quem pintou mais quadradinhos, somando os totais dos seus canteiros."
+  },
+  {
+   "nome": "Problemas da horta",
+   "min": 7,
+   "texto": "Cada dupla escolhe um canteiro que pintou e escreve um problema para outra dupla resolver, como: Na horta há 10 fileiras de 3 pés de cebolinha. Quantos pés há ao todo? (30). As duplas trocam os problemas, resolvem com desenho, adição ou multiplicação e devolvem para correção. A professora lê dois problemas em voz alta e pergunta à turma que conta resolve cada um."
+  },
+  {
+   "nome": "O que aprendemos",
+   "min": 5,
+   "texto": "Pergunte: qual foi o maior canteiro que alguém pintou? Com o dado de 10 e o 6, sai 10 × 6 = 60, que é o maior possível. Qual canteiro foi mais fácil de contar e por quê? Feche anotando no quadro a frase da turma: multiplicar é juntar grupos do mesmo tamanho, e o canteiro em pé ou deitado tem o mesmo total."
+  }
+ ],
+ "avaliacao": "Recolha a horta de cada dupla: confira se os retângulos pintados têm as medidas sorteadas e se a multiplicação escrita corresponde ao total. No problema criado, verifique se há grupos iguais e uma pergunta que se resolve por multiplicação.",
+ "adaptacao": "Crianças com dificuldade motora podem montar o canteiro com tampinhas ou blocos em vez de pintar. Para quem ainda não conta por grupos, permita contar fileira a fileira com o dedo, registrando a adição antes da multiplicação. Para deficiência visual, use uma placa de isopor com palitos espetados em fileiras. Sem dados, sorteie papeizinhos de dois saquinhos.",
+ "casa": "Procurar em casa ou na rua objetos arrumados em fileiras (ovos na caixa, azulejos, janelas de prédio), desenhar um deles e escrever a multiplicação que mostra o total.",
+ "desenhos": {
+  "pl03-mat-02-canteiros": "<svg viewBox=\"0 0 360 222\"><rect x=\"2\" y=\"2\" width=\"356\" height=\"218\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"180\" y=\"26\" font-family=\"Arial\" font-size=\"15\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Canteiros da horta</text><rect x=\"24\" y=\"44\" width=\"108\" height=\"84\" rx=\"8\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"42\" cy=\"62\" r=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"42\" y1=\"54\" x2=\"42\" y2=\"49\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"66\" cy=\"62\" r=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"66\" y1=\"54\" x2=\"66\" y2=\"49\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"62\" r=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"90\" y1=\"54\" x2=\"90\" y2=\"49\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"114\" cy=\"62\" r=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"114\" y1=\"54\" x2=\"114\" y2=\"49\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"42\" cy=\"86\" r=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"42\" y1=\"78\" x2=\"42\" y2=\"73\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"66\" cy=\"86\" r=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"66\" y1=\"78\" x2=\"66\" y2=\"73\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"86\" r=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"90\" y1=\"78\" x2=\"90\" y2=\"73\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"114\" cy=\"86\" r=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"114\" y1=\"78\" x2=\"114\" y2=\"73\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"42\" cy=\"110\" r=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"42\" y1=\"102\" x2=\"42\" y2=\"97\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"66\" cy=\"110\" r=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"66\" y1=\"102\" x2=\"66\" y2=\"97\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"110\" r=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"90\" y1=\"102\" x2=\"90\" y2=\"97\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"114\" cy=\"110\" r=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"114\" y1=\"102\" x2=\"114\" y2=\"97\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"78\" y=\"148\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">3 fileiras de 4</text><text x=\"78\" y=\"166\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">4 + 4 + 4 = 12</text><text x=\"78\" y=\"184\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">3 × 4 = 12</text><rect x=\"216\" y=\"44\" width=\"84\" height=\"108\" rx=\"8\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"234\" cy=\"62\" r=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"234\" y1=\"54\" x2=\"234\" y2=\"49\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"258\" cy=\"62\" r=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"258\" y1=\"54\" x2=\"258\" y2=\"49\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"282\" cy=\"62\" r=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"282\" y1=\"54\" x2=\"282\" y2=\"49\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"234\" cy=\"86\" r=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"234\" y1=\"78\" x2=\"234\" y2=\"73\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"258\" cy=\"86\" r=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"258\" y1=\"78\" x2=\"258\" y2=\"73\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"282\" cy=\"86\" r=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"282\" y1=\"78\" x2=\"282\" y2=\"73\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"234\" cy=\"110\" r=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"234\" y1=\"102\" x2=\"234\" y2=\"97\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"258\" cy=\"110\" r=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"258\" y1=\"102\" x2=\"258\" y2=\"97\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"282\" cy=\"110\" r=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"282\" y1=\"102\" x2=\"282\" y2=\"97\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"234\" cy=\"134\" r=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"234\" y1=\"126\" x2=\"234\" y2=\"121\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"258\" cy=\"134\" r=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"258\" y1=\"126\" x2=\"258\" y2=\"121\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"282\" cy=\"134\" r=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"282\" y1=\"126\" x2=\"282\" y2=\"121\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"258\" y=\"172\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">4 fileiras de 3</text><text x=\"258\" y=\"190\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">3 + 3 + 3 + 3 = 12</text><text x=\"258\" y=\"208\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">4 × 3 = 12</text><path d=\"M150 86 q30 -20 56 0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M200 80 l7 6 l-9 2\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"178\" y=\"66\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">girou</text></svg>"
+ }
+}

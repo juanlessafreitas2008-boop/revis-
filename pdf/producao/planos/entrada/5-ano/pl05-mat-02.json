@@ -1,0 +1,60 @@
+{
+ "id": "pl05-mat-02",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "titulo": "Corrida dos cavalos: quem vence na soma de dois dados?",
+ "bncc": [
+  "EF05MA22",
+  "EF05MA23"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Jogo",
+ "objetivos": [
+  "Listar todos os resultados possíveis ao lançar um e dois dados",
+  "Distinguir resultados igualmente prováveis (as faces de um dado) de resultados com chances diferentes (as somas de dois dados)",
+  "Determinar a probabilidade de um resultado em eventos equiprováveis e registrá-la como fração",
+  "Usar os dados do jogo para justificar uma conclusão por escrito"
+ ],
+ "materiais": [
+  "2 dados por grupo, de cores diferentes se possível (podem ser de papel)",
+  "Pista da corrida desenhada numa folha: 12 raias numeradas de 1 a 12, com 8 casas cada",
+  "12 tampinhas ou bolinhas de papel por grupo para serem os cavalos",
+  "Tabela 6 por 6 copiada no quadro"
+ ],
+ "preparo": "Desenhe uma pista por grupo de 4 estudantes: 12 linhas numeradas de 1 a 12, cada uma com 8 quadradinhos, e uma linha de chegada. Separe 2 dados por grupo. Desenhe no quadro um placar de apostas com os números de 1 a 12 e deixe espaço para a tabela de somas do desenho.",
+ "etapas": [
+  {
+   "nome": "Façam suas apostas",
+   "min": 5,
+   "texto": "Explique o jogo: em cada rodada, alguém lança os dois dados e soma os pontos; o cavalo com o número da soma anda uma casa. Vence o primeiro cavalo que cruzar a linha de chegada depois da casa 8. Antes de começar, cada estudante escolhe um cavalo e marca o palpite no placar do quadro. Pergunte quem apostou no cavalo 1 e deixe a dúvida no ar."
+  },
+  {
+   "nome": "A corrida",
+   "min": 15,
+   "texto": "Os grupos jogam: cada estudante lança os dados na sua vez, diz a soma em voz alta e move o cavalo correspondente. Um estudante do grupo faz o registro de todas as somas que saírem, com tracinhos. Se a corrida terminar cedo, o grupo começa outra. Circule perguntando: algum cavalo ainda não saiu do lugar? Por que será?"
+  },
+  {
+   "nome": "Placar da turma",
+   "min": 5,
+   "texto": "Cada grupo diz qual cavalo venceu e quais ficaram parados. Marque no quadro. É muito comum que vençam o 6, o 7 ou o 8, e que o 1 nunca ande. Pergunte: foi sorte de quem apostou no 7 ou há uma explicação matemática? Lembre que, com poucas corridas, pode aparecer outro vencedor, e isso também faz parte do acaso."
+  },
+  {
+   "nome": "Todos os resultados possíveis",
+   "min": 15,
+   "texto": "Comece por um dado só: quais resultados podem sair? São 6 (1, 2, 3, 4, 5, 6), todos com a mesma chance, por isso a probabilidade de sair o 4, por exemplo, é 1 em 6, ou 1/6. Agora, com dois dados, preencha com a turma a tabela 6 por 6 do desenho: o dado roxo nas colunas, o azul nas linhas e a soma em cada casinha. São 36 resultados possíveis, todos igualmente prováveis. Contem juntos quantas casinhas têm cada soma: a soma 7 aparece 6 vezes, a 2 e a 12 só 1 vez cada, e a soma 1 nenhuma. Então a probabilidade de sair soma 7 é 6/36, que é o mesmo que 1/6, e a de sair soma 2 é 1/36.",
+   "fig": "pl05-mat-02-somas",
+   "legenda": "Tabela das 36 somas de dois dados e o gráfico de quantas vezes cada soma aparece: o 7 é o mais provável."
+  },
+  {
+   "nome": "Conclusão dos apostadores",
+   "min": 10,
+   "texto": "Cada estudante escreve duas frases no caderno: uma explicando por que o cavalo 1 nunca anda (a menor soma possível é 1 + 1 = 2, então é impossível) e outra dizendo em qual cavalo apostaria agora e por quê, usando os números da tabela. Peça a dois ou três estudantes que leiam. Feche perguntando: a corrida é justa? Como poderíamos mudar as regras para que todos os cavalos tivessem a mesma chance? (Uma ideia é usar um dado só com cavalos de 1 a 6.)"
+  }
+ ],
+ "avaliacao": "Nas frases do caderno, critério: justifica a impossibilidade do cavalo 1 e escolhe um cavalo citando a quantidade de resultados (por exemplo, 6 de 36 para o 7). Observe na etapa 4 quem escreve corretamente a probabilidade de uma face de um dado como 1/6.",
+ "adaptacao": "Para estudantes com deficiência visual, use dados com pontos em relevo e uma pista feita com tampinhas coladas. Quem tem dificuldade com somas pode contar os pontos dos dois dados juntos. Em turma grande, use 2 pistas desenhadas no chão com giz e equipes maiores.",
+ "casa": "Lançar uma moeda 20 vezes, anotar quantas vezes saiu cara e coroa e escrever qual era a probabilidade de cada uma antes de começar.",
+ "desenhos": {
+  "pl05-mat-02-somas": "<svg viewBox=\"0 0 350 210\"><rect x=\"2\" y=\"2\" width=\"346\" height=\"206\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"28\" y=\"54\" width=\"144\" height=\"132\" fill=\"#fff\"/><rect x=\"148\" y=\"54\" width=\"24\" height=\"22\" fill=\"#f6c86e\"/><rect x=\"124\" y=\"76\" width=\"24\" height=\"22\" fill=\"#f6c86e\"/><rect x=\"100\" y=\"98\" width=\"24\" height=\"22\" fill=\"#f6c86e\"/><rect x=\"76\" y=\"120\" width=\"24\" height=\"22\" fill=\"#f6c86e\"/><rect x=\"52\" y=\"142\" width=\"24\" height=\"22\" fill=\"#f6c86e\"/><rect x=\"28\" y=\"164\" width=\"24\" height=\"22\" fill=\"#f6c86e\"/><path d=\"M28 54h144M28 76h144M28 98h144M28 120h144M28 142h144M28 164h144M28 186h144M28 54v132M52 54v132M76 54v132M100 54v132M124 54v132M148 54v132M172 54v132\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"1.5\"/><rect x=\"28\" y=\"32\" width=\"144\" height=\"20\" rx=\"4\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"4\" y=\"54\" width=\"22\" height=\"132\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><g stroke=\"#16213f\" stroke-width=\"1.5\"><rect x=\"184\" y=\"156\" width=\"11\" height=\"20\" fill=\"#a8e0a0\"/><rect x=\"198\" y=\"136\" width=\"11\" height=\"40\" fill=\"#a8e0a0\"/><rect x=\"212\" y=\"116\" width=\"11\" height=\"60\" fill=\"#a8e0a0\"/><rect x=\"226\" y=\"96\" width=\"11\" height=\"80\" fill=\"#a8e0a0\"/><rect x=\"240\" y=\"76\" width=\"11\" height=\"100\" fill=\"#a8e0a0\"/><rect x=\"254\" y=\"56\" width=\"11\" height=\"120\" fill=\"#f6c86e\"/><rect x=\"268\" y=\"76\" width=\"11\" height=\"100\" fill=\"#a8e0a0\"/><rect x=\"282\" y=\"96\" width=\"11\" height=\"80\" fill=\"#a8e0a0\"/><rect x=\"296\" y=\"116\" width=\"11\" height=\"60\" fill=\"#a8e0a0\"/><rect x=\"310\" y=\"136\" width=\"11\" height=\"40\" fill=\"#a8e0a0\"/><rect x=\"324\" y=\"156\" width=\"11\" height=\"20\" fill=\"#a8e0a0\"/></g> <g font-family=\"Arial\" fill=\"#16213f\" font-size=\"12\"><text x=\"60\" y=\"24\" font-weight=\"bold\">dado roxo</text><text x=\"6\" y=\"202\" font-size=\"11\">dado azul</text><g fill=\"#16213f\" text-anchor=\"middle\"><text x=\"40\" y=\"47\" font-weight=\"bold\">1</text><text x=\"15\" y=\"69\" font-weight=\"bold\">1</text><text x=\"40\" y=\"69\">2</text><text x=\"64\" y=\"69\">3</text><text x=\"88\" y=\"69\">4</text><text x=\"112\" y=\"69\">5</text><text x=\"136\" y=\"69\">6</text><text x=\"160\" y=\"69\">7</text><text x=\"64\" y=\"47\" font-weight=\"bold\">2</text><text x=\"15\" y=\"91\" font-weight=\"bold\">2</text><text x=\"40\" y=\"91\">3</text><text x=\"64\" y=\"91\">4</text><text x=\"88\" y=\"91\">5</text><text x=\"112\" y=\"91\">6</text><text x=\"136\" y=\"91\">7</text><text x=\"160\" y=\"91\">8</text><text x=\"88\" y=\"47\" font-weight=\"bold\">3</text><text x=\"15\" y=\"113\" font-weight=\"bold\">3</text><text x=\"40\" y=\"113\">4</text><text x=\"64\" y=\"113\">5</text><text x=\"88\" y=\"113\">6</text><text x=\"112\" y=\"113\">7</text><text x=\"136\" y=\"113\">8</text><text x=\"160\" y=\"113\">9</text><text x=\"112\" y=\"47\" font-weight=\"bold\">4</text><text x=\"15\" y=\"135\" font-weight=\"bold\">4</text><text x=\"40\" y=\"135\">5</text><text x=\"64\" y=\"135\">6</text><text x=\"88\" y=\"135\">7</text><text x=\"112\" y=\"135\">8</text><text x=\"136\" y=\"135\">9</text><text x=\"160\" y=\"135\">10</text><text x=\"136\" y=\"47\" font-weight=\"bold\">5</text><text x=\"15\" y=\"157\" font-weight=\"bold\">5</text><text x=\"40\" y=\"157\">6</text><text x=\"64\" y=\"157\">7</text><text x=\"88\" y=\"157\">8</text><text x=\"112\" y=\"157\">9</text><text x=\"136\" y=\"157\">10</text><text x=\"160\" y=\"157\">11</text><text x=\"160\" y=\"47\" font-weight=\"bold\">6</text><text x=\"15\" y=\"179\" font-weight=\"bold\">6</text><text x=\"40\" y=\"179\">7</text><text x=\"64\" y=\"179\">8</text><text x=\"88\" y=\"179\">9</text><text x=\"112\" y=\"179\">10</text><text x=\"136\" y=\"179\">11</text><text x=\"160\" y=\"179\">12</text></g><g font-size=\"10\" text-anchor=\"middle\"><text x=\"189.5\" y=\"190\">2</text><text x=\"189.5\" y=\"152\">1</text><text x=\"203.5\" y=\"190\">3</text><text x=\"203.5\" y=\"132\">2</text><text x=\"217.5\" y=\"190\">4</text><text x=\"217.5\" y=\"112\">3</text><text x=\"231.5\" y=\"190\">5</text><text x=\"231.5\" y=\"92\">4</text><text x=\"245.5\" y=\"190\">6</text><text x=\"245.5\" y=\"72\">5</text><text x=\"259.5\" y=\"190\">7</text><text x=\"259.5\" y=\"52\">6</text><text x=\"273.5\" y=\"190\">8</text><text x=\"273.5\" y=\"72\">5</text><text x=\"287.5\" y=\"190\">9</text><text x=\"287.5\" y=\"92\">4</text><text x=\"301.5\" y=\"190\">10</text><text x=\"301.5\" y=\"112\">3</text><text x=\"315.5\" y=\"190\">11</text><text x=\"315.5\" y=\"132\">2</text><text x=\"329.5\" y=\"190\">12</text><text x=\"329.5\" y=\"152\">1</text></g> <text x=\"184\" y=\"24\" font-size=\"13\" font-weight=\"bold\">Jeitos de sair cada soma</text><text x=\"184\" y=\"44\">36 resultados ao todo</text> <line x1=\"182\" y1=\"177\" x2=\"340\" y2=\"177\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"184\" y=\"203\" font-size=\"11\">soma 7: 6 em 36 = 1/6</text></g></svg>"
+ }
+}

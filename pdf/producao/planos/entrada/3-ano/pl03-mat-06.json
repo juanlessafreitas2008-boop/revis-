@@ -1,0 +1,60 @@
+{
+ "id": "pl03-mat-06",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "titulo": "Pesquisa da turma: entrevistar, contar e fazer o gráfico",
+ "bncc": [
+  "EF03MA28",
+  "EF03MA27",
+  "EF03MA26"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Entrevista e pesquisa",
+ "objetivos": [
+  "Planejar e realizar uma pesquisa com uma pergunta e categorias definidas, em um universo de até 50 pessoas",
+  "Registrar respostas com marcas de contagem e organizar os dados em tabela simples e de dupla entrada",
+  "Construir e ler um gráfico de colunas, comparando dados com expressões como mais, menos, a maioria"
+ ],
+ "materiais": [
+  "Prancheta ou caderno para os entrevistadores",
+  "Papel quadriculado grande ou cartolina riscada em quadrados de 2 cm",
+  "Lápis de cor ou canetinhas, régua",
+  "Quadro para montar as tabelas"
+ ],
+ "preparo": "Combine com a professora de outra turma (de preferência do mesmo turno) uma visita rápida de 5 minutos para as entrevistas, de modo que o total de entrevistados fique em até 50 pessoas. Prepare no quadro o espaço para a tabela simples e para a tabela de dupla entrada. Forme duplas de entrevistadores e defina quais vão à outra sala (4 duplas bastam).",
+ "etapas": [
+  {
+   "nome": "A pergunta da pesquisa",
+   "min": 7,
+   "texto": "Pergunte à turma: como vocês acham que a maioria vem para a escola? Ouça os palpites e anote. Explique que, para saber de verdade, é preciso pesquisar. Combine a pergunta (Como você vem para a escola?) e as respostas possíveis, para que todos respondam do mesmo jeito: a pé, ônibus, carro ou moto, bicicleta, van escolar. Pergunte: e se alguém vier de barco ou a cavalo? Combine uma categoria outro, se fizer sentido no lugar onde a escola fica."
+  },
+  {
+   "nome": "Hora das entrevistas",
+   "min": 15,
+   "texto": "Ensine a marca de contagem: quatro risquinhos em pé e o quinto cortando, formando grupos de 5. As duplas entrevistam os colegas da própria sala, cada uma com uma fileira, perguntando com educação e anotando um risquinho na categoria. Enquanto isso, 4 duplas vão à outra turma combinada e fazem a mesma pergunta. Lembre: cada pessoa responde uma vez só, e quem entrevista também responde. Na volta, cada dupla soma seus risquinhos."
+  },
+  {
+   "nome": "Organizando em tabelas",
+   "min": 10,
+   "texto": "Junte os resultados no quadro numa tabela simples com a coluna meio de transporte e a coluna quantidade, só da nossa turma. Confira se o total bate com o número de alunos presentes. Depois, monte a tabela de dupla entrada: as linhas são os meios de transporte e as colunas são nossa turma, outra turma e total. Mostre como ler um número da tabela cruzando linha e coluna: quantos alunos da outra turma vêm de ônibus?"
+  },
+  {
+   "nome": "Gráfico de colunas",
+   "min": 12,
+   "texto": "Em grupos, as crianças constroem o gráfico de colunas da nossa turma no papel quadriculado: cada quadradinho é uma criança, as colunas têm a mesma largura e ficam separadas, e cada uma recebe o nome da categoria embaixo. Lembre o título e a escala no lado esquerdo. Mostre o desenho de exemplo e deixe claro que os números ali são inventados, só para ver como o gráfico fica; o de vocês terá os dados reais da turma.",
+   "fig": "pl03-mat-06-grafico",
+   "legenda": "Gráfico de colunas de exemplo, com dados inventados para uma turma de 27 crianças."
+  },
+  {
+   "nome": "Lendo o gráfico",
+   "min": 6,
+   "texto": "Faça perguntas que a turma responde olhando o próprio gráfico: qual é a forma mais comum de vir para a escola? Qual é a menos comum? Quantos a mais vêm a pé do que de ônibus? Na nossa turma ou na outra, quem usa mais o ônibus? Volte aos palpites do início e veja quais se confirmaram. No exemplo do desenho, a pé (11) tem 5 a mais que ônibus (6), e o total é 27."
+  }
+ ],
+ "avaliacao": "Avalie o gráfico do grupo: título, nome das categorias, colunas com altura igual à quantidade da tabela e escala correta. Individualmente, peça que cada criança escreva no caderno duas frases comparando dados do gráfico (uma com mais e uma com menos), conferindo se os números estão certos.",
+ "adaptacao": "Crianças com dificuldade motora podem montar o gráfico colando quadradinhos de papel já recortados. Para crianças com deficiência visual, monte colunas com tampinhas empilhadas ou blocos, que podem ser tocadas e contadas. Crianças tímidas podem ficar com o registro da dupla enquanto o colega pergunta. Se não for possível visitar outra turma, a dupla entrada pode separar as respostas de meninas e meninos ou dos alunos que moram perto e longe.",
+ "casa": "Perguntar a 5 pessoas da família ou da vizinhança qual é a fruta preferida delas, registrar com marcas de contagem e trazer para montar um novo gráfico.",
+ "desenhos": {
+  "pl03-mat-06-grafico": "<svg viewBox=\"0 0 390 264\"><rect x=\"2\" y=\"2\" width=\"386\" height=\"260\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"200\" y=\"26\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Como você vem para a escola? (exemplo)</text><line x1=\"56\" y1=\"44\" x2=\"56\" y2=\"200\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"56\" y1=\"200\" x2=\"370\" y2=\"200\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"48\" y=\"204\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">0</text><text x=\"48\" y=\"178\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">2</text><line x1=\"56\" y1=\"174\" x2=\"370\" y2=\"174\" stroke=\"#d8d2ca\" stroke-width=\"1\"/><text x=\"48\" y=\"152\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">4</text><line x1=\"56\" y1=\"148\" x2=\"370\" y2=\"148\" stroke=\"#d8d2ca\" stroke-width=\"1\"/><text x=\"48\" y=\"126\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">6</text><line x1=\"56\" y1=\"122\" x2=\"370\" y2=\"122\" stroke=\"#d8d2ca\" stroke-width=\"1\"/><text x=\"48\" y=\"100\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">8</text><line x1=\"56\" y1=\"96\" x2=\"370\" y2=\"96\" stroke=\"#d8d2ca\" stroke-width=\"1\"/><text x=\"48\" y=\"74\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">10</text><line x1=\"56\" y1=\"70\" x2=\"370\" y2=\"70\" stroke=\"#d8d2ca\" stroke-width=\"1\"/><text x=\"48\" y=\"48\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">12</text><line x1=\"56\" y1=\"44\" x2=\"370\" y2=\"44\" stroke=\"#d8d2ca\" stroke-width=\"1\"/><rect x=\"72\" y=\"57\" width=\"40\" height=\"143\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"92\" y=\"51\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">11</text><text x=\"92\" y=\"218\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">a pé</text><rect x=\"132\" y=\"122\" width=\"40\" height=\"78\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"152\" y=\"116\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">6</text><text x=\"152\" y=\"218\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">ônibus</text><rect x=\"192\" y=\"135\" width=\"40\" height=\"65\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"212\" y=\"129\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">5</text><text x=\"212\" y=\"218\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">carro</text><text x=\"212\" y=\"231\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">ou moto</text><rect x=\"252\" y=\"161\" width=\"40\" height=\"39\" rx=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"272\" y=\"155\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">3</text><text x=\"272\" y=\"218\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">bicicleta</text><rect x=\"312\" y=\"174\" width=\"40\" height=\"26\" rx=\"4\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"332\" y=\"168\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">2</text><text x=\"332\" y=\"218\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">van</text><text x=\"200\" y=\"252\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">Total: 27 crianças (dados inventados)</text></svg>"
+ }
+}

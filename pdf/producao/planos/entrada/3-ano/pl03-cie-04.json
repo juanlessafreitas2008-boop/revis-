@@ -1,0 +1,59 @@
+{
+ "id": "pl03-cie-04",
+ "serie": "3º ano",
+ "materia": "Ciências",
+ "titulo": "Diário do céu: o que aparece de dia e de noite",
+ "bncc": [
+  "EF03CI08",
+  "EF03CI07"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Sala invertida",
+ "objetivos": [
+  "Observar, identificar e registrar em que períodos do dia o Sol, a Lua e as estrelas estão visíveis",
+  "Organizar os registros da turma numa tabela e tirar conclusões a partir dela",
+  "Reconhecer, com o globo, o formato esférico da Terra e relacionar a iluminação do Sol aos períodos de dia e de noite"
+ ],
+ "materiais": [
+  "Ficha do diário do céu, uma por criança, entregue 3 dias antes",
+  "Globo terrestre ou uma bola com os continentes desenhados de forma simples",
+  "Lanterna ou a lâmpada do celular",
+  "Cartolina para a tabela da turma"
+ ],
+ "preparo": "Três dias antes da aula, entregue a ficha do diário com a tabela do desenho e explique a tarefa: durante 3 dias, olhar o céu de manhã (antes da escola), à tarde e à noite, marcando o que viu e desenhando a forma da Lua quando ela aparecer. Avise a turma e as famílias: nunca olhar diretamente para o Sol, nem com óculos escuros. No dia da aula, prepare a cartolina com a mesma tabela em tamanho grande e escureça um canto da sala para a demonstração com a lanterna.",
+ "etapas": [
+  {
+   "nome": "O que vocês viram?",
+   "min": 8,
+   "texto": "Em grupos de 4, as crianças comparam os diários. Peça que cada grupo escolha uma observação que surpreendeu (vi a Lua de manhã, não vi estrelas por causa das nuvens, vi uma estrela muito brilhante logo depois do pôr do sol). A professora circula ajudando quem esqueceu a tarefa a contar o que lembra do céu dos últimos dias, para que todos participem."
+  },
+  {
+   "nome": "Tabela da turma",
+   "min": 12,
+   "texto": "Na cartolina, a turma conta quantas crianças viram o Sol, a Lua e estrelas em cada período, fazendo marcas de contagem. Leia a tabela com perguntas: o Sol apareceu à noite? A Lua só apareceu à noite? Em que período mais gente viu estrelas? É comum que algumas crianças tenham visto a Lua de manhã ou à tarde, e isso é uma descoberta importante: a Lua pode ser vista durante o dia em vários dias do mês.",
+   "fig": "pl03-cie-04-diario",
+   "legenda": "Modelo da ficha do diário do céu, com um exemplo preenchido."
+  },
+  {
+   "nome": "Investigando as surpresas",
+   "min": 12,
+   "texto": "Discuta as perguntas que a tabela levantou. Por que não vemos estrelas de dia? Elas continuam lá, mas a luz do Sol, que também é uma estrela e é a mais próxima de nós, é tão forte que esconde o brilho delas. Aquela estrela muito brilhante no começo da noite pode ser um planeta, como Vênus, que brilha porque reflete a luz do Sol. Por que a Lua parecia diferente em cada dia? Mostre os desenhos das crianças e conte que a parte iluminada da Lua que vemos muda ao longo do mês."
+  },
+  {
+   "nome": "Globo e lanterna",
+   "min": 12,
+   "texto": "No canto escuro, aponte a lanterna (o Sol) para o globo. Pergunte qual é o formato da Terra: uma bola, como mostram as fotos tiradas do espaço. Mostre que a luz ilumina só um lado de cada vez: onde a luz bate é dia, do outro lado é noite. Gire o globo devagar e acompanhe o Brasil passando do lado claro para o escuro. Aproveite para observar no globo que a maior parte da superfície da Terra é coberta por água, pintada de azul."
+  },
+  {
+   "nome": "Minha conclusão",
+   "min": 6,
+   "texto": "Cada criança completa no verso da ficha duas frases: De dia eu posso ver... De noite eu posso ver... e desenha a Terra iluminada pela lanterna, com o lado do dia e o lado da noite. A professora recolhe as fichas e guarda a cartolina para retomar quando a turma estudar as fases da Lua."
+  }
+ ],
+ "avaliacao": "Use a ficha do diário e as frases de conclusão. Critério: a criança registrou observações em pelo menos 2 períodos, reconhece que a Lua pode aparecer de dia e explica que não vemos estrelas de dia por causa da luz do Sol. No desenho, verifique se há um lado iluminado e outro escuro.",
+ "adaptacao": "Para crianças com deficiência visual, a observação em casa pode ser feita com um familiar que descreve o céu, e a criança registra por áudio ou ditado; na aula, ofereça um globo com relevo e uma bola com metade coberta de tecido para representar o lado iluminado. Para quem não conseguiu observar (mora em lugar com muita luz ou estava chovendo), a etapa inicial vale como roda de conversa sobre o que lembra do céu.",
+ "casa": "Continuar o diário por mais 3 noites, desenhando a forma da Lua em cada uma e anotando o horário em que foi observada.",
+ "desenhos": {
+  "pl03-cie-04-diario": "<svg viewBox=\"0 0 430 256\"><rect x=\"2\" y=\"2\" width=\"426\" height=\"252\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"220\" y=\"26\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Diário do céu (ficha de observação)</text><rect x=\"120\" y=\"40\" width=\"92\" height=\"26\" rx=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"166\" y=\"58\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">manhã</text><rect x=\"220\" y=\"40\" width=\"92\" height=\"26\" rx=\"8\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"266\" y=\"58\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">tarde</text><rect x=\"320\" y=\"40\" width=\"92\" height=\"26\" rx=\"8\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"366\" y=\"58\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">noite</text><rect x=\"14\" y=\"74\" width=\"98\" height=\"40\" rx=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M50 94L56 94M22 94L16 94M36 108L36 114M36 80L36 74M45.8 103.8L50.0 108.0M26.200000000000003 103.8L22.0 108.0M45.8 84.2L50.0 80.0M26.200000000000003 84.2L22.0 80.0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"36\" cy=\"94\" r=\"10\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"76\" y=\"99\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Sol</text><rect x=\"120\" y=\"74\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M154 95 l8 8 l16 -16\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"4\"/><rect x=\"220\" y=\"74\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M254 95 l8 8 l16 -16\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"4\"/><rect x=\"320\" y=\"74\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"14\" y=\"120\" width=\"98\" height=\"40\" rx=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M40 128 a12 12 0 1 0 0 24 a9 9 0 1 1 0 -24z\" fill=\"#fff8c0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"76\" y=\"145\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Lua</text><rect x=\"120\" y=\"120\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M154 141 l8 8 l16 -16\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"4\"/><rect x=\"220\" y=\"120\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"320\" y=\"120\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M354 141 l8 8 l16 -16\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"4\"/><rect x=\"14\" y=\"166\" width=\"98\" height=\"40\" rx=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><polygon points=\"36,178 38,183 44,184 39,187 41,192 36,189 31,192 33,187 28,184 34,183\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"76\" y=\"191\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">estrelas</text><rect x=\"120\" y=\"166\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"220\" y=\"166\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"320\" y=\"166\" width=\"92\" height=\"40\" rx=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M354 187 l8 8 l16 -16\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"4\"/><text x=\"220\" y=\"226\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">exemplo: a Lua também pode aparecer de manhã</text><text x=\"220\" y=\"244\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">nunca olhe diretamente para o Sol</text></svg>"
+ }
+}

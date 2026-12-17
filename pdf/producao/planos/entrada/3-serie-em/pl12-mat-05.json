@@ -1,0 +1,61 @@
+{
+ "id": "pl12-mat-05",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "titulo": "Gincana das embalagens: mesmo litro, menos material",
+ "bncc": [
+  "EM13MAT309",
+  "EM13MAT504"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Gincana",
+ "objetivos": [
+  "Calcular volumes e áreas totais de prismas e cilindros a partir de medidas reais",
+  "Compreender o princípio de Cavalieri com pilhas de objetos iguais",
+  "Comparar embalagens de mesmo volume quanto ao gasto de material e argumentar sobre a escolha"
+ ],
+ "materiais": [
+  "Embalagens vazias trazidas pelos estudantes (caixas de leite ou suco, latas, caixas de remédio)",
+  "Réguas e fita métrica",
+  "2 pilhas de 20 moedas ou de 30 folhas de papel por equipe",
+  "Calculadora",
+  "Desenho das três embalagens no quadro",
+  "Placar da gincana"
+ ],
+ "preparo": "Uma semana antes, peça que cada estudante traga uma embalagem vazia e limpa em forma de caixa ou cilindro. Monte 5 equipes e separe para cada uma: 3 embalagens variadas, régua e as pilhas de moedas ou folhas. Escreva no quadro as fórmulas: volume do prisma = área da base . altura; volume do cilindro = π . r² . h; área do cilindro = 2 . π . r² + 2 . π . r . h. Use π = 3,14.",
+ "etapas": [
+  {
+   "nome": "A pergunta da fábrica",
+   "min": 6,
+   "texto": "Conte a situação: uma fábrica de suco quer uma embalagem de 1 litro (1.000 cm³) que gaste o mínimo de material. Mostre o desenho e pergunte qual das três parece gastar menos papelão. Faça uma votação rápida. Lembre que 1 litro equivale a 1.000 cm³ e anuncie que a gincana terá 3 provas, com pontos para precisão e para a melhor justificativa.",
+   "fig": "pl12-mat-05-embalagens",
+   "legenda": "Cubo, caixa e cilindro com o mesmo volume de 1 litro e áreas totais diferentes."
+  },
+  {
+   "nome": "Prova 1: volume real",
+   "min": 12,
+   "texto": "Cada equipe mede as 3 embalagens que recebeu, calcula o volume em cm³ e compara com o que está impresso no rótulo (em mL, lembrando que 1 mL = 1 cm³). Vale 2 pontos cada embalagem com erro de até 10% em relação ao rótulo. Pergunte: por que o volume calculado costuma dar um pouco mais que o do rótulo? (A embalagem não vai cheia até a borda e tem dobras e espessura.)"
+  },
+  {
+   "nome": "Prova 2: a pilha torta",
+   "min": 10,
+   "texto": "Cada equipe monta duas pilhas iguais de moedas ou folhas: uma bem reta e outra inclinada, como uma escada torta. Pergunta da prova: as duas pilhas têm o mesmo volume? Por quê? A equipe que justificar melhor ganha 3 pontos. Conclua com o princípio de Cavalieri: sólidos de mesma altura cujas seções na mesma altura têm sempre a mesma área têm o mesmo volume. É por isso que o volume de um prisma inclinado também é base vezes altura."
+  },
+  {
+   "nome": "Prova 3: quem gasta menos",
+   "min": 16,
+   "texto": "As equipes calculam a área total das três embalagens de 1.000 cm³ do desenho. Cubo de aresta 10: 6 . 100 = 600 cm². Caixa 5 x 10 x 20: 2 . (50 + 100 + 200) = 700 cm². Cilindro de raio 5: a altura sai de 1.000 = 3,14 . 25 . h, então h é cerca de 12,7 cm, e a área é 2 . 3,14 . 25 + 2 . 3,14 . 5 . 12,7, cerca de 557 cm². Pontos: 3 para a primeira equipe com as três áreas certas. Desafio extra de 2 pontos: proponham outra caixa de 1.000 cm³ e calculem sua área. Mostre que, para o cilindro, o menor gasto acontece quando a altura é igual ao diâmetro (cerca de 553,6 cm²)."
+  },
+  {
+   "nome": "Por que a caixa de leite não é cilindro?",
+   "min": 6,
+   "texto": "Pergunte: se o cilindro gasta menos material, por que tantas embalagens são caixas? Deixe a turma levantar razões: caixas se encaixam sem espaço vazio no transporte e na prateleira, são fáceis de dobrar e empilhar. Conclua que a escolha mistura matemática, transporte e custo. Some o placar e anuncie a equipe vencedora."
+  }
+ ],
+ "avaliacao": "Recolha a folha da equipe com as medidas, volumes e as três áreas. Critérios: unidades corretas (cm, cm², cm³), fórmulas aplicadas com o passo a passo, explicação do princípio de Cavalieri com as próprias palavras e argumento final que considere material e organização no transporte.",
+ "adaptacao": "Para estudantes com deficiência visual, use embalagens reais para explorar pelo tato e régua com marcas em relevo; um colega lê as medidas. Para quem tem dificuldade com fórmulas, entregue uma ficha com as fórmulas e um exemplo resolvido. Em turma grande, aumente o número de equipes e reduza a 2 embalagens por equipe. Se faltarem embalagens, use as medidas do desenho e de caixas desenhadas no quadro.",
+ "casa": "Escolher uma embalagem de casa, medir, calcular volume e área total e propor outra forma com o mesmo volume que gastaria menos material, mostrando a conta.",
+ "desenhos": {
+  "pl12-mat-05-embalagens": "<svg viewBox=\"0 0 400 250\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"246\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"200\" y=\"22\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Três embalagens de 1.000 cm³ (1 litro)</text><path d=\"M24 78 h70 v70 h-70z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M24 78 l20 -16 h70 l-20 16z\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M94 78 l20 -16 v70 l-20 16z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"66\" y=\"172\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">cubo 10 x 10 x 10</text><text x=\"66\" y=\"190\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">área: 600 cm²</text><path d=\"M150 60 h36 v100 h-36z\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M150 60 l34 -18 h36 l-34 18z\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M186 60 l34 -18 v100 l-34 18z\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"186\" y=\"172\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">caixa 5 x 10 x 20</text><text x=\"186\" y=\"190\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">área: 700 cm²</text><path d=\"M276 62 v86 a40 12 0 0 0 80 0 v-86\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse cx=\"316\" cy=\"62\" rx=\"40\" ry=\"12\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"316\" y1=\"62\" x2=\"356\" y2=\"62\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"334\" y=\"88\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">r = 5</text><text x=\"316\" y=\"180\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">cilindro r = 5, h = 12,7</text><text x=\"316\" y=\"198\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">área: cerca de 557 cm²</text><rect x=\"20\" y=\"208\" width=\"360\" height=\"30\" rx=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"200\" y=\"228\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Mesmo volume, gasto de material diferente!</text></svg>"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "id": "pl12-cie-01",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "titulo": "Física: debate regrado sobre a radiação no dia a dia",
+ "bncc": [
+  "EM13CNT103",
+  "EM13CNT303"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Debate",
+ "objetivos": [
+  "Situar no espectro eletromagnético radiações de uso cotidiano, médico e industrial",
+  "Diferenciar radiação ionizante de não ionizante e relacionar energia e risco",
+  "Argumentar com evidências científicas sobre benefícios e riscos do uso de radiações"
+ ],
+ "materiais": [
+  "Desenho do espectro projetado ou no quadro",
+  "16 cartas de evidência (4 por tema, escritas pela professora com base no livro didático)",
+  "Duas placas: CONCORDO e DISCORDO",
+  "Fita crepe para a linha de opinião no chão"
+ ],
+ "preparo": "Cole uma faixa de fita crepe no chão de uma parede à outra, com a placa CONCORDO numa ponta e DISCORDO na outra. Escreva as cartas de evidência em 4 temas, conferindo cada informação no livro didático: 1) radiografia: usa raios X, a dose de um exame comum é baixa e o avental de chumbo protege outras partes do corpo; 2) celular e antenas: usam radiofrequência, não ionizante; em 2011 a agência de pesquisa em câncer da Organização Mundial da Saúde classificou esses campos como 'possivelmente cancerígenos' (categoria de evidência limitada), e as normas fixam limites de exposição; 3) sol e ultravioleta: o UV em excesso está ligado a queimaduras e câncer de pele, e o protetor solar reduz o risco; 4) acidente de Goiânia (1987): uma cápsula de césio-137 de um aparelho de radioterapia abandonado foi aberta e contaminou pessoas, mostrando o risco do descarte irregular de material radioativo.",
+ "etapas": [
+  {
+   "nome": "Linha de opinião",
+   "min": 6,
+   "texto": "Leia a frase: 'Toda radiação faz mal à saúde.' Peça que cada estudante se posicione sobre a linha do chão, mais perto de CONCORDO ou de DISCORDO. Pergunte a dois estudantes de cada ponta por que estão ali. Fotografe ou desenhe no quadro a distribuição da turma. Avise que, depois do debate, a turma vai se posicionar de novo."
+  },
+  {
+   "nome": "O espectro",
+   "min": 10,
+   "texto": "Apresente o desenho. Explique que tudo ali é onda eletromagnética, que viaja à velocidade da luz e se diferencia pela frequência: quanto maior a frequência, menor o comprimento de onda e maior a energia. Mostre a divisão: radiações não ionizantes podem aquecer, mas não têm energia para arrancar elétrons dos átomos; radiações ionizantes (parte do ultravioleta, raios X e gama) podem quebrar ligações e danificar o DNA. Peça exemplos de casa para cada faixa.",
+   "fig": "pl12-cie-01-espectro",
+   "legenda": "Faixas do espectro eletromagnético, da menor para a maior energia, com a divisão entre radiação não ionizante e ionizante."
+  },
+  {
+   "nome": "Preparação com evidências",
+   "min": 12,
+   "texto": "Divida a turma em 4 grupos, um por tema, e entregue as cartas de evidência. Cada grupo prepara: em que faixa do espectro está a radiação do seu tema, se é ionizante, qual o benefício, qual o risco e qual a medida de proteção. O grupo escolhe 2 debatedores e escreve uma fala de abertura de 1 minuto respondendo à frase do início com base nas cartas. Circule perguntando: essa afirmação está na carta ou é opinião de vocês?"
+  },
+  {
+   "nome": "Debate regrado",
+   "min": 16,
+   "texto": "Como mediadora, siga a ordem: cada grupo faz a abertura de 1 minuto (4 min). Depois, rodada de perguntas cruzadas: cada grupo faz uma pergunta a outro grupo, que tem 1 minuto para responder (8 min). Por fim, uma fala final de 1 minuto por grupo (4 min). Regras: só vale argumento apoiado em carta ou no espectro; quem interrompe perde a vez; ataques a pessoas não são aceitos. Anote no quadro as evidências mais citadas, separando benefícios e riscos."
+  },
+  {
+   "nome": "Nova linha e síntese",
+   "min": 6,
+   "texto": "Repita a linha de opinião com a mesma frase e compare com o registro do início. Pergunte a quem se moveu o que mudou sua posição. Conclua com a ideia central: o risco depende do tipo de radiação, da dose e do tempo de exposição; a mesma radiação que pode causar dano é usada para diagnosticar e tratar doenças, por isso o que importa é o uso controlado e as medidas de proteção."
+  }
+ ],
+ "avaliacao": "Observe no debate se o estudante usa o vocabulário (frequência, energia, ionizante, dose) e cita evidências das cartas. Peça, ao final, um parágrafo individual respondendo à frase do início com pelo menos dois exemplos do espectro. Critério: posição justificada, com distinção correta entre ionizante e não ionizante.",
+ "adaptacao": "Estudantes cadeirantes ou com mobilidade reduzida podem indicar a posição na linha com uma placa ou o professor pode fazer a linha na parede com cartões. Para estudantes com deficiência visual, leia as cartas e descreva o espectro como uma régua da menor para a maior energia. Quem não quer falar em público pode ser relator do grupo ou cronometrista. Em turma grande, faça 8 grupos com temas repetidos e sorteie quem debate.",
+ "casa": "Fazer uma lista de 5 aparelhos ou situações da própria casa que envolvem radiação eletromagnética, indicando a faixa do espectro de cada uma e se é ionizante ou não.",
+ "desenhos": {
+  "pl12-cie-01-espectro": "<svg viewBox=\"0 0 420 240\"><rect x=\"2\" y=\"2\" width=\"416\" height=\"236\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"210\" y=\"22\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Espectro eletromagnético</text><rect x=\"22\" y=\"64\" width=\"54\" height=\"44\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"49.0\" y=\"82\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">rádio</text><text x=\"49.0\" y=\"98\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">FM, TV</text><rect x=\"76\" y=\"64\" width=\"54\" height=\"44\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"103.0\" y=\"82\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">micro-</text><text x=\"103.0\" y=\"98\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">ondas</text><rect x=\"130\" y=\"64\" width=\"54\" height=\"44\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"157.0\" y=\"82\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">infra-</text><text x=\"157.0\" y=\"98\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">vermelho</text><rect x=\"184\" y=\"64\" width=\"54\" height=\"44\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"211.0\" y=\"82\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">luz</text><text x=\"211.0\" y=\"98\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">visível</text><rect x=\"238\" y=\"64\" width=\"54\" height=\"44\" rx=\"4\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"265.0\" y=\"82\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">ultra-</text><text x=\"265.0\" y=\"98\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">violeta</text><rect x=\"292\" y=\"64\" width=\"54\" height=\"44\" rx=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"319.0\" y=\"82\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">raios</text><text x=\"319.0\" y=\"98\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">X</text><rect x=\"346\" y=\"64\" width=\"54\" height=\"44\" rx=\"4\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"373.0\" y=\"82\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">raios</text><text x=\"373.0\" y=\"98\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">gama</text><path d=\"M22 48 q20.0 -12 40 0 q20.0 12 40 0 q15.0 -12 30 0 q15.0 12 30 0 q11.0 -12 22 0 q11.0 12 22 0 q8.0 -12 16 0 q8.0 12 16 0 q6.0 -12 12 0 q6.0 12 12 0 q4.5 -12 9 0 q4.5 12 9 0 q3.5 -12 7 0 q3.5 12 7 0 q3.0 -12 6 0 q3.0 12 6 0 q2.5 -12 5 0 q2.5 12 5 0 q2.0 -12 4 0 q2.0 12 4 0 q2.0 -12 4 0 q2.0 12 4 0 q2.0 -12 4 0 q2.0 12 4 0 q1.5 -12 3 0 q1.5 12 3 0 q1.5 -12 3 0 q1.5 12 3 0 q1.5 -12 3 0 q1.5 12 3 0 q1.5 -12 3 0 q1.5 12 3 0 \" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"22\" y1=\"124\" x2=\"398\" y2=\"124\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"398,124 391,127 391,121\" fill=\"#16213f\"/><text x=\"210\" y=\"140\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">mais energia, menor comprimento de onda</text><rect x=\"22\" y=\"152\" width=\"224\" height=\"40\" rx=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"134\" y=\"169\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">não ionizante: aquece, não</text><text x=\"134\" y=\"184\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">arranca elétrons dos átomos</text><rect x=\"252\" y=\"152\" width=\"146\" height=\"40\" rx=\"8\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"325\" y=\"169\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">ionizante: pode</text><text x=\"325\" y=\"184\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">danificar o DNA</text><text x=\"22\" y=\"212\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">Exemplos: celular e wi-fi (micro-ondas), controle remoto (IV),</text><text x=\"22\" y=\"228\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">sol (UV), radiografia (X), radioterapia (gama).</text></svg>"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "id": "pl03-mat-03",
+ "serie": "3º ano",
+ "materia": "Matemática",
+ "titulo": "Repartir é justo? Desafio da divisão com resto",
+ "bncc": [
+  "EF03MA08",
+  "EF03MA09"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Desafio em equipes",
+ "objetivos": [
+  "Resolver problemas de divisão com divisor até 10, com resto zero e com resto diferente de zero",
+  "Diferenciar a ideia de repartir igualmente da ideia de medir quantas vezes cabe",
+  "Associar a divisão exata por 2, 3, 4, 5 e 10 a metade, terça, quarta, quinta e décima parte"
+ ],
+ "materiais": [
+  "Feijões, tampinhas ou palitos (cerca de 40 por equipe)",
+  "Pratinhos de papel ou círculos de papel (5 por equipe)",
+  "6 cartões de missão (texto no preparo)",
+  "Tira de papel com 24 quadradinhos e outra com 30, uma de cada por equipe"
+ ],
+ "preparo": "Escreva os cartões de missão. A: 17 biscoitos para 5 amigos, todos recebem igual; quanto cada um ganha e quanto sobra? B: 20 balas em saquinhos de 4; quantos saquinhos? C: 19 figurinhas para 3 irmãos; quanto cada um ganha e quanto sobra? D: 35 lápis em caixas de 10; quantas caixas cheias e quantos lápis soltos? E: 23 alunos em grupos de 4; quantos grupos completos? Quantos grupos precisamos para ninguém ficar de fora? F: 28 maçãs em 4 cestas iguais; quantas em cada cesta? Divida a turma em 6 equipes e separe os materiais em potes.",
+ "etapas": [
+  {
+   "nome": "O problema do lanche",
+   "min": 8,
+   "texto": "Conte: a merendeira mandou 17 biscoitos para 5 amigos dividirem igualmente. Dê a uma equipe 17 feijões e 5 pratinhos e peça que distribuam na frente da turma, um feijão por prato de cada vez. Cada prato fica com 3 e sobram 2. Pergunte: dá para dar mais um para cada? Não, porque seriam precisos 5. Os 2 que sobram são o resto. Registre: 17 dividido por 5 dá 3 e sobram 2. Mostre como conferir: 5 pratos com 3 são 15, mais 2 que sobraram, 17.",
+   "fig": "pl03-mat-03-pratos",
+   "legenda": "A divisão dos 17 biscoitos: 3 em cada prato e 2 que sobram, com a conferência pela multiplicação."
+  },
+  {
+   "nome": "Repartir ou medir?",
+   "min": 7,
+   "texto": "Compare duas perguntas no quadro. Repartir: 20 balas para 4 crianças, quanto cada uma ganha? Medir: 20 balas em saquinhos de 4, quantos saquinhos dá para fazer? As duas dão 5, mas o 5 quer dizer coisas diferentes: 5 balas para cada criança ou 5 saquinhos. Peça que a turma diga, para cada pergunta, o que o resultado significa, porque é isso que vai na resposta do problema."
+  },
+  {
+   "nome": "Desafio das missões",
+   "min": 22,
+   "texto": "Cada equipe recebe uma missão e tem 3 minutos e meio para resolver com o material, desenhar a solução na folha e escrever a resposta completa (por exemplo: cada irmão ganha 6 figurinhas e sobra 1). Ao sinal, a missão passa para a equipe ao lado, até cada equipe fazer 6. Respostas para a professora conferir: A 3 e sobram 2; B 5 saquinhos; C 6 e sobra 1; D 3 caixas e 5 soltos; E 5 grupos completos e sobram 3, então são precisos 6 grupos; F 7 maçãs. Na missão E, puxe a discussão: o resto pode deixar alguém de fora, por isso às vezes a resposta é o quociente mais 1."
+  },
+  {
+   "nome": "Metade, terça, quarta",
+   "min": 8,
+   "texto": "Cada equipe pega a tira de 24 quadradinhos. Pergunte: qual é a metade? Dobrem ao meio e contem: 12. A terça parte? Dividam em 3 partes iguais: 8. A quarta parte? 6. Depois, com a tira de 30: a quinta parte é 6 e a décima parte é 3. Registre no quadro a relação: metade é dividir por 2, terça parte é dividir por 3, quarta parte por 4, quinta parte por 5, décima parte por 10."
+  },
+  {
+   "nome": "Placar e conclusão",
+   "min": 5,
+   "texto": "Confira as missões com a turma, dando 1 ponto por resposta completa e certa. Pergunte: em quais missões sobrou alguma coisa? O resto pode ser maior que o número de grupos? Deixe que percebam, voltando à missão A, que se sobrassem 5 biscoitos daria para dar mais um para cada amigo, então o resto é sempre menor que o divisor."
+  }
+ ],
+ "avaliacao": "Recolha as folhas das missões. Critério: a equipe resolve corretamente pelo menos 4 das 6 missões e escreve a resposta com o significado do número (biscoitos por amigo, saquinhos, caixas). Individualmente, observe quem já confere a divisão usando a multiplicação mais o resto.",
+ "adaptacao": "Crianças com deficiência visual trabalham com feijões grandes ou tampinhas e pratos com borda alta para tatear. Para quem ainda tem dificuldade, use números menores na mesma missão (9 biscoitos para 4 amigos). Crianças que terminam antes podem inventar uma missão nova com resto 1. Em turma grande, duplique as missões e trabalhe com 8 equipes.",
+ "casa": "Repartir de verdade algo de casa (feijões, prendedores, colheres) entre 3 pessoas da família, desenhar como ficou e escrever quanto cada um ganhou e quanto sobrou.",
+ "desenhos": {
+  "pl03-mat-03-pratos": "<svg viewBox=\"0 0 380 256\"><rect x=\"2\" y=\"2\" width=\"376\" height=\"252\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"190\" y=\"26\" font-family=\"Arial\" font-size=\"15\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">17 biscoitos para 5 amigos</text><ellipse cx=\"46\" cy=\"92\" rx=\"32\" ry=\"22\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"92\" r=\"7\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"46\" cy=\"92\" r=\"7\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"92\" r=\"7\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"46\" y=\"136\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">amigo 1</text><ellipse cx=\"118\" cy=\"92\" rx=\"32\" ry=\"22\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"104\" cy=\"92\" r=\"7\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"118\" cy=\"92\" r=\"7\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"132\" cy=\"92\" r=\"7\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"118\" y=\"136\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">amigo 2</text><ellipse cx=\"190\" cy=\"92\" rx=\"32\" ry=\"22\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"176\" cy=\"92\" r=\"7\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"190\" cy=\"92\" r=\"7\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"204\" cy=\"92\" r=\"7\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"190\" y=\"136\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">amigo 3</text><ellipse cx=\"262\" cy=\"92\" rx=\"32\" ry=\"22\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"248\" cy=\"92\" r=\"7\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"262\" cy=\"92\" r=\"7\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"276\" cy=\"92\" r=\"7\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"262\" y=\"136\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">amigo 4</text><ellipse cx=\"334\" cy=\"92\" rx=\"32\" ry=\"22\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"320\" cy=\"92\" r=\"7\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"334\" cy=\"92\" r=\"7\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"348\" cy=\"92\" r=\"7\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"334\" y=\"136\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">amigo 5</text><rect x=\"126\" y=\"152\" width=\"128\" height=\"44\" rx=\"12\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"152\" cy=\"174\" r=\"7\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"174\" r=\"7\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"214\" y=\"179\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">sobram</text><text x=\"190\" y=\"222\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">17 ÷ 5 = 3 e sobram 2</text><text x=\"190\" y=\"242\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">confere: 5 × 3 + 2 = 17</text></svg>"
+ }
+}

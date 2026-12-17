@@ -1,0 +1,58 @@
+{
+ "id": "pl02-mat-01",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "titulo": "Gincana dos grupos iguais: somando parcelas para multiplicar",
+ "bncc": [
+  "EF02MA07"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Gincana",
+ "objetivos": [
+  "Resolver problemas de multiplicação por 2, 3, 4 e 5 com a ideia de somar parcelas iguais",
+  "Registrar a mesma quantidade como adição repetida e como multiplicação",
+  "Elaborar um problema simples de grupos iguais"
+ ],
+ "materiais": [
+  "Tampinhas de garrafa (cerca de 30 por equipe)",
+  "Pratinhos de papel, tampas de pote ou círculos de papel (5 por equipe)",
+  "Fichas com as 4 provas da gincana",
+  "Folha de registro por equipe e quadro de pontos no quadro"
+ ],
+ "preparo": "Separe a turma em 4 equipes (A, B, C e D) e entregue a cada uma um saquinho com tampinhas e 5 pratinhos. Escreva as provas em fichas: prova 1, monte 3 pratos com 4 tampinhas; prova 2, conte os sapatos de 5 colegas; prova 3, quantos dedos têm 4 mãos; prova 4, invente um problema de grupos iguais. Desenhe no quadro a tabela de pontos.",
+ "etapas": [
+  {
+   "nome": "O problema dos pratos",
+   "min": 8,
+   "texto": "Monte na mesa da frente 3 pratos com 4 tampinhas em cada um e pergunte: quantas tampinhas há ao todo? Ouça as estratégias: contar uma a uma, contar de 4 em 4, somar. Registre no quadro 4 + 4 + 4 = 12. Explique que quando somamos sempre o mesmo número podemos dizer 3 vezes 4 e escrever 3 x 4 = 12. Mostre o desenho para fixar as duas formas de escrever.",
+   "fig": "pl02-mat-01-pratos",
+   "legenda": "Três pratos com 4 tampinhas: a soma de parcelas iguais e a mesma conta escrita como multiplicação. Ao lado, o quadro de pontos da gincana."
+  },
+  {
+   "nome": "Provas 1 e 2",
+   "min": 14,
+   "texto": "Lance a prova 1: cada equipe monta os 3 pratos com 4 tampinhas, escreve a soma e a multiplicação na folha e levanta a mão. Ganha 2 pontos quem acertar as duas escritas. Prova 2: cada equipe escolhe 5 colegas, conta os sapatos de 2 em 2 e escreve 2 + 2 + 2 + 2 + 2 = 10 e 5 x 2 = 10. A professora confere nas mesas e marca os pontos no quadro com tracinhos."
+  },
+  {
+   "nome": "Provas 3 e 4",
+   "min": 16,
+   "texto": "Prova 3: quantos dedos têm 4 mãos? As equipes podem usar as próprias mãos para conferir. Resposta esperada: 5 + 5 + 5 + 5 = 20 e 4 x 5 = 20. Prova 4, a mais valiosa (3 pontos): cada equipe inventa um problema de grupos iguais com os pratos e as tampinhas, como: tenho 5 pratos com 3 tampinhas, quantas tenho? A equipe monta, escreve a soma e a multiplicação (3 + 3 + 3 + 3 + 3 = 15 e 5 x 3 = 15) e entrega a ficha para outra equipe resolver."
+  },
+  {
+   "nome": "Troca de problemas",
+   "min": 8,
+   "texto": "Cada equipe resolve o problema inventado pela equipe vizinha e confere com quem criou. A professora escolhe dois problemas para resolver no quadro com a turma toda, perguntando: qual número se repete? Quantas vezes ele aparece? Mostre que o número de pratos diz quantas vezes e o número em cada prato diz quanto se repete."
+  },
+  {
+   "nome": "Placar e fechamento",
+   "min": 4,
+   "texto": "Some os pontos de cada equipe no quadro contando os tracinhos de 2 em 2 ou de 5 em 5, usando a própria ideia da aula. Feche perguntando: em que situação da vida a gente soma grupos iguais? (pacotes de bala, rodas de bicicleta, pares de meia). Anote as ideias para o próximo encontro."
+  }
+ ],
+ "avaliacao": "Recolha as folhas de registro das equipes e verifique se cada prova tem a adição de parcelas iguais e a multiplicação correspondente com o resultado certo. Na prova 4, avalie se o problema criado tem grupos de mesmo tamanho e se a equipe soube resolver o problema da vizinha.",
+ "adaptacao": "Para crianças que ainda contam uma a uma, permita a contagem com as tampinhas e peça só a escrita da adição. Estudante cego pode montar os grupos com tampinhas em pratos com borda alta e contar pelo tato. Em turma grande, faça 6 equipes e use folhas de papel no lugar dos pratos.",
+ "casa": "Procurar em casa um exemplo de grupos iguais (pares de chinelos, pacotes, ovos na caixa), desenhar e escrever a soma e a multiplicação.",
+ "desenhos": {
+  "pl02-mat-01-pratos": "<svg viewBox=\"0 0 400 222\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"218\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"62\" cy=\"78\" rx=\"40\" ry=\"26\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"70\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"74\" cy=\"70\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"88\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"74\" cy=\"88\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"62\" y=\"126\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">4</text><ellipse cx=\"158\" cy=\"78\" rx=\"40\" ry=\"26\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"146\" cy=\"70\" r=\"7\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"70\" r=\"7\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"146\" cy=\"88\" r=\"7\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"88\" r=\"7\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"158\" y=\"126\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">4</text><ellipse cx=\"254\" cy=\"78\" rx=\"40\" ry=\"26\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"242\" cy=\"70\" r=\"7\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"266\" cy=\"70\" r=\"7\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"242\" cy=\"88\" r=\"7\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"266\" cy=\"88\" r=\"7\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"254\" y=\"126\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">4</text><text x=\"158\" y=\"32\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">3 pratos com 4 tampinhas</text><rect x=\"14\" y=\"140\" width=\"290\" height=\"70\" rx=\"10\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"159\" y=\"168\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">4 + 4 + 4 = 12</text><text x=\"92\" y=\"196\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" fill=\"#16213f\">3 vezes 4 = 12</text><text x=\"226\" y=\"196\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">ou  3 x 4 = 12</text><rect x=\"312\" y=\"14\" width=\"76\" height=\"196\" rx=\"10\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"350\" y=\"36\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">PONTOS</text><rect x=\"322\" y=\"48\" width=\"56\" height=\"32\" rx=\"8\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"338\" y=\"70\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">A</text><line x1=\"352\" y1=\"56\" x2=\"352\" y2=\"74\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"358\" y1=\"56\" x2=\"358\" y2=\"74\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"322\" y=\"88\" width=\"56\" height=\"32\" rx=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"338\" y=\"110\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">B</text><line x1=\"352\" y1=\"96\" x2=\"352\" y2=\"114\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"358\" y1=\"96\" x2=\"358\" y2=\"114\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"322\" y=\"128\" width=\"56\" height=\"32\" rx=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"338\" y=\"150\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">C</text><line x1=\"352\" y1=\"136\" x2=\"352\" y2=\"154\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"358\" y1=\"136\" x2=\"358\" y2=\"154\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"322\" y=\"168\" width=\"56\" height=\"32\" rx=\"8\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"338\" y=\"190\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">D</text><line x1=\"352\" y1=\"176\" x2=\"352\" y2=\"194\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"358\" y1=\"176\" x2=\"358\" y2=\"194\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>"
+ }
+}

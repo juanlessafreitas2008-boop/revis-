@@ -1,0 +1,60 @@
+{
+ "id": "pl11-mat-04",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "titulo": "Gincana do arremesso certeiro: média, variância e desvio padrão",
+ "bncc": [
+  "EM13MAT316",
+  "EM13MAT406"
+ ],
+ "duracao": "100 min",
+ "dinamica": "Gincana",
+ "objetivos": [
+  "Coletar dados de uma atividade física e organizá-los em tabela e gráfico de pontos",
+  "Calcular média, mediana, amplitude, variância e desvio padrão de conjuntos de dados",
+  "Interpretar o desvio padrão como medida de regularidade, comparando equipes com a mesma média"
+ ],
+ "materiais": [
+  "Trena ou barbante marcado de metro em metro (10 m)",
+  "Giz para marcar o chão do pátio",
+  "Bolinhas de papel amassado com fita crepe, uma por equipe",
+  "Fichas de registro",
+  "Calculadora ou celular"
+ ],
+ "preparo": "No pátio, marque com giz uma linha de lançamento e, a partir dela, linhas a cada 1 m até 9 m, com o alvo na linha dos 5 m. Faça as bolinhas de papel bem compactas, com fita crepe, para que não voem com o vento. Divida a turma em equipes de 5 e prepare para cada equipe uma ficha com a tabela: arremessador, distância (m), distância menos a média, quadrado dessa diferença.",
+ "etapas": [
+  {
+   "nome": "Regras da gincana",
+   "min": 10,
+   "texto": "Ainda na sala, explique o desafio: cada pessoa da equipe arremessa uma vez tentando acertar a linha dos 5 m. A distância é medida onde a bolinha toca o chão pela primeira vez, arredondada para o metro mais próximo. Haverá dois prêmios: \"mais perto do alvo em média\" e \"mais regular\". Pergunte: \"Uma equipe pode ter média perfeita e ainda assim ser irregular?\". Deixe a pergunta no quadro."
+  },
+  {
+   "nome": "Arremessos no pátio",
+   "min": 25,
+   "texto": "Leve a turma ao pátio. Cada equipe tem um medidor, um anotador e um fiscal de outra equipe, que confere a medida. Faça uma rodada de treino e depois a rodada valendo. Enquanto as equipes esperam a vez, peça que façam no caderno o gráfico de pontos da equipe que está arremessando, marcando cada arremesso sobre uma reta de 0 a 9 m. Volte para a sala com as fichas preenchidas."
+  },
+  {
+   "nome": "Média não conta tudo",
+   "min": 20,
+   "texto": "Mostre o desenho com duas equipes de exemplo: A teve 4, 5, 5, 6 e 5 metros; B teve 2, 8, 3, 7 e 5 metros. Calcule com a turma as médias: as duas dão 5 m e as medianas também. Peça a amplitude: 2 m na A e 6 m na B. Pergunte qual equipe merece o prêmio de regularidade e por quê. Explique que precisamos de um número que meça o quanto os dados se afastam da média: é aí que entram a variância e o desvio padrão.",
+   "fig": "pl11-mat-04-pontos",
+   "legenda": "Gráfico de pontos de duas equipes de exemplo: médias iguais, desvios padrão de 0,63 m e 2,28 m."
+  },
+  {
+   "nome": "Calculando o desvio padrão",
+   "min": 30,
+   "texto": "Com a equipe B no quadro, preencha a tabela: diferenças em relação à média (-3, 3, -2, 2, 0), quadrados (9, 9, 4, 4, 0), soma 26, variância 26 dividido por 5 = 5,2 e desvio padrão igual à raiz de 5,2, cerca de 2,28 m. Faça a equipe A junto com a turma: quadrados 1, 0, 0, 1, 0, soma 2, variância 0,4 e desvio padrão de cerca de 0,63 m. Explique por que elevamos ao quadrado (para os afastamentos negativos não cancelarem os positivos) e por que tiramos a raiz (para voltar à unidade metro). Depois, cada equipe calcula média, mediana, amplitude e desvio padrão dos próprios dados, conferindo na calculadora."
+  },
+  {
+   "nome": "Premiação e interpretação",
+   "min": 15,
+   "texto": "As equipes escrevem os resultados numa tabela coletiva no quadro. Entregue os dois prêmios simbólicos e peça que cada equipe interprete o próprio desvio padrão numa frase como \"nossos arremessos ficaram, em geral, a cerca de 1,2 m da nossa média\". Feche com exemplos em que a regularidade importa: o tempo de chegada de um ônibus, a dose de um remédio produzido numa fábrica, as notas de um aluno ao longo do ano."
+  }
+ ],
+ "avaliacao": "Recolha a ficha de cada equipe. Critério: tabela preenchida corretamente, desvio padrão calculado com no máximo pequenas diferenças de arredondamento e frase de interpretação que relacione o desvio à regularidade dos arremessos.",
+ "adaptacao": "Estudantes cadeirantes ou com mobilidade reduzida arremessam de onde estiverem confortáveis, com a linha de lançamento ajustada para eles, ou atuam como medidores e fiscais. Para estudantes cegos, um colega guia a direção do alvo com a voz. Com chuva, faça a gincana no corredor com bolinhas lançadas a um alvo a 2 m e medidas em centímetros.",
+ "casa": "Anotar o tempo, em minutos, que leva para chegar à escola em 5 dias e calcular a média e o desvio padrão desses tempos, dizendo se o trajeto é regular.",
+ "desenhos": {
+  "pl11-mat-04-pontos": "<svg viewBox=\"0 0 500 282\"><rect x=\"2\" y=\"2\" width=\"496\" height=\"278\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"250\" y=\"24\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Mesma média, dispersões diferentes (alvo a 5 m)</text><line x1=\"60\" y1=\"120\" x2=\"456\" y2=\"120\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M60 116v8 M104 116v8 M148 116v8 M192 116v8 M236 116v8 M280 116v8 M324 116v8 M368 116v8 M412 116v8 M456 116v8\" stroke=\"#16213f\" stroke-width=\"2\"/><text font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\"><tspan x=\"60\" y=\"138\">0</tspan><tspan x=\"104\" y=\"138\">1</tspan><tspan x=\"148\" y=\"138\">2</tspan><tspan x=\"192\" y=\"138\">3</tspan><tspan x=\"236\" y=\"138\">4</tspan><tspan x=\"280\" y=\"138\">5</tspan><tspan x=\"324\" y=\"138\">6</tspan><tspan x=\"368\" y=\"138\">7</tspan><tspan x=\"412\" y=\"138\">8</tspan><tspan x=\"456\" y=\"138\">9</tspan></text><circle cx=\"236\" cy=\"108\" r=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"280\" cy=\"108\" r=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"280\" cy=\"90\" r=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"324\" cy=\"108\" r=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"280\" cy=\"72\" r=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"280\" y1=\"50\" x2=\"280\" y2=\"124\" stroke=\"#e0708c\" stroke-width=\"2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><text x=\"16\" y=\"70\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" font-weight=\"bold\">Equipe A</text><text x=\"16\" y=\"86\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">4, 5, 5, 6, 5</text><text x=\"470\" y=\"70\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">média 5</text><text x=\"470\" y=\"86\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\" font-weight=\"bold\">desvio 0,63</text><line x1=\"60\" y1=\"230\" x2=\"456\" y2=\"230\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M60 226v8 M104 226v8 M148 226v8 M192 226v8 M236 226v8 M280 226v8 M324 226v8 M368 226v8 M412 226v8 M456 226v8\" stroke=\"#16213f\" stroke-width=\"2\"/><text font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\"><tspan x=\"60\" y=\"248\">0</tspan><tspan x=\"104\" y=\"248\">1</tspan><tspan x=\"148\" y=\"248\">2</tspan><tspan x=\"192\" y=\"248\">3</tspan><tspan x=\"236\" y=\"248\">4</tspan><tspan x=\"280\" y=\"248\">5</tspan><tspan x=\"324\" y=\"248\">6</tspan><tspan x=\"368\" y=\"248\">7</tspan><tspan x=\"412\" y=\"248\">8</tspan><tspan x=\"456\" y=\"248\">9</tspan></text><circle cx=\"148\" cy=\"218\" r=\"8\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"412\" cy=\"218\" r=\"8\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"192\" cy=\"218\" r=\"8\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"368\" cy=\"218\" r=\"8\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"280\" cy=\"218\" r=\"8\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"280\" y1=\"160\" x2=\"280\" y2=\"234\" stroke=\"#e0708c\" stroke-width=\"2\" stroke-dasharray=\"5 4\" stroke-linecap=\"round\"/><text x=\"16\" y=\"180\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" font-weight=\"bold\">Equipe B</text><text x=\"16\" y=\"196\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">2, 8, 3, 7, 5</text><text x=\"470\" y=\"180\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">média 5</text><text x=\"470\" y=\"196\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\" font-weight=\"bold\">desvio 2,28</text><text x=\"250\" y=\"268\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">distância do arremesso (m); linha tracejada: alvo e média</text></svg>"
+ }
+}

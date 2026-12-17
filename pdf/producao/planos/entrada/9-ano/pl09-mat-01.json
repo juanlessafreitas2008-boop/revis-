@@ -1,0 +1,63 @@
+{
+ "id": "pl09-mat-01",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "titulo": "A diagonal que não cabe em fração: construindo raiz de 2 com compasso",
+ "bncc": [
+  "EF09MA01",
+  "EF09MA02"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Mão na massa",
+ "objetivos": [
+  "Reconhecer que há segmentos, como a diagonal do quadrado de lado 1, cuja medida não é um número racional",
+  "Localizar números irracionais como raiz de 2, raiz de 5 e pi na reta numérica",
+  "Diferenciar números racionais de irracionais pela representação decimal"
+ ],
+ "materiais": [
+  "Régua, compasso e folha sulfite para cada dupla",
+  "Barbante (cerca de 4 m) e pregadores ou fita crepe",
+  "Tampas e potes redondos de tamanhos variados",
+  "Calculadora ou celular da professora",
+  "Cartões com os números -1/2, 1/2, 1,5, 2,5, raiz de 2, raiz de 5 e pi"
+ ],
+ "preparo": "Peça na aula anterior que tragam tampas redondas. Escreva os cartões da reta da turma. Estique o barbante numa parede da sala marcando 0, 1, 2 e 3 a cada 50 cm. Separe compassos; se faltarem, um barbante com lápis amarrado faz o arco.",
+ "etapas": [
+  {
+   "nome": "O desafio da diagonal",
+   "min": 8,
+   "texto": "Cada dupla desenha um quadrado de 10 cm de lado e mede a diagonal com a régua. Anote no quadro as medidas da turma: aparecem valores como 14 cm, 14,1 cm, 14,2 cm. Pergunte: qual é a medida exata? Se medíssemos com uma régua mil vezes mais precisa, chegaríamos a um número com fim? Deixe as hipóteses no quadro."
+  },
+  {
+   "nome": "Por que a conta não fecha",
+   "min": 10,
+   "texto": "Pelo teorema de Pitágoras, a diagonal d de um quadrado de lado 1 obedece a d² = 1² + 1² = 2, então d é o número que ao quadrado dá 2. Teste frações com a turma: (7/5)² = 49/25 = 1,96; (17/12)² = 289/144, que dá cerca de 2,0069. Chega perto e nunca dá 2 exato. Mostre na calculadora: 1,41421356..., com casas decimais infinitas e sem período. Esse número é a raiz de 2, um número irracional. No quadrado de 10 cm, a diagonal mede 10 vezes raiz de 2, cerca de 14,14 cm: as medidas da turma estavam certas dentro da precisão da régua."
+  },
+  {
+   "nome": "Construção com compasso",
+   "min": 14,
+   "texto": "Cada dupla traça uma reta e marca 0, 1, 2 e 3 com unidade de 5 cm. Sobre o segmento de 0 a 1 constrói um quadrado e traça a diagonal. Com a ponta seca do compasso no 0 e abertura até o canto do quadrado, gira o arco até a reta: o ponto encontrado é raiz de 2, a cerca de 7,07 cm do zero. Depois repete com um retângulo de 2 por 1: a diagonal mede raiz de 5 (porque 2² + 1² = 5) e cai a cerca de 11,18 cm do zero. Confira os pontos passando pelas duplas.",
+   "fig": "pl09-mat-01-compasso",
+   "legenda": "O arco leva a diagonal do quadrado de lado 1 até a reta (raiz de 2) e a do retângulo 2 por 1 (raiz de 5)."
+  },
+  {
+   "nome": "Barbante e tampas: o pi",
+   "min": 10,
+   "texto": "As duplas contornam uma tampa com barbante, medem o comprimento da volta e o diâmetro e dividem um pelo outro. Registre no quadro: os resultados ficam perto de 3,1. Explique que essa razão é a mesma para qualquer círculo e se chama pi, outro número irracional, com valor aproximado 3,14159. Na reta da dupla, pi fica a cerca de 15,7 cm do zero."
+  },
+  {
+   "nome": "A reta da turma",
+   "min": 8,
+   "texto": "Distribua os cartões e peça a voluntários que prendam cada número no barbante da parede, explicando a posição. Depois a turma classifica: racionais (-1/2, 1/2, 1,5 e 2,5, que podem ser escritos como fração de inteiros) e irracionais (raiz de 2, raiz de 5 e pi, com decimal infinita não periódica). Feche: juntos, eles formam os números reais, e todo ponto da reta corresponde a um número real.",
+   "fig": "pl09-mat-01-reta",
+   "legenda": "Reta da turma: em azul os racionais, em rosa os irracionais."
+  }
+ ],
+ "avaliacao": "Recolha a folha da dupla: a construção deve ter o quadrado, a diagonal e o arco levando raiz de 2 até perto de 7,1 cm (com unidade de 5 cm). Peça também uma frase explicando por que raiz de 2 não é racional e a classificação correta dos 7 números da reta.",
+ "adaptacao": "Para quem tem dificuldade motora com o compasso, use o barbante esticado com lápis na ponta ou faça a construção em dupla com divisão de tarefas. Para baixa visão, use unidade de 10 cm em papel pardo e linhas grossas. Sem compasso suficiente, faça a construção grande no quadro com barbante e giz.",
+ "casa": "Construir na reta, com régua e compasso, o ponto da raiz de 10 usando um retângulo de 3 por 1 e explicar a conta de Pitágoras que justifica a construção.",
+ "desenhos": {
+  "pl09-mat-01-compasso": "<svg viewBox=\"0 0 320 206\"><rect x=\"2\" y=\"2\" width=\"316\" height=\"202\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"160\" y=\"22\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Levando a diagonal para a reta com o compasso</text><rect x=\"30\" y=\"80\" width=\"140\" height=\"70\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><rect x=\"30\" y=\"80\" width=\"70\" height=\"70\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"30\" y1=\"150\" x2=\"100\" y2=\"80\" stroke=\"#e0708c\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"150\" x2=\"170\" y2=\"80\" stroke=\"#7a55d6\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M100 80 A99.0 99.0 0 0 1 129.0 150\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><path d=\"M170 80 A156.5 156.5 0 0 1 186.5 150\" fill=\"none\" stroke=\"#7a55d6\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><line x1=\"14\" y1=\"150\" x2=\"306\" y2=\"150\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"144\" x2=\"30\" y2=\"156\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"30\" y=\"174\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\">0</text><line x1=\"100\" y1=\"144\" x2=\"100\" y2=\"156\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"100\" y=\"174\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\">1</text><line x1=\"170\" y1=\"144\" x2=\"170\" y2=\"156\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"170\" y=\"174\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\">2</text><line x1=\"240\" y1=\"144\" x2=\"240\" y2=\"156\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"240\" y=\"174\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\">3</text><circle cx=\"128.99494936611666\" cy=\"150\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"128.99494936611666\" y=\"190\" font-family=\"Arial\" font-size=\"13\" fill=\"#e0708c\" text-anchor=\"middle\" font-weight=\"bold\">√2</text><circle cx=\"186.5247584249853\" cy=\"150\" r=\"5\" fill=\"#7a55d6\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"186.5247584249853\" y=\"190\" font-family=\"Arial\" font-size=\"13\" fill=\"#7a55d6\" text-anchor=\"middle\" font-weight=\"bold\">√5</text><text x=\"59.0\" y=\"107.0\" font-family=\"Arial\" font-size=\"13\" fill=\"#e0708c\" font-weight=\"bold\">d</text></svg>",
+  "pl09-mat-01-reta": "<svg viewBox=\"0 0 340 184\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"180\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"22\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Reta da turma: racionais e irracionais</text><line x1=\"20\" y1=\"100\" x2=\"320\" y2=\"100\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"95\" x2=\"30\" y2=\"105\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"30\" y=\"120\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">-1</text><line x1=\"92\" y1=\"95\" x2=\"92\" y2=\"105\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"92\" y=\"120\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">0</text><line x1=\"154\" y1=\"95\" x2=\"154\" y2=\"105\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"154\" y=\"120\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">1</text><line x1=\"216\" y1=\"95\" x2=\"216\" y2=\"105\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"216\" y=\"120\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">2</text><line x1=\"278\" y1=\"95\" x2=\"278\" y2=\"105\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"278\" y=\"120\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">3</text><line x1=\"61.0\" y1=\"100\" x2=\"61.0\" y2=\"76\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"43.0\" y=\"54\" width=\"36\" height=\"22\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"61.0\" y=\"70\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">-1/2</text><line x1=\"123.0\" y1=\"100\" x2=\"123.0\" y2=\"126\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"105.0\" y=\"126\" width=\"36\" height=\"22\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"123.0\" y=\"142\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">1/2</text><line x1=\"179.68124086713192\" y1=\"100\" x2=\"179.68124086713192\" y2=\"76\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"161.68124086713192\" y=\"54\" width=\"36\" height=\"22\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"179.68124086713192\" y=\"70\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">√2</text><line x1=\"185.0\" y1=\"100\" x2=\"185.0\" y2=\"126\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"167.0\" y=\"126\" width=\"36\" height=\"22\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"185.0\" y=\"142\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">1,5</text><line x1=\"230.63621460498698\" y1=\"100\" x2=\"230.63621460498698\" y2=\"76\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"212.63621460498698\" y=\"54\" width=\"36\" height=\"22\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"230.63621460498698\" y=\"70\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">√5</text><line x1=\"247.0\" y1=\"100\" x2=\"247.0\" y2=\"126\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"229.0\" y=\"126\" width=\"36\" height=\"22\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"247.0\" y=\"142\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">2,5</text><line x1=\"286.7787445225672\" y1=\"100\" x2=\"286.7787445225672\" y2=\"76\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"268.7787445225672\" y=\"54\" width=\"36\" height=\"22\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"286.7787445225672\" y=\"70\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">π</text><rect x=\"40\" y=\"158\" width=\"16\" height=\"14\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"62\" y=\"170\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\">racional</text><rect x=\"150\" y=\"158\" width=\"16\" height=\"14\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"172\" y=\"170\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\">irracional</text></svg>"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "id": "pl10-cie-03",
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "titulo": "Experimento da régua que cai: medindo o tempo de reação com a queda livre",
+ "bncc": [
+  "EM13CNT204",
+  "EM13CNT301"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Experimento",
+ "objetivos": [
+  "Aplicar a equação da queda livre para transformar distância em tempo",
+  "Planejar repetições, registrar dados e calcular médias",
+  "Interpretar resultados e propor hipóteses sobre fatores que alteram o tempo de reação"
+ ],
+ "materiais": [
+  "Réguas de 30 cm ou de 50 cm (uma por dupla)",
+  "Fita crepe e caneta para marcar a escala de tempo na régua",
+  "Tabela de registro no caderno",
+  "Calculadora do celular"
+ ],
+ "preparo": "Faça as contas antes, com g = 9,8 m/s² e d = g · t² ÷ 2, que dá as marcas para colar na régua: 0,10 s em 4,9 cm; 0,14 s em 9,6 cm; 0,18 s em 15,9 cm; 0,20 s em 19,6 cm; 0,22 s em 23,7 cm; 0,24 s em 28,2 cm; 0,26 s em 33,1 cm; 0,28 s em 38,4 cm. Copie essa tabela no quadro. Organize as carteiras em duplas.",
+ "etapas": [
+  {
+   "nome": "Desafio de abertura",
+   "min": 6,
+   "texto": "Segure uma régua na vertical acima da mão de um voluntário, com o zero entre o polegar e o indicador dele, sem encostar. Diga que vai soltar sem avisar e ele deve pegar o mais rápido possível. Repita com outro voluntário. Pergunte: quem foi mais rápido? Como transformar esses centímetros em segundos? Lembre que, sem resistência do ar importante, todo objeto em queda livre perto da Terra ganha velocidade do mesmo jeito, com aceleração de cerca de 9,8 m/s²."
+  },
+  {
+   "nome": "Da distância ao tempo",
+   "min": 10,
+   "texto": "Escreva d = g · t² ÷ 2 e explique cada letra. Resolva com a turma um exemplo: se a régua caiu 20 cm (0,20 m), então t² = 2 × 0,20 ÷ 9,8, cerca de 0,041, e t é cerca de 0,20 s. Mostre a tabela e o desenho da régua-cronômetro (o zero fica embaixo, entre os dedos de quem pega) e peça que cada dupla cole uma tira de fita crepe ao lado da escala e marque os tempos nas distâncias calculadas. Pergunte por que as marcas de tempo não ficam igualmente espaçadas (a régua cai cada vez mais rápido, então em tempos iguais percorre distâncias cada vez maiores).",
+   "fig": "pl10-cie-03-regua",
+   "legenda": "Régua-cronômetro: à esquerda a distância de queda, à direita o tempo correspondente, calculado pela queda livre."
+  },
+  {
+   "nome": "Coleta de dados",
+   "min": 18,
+   "texto": "Cada aluno faz 5 tentativas com a mão que escreve e 5 com a outra mão; o colega solta a régua em momentos imprevisíveis e anota a distância. Depois, faz mais 5 tentativas enquanto responde a uma conta de cabeça feita pelo colega (por exemplo, 7 × 8), simulando distração. Exemplo para conferir o cálculo: distâncias 14, 17, 15, 19 e 15 cm dão tempos de cerca de 0,169; 0,186; 0,175; 0,197 e 0,175 s, com média de 0,18 s. Oriente: o cotovelo apoiado na mesa e a mão sempre na mesma altura."
+  },
+  {
+   "nome": "Análise da turma",
+   "min": 12,
+   "texto": "Monte no quadro uma tabela com as médias de alguns alunos nas três condições. Pergunte: em que condição o tempo foi maior? Por que repetir 5 vezes em vez de uma? O que pode atrapalhar a medida (soltar com um tranco, a mão já fechando antes)? Comente que o tempo de reação visual de uma pessoa atenta costuma ficar perto de 0,2 s e aumenta com distração e cansaço. Faça a conta junto: um carro a 60 km/h anda cerca de 16,7 m por segundo; com 0,2 s a mais de reação por distração, percorre mais de 3 m antes de o motorista começar a frear."
+  },
+  {
+   "nome": "Conclusão escrita",
+   "min": 4,
+   "texto": "Cada aluno escreve uma conclusão de 3 linhas: qual foi seu tempo médio, qual condição deu o maior tempo e que relação isso tem com usar o celular enquanto se anda de bicicleta, moto ou carro."
+  }
+ ],
+ "avaliacao": "Recolha as tabelas. Considere adequado quando há as 15 medidas, os tempos estão calculados corretamente (pela régua marcada ou pela fórmula), as médias estão certas e a conclusão compara as condições com base nos dados.",
+ "adaptacao": "Estudantes cegos podem fazer o experimento com aviso sonoro: o colega diz \"já\" ao soltar, e a turma compara reação auditiva e visual. Para quem tem dificuldade motora nas mãos, ele pode ser quem solta e registra. Para dificuldade com a fórmula, a régua já marcada dispensa o cálculo.",
+ "casa": "Repetir o experimento com 3 pessoas da família de idades diferentes e comparar as médias, anotando se houve diferença e uma hipótese para ela.",
+ "desenhos": {
+  "pl10-cie-03-regua": "<svg viewBox=\"0 0 340 198\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"194\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><g font-family=\"Arial\" fill=\"#16213f\"><rect x=\"120\" y=\"18\" width=\"70\" height=\"174\" rx=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"14\" y=\"28\" font-size=\"11\" font-weight=\"bold\">distância (cm)</text><text x=\"198\" y=\"28\" font-size=\"11\" font-weight=\"bold\">tempo (s)</text><line x1=\"120\" y1=\"184.0\" x2=\"140\" y2=\"184.0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"112\" y=\"188.0\" font-size=\"11\" text-anchor=\"end\">0</text><line x1=\"120\" y1=\"165.0\" x2=\"140\" y2=\"165.0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"112\" y=\"169.0\" font-size=\"11\" text-anchor=\"end\">5</text><line x1=\"120\" y1=\"146.0\" x2=\"140\" y2=\"146.0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"112\" y=\"150.0\" font-size=\"11\" text-anchor=\"end\">10</text><line x1=\"120\" y1=\"127.0\" x2=\"140\" y2=\"127.0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"112\" y=\"131.0\" font-size=\"11\" text-anchor=\"end\">15</text><line x1=\"120\" y1=\"108.0\" x2=\"140\" y2=\"108.0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"112\" y=\"112.0\" font-size=\"11\" text-anchor=\"end\">20</text><line x1=\"120\" y1=\"89.0\" x2=\"140\" y2=\"89.0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"112\" y=\"93.0\" font-size=\"11\" text-anchor=\"end\">25</text><line x1=\"120\" y1=\"70.0\" x2=\"140\" y2=\"70.0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"112\" y=\"74.0\" font-size=\"11\" text-anchor=\"end\">30</text><line x1=\"120\" y1=\"51.0\" x2=\"140\" y2=\"51.0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"112\" y=\"55.0\" font-size=\"11\" text-anchor=\"end\">35</text><line x1=\"120\" y1=\"32.0\" x2=\"140\" y2=\"32.0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"112\" y=\"36.0\" font-size=\"11\" text-anchor=\"end\">40</text><line x1=\"170\" y1=\"165.38\" x2=\"190\" y2=\"165.38\" stroke=\"#e0708c\" stroke-width=\"2\"/><text x=\"198\" y=\"169.38\" font-size=\"11\">0,10</text><line x1=\"170\" y1=\"147.52\" x2=\"190\" y2=\"147.52\" stroke=\"#e0708c\" stroke-width=\"2\"/><text x=\"198\" y=\"151.52\" font-size=\"11\">0,14</text><line x1=\"170\" y1=\"123.58\" x2=\"190\" y2=\"123.58\" stroke=\"#e0708c\" stroke-width=\"2\"/><text x=\"198\" y=\"127.58\" font-size=\"11\">0,18</text><line x1=\"170\" y1=\"109.52\" x2=\"190\" y2=\"109.52\" stroke=\"#e0708c\" stroke-width=\"2\"/><text x=\"198\" y=\"113.52\" font-size=\"11\">0,20</text><line x1=\"170\" y1=\"93.94000000000001\" x2=\"190\" y2=\"93.94000000000001\" stroke=\"#e0708c\" stroke-width=\"2\"/><text x=\"198\" y=\"97.94000000000001\" font-size=\"11\">0,22</text><line x1=\"170\" y1=\"76.84\" x2=\"190\" y2=\"76.84\" stroke=\"#e0708c\" stroke-width=\"2\"/><text x=\"198\" y=\"80.84\" font-size=\"11\">0,24</text><line x1=\"170\" y1=\"58.22\" x2=\"190\" y2=\"58.22\" stroke=\"#e0708c\" stroke-width=\"2\"/><text x=\"198\" y=\"62.22\" font-size=\"11\">0,26</text><line x1=\"170\" y1=\"38.08000000000001\" x2=\"190\" y2=\"38.08000000000001\" stroke=\"#e0708c\" stroke-width=\"2\"/><text x=\"198\" y=\"42.08000000000001\" font-size=\"11\">0,28</text><text x=\"250\" y=\"160\" font-size=\"11\">dedos de quem</text><text x=\"250\" y=\"174\" font-size=\"11\">pega, no zero</text><line x1=\"248\" y1=\"168\" x2=\"196\" y2=\"182\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"196,182 202,177 204,183\" fill=\"#16213f\"/><rect x=\"244\" y=\"40\" width=\"88\" height=\"56\" rx=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"288\" y=\"58\" font-size=\"11\" text-anchor=\"middle\">t = raiz de</text><text x=\"288\" y=\"72\" font-size=\"11\" text-anchor=\"middle\">(2d ÷ 9,8)</text><text x=\"288\" y=\"88\" font-size=\"11\" text-anchor=\"middle\">d em metros</text></g></svg>"
+ }
+}

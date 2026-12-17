@@ -1,0 +1,59 @@
+{
+ "id": "pl05-mat-01",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "titulo": "Lanchonete das combinações: árvore de possibilidades com recortes",
+ "bncc": [
+  "EF05MA09"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Mão na massa",
+ "objetivos": [
+  "Montar concretamente todas as combinações possíveis entre os elementos de duas coleções",
+  "Organizar as combinações em diagrama de árvore e em tabela de dupla entrada",
+  "Concluir que o número de combinações é dado pela multiplicação das quantidades de cada coleção",
+  "Elaborar um problema de contagem com o princípio multiplicativo"
+ ],
+ "materiais": [
+  "Recortes de papel em forma de pão em 3 cores (francês, integral, de milho), 4 de cada cor por grupo",
+  "Recortes de recheio em 4 cores (queijo, frango, ovo, tomate), 3 de cada cor por grupo",
+  "Folha grande ou cartolina por grupo, cola ou fita",
+  "Quadro para a árvore e a tabela"
+ ],
+ "preparo": "Recorte os pães e os recheios em papel colorido (ou desenhe em papel branco e peça para pintarem). Cada grupo de 4 recebe um envelope com 12 recortes de pão (4 de cada tipo) e 12 de recheio (3 de cada). Escreva no quadro o cardápio da Lanchonete da turma: pães francês, integral e de milho; recheios queijo, frango, ovo e tomate.",
+ "etapas": [
+  {
+   "nome": "O cardápio da lanchonete",
+   "min": 7,
+   "texto": "Apresente o cardápio e a regra: cada lanche leva 1 pão e 1 recheio. Pergunte: quantos lanches diferentes a lanchonete consegue oferecer? Anote no quadro os palpites, sem corrigir. Costumam aparecer 7 (somando 3 e 4) e 12. Diga que cada grupo vai descobrir montando os lanches de verdade, com recortes."
+  },
+  {
+   "nome": "Montando os lanches",
+   "min": 15,
+   "texto": "Os grupos colam na folha um lanche ao lado do outro (um pão e um recheio por par), tentando montar todos os lanches diferentes sem repetir nenhum. Circule fazendo perguntas: como vocês sabem que não falta nenhum? Como garantir que não repetiram? Valorize os grupos que inventarem uma organização, por exemplo, terminar todos os lanches do pão francês antes de passar para o integral. Ao final, cada grupo diz quantos lanches encontrou e como fez."
+  },
+  {
+   "nome": "Árvore e tabela",
+   "min": 12,
+   "texto": "Mostre o desenho da árvore de possibilidades: de cada pão saem 4 galhos, um para cada recheio, e os lanches ficam numerados de 1 a 12. Pergunte: quantos galhos saem de cada pão? Quantos pães existem? Então quantas pontas tem a árvore? Construa no quadro também a tabela de dupla entrada, com os pães nas linhas e os recheios nas colunas: são 3 linhas e 4 colunas, 12 casinhas, uma para cada lanche. Registre a conclusão: 3 pães vezes 4 recheios dá 3 × 4 = 12 lanches. Volte aos palpites e pergunte por que 3 + 4 não funciona.",
+   "fig": "pl05-mat-01-arvore",
+   "legenda": "Árvore de possibilidades da lanchonete: 3 pães com 4 recheios cada formam 12 lanches diferentes."
+  },
+  {
+   "nome": "E se tiver suco?",
+   "min": 10,
+   "texto": "Desafio: a lanchonete passa a oferecer um combo com lanche e suco, e há 2 sabores de suco (laranja e maracujá). Quantos combos diferentes existem? Os grupos prolongam a árvore no papel, desenhando 2 galhos a partir de cada um dos 12 lanches. Conclusão para o quadro: 12 × 2 = 24 combos, ou 3 × 4 × 2 = 24. Pergunte: e se a lanchonete tirasse o recheio de ovo? (3 × 3 × 2 = 18 combos)."
+  },
+  {
+   "nome": "Nossos problemas",
+   "min": 6,
+   "texto": "Cada grupo cria um problema parecido com outra situação do dia a dia, por exemplo, 5 camisetas e 3 bermudas para combinar ou 4 sabores de sorvete e 2 tipos de casquinha, e escreve a resposta com a multiplicação. Os grupos trocam os problemas e resolvem o do outro em casa ou na próxima aula."
+  }
+ ],
+ "avaliacao": "Folha do grupo com os 12 lanches sem repetição e a árvore do combo com 24 pontas. Critério individual (observado nas falas e no problema criado): o estudante explica que o total vem da multiplicação das quantidades e não da soma.",
+ "adaptacao": "Para estudantes com deficiência visual, faça os recheios com texturas diferentes (EVA, lixa, algodão, papel crepom). Quem tem dificuldade com a escrita pode registrar apenas colando os recortes e dizendo a multiplicação oralmente. Sem papel colorido, os pães e recheios podem ser letras e números escritos em tiras (F, I, M e 1, 2, 3, 4).",
+ "casa": "Contar quantos jeitos diferentes dá para combinar 3 blusas e 2 calças que você tem (ou imaginar), desenhando a árvore de possibilidades.",
+ "desenhos": {
+  "pl05-mat-01-arvore": "<svg viewBox=\"0 0 340 236\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"232\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/> <g font-family=\"Arial\" fill=\"#16213f\"><text x=\"28\" y=\"24\" font-size=\"13\" font-weight=\"bold\">pão</text><text x=\"168\" y=\"24\" font-size=\"13\" font-weight=\"bold\">recheio</text><line x1=\"118\" y1=\"62\" x2=\"168\" y2=\"42\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"168\" y=\"34\" width=\"70\" height=\"15\" rx=\"5\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"173\" y=\"45\" font-size=\"11\">queijo</text><text x=\"250\" y=\"45\" font-size=\"11\">1</text><line x1=\"118\" y1=\"62\" x2=\"168\" y2=\"58\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"168\" y=\"50\" width=\"70\" height=\"15\" rx=\"5\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"173\" y=\"61\" font-size=\"11\">frango</text><text x=\"250\" y=\"61\" font-size=\"11\">2</text><line x1=\"118\" y1=\"62\" x2=\"168\" y2=\"74\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"168\" y=\"66\" width=\"70\" height=\"15\" rx=\"5\" fill=\"#ffe9a8\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"173\" y=\"77\" font-size=\"11\">ovo</text><text x=\"250\" y=\"77\" font-size=\"11\">3</text><line x1=\"118\" y1=\"62\" x2=\"168\" y2=\"90\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"168\" y=\"82\" width=\"70\" height=\"15\" rx=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"173\" y=\"93\" font-size=\"11\">tomate</text><text x=\"250\" y=\"93\" font-size=\"11\">4</text><rect x=\"28\" y=\"48\" width=\"90\" height=\"28\" rx=\"10\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"73\" y=\"67\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">francês</text><line x1=\"118\" y1=\"126\" x2=\"168\" y2=\"106\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"168\" y=\"98\" width=\"70\" height=\"15\" rx=\"5\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"173\" y=\"109\" font-size=\"11\">queijo</text><text x=\"250\" y=\"109\" font-size=\"11\">5</text><line x1=\"118\" y1=\"126\" x2=\"168\" y2=\"122\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"168\" y=\"114\" width=\"70\" height=\"15\" rx=\"5\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"173\" y=\"125\" font-size=\"11\">frango</text><text x=\"250\" y=\"125\" font-size=\"11\">6</text><line x1=\"118\" y1=\"126\" x2=\"168\" y2=\"138\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"168\" y=\"130\" width=\"70\" height=\"15\" rx=\"5\" fill=\"#ffe9a8\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"173\" y=\"141\" font-size=\"11\">ovo</text><text x=\"250\" y=\"141\" font-size=\"11\">7</text><line x1=\"118\" y1=\"126\" x2=\"168\" y2=\"154\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"168\" y=\"146\" width=\"70\" height=\"15\" rx=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"173\" y=\"157\" font-size=\"11\">tomate</text><text x=\"250\" y=\"157\" font-size=\"11\">8</text><rect x=\"28\" y=\"112\" width=\"90\" height=\"28\" rx=\"10\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"73\" y=\"131\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">integral</text><line x1=\"118\" y1=\"190\" x2=\"168\" y2=\"170\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"168\" y=\"162\" width=\"70\" height=\"15\" rx=\"5\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"173\" y=\"173\" font-size=\"11\">queijo</text><text x=\"250\" y=\"173\" font-size=\"11\">9</text><line x1=\"118\" y1=\"190\" x2=\"168\" y2=\"186\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"168\" y=\"178\" width=\"70\" height=\"15\" rx=\"5\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"173\" y=\"189\" font-size=\"11\">frango</text><text x=\"250\" y=\"189\" font-size=\"11\">10</text><line x1=\"118\" y1=\"190\" x2=\"168\" y2=\"202\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"168\" y=\"194\" width=\"70\" height=\"15\" rx=\"5\" fill=\"#ffe9a8\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"173\" y=\"205\" font-size=\"11\">ovo</text><text x=\"250\" y=\"205\" font-size=\"11\">11</text><line x1=\"118\" y1=\"190\" x2=\"168\" y2=\"218\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"168\" y=\"210\" width=\"70\" height=\"15\" rx=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"173\" y=\"221\" font-size=\"11\">tomate</text><text x=\"250\" y=\"221\" font-size=\"11\">12</text><rect x=\"28\" y=\"176\" width=\"90\" height=\"28\" rx=\"10\" fill=\"#ffe08a\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"73\" y=\"195\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\">de milho</text> <rect x=\"268\" y=\"96\" width=\"62\" height=\"56\" rx=\"10\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"299\" y=\"118\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\">3 × 4</text><text x=\"299\" y=\"140\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\">= 12</text></g></svg>"
+ }
+}

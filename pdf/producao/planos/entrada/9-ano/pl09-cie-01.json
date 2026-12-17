@@ -1,0 +1,68 @@
+{
+ "id": "pl09-cie-01",
+ "serie": "9º ano",
+ "materia": "Ciências",
+ "titulo": "Laboratório de luz colorida: lanternas, celofane e cores primárias",
+ "bncc": [
+  "EF09CI04"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Experimento",
+ "objetivos": [
+  "Verificar experimentalmente que vermelho, verde e azul são as cores primárias da luz e que combinadas formam outras cores e o branco",
+  "Explicar a cor de um objeto pela luz que ele reflete",
+  "Diferenciar a mistura de luzes da mistura de tintas"
+ ],
+ "materiais": [
+  "3 lanternas ou celulares com lanterna por grupo (ou 3 para a turma toda)",
+  "Papel celofane vermelho, verde e azul e elásticos",
+  "Parede ou cartolina branca",
+  "Objetos coloridos (fruta vermelha, folhas de papel branca e verde)",
+  "Disco de papelão pintado com as cores do arco-íris e um lápis no centro",
+  "Ficha de previsões e resultados"
+ ],
+ "preparo": "Prenda 2 ou 3 camadas de celofane na frente de cada lanterna com elástico (uma vermelha, uma verde, uma azul) e teste antes no escuro. Prepare o disco de Newton com 7 fatias coloridas. Combine com a escola uma sala que possa ser escurecida com cortinas ou papel pardo nas janelas.",
+ "etapas": [
+  {
+   "nome": "Tinta é igual a luz?",
+   "min": 5,
+   "texto": "Pergunte: misturando tinta amarela e azul, dá verde. E misturando luz vermelha com luz verde, o que dá? Anote as hipóteses no quadro sem corrigir. A maioria aposta em marrom ou num tom escuro, como acontece com as tintas. Anuncie que o experimento vai responder."
+  },
+  {
+   "nome": "Previsões dos grupos",
+   "min": 8,
+   "texto": "Entregue a ficha com 4 misturas: vermelho + verde, vermelho + azul, verde + azul e as três juntas. Cada grupo escreve a previsão e o porquê. Explique o procedimento: com a sala escura, duas lanternas apontam para a parede branca, cada uma formando um círculo de luz, e os círculos vão se aproximando até se sobrepor. Só olhamos a parte em que as luzes se somam."
+  },
+  {
+   "nome": "Somando luzes na parede",
+   "min": 15,
+   "texto": "Escureça a sala e faça as combinações, uma de cada vez, com um grupo segurando as lanternas e os outros registrando. Os resultados esperados são: vermelho + verde dá amarelo; vermelho + azul dá magenta (rosa arroxeado); verde + azul dá ciano (azul-claro); as três juntas dão uma luz quase branca. Avise que o celofane não é um filtro perfeito, então os tons podem sair mais claros ou puxados para outra cor, e isso é normal num experimento escolar. Pergunte: a mistura de luzes ficou mais clara ou mais escura? (Mais clara, porque luz somada é mais luz.)",
+   "fig": "pl09-cie-01-mistura",
+   "legenda": "Mistura de luzes: duas primárias formam amarelo, magenta ou ciano, e as três juntas formam o branco."
+  },
+  {
+   "nome": "Objetos sob luz colorida",
+   "min": 10,
+   "texto": "Ilumine a maçã, a folha branca e a folha verde com a luz branca, depois com a vermelha e depois com a verde. Antes de cada troca, peça a previsão. A maçã vermelha sob luz verde parece escura, porque ela reflete principalmente o vermelho e quase não há vermelho para refletir. A folha branca fica da cor da luz, porque reflete todas. Conclusão: a cor de um objeto depende da luz que chega e da luz que ele reflete.",
+   "fig": "pl09-cie-01-objetos",
+   "legenda": "Resultado esperado: cada objeto mostra a luz que reflete; sem essa luz, ele parece escuro."
+  },
+  {
+   "nome": "Disco de Newton e tela do celular",
+   "min": 7,
+   "texto": "Acenda as luzes e gire o disco colorido no lápis: as cores se misturam aos olhos e o disco parece esbranquiçado, um cinza claro. Depois pingue uma gotinha de água sobre a tela branca de um celular (tela protegida por película ou bem seca depois) e olhe de perto: a gota funciona como lupa e mostra pontinhos vermelhos, verdes e azuis. As telas formam todas as cores combinando essas três luzes."
+  },
+  {
+   "nome": "Conclusão da turma",
+   "min": 5,
+   "texto": "Volte às hipóteses da abertura e confira quais se confirmaram. Registre: as cores primárias da luz são vermelho, verde e azul; somadas formam outras cores e o branco; a luz branca do sol contém várias cores; e tinta funciona diferente, porque cada pigmento absorve parte da luz em vez de somar."
+  }
+ ],
+ "avaliacao": "Ficha do grupo com previsões, resultados observados e explicação para a maçã escura sob luz verde. Critério: os 4 resultados de mistura registrados e uma explicação que use a ideia de luz refletida.",
+ "adaptacao": "Para estudantes com daltonismo, peça que registrem também a claridade (mais clara, mais escura) e trabalhem em dupla com quem descreve as cores; ninguém é exposto. Estudantes com baixa visão ficam perto da parede. Sem sala escura, use uma caixa de papelão grande com um furo para observar as luzes dentro dela.",
+ "casa": "Observar à noite um objeto colorido sob a luz de casa e sob a lanterna do celular coberta com um saco plástico colorido e descrever em 3 linhas o que mudou e por quê.",
+ "desenhos": {
+  "pl09-cie-01-mistura": "<svg viewBox=\"0 0 340 238\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"234\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"22\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Misturando luzes: cores primárias da luz</text><circle cx=\"125\" cy=\"95\" r=\"60\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"215\" cy=\"95\" r=\"60\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"170\" cy=\"165\" r=\"60\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"57.0\" y=\"73\" width=\"70\" height=\"20\" rx=\"6\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"92\" y=\"88\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">vermelho</text><rect x=\"223.5\" y=\"73\" width=\"49\" height=\"20\" rx=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"248\" y=\"88\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">verde</text><rect x=\"149.0\" y=\"193\" width=\"42\" height=\"20\" rx=\"6\" fill=\"#7b9be8\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"170\" y=\"208\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">azul</text><rect x=\"138.5\" y=\"66\" width=\"63\" height=\"20\" rx=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"170\" y=\"81\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">amarelo</text><rect x=\"102.5\" y=\"132\" width=\"63\" height=\"20\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"134\" y=\"147\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">magenta</text><rect x=\"181.5\" y=\"132\" width=\"49\" height=\"20\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"206\" y=\"147\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">ciano</text><rect x=\"142.0\" y=\"102\" width=\"56\" height=\"20\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"170\" y=\"117\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">branco</text></svg>",
+  "pl09-cie-01-objetos": "<svg viewBox=\"0 0 400 172\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"168\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"200\" y=\"22\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Como o objeto aparece sob cada luz</text><rect x=\"130\" y=\"34\" width=\"82\" height=\"24\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"171\" y=\"50\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">luz branca</text><rect x=\"218\" y=\"34\" width=\"82\" height=\"24\" rx=\"6\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"259\" y=\"50\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">luz vermelha</text><rect x=\"306\" y=\"34\" width=\"82\" height=\"24\" rx=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"347\" y=\"50\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">luz verde</text><text x=\"122\" y=\"84\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"end\" font-weight=\"bold\">maçã vermelha</text><rect x=\"130\" y=\"66\" width=\"82\" height=\"26\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"171\" y=\"84\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">vermelha</text><rect x=\"218\" y=\"66\" width=\"82\" height=\"26\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"259\" y=\"84\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">vermelha</text><rect x=\"306\" y=\"66\" width=\"82\" height=\"26\" rx=\"6\" fill=\"#5a5f73\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"347\" y=\"84\" font-family=\"Arial\" font-size=\"12\" fill=\"#fff\" text-anchor=\"middle\">escura</text><text x=\"122\" y=\"118\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"end\" font-weight=\"bold\">folha branca</text><rect x=\"130\" y=\"100\" width=\"82\" height=\"26\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"171\" y=\"118\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">branca</text><rect x=\"218\" y=\"100\" width=\"82\" height=\"26\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"259\" y=\"118\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">vermelha</text><rect x=\"306\" y=\"100\" width=\"82\" height=\"26\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"347\" y=\"118\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">verde</text><text x=\"122\" y=\"152\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"end\" font-weight=\"bold\">folha verde</text><rect x=\"130\" y=\"134\" width=\"82\" height=\"26\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"171\" y=\"152\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">verde</text><rect x=\"218\" y=\"134\" width=\"82\" height=\"26\" rx=\"6\" fill=\"#5a5f73\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"259\" y=\"152\" font-family=\"Arial\" font-size=\"12\" fill=\"#fff\" text-anchor=\"middle\">escura</text><rect x=\"306\" y=\"134\" width=\"82\" height=\"26\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"347\" y=\"152\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">verde</text></svg>"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "id": "pl10-cie-01",
+ "serie": "1ª série EM",
+ "materia": "Ciências",
+ "titulo": "Jogo do átomo viajante: o ciclo do carbono no dado",
+ "bncc": [
+  "EM13CNT105"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Jogo",
+ "objetivos": [
+  "Descrever os reservatórios e os processos do ciclo do carbono",
+  "Relacionar fotossíntese, respiração, decomposição e combustão às trocas de carbono",
+  "Analisar como a queima de combustíveis fósseis altera a quantidade de carbono na atmosfera"
+ ],
+ "materiais": [
+  "6 dados (um por estação)",
+  "6 placas de papel com o nome da estação e sua tabela de dado",
+  "Uma tira de papel (passaporte do átomo) por aluno",
+  "Quadro para a contagem"
+ ],
+ "preparo": "Monte 6 estações pela sala, cada uma com um dado e a tabela. Atmosfera: 1 ou 2 vai para Plantas (fotossíntese); 3 vai para Oceano (dissolução); 4 a 6 fica. Plantas: 1 vai para Atmosfera (respiração); 2 vai para Animais (alimento); 3 vai para Solo (folhas e restos); 4 a 6 fica (vira madeira). Animais: 1 ou 2 vai para Atmosfera (respiração); 3 vai para Solo (fezes e morte); 4 a 6 fica. Solo: 1 ou 2 vai para Atmosfera (respiração dos decompositores); 3 vai para Fósseis (soterramento por milhões de anos); 4 a 6 fica. Oceano: 1 vai para Atmosfera; 2 a 6 fica (conchas, algas, sedimentos). Fósseis, na rodada 1: fica sempre. Distribua os alunos igualmente pelas estações.",
+ "etapas": [
+  {
+   "nome": "De onde vem o carbono do seu corpo?",
+   "min": 5,
+   "texto": "Pergunte: o carbono que está agora nas suas unhas e no seu cabelo, onde estava há um ano? E há mil anos? Ouça hipóteses. Explique que cada aluno vai ser um átomo de carbono e vai viajar entre os reservatórios do planeta, e que o dado representa a chance de cada processo acontecer. Deixe claro que as chances do jogo são simplificações para a aula, não medidas reais."
+  },
+  {
+   "nome": "Regras e passaporte",
+   "min": 5,
+   "texto": "Mostre o tabuleiro desenhado e leia as tabelas. Cada aluno escreve no passaporte a estação onde começa. Na sua vez, joga o dado da estação, lê a tabela, anota o destino e o processo (\"fui para Plantas por fotossíntese\") e caminha até lá. Se o resultado for \"fica\", anota \"fiquei\". Ao seu sinal, todos jogam ao mesmo tempo, em fila em cada estação.",
+   "fig": "pl10-cie-01-tabuleiro",
+   "legenda": "Tabuleiro do jogo: os reservatórios de carbono e os processos que levam o átomo de um para outro."
+  },
+  {
+   "nome": "Rodada 1: planeta sem queima",
+   "min": 15,
+   "texto": "Faça 8 jogadas. Ao final, conte quantos átomos estão em cada estação e registre no quadro numa tabela. Pergunte: alguém ficou preso nos fósseis? Por quê? (o soterramento leva milhões de anos e, sem queima, o carbono fica guardado). Quem passou por mais estações? Leia em voz alta dois passaportes com caminhos diferentes, mostrando que não há um caminho único, mas há trocas constantes."
+  },
+  {
+   "nome": "Rodada 2: entram as chaminés",
+   "min": 12,
+   "texto": "Troque a tabela da estação Fósseis: agora 1, 2 ou 3 vai para Atmosfera (queima de carvão, petróleo e gás em motores, usinas e indústrias) e 4 a 6 fica. Antes de começar, coloque mais alunos em Fósseis para representar o carbono guardado no subsolo. Faça mais 8 jogadas e conte de novo. Compare as duas tabelas no quadro: na rodada 2, a Atmosfera tende a terminar com mais átomos. Se por acaso isso não acontecer na turma, discuta que com poucos átomos o acaso pesa e que o padrão aparece com muitas repetições."
+  },
+  {
+   "nome": "O que o jogo ensina",
+   "min": 13,
+   "texto": "Discuta: a queima tira carbono de um reservatório que levou milhões de anos para se formar e o devolve à atmosfera em pouco tempo, mais rápido do que plantas e oceano conseguem absorver. O aumento de gás carbônico na atmosfera intensifica o efeito estufa, e o oceano que absorve mais gás carbônico fica mais ácido, o que prejudica corais e animais de concha. E o desmatamento, como entraria no jogo? (menos plantas fazendo fotossíntese e queimadas devolvendo carbono). Em grupos, a turma lista três ações individuais e três coletivas para reduzir a interferência humana no ciclo e escreve no caderno."
+  }
+ ],
+ "avaliacao": "Recolha os passaportes e peça que cada aluno escreva no verso, em 3 a 5 linhas, a viagem do seu átomo nomeando corretamente os processos e explicando a diferença entre as rodadas 1 e 2. Considere adequado quando aparecem pelo menos três processos certos e a relação entre queima e aumento de carbono na atmosfera.",
+ "adaptacao": "Estudantes com mobilidade reduzida podem ser os guardiões de uma estação (jogam o dado para quem chega e anotam a contagem). Para quem tem dificuldade de leitura, use cores nas placas e leia as tabelas no início. Em sala pequena, as estações podem ser cantos de mesas, e os átomos movem fichas em vez de caminhar.",
+ "casa": "Listar três atividades do seu dia que liberam carbono para a atmosfera (como andar de ônibus ou cozinhar a gás) e três que o retiram ou guardam (como uma árvore no quintal), explicando o processo de cada uma.",
+ "desenhos": {
+  "pl10-cie-01-tabuleiro": "<svg viewBox=\"0 0 350 208\"><rect x=\"2\" y=\"2\" width=\"346\" height=\"204\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><g font-family=\"Arial\" fill=\"#16213f\"><line x1=\"135\" y1=\"42\" x2=\"97\" y2=\"83\" stroke=\"#e0708c\" stroke-width=\"2\"/><polygon points=\"97,83 99,75 104,80\" fill=\"#e0708c\"/><text x=\"80.3989135937746\" y=\"58.56187404673171\" font-size=\"11\" text-anchor=\"middle\">fotossíntese</text><line x1=\"56\" y1=\"110\" x2=\"56\" y2=\"142\" stroke=\"#e0708c\" stroke-width=\"2\"/><polygon points=\"56,142 53,135 59,135\" fill=\"#e0708c\"/><text x=\"86.0\" y=\"130.0\" font-size=\"11\" text-anchor=\"middle\">alimento</text><line x1=\"100\" y1=\"163\" x2=\"134\" y2=\"167\" stroke=\"#e0708c\" stroke-width=\"2\"/><polygon points=\"134,167 126,170 127,163\" fill=\"#e0708c\"/><text x=\"117.001168603918\" y=\"184.9516694485767\" font-size=\"11\" text-anchor=\"middle\">restos</text><line x1=\"178\" y1=\"150\" x2=\"177\" y2=\"54\" stroke=\"#e0708c\" stroke-width=\"2\"/><polygon points=\"177,54 181,61 174,61\" fill=\"#e0708c\"/><line x1=\"214\" y1=\"42\" x2=\"251\" y2=\"83\" stroke=\"#e0708c\" stroke-width=\"2\"/><polygon points=\"251,83 244,80 249,75\" fill=\"#e0708c\"/><text x=\"266.6040465095718\" y=\"58.5558521158561\" font-size=\"11\" text-anchor=\"middle\">dissolução</text><line x1=\"224\" y1=\"168\" x2=\"246\" y2=\"168\" stroke=\"#e0708c\" stroke-width=\"2\"/><polygon points=\"246,168 239,171 239,165\" fill=\"#e0708c\"/><line x1=\"263\" y1=\"154\" x2=\"205\" y2=\"49\" stroke=\"#e0708c\" stroke-width=\"2\"/><polygon points=\"205,49 212,54 205,57\" fill=\"#e0708c\"/><text x=\"258.15770828369676\" y=\"127.75327273517408\" font-size=\"11\" text-anchor=\"middle\">queima</text><rect x=\"131\" y=\"18\" width=\"88\" height=\"32\" rx=\"16\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"175\" y=\"39\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">Atmosfera</text><rect x=\"12\" y=\"76\" width=\"88\" height=\"32\" rx=\"16\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"56\" y=\"97\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">Plantas</text><rect x=\"12\" y=\"146\" width=\"88\" height=\"32\" rx=\"16\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"56\" y=\"167\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">Animais</text><rect x=\"136\" y=\"152\" width=\"88\" height=\"32\" rx=\"16\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"180\" y=\"173\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">Solo</text><rect x=\"248\" y=\"76\" width=\"88\" height=\"32\" rx=\"16\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"292\" y=\"97\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">Oceano</text><rect x=\"248\" y=\"152\" width=\"88\" height=\"32\" rx=\"16\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"292\" y=\"173\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">Fósseis</text><text x=\"236\" y=\"199\" font-size=\"11\" text-anchor=\"middle\">milhões de anos</text><text x=\"170\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" transform=\"rotate(-90 170 104)\">decomposição</text></g></svg>"
+ }
+}

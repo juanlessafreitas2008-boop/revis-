@@ -1,0 +1,59 @@
+{
+ "id": "pl10-por-02",
+ "serie": "1ª série EM",
+ "materia": "Português",
+ "titulo": "Agência de checagem: estações para desmontar boatos",
+ "bncc": [
+  "EM13LP39",
+  "EM13LP40"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Estações",
+ "objetivos": [
+  "Aplicar procedimentos de checagem: fonte, data, autoria, imagem e comparação entre veículos",
+  "Explicar por que boatos circulam mais rápido do que correções",
+  "Classificar uma informação com selos de checagem e justificar a classificação"
+ ],
+ "materiais": [
+  "4 cartazes com publicações inventadas para a aula (uma por estação)",
+  "Cópias do checklist, uma por grupo",
+  "Cartões coloridos com os 4 selos",
+  "Celular da professora, se houver internet, para mostrar uma busca reversa de imagem"
+ ],
+ "preparo": "Monte 4 publicações inventadas, em cartolina, imitando postagens de rede social (sem marcas e sem pessoas reais). Estação 1: \"URGENTE: escolas vão abrir aos sábados a partir de segunda!\", sem autor nem link. Estação 2: \"Ponte do Rio Azul interditada hoje\", com um recorte de jornal datado de três anos atrás colado ao lado. Estação 3: foto de rua alagada com a legenda \"nossa cidade agora\" e, num envelope, a mesma foto publicada antes com legenda de outra cidade. Estação 4: manchete \"Pesquisa prova que adolescentes não leem\" com o texto da notícia dizendo que 7 em cada 10 jovens da pesquisa inventada leem por semana. Cole cada uma num canto da sala.",
+ "etapas": [
+  {
+   "nome": "Você compartilharia?",
+   "min": 5,
+   "texto": "Leia em voz alta a postagem da estação 1 com tom de urgência e pergunte: quem já recebeu algo assim? Quem repassaria para o grupo da família? Por quê? Ouça três respostas e pergunte o que faz uma mensagem parecer verdadeira (tom de urgência, letra maiúscula, apelo ao medo ou à alegria). Diga que hoje a turma vira uma agência de checagem."
+  },
+  {
+   "nome": "O checklist da agência",
+   "min": 7,
+   "texto": "Projete ou copie o checklist e os selos. Explique cada pergunta com um exemplo rápido: postagem sem autor não é prova de nada; notícia velha recirculando pode ser verdadeira no passado e falsa hoje; uma foto real pode estar fora de contexto; título exagerado pode contradizer o próprio texto. Divida a turma em 4 agências e entregue um checklist e um jogo de selos a cada uma.",
+   "fig": "pl10-por-02-checklist",
+   "legenda": "Checklist das cinco perguntas e os quatro selos usados pelas agências."
+  },
+  {
+   "nome": "Rodízio das estações",
+   "min": 24,
+   "texto": "Cada agência fica 6 minutos em cada estação e troca ao sinal (uma palma). Em cada parada, responde às 5 perguntas no verso do checklist e escolhe um selo. Respostas esperadas: estação 1, SEM PROVAS (não há autor, data nem outra fonte); estação 2, FORA DE CONTEXTO (a interdição aconteceu, mas há três anos); estação 3, FORA DE CONTEXTO (foto real de outro lugar; mostre no celular, se puder, como a busca reversa de imagem encontra a publicação original); estação 4, FALSO no título (o texto da própria notícia mostra que a maioria lê). Circule entre as estações perguntando: que pista mostrou isso?"
+  },
+  {
+   "nome": "Coletiva de imprensa",
+   "min": 9,
+   "texto": "Cada agência apresenta o veredito de uma estação em 1 minuto e meio, com o selo na mão e a pista principal. As outras agências podem contestar. Depois, discuta a pós-verdade: por que um boato que confirma o que a pessoa já acredita se espalha tão rápido? Por que a correção quase nunca alcança quem recebeu o boato? Anote no quadro duas causas e duas consequências levantadas pela turma."
+  },
+  {
+   "nome": "Compromisso da agência",
+   "min": 5,
+   "texto": "Cada estudante escreve, em uma frase, o que vai fazer antes de repassar a próxima mensagem duvidosa. Recolha as frases e escolha algumas para um cartaz da sala. Lembre que checar não é desconfiar de tudo: é procurar fonte, data e confirmação."
+  }
+ ],
+ "avaliacao": "Recolha os checklists das agências. Considere bom o registro que escolhe o selo esperado em pelo menos 3 estações e aponta a pista que justifica cada um (autor ausente, data antiga, origem da foto, contradição entre título e texto).",
+ "adaptacao": "Leia as postagens em voz alta em cada estação para quem tem dificuldade de leitura e amplie as letras dos cartazes para baixa visão. Sem internet, a estação 3 funciona com o envelope da foto original. Em turma grande, duplique as estações com cópias dos cartazes.",
+ "casa": "Escolher uma mensagem recebida (sem expor quem enviou), aplicar o checklist e escrever que selo ela merece e por quê.",
+ "desenhos": {
+  "pl10-por-02-checklist": "<svg viewBox=\"0 0 330 190\"><rect x=\"2\" y=\"2\" width=\"326\" height=\"186\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><g font-family=\"Arial\" fill=\"#16213f\"><rect x=\"10\" y=\"10\" width=\"200\" height=\"170\" rx=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"110\" y=\"32\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">CHECKLIST DA CHECAGEM</text><line x1=\"20\" y1=\"42\" x2=\"200\" y2=\"42\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"20\" y=\"52\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"40\" y=\"64\" font-size=\"11\">1. Quem publicou? Tem autor?</text><rect x=\"20\" y=\"78\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"40\" y=\"90\" font-size=\"11\">2. Quando foi publicado?</text><rect x=\"20\" y=\"104\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"40\" y=\"116\" font-size=\"11\">3. Outros veículos noticiaram?</text><rect x=\"20\" y=\"130\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"40\" y=\"142\" font-size=\"11\">4. A foto é mesmo deste fato?</text><rect x=\"20\" y=\"156\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"40\" y=\"168\" font-size=\"11\">5. O título bate com o texto?</text><rect x=\"220\" y=\"18\" width=\"100\" height=\"34\" rx=\"17\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"270\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">VERDADEIRO</text><rect x=\"220\" y=\"59\" width=\"100\" height=\"34\" rx=\"17\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"270\" y=\"81\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">FALSO</text><rect x=\"220\" y=\"100\" width=\"100\" height=\"34\" rx=\"17\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"270\" y=\"115\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">FORA DE</text><text x=\"270\" y=\"128\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">CONTEXTO</text><rect x=\"220\" y=\"141\" width=\"100\" height=\"34\" rx=\"17\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"270\" y=\"163\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">SEM PROVAS</text></g></svg>"
+ }
+}

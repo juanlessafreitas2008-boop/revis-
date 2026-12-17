@@ -1,0 +1,59 @@
+{
+ "id": "pl04-mat-03",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "titulo": "Balança de cabide: a igualdade que não se desequilibra",
+ "bncc": [
+  "EF04MA14",
+  "EF04MA15"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Experimento",
+ "objetivos": [
+  "Verificar com uma balança que a igualdade se mantém quando se adiciona ou se retira a mesma quantidade dos dois lados",
+  "Escrever igualdades que representam o que acontece na balança",
+  "Descobrir o número desconhecido que torna uma igualdade verdadeira"
+ ],
+ "materiais": [
+  "Um cabide de roupa, dois copos plásticos iguais e barbante (uma balança por grupo, ou uma só para a turma)",
+  "Cerca de 40 tampinhas de garrafa iguais por grupo",
+  "Guardanapos de papel",
+  "Folha de registro com a tabela \"prevejo / aconteceu\""
+ ],
+ "preparo": "Monte uma balança de teste: fure os copos dos dois lados, amarre com barbante do mesmo tamanho nas pontas do cabide e pendure o cabide num prego, na maçaneta ou na mão de um aluno. Confira se os copos vazios ficam equilibrados. Separe as tampinhas por tamanho, para que todas pesem quase o mesmo.",
+ "etapas": [
+  {
+   "nome": "Montando a balança",
+   "min": 8,
+   "texto": "Mostre a balança e pergunte: quando os dois copos ficam na mesma altura, o que podemos dizer do que está dentro deles? Combine com a turma que a balança em equilíbrio é como o sinal de igual. Os grupos montam suas balanças e testam com os copos vazios. Se algum lado pender, ajustem o barbante até equilibrar."
+  },
+  {
+   "nome": "Prever e testar",
+   "min": 14,
+   "texto": "Na folha, cada grupo registra a previsão antes de testar. Situação 1: 7 tampinhas em cada copo (equilibra). Situação 2: coloquem mais 3 nos dois copos (continua equilibrada: 7 + 3 = 7 + 3). Situação 3: tirem 2 dos dois copos (continua: 10 − 2 = 10 − 2). Situação 4: coloquem 4 só no copo da esquerda (desequilibra). Pergunte: o que precisamos fazer para voltar ao equilíbrio? A turma conclui que só dá certo quando se faz a mesma coisa dos dois lados."
+  },
+  {
+   "nome": "Do copo para o caderno",
+   "min": 8,
+   "texto": "Escreva no quadro: 25 + 10 = 35. Pergunte: se eu somar 6 dos dois lados, a igualdade continua verdadeira? Calculem: 25 + 10 + 6 = 41 e 35 + 6 = 41. E se eu tirar 15 dos dois lados? 25 + 10 − 15 = 20 e 35 − 15 = 20. Cada grupo inventa uma igualdade e mostra, com a balança e no papel, que ela continua verdadeira depois de somar ou tirar o mesmo número dos dois lados."
+  },
+  {
+   "nome": "O mistério do guardanapo",
+   "min": 14,
+   "texto": "Um aluno de cada grupo esconde algumas tampinhas sob um guardanapo no copo da esquerda (coloque também um guardanapo vazio no copo da direita, para ser justo) e junta 5 tampinhas visíveis. Os colegas colocam tampinhas no copo da direita até equilibrar: 12. Escrevam ? + 5 = 12 e descubram o mistério tirando 5 dos dois lados: ? = 7. Depois levantem o guardanapo e confiram. Repita com outros desafios no papel: ? + 8 = 17 (9); 3 × ? = 18, com três guardanapos iguais (6 em cada); 4 × ? = 24 (6).",
+   "fig": "pl04-mat-03-balanca",
+   "legenda": "Se ? + 5 = 12, tirando 5 dos dois pratos a balança continua equilibrada e ? = 7."
+  },
+  {
+   "nome": "Verdadeiro ou falso",
+   "min": 6,
+   "texto": "Leia em voz alta e a turma responde com o polegar para cima (verdadeiro) ou para baixo (falso): 8 + 4 = 12, então 8 + 4 + 10 = 12 + 10 (verdadeiro); 20 = 15 + 5, então 20 − 5 = 15 (verdadeiro, tirei 5 dos dois lados); 9 + 6 = 15, então 9 + 6 + 1 = 15 (falso). Peça que expliquem cada resposta pensando na balança."
+  }
+ ],
+ "avaliacao": "Recolha a folha de registro. Critério: previsões comparadas com o resultado, pelo menos 2 igualdades escritas a partir da balança e os números desconhecidos dos desafios encontrados corretamente, com explicação de que se fez a mesma operação dos dois lados.",
+ "adaptacao": "Estudantes com deficiência visual podem sentir o cabide inclinado com a mão e contar tampinhas pelo tato. Quem tem dificuldade em cálculo trabalha com números até 20 e sempre com o material. Sem cabides para todos, use uma balança só na mesa da frente e os grupos fazem previsões em plaquinhas.",
+ "casa": "Inventar duas balanças misteriosas desenhadas no caderno, como ? + 6 = 14, para um familiar descobrir, e escrever a solução no verso.",
+ "desenhos": {
+  "pl04-mat-03-balanca": "<svg viewBox=\"0 0 340 210\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"206\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"24\" font-family=\"Arial\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">Balança de cabide: quanto vale o mistério?</text><path d=\"M170 36 q0 -6 6 -6 q6 0 6 6 q0 6 -12 12\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><polyline points=\"60,70 170,48 280,70 60,70\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linejoin=\"round\"/><line x1=\"70\" y1=\"70\" x2=\"70\" y2=\"96\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"270\" y1=\"70\" x2=\"270\" y2=\"96\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M30 96 h80 l-10 34 h-60 z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M230 96 h80 l-10 34 h-60 z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"38\" y=\"80\" width=\"26\" height=\"16\" rx=\"4\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"51\" y=\"93\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">?</text><circle cx=\"74\" cy=\"90\" r=\"5\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"86\" cy=\"90\" r=\"5\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"98\" cy=\"90\" r=\"5\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"74\" cy=\"79\" r=\"5\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"86\" cy=\"79\" r=\"5\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"248\" cy=\"90\" r=\"5\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"260\" cy=\"90\" r=\"5\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"272\" cy=\"90\" r=\"5\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"284\" cy=\"90\" r=\"5\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"248\" cy=\"79\" r=\"5\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"260\" cy=\"79\" r=\"5\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"272\" cy=\"79\" r=\"5\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"284\" cy=\"79\" r=\"5\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"248\" cy=\"68\" r=\"5\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"260\" cy=\"68\" r=\"5\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"272\" cy=\"68\" r=\"5\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"284\" cy=\"68\" r=\"5\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"70\" y=\"148\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">? + 5</text><text x=\"170\" y=\"148\" font-family=\"Arial\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">=</text><text x=\"270\" y=\"148\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\">12</text><rect x=\"20\" y=\"160\" width=\"300\" height=\"40\" rx=\"10\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"170\" y=\"176\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">Tiro 5 dos dois pratos e o equilíbrio continua.</text><text x=\"170\" y=\"193\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">? = 12 − 5 = 7</text></svg>"
+ }
+}

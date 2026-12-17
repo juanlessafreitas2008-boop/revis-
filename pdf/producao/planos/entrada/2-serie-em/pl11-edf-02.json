@@ -1,0 +1,63 @@
+{
+ "id": "pl11-edf-02",
+ "serie": "2ª série EM",
+ "materia": "Educação Física",
+ "titulo": "Experimento do coração: medir o pulso e descobrir a intensidade do exercício",
+ "bncc": [
+  "EM13LGG503"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Experimento",
+ "objetivos": [
+  "Medir a frequência cardíaca em repouso, durante o esforço e na recuperação",
+  "Calcular a frequência cardíaca máxima estimada e as zonas de intensidade moderada e vigorosa",
+  "Construir e interpretar um gráfico com os próprios dados",
+  "Relacionar intensidade do exercício ao cuidado com a saúde e ao projeto de vida"
+ ],
+ "materiais": [
+  "Relógio ou celular com cronômetro (um por grupo ou o da professora em voz alta)",
+  "Ficha de registro com tabela de 5 fases",
+  "Papel quadriculado ou caderno para o gráfico",
+  "Espaço livre no pátio ou na quadra",
+  "Gráfico e quadro das zonas (desenhos) projetados ou copiados"
+ ],
+ "preparo": "Prepare a ficha com a tabela: fase, batidas em 15 s, batidas por minuto. Converse antes com a coordenação ou as famílias sobre estudantes com restrição médica para esforço (cardiopatia, asma não controlada) e combine com eles uma versão leve, como caminhada no lugar de polichinelo. Organize duplas: um mede o próprio pulso, o outro marca o tempo e anota.",
+ "etapas": [
+  {
+   "nome": "Hipótese",
+   "min": 6,
+   "texto": "Pergunte: \"Quantas vezes o coração de vocês bate por minuto agora? E depois de 2 minutos de polichinelo?\". Cada aluno escreve dois palpites na ficha. Explique que hoje a turma fará um experimento com o próprio corpo, com uma variável que muda (a atividade) e uma que medimos (a frequência cardíaca), e que vai comparar o resultado com o palpite."
+  },
+  {
+   "nome": "Aprendendo a medir",
+   "min": 7,
+   "texto": "Ensine a achar o pulso radial: dois dedos (indicador e médio, nunca o polegar) no punho, do lado do polegar. Com o cronômetro da professora, todos contam as batidas por 15 segundos e multiplicam por 4. Exemplo: 18 batidas em 15 s correspondem a 72 bpm. Faça duas medições de treino e compare: deu parecido? Se não, recontem com mais calma.",
+   "fig": "pl11-edf-02-zonas",
+   "legenda": "Como medir o pulso em 15 segundos e o que caracteriza as zonas moderada e vigorosa."
+  },
+  {
+   "nome": "Experimento em fases",
+   "min": 20,
+   "texto": "Siga as fases, sempre medindo logo ao parar: (1) repouso, sentados por 2 minutos; (2) caminhada rápida pelo pátio por 3 minutos; (3) polichinelo ou corrida no lugar por 2 minutos; (4) recuperação, medindo 1 minuto e 3 minutos depois de parar. A dupla anota tudo na ficha. Durante o esforço, aplique o teste da fala: peça que respondam \"Qual o seu nome completo?\" enquanto se movimentam e observem se conseguem falar sem pausa."
+  },
+  {
+   "nome": "Gráfico e zonas",
+   "min": 10,
+   "texto": "Cada aluno calcula a FC máxima estimada com a fórmula 220 menos a idade. Para 16 anos, 220 - 16 = 204 bpm; 50% dá 102, 70% dá 143 e 85% dá 173. Explique que essa fórmula é só uma estimativa e pode errar bastante de pessoa para pessoa. Depois, desenham o gráfico de linha com as 5 fases e pintam as faixas moderada e vigorosa, como no exemplo. Pergunte: em que fases vocês entraram em cada zona? Quem voltou mais rápido ao repouso?",
+   "fig": "pl11-edf-02-grafico",
+   "legenda": "Gráfico de exemplo com 5 medições de um aluno de 16 anos e as faixas de intensidade moderada (102 a 143 bpm) e vigorosa (143 a 173 bpm)."
+  },
+  {
+   "nome": "Conclusões para a vida",
+   "min": 7,
+   "texto": "Compare os resultados com os palpites. Conte que a Organização Mundial da Saúde recomenda para adolescentes uma média de 60 minutos por dia de atividade física moderada a vigorosa. Pergunte que práticas do dia a dia deles chegam a essas zonas (ir a pé para a escola, dançar, jogar bola) e cada aluno escreve uma meta realista para a semana. Lembre que a recuperação mais rápida costuma melhorar com a prática regular."
+  }
+ ],
+ "avaliacao": "Recolha a ficha com a tabela preenchida, o cálculo das zonas e o gráfico. Considere atingido o objetivo quando as conversões para bpm estão corretas, o gráfico mostra as 5 fases e o aluno identifica em que zona esteve em cada fase.",
+ "adaptacao": "Estudantes com restrição médica fazem a versão leve e participam medindo e registrando os dados da dupla. Estudantes cadeirantes podem fazer as fases com movimentos de braços (tocar ombros e estender acima da cabeça) ou deslocamento na cadeira. Quem tem dificuldade para achar o pulso pode usar a mão sobre o peito. Em turma grande, divida as fases em dois turnos.",
+ "casa": "Medir a frequência cardíaca ao acordar, durante 3 dias, e anotar numa tabela; escrever uma frase comparando com o valor de repouso medido na aula.",
+ "desenhos": {
+  "pl11-edf-02-grafico": "<svg viewBox=\"0 0 460 290\"><rect x=\"2\" y=\"2\" width=\"456\" height=\"286\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"230\" y=\"24\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Frequência cardíaca de um aluno de 16 anos (exemplo)</text><rect x=\"60\" y=\"50\" width=\"380\" height=\"45\" rx=\"0\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"0\"/><rect x=\"60\" y=\"95\" width=\"380\" height=\"61\" rx=\"0\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"0\"/><text x=\"68\" y=\"65\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">vigorosa 143 a 173</text><text x=\"68\" y=\"110\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">moderada 102 a 143</text><line x1=\"60\" y1=\"40\" x2=\"60\" y2=\"220\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"220\" x2=\"440\" y2=\"220\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"54\" y1=\"220.0\" x2=\"60\" y2=\"220.0\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"50\" y=\"224.0\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">60</text><line x1=\"54\" y1=\"175.0\" x2=\"60\" y2=\"175.0\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"50\" y=\"179.0\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">90</text><line x1=\"54\" y1=\"130.0\" x2=\"60\" y2=\"130.0\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"50\" y=\"134.0\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">120</text><line x1=\"54\" y1=\"85.0\" x2=\"60\" y2=\"85.0\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"50\" y=\"89.0\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">150</text><line x1=\"54\" y1=\"40.0\" x2=\"60\" y2=\"40.0\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"50\" y=\"44.0\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">180</text><text x=\"32\" y=\"240\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">bpm</text><polyline points=\"100,202 180,166 260,82 340,130 420,175\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"202\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"100\" y=\"190\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">72</text><text x=\"100\" y=\"240\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">repouso</text><circle cx=\"180\" cy=\"166\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"180\" y=\"154\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">96</text><text x=\"180\" y=\"240\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">caminhada</text><circle cx=\"260\" cy=\"82\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"260\" y=\"70\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">152</text><text x=\"260\" y=\"240\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">polichinelo</text><circle cx=\"340\" cy=\"130\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"340\" y=\"118\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">120</text><text x=\"340\" y=\"240\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">rec. 1 min</text><circle cx=\"420\" cy=\"175\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"420\" y=\"163\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">90</text><text x=\"420\" y=\"240\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">rec. 3 min</text><text x=\"240\" y=\"274\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">FC máxima estimada: 220 - 16 = 204 bpm</text></svg>",
+  "pl11-edf-02-zonas": "<svg viewBox=\"0 0 460 230\"><rect x=\"2\" y=\"2\" width=\"456\" height=\"226\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"230\" y=\"24\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Como medir e o que significam as zonas</text><rect x=\"16\" y=\"40\" width=\"200\" height=\"170\" rx=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"116\" y=\"62\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Medir o pulso</text><text x=\"28\" y=\"86\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">1. dois dedos no punho,</text><text x=\"28\" y=\"102\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">do lado do polegar</text><text x=\"28\" y=\"122\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">2. contar 15 segundos</text><text x=\"28\" y=\"142\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">3. multiplicar por 4</text><text x=\"28\" y=\"166\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">Ex.: 18 batidas x 4</text><text x=\"28\" y=\"182\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" font-weight=\"bold\">= 72 bpm</text><rect x=\"226\" y=\"40\" width=\"218\" height=\"80\" rx=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"238\" y=\"62\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" font-weight=\"bold\">Moderada: 50% a 70%</text><text x=\"238\" y=\"84\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">consegue falar, não cantar</text><text x=\"238\" y=\"102\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">ex.: caminhada rápida</text><rect x=\"226\" y=\"130\" width=\"218\" height=\"80\" rx=\"8\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"238\" y=\"152\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" font-weight=\"bold\">Vigorosa: 70% a 85%</text><text x=\"238\" y=\"174\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">fala só poucas palavras</text><text x=\"238\" y=\"192\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">ex.: corrida, polichinelo</text></svg>"
+ }
+}

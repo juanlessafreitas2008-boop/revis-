@@ -1,0 +1,66 @@
+{
+ "id": "pl01-mat-07",
+ "serie": "1º ano",
+ "materia": "Matemática",
+ "titulo": "Repórteres da fruta preferida: pesquisa, tabela e gráfico de colunas",
+ "bncc": [
+  "EF01MA22",
+  "EF01MA21"
+ ],
+ "duracao": "100 min",
+ "dinamica": "Entrevista e pesquisa",
+ "objetivos": [
+  "Realizar uma pesquisa com os colegas sobre uma pergunta de interesse da turma",
+  "Registrar as respostas com marcas pessoais e organizá-las em uma tabela simples",
+  "Construir e ler um gráfico de colunas com quadradinhos de papel",
+  "Responder perguntas comparando as quantidades do gráfico"
+ ],
+ "materiais": [
+  "Pranchetas de papelão e fichas de entrevista com as 4 frutas desenhadas",
+  "Quadradinhos de papel colorido do mesmo tamanho (5 cm), em 4 cores",
+  "Papel kraft com os eixos do gráfico já traçados",
+  "Cola e pincel atômico",
+  "Se possível, as quatro frutas de verdade para mostrar"
+ ],
+ "preparo": "Desenhe no papel kraft os dois eixos do gráfico e deixe a linha de baixo com 4 espaços para os nomes das frutas. Faça uma ficha de entrevista para cada dupla com quatro desenhos (banana, maçã, laranja, manga) e espaço para tracinhos. Divida a sala em regiões (fileiras ou mesas) e defina qual dupla de repórteres entrevista cada região, para que ninguém seja entrevistado duas vezes. Os números do desenho são um exemplo; o gráfico da turma terá os números reais da pesquisa.",
+ "etapas": [
+  {
+   "nome": "A pergunta da pesquisa",
+   "min": 15,
+   "texto": "Pergunte: 'Será que nesta turma tem mais gente que gosta de banana ou de manga? Como podemos descobrir sem chutar?'. Explique que pesquisadores fazem uma pergunta e anotam as respostas de todo mundo. Combinem a pergunta (QUAL É A SUA FRUTA PREFERIDA ENTRE ESTAS QUATRO?) e a regra: cada pessoa escolhe só uma. Peça palpites sobre qual fruta vai ganhar e anote no canto do quadro."
+  },
+  {
+   "nome": "Repórteres em ação",
+   "min": 20,
+   "texto": "Organize duplas de repórteres com prancheta e ficha. Cada dupla entrevista as crianças da sua região: um pergunta e o outro faz um tracinho embaixo da fruta escolhida. Ensine a marcar de um jeito que dê para contar depois, como tracinhos em pé. Os repórteres também respondem: a professora entrevista as duplas de repórteres por último. Circule para garantir que cada criança foi entrevistada uma só vez."
+  },
+  {
+   "nome": "Juntando na tabela",
+   "min": 15,
+   "texto": "Desenhe no quadro uma tabela com duas colunas: FRUTA e QUANTIDADE. Cada dupla lê em voz alta quantos tracinhos tem em cada fruta e a professora vai somando com a turma. Ao final, confiram o total: precisa dar o número de crianças presentes. No exemplo do desenho, 8 + 5 + 6 + 7 dá 26. Se não bater, investiguem juntos quem ficou sem ser contado ou foi contado duas vezes."
+  },
+  {
+   "nome": "Construindo o gráfico",
+   "min": 25,
+   "texto": "Cada criança recebe um quadradinho da cor da fruta que escolheu e, uma por vez, cola no papel kraft, empilhando de baixo para cima na coluna da sua fruta, sem deixar buracos. Mostre que cada quadradinho vale uma pessoa. Quando todos colarem, numere a régua do lado esquerdo de 1 em 1 e escreva o número no topo de cada coluna. Compare com a tabela: as quantidades precisam ser iguais.",
+   "fig": "pl01-mat-07-grafico",
+   "legenda": "Exemplo de gráfico de colunas da pesquisa: banana 8, maçã 5, laranja 6 e manga 7, total de 26 crianças."
+  },
+  {
+   "nome": "Lendo o gráfico",
+   "min": 15,
+   "texto": "Faça perguntas e peça que as crianças respondam apontando para o gráfico: 'Qual fruta ganhou? Como dá para saber só olhando?' (a coluna mais alta). 'Qual teve menos votos?'. 'Quantos votos a banana teve a mais que a maçã?' (no exemplo, 8 menos 5, que dá 3; dá para ver os 3 quadradinhos que sobram). 'Quantas crianças escolheram banana ou manga?' (8 mais 7, que dá 15). Volte aos palpites do início e veja quem acertou."
+  },
+  {
+   "nome": "Fechamento",
+   "min": 10,
+   "texto": "Pergunte para que serve um gráfico e ouça as respostas. Proponha uma utilidade real: levar o resultado para a merendeira ou a direção, sugerindo a fruta mais escolhida para um lanche. A turma dita um bilhete curto para acompanhar o gráfico, e a professora escreve."
+  }
+ ],
+ "avaliacao": "Observe se as duplas registraram as respostas de forma que dê para contar e se cada criança cola o quadradinho na coluna certa, sem buracos. Na leitura do gráfico, registre quem responde qual fruta tem mais e menos votos e quem já compara duas colunas dizendo quantos votos a mais.",
+ "adaptacao": "Para crianças cegas, construa também um gráfico com tampinhas coladas em relevo ou com blocos empilhados que possam ser tocados. Crianças que ainda não escrevem registram com desenhos ou tracinhos. Em turmas com mais de 30 crianças, faça a pesquisa por metade da turma e compare os dois gráficos.",
+ "casa": "Perguntar a 3 pessoas da família qual dessas frutas preferem e trazer os tracinhos para somar ao gráfico em outra cor.",
+ "desenhos": {
+  "pl01-mat-07-grafico": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 252\"><rect x=\"2\" y=\"2\" width=\"476\" height=\"248\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"60\" y1=\"50\" x2=\"60\" y2=\"222\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"222\" x2=\"456\" y2=\"222\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"50\" y=\"226\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">0</text><text x=\"50\" y=\"206\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">1</text><line x1=\"60\" y1=\"202\" x2=\"456\" y2=\"202\" stroke=\"#d8d0c4\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"50\" y=\"186\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">2</text><line x1=\"60\" y1=\"182\" x2=\"456\" y2=\"182\" stroke=\"#d8d0c4\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"50\" y=\"166\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">3</text><line x1=\"60\" y1=\"162\" x2=\"456\" y2=\"162\" stroke=\"#d8d0c4\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"50\" y=\"146\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">4</text><line x1=\"60\" y1=\"142\" x2=\"456\" y2=\"142\" stroke=\"#d8d0c4\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"50\" y=\"126\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">5</text><line x1=\"60\" y1=\"122\" x2=\"456\" y2=\"122\" stroke=\"#d8d0c4\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"50\" y=\"106\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">6</text><line x1=\"60\" y1=\"102\" x2=\"456\" y2=\"102\" stroke=\"#d8d0c4\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"50\" y=\"86\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">7</text><line x1=\"60\" y1=\"82\" x2=\"456\" y2=\"82\" stroke=\"#d8d0c4\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"50\" y=\"66\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">8</text><line x1=\"60\" y1=\"62\" x2=\"456\" y2=\"62\" stroke=\"#d8d0c4\" stroke-width=\"1\" stroke-linecap=\"round\"/><rect x=\"86\" y=\"202\" width=\"52\" height=\"20\" rx=\"2\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"86\" y=\"182\" width=\"52\" height=\"20\" rx=\"2\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"86\" y=\"162\" width=\"52\" height=\"20\" rx=\"2\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"86\" y=\"142\" width=\"52\" height=\"20\" rx=\"2\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"86\" y=\"122\" width=\"52\" height=\"20\" rx=\"2\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"86\" y=\"102\" width=\"52\" height=\"20\" rx=\"2\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"86\" y=\"82\" width=\"52\" height=\"20\" rx=\"2\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"86\" y=\"62\" width=\"52\" height=\"20\" rx=\"2\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"112\" y=\"54\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">8</text><text x=\"112\" y=\"240\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">BANANA</text><rect x=\"180\" y=\"202\" width=\"52\" height=\"20\" rx=\"2\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"180\" y=\"182\" width=\"52\" height=\"20\" rx=\"2\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"180\" y=\"162\" width=\"52\" height=\"20\" rx=\"2\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"180\" y=\"142\" width=\"52\" height=\"20\" rx=\"2\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"180\" y=\"122\" width=\"52\" height=\"20\" rx=\"2\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"206\" y=\"114\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">5</text><text x=\"206\" y=\"240\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">MAÇÃ</text><rect x=\"274\" y=\"202\" width=\"52\" height=\"20\" rx=\"2\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"274\" y=\"182\" width=\"52\" height=\"20\" rx=\"2\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"274\" y=\"162\" width=\"52\" height=\"20\" rx=\"2\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"274\" y=\"142\" width=\"52\" height=\"20\" rx=\"2\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"274\" y=\"122\" width=\"52\" height=\"20\" rx=\"2\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"274\" y=\"102\" width=\"52\" height=\"20\" rx=\"2\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"300\" y=\"94\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">6</text><text x=\"300\" y=\"240\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">LARANJA</text><rect x=\"368\" y=\"202\" width=\"52\" height=\"20\" rx=\"2\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"368\" y=\"182\" width=\"52\" height=\"20\" rx=\"2\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"368\" y=\"162\" width=\"52\" height=\"20\" rx=\"2\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"368\" y=\"142\" width=\"52\" height=\"20\" rx=\"2\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"368\" y=\"122\" width=\"52\" height=\"20\" rx=\"2\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"368\" y=\"102\" width=\"52\" height=\"20\" rx=\"2\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"368\" y=\"82\" width=\"52\" height=\"20\" rx=\"2\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"394\" y=\"74\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">7</text><text x=\"394\" y=\"240\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">MANGA</text><text x=\"250\" y=\"26\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">FRUTA PREFERIDA DA TURMA (exemplo com 26 crianças)</text></svg>"
+ }
+}

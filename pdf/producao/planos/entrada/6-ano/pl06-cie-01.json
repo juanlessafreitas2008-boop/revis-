@@ -1,0 +1,58 @@
+{
+ "id": "pl06-cie-01",
+ "serie": "6º ano",
+ "materia": "Ciências",
+ "titulo": "Laboratório da bagunça: separando feijão, areia e sal",
+ "bncc": [
+  "EF06CI03"
+ ],
+ "duracao": "100 min",
+ "dinamica": "Experimento",
+ "objetivos": [
+  "Planejar e executar a separação de uma mistura heterogênea usando catação, dissolução, filtração e evaporação",
+  "Escolher o método de separação mais adequado a partir das propriedades dos materiais",
+  "Relacionar os métodos do experimento a processos reais, como a produção de sal e o tratamento da água"
+ ],
+ "materiais": [
+  "Por grupo: 1 copo de mistura com feijão cru, areia e sal (cerca de 3 colheres de cada)",
+  "Garrafa PET cortada ao meio (funil e copo) e filtro de papel de café ou pano fino",
+  "Água, colher, 2 copos transparentes e 1 prato raso",
+  "Cartões de situação para a etapa 4"
+ ],
+ "preparo": "Prepare a mistura de cada grupo na véspera. Corte as garrafas PET (a parte de cima, virada, vira funil) e lixe as bordas com fita adesiva. Escreva os cartões de situação da etapa 4. Combine um lugar ensolarado (janela ou pátio) para deixar os pratos da evaporação até a aula seguinte.",
+ "etapas": [
+  {
+   "nome": "Derrubaram os potes!",
+   "min": 15,
+   "texto": "Conte a situação: na cozinha da escola, três potes caíram e feijão, areia e sal se misturaram. Como devolver cada material ao seu pote? Entregue a mistura aos grupos, peça que observem com atenção e respondam: a mistura é homogênea ou heterogênea? Que diferenças entre os materiais podem ajudar (tamanho, se dissolve na água, se passa pelo filtro)? Cada grupo escreve um plano com a ordem dos passos antes de mexer em qualquer coisa. Avise: no laboratório não se prova nada, nem o sal."
+  },
+  {
+   "nome": "Mão na mistura",
+   "min": 35,
+   "texto": "Os grupos executam o plano, e você orienta quem travar com perguntas, não com respostas. Sequência que funciona: 1) catação: tirar os grãos de feijão com os dedos ou a colher; 2) dissolução: colocar a areia com sal num copo, juntar meio copo de água e mexer por um minuto, até o sal sumir; 3) filtração: passar tudo pelo filtro de café dentro do funil de garrafa PET; a areia fica no filtro e a água com sal passa para o copo; 4) a água salgada vai para o prato raso. Peça que cada grupo compare: o plano funcionou? Alguém tentou peneirar a areia e o sal juntos? Por que não deu certo? (Os grãos têm tamanhos parecidos.)",
+   "fig": "pl06-cie-01-fluxo",
+   "legenda": "Fluxograma da separação: cada seta é um método escolhido pela propriedade do material."
+  },
+  {
+   "nome": "Onde está o sal?",
+   "min": 15,
+   "texto": "Mostre o copo da água filtrada e pergunte: o sal sumiu? Deixe um aluno de cada grupo molhar a ponta do dedo no copo e esfregar num pedaço de papel escuro, deixando secar ao sol enquanto a aula segue: aparecem pontinhos brancos. Explique que a água passa para o ar na evaporação e o sal fica no prato. Os pratos vão para o lugar ensolarado e serão observados na próxima aula. Conte que nas salinas a água do mar fica em tanques rasos ao sol e ao vento, e o sal que sobra é recolhido; o Rio Grande do Norte é o estado que mais produz sal marinho no Brasil."
+  },
+  {
+   "nome": "Que método resolve?",
+   "min": 20,
+   "texto": "Distribua os cartões de situação e cada grupo indica o melhor método e o motivo: separar pedrinhas do arroz (catação); separar o pó do café (filtração); separar a areia fina da grossa na construção (peneiração); obter sal da água do mar (evaporação); limpar água barrenta deixada em repouso (decantação, a terra vai para o fundo); separar a gasolina e o diesel do petróleo (destilação fracionada: na refinaria o petróleo é aquecido e cada parte se separa numa temperatura diferente). Discuta a estação de tratamento de água, que também usa decantação e filtração."
+  },
+  {
+   "nome": "Relatório em fluxograma",
+   "min": 15,
+   "texto": "Cada aluno desenha no caderno o fluxograma da separação feita pelo grupo, com os materiais nas caixas e os métodos nas setas, e responde: por que a catação veio primeiro? Por que foi preciso colocar água antes de filtrar? Ao final, recolha o material, lave os copos e guarde os pratos da evaporação identificados com o nome do grupo."
+  }
+ ],
+ "avaliacao": "Avalie o plano inicial (mesmo que incompleto), o fluxograma do relatório e as respostas dos cartões. Critérios: os quatro métodos na ordem que funciona, justificativa ligada a uma propriedade (tamanho, dissolver na água, passar pelo filtro) e pelo menos 4 cartões de situação com o método correto. Na aula seguinte, confira o registro do sal formado no prato.",
+ "adaptacao": "Estudantes com deficiência visual podem identificar feijão, areia e sal pelo tato e pela textura (o sal some na água, a areia fica no filtro). Quem tem dificuldade motora fica com a função de segurar o funil ou de registrar. Sem filtro de papel, use pano fino ou guardanapo de papel dobrado. Em turma grande, faça 6 a 8 grupos com funções definidas (leitor do plano, executor, observador, relator).",
+ "casa": "Observar em casa duas separações de misturas do dia a dia (coar o café, escolher o feijão, lavar o arroz) e escrever o nome do método usado em cada uma.",
+ "desenhos": {
+  "pl06-cie-01-fluxo": "<svg viewBox=\"0 0 340 300\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"296\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"70\" y=\"12\" width=\"200\" height=\"36\" rx=\"10\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"35\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">feijão + areia + sal</text><line x1=\"170\" y1=\"48\" x2=\"170\" y2=\"74\" stroke=\"#e0708c\" stroke-width=\"3\"/><polygon points=\"164,66 176,66 170,74\" fill=\"#e0708c\"/><text x=\"178\" y=\"63\" font-family=\"Arial\" font-size=\"11\" font-style=\"italic\" fill=\"#16213f\">1 catação</text><rect x=\"14\" y=\"76\" width=\"110\" height=\"34\" rx=\"10\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"69\" y=\"98\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">feijão</text><rect x=\"170\" y=\"76\" width=\"156\" height=\"34\" rx=\"10\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"248\" y=\"98\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">areia + sal</text><line x1=\"248\" y1=\"110\" x2=\"248\" y2=\"136\" stroke=\"#e0708c\" stroke-width=\"3\"/><polygon points=\"242,128 254,128 248,136\" fill=\"#e0708c\"/><text x=\"256\" y=\"125\" font-family=\"Arial\" font-size=\"11\" font-style=\"italic\" fill=\"#16213f\">2 junta água</text><rect x=\"170\" y=\"138\" width=\"156\" height=\"34\" rx=\"10\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"248\" y=\"160\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">areia + água com sal</text><line x1=\"248\" y1=\"172\" x2=\"248\" y2=\"198\" stroke=\"#e0708c\" stroke-width=\"3\"/><polygon points=\"242,190 254,190 248,198\" fill=\"#e0708c\"/><text x=\"256\" y=\"187\" font-family=\"Arial\" font-size=\"11\" font-style=\"italic\" fill=\"#16213f\">3 filtração</text><rect x=\"14\" y=\"200\" width=\"140\" height=\"34\" rx=\"10\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"84\" y=\"222\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">areia no filtro</text><rect x=\"170\" y=\"200\" width=\"156\" height=\"34\" rx=\"10\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"248\" y=\"222\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">água com sal</text><line x1=\"248\" y1=\"234\" x2=\"248\" y2=\"260\" stroke=\"#e0708c\" stroke-width=\"3\"/><polygon points=\"242,252 254,252 248,260\" fill=\"#e0708c\"/><text x=\"256\" y=\"249\" font-family=\"Arial\" font-size=\"11\" font-style=\"italic\" fill=\"#16213f\">4 evaporação</text><rect x=\"170\" y=\"262\" width=\"156\" height=\"30\" rx=\"10\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"248\" y=\"282\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">sal no prato</text><line x1=\"170\" y1=\"93\" x2=\"128\" y2=\"93\" stroke=\"#16213f\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><line x1=\"170\" y1=\"217\" x2=\"158\" y2=\"217\" stroke=\"#16213f\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/></svg>"
+ }
+}

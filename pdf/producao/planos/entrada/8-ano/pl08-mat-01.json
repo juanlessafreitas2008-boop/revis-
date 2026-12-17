@@ -1,0 +1,62 @@
+{
+ "id": "pl08-mat-01",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "titulo": "Lanchonete dos sistemas: descubra os preços com duas equações",
+ "bncc": [
+  "EF08MA08",
+  "EF08MA07"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Desafio em equipes",
+ "objetivos": [
+  "Representar situações do dia a dia por sistemas de duas equações do 1º grau com duas incógnitas",
+  "Resolver sistemas pelos métodos da adição e da substituição e conferir a solução nas duas equações",
+  "Associar cada equação a uma reta e interpretar a solução como o ponto de encontro das retas"
+ ],
+ "materiais": [
+  "Cartões de cardápio enigmático (4 lanchonetes diferentes)",
+  "Papel quadriculado ou folha com malha desenhada à régua",
+  "Régua e lápis de duas cores",
+  "Quadro e pincel"
+ ],
+ "preparo": "Prepare 4 cardápios enigmáticos, um por lanchonete: (1) 2 sucos + 1 pastel = R$ 11 e 1 suco + 2 pastéis = R$ 13; (2) cofrinho com 20 moedas, umas de R$ 0,50 e outras de R$ 1, somando R$ 14; (3) num quintal há galinhas e coelhos, 10 cabeças e 28 patas; (4) uma turma tem 32 alunos e os que vêm a pé são 6 a mais que os que vêm de ônibus. Divida a turma em 4 ou 8 equipes (duas equipes por cardápio se a turma for grande).",
+ "etapas": [
+  {
+   "nome": "O enigma do balcão",
+   "min": 8,
+   "texto": "Mostre o cardápio da Lanchonete 1 e pergunte quanto custa um suco e quanto custa um pastel. Deixe a turma tentar por tentativa: se o suco custasse R$ 4, o pastel custaria R$ 3 no Combo A, mas aí o Combo B daria 4 + 6 = 10, e não 13. Depois de alguém chegar a suco R$ 3 e pastel R$ 5, mostre como escrever o problema em linguagem matemática: chamando suco de x e pastel de y, temos 2x + y = 11 e x + 2y = 13. Explique que isso é um sistema: as duas condições valem ao mesmo tempo.",
+   "fig": "pl08-mat-01-cardapio",
+   "legenda": "Cardápio enigmático: os dois combos geram as equações 2x + y = 11 e x + 2y = 13."
+  },
+  {
+   "nome": "Dois caminhos para a solução",
+   "min": 12,
+   "texto": "Resolva no quadro o sistema da Lanchonete 1 pelos dois métodos. Adição: multiplique a segunda equação por 2 (2x + 4y = 26) e subtraia a primeira: 3y = 15, então y = 5; voltando, 2x + 5 = 11, então x = 3. Substituição: da primeira, y = 11 - 2x; substituindo na segunda, x + 2(11 - 2x) = 13, logo x + 22 - 4x = 13, -3x = -9 e x = 3. Mostre a conferência: 2(3) + 5 = 11 e 3 + 2(5) = 13. Pergunte qual método pareceu mais rápido nesse caso e por quê."
+  },
+  {
+   "nome": "Desafio das lanchonetes",
+   "min": 15,
+   "texto": "Cada equipe recebe um cardápio (2, 3 ou 4), escreve o sistema, resolve por um método à escolha e confere nas duas equações. Respostas para a professora: cofrinho, x + y = 20 e 0,5x + y = 14, dá 12 moedas de R$ 0,50 e 8 de R$ 1; quintal, g + c = 10 e 2g + 4c = 28, dá 6 galinhas e 4 coelhos; turma, p + o = 32 e p = o + 6, dá 19 a pé e 13 de ônibus. A equipe que terminar primeiro e conferir certo ganha o selo de \"caixa da lanchonete\" e ajuda outra equipe sem dar a resposta, só perguntando."
+  },
+  {
+   "nome": "As retas se encontram",
+   "min": 10,
+   "texto": "Com papel quadriculado, todas as equipes desenham as retas da Lanchonete 1. Para 2x + y = 11, montem uma tabela com x = 0 (y = 11), x = 3 (y = 5) e x = 5 (y = 1); para x + 2y = 13, usem x = 1 (y = 6), x = 3 (y = 5) e x = 7 (y = 3). Cada reta com uma cor. Pergunte: em que ponto as retas se cruzam? Por que esse ponto é a resposta do problema? Conclua que cada ponto de uma reta é um par que satisfaz aquela equação, e só o ponto de encontro satisfaz as duas.",
+   "fig": "pl08-mat-01-retas",
+   "legenda": "As retas 2x + y = 11 e x + 2y = 13 se encontram no ponto (3, 5): suco a R$ 3 e pastel a R$ 5."
+  },
+  {
+   "nome": "Crie seu cardápio",
+   "min": 5,
+   "texto": "Cada equipe inventa um cardápio enigmático com dois combos e preços inteiros, resolve escondido e troca com outra equipe para resolver em casa. Recolha os cardápios para conferir se o sistema tem solução e se os números fazem sentido."
+  }
+ ],
+ "avaliacao": "Folha da equipe: sistema escrito corretamente, resolução com um dos métodos, verificação nas duas equações e resposta com unidade (reais, moedas, animais, alunos). No gráfico, observe se o aluno marca o ponto de encontro e explica seu significado. O cardápio criado mostra se a equipe entendeu a ideia de duas condições simultâneas.",
+ "adaptacao": "Para estudantes com discalculia ou dificuldade com álgebra, comece com tentativa organizada em tabela (valores de x de 1 a 6) antes do método algébrico. Estudantes com baixa visão podem usar malha quadriculada ampliada e lápis grosso. Sem papel quadriculado, desenhe a malha no quadro e as equipes vão até ele marcar os pontos.",
+ "casa": "Resolver o cardápio enigmático criado por outra equipe, conferir nas duas equações e desenhar as duas retas num papel quadriculado.",
+ "desenhos": {
+  "pl08-mat-01-cardapio": "<svg viewBox=\"0 0 380 150\"><rect x=\"2\" y=\"2\" width=\"376\" height=\"146\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/>\n<text x=\"190\" y=\"24\" font-family=\"Arial\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">Cardápio enigmático da Lanchonete 1</text>\n<g font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\">\n<rect x=\"14\" y=\"36\" width=\"170\" height=\"98\" rx=\"10\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/>\n<text x=\"26\" y=\"58\">Combo A</text><text x=\"26\" y=\"80\">2 sucos + 1 pastel</text><text x=\"26\" y=\"110\" font-weight=\"bold\">R$ 11,00</text>\n<rect x=\"196\" y=\"36\" width=\"170\" height=\"98\" rx=\"10\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/>\n<text x=\"208\" y=\"58\">Combo B</text><text x=\"208\" y=\"80\">1 suco + 2 pastéis</text><text x=\"208\" y=\"110\" font-weight=\"bold\">R$ 13,00</text>\n</g></svg>",
+  "pl08-mat-01-retas": "<svg viewBox=\"0 0 380 240\"><rect x=\"2\" y=\"2\" width=\"376\" height=\"236\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/>\n<line x1=\"72\" y1=\"206\" x2=\"72\" y2=\"26\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"100\" y1=\"206\" x2=\"100\" y2=\"26\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"128\" y1=\"206\" x2=\"128\" y2=\"26\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"156\" y1=\"206\" x2=\"156\" y2=\"26\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"184\" y1=\"206\" x2=\"184\" y2=\"26\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"212\" y1=\"206\" x2=\"212\" y2=\"26\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"240\" y1=\"206\" x2=\"240\" y2=\"26\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"268\" y1=\"206\" x2=\"268\" y2=\"26\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"44\" y1=\"191\" x2=\"268\" y2=\"191\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"44\" y1=\"176\" x2=\"268\" y2=\"176\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"44\" y1=\"161\" x2=\"268\" y2=\"161\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"44\" y1=\"146\" x2=\"268\" y2=\"146\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"44\" y1=\"131\" x2=\"268\" y2=\"131\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"44\" y1=\"116\" x2=\"268\" y2=\"116\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"44\" y1=\"101\" x2=\"268\" y2=\"101\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"44\" y1=\"86\" x2=\"268\" y2=\"86\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"44\" y1=\"71\" x2=\"268\" y2=\"71\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"44\" y1=\"56\" x2=\"268\" y2=\"56\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"44\" y1=\"41\" x2=\"268\" y2=\"41\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"44\" y1=\"26\" x2=\"268\" y2=\"26\" stroke=\"#94dbe3\" stroke-width=\"1\"/><line x1=\"44\" y1=\"206\" x2=\"276.40000000000003\" y2=\"206\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"44\" y1=\"206\" x2=\"44\" y2=\"17.0\" stroke=\"#16213f\" stroke-width=\"2\"/>\n<g font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\"><text x=\"44\" y=\"221\" text-anchor=\"middle\">0</text><text x=\"100\" y=\"221\" text-anchor=\"middle\">2</text><text x=\"156\" y=\"221\" text-anchor=\"middle\">4</text><text x=\"212\" y=\"221\" text-anchor=\"middle\">6</text><text x=\"268\" y=\"221\" text-anchor=\"middle\">8</text><text x=\"38\" y=\"210\" text-anchor=\"end\">0</text><text x=\"38\" y=\"180\" text-anchor=\"end\">2</text><text x=\"38\" y=\"150\" text-anchor=\"end\">4</text><text x=\"38\" y=\"120\" text-anchor=\"end\">6</text><text x=\"38\" y=\"90\" text-anchor=\"end\">8</text><text x=\"38\" y=\"60\" text-anchor=\"end\">10</text><text x=\"38\" y=\"30\" text-anchor=\"end\">12</text><text x=\"268\" y=\"234\" text-anchor=\"middle\">x (suco)</text><text x=\"50\" y=\"21.5\">y (pastel)</text></g>\n<line x1=\"44\" y1=\"41\" x2=\"198.0\" y2=\"206\" stroke=\"#e0708c\" stroke-width=\"3\"/>\n<line x1=\"44\" y1=\"108.5\" x2=\"268\" y2=\"168.5\" stroke=\"#c9a8ff\" stroke-width=\"3\"/>\n<circle cx=\"128\" cy=\"131\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/>\n<g font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\">\n<rect x=\"292\" y=\"24\" width=\"78\" height=\"50\" rx=\"8\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"331\" y=\"45\" text-anchor=\"middle\">2x + y</text><text x=\"331\" y=\"62\" text-anchor=\"middle\">= 11</text>\n<rect x=\"292\" y=\"84\" width=\"78\" height=\"50\" rx=\"8\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"331\" y=\"105\" text-anchor=\"middle\">x + 2y</text><text x=\"331\" y=\"122\" text-anchor=\"middle\">= 13</text>\n<rect x=\"292\" y=\"144\" width=\"78\" height=\"50\" rx=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"331\" y=\"165\" text-anchor=\"middle\">encontro</text><text x=\"331\" y=\"182\" text-anchor=\"middle\">(3, 5)</text>\n</g></svg>"
+ }
+}

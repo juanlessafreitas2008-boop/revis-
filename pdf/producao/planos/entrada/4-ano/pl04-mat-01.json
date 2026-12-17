@@ -1,0 +1,58 @@
+{
+ "id": "pl04-mat-01",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "titulo": "Gincana do quadro de ordens: monta, desmonta e troca",
+ "bncc": [
+  "EF04MA02"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Gincana",
+ "objetivos": [
+  "Decompor e compor números de até cinco ordens com adições e multiplicações por 10, 100, 1 000 e 10 000",
+  "Fazer trocas entre ordens (10 centenas formam 1 unidade de milhar)",
+  "Usar a decomposição como estratégia de cálculo mental"
+ ],
+ "materiais": [
+  "Fichas de papel com os valores 10 000, 1 000, 100, 10 e 1 (cerca de 15 de cada por equipe, em cores diferentes)",
+  "Quadro de ordens desenhado numa folha para cada equipe",
+  "Cartões com as provas da gincana",
+  "Placar no quadro"
+ ],
+ "preparo": "Recorte as fichas de valor, uma cor por ordem, e monte um saquinho para cada equipe. Escreva as 4 provas em cartões. Divida a turma em 5 equipes e escolha em cada uma um corredor, que leva as respostas até a mesa da professora. Desenhe o quadro de ordens no quadro.",
+ "etapas": [
+  {
+   "nome": "Aquecimento no quadro de ordens",
+   "min": 8,
+   "texto": "Mostre o desenho com o número 34 572. Pergunte: quanto vale o 3? E o 4? Por que o mesmo algarismo vale mais quando está à esquerda? Escreva com a turma as duas formas: 3 × 10 000 + 4 × 1 000 + 5 × 100 + 7 × 10 + 2 × 1, e 30 000 + 4 000 + 500 + 70 + 2. Destaque que cada ordem vale 10 vezes a ordem da direita.",
+   "fig": "pl04-mat-01-ordens",
+   "legenda": "Cada algarismo multiplicado pelo valor da sua ordem: a soma recompõe 34 572."
+  },
+  {
+   "nome": "Provas 1 e 2: monta e desmonta",
+   "min": 12,
+   "texto": "Prova 1: a professora fala \"vinte mil trezentos e cinco\" e as equipes montam o número com fichas sobre o quadro de ordens (2 fichas de 10 000, nenhuma de 1 000, 3 de 100, nenhuma de 10, 5 de 1). Prova 2: o cartão mostra 6 × 10 000 + 8 × 100 + 9 × 1 e as equipes escrevem o número (60 809). Nas duas, o corredor leva a resposta: a primeira equipe certa ganha 3 pontos, a segunda 2, as demais certas 1. Pergunte às equipes: por que o zero aparece em 20 305 e em 60 809?"
+  },
+  {
+   "nome": "Prova 3: o número escondido",
+   "min": 12,
+   "texto": "O cartão diz: \"Tenho 5 fichas de 10 000, 12 fichas de 100 e 3 fichas de 1. Que número sou eu?\" As equipes precisam perceber que 12 centenas não cabem numa casa só: 10 centenas viram 1 unidade de milhar. A resposta é 51 203. Peça que cada equipe faça a troca de verdade, entregando 10 fichas de 100 e recebendo 1 de 1 000 do banco da professora. Prepare mais um cartão para as equipes rápidas: 3 fichas de 10 000, 15 de 1 000 e 4 de 10 (resposta 45 040)."
+  },
+  {
+   "nome": "Prova 4: cálculo esperto",
+   "min": 12,
+   "texto": "Mostre que a decomposição ajuda a calcular de cabeça. Exemplo no quadro: 4 300 + 2 600 = (4 000 + 2 000) + (300 + 600) = 6 900. Depois o desafio: 3 × 2 140, que vira 3 × 2 000 + 3 × 100 + 3 × 40 = 6 000 + 300 + 120 = 6 420. As equipes resolvem mais 2 cartões, mostrando a decomposição: 5 200 + 3 700 (8 900) e 2 × 3 415 (6 830). Só vale ponto se a decomposição estiver escrita."
+  },
+  {
+   "nome": "Placar e fechamento",
+   "min": 6,
+   "texto": "Some o placar e anuncie a equipe campeã. Pergunte para a turma: o que acontece com o valor de um algarismo quando ele anda uma casa para a esquerda? Cada aluno escreve no caderno a decomposição de um número de 5 algarismos escolhido por ele, nas duas formas vistas na aula."
+  }
+ ],
+ "avaliacao": "Recolha os cartões respondidos pelas equipes e a decomposição individual do caderno. Critério: compõe e decompõe números com zero intercalado, faz a troca de 10 de uma ordem por 1 da ordem seguinte e escreve a decomposição multiplicativa corretamente.",
+ "adaptacao": "Estudantes com dificuldade podem usar apenas fichas de 1 000, 100, 10 e 1, com números de quatro ordens. Para estudantes cegos, use fichas com texturas diferentes por ordem (lixa, papelão, EVA). Em turma grande, faça as provas em duplas dentro das equipes e use o placar só por equipe.",
+ "casa": "Escolher 3 números de cinco algarismos que aparecem em casa ou na rua (preço de uma geladeira no folheto, quilometragem do carro, número de um prédio) e escrever cada um decomposto em multiplicações por 10 000, 1 000, 100, 10 e 1.",
+ "desenhos": {
+  "pl04-mat-01-ordens": "<svg viewBox=\"0 0 340 196\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"192\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"26\" font-family=\"Arial\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">Quadro de ordens: o número 34 572</text><rect x=\"22\" y=\"38\" width=\"54\" height=\"24\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"49\" y=\"55\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">DM</text><rect x=\"22\" y=\"66\" width=\"54\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"49\" y=\"94\" font-family=\"Arial\" font-size=\"24\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">3</text><text x=\"49\" y=\"124\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">3 × 10 000</text><rect x=\"82\" y=\"38\" width=\"54\" height=\"24\" rx=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"109\" y=\"55\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">UM</text><rect x=\"82\" y=\"66\" width=\"54\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"109\" y=\"94\" font-family=\"Arial\" font-size=\"24\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">4</text><text x=\"109\" y=\"124\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">4 × 1 000</text><rect x=\"142\" y=\"38\" width=\"54\" height=\"24\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"169\" y=\"55\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">C</text><rect x=\"142\" y=\"66\" width=\"54\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"169\" y=\"94\" font-family=\"Arial\" font-size=\"24\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">5</text><text x=\"169\" y=\"124\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">5 × 100</text><rect x=\"202\" y=\"38\" width=\"54\" height=\"24\" rx=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"229\" y=\"55\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">D</text><rect x=\"202\" y=\"66\" width=\"54\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"229\" y=\"94\" font-family=\"Arial\" font-size=\"24\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">7</text><text x=\"229\" y=\"124\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">7 × 10</text><rect x=\"262\" y=\"38\" width=\"54\" height=\"24\" rx=\"6\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"289\" y=\"55\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">U</text><rect x=\"262\" y=\"66\" width=\"54\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"289\" y=\"94\" font-family=\"Arial\" font-size=\"24\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">2</text><text x=\"289\" y=\"124\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">2 × 1</text><rect x=\"14\" y=\"136\" width=\"312\" height=\"48\" rx=\"10\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"170\" y=\"156\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">3 × 10 000 + 4 × 1 000 + 5 × 100 + 7 × 10 + 2 × 1</text><text x=\"170\" y=\"175\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">= 30 000 + 4 000 + 500 + 70 + 2 = 34 572</text></svg>"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "id": "pl07-mat-06",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "titulo": "Voo dos aviões de papel: média e amplitude no pátio",
+ "bncc": [
+  "EF07MA35"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Ao ar livre",
+ "objetivos": [
+  "Coletar medidas reais e organizá-las em tabela",
+  "Calcular a média como indicador da tendência de um conjunto de dados",
+  "Calcular a amplitude e usá-la para comparar a regularidade de dois conjuntos com a mesma média"
+ ],
+ "materiais": [
+  "Uma folha de papel por aluno para dobrar o avião",
+  "Fita métrica ou barbante de 10 metros marcado de metro em metro com fita",
+  "Giz para marcar a linha de lançamento",
+  "Prancheta ou caderno para a tabela do grupo"
+ ],
+ "preparo": "Reserve um espaço livre no pátio ou na quadra, longe de vento forte. Marque com giz a linha de lançamento e estique o barbante marcado no chão a partir dela, como uma régua gigante. Divida a turma em grupos de 5. Cada grupo terá um medidor, que marca onde o avião tocou o chão primeiro, e um anotador, funções que vão trocando a cada rodada.",
+ "etapas": [
+  {
+   "nome": "Dobrar e combinar regras",
+   "min": 8,
+   "texto": "Ainda na sala, cada aluno dobra um avião do modelo que quiser. Combine as regras: lançamento atrás da linha de giz, sem correr; vale o ponto onde o avião tocou o chão pela primeira vez; a distância é medida em linha reta até a linha de lançamento, arredondada para o décimo de metro (4,2 m, por exemplo). Pergunte: se cada aluno lançar uma vez, como vamos dizer qual grupo lança mais longe? Anote as ideias, que vão aparecer de novo no fim."
+  },
+  {
+   "nome": "Lançamentos no pátio",
+   "min": 15,
+   "texto": "No pátio, cada aluno lança seu avião uma vez por rodada, e são 2 rodadas. O medidor do grupo mede com o barbante marcado e uma régua para completar os centímetros, e o anotador registra numa tabela com o nome do aluno e as distâncias. Cada aluno fica com a melhor das suas 2 distâncias. Circule entre os grupos para conferir se a medida está sendo feita a partir da linha de giz e se o arredondamento está certo."
+  },
+  {
+   "nome": "Média e amplitude do grupo",
+   "min": 12,
+   "texto": "De volta à sala, ou sentados no pátio, os grupos calculam a média (soma das 5 distâncias dividida por 5) e a amplitude (maior distância menos a menor). Mostre o exemplo do desenho: o grupo A tem 4,2; 5,0; 3,8; 4,6 e 4,4 metros, soma 22,0 e média 4,4 m, com amplitude 5,0 menos 3,8 = 1,2 m. O grupo B tem 2,0; 6,8; 4,0; 5,6 e 3,6 metros, soma 22,0 e a mesma média de 4,4 m, mas amplitude de 6,8 menos 2,0 = 4,8 m. Pergunte: os dois grupos lançam igual? O que a amplitude mostra que a média esconde?",
+   "fig": "pl07-mat-06-avioes",
+   "legenda": "Dois grupos com a mesma média de 4,4 m: no grupo B os lançamentos variam muito mais, como mostra a amplitude."
+  },
+  {
+   "nome": "Comparando os grupos",
+   "min": 10,
+   "texto": "Cada grupo escreve no quadro sua média e sua amplitude. A turma ordena os grupos pela média e depois discute: um grupo com média maior e amplitude grande é melhor que outro com média um pouco menor e amplitude pequena? Mostre também que a média pode ser puxada por um valor muito diferente: com 3, 5, 4, 4 e 9 metros a média é 5,0 m, embora quatro dos cinco lançamentos tenham ficado em 5 m ou menos. Retome as ideias do início da aula e veja quais se confirmaram."
+  },
+  {
+   "nome": "Registro individual",
+   "min": 5,
+   "texto": "Cada aluno escreve no caderno a tabela do seu grupo, as contas da média e da amplitude e uma frase explicando o que cada uma informa sobre os lançamentos do grupo."
+  }
+ ],
+ "avaliacao": "Recolha a tabela e as contas de cada grupo. Critérios: média calculada corretamente com as 5 medidas, amplitude correta e frase que diferencia as duas medidas (a média indica um valor típico; a amplitude indica o quanto os dados se espalham). Na discussão, observe quem percebe que conjuntos com a mesma média podem ser muito diferentes.",
+ "adaptacao": "Estudantes com mobilidade reduzida lançam sentados ou de uma cadeira na linha, com a mesma regra para todos do grupo, se o grupo preferir. Para quem tem dificuldade com decimais, permita medir em centímetros e usar calculadora. Em dia de chuva ou sem pátio, use o corredor ou faça o lançamento de bolinhas de papel em um cesto, medindo a distância de onde caíram.",
+ "casa": "Anotar por 5 dias o tempo, em minutos, que leva para chegar à escola, calcular a média e a amplitude e escrever se esse tempo é regular ou varia muito.",
+ "desenhos": {
+  "pl07-mat-06-avioes": "<svg viewBox=\"0 0 400 230\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"226\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"200\" y=\"22\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">Distâncias dos aviões (em metros, exemplo)</text><line x1=\"60\" y1=\"170\" x2=\"340\" y2=\"170\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"60\" y1=\"165\" x2=\"60\" y2=\"175\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"60\" y=\"190\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">1</text><line x1=\"100\" y1=\"165\" x2=\"100\" y2=\"175\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"100\" y=\"190\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">2</text><line x1=\"140\" y1=\"165\" x2=\"140\" y2=\"175\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"140\" y=\"190\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">3</text><line x1=\"180\" y1=\"165\" x2=\"180\" y2=\"175\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"180\" y=\"190\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">4</text><line x1=\"220\" y1=\"165\" x2=\"220\" y2=\"175\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"220\" y=\"190\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">5</text><line x1=\"260\" y1=\"165\" x2=\"260\" y2=\"175\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"260\" y=\"190\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">6</text><line x1=\"300\" y1=\"165\" x2=\"300\" y2=\"175\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"300\" y=\"190\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">7</text><line x1=\"340\" y1=\"165\" x2=\"340\" y2=\"175\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"340\" y=\"190\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">8</text><text x=\"30\" y=\"74\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">A</text><line x1=\"172.0\" y1=\"70\" x2=\"220.0\" y2=\"70\" stroke=\"#94dbe3\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"188\" cy=\"70\" r=\"7\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"70\" r=\"7\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"172\" cy=\"70\" r=\"7\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"204\" cy=\"70\" r=\"7\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"196\" cy=\"70\" r=\"7\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M196 48 l-6 -8 h12z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"200\" y=\"98\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">média: 4,4 m;  amplitude: 5,0 - 3,8 = 1,2 m</text><text x=\"30\" y=\"134\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">B</text><line x1=\"100.0\" y1=\"130\" x2=\"292.0\" y2=\"130\" stroke=\"#ff9ecf\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"130\" r=\"7\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"292\" cy=\"130\" r=\"7\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"130\" r=\"7\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"244\" cy=\"130\" r=\"7\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"164\" cy=\"130\" r=\"7\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M196 108 l-6 -8 h12z\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"200\" y=\"158\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">média: 4,4 m;  amplitude: 6,8 - 2,0 = 4,8 m</text><text x=\"200\" y=\"214\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">o triângulo marca a média de cada grupo</text></svg>"
+ }
+}

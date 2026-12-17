@@ -1,0 +1,60 @@
+{
+ "id": "pl11-cie-01",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "titulo": "Física: desafio da caixa térmica de baixo custo",
+ "bncc": [
+  "EM13CNT102",
+  "EM13CNT301"
+ ],
+ "duracao": "100 min",
+ "dinamica": "Mão na massa",
+ "objetivos": [
+  "Diferenciar condução, convecção e irradiação na transferência de calor",
+  "Projetar, construir e testar uma caixa isolante com materiais reaproveitados, controlando variáveis",
+  "Comparar resultados entre grupos e propor melhorias com base nas formas de propagação do calor"
+ ],
+ "materiais": [
+  "Caixas de sapato ou de leite, uma por grupo e uma extra como controle",
+  "Materiais isolantes reaproveitados: jornal, isopor de embalagem, retalhos de pano, papel alumínio, sacolas plásticas",
+  "Cubos de gelo do mesmo tamanho (mesma forma de gelo), um por caixa, e um isopor para transportá-los",
+  "Copinhos plásticos e uma seringa de 20 mL sem agulha (ou copo medidor de cozinha)",
+  "Fita adesiva, tesoura, relógio"
+ ],
+ "preparo": "Peça na semana anterior que os alunos tragam caixas e materiais reaproveitados. Na véspera, faça cubos de gelo na mesma forma, todos com o mesmo volume de água, e traga-os num isopor. Divida a turma em grupos de 5. Defina a regra que vale para todos: cada caixa recebe um cubo dentro de um copinho, fica 40 minutos fechada no mesmo lugar da sala (de preferência perto da janela) e, ao final, mede-se a água derretida com a seringa.",
+ "etapas": [
+  {
+   "nome": "O problema da feira",
+   "min": 15,
+   "texto": "Conte a situação: uma vendedora de geladinho na feira não tem dinheiro para comprar uma caixa térmica e precisa que o gelo dure a manhã toda. Pergunte: \"Por que o gelo derrete? O calor vai para o gelo ou o frio sai do gelo?\". Explique que o calor sempre passa do corpo mais quente para o mais frio, e que o desafio é atrasar essa passagem. Apresente o critério de sucesso: vence a caixa com menos água derretida em 40 minutos, e todas precisam ter o mesmo tamanho de gelo e ficar no mesmo lugar."
+  },
+  {
+   "nome": "Projeto e montagem",
+   "min": 30,
+   "texto": "Cada grupo desenha o projeto em 5 minutos, escolhendo os materiais e justificando cada escolha numa frase. Depois monta a caixa, com a regra de usar no máximo 3 materiais. Circule perguntando: \"Esse material vai impedir o calor de entrar por contato, pelo ar ou pela luz?\". Uma caixa vazia, sem isolante, é montada pela professora como controle. Às 30 minutos de aula, todos os cubos entram ao mesmo tempo nas caixas e o cronômetro começa."
+  },
+  {
+   "nome": "Enquanto o gelo espera",
+   "min": 25,
+   "texto": "Com as caixas fechadas, explique as três formas de propagação com o desenho. Condução: o calor passa de partícula para partícula, por contato, como pela parede da caixa; por isso materiais com muito ar parado (isopor, jornal amassado) conduzem mal. Convecção: o ar quente sobe e o frio desce, formando correntes; caixas bem vedadas reduzem essa troca. Irradiação: o calor chega pela luz, como a do sol na janela, e o papel alumínio brilhante reflete parte dela. Cada grupo revê o próprio projeto e escreve que forma de propagação cada material combate.",
+   "fig": "pl11-cie-01-calor",
+   "legenda": "As três formas de propagação do calor numa caixa térmica e o papel do ar parado como isolante."
+  },
+  {
+   "nome": "Abertura e medição",
+   "min": 20,
+   "texto": "Aos 40 minutos, abra as caixas uma por uma, começando pelo controle. Cada grupo despeja a água derretida do copinho na seringa e lê o volume em mL. Registre no quadro numa tabela: grupo, materiais, volume derretido. Construa com a turma um gráfico de barras com esses volumes. Pergunte: \"A caixa vencedora usou que materiais?\" e \"Algum resultado surpreendeu? Que variável pode ter atrapalhado?\" (tampa mal fechada, cubo que ficou mais tempo fora do isopor, caixa ao sol)."
+  },
+  {
+   "nome": "Versão 2.0",
+   "min": 10,
+   "texto": "Cada grupo escreve um parágrafo de conclusão respondendo: qual forma de propagação a caixa combateu melhor, o que mudaria numa segunda versão e por quê. Feche ligando o tema à sustentabilidade: o mesmo raciocínio serve para casas mais frescas sem ar-condicionado, como telhados claros e paredes que deixam o ar circular."
+  }
+ ],
+ "avaliacao": "Recolha o projeto e a conclusão do grupo. Critério: os materiais são justificados com a forma de propagação correta, o volume medido está registrado e a proposta de melhoria se apoia nos resultados da turma.",
+ "adaptacao": "Estudantes com deficiência visual podem sentir a temperatura da parede das caixas e do gelo e comparar pelo tato; leia em voz alta os volumes. Quem tem limitação motora pode ser o responsável pelas medições e registros. Sem seringa, compare os cubos que sobraram colocando-os lado a lado, do maior ao menor.",
+ "casa": "Observar em casa um objeto que conserva temperatura (garrafa térmica, isopor, cooler, panela de barro) e explicar qual forma de propagação do calor ele combate.",
+ "desenhos": {
+  "pl11-cie-01-calor": "<svg viewBox=\"0 0 500 262\"><rect x=\"2\" y=\"2\" width=\"496\" height=\"258\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"250\" y=\"22\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Por onde o calor entra na caixa?</text><circle cx=\"440\" cy=\"62\" r=\"24\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"440\" y=\"67\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">sol</text><path d=\"M414 78 L306 104 M420 88 L306 132\" stroke=\"#e0708c\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/><text x=\"400\" y=\"140\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">irradiação</text><text x=\"400\" y=\"154\" font-family=\"Arial\" font-size=\"10\" fill=\"#16213f\" text-anchor=\"middle\">(papel alumínio reflete)</text><rect x=\"70\" y=\"70\" width=\"230\" height=\"150\" rx=\"10\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"92\" y=\"92\" width=\"186\" height=\"106\" rx=\"6\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"185\" y=\"86\" font-family=\"Arial\" font-size=\"10\" fill=\"#16213f\" text-anchor=\"middle\">camada isolante (jornal, isopor, pano)</text><rect x=\"160\" y=\"150\" width=\"50\" height=\"40\" rx=\"6\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"185\" y=\"175\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">gelo</text><path d=\"M120 170 q0 -50 40 -50 q40 0 50 30\" fill=\"none\" stroke=\"#c9a8ff\" stroke-width=\"3\"/><polygon points=\"210,150 204,138 216,140\" fill=\"#c9a8ff\"/><text x=\"122\" y=\"112\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" font-weight=\"bold\">convecção</text><text x=\"122\" y=\"126\" font-family=\"Arial\" font-size=\"10\" fill=\"#16213f\">(ar circulando)</text><path d=\"M40 210 h28 M40 196 h28 M40 182 h28\" stroke=\"#e0708c\" stroke-width=\"3\"/><text x=\"18\" y=\"244\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" font-weight=\"bold\">condução: pela parede, por contato</text><rect x=\"320\" y=\"168\" width=\"160\" height=\"74\" rx=\"10\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"400\" y=\"188\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Ar parado isola:</text><text x=\"400\" y=\"206\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">isopor e jornal</text><text x=\"400\" y=\"222\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">amassado prendem</text><text x=\"400\" y=\"236\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">bolhas de ar</text></svg>"
+ }
+}

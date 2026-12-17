@@ -1,0 +1,59 @@
+{
+ "id": "pl11-cie-02",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "titulo": "Física: detetives da conta de luz e o consumo dos aparelhos",
+ "bncc": [
+  "EM13CNT106",
+  "EM13CNT302"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Investigação",
+ "objetivos": [
+  "Calcular a energia elétrica consumida por aparelhos a partir da potência e do tempo de uso",
+  "Investigar, com pistas e cálculos, as causas do aumento de consumo de uma residência",
+  "Propor e comunicar medidas de economia de energia justificadas por dados"
+ ],
+ "materiais": [
+  "Ficha do caso com a conta fictícia da família",
+  "5 envelopes de pistas",
+  "Calculadora ou celular",
+  "Quadro e papel quadriculado"
+ ],
+ "preparo": "Monte o caso da família Rocha, fictícia, avisando que os números são de exemplo: em março o consumo foi de 173,75 kWh e a conta deu R$ 139,00 (tarifa de exemplo de R$ 0,80 por kWh); em abril foi de 267 kWh e R$ 213,60. Prepare 5 envelopes de pistas: (1) \"Chuveiro de 5.500 W. Em março, 4 banhos de 10 minutos por dia. Em abril, um primo veio morar com a família e passaram a ser 6 banhos\"; (2) \"Geladeira: a etiqueta indica 30 kWh por mês\"; (3) \"TV de 100 W ligada 5 horas por dia, nos dois meses\"; (4) \"Em março, 5 lâmpadas de LED de 9 W acesas 5 horas por dia. No fim de março queimaram e foram trocadas por lâmpadas incandescentes antigas de 60 W, guardadas no armário\"; (5) \"Ferro de passar de 1.000 W usado 3 horas por semana\". Organize 5 grupos.",
+ "etapas": [
+  {
+   "nome": "O caso da conta que subiu",
+   "min": 7,
+   "texto": "Leia o caso: a família Rocha levou um susto porque a conta passou de R$ 139,00 para R$ 213,60 sem que ninguém comprasse aparelho novo. A família suspeita de erro da companhia. Pergunte: \"O que pode fazer uma conta de luz subir?\" e anote as hipóteses. Mostre que a conta não cobra em reais diretamente, e sim em quilowatt-hora, e escreva a relação: energia (kWh) = potência (kW) x tempo de uso (h)."
+  },
+  {
+   "nome": "Cálculo-modelo",
+   "min": 8,
+   "texto": "Resolva com a turma o primeiro cálculo: a TV de 100 W é 0,1 kW; ligada 5 h por dia durante 30 dias, são 150 h; 0,1 x 150 = 15 kWh por mês, que custam 15 x 0,80 = R$ 12,00. Chame atenção para as conversões: watt para quilowatt (dividir por 1.000) e minutos para horas (dividir por 60). Pergunte: \"Um aparelho potente usado pouco gasta mais ou menos que um fraco usado muito?\" e deixe a pergunta no ar."
+  },
+  {
+   "nome": "Investigação das pistas",
+   "min": 17,
+   "texto": "Cada grupo recebe um envelope, calcula o consumo do aparelho em março e em abril e diz se ele explica parte do aumento. Resultados esperados: chuveiro, de 110 kWh (5,5 kW x 40 min por dia, ou 2/3 de hora, x 30 dias) para 165 kWh; lâmpadas, de 6,75 kWh para 45 kWh; geladeira, TV e ferro sem mudança (30, 15 e 12 kWh). Os grupos escrevem os resultados no quadro e confirmam que a soma de abril dá 267 kWh e a de março, 173,75 kWh. Circule perguntando que pista ainda falta conferir."
+  },
+  {
+   "nome": "O veredito em gráfico",
+   "min": 12,
+   "texto": "Com os números no quadro, mostre o gráfico de barras e peça que a turma explique o aumento de 93,25 kWh: 55 kWh vieram do chuveiro com mais banhos e 38,25 kWh da troca de lâmpadas. Discuta: a companhia errou? Não. Que medidas a família poderia tomar? Banhos mais curtos, usar a chave do chuveiro na posição de menor potência nos dias quentes, voltar às lâmpadas de LED. Peça que cada grupo calcule a economia de uma dessas medidas, por exemplo 6 banhos de 7 minutos em vez de 10.",
+   "fig": "pl11-cie-02-barras",
+   "legenda": "Consumo de cada aparelho nos dois meses do caso; as maiores diferenças aparecem no chuveiro e nas lâmpadas."
+  },
+  {
+   "nome": "Bilhete para a família",
+   "min": 6,
+   "texto": "Cada aluno escreve um bilhete curto para a família Rocha explicando, com dois números calculados, por que a conta subiu e qual medida traria mais economia. Recolha os bilhetes."
+  }
+ ],
+ "avaliacao": "Verifique nos cálculos do grupo as conversões de W para kW e de minutos para horas. No bilhete, considere alcançado quando o aluno identifica as duas causas do aumento com valores corretos e propõe uma medida coerente com eles.",
+ "adaptacao": "Para estudantes com dificuldade em cálculo, ofereça uma tabela com as colunas potência em kW, horas por dia, dias e consumo, para preencher passo a passo. Estudantes com deficiência visual podem usar a calculadora falante e receber as pistas lidas em voz alta. Em turma grande, duplique os envelopes.",
+ "casa": "Escolher dois aparelhos de casa, encontrar a potência na etiqueta ou no manual e calcular o consumo mensal estimado de cada um.",
+ "desenhos": {
+  "pl11-cie-02-barras": "<svg viewBox=\"0 0 500 284\"><rect x=\"2\" y=\"2\" width=\"496\" height=\"280\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"250\" y=\"22\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Consumo mensal da família de exemplo (kWh)</text><line x1=\"70\" y1=\"230\" x2=\"480\" y2=\"230\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"70\" y1=\"230\" x2=\"70\" y2=\"40\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"70\" y1=\"230.0\" x2=\"480\" y2=\"230.0\" stroke=\"#16213f\" stroke-width=\"1\" stroke-dasharray=\"2 4\" stroke-linecap=\"round\"/><text x=\"64\" y=\"234.0\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">0</text><line x1=\"70\" y1=\"175.0\" x2=\"480\" y2=\"175.0\" stroke=\"#16213f\" stroke-width=\"1\" stroke-dasharray=\"2 4\" stroke-linecap=\"round\"/><text x=\"64\" y=\"179.0\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">50</text><line x1=\"70\" y1=\"119.99999999999999\" x2=\"480\" y2=\"119.99999999999999\" stroke=\"#16213f\" stroke-width=\"1\" stroke-dasharray=\"2 4\" stroke-linecap=\"round\"/><text x=\"64\" y=\"123.99999999999999\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">100</text><line x1=\"70\" y1=\"65.0\" x2=\"480\" y2=\"65.0\" stroke=\"#16213f\" stroke-width=\"1\" stroke-dasharray=\"2 4\" stroke-linecap=\"round\"/><text x=\"64\" y=\"69.0\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">150</text><rect x=\"90\" y=\"109\" width=\"26\" height=\"121\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"118\" y=\"48\" width=\"26\" height=\"182\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"117\" y=\"246\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">chuveiro</text><rect x=\"168\" y=\"197\" width=\"26\" height=\"33\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"196\" y=\"197\" width=\"26\" height=\"33\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"195\" y=\"246\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">geladeira</text><rect x=\"246\" y=\"214\" width=\"26\" height=\"16\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"274\" y=\"214\" width=\"26\" height=\"16\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"273\" y=\"246\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">TV</text><rect x=\"324\" y=\"223\" width=\"26\" height=\"7\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"352\" y=\"180\" width=\"26\" height=\"50\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"351\" y=\"246\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">lâmpadas</text><rect x=\"402\" y=\"217\" width=\"26\" height=\"13\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"430\" y=\"217\" width=\"26\" height=\"13\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"429\" y=\"246\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">ferro</text><rect x=\"300\" y=\"40\" width=\"176\" height=\"48\" rx=\"8\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"310\" y=\"50\" width=\"12\" height=\"12\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"328\" y=\"60\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">março: 173,75 kWh</text><rect x=\"310\" y=\"68\" width=\"12\" height=\"12\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"328\" y=\"78\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">abril: 267 kWh</text><text x=\"250\" y=\"270\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">kWh = potência (kW) x horas de uso no mês</text></svg>"
+ }
+}

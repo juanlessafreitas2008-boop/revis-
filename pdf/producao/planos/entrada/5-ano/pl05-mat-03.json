@@ -1,0 +1,59 @@
+{
+ "id": "pl05-mat-03",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "titulo": "O cercado das galinhas: investigando perímetro e área na malha",
+ "bncc": [
+  "EF05MA20"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Investigação",
+ "objetivos": [
+  "Diferenciar perímetro (medida do contorno) e área (medida da superfície) em figuras desenhadas na malha",
+  "Concluir, por investigação, que retângulos de mesmo perímetro podem ter áreas diferentes",
+  "Concluir que figuras de mesma área podem ter perímetros diferentes",
+  "Registrar resultados em tabela e escrever uma conclusão"
+ ],
+ "materiais": [
+  "Folhas de malha quadriculada (ou papel quadriculado de caderno)",
+  "Pedaços de barbante com 24 cm, um por grupo",
+  "12 quadrados de papel iguais por grupo (podem ser recortados de folha quadriculada)",
+  "Lápis de cor e régua"
+ ],
+ "preparo": "Corte os barbantes com 24 cm e os quadrados de papel. Se a malha da escola for de 1 cm, cada lado de quadradinho vai representar 1 metro de cerca. Desenhe no quadro uma tabela com as colunas lados, perímetro e área. Forme grupos de 3 ou 4.",
+ "etapas": [
+  {
+   "nome": "O problema do sítio",
+   "min": 7,
+   "texto": "Conte: dona Rita tem 24 metros de tela para fazer um cercado retangular para as galinhas e quer o maior espaço possível para elas. Pergunte: o formato do cercado faz diferença no espaço? Combine os nomes: perímetro é a medida do contorno (os 24 metros de tela) e área é a medida do chão dentro do cercado, que vamos contar em quadradinhos. Desenhe no quadro um retângulo de 3 por 9 e conte com a turma: o contorno tem 3 + 9 + 3 + 9 = 24 e dentro cabem 27 quadradinhos."
+  },
+  {
+   "nome": "Investigação na malha",
+   "min": 15,
+   "texto": "Cada grupo usa o barbante de 24 cm sobre a malha para testar formatos e depois desenha na malha todos os retângulos que conseguir com contorno de 24 lados de quadradinho, usando só números inteiros. Para cada um, contam o perímetro e a área e anotam numa tabela. Circule perguntando: se um lado aumenta 1, o que acontece com o outro? Vocês já testaram um quadrado? Há como fazer um retângulo com lado 12? (Não, porque sobraria 0 para o outro lado.)"
+  },
+  {
+   "nome": "Tabela da turma",
+   "min": 10,
+   "texto": "Monte a tabela no quadro com as respostas dos grupos: 1 × 11 (área 11), 2 × 10 (20), 3 × 9 (27), 4 × 8 (32), 5 × 7 (35) e 6 × 6 (36). Todos têm perímetro 24. Mostre o desenho com três desses cercados lado a lado. Pergunte: qual cercado dona Rita deve escolher? Por que o 1 × 11 é ruim para as galinhas? Leve a turma a perceber que, quanto mais perto de um quadrado, maior a área.",
+   "fig": "pl05-mat-03-cercado",
+   "legenda": "Três cercados com o mesmo perímetro de 24 metros e áreas diferentes; a tabela mostra todos os retângulos possíveis."
+  },
+  {
+   "nome": "Desafio ao contrário",
+   "min": 12,
+   "texto": "Agora cada grupo recebe 12 quadrados de papel, que representam 12 metros quadrados de horta. Desafio: montar retângulos usando todos os 12 quadrados e medir o perímetro de cada um. Resultados: 1 × 12 (perímetro 26), 2 × 6 (16) e 3 × 4 (14). Depois, deixe que montem figuras em forma de L ou de escada com os mesmos 12 quadrados e contem o contorno lado por lado. Pergunte: a área mudou? E o contorno? Qual formato gasta menos cerca?"
+  },
+  {
+   "nome": "Conclusão dos investigadores",
+   "min": 6,
+   "texto": "Cada estudante completa no caderno duas frases: Figuras com o mesmo perímetro podem ter... e Figuras com a mesma área podem ter... E dá um exemplo de cada com números da aula. Leia algumas em voz alta e volte ao problema de dona Rita: com 24 metros de tela, o cercado de 6 por 6 dá 36 metros quadrados para as galinhas."
+  }
+ ],
+ "avaliacao": "Tabela do grupo com pelo menos 4 retângulos corretos de perímetro 24 e os 3 retângulos de área 12 com perímetros certos. Nas frases individuais, critério: as duas conclusões corretas e cada uma com um exemplo numérico da aula.",
+ "adaptacao": "Para estudantes com deficiência visual, use um geoplano ou uma placa de isopor com alfinetes e elástico para formar os retângulos, contando com os dedos. Quem tem dificuldade de contagem pode pintar o contorno de uma cor e a área de outra antes de contar. Sem malha impressa, use o caderno quadriculado ou risque uma malha de 1 cm com régua.",
+ "casa": "Medir com passos o contorno de um cômodo da casa e contar quantas lajotas (ou folhas de jornal abertas) cobrem o chão, indicando qual número é o perímetro e qual é a área.",
+ "desenhos": {
+  "pl05-mat-03-cercado": "<svg viewBox=\"0 0 340 220\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"216\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/> <rect x=\"14\" y=\"34\" width=\"110\" height=\"22\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M25 34v22M36 34v22M47 34v22M58 34v22M69 34v22M80 34v22M91 34v22M102 34v22M113 34v22M14 45h110\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"0.8\" opacity=\"0.5\"/><rect x=\"14\" y=\"82\" width=\"88\" height=\"44\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M25 82v44M36 82v44M47 82v44M58 82v44M69 82v44M80 82v44M91 82v44M14 93h88M14 104h88M14 115h88\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"0.8\" opacity=\"0.5\"/><rect x=\"130\" y=\"82\" width=\"66\" height=\"66\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M141 82v66M152 82v66M163 82v66M174 82v66M185 82v66M130 93h66M130 104h66M130 115h66M130 126h66M130 137h66\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"0.8\" opacity=\"0.5\"/> <rect x=\"224\" y=\"28\" width=\"104\" height=\"154\" rx=\"10\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/> <g font-family=\"Arial\" fill=\"#16213f\" font-size=\"12\"><text x=\"14\" y=\"24\" font-size=\"13\" font-weight=\"bold\">Cerca de 24 metros</text> <text x=\"14\" y=\"74\">2 × 10: área 20</text><text x=\"14\" y=\"146\">4 × 8: área 32</text><text x=\"130\" y=\"164\">6 × 6: área 36</text> <text x=\"236\" y=\"44\" font-weight=\"bold\">lados</text><text x=\"300\" y=\"44\" text-anchor=\"middle\" font-weight=\"bold\">área</text><text x=\"236\" y=\"58\">1 × 11</text><text x=\"300\" y=\"58\" text-anchor=\"middle\">11</text><text x=\"236\" y=\"78\">2 × 10</text><text x=\"300\" y=\"78\" text-anchor=\"middle\">20</text><text x=\"236\" y=\"98\">3 × 9</text><text x=\"300\" y=\"98\" text-anchor=\"middle\">27</text><text x=\"236\" y=\"118\">4 × 8</text><text x=\"300\" y=\"118\" text-anchor=\"middle\">32</text><text x=\"236\" y=\"138\">5 × 7</text><text x=\"300\" y=\"138\" text-anchor=\"middle\">35</text><text x=\"236\" y=\"158\">6 × 6</text><text x=\"300\" y=\"158\" text-anchor=\"middle\" font-weight=\"bold\">36</text> <text x=\"14\" y=\"196\">Perímetro igual (24), áreas diferentes.</text><text x=\"14\" y=\"212\" font-size=\"11\">Cada quadradinho = 1 metro quadrado</text></g></svg>"
+ }
+}

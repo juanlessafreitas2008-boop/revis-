@@ -1,0 +1,61 @@
+{
+ "id": "pl09-mat-04",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "titulo": "Devolve ou não devolve? Experimento das tampinhas e eventos dependentes",
+ "bncc": [
+  "EF09MA20"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Experimento",
+ "objetivos": [
+  "Diferenciar eventos independentes de eventos dependentes em sorteios com e sem reposição",
+  "Calcular a probabilidade de eventos sucessivos usando a árvore de possibilidades",
+  "Comparar a frequência observada no experimento com a probabilidade calculada"
+ ],
+ "materiais": [
+  "Saquinhos opacos ou meias (1 por dupla)",
+  "Tampinhas: 3 azuis e 2 vermelhas por dupla (ou papéis coloridos dobrados)",
+  "Ficha de registro com 20 linhas para cada experimento",
+  "Quadro e giz"
+ ],
+ "preparo": "Monte os saquinhos com 3 tampinhas azuis e 2 vermelhas iguais ao toque. Faça no quadro uma tabela para somar os resultados de todas as duplas: AA, AV, VA e VV, nas colunas com reposição e sem reposição.",
+ "etapas": [
+  {
+   "nome": "Aposta inicial",
+   "min": 6,
+   "texto": "Mostre o saquinho e conte as tampinhas: 3 azuis e 2 vermelhas. Vamos tirar duas, uma de cada vez. Pergunte: é mais fácil sair duas azuis se a gente devolver a primeira antes de tirar a segunda ou se não devolver? Faça a votação e anote o placar. Explique que vão testar com um experimento e depois conferir com as contas."
+  },
+  {
+   "nome": "Experimento com reposição",
+   "min": 12,
+   "texto": "Cada dupla faz 20 rodadas: tira uma tampinha sem olhar, anota a cor, devolve, sacode e tira a segunda, anotando o par (AA, AV, VA ou VV). Um estudante sorteia e o outro registra; na metade, trocam. Circule conferindo que a tampinha está mesmo voltando ao saco e que ninguém olha dentro. Ao final, cada dupla soma quantos AA saíram."
+  },
+  {
+   "nome": "Experimento sem reposição",
+   "min": 10,
+   "texto": "Agora as mesmas 20 rodadas, mas a primeira tampinha fica fora do saco até a segunda ser tirada; só depois as duas voltam para a próxima rodada. Pergunte durante o sorteio: quando sai azul na primeira, quantas azuis restam para a segunda? (2 de 4.) E quando sai vermelha? (3 azuis de 4.) Somem os AA e passem os números de todas as duplas para a tabela do quadro."
+  },
+  {
+   "nome": "Árvores de possibilidades",
+   "min": 14,
+   "texto": "Construa a árvore com reposição: a primeira retirada tem 3/5 de chance de azul e, como a tampinha volta, a segunda também tem 3/5. P(AA) = 3/5 x 3/5 = 9/25 = 36%. Os sorteios são independentes. Depois a árvore sem reposição: depois de uma azul, sobram 2 azuis em 4 tampinhas, então P(AA) = 3/5 x 2/4 = 6/20 = 30%. O segundo sorteio depende do primeiro: eventos dependentes. Compare com a turma: em 6 duplas há 120 rodadas de cada tipo, e o esperado é cerca de 43 AA com reposição e 36 AA sem reposição. Os números da turma chegaram perto? Confira também que, em cada árvore, os 4 resultados somam 1.",
+   "fig": "pl09-mat-04-com",
+   "legenda": "Com reposição a segunda retirada não muda: P(AA) = 3/5 x 3/5 = 9/25."
+  },
+  {
+   "nome": "Quem ganhou a aposta",
+   "min": 8,
+   "texto": "Volte à votação inicial: devolvendo, duas azuis são mais prováveis (36% contra 30%), porque sem reposição a azul que saiu deixa de competir. Peça exemplos da vida para classificar: lançar uma moeda e depois um dado (independentes), sortear dois estudantes para uma tarefa sem repetir nome (dependentes), sair cara em dois lançamentos seguidos (independentes). Registre: em eventos independentes, a probabilidade de um não muda com o resultado do outro.",
+   "fig": "pl09-mat-04-sem",
+   "legenda": "Sem reposição a segunda retirada depende da primeira: P(AA) = 3/5 x 2/4 = 6/20."
+  }
+ ],
+ "avaliacao": "Ficha da dupla com os 40 registros e uma folha individual com as duas árvores completas e P(AA) em cada caso. Critério: probabilidades certas nos ramos, multiplicação ao longo do caminho e uma frase explicando por que um caso é dependente e o outro independente.",
+ "adaptacao": "Para estudantes com deficiência visual, use objetos de formatos diferentes no lugar das cores (tampinha e botão) e registre por voz com o colega. Para quem tem dificuldade com frações, deixe calcular primeiro em porcentagem e na frequência da tabela. Sem tampinhas, use papéis dobrados com a cor escrita.",
+ "casa": "Responder com árvore: numa gaveta há 4 meias brancas e 2 pretas; tirando 2 meias sem olhar e sem devolver, qual é a probabilidade de sair um par branco? (Resposta esperada: 4/6 x 3/5 = 12/30 = 2/5.)",
+ "desenhos": {
+  "pl09-mat-04-com": "<svg viewBox=\"0 0 340 214\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"210\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"22\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Com reposição: 3 azuis e 2 vermelhas</text><circle cx=\"30\" cy=\"120\" r=\"10\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"40\" y1=\"120\" x2=\"108\" y2=\"70\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"70\" r=\"12\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"120\" y=\"75\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">A</text><text x=\"70\" y=\"91.0\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">3/5</text><line x1=\"132\" y1=\"70\" x2=\"198\" y2=\"46\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"46\" r=\"12\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"210\" y=\"51\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">A</text><text x=\"166\" y=\"40\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">3/5</text><text x=\"230\" y=\"51\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\">AA = 9/25</text><line x1=\"132\" y1=\"70\" x2=\"198\" y2=\"94\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"94\" r=\"12\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"210\" y=\"99\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">V</text><text x=\"166\" y=\"108\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">2/5</text><text x=\"230\" y=\"99\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\">AV = 6/25</text><line x1=\"40\" y1=\"120\" x2=\"108\" y2=\"170\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"170\" r=\"12\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"120\" y=\"175\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">V</text><text x=\"70\" y=\"159.0\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">2/5</text><line x1=\"132\" y1=\"170\" x2=\"198\" y2=\"146\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"146\" r=\"12\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"210\" y=\"151\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">A</text><text x=\"166\" y=\"140\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">3/5</text><text x=\"230\" y=\"151\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\">VA = 6/25</text><line x1=\"132\" y1=\"170\" x2=\"198\" y2=\"194\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"194\" r=\"12\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"210\" y=\"199\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">V</text><text x=\"166\" y=\"208\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">2/5</text><text x=\"230\" y=\"199\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\">VV = 4/25</text></svg>",
+  "pl09-mat-04-sem": "<svg viewBox=\"0 0 340 214\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"210\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"22\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Sem reposição: 3 azuis e 2 vermelhas</text><circle cx=\"30\" cy=\"120\" r=\"10\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"40\" y1=\"120\" x2=\"108\" y2=\"70\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"70\" r=\"12\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"120\" y=\"75\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">A</text><text x=\"70\" y=\"91.0\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">3/5</text><line x1=\"132\" y1=\"70\" x2=\"198\" y2=\"46\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"46\" r=\"12\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"210\" y=\"51\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">A</text><text x=\"166\" y=\"40\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">2/4</text><text x=\"230\" y=\"51\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\">AA = 6/20</text><line x1=\"132\" y1=\"70\" x2=\"198\" y2=\"94\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"94\" r=\"12\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"210\" y=\"99\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">V</text><text x=\"166\" y=\"108\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">2/4</text><text x=\"230\" y=\"99\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\">AV = 6/20</text><line x1=\"40\" y1=\"120\" x2=\"108\" y2=\"170\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"170\" r=\"12\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"120\" y=\"175\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">V</text><text x=\"70\" y=\"159.0\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">2/5</text><line x1=\"132\" y1=\"170\" x2=\"198\" y2=\"146\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"146\" r=\"12\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"210\" y=\"151\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">A</text><text x=\"166\" y=\"140\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">3/4</text><text x=\"230\" y=\"151\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\">VA = 6/20</text><line x1=\"132\" y1=\"170\" x2=\"198\" y2=\"194\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"210\" cy=\"194\" r=\"12\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"210\" y=\"199\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">V</text><text x=\"166\" y=\"208\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">1/4</text><text x=\"230\" y=\"199\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\">VV = 2/20</text></svg>"
+ }
+}

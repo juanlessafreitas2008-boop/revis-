@@ -1,0 +1,59 @@
+{
+ "id": "pl06-mat-05",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "titulo": "Caça aos ângulos: transferidor na mão pela escola",
+ "bncc": [
+  "EF06MA25",
+  "EF06MA27"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Investigação",
+ "objetivos": [
+  "Reconhecer o ângulo como a medida da abertura entre duas semirretas de mesma origem",
+  "Medir ângulos com o transferidor, posicionando corretamente o centro e a linha do zero",
+  "Estimar e classificar ângulos do ambiente em agudo, reto, obtuso e raso"
+ ],
+ "materiais": [
+  "Um transferidor por grupo (pode ser cópia em papel colada em papelão)",
+  "Duas réguas ou dois palitos de picolé unidos por um percevejo (o abridor de ângulos)",
+  "Ficha de investigação com 6 linhas (objeto, estimativa, medida, classificação)",
+  "Relógio de parede ou desenho de relógio no quadro"
+ ],
+ "preparo": "Prepare um transferidor por grupo; se a escola não tiver, imprima ou copie o modelo de meia-volta com marcas de 10 em 10 graus e cole em papelão. Escolha 6 lugares da escola com ângulos visíveis (canto da porta, porta entreaberta, tesoura aberta, degrau, ponteiros do relógio, rampa) e combine com a coordenação a circulação dos grupos.",
+ "etapas": [
+  {
+   "nome": "Ângulos no relógio e no corpo",
+   "min": 8,
+   "texto": "Desenhe um relógio no quadro marcando 3 horas e pergunte: como os ponteiros estão um em relação ao outro? Formam um canto como o da folha de papel, o ângulo reto, de 90 graus. Se uma volta inteira tem 360 graus e o relógio tem 12 horas, cada hora corresponde a 30 graus: às 2 horas os ponteiros formam 60 graus; às 4 horas, 120 graus. Peça que a turma abra os braços mostrando um ângulo pequeno (agudo, menor que 90), um reto e um bem aberto (obtuso, entre 90 e 180), até ficar com os braços em linha reta (raso, 180)."
+  },
+  {
+   "nome": "Como o transferidor funciona",
+   "min": 10,
+   "texto": "Mostre o desenho e ensine as três regras: o centro do transferidor fica exatamente no vértice; um dos lados do ângulo passa pela linha do zero; a leitura é feita na escala que começa no zero desse lado. Desenhe no quadro um ângulo de 60 graus e chame um aluno para medir. Mostre o erro mais comum: ler 120 em vez de 60 por usar a outra escala. Para conferir, pergunte sempre: o ângulo é agudo ou obtuso? Se é agudo, a medida tem de ser menor que 90. Cada grupo pratica medindo dois ângulos que você desenha no quadro.",
+   "fig": "pl06-mat-05-transferidor",
+   "legenda": "Medindo um ângulo de 60 graus: centro no vértice e um lado sobre o zero."
+  },
+  {
+   "nome": "Expedição de medidas",
+   "min": 20,
+   "texto": "Os grupos saem com a ficha e o abridor de ângulos (as duas réguas presas). Em cada lugar combinado, primeiro estimam a medida em voz alta e registram; depois copiam a abertura com o abridor, desenham o ângulo na ficha contornando as réguas e medem com o transferidor. Sugestões: canto da porta (espera-se 90 graus), porta entreaberta em duas posições diferentes, tesoura aberta, ponteiros do relógio da sala no horário da medição, inclinação do corrimão ou da rampa em relação ao chão. Para cada ângulo, escrevem a classificação. Lembre que pequenas diferenças de um ou dois graus são normais em medidas reais."
+  },
+  {
+   "nome": "Estimativa contra medida",
+   "min": 8,
+   "texto": "De volta à sala, cada grupo apresenta o ângulo em que mais acertou a estimativa e o que mais errou. Monte no quadro uma lista com a diferença entre estimativa e medida. Pergunte: o tamanho das réguas muda a medida do ângulo? Faça o teste com réguas curtas e compridas abertas na mesma posição para mostrar que o ângulo depende só da abertura, não do comprimento dos lados."
+  },
+  {
+   "nome": "Registro final",
+   "min": 4,
+   "texto": "Cada aluno desenha no caderno um ângulo agudo, um reto, um obtuso e um raso, mede cada um com o transferidor e escreve a medida ao lado. Recolha as fichas de investigação dos grupos para a avaliação."
+  }
+ ],
+ "avaliacao": "Na ficha do grupo, confira se as medidas estão coerentes com a classificação (agudo menor que 90, obtuso entre 90 e 180) e se o canto da porta foi medido perto de 90 graus. No registro individual, verifique o posicionamento do transferidor pelas medidas dos quatro ângulos desenhados, aceitando diferença de até 2 graus.",
+ "adaptacao": "Para estudantes com baixa visão, use um transferidor grande desenhado em cartolina com marcas em relevo de 30 em 30 graus. Quem tem dificuldade motora pode trabalhar com o abridor de ângulos enquanto um colega posiciona o transferidor. Se não for possível sair da sala, faça a expedição dentro dela: cantos da mesa, abertura do caderno, janela, ponteiros do relógio. Em turma grande, cada grupo mede apenas 4 dos 6 ângulos.",
+ "casa": "Medir em casa três ângulos (abertura da porta da geladeira, do notebook ou de um livro, do braço de uma cadeira), anotando a estimativa antes e a medida depois.",
+ "desenhos": {
+  "pl06-mat-05-transferidor": "<svg viewBox=\"0 0 340 200\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"196\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M48 168 A122 122 0 0 1 292 168 Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M292.0 168.0L278.0 168.0M290.1 146.8L282.3 148.2M284.6 126.3L277.1 129.0M275.7 107.0L263.5 114.0M263.5 89.6L257.3 94.7M248.4 74.5L243.3 80.7M231.0 62.3L224.0 74.5M211.7 53.4L209.0 60.9M191.2 47.9L189.8 55.7M170.0 46.0L170.0 60.0M148.8 47.9L150.2 55.7M128.3 53.4L131.0 60.9M109.0 62.3L116.0 74.5M91.6 74.5L96.7 80.7M76.5 89.6L82.7 94.7M64.3 107.0L76.5 114.0M55.4 126.3L62.9 129.0M49.9 146.8L57.7 148.2M48.0 168.0L62.0 168.0\" stroke=\"#16213f\" stroke-width=\"2\"/><g font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\"><text x=\"307.0\" y=\"172.0\">0</text><text x=\"288.6\" y=\"103.5\">30</text><text x=\"238.5\" y=\"53.4\">60</text><text x=\"170.0\" y=\"35.0\">90</text><text x=\"101.5\" y=\"53.4\">120</text><text x=\"51.4\" y=\"103.5\">150</text><text x=\"33.0\" y=\"172.0\">180</text></g><path d=\"M204 168 A34 34 0 0 0 187.0 138.6\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"3\"/><line x1=\"170\" y1=\"168\" x2=\"292\" y2=\"168\" stroke=\"#e0708c\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"170\" y1=\"168\" x2=\"231.0\" y2=\"62.3\" stroke=\"#e0708c\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"170\" cy=\"168\" r=\"5\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"210\" y=\"154\" font-family=\"Arial\" font-size=\"14\" font-weight=\"bold\" fill=\"#16213f\">60°</text><text x=\"170\" y=\"190\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">centro no vértice</text><text x=\"286\" y=\"190\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">lado no zero</text></svg>"
+ }
+}

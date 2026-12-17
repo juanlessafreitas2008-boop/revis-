@@ -1,0 +1,59 @@
+{
+ "id": "pl04-mat-04",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "titulo": "Esquadro de papel: caçando ângulos retos na sala",
+ "bncc": [
+  "EF04MA18",
+  "EF04MA16"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Mão na massa",
+ "objetivos": [
+  "Construir um esquadro de dobradura e usá-lo para reconhecer ângulos retos",
+  "Classificar ângulos de objetos e de polígonos em retos, menores que o reto e maiores que o reto",
+  "Reconhecer retas perpendiculares (que se cruzam formando ângulo reto) e paralelas (que nunca se cruzam)"
+ ],
+ "materiais": [
+  "Uma folha de papel de rascunho com bordas irregulares por aluno (pode ser rasgada)",
+  "Cartões de polígonos recortados: quadrado, retângulo, triângulo com canto reto, trapézio com dois cantos retos, losango e hexágono",
+  "Tabela de registro com 3 colunas: reto, menor que o reto, maior que o reto",
+  "Folha de malha quadriculada"
+ ],
+ "preparo": "Recorte um jogo de cartões de polígonos por dupla (de cartolina ou papel firme). Rasgue as bordas de algumas folhas de rascunho para que nenhuma tenha canto pronto, assim os alunos não usam o canto da folha. Desenhe a tabela de registro no quadro.",
+ "etapas": [
+  {
+   "nome": "Qual canto é perfeito?",
+   "min": 6,
+   "texto": "Mostre o canto da porta, o canto do caderno e o canto de um leque aberto ou de uma tesoura meio aberta. Pergunte: estes cantos são iguais? Qual deles parece o canto de um quadrado? Explique que o canto do quadrado chama-se ângulo reto e que hoje cada um vai fabricar um medidor de ângulo reto, sem régua nem compasso."
+  },
+  {
+   "nome": "Fabricando o esquadro",
+   "min": 10,
+   "texto": "Siga o desenho com a turma, passo a passo. 1: cada aluno pega uma folha de bordas irregulares. 2: dobra a folha uma vez, de qualquer jeito, e passa a unha no vinco para deixá-lo bem reto. 3: dobra de novo, fazendo o vinco cair exatamente em cima dele mesmo. O canto que se forma no vinco é um ângulo reto. Peça que todos comparem seus esquadros encostando um no outro: todos os cantos coincidem, mesmo com papéis diferentes. Pergunte por quê.",
+   "fig": "pl04-mat-04-esquadro",
+   "legenda": "Dobrando o papel duas vezes, vinco sobre vinco, o canto vira um ângulo reto. Embaixo, quantos ângulos retos tem cada polígono."
+  },
+  {
+   "nome": "Caça aos ângulos retos",
+   "min": 12,
+   "texto": "Em duplas, os alunos andam pela sala com o esquadro e testam cantos: do quadro, da mesa, da janela, do livro, do azulejo, do apagador. Se o canto encaixa certinho no esquadro, é reto; se fica dentro, é menor que o reto (agudo); se fica sobrando para fora, é maior que o reto (obtuso). Cada dupla registra na tabela pelo menos 3 objetos em cada coluna. Pergunte: por que tantos objetos da sala têm ângulo reto?"
+  },
+  {
+   "nome": "Polígonos sob teste",
+   "min": 14,
+   "texto": "As duplas recebem os cartões de polígonos e contam quantos ângulos retos cada um tem, marcando os cantos retos com um quadradinho, como no desenho. Resultados: quadrado e retângulo têm 4, o triângulo do jogo tem 1, o trapézio tem 2, o losango e o hexágono do jogo não têm nenhum. Desafio: alguém consegue desenhar um triângulo com 2 ângulos retos? Deixe tentarem e concluam que não dá. Mostre depois que, no retângulo, os lados vizinhos são perpendiculares e os lados opostos são paralelos."
+  },
+  {
+   "nome": "Minha figura misteriosa",
+   "min": 8,
+   "texto": "Na malha quadriculada, cada aluno desenha uma figura de 4 ou 5 lados com exatamente 2 ângulos retos e marca os cantos retos. Troca com o colega, que confere com o esquadro de papel. Feche perguntando onde, na rua ou no bairro, aparecem retas perpendiculares (esquinas, faixa de pedestre) e paralelas (trilhos, linhas do caderno)."
+  }
+ ],
+ "avaliacao": "Recolha a tabela da caça e a figura na malha. Critério: classifica corretamente pelo menos 8 cantos, conta os ângulos retos dos polígonos e desenha uma figura com exatamente 2 ângulos retos marcados.",
+ "adaptacao": "Estudantes com dificuldade motora podem receber a folha já dobrada uma vez para fazer só a segunda dobra. Para estudantes cegos, use cartões de polígonos em papelão grosso e esquadro de papel cartão, conferidos pelo tato. Em turma grande, organize a caça por fileiras, cada uma testando uma parede da sala.",
+ "casa": "Usar o esquadro de papel para encontrar em casa 3 ângulos retos, 1 menor que o reto e 1 maior que o reto, e desenhar os objetos no caderno.",
+ "desenhos": {
+  "pl04-mat-04-esquadro": "<svg viewBox=\"0 0 360 214\"><rect x=\"2\" y=\"2\" width=\"356\" height=\"210\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"180\" y=\"24\" font-family=\"Arial\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">Esquadro de papel e ângulos retos</text><path d=\"M20 44 L92 38 L98 92 L26 100 Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"58\" y=\"116\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">1. papel qualquer</text><path d=\"M118 60 L196 52 L194 84 L120 92 Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"118\" y1=\"60\" x2=\"196\" y2=\"52\" stroke=\"#16213f\" stroke-width=\"4\"/><text x=\"157\" y=\"116\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">2. dobra uma vez</text><path d=\"M236 56 L280 56 L280 92 L236 92 Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M236 92 h0\" stroke=\"#16213f\"/><path d=\"M246 92 v-10 h-10\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"2\"/><text x=\"270\" y=\"116\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">3. vinco sobre vinco:</text><text x=\"270\" y=\"130\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">canto reto</text><path d=\"M200 74 h22 l-6 -5 M222 74 l-6 5\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M100 74 h12 l-5 -4 M112 74 l-5 4\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"14\" y1=\"140\" x2=\"346\" y2=\"140\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><rect x=\"22\" y=\"152\" width=\"58\" height=\"34\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M30 186 v-8 h-8 M72 186 v-8 h8 M30 152 v8 h-8 M72 152 v8 h8\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"2\"/><text x=\"51\" y=\"204\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">retângulo: 4</text><path d=\"M108 186 V150 H138 Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M108 158 h8 v-8\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"2\"/><text x=\"124\" y=\"204\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">triângulo: 1</text><path d=\"M176 186 V152 H210 L234 186 Z\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M176 160 h8 v-8 M176 178 h8 v8\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"2\"/><text x=\"205\" y=\"204\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">trapézio: 2</text><path d=\"M296 150 L322 169 L296 188 L270 169 Z\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"296\" y=\"204\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">losango: 0</text></svg>"
+ }
+}

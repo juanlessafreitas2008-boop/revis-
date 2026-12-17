@@ -1,0 +1,59 @@
+{
+ "id": "pl12-mat-02",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "titulo": "Sala invertida: logaritmos nas escalas de pH, som e terremotos",
+ "bncc": [
+  "EM13MAT305",
+  "EM13MAT403"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Sala invertida",
+ "objetivos": [
+  "Usar a definição de logaritmo decimal para resolver problemas com as escalas de pH, decibéis e magnitude de terremotos",
+  "Interpretar o significado de uma escala logarítmica: somar 1 na escala é multiplicar por 10 a grandeza",
+  "Explicar um problema resolvido a colegas de outro grupo"
+ ],
+ "materiais": [
+  "Roteiro de estudo de uma página, entregue 2 dias antes",
+  "Escala de pH do desenho projetada ou no quadro",
+  "Fichas de problemas para os 3 grupos de especialistas (pH, som, terremoto)",
+  "Calculadora científica do celular"
+ ],
+ "preparo": "Dois dias antes, entregue o roteiro de estudo: a definição (log de a na base 10 é x quando 10 elevado a x dá a), três exemplos (log 1000 = 3, log 0,01 = -2, log 1 = 0) e um parágrafo sobre cada escala: pH = -log da concentração de íons H+; nível sonoro em decibéis = 10 . log(I/I0); na magnitude de terremotos, cada grau a mais corresponde a amplitude 10 vezes maior e energia cerca de 32 vezes maior. Peça que cada estudante traga por escrito uma dúvida. Prepare as fichas de problemas (veja a etapa 3) e combine os grupos.",
+ "etapas": [
+  {
+   "nome": "Mural de dúvidas",
+   "min": 8,
+   "texto": "Recolha as dúvidas trazidas e leia algumas em voz alta, agrupando as parecidas no quadro (por exemplo: por que o pH tem sinal de menos? o que é I0?). Responda apenas as que travam o trabalho, e devolva as outras para os grupos: 'guardem essa, vocês vão descobrir na ficha'. Isso mostra que o estudo prévio vale e que a aula vai partir do que eles já leram."
+  },
+  {
+   "nome": "Aquecimento relâmpago",
+   "min": 7,
+   "texto": "Faça 5 perguntas rápidas, com resposta no caderno e correção imediata: log 1000 (3), log 0,001 (-3), log 10 elevado a 7 (7), qual número tem log igual a 4 (10.000) e entre que inteiros está log 500 (entre 2 e 3, pois 100 < 500 < 1000). Peça que confiram log 500 na calculadora (cerca de 2,7). Quem errar mais de duas senta com um colega que acertou para a próxima etapa."
+  },
+  {
+   "nome": "Grupos de especialistas",
+   "min": 15,
+   "texto": "Forme grupos de pH, som e terremoto. Ficha do pH: quantas vezes o suco de limão (pH 2) é mais ácido que o café (pH 5)? (1.000 vezes); qual a concentração de H+ na água pura de pH 7? (10 elevado a -7 mol/L). Ficha do som: um som com intensidade 1 milhão de vezes I0 tem quantos decibéis? (60 dB); quantas vezes 80 dB é mais intenso que 60 dB? (100 vezes); duas fontes iguais somam quanto ao nível? (cerca de 3 dB, pois 10 . log 2 é aproximadamente 3,01). Ficha do terremoto: magnitude 6 contra 4: amplitude 100 vezes maior e energia 1.000 vezes maior; de 6 para 7, a energia fica cerca de 31,6 vezes maior. Cada grupo prepara uma explicação de 2 minutos.",
+   "fig": "pl12-mat-02-ph",
+   "legenda": "Escala de pH com valores aproximados de produtos do dia a dia: cada unidade equivale a uma concentração de H+ 10 vezes diferente."
+  },
+  {
+   "nome": "Mosaico",
+   "min": 12,
+   "texto": "Reorganize em trios com um especialista de cada escala. Cada um ensina seu problema aos outros dois em até 3 minutos, usando o caderno e, no caso do pH, o desenho. Os outros dois resolvem um problema parecido na hora (por exemplo: quantas vezes a água sanitária, de pH cerca de 12, é menos ácida que a água pura?). Circule pedindo que cada trio encontre o que as três escalas têm em comum."
+  },
+  {
+   "nome": "Síntese da escala logarítmica",
+   "min": 8,
+   "texto": "Pergunte aos trios o que as três escalas têm em comum e registre: todas comprimem números muito grandes ou muito pequenos em números de 0 a poucas dezenas, e subir 1 na escala é multiplicar por 10 (no som, subir 10 dB). Mostre que 2 graus a mais não é o dobro, e sim 100 vezes. Volte às dúvidas do mural e veja quais foram respondidas pelos próprios grupos."
+  }
+ ],
+ "avaliacao": "Recolha a ficha do grupo de especialistas e observe no mosaico se o estudante explica o problema com a ideia de multiplicar por 10. Critério de sucesso: resolver corretamente o problema parecido proposto pelo colega e escrever uma frase que explique por que 2 graus a mais na escala não significam o dobro.",
+ "adaptacao": "Quem não pôde estudar em casa recebe o roteiro no início e se junta a um colega que estudou, como dupla dentro do grupo. Para estudantes com deficiência visual, descreva a escala de pH como uma régua de 0 a 14 e use fichas ampliadas. Para estudantes com dificuldade em potências, entregue uma tabela de potências de 10 de 10 elevado a -7 até 10 elevado a 7. Sem calculadora científica, trabalhe só com potências exatas de 10.",
+ "casa": "Usar um aplicativo de medição de som do celular, ou estimar com base em tabelas, para comparar o nível sonoro de dois lugares (sala de aula e rua, por exemplo) e calcular quantas vezes um som é mais intenso que o outro.",
+ "desenhos": {
+  "pl12-mat-02-ph": "<svg viewBox=\"0 0 388 242\"><rect x=\"2\" y=\"2\" width=\"384\" height=\"238\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"194\" y=\"22\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Escala de pH: cada passo é 10 vezes</text><rect x=\"26\" y=\"70\" width=\"24\" height=\"26\" fill=\"#e0708c\"/><rect x=\"50\" y=\"70\" width=\"24\" height=\"26\" fill=\"#e0708c\"/><rect x=\"74\" y=\"70\" width=\"24\" height=\"26\" fill=\"#ff9ecf\"/><rect x=\"98\" y=\"70\" width=\"24\" height=\"26\" fill=\"#ff9ecf\"/><rect x=\"122\" y=\"70\" width=\"24\" height=\"26\" fill=\"#f5b47c\"/><rect x=\"146\" y=\"70\" width=\"24\" height=\"26\" fill=\"#f5b47c\"/><rect x=\"170\" y=\"70\" width=\"24\" height=\"26\" fill=\"#f6c86e\"/><rect x=\"194\" y=\"70\" width=\"24\" height=\"26\" fill=\"#a8e0a0\"/><rect x=\"218\" y=\"70\" width=\"24\" height=\"26\" fill=\"#a8e0a0\"/><rect x=\"242\" y=\"70\" width=\"24\" height=\"26\" fill=\"#94dbe3\"/><rect x=\"266\" y=\"70\" width=\"24\" height=\"26\" fill=\"#94dbe3\"/><rect x=\"290\" y=\"70\" width=\"24\" height=\"26\" fill=\"#c9a8ff\"/><rect x=\"314\" y=\"70\" width=\"24\" height=\"26\" fill=\"#c9a8ff\"/><rect x=\"338\" y=\"70\" width=\"24\" height=\"26\" fill=\"#c9a8ff\"/><rect x=\"26\" y=\"70\" width=\"336\" height=\"26\" rx=\"4\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"26\" y=\"112\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">0</text><text x=\"50\" y=\"112\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">1</text><text x=\"74\" y=\"112\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">2</text><text x=\"98\" y=\"112\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">3</text><text x=\"122\" y=\"112\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">4</text><text x=\"146\" y=\"112\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">5</text><text x=\"170\" y=\"112\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">6</text><text x=\"194\" y=\"112\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">7</text><text x=\"218\" y=\"112\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">8</text><text x=\"242\" y=\"112\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">9</text><text x=\"266\" y=\"112\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">10</text><text x=\"290\" y=\"112\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">11</text><text x=\"314\" y=\"112\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">12</text><text x=\"338\" y=\"112\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">13</text><text x=\"362\" y=\"112\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">14</text><line x1=\"74\" y1=\"70\" x2=\"74\" y2=\"52\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"74\" y=\"46\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">limão</text><line x1=\"98\" y1=\"118\" x2=\"98\" y2=\"133\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"98\" y=\"146\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">vinagre</text><line x1=\"146\" y1=\"70\" x2=\"146\" y2=\"52\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"146\" y=\"46\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">café</text><line x1=\"194\" y1=\"118\" x2=\"194\" y2=\"133\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"194\" y=\"146\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">água pura</text><line x1=\"266\" y1=\"70\" x2=\"266\" y2=\"52\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"266\" y=\"46\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">leite de magnésia</text><line x1=\"314\" y1=\"118\" x2=\"314\" y2=\"133\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"314\" y=\"146\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">água sanitária</text><text x=\"26\" y=\"168\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" font-weight=\"bold\">ácido</text><text x=\"362\" y=\"168\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"end\" font-weight=\"bold\">básico</text><rect x=\"26\" y=\"180\" width=\"336\" height=\"50\" rx=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"194\" y=\"198\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">pH = - log [H+]</text><text x=\"194\" y=\"218\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">limão (2) e café (5): 10 x 10 x 10 = 1.000 vezes mais ácido</text></svg>"
+ }
+}

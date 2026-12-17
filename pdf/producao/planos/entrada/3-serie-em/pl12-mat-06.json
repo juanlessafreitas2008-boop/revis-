@@ -1,0 +1,59 @@
+{
+ "id": "pl12-mat-06",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "titulo": "Estações da conta de água: funções definidas por partes",
+ "bncc": [
+  "EM13MAT404"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Estações",
+ "objetivos": [
+  "Escrever e interpretar uma função definida por mais de uma sentença a partir de uma tabela de tarifas",
+  "Representar a função no plano cartesiano, identificando o domínio de validade de cada sentença",
+  "Resolver problemas diretos e inversos (do consumo para o valor e do valor para o consumo) e discutir tarifas progressivas"
+ ],
+ "materiais": [
+  "4 cartazes de estação com as tarefas",
+  "Gráfico do desenho no quadro",
+  "Papel quadriculado",
+  "Calculadora",
+  "Uma conta de água real (de casa ou da escola) para mostrar como é a tabela de verdade"
+ ],
+ "preparo": "Monte 4 estações com as tarefas descritas nas etapas e copie a tarifa inventada em cada uma: até 10 m³ a conta é fixa em R$ 40; entre 10 e 20 m³ soma-se R$ 6 por m³ que passar de 10; acima de 20 m³ soma-se R$ 10 por m³ que passar de 20. Deixe claro que os valores foram criados para a aula; se possível, leve uma conta real para comparar a estrutura em faixas. Divida a turma em 4 grupos.",
+ "etapas": [
+  {
+   "nome": "A conta que não é proporcional",
+   "min": 8,
+   "texto": "Pergunte: se 10 m³ custam R$ 40, quanto custam 20 m³? A maioria dirá R$ 80. Mostre a tarifa e calcule com a turma: 20 m³ custam 40 + 6 . 10 = R$ 100. Escreva a função com as três sentenças: f(x) = 40 para 0 ≤ x ≤ 10; f(x) = 40 + 6(x - 10) para 10 < x ≤ 20; f(x) = 100 + 10(x - 20) para x > 20. Mostre o gráfico e peça que observem onde a inclinação muda.",
+   "fig": "pl12-mat-06-conta",
+   "legenda": "Gráfico da conta de água de exemplo: um trecho constante e dois trechos com inclinações 6 e 10."
+  },
+  {
+   "nome": "Estação 1 e 2",
+   "min": 15,
+   "texto": "Os grupos ficam 7 minutos e meio em cada estação. Estação 1, contas das famílias: calcular a conta para consumos de 8, 15, 20 e 27 m³ (respostas: 40, 70, 100 e 170 reais) e dizer qual sentença foi usada em cada caso. Estação 2, gráfico: construir no papel quadriculado o gráfico de 0 a 30 m³, marcar os pontos de mudança (10, 40) e (20, 100), e escrever o domínio e a imagem de cada trecho. Pergunte: o gráfico tem algum salto? Por que não?"
+  },
+  {
+   "nome": "Estação 3 e 4",
+   "min": 15,
+   "texto": "Estação 3, problema inverso: uma família pagou R$ 130 e outra R$ 82; quanto consumiram? Antes de calcular, o grupo decide em que faixa está cada valor olhando o gráfico (130 está acima de 100, então 100 + 10(x - 20) = 130 e x = 23 m³; 82 está entre 40 e 100, então 40 + 6(x - 10) = 82 e x = 17 m³). Estação 4, preço médio: calcular quanto custa, em média, cada m³ para quem gasta 15 m³ (cerca de R$ 4,67) e para quem gasta 27 m³ (cerca de R$ 6,30) e responder: por que a tarifa sobe por faixa?"
+  },
+  {
+   "nome": "Plenária das estações",
+   "min": 8,
+   "texto": "Cada grupo apresenta a resposta da última estação que visitou e os outros conferem. Discuta a estação 4: tarifas em faixas cobram mais caro de quem consome muito e incentivam a economia. Mostre a conta real que você trouxe, se tiver, e peça que identifiquem nela as faixas e o valor mínimo. Lembre que a tabela do Imposto de Renda e as contas de luz também são funções por partes."
+  },
+  {
+   "nome": "Desafio de saída",
+   "min": 4,
+   "texto": "Cada estudante resolve em um papel e entrega: com a tarifa do exemplo, quanto custam 30 m³? (100 + 10 . 10 = R$ 200.) E qual consumo gera uma conta de R$ 58? (40 + 6(x - 10) = 58, então x = 13 m³.) O papel serve para você ver quem já domina a escolha da sentença certa."
+  }
+ ],
+ "avaliacao": "Recolha a folha do grupo e o papel do desafio de saída. Critérios: escolha correta da sentença conforme o consumo, gráfico com os pontos de mudança e domínios indicados e resolução do problema inverso começando pela identificação da faixa.",
+ "adaptacao": "Para estudantes com dificuldade em álgebra, entregue a tabela da tarifa com uma coluna de cálculo guiado (quanto passou de 10? vezes 6? mais 40?). Para estudantes com deficiência visual, use gráfico em relevo feito com barbante colado sobre papelão e descreva as inclinações. Em turma grande, duplique as estações. Sem papel quadriculado, faça a malha no caderno com régua de 1 em 1 cm.",
+ "casa": "Pegar uma conta de água ou de luz de casa (ou da escola), copiar a tabela de faixas e calcular quanto a família pagaria se consumisse 20% a menos.",
+ "desenhos": {
+  "pl12-mat-06-conta": "<svg viewBox=\"0 0 400 246\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"242\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"200\" y=\"22\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Conta de água de exemplo (tarifa inventada)</text><line x1=\"52\" y1=\"200\" x2=\"340\" y2=\"200\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"200\" x2=\"52\" y2=\"36\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"48\" y1=\"170.0\" x2=\"340\" y2=\"170.0\" stroke=\"#c9c2b4\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"46\" y=\"174.0\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">40</text><line x1=\"48\" y1=\"125.0\" x2=\"340\" y2=\"125.0\" stroke=\"#c9c2b4\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"46\" y=\"129.0\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">100</text><line x1=\"48\" y1=\"50.0\" x2=\"340\" y2=\"50.0\" stroke=\"#c9c2b4\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"46\" y=\"54.0\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">200</text><line x1=\"52\" y1=\"200\" x2=\"52\" y2=\"204\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"52\" y=\"216\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">0</text><line x1=\"142\" y1=\"200\" x2=\"142\" y2=\"204\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"142\" y=\"216\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">10</text><line x1=\"232\" y1=\"200\" x2=\"232\" y2=\"204\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"232\" y=\"216\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">20</text><line x1=\"322\" y1=\"200\" x2=\"322\" y2=\"204\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"322\" y=\"216\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">30</text><text x=\"196\" y=\"232\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">consumo (m³)</text><text x=\"56\" y=\"46\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" font-weight=\"bold\">R$</text><line x1=\"52\" y1=\"170.0\" x2=\"142\" y2=\"170.0\" stroke=\"#94dbe3\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"142\" y1=\"170.0\" x2=\"232\" y2=\"125.0\" stroke=\"#a8e0a0\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"232\" y1=\"125.0\" x2=\"322\" y2=\"50.0\" stroke=\"#e0708c\" stroke-width=\"5\" stroke-linecap=\"round\"/><rect x=\"62\" y=\"54\" width=\"152\" height=\"76\" rx=\"10\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"80\" y=\"72\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">até 10: R$ 40 fixo</text><text x=\"80\" y=\"89\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">de 10 a 20: + R$ 6/m³</text><text x=\"80\" y=\"106\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">acima de 20: + R$ 10/m³</text><text x=\"80\" y=\"123\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" font-weight=\"bold\">f(25) = 100 + 50 = 150</text><line x1=\"68\" y1=\"68\" x2=\"74\" y2=\"68\" stroke=\"#94dbe3\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"68\" y1=\"85\" x2=\"74\" y2=\"85\" stroke=\"#a8e0a0\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"68\" y1=\"102\" x2=\"74\" y2=\"102\" stroke=\"#e0708c\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+ }
+}

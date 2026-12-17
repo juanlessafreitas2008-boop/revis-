@@ -1,0 +1,24 @@
+{
+ "id": "pl05-cie-01",
+ "serie": "5º ano",
+ "materia": "Ciências",
+ "titulo": "Estações da água: a viagem de uma gota pelo ciclo",
+ "bncc": ["EF05CI02"],
+ "duracao": "50 min",
+ "dinamica": "Estações",
+ "objetivos": ["Descrever as mudanças de estado da água no ciclo hidrológico", "Relacionar o ciclo da água ao clima e à vida no planeta"],
+ "materiais": ["4 cartazes numerados (evaporação, condensação, precipitação, infiltração)", "Copo com água morna e prato com gelo", "Saco plástico transparente e fita", "Fichas de registro, uma por grupo"],
+ "preparo": "Antes da aula, cole os 4 cartazes em cantos diferentes da sala e deixe em cada um o material da estação. Divida a turma em 4 grupos e combine o sinal de troca (uma palma).",
+ "etapas": [
+  {"nome": "Pergunta da gota", "min": 5, "texto": "Mostre o desenho do ciclo no quadro e pergunte: para onde vai a água da poça depois que o sol aparece? Anote as hipóteses da turma num canto do quadro para voltar a elas no fim.", "fig": "pl05-cie-01-ciclo", "legenda": "O ciclo da água: o sol aquece, a água evapora, forma nuvens e volta como chuva."},
+  {"nome": "Rodízio das estações", "min": 28, "texto": "Cada grupo passa 7 minutos em cada estação. Na evaporação, observam o vapor do copo de água morna. Na condensação, veem gotas se formando no prato com gelo colocado sobre o copo. Na precipitação, leem um texto curto sobre chuva e granizo. Na infiltração, despejam água em terra e em cimento e comparam. Em cada parada, registram na ficha o que viram e o nome da mudança de estado."},
+  {"nome": "A gota conta", "min": 10, "texto": "Cada grupo escolhe um representante para contar, em primeira pessoa, a viagem de uma gota que passou pela sua última estação. A turma confere se a sequência do ciclo ficou certa e completa as fichas."},
+  {"nome": "Volta às hipóteses", "min": 7, "texto": "Retome as hipóteses do início e pergunte quais se confirmaram. Feche com a ideia central: a água muda de estado, mas não some, e o ciclo depende da energia do sol."}
+ ],
+ "avaliacao": "Ficha de registro do grupo com as 4 mudanças de estado nomeadas corretamente e uma frase que explique o papel do sol.",
+ "adaptacao": "Para estudantes com baixa visão, use cartazes com letras grandes e deixe que toquem o prato gelado. Quem tem dificuldade de escrita pode registrar com desenho e uma palavra.",
+ "casa": "Montar em casa o saco plástico com um pouco de água preso na janela e anotar, no dia seguinte, o que aconteceu dentro dele.",
+ "desenhos": {
+  "pl05-cie-01-ciclo": "<svg viewBox=\"0 0 240 140\"><rect x=\"2\" y=\"2\" width=\"236\" height=\"136\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"38\" cy=\"34\" r=\"16\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M150 40 q10 -18 28 -8 q16 -6 22 10 q14 4 6 16 h-58 q-10 -10 2 -18z\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M160 74 l-4 10 M176 74 l-4 10 M192 74 l-4 10\" stroke=\"#94dbe3\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M10 120 q60 -18 110 0 q60 16 110 0 v16 h-220z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M70 104 q-10 -30 20 -58\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"3\" stroke-dasharray=\"5 5\"/><path d=\"M86 40 l6 6 l-9 2z\" fill=\"#e0708c\"/><text x=\"58\" y=\"80\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\">evapora</text><text x=\"146\" y=\"28\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\">condensa</text><text x=\"198\" y=\"98\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\">chove</text></svg>"
+ }
+}

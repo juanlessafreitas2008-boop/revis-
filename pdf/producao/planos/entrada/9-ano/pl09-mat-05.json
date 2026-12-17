@@ -1,0 +1,62 @@
+{
+ "id": "pl09-mat-05",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "titulo": "Detetives de gráficos: investigando truques que enganam o leitor",
+ "bncc": [
+  "EF09MA21",
+  "EF09MA22"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Investigação",
+ "objetivos": [
+  "Identificar em gráficos elementos que induzem a erro: eixo que não começa no zero, escala desigual, figuras com área desproporcional e setores que não somam 100%",
+  "Calcular a variação real escondida por um gráfico enganoso",
+  "Redesenhar um gráfico de forma honesta"
+ ],
+ "materiais": [
+  "4 cartões-caso com gráficos enganosos (desenhados pela professora)",
+  "Folha de laudo do detetive",
+  "Papel quadriculado, régua e lápis de cor",
+  "Calculadora ou celular"
+ ],
+ "preparo": "Desenhe em cartões 4 casos com dados de exemplo inventados: 1) colunas de sucos vendidos na cantina, 92 em março e 96 em abril, com o eixo de 90 a 97; 2) gráfico de setores do lanche preferido com 45%, 35% e 30%; 3) pictograma de livros emprestados, 150 e 300, com o segundo livro desenhado com o dobro da largura e da altura; 4) linha do número de alunos com anos 2000, 2010, 2020, 2021 e 2022 igualmente espaçados. Faça 2 cópias de cada e forme 8 grupos.",
+ "etapas": [
+  {
+   "nome": "O triplo de sucos?",
+   "min": 6,
+   "texto": "Projete ou desenhe só o gráfico enganoso das colunas e leia a manchete inventada: \"A cantina vendeu o triplo de sucos em abril!\". Pergunte se a turma acredita. Depois revele os números: 92 e 96. Calcule juntos a variação: (96 - 92) / 92 dá cerca de 0,043, ou seja, um aumento de uns 4,3%. Mostre o gráfico honesto ao lado e pergunte: o que o primeiro gráfico fez para parecer o triplo?",
+   "fig": "pl09-mat-05-eixo",
+   "legenda": "Os mesmos números de exemplo (92 e 96): com o eixo começando em 90 a coluna parece o triplo; com o eixo em 0 a diferença é pequena."
+  },
+  {
+   "nome": "Investigação dos casos",
+   "min": 20,
+   "texto": "Cada grupo recebe 2 cartões-caso e preenche o laudo: qual é o truque, que número real ele esconde, quem poderia ter interesse nesse gráfico. Depois de 10 minutos, os grupos trocam os cartões. Pistas para dar a quem travar: no caso 2, some os setores (45 + 35 + 30 = 110%, então a pergunta deve ter permitido mais de uma resposta e a pizza não serve); no caso 3, os empréstimos dobraram, mas o desenho ficou com área 4 vezes maior; no caso 4, de 2000 a 2020 há 20 anos no mesmo espaço em que, depois, há 1 ano, e o crescimento recente parece explosivo.",
+   "fig": "pl09-mat-05-picto",
+   "legenda": "No pictograma, dobrar largura e altura deixa a figura com área 4 vezes maior; o jeito honesto repete figuras iguais."
+  },
+  {
+   "nome": "Redesenho honesto",
+   "min": 12,
+   "texto": "Cada grupo escolhe um de seus casos e o redesenha no papel quadriculado do jeito certo: eixo começando em zero, intervalos de tempo proporcionais, figuras repetidas do mesmo tamanho, ou um gráfico de colunas no lugar da pizza que somava 110%. Exija título, eixos nomeados e a frase \"dados de exemplo\" como fonte, para lembrar que gráfico sério diz de onde vem."
+  },
+  {
+   "nome": "Tribunal dos gráficos",
+   "min": 8,
+   "texto": "Cada grupo mostra, em até 1 minuto, o gráfico enganoso e o honesto lado a lado e diz a frase do laudo: \"O truque foi... O número real é...\". A turma vota qual truque é o mais perigoso para quem lê rápido no celular. Pergunte: em que tipo de notícia ou propaganda vocês já viram algo parecido?"
+  },
+  {
+   "nome": "Checklist do leitor",
+   "min": 4,
+   "texto": "Monte com a turma o checklist e peça que copiem: o eixo vertical começa no zero? Os intervalos são iguais? Os setores somam 100%? As figuras crescem só no tamanho que o número cresceu? Há fonte e data? Combine que, na próxima aula, cada um traz um gráfico de jornal ou da internet para passar pelo checklist."
+  }
+ ],
+ "avaliacao": "Laudo do grupo com os 4 casos: truque nomeado corretamente, variação ou número real calculado (4,3% no caso 1, soma de 110% no caso 2, área 4 vezes maior no caso 3) e o gráfico redesenhado com eixos, título e fonte.",
+ "adaptacao": "Para baixa visão, desenhe os casos em cartolina grande e com cores contrastantes. Quem tem dificuldade com porcentagem pode comparar por diferença simples (4 sucos a mais) antes do percentual. Sem cópias, desenhe os 4 casos no quadro e cada grupo investiga um.",
+ "casa": "Procurar um gráfico em jornal, revista, panfleto ou internet, colar ou copiar no caderno e aplicar o checklist do leitor, dizendo se ele é honesto ou enganoso e por quê.",
+ "desenhos": {
+  "pl09-mat-05-eixo": "<svg viewBox=\"0 0 360 214\"><rect x=\"2\" y=\"2\" width=\"356\" height=\"210\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"180\" y=\"22\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Sucos vendidos: mesmos números, dois gráficos</text><text x=\"90\" y=\"44\" font-family=\"Arial\" font-size=\"11\" fill=\"#e0708c\" text-anchor=\"middle\" font-weight=\"bold\">Enganoso (eixo começa em 90)</text><text x=\"270\" y=\"44\" font-family=\"Arial\" font-size=\"11\" fill=\"#2f7d3a\" text-anchor=\"middle\" font-weight=\"bold\">Honesto (eixo começa em 0)</text><line x1=\"30\" y1=\"190\" x2=\"160\" y2=\"190\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"190\" x2=\"30\" y2=\"55\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"26\" y=\"194\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">90</text><text x=\"26\" y=\"140\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">93</text><text x=\"26\" y=\"86\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">96</text><rect x=\"50\" y=\"154\" width=\"40\" height=\"36\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"70\" y=\"204\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">mar</text><text x=\"70\" y=\"149\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">92</text><rect x=\"105\" y=\"82\" width=\"40\" height=\"108\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"125\" y=\"204\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">abr</text><text x=\"125\" y=\"77\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">96</text><line x1=\"210\" y1=\"190\" x2=\"340\" y2=\"190\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"210\" y1=\"190\" x2=\"210\" y2=\"55\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"206\" y=\"194.0\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">0</text><text x=\"206\" y=\"126.5\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">50</text><text x=\"206\" y=\"59.0\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">100</text><rect x=\"230\" y=\"65.8\" width=\"40\" height=\"124.2\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"250\" y=\"204\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">mar</text><text x=\"250\" y=\"60.8\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">92</text><rect x=\"285\" y=\"60.39999999999998\" width=\"40\" height=\"129.60000000000002\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"305\" y=\"204\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">abr</text><text x=\"305\" y=\"55.39999999999998\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">96</text><line x1=\"180\" y1=\"50\" x2=\"180\" y2=\"200\" stroke=\"#c8c0b0\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/></svg>",
+  "pl09-mat-05-picto": "<svg viewBox=\"0 0 340 210\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"206\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"22\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Livros emprestados: 150 e depois 300</text><rect x=\"30\" y=\"102\" width=\"40\" height=\"52\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"37.2\" y1=\"105\" x2=\"37.2\" y2=\"151\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"50\" y=\"172\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">150</text><rect x=\"100\" y=\"50\" width=\"80\" height=\"104\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"114.4\" y1=\"53\" x2=\"114.4\" y2=\"151\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"140\" y=\"172\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">300</text><text x=\"105\" y=\"196\" font-family=\"Arial\" font-size=\"11\" fill=\"#e0708c\" text-anchor=\"middle\" font-weight=\"bold\">enganoso: área 4 vezes maior</text><rect x=\"220\" y=\"102\" width=\"40\" height=\"52\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"227.2\" y1=\"105\" x2=\"227.2\" y2=\"151\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"268\" y=\"102\" width=\"40\" height=\"52\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"275.2\" y1=\"105\" x2=\"275.2\" y2=\"151\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"264\" y=\"172\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">150 + 150</text><text x=\"264\" y=\"196\" font-family=\"Arial\" font-size=\"11\" fill=\"#2f7d3a\" text-anchor=\"middle\" font-weight=\"bold\">honesto: 2 livros iguais</text></svg>"
+ }
+}

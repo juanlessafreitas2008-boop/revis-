@@ -1,0 +1,62 @@
+{
+ "id": "pl12-cie-04",
+ "serie": "3ª série EM",
+ "materia": "Ciências",
+ "titulo": "Física: experimento do motor elétrico de pilha, ímã e fio",
+ "bncc": [
+  "EM13CNT107",
+  "EM13CNT301"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Experimento",
+ "objetivos": [
+  "Montar um motor elétrico simples e identificar a função de cada componente",
+  "Explicar o giro pela força que um ímã exerce sobre um fio percorrido por corrente elétrica",
+  "Testar variáveis (posição do ímã, sentido da corrente, número de voltas) e prever o resultado"
+ ],
+ "materiais": [
+  "Por grupo: 1 pilha grande (tipo D, 1,5 V)",
+  "1 metro de fio de cobre esmaltado fino (vendido em lojas de material elétrico)",
+  "2 clipes de papel grandes",
+  "1 elástico de dinheiro ou fita isolante",
+  "1 ímã de alto-falante velho ou ímã de geladeira forte",
+  "Lixa fina ou estilete (manuseado só pela professora)",
+  "Desenho da montagem no quadro"
+ ],
+ "preparo": "Monte um motor antes da aula para conhecer os pontos difíceis. Enrole o fio em volta de um pincel atômico 15 vezes, deixando 4 cm de fio reto em cada ponta, e prenda as voltas com as próprias pontas, uma de cada lado. Deixe as bobinas dos grupos já enroladas se o tempo for curto. Lixe você mesma as pontas: uma inteira, a outra só na metade de cima (deitando o fio na mesa e lixando só o lado de cima). Separe os kits por grupo de 4. Combine as regras de segurança: o fio e a pilha esquentam se o circuito ficar ligado muito tempo, então desmontem entre um teste e outro.",
+ "etapas": [
+  {
+   "nome": "O que gira dentro do ventilador?",
+   "min": 5,
+   "texto": "Pergunte o que faz girar um ventilador, um liquidificador ou o carrinho de controle remoto. Anote no quadro as hipóteses. Mostre o motor que você montou funcionando e diga que cada grupo vai construir um igual com menos de 10 reais de material, para descobrir o que transforma energia elétrica em movimento."
+  },
+  {
+   "nome": "Montagem guiada",
+   "min": 15,
+   "texto": "Mostre o desenho e montem juntos, passo a passo: 1) abram os clipes em forma de suporte com um olhal no alto; 2) prendam os clipes nos polos da pilha com o elástico, um em cada ponta; 3) colem o ímã no meio da pilha, embaixo de onde ficará a bobina; 4) apoiem as pontas da bobina nos olhais, com a bobina na vertical e bem perto do ímã, sem encostar. Expliquem o papel da ponta raspada só pela metade: ela faz a corrente passar só durante meia volta, e a bobina continua girando pela inércia na outra meia volta.",
+   "fig": "pl12-cie-04-motor",
+   "legenda": "Montagem do motor: pilha, clipes como suportes, ímã embaixo e bobina com as pontas raspadas de formas diferentes."
+  },
+  {
+   "nome": "Fazendo girar",
+   "min": 12,
+   "texto": "Os grupos dão um leve empurrão na bobina para iniciar o giro. Se não girar, sigam a lista de checagem: os clipes tocam a parte raspada do fio? A bobina está equilibrada, com as duas pontas retas e alinhadas? O ímã está perto o bastante? A pilha está nova? Cada grupo anota quantas tentativas fez e o que corrigiu. Quando girar, contem as voltas em 10 segundos com o celular filmando em câmera lenta, se possível."
+  },
+  {
+   "nome": "Mudando variáveis",
+   "min": 10,
+   "texto": "Antes de cada teste, o grupo escreve a previsão. Teste 1: virar o ímã de cabeça para baixo (o sentido do giro deve inverter). Teste 2: inverter a pilha nos suportes (também inverte). Teste 3: inverter os dois ao mesmo tempo (o sentido volta ao original). Teste 4, se houver tempo: afastar o ímã aos poucos e observar o giro diminuir. Registrem previsão e resultado numa tabela."
+  },
+  {
+   "nome": "Explicando o giro",
+   "min": 8,
+   "texto": "Explique: a corrente elétrica que passa na bobina cria em volta dela um campo magnético, e o ímã exerce força sobre esse fio com corrente; nos dois lados da bobina as forças têm sentidos opostos e fazem a bobina girar. Inverter o ímã ou a corrente inverte as forças. Conclua que o motor transforma energia elétrica em energia de movimento e que um gerador faz o caminho inverso: girar uma bobina perto de um ímã produz corrente, como nas usinas e nos dínamos de bicicleta."
+  }
+ ],
+ "avaliacao": "Recolha a tabela de previsões e resultados do grupo. Critérios: o motor funcionou ou o grupo identificou o problema com base na lista de checagem, as previsões foram registradas antes dos testes e a explicação final menciona corrente, campo magnético e força sobre o fio.",
+ "adaptacao": "Para estudantes com deficiência visual, permita sentir a vibração do suporte e ouvir o giro; um colega narra cada etapa da montagem. Para quem tem dificuldade motora fina, entregue a bobina pronta e peça que façam a montagem dos suportes e os testes. Se faltar material para todos os grupos, monte 2 ou 3 motores e faça estações de teste em rodízio. Se o motor não girar em nenhum grupo, use o seu motor para os testes e foque nas previsões e explicações.",
+ "casa": "Procurar em casa um aparelho com motor elétrico (sem desmontar nada ligado na tomada), listar o que ele transforma em movimento e escrever de onde vem a energia elétrica que ele usa.",
+ "desenhos": {
+  "pl12-cie-04-motor": "<svg viewBox=\"0 0 420 260\"><rect x=\"2\" y=\"2\" width=\"416\" height=\"256\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"210\" y=\"22\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Motor de pilha: a montagem</text><rect x=\"70\" y=\"150\" width=\"170\" height=\"50\" rx=\"12\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"240\" y=\"162\" width=\"12\" height=\"26\" rx=\"3\" fill=\"#c9c2b4\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"155\" y=\"180\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">pilha grande 1,5 V</text><rect x=\"130\" y=\"132\" width=\"50\" height=\"18\" rx=\"5\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"155\" y=\"146\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">ímã</text><path d=\"M66 175 h10 v-105 a6 6 0 0 1 12 0 v4\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M256 175 h-12 v-105 a6 6 0 0 0 -12 0 v4\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse cx=\"155\" cy=\"80\" rx=\"26\" ry=\"34\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"5\"/><line x1=\"82\" y1=\"80\" x2=\"129\" y2=\"80\" stroke=\"#e0708c\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"181\" y1=\"80\" x2=\"238\" y2=\"80\" stroke=\"#e0708c\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"282\" y=\"40\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"345\" y=\"58\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">bobina: 15 voltas</text><text x=\"345\" y=\"74\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">de fio esmaltado</text><text x=\"345\" y=\"89\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">(cerca de 1 m)</text><line x1=\"282\" y1=\"68\" x2=\"184\" y2=\"74\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><rect x=\"282\" y=\"104\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"345\" y=\"122\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">clipes abertos</text><text x=\"345\" y=\"138\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">presos nos polos</text><text x=\"345\" y=\"153\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">com elástico</text><line x1=\"282\" y1=\"130\" x2=\"246\" y2=\"120\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><rect x=\"12\" y=\"214\" width=\"396\" height=\"34\" rx=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"210\" y=\"230\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Pontas da bobina: uma raspada inteira, a outra só na metade</text><text x=\"210\" y=\"243\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">de cima. Assim a corrente passa em meia volta e o giro continua.</text></svg>"
+ }
+}

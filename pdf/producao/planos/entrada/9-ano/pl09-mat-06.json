@@ -1,0 +1,63 @@
+{
+ "id": "pl09-mat-06",
+ "serie": "9º ano",
+ "materia": "Matemática",
+ "titulo": "Gincana das embalagens: volume de prismas e cilindros",
+ "bncc": [
+  "EF09MA19"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Gincana",
+ "objetivos": [
+  "Calcular o volume de prismas e cilindros retos pela área da base vezes a altura",
+  "Relacionar centímetro cúbico e mililitro em embalagens reais",
+  "Resolver um problema de projeto de embalagem com volume dado"
+ ],
+ "materiais": [
+  "Folhas A4 e fita adesiva",
+  "Caixas de leite ou suco de 1 litro vazias e lavadas",
+  "Latas ou potes cilíndricos com o volume no rótulo",
+  "Cartolina para o prisma triangular",
+  "Régua, fita métrica e calculadora",
+  "Ficha de pontos da equipe"
+ ],
+ "preparo": "Peça na aula anterior que tragam embalagens vazias e limpas. Monte 4 mesas de prova: 1) folhas A4 e fita; 2) caixas de 1 litro; 3) latas e potes cilíndricos; 4) um prisma de cartolina com base de triângulo retângulo de catetos 6 cm e 8 cm e altura 20 cm. Forme 4 equipes e escolha um apurador de pontos.",
+ "etapas": [
+  {
+   "nome": "Aposta da folha A4",
+   "min": 6,
+   "texto": "Mostre uma folha A4 (21 cm x 29,7 cm) e enrole de dois jeitos, sem sobrepor as bordas: um cilindro alto e fino, outro baixo e largo. Pergunte: qual dos dois cabe mais pipoca? Ou será que cabe o mesmo, já que a folha é a mesma? Anote os palpites no quadro. A resposta virá da prova 1.",
+   "fig": "pl09-mat-06-a4",
+   "legenda": "Com a mesma folha A4, o cilindro deitado (h = 21 cm) tem volume cerca de 1474 cm³ e o em pé (h = 29,7 cm) cerca de 1042 cm³."
+  },
+  {
+   "nome": "Uma fórmula para os dois sólidos",
+   "min": 8,
+   "texto": "Explique que prismas e cilindros retos têm o mesmo jeito de calcular: volume = área da base x altura. No prisma triangular da prova 4, a base é um triângulo de catetos 6 e 8 cm, com área 6 x 8 / 2 = 24 cm², e o volume é 24 x 20 = 480 cm³. No cilindro, a base é um círculo de área π x r x r. Lembre a relação útil para embalagens: 1 cm³ = 1 mL, então 1000 cm³ = 1 litro.",
+   "fig": "pl09-mat-06-formula",
+   "legenda": "Prisma triangular e cilindro: o volume é sempre a área da base vezes a altura."
+  },
+  {
+   "nome": "Provas da gincana",
+   "min": 24,
+   "texto": "As equipes passam 6 minutos em cada mesa e o apurador anota os resultados. Prova 1: montar os dois cilindros com A4, medir a volta e a altura, calcular o raio (volta dividida por 2π) e o volume de cada um; o deitado tem raio de cerca de 4,73 cm e volume de cerca de 1474 cm³, e o em pé, raio de cerca de 3,34 cm e volume de cerca de 1042 cm³. Prova 2: medir a caixa de 1 litro e calcular comprimento x largura x altura; o resultado deve ficar perto de 1000 cm³. Prova 3: medir o diâmetro e a altura da lata, calcular o volume e comparar com o rótulo (o rótulo costuma ser um pouco menor, porque a embalagem não vai cheia até a borda). Prova 4: conferir com régua as medidas do prisma e chegar a 480 cm³. Cada resultado dentro de 5% do esperado vale 2 pontos; conta com raciocínio certo e pequena diferença vale 1."
+  },
+  {
+   "nome": "Desafio final: a lata de 500 mL",
+   "min": 7,
+   "texto": "Cada equipe projeta uma lata cilíndrica de 500 mL escolhendo o raio e calculando a altura. Exemplo: com raio de 4 cm, a área da base é π x 16, cerca de 50,3 cm², e a altura fica 500 / 50,3, cerca de 9,9 cm. Vale 3 pontos a equipe que justificar a conta, e mais 1 ponto se discutir qual formato gasta menos material para fabricar."
+  },
+  {
+   "nome": "Apuração e resposta da aposta",
+   "min": 5,
+   "texto": "Some os pontos. Volte à aposta da folha: com o mesmo papel, o cilindro baixo e largo guarda mais, cerca de 1,4 vez o volume do alto. Por quê? O raio entra na conta ao quadrado, e a altura só uma vez. Feche perguntando por que tantas embalagens de alimentos são cilíndricas ou em forma de prisma retangular."
+  }
+ ],
+ "avaliacao": "Ficha da equipe com os cálculos das 4 provas e do desafio final. Critério: fórmula área da base x altura escrita antes da conta, unidades corretas (cm² para área, cm³ ou mL para volume) e resultados dentro de 5% do esperado.",
+ "adaptacao": "Estudantes com dificuldade em cálculo podem usar a calculadora e se concentrar na escolha da fórmula. Para deficiência visual, use régua com marcações em relevo ou fita métrica com nós a cada centímetro e trabalhe com a prova 2 de forma tátil. Sem embalagens suficientes, a professora leva uma de cada tipo e as provas 2 e 3 viram demonstração com cálculo em todas as equipes.",
+ "casa": "Escolher uma embalagem de casa em forma de prisma ou cilindro, medir, calcular o volume e comparar com o que está escrito no rótulo, explicando a diferença.",
+ "desenhos": {
+  "pl09-mat-06-a4": "<svg viewBox=\"0 0 340 250\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"246\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"22\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">A mesma folha A4, dois cilindros</text><path d=\"M73 48 v148 a17 5.1 0 0 0 34 0 v-148\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"90\" cy=\"48\" rx=\"17\" ry=\"5.1\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"90\" y=\"218\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">em pé: h = 29,7 cm</text><text x=\"114\" y=\"120\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">r = 3,34 cm</text><text x=\"90\" y=\"236\" font-family=\"Arial\" font-size=\"12\" fill=\"#e0708c\" text-anchor=\"middle\" font-weight=\"bold\">V = 1042 cm³</text><path d=\"M226 91 v105 a24 7.2 0 0 0 48 0 v-105\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"250\" cy=\"91\" rx=\"24\" ry=\"7.2\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"250\" y=\"218\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">deitado: h = 21 cm</text><text x=\"250\" y=\"76\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">r = 4,73 cm</text><text x=\"250\" y=\"236\" font-family=\"Arial\" font-size=\"12\" fill=\"#e0708c\" text-anchor=\"middle\" font-weight=\"bold\">V = 1474 cm³</text></svg>",
+  "pl09-mat-06-formula": "<svg viewBox=\"0 0 340 228\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"224\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"22\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Volume = área da base x altura</text><polygon points=\"30,160 90,160 30,115\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"30\" y1=\"115\" x2=\"120\" y2=\"75\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"90\" y1=\"160\" x2=\"180\" y2=\"120\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"120\" y1=\"75\" x2=\"180\" y2=\"120\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"160\" x2=\"120\" y2=\"120\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><line x1=\"120\" y1=\"120\" x2=\"180\" y2=\"120\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><line x1=\"120\" y1=\"120\" x2=\"120\" y2=\"75\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"4 4\"/><text x=\"60\" y=\"178\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">catetos 6 e 8 cm</text><text x=\"142\" y=\"158\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">h = 20 cm</text><text x=\"90\" y=\"196\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">Ab = 6 x 8 / 2 = 24</text><text x=\"90\" y=\"214\" font-family=\"Arial\" font-size=\"12\" fill=\"#e0708c\" text-anchor=\"middle\" font-weight=\"bold\">V = 24 x 20 = 480 cm³</text><path d=\"M226 70 v80 a36 10.8 0 0 0 72 0 v-80\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"262\" cy=\"70\" rx=\"36\" ry=\"10.8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"262\" y=\"172\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">raio r, altura h</text><text x=\"262\" y=\"196\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">Ab = π x r x r</text><text x=\"262\" y=\"214\" font-family=\"Arial\" font-size=\"12\" fill=\"#e0708c\" text-anchor=\"middle\" font-weight=\"bold\">V = π x r x r x h</text></svg>"
+ }
+}

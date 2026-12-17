@@ -1,0 +1,60 @@
+{
+ "id": "pl10-mat-06",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "titulo": "Jogo do varal das potências de 10: do átomo à distância até o Sol",
+ "bncc": [
+  "EM13MAT313",
+  "EM13MAT103"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Jogo",
+ "objetivos": [
+  "Escrever medidas muito grandes e muito pequenas em notação científica",
+  "Converter unidades de comprimento (km, m, mm, micrômetro, nanômetro) para o metro",
+  "Comparar grandezas pela razão entre potências de 10 e reconhecer algarismos significativos e duvidosos"
+ ],
+ "materiais": [
+  "Barbante de 4 a 5 m esticado na sala como varal",
+  "22 pregadores ou clipes e fita adesiva",
+  "12 cartões com objetos e medidas",
+  "Régua de 30 cm",
+  "Calculadora do celular"
+ ],
+ "preparo": "Estique o varal e prenda etiquetas com os expoentes de 10^-10 a 10^11, espaçadas igualmente. Escreva nos cartões (as medidas são aproximadas): átomo, cerca de 0,0000000001 m; um vírus típico, cerca de 100 nanômetros; glóbulo vermelho do sangue, cerca de 7 micrômetros; espessura de uma folha de papel, cerca de 0,1 mm; formiga pequena, cerca de 5 mm; altura de uma pessoa, 1,70 m; comprimento de um campo de futebol oficial, cerca de 105 m; altura do Monte Everest, cerca de 8 849 m; diâmetro da Terra, cerca de 12 700 km; distância média Terra-Lua, cerca de 384 000 km; diâmetro do Sol, cerca de 1 390 000 km; distância média Terra-Sol, cerca de 150 milhões de km.",
+ "etapas": [
+  {
+   "nome": "Quantos zeros cabem?",
+   "min": 7,
+   "texto": "Escreva no quadro 150 000 000 000 m e 0,000007 m e pergunte quem consegue ler em voz alta sem errar. Mostre a notação científica: um número entre 1 e 10 multiplicado por uma potência de 10. Combine a escrita no quadro: 1,5 × 10^11 m e 7 × 10^-6 m (o sinal ^ indica o expoente). Faça junto dois exemplos: 384 000 km = 384 000 000 m = 3,84 × 10^8 m; 0,1 mm = 0,0001 m = 1 × 10^-4 m. Lembre: 1 micrômetro = 10^-6 m e 1 nanômetro = 10^-9 m."
+  },
+  {
+   "nome": "Rodada 1: pendurar no varal",
+   "min": 18,
+   "texto": "Forme 4 equipes e distribua 3 cartões para cada. Na sua vez, a equipe converte a medida para metros, escreve no verso do cartão em notação científica e pendura no varal, no expoente certo. As outras equipes podem contestar antes do próximo cartão. Certo sem contestação vale 2 pontos; contestação correta vale 1 ponto para quem contestou. Respostas: átomo 1 × 10^-10; vírus 1 × 10^-7; glóbulo 7 × 10^-6; folha 1 × 10^-4; formiga 5 × 10^-3; pessoa 1,7 × 10^0; campo 1,05 × 10^2; Everest 8,849 × 10^3; Terra 1,27 × 10^7; Terra-Lua 3,84 × 10^8; Sol 1,39 × 10^9; Terra-Sol 1,5 × 10^11.",
+   "fig": "pl10-mat-06-varal",
+   "legenda": "Parte do varal montado: cada objeto fica no expoente da sua notação científica, e cada passo para a direita é 10 vezes maior."
+  },
+  {
+   "nome": "Rodada 2: quantas vezes maior?",
+   "min": 12,
+   "texto": "Cada equipe recebe uma pergunta e resolve dividindo as notações científicas (divide os números e subtrai os expoentes). Quantos diâmetros da Terra cabem entre a Terra e a Lua? (3,84 × 10^8 ÷ 1,27 × 10^7, cerca de 30). Quantas vezes o diâmetro do Sol é maior que o da Terra? (cerca de 109). Quantos vírus típicos cabem lado a lado num glóbulo vermelho? (70). Quantas distâncias Terra-Lua cabem na distância Terra-Sol? (cerca de 390). Confira com a calculadora e dê 2 pontos por resposta certa com cálculo."
+  },
+  {
+   "nome": "Medida tem dúvida",
+   "min": 9,
+   "texto": "Peça que um aluno de cada equipe meça com a régua o comprimento de um caderno. Escreva os resultados no quadro: algo como 27,5 cm, 27,6 cm, 27,4 cm. Pergunte: quais algarismos todos concordam? (2 e 7, os algarismos certos). E o último? (é o algarismo duvidoso, estimado entre dois tracinhos da régua). Explique que a medida 27,5 cm tem 3 algarismos significativos, e que escrever 27,5348 cm seria fingir uma precisão que a régua não tem. Relacione com os cartões: por isso escrevemos \"cerca de\" nas distâncias astronômicas."
+  },
+  {
+   "nome": "Placar e registro",
+   "min": 4,
+   "texto": "Some os pontos e anuncie a equipe vencedora. Cada aluno copia no caderno três itens do varal em notação científica e escreve, com suas palavras, o que significa um passo para a direita no varal (multiplicar por 10)."
+  }
+ ],
+ "avaliacao": "Observe as conversões na rodada 1 e as divisões na rodada 2. No registro individual, considere correto quando os três itens estão em notação científica válida (número entre 1 e 10 e expoente certo) e a explicação do passo no varal está correta.",
+ "adaptacao": "Para quem tem dificuldade com muitos zeros, ofereça uma tabela de conversão (km, m, mm, micrômetro, nanômetro) colada na mesa da equipe. Estudantes com baixa visão podem usar cartões com letras grandes; estudantes cegos podem contar os passos do varal pelos pregadores. Se não houver espaço para o varal, use uma reta desenhada no quadro.",
+ "casa": "Procurar em um livro, site de divulgação científica ou embalagem duas medidas muito grandes ou muito pequenas, escrever em notação científica e indicar a fonte.",
+ "desenhos": {
+  "pl10-mat-06-varal": "<svg viewBox=\"0 0 370 194\"><rect x=\"2\" y=\"2\" width=\"366\" height=\"190\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><g font-family=\"Arial\" fill=\"#16213f\"><line x1=\"32\" y1=\"96\" x2=\"342\" y2=\"96\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"40\" y1=\"90\" x2=\"40\" y2=\"102\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"54\" y1=\"90\" x2=\"54\" y2=\"102\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"68\" y1=\"90\" x2=\"68\" y2=\"102\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"82\" y1=\"90\" x2=\"82\" y2=\"102\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"96\" y1=\"90\" x2=\"96\" y2=\"102\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"110\" y1=\"90\" x2=\"110\" y2=\"102\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"124\" y1=\"90\" x2=\"124\" y2=\"102\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"138\" y1=\"90\" x2=\"138\" y2=\"102\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"152\" y1=\"90\" x2=\"152\" y2=\"102\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"166\" y1=\"90\" x2=\"166\" y2=\"102\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"180\" y1=\"90\" x2=\"180\" y2=\"102\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"194\" y1=\"90\" x2=\"194\" y2=\"102\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"208\" y1=\"90\" x2=\"208\" y2=\"102\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"222\" y1=\"90\" x2=\"222\" y2=\"102\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"236\" y1=\"90\" x2=\"236\" y2=\"102\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"250\" y1=\"90\" x2=\"250\" y2=\"102\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"264\" y1=\"90\" x2=\"264\" y2=\"102\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"278\" y1=\"90\" x2=\"278\" y2=\"102\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"292\" y1=\"90\" x2=\"292\" y2=\"102\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"306\" y1=\"90\" x2=\"306\" y2=\"102\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"320\" y1=\"90\" x2=\"320\" y2=\"102\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"334\" y1=\"90\" x2=\"334\" y2=\"102\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"40\" y=\"118\" font-size=\"11\" text-anchor=\"middle\">10<tspan dy=\"-5\" font-size=\"9\">-10</tspan></text><text x=\"104\" y=\"118\" font-size=\"11\" text-anchor=\"middle\">10<tspan dy=\"-5\" font-size=\"9\">-5</tspan></text><text x=\"180\" y=\"118\" font-size=\"11\" text-anchor=\"middle\">10<tspan dy=\"-5\" font-size=\"9\">0</tspan></text><text x=\"250\" y=\"118\" font-size=\"11\" text-anchor=\"middle\">10<tspan dy=\"-5\" font-size=\"9\">5</tspan></text><text x=\"314\" y=\"118\" font-size=\"11\" text-anchor=\"middle\">10<tspan dy=\"-5\" font-size=\"9\">10</tspan></text><line x1=\"40\" y1=\"88\" x2=\"40\" y2=\"62\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"88\" r=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"16.5\" y=\"40\" width=\"47\" height=\"22\" rx=\"8\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"40.0\" y=\"55\" font-size=\"11\" text-anchor=\"middle\">átomo</text><line x1=\"96\" y1=\"88\" x2=\"96\" y2=\"62\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"96\" cy=\"88\" r=\"4\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"65.5\" y=\"40\" width=\"61\" height=\"22\" rx=\"8\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"96.0\" y=\"55\" font-size=\"11\" text-anchor=\"middle\">glóbulo</text><line x1=\"180\" y1=\"88\" x2=\"180\" y2=\"62\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"88\" r=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"153.0\" y=\"40\" width=\"54\" height=\"22\" rx=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"180.0\" y=\"55\" font-size=\"11\" text-anchor=\"middle\">pessoa</text><line x1=\"278\" y1=\"88\" x2=\"278\" y2=\"62\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"278\" cy=\"88\" r=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"254.5\" y=\"40\" width=\"47\" height=\"22\" rx=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"278.0\" y=\"55\" font-size=\"11\" text-anchor=\"middle\">Terra</text><line x1=\"82\" y1=\"104\" x2=\"82\" y2=\"130\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"82\" cy=\"104\" r=\"4\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"58.5\" y=\"130\" width=\"47\" height=\"22\" rx=\"8\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"82.0\" y=\"145\" font-size=\"11\" text-anchor=\"middle\">vírus</text><line x1=\"208\" y1=\"104\" x2=\"208\" y2=\"130\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"208\" cy=\"104\" r=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"184.5\" y=\"130\" width=\"47\" height=\"22\" rx=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"208.0\" y=\"145\" font-size=\"11\" text-anchor=\"middle\">campo</text><line x1=\"292\" y1=\"104\" x2=\"292\" y2=\"130\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"292\" cy=\"104\" r=\"4\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"254.5\" y=\"130\" width=\"75\" height=\"22\" rx=\"8\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"292.0\" y=\"145\" font-size=\"11\" text-anchor=\"middle\">Terra-Lua</text><line x1=\"124\" y1=\"104\" x2=\"124\" y2=\"160\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"124\" cy=\"104\" r=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"100.5\" y=\"160\" width=\"47\" height=\"22\" rx=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"124.0\" y=\"175\" font-size=\"11\" text-anchor=\"middle\">folha</text><line x1=\"334\" y1=\"104\" x2=\"334\" y2=\"160\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"334\" cy=\"104\" r=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"285\" y=\"160\" width=\"75\" height=\"22\" rx=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"322.5\" y=\"175\" font-size=\"11\" text-anchor=\"middle\">Terra-Sol</text><text x=\"14\" y=\"24\" font-size=\"12\" font-weight=\"bold\">Varal das potências de 10 (em metros)</text></g></svg>"
+ }
+}

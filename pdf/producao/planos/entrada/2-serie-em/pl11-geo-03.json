@@ -1,0 +1,64 @@
+{
+ "id": "pl11-geo-03",
+ "serie": "2ª série EM",
+ "materia": "Geografia",
+ "titulo": "Ao ar livre: o pátio da escola desenhado na escala 1:200",
+ "bncc": [
+  "EM13CHS106",
+  "EM13CHS206"
+ ],
+ "duracao": "100 min",
+ "dinamica": "Ao ar livre",
+ "objetivos": [
+  "Medir distâncias com o próprio passo calibrado e converter em metros",
+  "Aplicar a escala numérica e a gráfica para representar um espaço real no papel",
+  "Elaborar um mapa com título, legenda, orientação, escala e autoria",
+  "Analisar a distribuição de equipamentos do pátio e propor uma melhoria"
+ ],
+ "materiais": [
+  "Barbante de 10 m medido com fita métrica (um por grupo) ou trena",
+  "Prancheta ou papelão com folha de anotação",
+  "Folha A4 quadriculada ou sulfite, régua e lápis de cor",
+  "Giz para marcar o chão",
+  "Quadro"
+ ],
+ "preparo": "Meça e corte um barbante de 10 m para cada grupo e combine com a coordenação o uso do pátio em horário sem recreio. Escolha um canto do pátio como ponto zero e marque-o com giz. Divida a turma em grupos de 4: quem conta passos, quem confere, quem anota e quem cuida do material. Observe que uma folha A4 (29,7 cm por 21 cm) na escala 1:200 representa até 59,4 m por 42 m; se o pátio for maior, use 1:500 (1 cm = 5 m) e ajuste o desenho de escala.",
+ "etapas": [
+  {
+   "nome": "Para que serve a escala",
+   "min": 10,
+   "texto": "Na sala, pergunte: \"Se eu desenhar o pátio do tamanho real, cabe no caderno?\". Explique que a escala 1:200 quer dizer que cada medida do papel é 200 vezes menor que a real, então 1 cm no papel vale 200 cm, ou 2 m, no chão. Mostre a escala gráfica e a tabela do desenho e faça uma conta juntos: um muro de 25 m vira 12,5 cm. Pergunte por que o mapa precisa avisar a escala para quem vai lê-lo.",
+   "fig": "pl11-geo-03-escala",
+   "legenda": "Escala gráfica de 1:200 e tabela de conversão de passos para metros e para centímetros no papel, com passo de exemplo de 0,625 m."
+  },
+  {
+   "nome": "Calibrando o passo",
+   "min": 15,
+   "texto": "No pátio, cada grupo estica o barbante de 10 m no chão. Cada aluno percorre os 10 m três vezes com passos normais e anota quantos deu; depois calcula a média e divide 10 pela média. Exemplo: 16, 15 e 17 passos dão média 16, e 10 m divididos por 16 resultam em 0,625 m por passo. Explique que o passo de cada um é diferente, por isso cada grupo escolhe um só contador para medir o pátio inteiro."
+  },
+  {
+   "nome": "Medindo o pátio",
+   "min": 30,
+   "texto": "A partir do ponto zero, os grupos medem em passos os lados do pátio e a posição de árvores, bebedouros, lixeiras, portões, bancos e áreas de sombra. Para localizar cada objeto, o contador anda ao longo de um lado e depois em linha reta até o objeto, como num par de coordenadas: \"lixeira: 12 passos pelo muro, 6 passos para dentro\". O anotador registra tudo num esboço à mão livre. Para a orientação, lembre que pela manhã o Sol está aproximadamente a leste; quem fica de frente para o norte tem o leste à direita, e assim o grupo marca a seta N no esboço."
+  },
+  {
+   "nome": "Desenho em escala",
+   "min": 30,
+   "texto": "De volta à sala, cada grupo converte os passos em metros (multiplicando pelo passo do contador) e os metros em centímetros no papel (dividindo por 2). Desenhe com régua primeiro o contorno, depois os objetos com símbolos simples. O mapa precisa de título, legenda, seta do norte, escala numérica e gráfica, autores e data, como no modelo. Circule conferindo as contas: se um lado de 64 passos virou 40 m, no papel ele mede 20 cm.",
+   "fig": "pl11-geo-03-modelo",
+   "legenda": "Modelo de mapa do pátio com legenda, seta do norte, escala e autoria; as posições são só um exemplo."
+  },
+  {
+   "nome": "Galeria e leitura do espaço",
+   "min": 15,
+   "texto": "Os mapas ficam sobre as carteiras e os grupos circulam por 6 minutos comparando: os pátios desenhados têm a mesma forma? Onde as medidas divergiram e por quê? Depois, pergunte: os bebedouros e as lixeiras estão perto de onde as pessoas ficam? Onde há sombra no horário do recreio? Cada grupo escreve no próprio mapa uma proposta de melhoria localizada, por exemplo \"uma lixeira a mais junto à quadra\", justificando com a distribuição que observou."
+  }
+ ],
+ "avaliacao": "Recolha os mapas e observe: contas de conversão corretas em pelo menos dois lados, presença dos cinco elementos (título, legenda, orientação, escala e autoria) e proposta de melhoria justificada pela distribuição dos objetos.",
+ "adaptacao": "Estudantes cadeirantes ou com mobilidade reduzida podem medir com o barbante ou com a roda da cadeira (conte voltas e meça uma volta). Quem tem dificuldade com as contas recebe a tabela de conversão já preenchida para o passo do grupo. Em dia de chuva, faça a medição no corredor ou na própria sala. Para estudantes com baixa visão, use papel quadriculado ampliado e símbolos em relevo com cola.",
+ "casa": "Desenhar a planta do próprio quarto ou de um cômodo da casa na escala 1:50 (1 cm = 50 cm), com legenda e seta indicando a porta.",
+ "desenhos": {
+  "pl11-geo-03-escala": "<svg viewBox=\"0 0 440 250\"><rect x=\"2\" y=\"2\" width=\"436\" height=\"246\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"220\" y=\"24\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Escala 1:200: 1 cm no papel = 200 cm = 2 m no pátio</text><rect x=\"40\" y=\"46\" width=\"60\" height=\"16\" rx=\"2\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"100\" y=\"46\" width=\"60\" height=\"16\" rx=\"2\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"160\" y=\"46\" width=\"60\" height=\"16\" rx=\"2\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"220\" y=\"46\" width=\"60\" height=\"16\" rx=\"2\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"40\" y=\"80\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">0</text><text x=\"100\" y=\"80\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">2 m</text><text x=\"160\" y=\"80\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">4 m</text><text x=\"220\" y=\"80\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">6 m</text><text x=\"280\" y=\"80\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">8 m</text><text x=\"300\" y=\"60\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\">escala gráfica</text><rect x=\"20\" y=\"98\" width=\"400\" height=\"30\" rx=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"110\" y=\"118\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">passos</text><text x=\"230\" y=\"118\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">metros</text><text x=\"350\" y=\"118\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">cm no papel</text><rect x=\"20\" y=\"128\" width=\"400\" height=\"28\" rx=\"0\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"110\" y=\"147\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\">40</text><text x=\"230\" y=\"147\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\">40 x 0,625 = 25</text><text x=\"350\" y=\"147\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\">12,5</text><rect x=\"20\" y=\"156\" width=\"400\" height=\"28\" rx=\"0\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"110\" y=\"175\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\">64</text><text x=\"230\" y=\"175\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\">64 x 0,625 = 40</text><text x=\"350\" y=\"175\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\">20</text><rect x=\"20\" y=\"184\" width=\"400\" height=\"28\" rx=\"0\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"110\" y=\"203\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\">24</text><text x=\"230\" y=\"203\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\">24 x 0,625 = 15</text><text x=\"350\" y=\"203\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\">7,5</text><text x=\"220\" y=\"234\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">Passo de exemplo: 10 m em 16 passos = 0,625 m</text></svg>",
+  "pl11-geo-03-modelo": "<svg viewBox=\"0 0 440 280\"><rect x=\"2\" y=\"2\" width=\"436\" height=\"276\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"220\" y=\"24\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Modelo: o pátio da escola (exemplo)</text><rect x=\"30\" y=\"40\" width=\"260\" height=\"162\" rx=\"4\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"50\" y=\"60\" width=\"120\" height=\"70\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"110\" y=\"100\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">quadra</text><circle cx=\"220\" cy=\"80\" r=\"16\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"110\" r=\"16\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"160\" r=\"16\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"70\" y=\"160\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"150\" y=\"175\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"270\" cy=\"180\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"130\" y=\"196\" width=\"50\" height=\"10\" rx=\"2\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"155\" y=\"222\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">portão</text><line x1=\"30\" y1=\"238\" x2=\"290\" y2=\"238\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"232\" x2=\"30\" y2=\"244\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"290\" y1=\"232\" x2=\"290\" y2=\"244\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"160\" y=\"256\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">largura: 20 cm no papel = 40 m</text><rect x=\"300\" y=\"40\" width=\"126\" height=\"132\" rx=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"312\" y=\"60\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" font-weight=\"bold\">Legenda</text><circle cx=\"318\" cy=\"80\" r=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"332\" y=\"84\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">árvore</text><rect x=\"310\" y=\"96\" width=\"14\" height=\"14\" rx=\"2\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"332\" y=\"108\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">lixeira</text><circle cx=\"318\" cy=\"128\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"332\" y=\"132\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">bebedouro</text><rect x=\"310\" y=\"144\" width=\"16\" height=\"14\" rx=\"2\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"332\" y=\"156\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">quadra</text><path d=\"M362 194 l12 -16 l12 16 l-12 -5z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"374\" y=\"210\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">N</text><text x=\"330\" y=\"240\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" font-weight=\"bold\">Escala 1:200</text><text x=\"330\" y=\"258\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">Autores e data</text></svg>"
+ }
+}

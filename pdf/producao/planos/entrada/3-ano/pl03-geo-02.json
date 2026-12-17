@@ -1,0 +1,62 @@
+{
+ "id": "pl03-geo-02",
+ "serie": "3º ano",
+ "materia": "Geografia",
+ "titulo": "Cientistas da torneira: quanta água corre enquanto escovamos?",
+ "bncc": [
+  "EF03GE09"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Experimento",
+ "objetivos": [
+  "Listar os usos da água no dia a dia (alimentação, higiene, limpeza e cultivo)",
+  "Medir e comparar a água gasta com a torneira aberta e fechada",
+  "Discutir problemas causados pelo desperdício e pela poluição e propor cuidados com a água"
+ ],
+ "materiais": [
+  "Garrafa PET de 1 litro",
+  "Celular com cronômetro",
+  "Torneira da escola (pia do pátio ou banheiro) ou balde com água e caneca",
+  "Copo plástico",
+  "Cartolina e canetinhas para o cartaz"
+ ],
+ "preparo": "Combine com a direção o uso de uma torneira de pia acessível. Teste antes: abra a torneira mais ou menos como uma criança abre para escovar e cronometre quantos segundos leva para encher a garrafa, para já saber o valor aproximado. Depois do experimento, use a água da garrafa para regar uma planta da escola. Copie no quadro a tabela de conversão: 10 s para encher dá 6 litros por minuto; 12 s dá 5; 15 s dá 4; 20 s dá 3; 30 s dá 2.",
+ "etapas": [
+  {
+   "nome": "Onde a água aparece no nosso dia",
+   "min": 8,
+   "texto": "Pergunte desde a hora em que acordam: onde vocês usaram água hoje? Anote no quadro em quatro grupos: alimentação (beber, cozinhar), higiene (banho, escovar dentes, descarga), limpeza (lavar louça, roupa, chão) e cultivo (regar plantas, hortas, plantações). Lembre que a água também move usinas e irriga lavouras. Pergunte: de onde vem a água que chega à torneira da escola?"
+  },
+  {
+   "nome": "Palpites da turma",
+   "min": 5,
+   "texto": "Pergunte: se a gente deixar a torneira aberta enquanto escova os dentes por 2 minutos, quantas garrafas de 1 litro vão se encher? Cada aluno escreve o palpite no caderno. Anote no quadro o menor e o maior palpite, para comparar depois com a medida de verdade."
+  },
+  {
+   "nome": "O experimento",
+   "min": 15,
+   "texto": "Leve a turma até a pia. Um voluntário abre a torneira como abre para escovar, outro segura a garrafa e um terceiro cronometra no celular. Repita a medição três vezes, trocando os voluntários, e anote os três tempos. Use o tempo do meio. Volte à sala e use a tabela de conversão: se encheu em 10 segundos, em 1 minuto enche 6 garrafas, porque 10 + 10 + 10 + 10 + 10 + 10 = 60. Em 2 minutos, 12 garrafas. Se o tempo não estiver na tabela, arredonde para o mais perto.",
+   "fig": "pl03-geo-02-montagem",
+   "legenda": "Montagem do experimento: torneira, garrafa de 1 litro e cronômetro do celular."
+  },
+  {
+   "nome": "Aberta ou fechada?",
+   "min": 12,
+   "texto": "Mostre o gráfico de exemplo e depois desenhe o da turma com os números medidos. Com a torneira fechada, molhamos a escova e enxaguamos a boca com um copo: no exemplo, cerca de 1 litro. Com a torneira aberta por 2 minutos, 12 litros. A diferença é de 11 litros em uma escovação. Se escovamos 3 vezes por dia, são 11 + 11 + 11 = 33 litros. E se a turma toda, de 30 alunos, economizar numa só escovação? 330 litros, mais do que 3 caixas de 100 litros. Deixe a turma fazer as contas com os próprios números.",
+   "fig": "pl03-geo-02-grafico",
+   "legenda": "Gráfico de exemplo: 12 litros com a torneira aberta e cerca de 1 litro com ela fechada."
+  },
+  {
+   "nome": "Água limpa para todos",
+   "min": 10,
+   "texto": "Converse: a água não acaba no planeta, mas a água limpa e tratada pode faltar. Por quê? Porque se desperdiça, porque o esgoto sujo é jogado nos rios e porque as lavouras e as usinas também precisam dela. Peça ideias de cuidados: fechar a torneira, consertar vazamentos, não jogar lixo no rio, reaproveitar a água da chuva para lavar o quintal. Cada aluno escreve um cuidado numa tira, e a turma monta o cartaz Guardiões da água para colar perto da pia."
+  }
+ ],
+ "avaliacao": "Verifique no caderno se o aluno registrou os três tempos, o resultado em litros e a comparação com o palpite. No cartaz, cada tira deve trazer um cuidado possível de fazer em casa ou na escola, ligado a um uso da água.",
+ "adaptacao": "Estudantes com deficiência visual podem sentir a garrafa encher e contar o tempo em voz alta com o colega. Quem tem dificuldade com contas usa as garrafas desenhadas para contar de uma em uma. Se a escola não tiver pia acessível, faça o experimento com uma caneca despejando água de um balde, explicando que é uma simulação.",
+ "casa": "Com ajuda de um adulto, cronometrar quanto tempo dura o banho de alguém da casa (sem invadir a privacidade, só pelo relógio) e pensar numa forma de diminuir esse tempo.",
+ "desenhos": {
+  "pl03-geo-02-montagem": "<svg viewBox=\"0 0 360 200\"><rect x=\"2\" y=\"2\" width=\"356\" height=\"196\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"180\" y=\"22\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">Experimento: quanto tempo para encher 1 litro?</text><rect x=\"16\" y=\"150\" width=\"200\" height=\"16\" rx=\"4\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M40 50 h70 v14 h-10 v10 h-12 v-10 h-48 z\" fill=\"#d9d9d9\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"52\" y=\"40\" width=\"26\" height=\"10\" rx=\"3\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M94 78 v40\" fill=\"none\" stroke=\"#94dbe3\" stroke-width=\"5\"/><path d=\"M84 150 h20 v-30 q0 -8 -6 -12 v-6 h-8 v6 q-6 4 -6 12 z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"84\" y=\"126\" width=\"20\" height=\"24\" rx=\"0\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"0\"/><text x=\"150\" y=\"120\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">garrafa de 1 litro</text><line x1=\"108\" y1=\"116\" x2=\"146\" y2=\"116\" stroke=\"#16213f\" stroke-width=\"1.5\"/><rect x=\"240\" y=\"50\" width=\"90\" height=\"100\" rx=\"12\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"250\" y=\"62\" width=\"70\" height=\"34\" rx=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"285\" y=\"85\" font-family=\"Arial\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">00:10</text><circle cx=\"285\" cy=\"124\" r=\"14\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"285\" y=\"129\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">ok</text><text x=\"285\" y=\"168\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">celular cronometra</text><text x=\"180\" y=\"190\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">exemplo: 1 litro em 10 segundos = 6 litros em 1 minuto</text></svg>",
+  "pl03-geo-02-grafico": "<svg viewBox=\"0 0 360 220\"><rect x=\"2\" y=\"2\" width=\"356\" height=\"216\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"180\" y=\"22\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">Escovar os dentes por 2 minutos (exemplo)</text><line x1=\"30\" y1=\"154\" x2=\"330\" y2=\"154\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M34 152 h20 v-30 q0 -8 -6 -12 v-6 h-8 v6 q-6 4 -6 12 z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M56 152 h20 v-30 q0 -8 -6 -12 v-6 h-8 v6 q-6 4 -6 12 z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M78 152 h20 v-30 q0 -8 -6 -12 v-6 h-8 v6 q-6 4 -6 12 z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M100 152 h20 v-30 q0 -8 -6 -12 v-6 h-8 v6 q-6 4 -6 12 z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M122 152 h20 v-30 q0 -8 -6 -12 v-6 h-8 v6 q-6 4 -6 12 z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M144 152 h20 v-30 q0 -8 -6 -12 v-6 h-8 v6 q-6 4 -6 12 z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M34 102 h20 v-30 q0 -8 -6 -12 v-6 h-8 v6 q-6 4 -6 12 z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M56 102 h20 v-30 q0 -8 -6 -12 v-6 h-8 v6 q-6 4 -6 12 z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M78 102 h20 v-30 q0 -8 -6 -12 v-6 h-8 v6 q-6 4 -6 12 z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M100 102 h20 v-30 q0 -8 -6 -12 v-6 h-8 v6 q-6 4 -6 12 z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M122 102 h20 v-30 q0 -8 -6 -12 v-6 h-8 v6 q-6 4 -6 12 z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M144 102 h20 v-30 q0 -8 -6 -12 v-6 h-8 v6 q-6 4 -6 12 z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"100\" y=\"174\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">torneira aberta</text><text x=\"100\" y=\"190\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">12 litros</text><path d=\"M250 152 h20 v-30 q0 -8 -6 -12 v-6 h-8 v6 q-6 4 -6 12 z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"260\" y=\"174\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">torneira fechada</text><text x=\"260\" y=\"190\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">cerca de 1 litro</text><rect x=\"184\" y=\"44\" width=\"158\" height=\"46\" rx=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"263\" y=\"62\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">cada garrafa = 1 litro</text><text x=\"263\" y=\"80\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">economia: 11 litros</text><text x=\"180\" y=\"212\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">números de exemplo: use os que a turma mediu</text></svg>"
+ }
+}

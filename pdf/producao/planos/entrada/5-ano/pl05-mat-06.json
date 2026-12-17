@@ -1,0 +1,59 @@
+{
+ "id": "pl05-mat-06",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "titulo": "Balança de cabide: o segredo do envelope que equilibra",
+ "bncc": [
+  "EF05MA10",
+  "EF05MA11"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Experimento",
+ "objetivos": [
+  "Verificar experimentalmente que uma igualdade se mantém quando se adiciona, subtrai, multiplica ou divide os dois lados pelo mesmo número",
+  "Compreender o sinal de igual como equivalência (vale o mesmo que), e não apenas como dá o resultado",
+  "Resolver sentenças matemáticas com um termo desconhecido usando a ideia da balança"
+ ],
+ "materiais": [
+  "Um cabide de roupa por grupo, barbante e 2 copos plásticos ou potes leves iguais",
+  "Moedas iguais (todas do mesmo valor) ou arruelas iguais, cerca de 30 por grupo",
+  "Envelopes pequenos iguais, dois por grupo",
+  "Fita crepe e folha de registro"
+ ],
+ "preparo": "Teste antes uma balança de cabide: pendure um copo em cada ponta com barbantes do mesmo tamanho e segure o cabide pelo gancho (ou prenda numa maçaneta). Prepare, para cada grupo, um envelope mistério com 7 moedas fechado com fita e um envelope igual vazio. Separe as moedas restantes. Escreva no quadro as sentenças da etapa 5.",
+ "etapas": [
+  {
+   "nome": "A gangorra",
+   "min": 7,
+   "texto": "Pergunte: numa gangorra, o que acontece se de um lado sentar uma criança e do outro duas? E como fazer ficar reta de novo? Escreva no quadro 3 + 5 = 8 e depois 3 + 5 = 4 + 4. A segunda está certa? Muita gente acha que depois do igual vem sempre a resposta. Explique que o sinal de igual diz que os dois lados valem o mesmo, como uma balança em equilíbrio."
+  },
+  {
+   "nome": "Montando a balança",
+   "min": 10,
+   "texto": "Os grupos montam a balança de cabide: barbantes do mesmo tamanho, copos nas pontas, gancho preso na maçaneta ou segurado por um estudante. Testem com os copos vazios: se a balança pender, ajustem a posição dos barbantes até ficar reta. Lembre que balança caseira tem pequenas diferenças, por isso sempre vamos confirmar contando as moedas."
+  },
+  {
+   "nome": "Mexendo dos dois lados",
+   "min": 12,
+   "texto": "Coloquem 5 moedas em cada copo: a balança fica reta. Agora façam e registrem: (a) acrescentem 3 moedas só de um lado. O que acontece? (b) acrescentem 3 também do outro lado. (c) tirem 2 de cada lado. (d) dobrem a quantidade dos dois lados. Na folha, o grupo escreve cada situação como sentença: 5 = 5; 5 + 3 = 5 + 3; 8 − 2 = 8 − 2; 2 × 6 = 2 × 6. Pergunte: qual é a regra para a balança continuar reta? A turma deve concluir: fazer a mesma operação com o mesmo número dos dois lados mantém a igualdade."
+  },
+  {
+   "nome": "O envelope mistério",
+   "min": 13,
+   "texto": "Entregue o envelope mistério e o vazio. No copo da esquerda: envelope mistério e 4 moedas. No da direita: envelope vazio e moedas, uma a uma, até equilibrar. Devem chegar a 11. Escreva a sentença ? + 4 = 11 e pergunte: como descobrir o mistério sem abrir? Tirem 4 moedas de cada lado: sobra o envelope de um lado e 7 moedas do outro, então ? = 7. Só agora abram e contem. Desafio extra para quem terminar: três envelopes iguais equilibram 12 moedas; quantas há em cada um? (3 × ? = 12, dividindo os dois lados por 3, ? = 4.)",
+   "fig": "pl05-mat-06-balanca",
+   "legenda": "A balança em equilíbrio: envelope mistério com 4 moedas vale o mesmo que 11 moedas, então o mistério é 7."
+  },
+  {
+   "nome": "Sentenças da balança",
+   "min": 8,
+   "texto": "No caderno, cada estudante resolve pensando na balança e explica a operação feita nos dois lados: ? + 15 = 40 (? = 25); ? − 5 = 9 (? = 14); 2 × ? = 18 (? = 9); 6 + 6 = ? + 4 (? = 8). Depois inventa uma sentença com um termo desconhecido para um colega resolver. Corrija duas no quadro pedindo que o estudante diga: tirei, acrescentei, dividi ou multipliquei dos dois lados."
+  }
+ ],
+ "avaliacao": "Folha do grupo com as quatro situações escritas como sentenças e a conclusão sobre operar dos dois lados. No caderno, critério: pelo menos 3 das 4 sentenças corretas com a operação explicada.",
+ "adaptacao": "Para estudantes com deficiência visual, a balança é ótima: o desequilíbrio pode ser sentido com a mão no cabide; use moedas de tamanho maior ou arruelas. Quem tem dificuldade com a escrita de sentenças pode representá-las com desenho de copos e bolinhas. Sem cabides, use uma régua apoiada num lápis como gangorra.",
+ "casa": "Escrever duas sentenças com termo desconhecido sobre a própria vida, por exemplo: tenho 12 anos, quantos anos faltam para 18? (12 + ? = 18), e resolver.",
+ "desenhos": {
+  "pl05-mat-06-balanca": "<svg viewBox=\"0 0 340 210\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"206\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/> <path d=\"M170 20 v14\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M160 20 q10 -12 20 0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/> <path d=\"M60 52 L170 34 L280 52 Z\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/> <path d=\"M60 52 v30 M280 52 v30\" stroke=\"#16213f\" stroke-width=\"2\"/> <path d=\"M18 84 h84 l-10 40 h-64z M238 84 h84 l-10 40 h-64z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/> <rect x=\"28\" y=\"92\" width=\"26\" height=\"22\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M28 92 l13 10 l13 -10\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/> <rect x=\"244\" y=\"92\" width=\"22\" height=\"22\" rx=\"3\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M244 92 l11 10 l11 -10\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/> <circle cx=\"64\" cy=\"112\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"77\" cy=\"112\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"64\" cy=\"101\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"77\" cy=\"101\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"274\" cy=\"112\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"287\" cy=\"112\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"300\" cy=\"112\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"313\" cy=\"112\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"274\" cy=\"101\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"287\" cy=\"101\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"300\" cy=\"101\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"313\" cy=\"101\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"274\" cy=\"90\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"287\" cy=\"90\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"1.5\"/><circle cx=\"300\" cy=\"90\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"1.5\"/> <g font-family=\"Arial\" fill=\"#16213f\" font-size=\"13\"><text x=\"41\" y=\"140\" text-anchor=\"middle\" font-size=\"11\">mistério</text><text x=\"255\" y=\"140\" text-anchor=\"middle\" font-size=\"11\">vazio</text> <text x=\"60\" y=\"160\" text-anchor=\"middle\" font-weight=\"bold\">? + 4</text><text x=\"170\" y=\"160\" text-anchor=\"middle\" font-weight=\"bold\">=</text><text x=\"280\" y=\"160\" text-anchor=\"middle\" font-weight=\"bold\">11</text> <text x=\"170\" y=\"182\" text-anchor=\"middle\" font-size=\"12\">tira 4 moedas dos dois lados:</text><text x=\"170\" y=\"200\" text-anchor=\"middle\" font-weight=\"bold\">? = 7</text></g></svg>"
+ }
+}

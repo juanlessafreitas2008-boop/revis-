@@ -1,0 +1,58 @@
+{
+ "id": "pl02-mat-06",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "titulo": "Do palmo ao metro: desafio de estimar e medir",
+ "bncc": [
+  "EF02MA16"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Desafio em equipes",
+ "objetivos": [
+  "Estimar e medir comprimentos com unidades não padronizadas (palmo, passo, pé) e padronizadas (metro e centímetro)",
+  "Perceber por que precisamos de uma unidade igual para todos",
+  "Comparar estimativas e medidas e usar o instrumento adequado (fita de um metro, régua)"
+ ],
+ "materiais": [
+  "Um barbante de 1 metro para cada equipe, medido antes com fita métrica",
+  "Réguas de 30 cm",
+  "Fichas-desafio com os objetos a medir",
+  "Folha de registro por equipe com colunas: objeto, estimativa, medida"
+ ],
+ "preparo": "Corte os barbantes de 1 metro com uma fita métrica e dê um nó em cada ponta. Escreva 5 fichas-desafio com objetos da sala: comprimento da mesa da professora, largura da porta, altura da carteira, comprimento do quadro, largura de um caderno. Divida a turma em 5 equipes e combine a regra de pontos.",
+ "etapas": [
+  {
+   "nome": "Quantos palmos tem a mesa?",
+   "min": 8,
+   "texto": "Meça a mesa da professora com o seu palmo, contando em voz alta. Depois peça que uma criança meça a mesma mesa com o palmo dela. Registre os dois números no quadro (por exemplo, 6 palmos e 9 palmos; os números da sua turma vão variar). Pergunte: a mesa mudou de tamanho? Por que os números deram diferentes? Deixe as crianças concluírem que o palmo da professora é maior, então cabem menos palmos.",
+   "fig": "pl02-mat-06-palmos",
+   "legenda": "Exemplo de medida da mesma mesa com palmos de tamanhos diferentes. Com o metro, todo mundo chega ao mesmo resultado."
+  },
+  {
+   "nome": "Uma medida para todos",
+   "min": 7,
+   "texto": "Mostre o barbante de 1 metro e a régua. Explique que, para todos chegarem ao mesmo número, as pessoas combinaram unidades iguais: o metro, e dentro dele 100 centímetros; cada centímetro tem 10 milímetros, os risquinhos menores da régua. Mostre na régua onde começa o zero e peça que as crianças encontrem o 10 e o 30. Combine: coisas compridas medimos com o metro de barbante, coisas pequenas com a régua."
+  },
+  {
+   "nome": "Desafio: estima e mede",
+   "min": 25,
+   "texto": "Cada equipe sorteia uma ficha-desafio. Primeiro estima, sem medir, quantos metros ou centímetros tem o objeto, e escreve na folha. Depois mede com o instrumento escolhido e registra. Se o objeto for maior que o barbante, a equipe marca com o dedo ou com giz onde o barbante termina e continua dali, contando quantas vezes coube. As fichas giram entre as equipes até cada uma medir 3 ou 4 objetos. Pontuação: 1 ponto por medida feita do jeito certo (começando do zero ou da ponta do barbante) e 1 ponto extra quando a estimativa ficou perto da medida."
+  },
+  {
+   "nome": "Placar e comparação",
+   "min": 7,
+   "texto": "Monte no quadro uma tabela com as medidas que cada equipe achou para o mesmo objeto. Se a largura da porta deu medidas parecidas nas equipes, comemore. Se deu muito diferente, investigue com a turma o que aconteceu: começaram do lugar certo? Esticaram o barbante? Sobrou um pedaço que ninguém contou? Some os pontos e anuncie a equipe campeã das estimativas."
+  },
+  {
+   "nome": "Fechamento",
+   "min": 3,
+   "texto": "Pergunte: para medir a sala inteira, vocês usariam o palmo, a régua ou o metro? E para medir uma borracha? Peça que justifiquem. Registre no quadro: objetos grandes, metro; objetos pequenos, centímetro na régua."
+  }
+ ],
+ "avaliacao": "Recolha as folhas de registro e verifique se a equipe escreveu a estimativa antes da medida, se usou a unidade adequada (metro ou centímetro) e se a medida é razoável para o objeto. Durante o desafio, observe se as crianças alinham o zero da régua ou a ponta do barbante com o começo do objeto.",
+ "adaptacao": "Para estudantes com baixa visão, marque na régua o 0, o 10, o 20 e o 30 com um ponto de cola em relevo e use barbante grosso. Quem tem dificuldade motora pode ser o anotador ou segurar uma ponta do barbante. Em turma grande, faça equipes de 6 e acrescente objetos fora da sala, como o banco do corredor.",
+ "casa": "Medir com o palmo e, se houver em casa, com régua ou fita métrica, a mesa ou a cama, e escrever as duas medidas no caderno. Quem não tiver régua mede com palmo e com um barbante e traz o barbante marcado.",
+ "desenhos": {
+  "pl02-mat-06-palmos": "<svg viewBox=\"0 0 400 228\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"224\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"200\" y=\"30\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">A mesma mesa, medidas diferentes</text><rect x=\"30\" y=\"44\" width=\"340\" height=\"22\" rx=\"4\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M30.0 82 q28.3 -14 56.6 0\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M86.6 82 q28.3 -14 56.6 0\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M143.2 82 q28.3 -14 56.6 0\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M199.8 82 q28.3 -14 56.6 0\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M256.4 82 q28.3 -14 56.6 0\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M313.0 82 q28.3 -14 56.6 0\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M30.0 108 q18.9 -12 37.8 0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M67.8 108 q18.9 -12 37.8 0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M105.6 108 q18.9 -12 37.8 0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M143.39999999999998 108 q18.9 -12 37.8 0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M181.2 108 q18.9 -12 37.8 0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M219.0 108 q18.9 -12 37.8 0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M256.79999999999995 108 q18.9 -12 37.8 0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M294.59999999999997 108 q18.9 -12 37.8 0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M332.4 108 q18.9 -12 37.8 0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"380\" y=\"86\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" fill=\"#e0708c\">6</text><text x=\"380\" y=\"112\" font-family=\"Arial\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" fill=\"#16213f\">9</text><rect x=\"14\" y=\"122\" width=\"180\" height=\"40\" rx=\"8\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"104\" y=\"140\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">palmo da professora:</text><text x=\"104\" y=\"156\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">6 palmos</text><rect x=\"206\" y=\"122\" width=\"180\" height=\"40\" rx=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"296\" y=\"140\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">palmo da criança:</text><text x=\"296\" y=\"156\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">9 palmos</text><rect x=\"14\" y=\"172\" width=\"372\" height=\"44\" rx=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"200\" y=\"191\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">Com o metro todos chegam ao mesmo número.</text><text x=\"110\" y=\"208\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">1 metro = 100 centímetros</text><text x=\"292\" y=\"208\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">1 centímetro = 10 milímetros</text></svg>"
+ }
+}

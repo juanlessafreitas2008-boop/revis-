@@ -1,0 +1,64 @@
+{
+ "id": "pl08-mat-06",
+ "serie": "8º ano",
+ "materia": "Matemática",
+ "titulo": "Caça ao tesouro no pátio com mediatriz e bissetriz",
+ "bncc": [
+  "EF08MA17",
+  "EF08MA15"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Ao ar livre",
+ "objetivos": [
+  "Construir mediatriz e bissetriz com compasso e régua e com barbante no pátio",
+  "Reconhecer a mediatriz como o conjunto dos pontos que ficam à mesma distância de dois pontos",
+  "Reconhecer a bissetriz como o conjunto dos pontos que ficam à mesma distância dos dois lados de um ângulo",
+  "Localizar um ponto que cumpre duas condições ao mesmo tempo pela interseção dessas linhas"
+ ],
+ "materiais": [
+  "Compasso, régua e folha para cada dupla",
+  "Dois rolos de barbante e uma trena ou fita métrica",
+  "Giz ou fita crepe para marcar o chão",
+  "Dois cones, garrafas ou mochilas para servir de árvores A e B",
+  "Um \"tesouro\" (envelope com um desafio ou bilhete)"
+ ],
+ "preparo": "Escolha um canto do pátio formado por um muro e uma grade (ou duas linhas da quadra que formem ângulo reto). Exemplo de montagem: árvore A a 4,5 m do muro e 3 m da grade; árvore B a 9,5 m do muro e 3 m da grade (5 m à direita de A). Com essas medidas, o tesouro fica a 7 m do muro e 7 m da grade, e a cerca de 4,7 m de A e de B. Esconda o envelope nesse ponto, preso ao chão com fita. Leve a turma ao pátio só na 2ª etapa.",
+ "etapas": [
+  {
+   "nome": "Mediatriz no papel",
+   "min": 12,
+   "texto": "Na sala, cada dupla marca dois pontos A e B a 8 cm de distância. Siga os passos do desenho: abrir o compasso com mais da metade de AB, traçar um arco com centro em A e outro com centro em B, de modo que se cruzem acima e abaixo do segmento, e ligar os dois cruzamentos. Peça que marquem três pontos quaisquer dessa reta e meçam a distância deles até A e até B. O que descobrem? As distâncias são iguais. Defina: a mediatriz é o lugar geométrico de todos os pontos que estão à mesma distância de A e de B, e ela corta AB no meio formando ângulo de 90°.",
+   "fig": "pl08-mat-06-compasso",
+   "legenda": "Construção da mediatriz de AB com compasso: dois arcos de mesmo raio e a reta que liga os cruzamentos."
+  },
+  {
+   "nome": "Mediatriz humana no pátio",
+   "min": 15,
+   "texto": "No pátio, mostre as árvores A e B. Dois alunos seguram cada um a ponta de um barbante em A e em B. Um terceiro aluno junta as outras duas pontas, com o mesmo comprimento (por exemplo 4 m cada), e estica até os dois barbantes ficarem esticados: ele está num ponto equidistante de A e B. Marque com giz. Repita com comprimentos diferentes (3 m, 5 m, 6 m) e com outros alunos. Peça à turma: o que formam as marcas de giz? Uma linha reta, a mediatriz de AB. Ligue as marcas com giz ou fita."
+  },
+  {
+   "nome": "Bissetriz do canto",
+   "min": 10,
+   "texto": "Agora o desafio é achar pontos que estejam à mesma distância do muro e da grade. Um aluno se posiciona; dois colegas medem com a trena a distância dele até o muro e até a grade, sempre na perpendicular (o caminho mais curto). Ele se ajusta até as duas medidas ficarem iguais. Marque vários pontos assim. A turma percebe que eles formam a linha que divide o canto ao meio: a bissetriz do ângulo. Num canto de 90°, ela faz 45° com cada parede."
+  },
+  {
+   "nome": "Onde está o tesouro?",
+   "min": 8,
+   "texto": "Leia a pista: \"O tesouro está à mesma distância das árvores A e B e à mesma distância do muro e da grade\". Pergunte: o tesouro está em qual das linhas? Nas duas ao mesmo tempo, então só pode estar onde elas se cruzam. Uma equipe vai até o cruzamento e encontra o envelope. Confiram com a trena: a distância até A deve ser igual à distância até B, e as distâncias ao muro e à grade também devem ser iguais. O envelope traz o desafio para a próxima etapa.",
+   "fig": "pl08-mat-06-patio",
+   "legenda": "O tesouro fica no cruzamento da mediatriz de AB com a bissetriz do canto formado pelo muro e pela grade."
+  },
+  {
+   "nome": "Desafio do envelope",
+   "min": 5,
+   "texto": "De volta à sala ou ainda no pátio, leia o desafio do envelope: \"Três casas querem cavar um poço comum que fique à mesma distância das três. Onde cavar?\". Dê a dica: tracem a mediatriz entre a primeira e a segunda casa e a mediatriz entre a segunda e a terceira; o poço fica no cruzamento. As duplas resolvem no papel em casa com três pontos à escolha."
+  }
+ ],
+ "avaliacao": "No papel, a dupla constrói a mediatriz corretamente e mostra com a régua que os pontos marcados são equidistantes de A e B. No pátio, observe se o aluno explica por que o tesouro está no cruzamento das linhas. Recolha na aula seguinte a resolução do problema do poço.",
+ "adaptacao": "Estudantes cadeirantes podem ser os medidores com a trena ou o ponto móvel do barbante, se o piso permitir. Para estudantes com dificuldade motora fina, use compasso de barbante com lápis amarrado ou um modelo pronto em papel vegetal. Em dia de chuva, faça tudo em escala no chão da sala, com 1 m virando 10 cm.",
+ "casa": "Resolver o problema do poço: marcar três casas numa folha, construir duas mediatrizes com compasso e marcar o ponto do poço, conferindo com a régua as três distâncias.",
+ "desenhos": {
+  "pl08-mat-06-compasso": "<svg viewBox=\"0 0 380 170\"><rect x=\"2\" y=\"2\" width=\"376\" height=\"166\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/>\n<text x=\"16\" y=\"24\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#16213f\">Mediatriz com compasso</text>\n<path d=\"M110.2 32.7 A70 70 0 0 1 110.2 147.3\" fill=\"none\" stroke=\"#94dbe3\" stroke-width=\"3\"/>\n<path d=\"M129.8 32.7 A70 70 0 0 0 129.8 147.3\" fill=\"none\" stroke=\"#ff9ecf\" stroke-width=\"3\"/>\n<line x1=\"70\" y1=\"90\" x2=\"170\" y2=\"90\" stroke=\"#16213f\" stroke-width=\"3\"/>\n<circle cx=\"70\" cy=\"90\" r=\"4\" fill=\"#16213f\"/><circle cx=\"170\" cy=\"90\" r=\"4\" fill=\"#16213f\"/>\n<line x1=\"120\" y1=\"26\" x2=\"120\" y2=\"156\" stroke=\"#e0708c\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/>\n<circle cx=\"120\" cy=\"41\" r=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"139\" r=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><g font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\"><text x=\"56\" y=\"108\">A</text><text x=\"176\" y=\"108\">B</text>\n<text x=\"200\" y=\"50\">1. Abra o compasso mais</text><text x=\"200\" y=\"66\">que a metade de AB.</text>\n<text x=\"200\" y=\"88\">2. Arco com centro em A</text><text x=\"200\" y=\"104\">e outro com centro em B.</text>\n<text x=\"200\" y=\"126\">3. Ligue os 2 cruzamentos:</text><text x=\"200\" y=\"142\">é a mediatriz.</text></g>\n</svg>",
+  "pl08-mat-06-patio": "<svg viewBox=\"0 0 380 230\"><rect x=\"2\" y=\"2\" width=\"376\" height=\"226\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/>\n<line x1=\"30\" y1=\"24\" x2=\"30\" y2=\"200\" stroke=\"#16213f\" stroke-width=\"6\"/><line x1=\"30\" y1=\"200\" x2=\"360\" y2=\"200\" stroke=\"#16213f\" stroke-width=\"3\" stroke-dasharray=\"8 4\"/>\n<line x1=\"30\" y1=\"200\" x2=\"200\" y2=\"30\" stroke=\"#c9a8ff\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/>\n<line x1=\"170\" y1=\"24\" x2=\"170\" y2=\"196\" stroke=\"#e0708c\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/>\n<line x1=\"120\" y1=\"140\" x2=\"220\" y2=\"140\" stroke=\"#16213f\" stroke-width=\"1.5\"/>\n<line x1=\"120\" y1=\"140\" x2=\"170\" y2=\"60\" stroke=\"#94dbe3\" stroke-width=\"2\"/><line x1=\"220\" y1=\"140\" x2=\"170\" y2=\"60\" stroke=\"#94dbe3\" stroke-width=\"2\"/>\n<circle cx=\"120\" cy=\"140\" r=\"9\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"220\" cy=\"140\" r=\"9\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/>\n<polygon points=\"170,48 182,60 170,72 158,60\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/>\n<g font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\">\n<text x=\"102\" y=\"138\">A</text><text x=\"232\" y=\"138\">B</text><text x=\"186\" y=\"56\">tesouro</text>\n<text x=\"38\" y=\"40\">muro</text><text x=\"290\" y=\"194\">grade</text>\n<text x=\"176\" y=\"180\">mediatriz de AB</text><text x=\"70\" y=\"96\">bissetriz</text><text x=\"70\" y=\"110\">do canto</text>\n<text x=\"240\" y=\"80\">TA = TB</text><text x=\"240\" y=\"96\">dist. ao muro =</text><text x=\"240\" y=\"112\">dist. à grade</text>\n<text x=\"40\" y=\"220\">medidas do exemplo: veja o preparo</text>\n</g></svg>"
+ }
+}

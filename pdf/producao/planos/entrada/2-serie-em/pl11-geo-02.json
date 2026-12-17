@@ -1,0 +1,64 @@
+{
+ "id": "pl11-geo-02",
+ "serie": "2ª série EM",
+ "materia": "Geografia",
+ "titulo": "Júri simulado: a nova fazenda no Cerrado deve receber a licença?",
+ "bncc": [
+  "EM13CHS302",
+  "EM13CHS305"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Júri simulado",
+ "objetivos": [
+  "Analisar impactos econômicos e socioambientais de uma cadeia produtiva agropecuária no Cerrado",
+  "Aplicar regras do Código Florestal (Reserva Legal e Área de Preservação Permanente) a um caso concreto",
+  "Identificar o papel do órgão ambiental e do Ministério Público no licenciamento",
+  "Argumentar a partir de dados e ouvir posições diferentes antes de decidir"
+ ],
+ "materiais": [
+  "Planta da fazenda fictícia (desenho) projetada ou copiada no quadro",
+  "Cartões de papel (desenho), recortados",
+  "Folha com o resumo do caso, uma por grupo",
+  "Relógio ou celular para cronometrar",
+  "Quadro"
+ ],
+ "preparo": "Copie o resumo do caso: \"A Fazenda Boa Vereda, com 2.000 hectares numa área de Cerrado fora da Amazônia Legal, pediu licença para plantar soja em 1.550 hectares e irrigar parte da lavoura com água do riacho. Uma comunidade vizinha coleta pequi e usa o riacho há gerações. A prefeitura espera empregos e arrecadação.\" Diga que o caso é inventado para a aula, mas as regras do Código Florestal citadas são reais. Recorte os cartões e defina antes quem fica em cada papel, misturando alunos tímidos e falantes.",
+ "etapas": [
+  {
+   "nome": "O caso e as contas",
+   "min": 6,
+   "texto": "Leia o caso em voz alta e projete a planta. Faça as contas com a turma: pelo Código Florestal (Lei 12.651, de 2012), fora da Amazônia Legal a Reserva Legal é de 20% do imóvel, então 20% de 2.000 ha dá 400 ha. Para rios com menos de 10 m de largura, a Área de Preservação Permanente é uma faixa de 30 m em cada margem: 2 x 30 m x 3.000 m = 180.000 m², ou 18 ha. Somando soja, reserva, APP e sede, chegamos a 2.000 ha. Pergunte: a fazenda cumpre a lei no papel? Então o que ainda pode estar em disputa?",
+   "fig": "pl11-geo-02-mapa",
+   "legenda": "Planta esquemática da fazenda fictícia com as áreas em hectares e as contas da Reserva Legal e da APP."
+  },
+  {
+   "nome": "Preparação dos papéis",
+   "min": 12,
+   "texto": "Distribua os cartões. A acusação pede que a licença seja negada (perda de vegetação nativa, risco à água e à comunidade). A defesa pede aprovação (produção legal, renda, tecnologia de plantio). Cada testemunha prepara uma fala de 2 minutos com um fato e um pedido; a hidróloga, por exemplo, pode lembrar que o Cerrado guarda nascentes de grandes bacias e perguntar quanto de água a irrigação vai tirar do riacho na seca. Os jurados listam perguntas que gostariam de fazer. O juiz ou a juíza ensaia a ordem da sessão.",
+   "fig": "pl11-geo-02-papeis",
+   "legenda": "Cartões dos papéis: acusação, defesa, juiz, quatro testemunhas e jurados."
+  },
+  {
+   "nome": "Sessão do júri",
+   "min": 20,
+   "texto": "Siga esta ordem, cronometrando: acusação abre (3 min), defesa abre (3 min), quatro testemunhas falam (2 min cada, 8 min), jurados fazem perguntas a quem quiserem (3 min) e cada lado faz uma fala final (1 min e meio cada). Quem estiver no papel de juiz pede silêncio e corta quem passar do tempo. Durante a sessão, você anota no quadro os argumentos em duas colunas: econômicos e socioambientais."
+  },
+  {
+   "nome": "Votação e sentença",
+   "min": 6,
+   "texto": "Os jurados votam em uma de três sentenças: negar, aprovar como pedido ou aprovar com condições. Quem escolher condições precisa dizer quais, por exemplo: limite de retirada de água na estação seca, faixa de vegetação maior que a mínima junto à comunidade ou acesso garantido aos pequizeiros. Conte os votos no quadro e leia a sentença vencedora com as justificativas mais citadas."
+  },
+  {
+   "nome": "Do júri à realidade",
+   "min": 6,
+   "texto": "Saia do personagem e explique: no Brasil, o licenciamento costuma ser feito pelo órgão ambiental do estado, o IBAMA atua em casos de competência federal e o Ministério Público pode questionar uma licença na Justiça. Pergunte: para onde vai a soja de uma fazenda assim (ração animal, óleo, exportação) e quem ganha e quem perde em cada elo da cadeia? Feche lembrando que cumprir o mínimo da lei não encerra o debate sobre o uso do território."
+  }
+ ],
+ "avaliacao": "Use as anotações do quadro e a sentença dos jurados. Considere que o aluno atingiu o objetivo se, na fala ou na justificativa do voto, usou pelo menos um dado do caso (área, porcentagem ou regra da lei) e um impacto econômico ou socioambiental.",
+ "adaptacao": "Quem tem dificuldade de leitura recebe o caso lido em voz alta e um cartão de testemunha com frases de apoio para completar. Estudantes surdos podem apresentar a fala em Libras com intérprete ou por escrito no quadro. Em turma grande, crie dois júris paralelos com o mesmo caso e compare as sentenças no fim. Sem projetor, desenhe a planta no quadro com as medidas.",
+ "casa": "Escrever a sentença do júri em um parágrafo, como se fosse publicada no jornal da escola, citando a regra da Reserva Legal e um argumento de cada lado.",
+ "desenhos": {
+  "pl11-geo-02-mapa": "<svg viewBox=\"0 0 440 280\"><rect x=\"2\" y=\"2\" width=\"436\" height=\"276\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"220\" y=\"24\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Fazenda Boa Vereda (caso fictício): 2.000 ha</text><rect x=\"20\" y=\"38\" width=\"270\" height=\"200\" rx=\"10\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"155\" y=\"120\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Soja planejada</text><text x=\"155\" y=\"140\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\">1.550 ha</text><rect x=\"290\" y=\"38\" width=\"130\" height=\"160\" rx=\"10\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"355\" y=\"100\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Reserva</text><text x=\"355\" y=\"117\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Legal</text><text x=\"355\" y=\"136\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">400 ha (20%)</text><rect x=\"290\" y=\"198\" width=\"130\" height=\"40\" rx=\"10\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"355\" y=\"216\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">Sede e</text><text x=\"355\" y=\"231\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">estradas 32 ha</text><path d=\"M20 186 C 90 176 150 206 220 194 S 270 182 290 190\" fill=\"none\" stroke=\"#a8e0a0\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M20 186 C 90 176 150 206 220 194 S 270 182 290 190\" fill=\"none\" stroke=\"#94dbe3\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"30\" y=\"172\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">riacho de 6 m com APP de 30 m</text><text x=\"30\" y=\"228\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" font-weight=\"bold\">APP: 2 x 30 m x 3 km = 18 ha</text><text x=\"220\" y=\"262\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Contas: 1.550 + 400 + 18 + 32 = 2.000 ha</text></svg>",
+  "pl11-geo-02-papeis": "<svg viewBox=\"0 0 440 250\"><rect x=\"2\" y=\"2\" width=\"436\" height=\"246\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"220\" y=\"24\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Cartões de papel do júri</text><rect x=\"18\" y=\"38\" width=\"128\" height=\"56\" rx=\"8\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"82\" y=\"60\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Acusação</text><text x=\"82\" y=\"78\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">pede negar</text><rect x=\"156\" y=\"38\" width=\"128\" height=\"56\" rx=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"220\" y=\"60\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Defesa</text><text x=\"220\" y=\"78\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">pede aprovar</text><rect x=\"294\" y=\"38\" width=\"128\" height=\"56\" rx=\"8\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"358\" y=\"60\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Juiz(a)</text><text x=\"358\" y=\"78\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">controla o tempo</text><rect x=\"18\" y=\"104\" width=\"128\" height=\"56\" rx=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"82\" y=\"126\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Comunidade</text><text x=\"82\" y=\"144\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">das veredas</text><rect x=\"156\" y=\"104\" width=\"128\" height=\"56\" rx=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"220\" y=\"126\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Prefeitura</text><text x=\"220\" y=\"144\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">empregos e impostos</text><rect x=\"294\" y=\"104\" width=\"128\" height=\"56\" rx=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"358\" y=\"126\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Agrônoma</text><text x=\"358\" y=\"144\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">técnica de plantio</text><rect x=\"87\" y=\"170\" width=\"128\" height=\"56\" rx=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"151\" y=\"192\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Hidróloga</text><text x=\"151\" y=\"210\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">água do riacho</text><rect x=\"225\" y=\"170\" width=\"128\" height=\"56\" rx=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"289\" y=\"192\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Jurados</text><text x=\"289\" y=\"210\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">resto da turma</text><text x=\"220\" y=\"242\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">Verde: testemunhas (falam 2 min cada)</text></svg>"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "id": "pl06-mat-04",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "titulo": "Palitos e massinha: construindo prismas e pirâmides",
+ "bncc": [
+  "EF06MA17"
+ ],
+ "duracao": "100 min",
+ "dinamica": "Mão na massa",
+ "objetivos": [
+  "Construir prismas e pirâmides e identificar seus vértices, faces e arestas",
+  "Relacionar o número de vértices, faces e arestas ao polígono da base",
+  "Prever, sem construir, as contagens de sólidos com bases de muitos lados"
+ ],
+ "materiais": [
+  "Cerca de 30 palitos de dente ou de churrasco sem ponta (ou canudos cortados) por grupo",
+  "Massinha de modelar, que pode ser caseira (farinha, sal e água), para cerca de 20 bolinhas por grupo",
+  "Caixas e embalagens vazias de formatos variados",
+  "Cartolina para a tabela coletiva"
+ ],
+ "preparo": "Separe os kits de palitos e massinha por grupo. Traga 4 ou 5 embalagens com formato de prisma ou pirâmide (caixa de sapato, caixa de pasta de dente, caixa triangular). Escreva no quadro ou na cartolina a tabela com as colunas: base, sólido, V, F, A. Prepare papeizinhos de sorteio com as bases triangular, quadrangular, pentagonal e hexagonal.",
+ "etapas": [
+  {
+   "nome": "Caixas da nossa vida",
+   "min": 15,
+   "texto": "Mostre as embalagens e pergunte o que elas têm em comum e de diferente. Apresente os nomes: face (cada parte plana), aresta (o encontro de duas faces) e vértice (o ponto onde as arestas se encontram). Pegue a caixa de sapato e conte com a turma: 6 faces, 12 arestas, 8 vértices. Explique a diferença: o prisma tem duas bases iguais e paralelas ligadas por retângulos; a pirâmide tem uma base e todas as outras faces são triângulos que se encontram num ponto, o vértice de cima. Mostre o desenho e combine: na construção, bolinha de massinha é vértice e palito é aresta.",
+   "fig": "pl06-mat-04-solidos",
+   "legenda": "Modelos de palito e massinha: arestas tracejadas ficam escondidas atrás do sólido."
+  },
+  {
+   "nome": "Construção em grupos",
+   "min": 30,
+   "texto": "Cada grupo sorteia uma base e constrói dois sólidos com ela: um prisma e uma pirâmide. Passo a passo do prisma: monte o polígono da base no chão da carteira, monte outro igual, levante palitos verticais em cada vértice da primeira base e encaixe a segunda base por cima. Passo a passo da pirâmide: monte o polígono da base, espete um palito em cada vértice e junte todas as pontas numa única bolinha no alto. Circule ajudando: os palitos precisam entrar firmes na massinha e as bases do prisma devem ficar iguais. Grupos que terminarem antes constroem o sólido de outra base."
+  },
+  {
+   "nome": "Contar e registrar",
+   "min": 20,
+   "texto": "Cada grupo conta vértices (bolinhas), arestas (palitos) e faces (as janelas do modelo, incluindo as bases) dos seus sólidos. Peça que contem duas vezes, cada vez um aluno diferente. Um representante preenche a tabela coletiva. Resultados esperados: prismas de base com 3, 4, 5 e 6 lados têm (V, F, A) iguais a (6, 5, 9), (8, 6, 12), (10, 7, 15) e (12, 8, 18); pirâmides com essas bases têm (4, 4, 6), (5, 5, 8), (6, 6, 10) e (7, 7, 12). Se algum número não bater, o grupo reconta no modelo."
+  },
+  {
+   "nome": "Investigando o padrão",
+   "min": 20,
+   "texto": "Com a tabela completa, pergunte: se a base tem n lados, quantos vértices tem o prisma? As duplas descobrem que são 2 vezes n (os vértices das duas bases), as faces são n + 2 (os retângulos laterais mais as duas bases) e as arestas são 3 vezes n. Na pirâmide: vértices n + 1, faces n + 1 e arestas 2 vezes n. Teste as regras prevendo uma base de 8 lados: prisma com 16 vértices, 10 faces e 24 arestas; pirâmide com 9, 9 e 16. Curiosidade para os rápidos: em todos os sólidos da tabela, vértices mais faces menos arestas dá sempre 2 (essa relação tem o nome do matemático Euler)."
+  },
+  {
+   "nome": "Desafios de saída",
+   "min": 15,
+   "texto": "Cada aluno responde no caderno, sem construir: quantos palitos são necessários para um prisma cuja base tem 10 lados? (30). Uma pirâmide tem 12 arestas: qual é o polígono da base? (hexágono, porque 2 x 6 = 12). Um prisma tem 7 faces: quantos lados tem a base? (5, porque 5 + 2 = 7). Corrija em voz alta pedindo a justificativa de cada resposta. Os modelos podem ficar expostos na sala com uma etiqueta de V, F e A."
+  }
+ ],
+ "avaliacao": "Observe a construção (bases iguais no prisma, todas as arestas laterais da pirâmide indo ao mesmo vértice) e confira a tabela de cada grupo. Nos desafios de saída, o aluno deve acertar ao menos 2 das 3 perguntas com justificativa ligada ao número de lados da base.",
+ "adaptacao": "Estudantes com deficiência visual exploram os sólidos pelo tato, contando bolinhas e palitos; vale usar palitos de tamanhos diferentes para base e laterais. Quem tem dificuldade motora fina pode usar canudos e bolinhas maiores de massinha ou de papel amassado com fita. Sem massinha, use jujubas, bolinhas de isopor ou fita adesiva nas pontas. Em turma grande, reduza para um sólido por grupo e garanta todas as bases na tabela coletiva.",
+ "casa": "Encontrar em casa uma embalagem com forma de prisma ou pirâmide, contar seus vértices, faces e arestas e conferir se os números seguem as regras descobertas.",
+ "desenhos": {
+  "pl06-mat-04-solidos": "<svg viewBox=\"0 0 340 220\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"216\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"30,160 100,160 65,104\" fill=\"#94dbe3\" opacity=\"0.7\"/><line x1=\"30\" y1=\"160\" x2=\"100\" y2=\"160\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"160\" x2=\"65\" y2=\"104\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"65\" y1=\"104\" x2=\"30\" y2=\"160\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"160\" y1=\"136\" x2=\"125\" y2=\"80\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"90\" y1=\"136\" x2=\"160\" y2=\"136\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"90\" y1=\"136\" x2=\"125\" y2=\"80\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"30\" y1=\"160\" x2=\"90\" y2=\"136\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"100\" y1=\"160\" x2=\"160\" y2=\"136\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"65\" y1=\"104\" x2=\"125\" y2=\"80\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"30\" cy=\"160\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"160\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"65\" cy=\"104\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"136\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"136\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"125\" cy=\"80\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><polygon points=\"190,168 270,168 248,56\" fill=\"#f6c86e\" opacity=\"0.7\"/><polygon points=\"270,168 306,136 248,56\" fill=\"#f5b47c\" opacity=\"0.7\"/><line x1=\"190\" y1=\"168\" x2=\"270\" y2=\"168\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"270\" y1=\"168\" x2=\"306\" y2=\"136\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"306\" y1=\"136\" x2=\"226\" y2=\"136\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"226\" y1=\"136\" x2=\"190\" y2=\"168\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"190\" y1=\"168\" x2=\"248\" y2=\"56\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"270\" y1=\"168\" x2=\"248\" y2=\"56\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"306\" y1=\"136\" x2=\"248\" y2=\"56\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"226\" y1=\"136\" x2=\"248\" y2=\"56\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"190\" cy=\"168\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"270\" cy=\"168\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"306\" cy=\"136\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"226\" cy=\"136\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"248\" cy=\"56\" r=\"5\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"86\" y=\"190\" font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">prisma de base triangular</text><text x=\"86\" y=\"207\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">V = 6, F = 5, A = 9</text><text x=\"254\" y=\"190\" font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">pirâmide de base quadrada</text><text x=\"254\" y=\"207\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">V = 5, F = 5, A = 8</text><text x=\"170\" y=\"24\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">bolinha = vértice, palito = aresta</text></svg>"
+ }
+}

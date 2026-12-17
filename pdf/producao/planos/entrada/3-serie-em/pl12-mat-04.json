@@ -1,0 +1,60 @@
+{
+ "id": "pl12-mat-04",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "titulo": "Roda-gigante de papelão: modelando a altura com o cosseno",
+ "bncc": [
+  "EM13MAT306"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Mão na massa",
+ "objetivos": [
+  "Construir um modelo físico de roda-gigante e medir a altura de um assento em diferentes posições",
+  "Representar os dados em tabela e gráfico e reconhecer um fenômeno periódico",
+  "Relacionar o gráfico obtido com a função h(t) = 12 - 10 cos(2πt/8), interpretando período, amplitude e linha média"
+ ],
+ "materiais": [
+  "Papelão (caixa aberta), um por dupla",
+  "Disco de papel com 10 cm de raio (prato de papel ou recortado com compasso)",
+  "Colchete de pressão ou percevejo para o eixo",
+  "Régua, transferidor e lápis",
+  "Papel quadriculado",
+  "Desenho do modelo no quadro"
+ ],
+ "preparo": "Faça uma roda de exemplo antes da aula: no papelão, trace uma linha de chão e marque o eixo 12 cm acima dela; prenda o disco pelo centro com o colchete, de modo que gire. Com o transferidor, marque 8 assentos no disco, de 45 em 45 graus, e pinte um deles de vermelho. Na escala do modelo, 1 cm vale 1 m: a roda imaginária tem raio 10 m, eixo a 12 m e dá uma volta a cada 8 minutos, e o assento vermelho começa no ponto mais baixo. Separe os materiais por dupla.",
+ "etapas": [
+  {
+   "nome": "Uma volta, muitas alturas",
+   "min": 7,
+   "texto": "Desenhe a roda no quadro e pergunte: quem embarca no ponto mais baixo começa a que altura do chão? (12 - 10 = 2 m.) E no topo? (22 m.) Depois de 2 minutos, em que altura estará? Deixe as duplas chutarem. Pergunte se a altura sobe sempre na mesma velocidade. Muitos dirão que sim; anote para conferir com o modelo."
+  },
+  {
+   "nome": "Montagem do modelo",
+   "min": 13,
+   "texto": "As duplas montam a roda seguindo o seu exemplo: linha do chão, eixo a 12 cm, disco de 10 cm de raio preso pelo centro e 8 assentos marcados de 45 em 45 graus com o transferidor. Mostre como medir: gire o disco até o assento vermelho chegar à posição de cada minuto (1 minuto = 45 graus de giro) e meça com a régua a distância vertical do assento até a linha do chão. Confira se cada dupla marcou os ângulos corretamente antes de medir.",
+   "fig": "pl12-mat-04-roda",
+   "legenda": "Modelo da roda com 8 assentos e o gráfico da altura do assento vermelho em uma volta de 8 minutos."
+  },
+  {
+   "nome": "Medir e registrar",
+   "min": 12,
+   "texto": "Cada dupla mede a altura nos tempos 0, 1, 2, ..., 8 minutos e registra na tabela. Valores esperados, com pequena diferença de medição: 2; 4,9; 12; 19,1; 22; 19,1; 12; 4,9; 2. Depois marcam os pontos no papel quadriculado (tempo no eixo horizontal, altura no vertical) e ligam com uma curva suave. Pergunte: a altura sobe sempre na mesma velocidade? Entre 0 e 1 minuto sobe cerca de 2,9 m; entre 1 e 2 minutos sobe cerca de 7,1 m. Por quê?"
+  },
+  {
+   "nome": "Do papelão à função",
+   "min": 12,
+   "texto": "Apresente a função h(t) = 12 - 10 cos(2πt/8) e relacione cada número ao modelo: 12 é a altura do eixo (linha média), 10 é o raio (amplitude) e 8 é o tempo de uma volta (período). O sinal de menos aparece porque o assento começa embaixo. Calcule com a turma h(1) = 12 - 10 . cos(45°) = 12 - 10 . 0,707, cerca de 4,93 m, e compare com a medida da régua. Pergunte o que mudaria na fórmula se a roda tivesse raio 15 m ou levasse 10 minutos por volta."
+  },
+  {
+   "nome": "Outros ciclos",
+   "min": 6,
+   "texto": "Peça exemplos de outros fenômenos que se repetem: marés, batimentos do coração, fases da Lua, temperatura ao longo do dia, som de um diapasão. Conclua que funções seno e cosseno servem de modelo para fenômenos periódicos, com período, amplitude e linha média. Recolha a tabela e o gráfico das duplas."
+  }
+ ],
+ "avaliacao": "Recolha tabela e gráfico da dupla. Critérios: medidas próximas dos valores esperados (diferença de até meio centímetro), gráfico com eixos nomeados e curva com formato periódico, e uma frase que relacione 12, 10 e 8 do modelo aos termos linha média, amplitude e período.",
+ "adaptacao": "Para estudantes com deficiência visual, use um disco com assentos em relevo (bolinhas de cola seca) e régua com marcações táteis, com a dupla lendo as medidas em voz alta. Para dificuldade motora fina, entregue o disco já marcado e furado. Se faltar papelão, a roda pode ser desenhada com compasso no caderno e as alturas medidas no próprio desenho. Para estudantes que precisam de mais desafio, peça a função de uma roda que começa no ponto mais alto.",
+ "casa": "Escrever a função da altura de uma roda-gigante inventada (raio, altura do eixo e tempo de volta escolhidos pelo estudante) e calcular a altura do assento depois de um quarto de volta e de meia volta.",
+ "desenhos": {
+  "pl12-mat-04-roda": "<svg viewBox=\"0 0 400 256\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"252\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"200\" y=\"22\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Roda de raio 10 m, centro a 12 m do chão, volta em 8 min</text><line x1=\"14\" y1=\"194\" x2=\"160\" y2=\"194\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"92\" y1=\"110\" x2=\"62\" y2=\"194\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"92\" y1=\"110\" x2=\"122\" y2=\"194\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"92\" cy=\"110\" r=\"70\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"92\" cy=\"110\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"92\" y1=\"110\" x2=\"92.0\" y2=\"180.0\" stroke=\"#c9c2b4\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"92\" cy=\"180\" r=\"7\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"92\" y1=\"110\" x2=\"141.49747468305833\" y2=\"159.49747468305833\" stroke=\"#c9c2b4\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"141\" cy=\"159\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"92\" y1=\"110\" x2=\"162.0\" y2=\"110.0\" stroke=\"#c9c2b4\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"162\" cy=\"110\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"92\" y1=\"110\" x2=\"141.49747468305833\" y2=\"60.50252531694168\" stroke=\"#c9c2b4\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"141\" cy=\"61\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"92\" y1=\"110\" x2=\"92.00000000000001\" y2=\"40.0\" stroke=\"#c9c2b4\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"92\" cy=\"40\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"92\" y1=\"110\" x2=\"42.50252531694168\" y2=\"60.502525316941664\" stroke=\"#c9c2b4\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"43\" cy=\"61\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"92\" y1=\"110\" x2=\"22.0\" y2=\"109.99999999999999\" stroke=\"#c9c2b4\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"22\" cy=\"110\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"92\" y1=\"110\" x2=\"42.502525316941664\" y2=\"159.49747468305833\" stroke=\"#c9c2b4\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"43\" cy=\"159\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"52\" y=\"182\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">t = 0</text><line x1=\"54\" y1=\"178\" x2=\"82\" y2=\"180\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"82,180 75,183 75,176\" fill=\"#16213f\"/><text x=\"102\" y=\"102\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">eixo</text><line x1=\"204\" y1=\"194\" x2=\"390\" y2=\"194\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"204\" y1=\"194\" x2=\"204\" y2=\"34\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"180\" x2=\"384\" y2=\"180\" stroke=\"#c9c2b4\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"198\" y=\"184\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">2</text><line x1=\"200\" y1=\"110\" x2=\"384\" y2=\"110\" stroke=\"#c9c2b4\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"198\" y=\"114\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">12</text><line x1=\"200\" y1=\"40\" x2=\"384\" y2=\"40\" stroke=\"#c9c2b4\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><text x=\"198\" y=\"44\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">22</text><polyline points=\"204,180 209,179 214,175 220,168 225,159 230,149 236,137 241,124 246,110 251,96 256,83 262,71 267,61 272,52 278,45 283,41 288,40 293,41 298,45 304,52 309,61 314,71 320,83 325,96 330,110 335,124 340,137 346,149 351,159 356,168 362,175 367,179 372,180\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"3\"/><circle cx=\"204\" cy=\"180\" r=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"204\" y=\"210\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">0</text><circle cx=\"225\" cy=\"159\" r=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"225\" y=\"210\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">1</text><circle cx=\"246\" cy=\"110\" r=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"246\" y=\"210\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">2</text><circle cx=\"267\" cy=\"61\" r=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"267\" y=\"210\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">3</text><circle cx=\"288\" cy=\"40\" r=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"288\" y=\"210\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">4</text><circle cx=\"309\" cy=\"61\" r=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"309\" y=\"210\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">5</text><circle cx=\"330\" cy=\"110\" r=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"330\" y=\"210\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">6</text><circle cx=\"351\" cy=\"159\" r=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"351\" y=\"210\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">7</text><circle cx=\"372\" cy=\"180\" r=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"372\" y=\"210\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">8</text><text x=\"294\" y=\"226\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">tempo (min), altura (m)</text><text x=\"212\" y=\"64\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">altura</text><text x=\"286\" y=\"244\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">h(t) = 12 - 10 cos(2πt/8)</text></svg>"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "id": "pl06-mat-06",
+ "serie": "6º ano",
+ "materia": "Matemática",
+ "titulo": "Corrida de cavalos com dois dados: quem tem mais chance?",
+ "bncc": [
+  "EF06MA30"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Jogo",
+ "objetivos": [
+  "Listar todos os resultados possíveis da soma de dois dados",
+  "Calcular a probabilidade de um evento e expressá-la em fração, decimal e porcentagem",
+  "Comparar a probabilidade calculada com a frequência obtida em muitas jogadas"
+ ],
+ "materiais": [
+  "2 dados por grupo",
+  "Pista da corrida desenhada numa folha: 12 raias numeradas de 1 a 12, cada uma com 6 casas",
+  "12 tampinhas ou feijões por grupo (os cavalos)",
+  "Folha de contagem com as somas de 2 a 12"
+ ],
+ "preparo": "Desenhe uma pista por grupo de 4 alunos (ou peça que cada grupo desenhe no início da aula). Prepare no quadro a tabela de somas vazia, com o 1º dado nas linhas e o 2º dado nas colunas, e uma tabela coletiva para juntar as contagens de todos os grupos.",
+ "etapas": [
+  {
+   "nome": "Façam suas apostas",
+   "min": 7,
+   "texto": "Explique o jogo: cada grupo tem 12 cavalos, numerados de 1 a 12, um em cada raia. Na sua vez, o jogador lança os dois dados e avança uma casa o cavalo cujo número é a soma. Vence o primeiro cavalo a cruzar as 6 casas. Antes de começar, cada aluno escolhe e anota em qual cavalo aposta e por quê. Não corrija ninguém agora: a pergunta \"o cavalo 1 tem chance?\" vai ficar para depois."
+  },
+  {
+   "nome": "Primeira corrida",
+   "min": 12,
+   "texto": "Os grupos jogam. Um aluno é o anotador: a cada lançamento, faz um tracinho na folha de contagem ao lado da soma que saiu. Se uma corrida terminar cedo, o grupo começa outra, sempre continuando a contagem. Circule perguntando: qual cavalo está na frente? Algum ainda não saiu do lugar? Ao final, cada grupo anuncia o vencedor e o total de lançamentos que fez."
+  },
+  {
+   "nome": "Por que o 7 corre tanto?",
+   "min": 12,
+   "texto": "Complete com a turma a tabela de somas no quadro: são 6 resultados no 1º dado vezes 6 no 2º, 36 resultados igualmente possíveis. Peça que contem quantas vezes aparece cada soma. A soma 7 aparece 6 vezes (1 e 6, 2 e 5, 3 e 4, 4 e 3, 5 e 2, 6 e 1), então a probabilidade é 6 em 36, ou 1/6, cerca de 0,17 ou 17%. A soma 2 só aparece uma vez: 1/36, cerca de 3%. E a soma 1? Não aparece nenhuma vez: probabilidade zero, o cavalo 1 nunca sai do lugar, é um evento impossível. Peça que os alunos revejam suas apostas.",
+   "fig": "pl06-mat-06-somas",
+   "legenda": "As 36 somas possíveis de dois dados: o 7 aparece 6 vezes; o 2 e o 12, uma vez cada."
+  },
+  {
+   "nome": "A teoria e a prática",
+   "min": 12,
+   "texto": "Junte as contagens dos grupos na tabela coletiva e some o total de lançamentos da turma. Calcule a fração de vezes em que saiu 7 e compare com 1/6. Por exemplo, se a turma fez 180 lançamentos, a teoria prevê cerca de 30 setes (180 dividido por 6); se saíram 27 ou 33, o resultado está próximo. Pergunte: por que um grupo sozinho, com poucos lançamentos, pode ter visto o 9 ganhar? Leve a turma a concluir que, quanto mais vezes se repete o experimento, mais a frequência se aproxima da probabilidade calculada."
+  },
+  {
+   "nome": "Certo, provável ou impossível",
+   "min": 7,
+   "texto": "Feche com perguntas rápidas: qual é a probabilidade de a soma ser menor que 13? (36/36, evento certo). E de ser 1? (zero, impossível). Se eu lançar os dados 36 vezes, sai exatamente 6 vezes o 7? (não necessariamente, a probabilidade indica o que tende a acontecer). Cada aluno registra no caderno a probabilidade das somas 2, 7 e 12 em fração, decimal e porcentagem."
+  }
+ ],
+ "avaliacao": "Recolha as folhas de contagem dos grupos e o registro individual. Critérios: a tabela de 36 resultados completa, a probabilidade da soma 7 escrita como 6/36 ou 1/6 e em porcentagem aproximada (cerca de 17%), a soma 1 reconhecida como impossível e uma frase que compare a frequência da turma com a probabilidade calculada.",
+ "adaptacao": "Para estudantes com deficiência visual, use dados com pontos em relevo (ou cole bolinhas de massinha) e uma pista com casas marcadas por tachinhas. Quem tem dificuldade com frações pode trabalhar a ideia de \"6 em cada 36\" com 36 tampinhas, separando as que dão 7. Em turma grande, use grupos de 5 com rodízio de anotador. Sem dados, faça dados de papel com a planificação do cubo.",
+ "casa": "Jogar 30 vezes dois dados (ou um aplicativo de dados) com alguém da família, contar quantas vezes saiu soma 7 e comparar com o esperado (cerca de 5 vezes).",
+ "desenhos": {
+  "pl06-mat-06-somas": "<svg viewBox=\"0 0 340 226\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"222\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"88\" y=\"42\" width=\"32\" height=\"20\" rx=\"5\" fill=\"#94dbe3\"/><rect x=\"268\" y=\"42\" width=\"32\" height=\"20\" rx=\"5\" fill=\"#ff9ecf\"/><rect x=\"232\" y=\"66\" width=\"32\" height=\"20\" rx=\"5\" fill=\"#ff9ecf\"/><rect x=\"196\" y=\"90\" width=\"32\" height=\"20\" rx=\"5\" fill=\"#ff9ecf\"/><rect x=\"160\" y=\"114\" width=\"32\" height=\"20\" rx=\"5\" fill=\"#ff9ecf\"/><rect x=\"124\" y=\"138\" width=\"32\" height=\"20\" rx=\"5\" fill=\"#ff9ecf\"/><rect x=\"88\" y=\"162\" width=\"32\" height=\"20\" rx=\"5\" fill=\"#ff9ecf\"/><rect x=\"268\" y=\"162\" width=\"32\" height=\"20\" rx=\"5\" fill=\"#94dbe3\"/><path d=\"M86 40h216M86 64h216M86 88h216M86 112h216M86 136h216M86 160h216M86 184h216M86 40v144M122 40v144M158 40v144M194 40v144M230 40v144M266 40v144M302 40v144\" stroke=\"#16213f\" stroke-width=\"2\" fill=\"none\"/><g font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\"><text x=\"104\" y=\"56\">2</text><text x=\"140\" y=\"56\">3</text><text x=\"176\" y=\"56\">4</text><text x=\"212\" y=\"56\">5</text><text x=\"248\" y=\"56\">6</text><text x=\"284\" y=\"56\">7</text><text x=\"104\" y=\"80\">3</text><text x=\"140\" y=\"80\">4</text><text x=\"176\" y=\"80\">5</text><text x=\"212\" y=\"80\">6</text><text x=\"248\" y=\"80\">7</text><text x=\"284\" y=\"80\">8</text><text x=\"104\" y=\"104\">4</text><text x=\"140\" y=\"104\">5</text><text x=\"176\" y=\"104\">6</text><text x=\"212\" y=\"104\">7</text><text x=\"248\" y=\"104\">8</text><text x=\"284\" y=\"104\">9</text><text x=\"104\" y=\"128\">5</text><text x=\"140\" y=\"128\">6</text><text x=\"176\" y=\"128\">7</text><text x=\"212\" y=\"128\">8</text><text x=\"248\" y=\"128\">9</text><text x=\"284\" y=\"128\">10</text><text x=\"104\" y=\"152\">6</text><text x=\"140\" y=\"152\">7</text><text x=\"176\" y=\"152\">8</text><text x=\"212\" y=\"152\">9</text><text x=\"248\" y=\"152\">10</text><text x=\"284\" y=\"152\">11</text><text x=\"104\" y=\"176\">7</text><text x=\"140\" y=\"176\">8</text><text x=\"176\" y=\"176\">9</text><text x=\"212\" y=\"176\">10</text><text x=\"248\" y=\"176\">11</text><text x=\"284\" y=\"176\">12</text></g><g font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\"><text x=\"104\" y=\"32\">1</text><text x=\"140\" y=\"32\">2</text><text x=\"176\" y=\"32\">3</text><text x=\"212\" y=\"32\">4</text><text x=\"248\" y=\"32\">5</text><text x=\"284\" y=\"32\">6</text><text x=\"74\" y=\"56\">1</text><text x=\"74\" y=\"80\">2</text><text x=\"74\" y=\"104\">3</text><text x=\"74\" y=\"128\">4</text><text x=\"74\" y=\"152\">5</text><text x=\"74\" y=\"176\">6</text></g><text x=\"194\" y=\"16\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">2º dado</text><text x=\"40\" y=\"118\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">1º</text><text x=\"40\" y=\"132\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">dado</text><rect x=\"24\" y=\"196\" width=\"16\" height=\"14\" rx=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"46\" y=\"208\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\">soma 7: 6 de 36</text><rect x=\"164\" y=\"196\" width=\"16\" height=\"14\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"186\" y=\"208\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\">2 e 12: 1 de 36 cada</text></svg>"
+ }
+}

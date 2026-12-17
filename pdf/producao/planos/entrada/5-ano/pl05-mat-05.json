@@ -1,0 +1,62 @@
+{
+ "id": "pl05-mat-05",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "titulo": "Feira da proporção: receita, quitanda, mapa e partilha em estações",
+ "bncc": [
+  "EF05MA12",
+  "EF05MA13",
+  "EF05MA08"
+ ],
+ "duracao": "100 min",
+ "dinamica": "Estações",
+ "objetivos": [
+  "Resolver problemas de proporcionalidade direta: quantidade e preço, ingredientes de receita e escala de mapa",
+  "Multiplicar e dividir números decimais por números naturais em situações de compra",
+  "Repartir uma quantidade em duas partes desiguais (uma o dobro ou o triplo da outra) e relacionar cada parte com o todo",
+  "Registrar os resultados em tabelas e explicar as estratégias usadas"
+ ],
+ "materiais": [
+  "4 cartazes de estação com as tarefas (texto nas etapas)",
+  "Cédulas e moedas de brinquedo ou recortadas em papel",
+  "30 tampinhas por grupo para a partilha",
+  "Uma régua por grupo e um mapa simples da escola desenhado pela professora",
+  "Fichas de registro por grupo"
+ ],
+ "preparo": "Monte 4 estações com cartaz e material: 1 Receita, 2 Quitanda, 3 Partilha, 4 Mapa da escola. Para a estação 4, desenhe numa folha um mapa simples da escola em que 1 cm represente 5 m, com a quadra medindo 4 cm e o pátio 6 cm. Copie a ficha de registro com um quadro para cada estação. Forme 4 grupos e combine o sinal de troca a cada 15 minutos.",
+ "etapas": [
+  {
+   "nome": "O bolo da festa",
+   "min": 10,
+   "texto": "Escreva no quadro uma receita de exemplo: bolo simples que rende 8 pedaços, com 2 xícaras de farinha, 1 xícara de açúcar, 3 ovos, 1 xícara de leite e 1 colher de fermento. Pergunte: e se a turma toda (uns 24 estudantes) quiser um pedaço? Deixe a turma perceber que é preciso multiplicar tudo por 3. Chame a ideia pelo nome: quando uma quantidade dobra e a outra dobra junto, elas são diretamente proporcionais. Pergunte: o tempo de forno também triplica? Isso mostra que nem tudo na vida é proporcional."
+  },
+  {
+   "nome": "Combinados das estações",
+   "min": 5,
+   "texto": "Mostre os 4 cartazes e explique: cada grupo fica 15 minutos em cada estação, resolve as tarefas na ficha e deixa a mesa arrumada para o próximo. Quem terminar antes cria um problema parecido para o grupo seguinte resolver. Defina um relator por grupo, que muda a cada estação."
+  },
+  {
+   "nome": "Rodízio das quatro estações",
+   "min": 60,
+   "texto": "Estação 1, Receita: calcular os ingredientes do bolo para 16 pedaços (4 xícaras de farinha, 2 de açúcar, 6 ovos, 2 de leite, 2 colheres de fermento) e para 4 pedaços (1 xícara de farinha, meia de açúcar, 1,5 ovo, meia de leite, meia colher de fermento) e discutir o que fazer com 1,5 ovo. Estação 2, Quitanda: o quilo de tomate custa R$ 4,50; completar a tabela para 2, 3 e 5 kg (R$ 9,00, R$ 13,50 e R$ 22,50) pagando com o dinheiro de papel; descobrir quanto custa cada ovo se a bandeja com 12 custa R$ 9,60 (R$ 0,80) e cada abacaxi se 3 custam R$ 10,50 (R$ 3,50). Estação 3, Partilha: dividir 30 tampinhas entre Lia e Davi de modo que Davi fique com o dobro (10 e 20) e repartir R$ 24,00 entre dois irmãos, um com o triplo do outro (R$ 6,00 e R$ 18,00). Estação 4, Mapa: medir com a régua a quadra e o pátio no mapa e calcular os tamanhos reais (4 cm são 20 m; 6 cm são 30 m). Circule pedindo que expliquem a estratégia: dobraram? fizeram metade? dividiram em partes iguais?"
+  },
+  {
+   "nome": "Feira das respostas",
+   "min": 20,
+   "texto": "Cada relator apresenta a estação em que o grupo terminou, e a turma confere. Use o desenho para sistematizar dois pontos. Na tabela da quitanda, se o peso multiplica por 2, 3 ou 5, o preço multiplica pelo mesmo número. Na partilha, o dobro significa dividir o total em 3 partes iguais: Lia fica com 1 parte e Davi com 2; Lia tem 1/3 das figurinhas e Davi 2/3, e a razão entre as partes é de 1 para 2. Pergunte: e se Davi ficasse com o triplo? Em quantas partes dividiríamos? (em 4 partes iguais, e cada parte seria 7,5, o que não dá com figurinhas inteiras, e por isso vale escolher outro total, como 32: 8 e 24.)",
+   "fig": "pl05-mat-05-feira",
+   "legenda": "Tabela de preços proporcionais da quitanda e a partilha de 30 figurinhas em que Davi fica com o dobro de Lia."
+  },
+  {
+   "nome": "Bilhete de saída",
+   "min": 5,
+   "texto": "Cada estudante responde num papel: um pacote de arroz custa R$ 6,25; quanto custam 4 pacotes? (R$ 25,00) E escreve uma frase explicando como pensou. Recolha para ver quem ainda precisa de apoio com decimais."
+  }
+ ],
+ "avaliacao": "Ficha de registro do grupo com as quatro estações (critério: pelo menos 3 estações completas e corretas) e bilhete de saída individual com o cálculo de 4 × 6,25 e a explicação da estratégia.",
+ "adaptacao": "Estudantes com discalculia podem usar calculadora na estação 2 e tampinhas na estação 3 para repartir uma a uma. Para baixa visão, cartazes com números grandes e régua com marcações destacadas. Turma grande: duplique as estações (8 mesas, dois grupos fazendo a mesma tarefa ao mesmo tempo).",
+ "casa": "Escolher uma receita da família ou de um livro e reescrevê-la para o dobro de pessoas, conferindo com alguém de casa se as quantidades fazem sentido.",
+ "desenhos": {
+  "pl05-mat-05-feira": "<svg viewBox=\"0 0 340 200\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"196\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/> <g font-family=\"Arial\" fill=\"#16213f\" font-size=\"12\"><text x=\"14\" y=\"26\" font-size=\"13\" font-weight=\"bold\">Quitanda: tomate</text><rect x=\"14\" y=\"45\" width=\"64\" height=\"24\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"82\" y=\"45\" width=\"80\" height=\"24\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"46\" y=\"62\" text-anchor=\"middle\">1 kg</text><text x=\"122\" y=\"62\" text-anchor=\"middle\">R$ 4,50</text><rect x=\"14\" y=\"73\" width=\"64\" height=\"24\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"82\" y=\"73\" width=\"80\" height=\"24\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"46\" y=\"90\" text-anchor=\"middle\">2 kg</text><text x=\"122\" y=\"90\" text-anchor=\"middle\">R$ 9,00</text><rect x=\"14\" y=\"101\" width=\"64\" height=\"24\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"82\" y=\"101\" width=\"80\" height=\"24\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"46\" y=\"118\" text-anchor=\"middle\">3 kg</text><text x=\"122\" y=\"118\" text-anchor=\"middle\">R$ 13,50</text><rect x=\"14\" y=\"129\" width=\"64\" height=\"24\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"82\" y=\"129\" width=\"80\" height=\"24\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"46\" y=\"146\" text-anchor=\"middle\">5 kg</text><text x=\"122\" y=\"146\" text-anchor=\"middle\">R$ 22,50</text> <g font-size=\"11\" fill=\"#e0708c\" font-weight=\"bold\"><text x=\"166\" y=\"90\">×2</text><text x=\"166\" y=\"118\">×3</text><text x=\"166\" y=\"146\">×5</text></g><text x=\"14\" y=\"176\" font-size=\"11\">Multiplica o peso,</text><text x=\"14\" y=\"190\" font-size=\"11\">multiplica o preço.</text> <text x=\"196\" y=\"26\" font-size=\"13\" font-weight=\"bold\">Partilha: 30 figurinhas</text><text x=\"196\" y=\"44\" font-size=\"12\">Davi fica com o dobro</text><text x=\"196\" y=\"60\" font-size=\"12\">do que Lia.</text><rect x=\"196\" y=\"80\" width=\"44\" height=\"30\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"218\" y=\"100\" text-anchor=\"middle\" font-weight=\"bold\">10</text><rect x=\"240\" y=\"80\" width=\"44\" height=\"30\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"262\" y=\"100\" text-anchor=\"middle\" font-weight=\"bold\">10</text><rect x=\"284\" y=\"80\" width=\"44\" height=\"30\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"306\" y=\"100\" text-anchor=\"middle\" font-weight=\"bold\">10</text> <path d=\"M196 118 v8 h44 v-8 M244 118 v8 h84 v-8\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"218\" y=\"142\" text-anchor=\"middle\" font-weight=\"bold\">Lia 10</text><text x=\"286\" y=\"142\" text-anchor=\"middle\" font-weight=\"bold\">Davi 20</text> <text x=\"196\" y=\"170\" font-size=\"11\">3 partes iguais: 30 ÷ 3 = 10</text><text x=\"196\" y=\"186\" font-size=\"11\">Lia tem 1/3; Davi tem 2/3.</text></g></svg>"
+ }
+}

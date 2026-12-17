@@ -1,0 +1,60 @@
+{
+ "id": "pl01-mat-04",
+ "serie": "1º ano",
+ "materia": "Matemática",
+ "titulo": "Investigadores de formas: sólidos da sucata e os carimbos que eles deixam",
+ "bncc": [
+  "EF01MA13",
+  "EF01MA14"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Investigação",
+ "objetivos": [
+  "Relacionar cones, cilindros, esferas e blocos retangulares a objetos do dia a dia",
+  "Identificar círculo, quadrado, retângulo e triângulo no contorno das faces dos sólidos",
+  "Descrever propriedades simples, como rolar ou não rolar"
+ ],
+ "materiais": [
+  "Sucatas limpas: caixas de remédio e de leite, latas sem rebarba, rolos de papel, chapéu de aniversário ou casquinha de papel, bolas",
+  "Tinta guache em pratinhos ou almofada de carimbo",
+  "Folhas de papel A4 ou kraft",
+  "Uma rampa (tábua ou livro grande inclinado)",
+  "Ficha de investigação por grupo"
+ ],
+ "preparo": "Lave e seque as sucatas e organize um kit por grupo com pelo menos um bloco retangular (caixa), um cilindro (lata ou rolo), um cone (chapéu de festa) e uma esfera (bola). Se tiver uma caixa em forma de pirâmide, inclua para aparecer o triângulo. Coloque tinta em pratinhos rasos e cubra as mesas com jornal. Prepare a ficha com quatro colunas: OBJETO, ROLA?, CARIMBO, NOME DO CARIMBO.",
+ "etapas": [
+  {
+   "nome": "A caixa misteriosa",
+   "min": 8,
+   "texto": "Coloque os objetos dentro de uma sacola. Uma criança por vez coloca a mão, sem olhar, e descreve o que sente: 'É redondo, tem uma ponta, é liso...'. A turma tenta adivinhar o objeto. Quando ele sai, mostre o nome do sólido geométrico parecido com ele: a lata se parece com um CILINDRO, o chapéu com um CONE, a bola com uma ESFERA, a caixa com um BLOCO RETANGULAR."
+  },
+  {
+   "nome": "Teste da rampa",
+   "min": 10,
+   "texto": "Cada grupo leva os seus objetos até a rampa e testa: rola, desliza ou fica parado? Registram na ficha com um sinal combinado. Faça as perguntas de investigador: 'Por que a bola rola de qualquer jeito e a lata só rola deitada? E o chapéu, rola em linha reta ou faz uma curva?'. Leve a turma a perceber que quem tem parte arredondada rola, e quem só tem partes retas e planas desliza ou para."
+  },
+  {
+   "nome": "Laboratório de carimbos",
+   "min": 17,
+   "texto": "Os grupos molham, uma de cada vez, as faces dos objetos na tinta e carimbam no papel. A caixa deixa retângulos (e às vezes quadrados), a base da lata deixa um círculo, a base do chapéu também deixa um círculo e a bola deixa só um pontinho ou uma mancha pequena, porque não tem parte reta. Se houver pirâmide, ela deixa triângulos. Ao lado de cada carimbo, o grupo escreve (ou cola a palavra pronta) o nome da figura plana: CÍRCULO, QUADRADO, RETÂNGULO, TRIÂNGULO.",
+   "fig": "pl01-mat-04-carimbos",
+   "legenda": "Os quatro sólidos da investigação e o carimbo da face que encosta no papel. A esfera não tem face plana e deixa só um pontinho."
+  },
+  {
+   "nome": "Apresentação das descobertas",
+   "min": 10,
+   "texto": "Os grupos penduram as folhas de carimbo no varal ou na parede. A professora faz perguntas para a turma comparar: 'Que objetos deixaram o mesmo carimbo?' (a lata e o chapéu deixaram círculo). 'Qual objeto deixou carimbos de dois tamanhos diferentes?' (a caixa, se as faces forem diferentes). 'Por que a bola quase não carimbou?'. Anote no quadro as conclusões ditadas pela turma."
+  },
+  {
+   "nome": "Caça na sala",
+   "min": 5,
+   "texto": "Para encerrar, dê 2 minutos para cada criança encontrar, na sala, um objeto parecido com um dos sólidos (lixeira cilíndrica, armário em bloco, globo em esfera) e apontar, dizendo o nome. Termine perguntando qual figura plana aparece mais vezes na sala."
+  }
+ ],
+ "avaliacao": "Observe a ficha de investigação: cada objeto ligado ao sólido certo e o carimbo nomeado corretamente. Na caça na sala, registre quem relaciona sozinho um objeto a um sólido e nomeia a figura plana de uma face.",
+ "adaptacao": "Estudantes cegos exploram os sólidos pelo tato e fazem carimbos em massinha, que deixam o contorno em baixo relevo. Crianças com dificuldade motora podem carimbar com o objeto preso em um pregador ou com ajuda do colega. Sem tinta, contorne a face com lápis sobre o papel.",
+ "casa": "Encontrar em casa um objeto parecido com um cilindro e um parecido com um bloco retangular, contornar a base de cada um no caderno e escrever o nome da figura que apareceu.",
+ "desenhos": {
+  "pl01-mat-04-carimbos": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 248\"><rect x=\"2\" y=\"2\" width=\"476\" height=\"244\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M26 46 l14 -14 h54 l-14 14 z\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M80 46 l14 -14 v44 l-14 14 z\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"26\" y=\"46\" width=\"54\" height=\"44\" rx=\"2\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><path d=\"M154 34 v52 a26 9 0 0 0 52 0 v-52\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"180\" cy=\"34\" rx=\"26\" ry=\"9\" fill=\"#d6f2f5\" stroke=\"#16213f\" stroke-width=\"2.5\"/><path d=\"M300 22 L272 86 a28 9 0 0 0 56 0 z\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"420\" cy=\"58\" r=\"32\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2.5\"/><ellipse cx=\"420\" cy=\"58\" rx=\"32\" ry=\"9\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"60\" y=\"118\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">BLOCO</text><path d=\"M60 126 v16 m-6 -6 l6 6 l6 -6\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"180\" y=\"118\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">CILINDRO</text><path d=\"M180 126 v16 m-6 -6 l6 6 l6 -6\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"300\" y=\"118\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">CONE</text><path d=\"M300 126 v16 m-6 -6 l6 6 l6 -6\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"420\" y=\"118\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">ESFERA</text><path d=\"M420 126 v16 m-6 -6 l6 6 l6 -6\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"20\" y=\"152\" width=\"52\" height=\"36\" rx=\"2\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><rect x=\"84\" y=\"156\" width=\"28\" height=\"28\" rx=\"2\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2.5\"/><circle cx=\"180\" cy=\"172\" r=\"18\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2.5\"/><circle cx=\"300\" cy=\"172\" r=\"18\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2.5\"/><circle cx=\"420\" cy=\"172\" r=\"3\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><text x=\"40\" y=\"212\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">retângulo</text><text x=\"100\" y=\"212\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">quadrado</text><text x=\"180\" y=\"212\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">círculo</text><text x=\"300\" y=\"212\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">círculo</text><text x=\"420\" y=\"212\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">só um pontinho</text><text x=\"240\" y=\"234\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">O CARIMBO DA FACE QUE ENCOSTA NO PAPEL</text></svg>"
+ }
+}

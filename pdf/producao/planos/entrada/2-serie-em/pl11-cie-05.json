@@ -1,0 +1,59 @@
+{
+ "id": "pl11-cie-05",
+ "serie": "2ª série EM",
+ "materia": "Ciências",
+ "titulo": "Biologia: jogo da epidemia e a força da cobertura vacinal",
+ "bncc": [
+  "EM13CNT310",
+  "EM13CNT205"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Jogo",
+ "objetivos": [
+  "Simular a transmissão de uma doença contagiosa em populações com diferentes coberturas vacinais",
+  "Explicar o conceito de imunidade coletiva (proteção indireta de quem não pode se vacinar)",
+  "Interpretar resultados de simulações levando em conta o acaso e a incerteza"
+ ],
+ "materiais": [
+  "30 cartões pequenos dobrados (ou um por aluno), alguns marcados com V",
+  "Um dado comum",
+  "Quadro para registrar as rodadas",
+  "Fita crepe para marcar quem adoeceu"
+ ],
+ "preparo": "Faça dois jogos de cartões para o número de alunos da turma: no primeiro, cerca de 20% marcados com V (vacinado) e o resto em branco; no segundo, cerca de 90% com V. Desenhe no quadro uma tabela com rodada, novos casos e total de casos, uma para cada jogo. Combine a regra do contato: em cada rodada, cada pessoa doente lança o dado e \"encosta no ombro\" de 2 colegas indicados pela professora com base no dado (por exemplo, o número sorteado indica a fileira).",
+ "etapas": [
+  {
+   "nome": "Por que vacinar quem não está doente?",
+   "min": 6,
+   "texto": "Pergunte: \"Se eu estou vacinado, por que me importa que meu vizinho se vacine?\". Ouça as respostas sem corrigir. Explique que a aula vai usar um jogo para testar essa pergunta. Deixe claro que é uma simulação simplificada: a doença do jogo é inventada e a regra de contágio também, mas a lógica é a mesma das doenças contagiosas reais."
+  },
+  {
+   "nome": "Rodada com 20% de cobertura",
+   "min": 14,
+   "texto": "Distribua os cartões do primeiro jogo, sem que ninguém mostre o seu. A professora escolhe o primeiro doente entre os cartões em branco. Em cada rodada, cada doente lança o dado para escolher 2 colegas; quem é tocado abre o cartão: se tiver V, não adoece; se estiver em branco, adoece e recebe uma tira de fita crepe no braço. Faça 4 rodadas e registre no quadro os novos casos de cada rodada. Os alunos percebem que o número de doentes cresce depressa."
+  },
+  {
+   "nome": "Rodada com 90% de cobertura",
+   "min": 12,
+   "texto": "Recolha os cartões e distribua o segundo jogo, repetindo as mesmas regras. Na maioria das vezes, a cadeia de transmissão para logo, porque quase todo contato encontra alguém vacinado. Registre os resultados ao lado do primeiro jogo e mostre o desenho com um resultado de exemplo. Chame atenção para os alunos sem V que não adoeceram no segundo jogo: eles ficaram protegidos porque as pessoas em volta estavam vacinadas.",
+   "fig": "pl11-cie-05-turmas",
+   "legenda": "Exemplo de resultado do jogo com 20% e com 90% de vacinados na mesma turma."
+  },
+  {
+   "nome": "Do jogo para o mundo",
+   "min": 13,
+   "texto": "Apresente o termo imunidade coletiva (ou de rebanho): quando uma parte grande da população está imune, a doença não consegue circular e protege também quem não pode tomar a vacina, como bebês muito novos e pessoas com algumas doenças. Comente que, para o sarampo, que é muito contagioso, a meta de cobertura vacinal usada pelas autoridades de saúde é de 95%. Discuta os limites da simulação: o acaso do dado (se o jogo fosse repetido, os números mudariam), o fato de que nenhuma vacina protege 100% e que na vida real as pessoas têm muito mais contatos."
+  },
+  {
+   "nome": "Resposta à pergunta inicial",
+   "min": 5,
+   "texto": "Cada aluno responde por escrito, em até 5 linhas, a pergunta do início usando os números do jogo da turma e o termo imunidade coletiva. Recolha."
+  }
+ ],
+ "avaliacao": "Na resposta escrita, considere alcançado quando o aluno compara os dois jogos com números, explica a proteção indireta de quem não foi vacinado e reconhece que o resultado de uma simulação varia com o acaso.",
+ "adaptacao": "Estudantes com deficiência visual recebem cartões com marca em relevo (um furo ou um pedaço de fita) e o resultado é dito em voz alta. Quem tem restrição de toque pode participar apontando os colegas em vez de encostar. Turmas pequenas podem jogar duas vezes cada cobertura e comparar a variação dos resultados.",
+ "casa": "Conferir com a família a caderneta de vacinação (sem fotografar nem divulgar) e anotar uma vacina que tomou na adolescência e para que doença ela serve.",
+ "desenhos": {
+  "pl11-cie-05-turmas": "<svg viewBox=\"0 0 500 314\"><rect x=\"2\" y=\"2\" width=\"496\" height=\"310\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"250\" y=\"22\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Mesma turma, mesma doença, coberturas diferentes</text><rect x=\"16\" y=\"36\" width=\"224\" height=\"220\" rx=\"12\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"128\" y=\"56\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Cobertura de 20%</text><text x=\"128\" y=\"72\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">6 vacinados: 17 adoeceram</text><g stroke=\"#16213f\" stroke-width=\"2\"><circle cx=\"48\" cy=\"96\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"80\" cy=\"96\" r=\"11\" fill=\"#e0708c\"/><circle cx=\"112\" cy=\"96\" r=\"11\" fill=\"#e0708c\"/><circle cx=\"144\" cy=\"96\" r=\"11\" fill=\"#ffffff\"/><circle cx=\"176\" cy=\"96\" r=\"11\" fill=\"#e0708c\"/><circle cx=\"208\" cy=\"96\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"48\" cy=\"128\" r=\"11\" fill=\"#e0708c\"/><circle cx=\"80\" cy=\"128\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"112\" cy=\"128\" r=\"11\" fill=\"#e0708c\"/><circle cx=\"144\" cy=\"128\" r=\"11\" fill=\"#e0708c\"/><circle cx=\"176\" cy=\"128\" r=\"11\" fill=\"#ffffff\"/><circle cx=\"208\" cy=\"128\" r=\"11\" fill=\"#e0708c\"/><circle cx=\"48\" cy=\"160\" r=\"11\" fill=\"#ffffff\"/><circle cx=\"80\" cy=\"160\" r=\"11\" fill=\"#e0708c\"/><circle cx=\"112\" cy=\"160\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"144\" cy=\"160\" r=\"11\" fill=\"#e0708c\"/><circle cx=\"176\" cy=\"160\" r=\"11\" fill=\"#e0708c\"/><circle cx=\"208\" cy=\"160\" r=\"11\" fill=\"#ffffff\"/><circle cx=\"48\" cy=\"192\" r=\"11\" fill=\"#e0708c\"/><circle cx=\"80\" cy=\"192\" r=\"11\" fill=\"#ffffff\"/><circle cx=\"112\" cy=\"192\" r=\"11\" fill=\"#e0708c\"/><circle cx=\"144\" cy=\"192\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"176\" cy=\"192\" r=\"11\" fill=\"#e0708c\"/><circle cx=\"208\" cy=\"192\" r=\"11\" fill=\"#e0708c\"/><circle cx=\"48\" cy=\"224\" r=\"11\" fill=\"#ffffff\"/><circle cx=\"80\" cy=\"224\" r=\"11\" fill=\"#e0708c\"/><circle cx=\"112\" cy=\"224\" r=\"11\" fill=\"#ffffff\"/><circle cx=\"144\" cy=\"224\" r=\"11\" fill=\"#e0708c\"/><circle cx=\"176\" cy=\"224\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"208\" cy=\"224\" r=\"11\" fill=\"#e0708c\"/></g><rect x=\"260\" y=\"36\" width=\"224\" height=\"220\" rx=\"12\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"372\" y=\"56\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Cobertura de 90%</text><text x=\"372\" y=\"72\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">27 vacinados: 1 adoeceu</text><g stroke=\"#16213f\" stroke-width=\"2\"><circle cx=\"292\" cy=\"96\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"324\" cy=\"96\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"356\" cy=\"96\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"388\" cy=\"96\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"420\" cy=\"96\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"452\" cy=\"96\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"292\" cy=\"128\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"324\" cy=\"128\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"356\" cy=\"128\" r=\"11\" fill=\"#ffffff\"/><circle cx=\"388\" cy=\"128\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"420\" cy=\"128\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"452\" cy=\"128\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"292\" cy=\"160\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"324\" cy=\"160\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"356\" cy=\"160\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"388\" cy=\"160\" r=\"11\" fill=\"#e0708c\"/><circle cx=\"420\" cy=\"160\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"452\" cy=\"160\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"292\" cy=\"192\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"324\" cy=\"192\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"356\" cy=\"192\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"388\" cy=\"192\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"420\" cy=\"192\" r=\"11\" fill=\"#ffffff\"/><circle cx=\"452\" cy=\"192\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"292\" cy=\"224\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"324\" cy=\"224\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"356\" cy=\"224\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"388\" cy=\"224\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"420\" cy=\"224\" r=\"11\" fill=\"#a8e0a0\"/><circle cx=\"452\" cy=\"224\" r=\"11\" fill=\"#a8e0a0\"/></g><circle cx=\"40\" cy=\"276\" r=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"54\" y=\"280\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">vacinado</text><circle cx=\"150\" cy=\"276\" r=\"8\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"164\" y=\"280\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">adoeceu</text><circle cx=\"260\" cy=\"276\" r=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"274\" y=\"280\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">não vacinado e não adoeceu</text><text x=\"250\" y=\"302\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">Resultado de exemplo após 4 rodadas do jogo</text></svg>"
+ }
+}

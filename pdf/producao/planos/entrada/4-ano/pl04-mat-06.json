@@ -1,0 +1,61 @@
+{
+ "id": "pl04-mat-06",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "titulo": "Termômetro da semana: gráfico de máximas e mínimas",
+ "bncc": [
+  "EF04MA24",
+  "EF04MA23"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Sala invertida",
+ "objetivos": [
+  "Reconhecer a temperatura como grandeza e o grau Celsius como sua unidade de medida",
+  "Organizar temperaturas máximas e mínimas em tabela e em gráfico de colunas agrupadas",
+  "Calcular e comparar a diferença entre a máxima e a mínima de cada dia"
+ ],
+ "materiais": [
+  "Registros de temperatura trazidos de casa (tarefa da semana anterior)",
+  "Tabela exemplo escrita no quadro",
+  "Papel quadriculado (folha de caderno de matemática)",
+  "Lápis de cor laranja e azul",
+  "Régua",
+  "Termômetro, se a escola tiver (opcional)"
+ ],
+ "preparo": "Uma semana antes, entregue a cada aluno uma tabelinha com 5 dias e duas colunas (máxima e mínima) e peça que, todo dia, anote com a família a previsão de temperatura da cidade, ouvida no rádio, vista na TV ou no celular. Peça também que conversem em casa sobre o que é temperatura máxima e mínima. No dia da aula, copie no quadro a tabela exemplo da etapa 2.",
+ "etapas": [
+  {
+   "nome": "Roda dos registros",
+   "min": 8,
+   "texto": "Abra a aula com os registros feitos em casa: quem conseguiu anotar todos os dias? De onde vinham os números? Qual foi o dia mais quente? Explique que a temperatura é uma grandeza, medida com o termômetro, e que no Brasil usamos o grau Celsius (°C). Se houver termômetro, meçam a temperatura da sala agora e anotem no quadro."
+  },
+  {
+   "nome": "Lendo a tabela exemplo",
+   "min": 8,
+   "texto": "Mostre a tabela de uma cidade inventada para a aula: segunda, máxima 31 e mínima 22; terça, 29 e 21; quarta, 33 e 23; quinta, 27 e 20; sexta, 30 e 19. Pergunte: qual dia teve a maior máxima? (quarta, 33 °C). Qual teve a menor mínima? (sexta, 19 °C). Em que dia a diferença entre o mais quente e o mais frio foi maior? Calculem juntos a diferença de cada dia: 9, 8, 10, 7 e 11 graus. A maior variação foi na sexta."
+  },
+  {
+   "nome": "Construindo o gráfico",
+   "min": 18,
+   "texto": "Em duplas, os alunos desenham no papel quadriculado o gráfico de colunas agrupadas da tabela exemplo: eixo de baixo com os dias, eixo da esquerda com os graus, começando no zero, 1 quadradinho para cada grau. Para cada dia, uma coluna laranja (máxima) e, colada nela, uma azul (mínima), com o número em cima. Peça que deem título e legenda. Compare depois com o desenho projetado e pergunte: o que o gráfico mostra mais rápido do que a tabela?",
+   "fig": "pl04-mat-06-grafico",
+   "legenda": "Gráfico de colunas agrupadas com as máximas e mínimas da semana da cidade inventada."
+  },
+  {
+   "nome": "E os nossos dados?",
+   "min": 10,
+   "texto": "Agora cada dupla olha os registros que trouxe de casa e calcula a diferença entre máxima e mínima de cada dia. Duas ou três duplas desenham no quadro as colunas de dois dias dos seus registros. Se dois alunos tiverem números diferentes para o mesmo dia, conversem sobre o porquê: fontes diferentes, horários diferentes ou previsão que mudou. Explique que previsão é uma estimativa, e que a temperatura medida pode ser um pouco diferente."
+  },
+  {
+   "nome": "Temperaturas pelo Brasil",
+   "min": 6,
+   "texto": "Pergunte: será que na mesma semana faz a mesma temperatura em todas as cidades do Brasil? Converse sobre o fato de que, no inverno, as cidades do Sul do país costumam ter temperaturas bem mais baixas do que as do Nordeste, e que cientistas registram temperaturas durante muitos anos para acompanhar as mudanças do clima. Feche com a pergunta: para que serviria o nosso gráfico se a turma registrasse temperaturas durante um ano inteiro?"
+  }
+ ],
+ "avaliacao": "Recolha o gráfico da dupla. Critérios: eixos com título e escala começando no zero, colunas com alturas corretas, legenda de máxima e mínima, e as 5 diferenças calculadas corretamente (9, 8, 10, 7 e 11). Observe também se o aluno lê o gráfico respondendo qual o dia mais quente e qual o mais frio.",
+ "adaptacao": "Quem não conseguiu fazer o registro em casa usa a tabela exemplo e ajuda a dupla a conferir. Para estudantes com baixa visão, use papel quadriculado com quadrados grandes (2 cm) e colunas de papel colado. Em turma sem papel quadriculado, as colunas podem ser feitas com tiras de papel recortadas, 1 cm para cada grau.",
+ "casa": "Perguntar a um adulto da família qual foi o dia mais frio ou mais quente de que ele se lembra e registrar, em duas linhas, onde foi e como estava o tempo.",
+ "desenhos": {
+  "pl04-mat-06-grafico": "<svg viewBox=\"0 0 320 226\"><rect x=\"2\" y=\"2\" width=\"316\" height=\"222\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"160\" y=\"22\" font-family=\"Arial\" font-size=\"14\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">Temperaturas da semana (exemplo, em °C)</text><rect x=\"88\" y=\"30\" width=\"12\" height=\"12\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"104\" y=\"40\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">máxima</text><rect x=\"170\" y=\"30\" width=\"12\" height=\"12\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"186\" y=\"40\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">mínima</text><line x1=\"44\" y1=\"186\" x2=\"306\" y2=\"186\" stroke=\"#16213f\" stroke-width=\"0.8\" opacity=\"0.3\"/><text x=\"38\" y=\"190\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">0</text><line x1=\"44\" y1=\"146\" x2=\"306\" y2=\"146\" stroke=\"#16213f\" stroke-width=\"0.8\" opacity=\"0.3\"/><text x=\"38\" y=\"150\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">10</text><line x1=\"44\" y1=\"106\" x2=\"306\" y2=\"106\" stroke=\"#16213f\" stroke-width=\"0.8\" opacity=\"0.3\"/><text x=\"38\" y=\"110\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">20</text><line x1=\"44\" y1=\"66\" x2=\"306\" y2=\"66\" stroke=\"#16213f\" stroke-width=\"0.8\" opacity=\"0.3\"/><text x=\"38\" y=\"70\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">30</text><rect x=\"58\" y=\"62\" width=\"16\" height=\"124\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"66\" y=\"58\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">31</text><rect x=\"76\" y=\"98\" width=\"16\" height=\"88\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"84\" y=\"94\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">22</text><text x=\"75\" y=\"202\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">seg</text><rect x=\"108\" y=\"70\" width=\"16\" height=\"116\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"116\" y=\"66\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">29</text><rect x=\"126\" y=\"102\" width=\"16\" height=\"84\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"134\" y=\"98\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">21</text><text x=\"125\" y=\"202\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">ter</text><rect x=\"158\" y=\"54\" width=\"16\" height=\"132\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"166\" y=\"50\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">33</text><rect x=\"176\" y=\"94\" width=\"16\" height=\"92\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"184\" y=\"90\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">23</text><text x=\"175\" y=\"202\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">qua</text><rect x=\"208\" y=\"78\" width=\"16\" height=\"108\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"216\" y=\"74\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">27</text><rect x=\"226\" y=\"106\" width=\"16\" height=\"80\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"234\" y=\"102\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">20</text><text x=\"225\" y=\"202\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">qui</text><rect x=\"258\" y=\"66\" width=\"16\" height=\"120\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"266\" y=\"62\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">30</text><rect x=\"276\" y=\"110\" width=\"16\" height=\"76\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"284\" y=\"106\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">19</text><text x=\"275\" y=\"202\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">sex</text><line x1=\"44\" y1=\"186\" x2=\"306\" y2=\"186\" stroke=\"#16213f\" stroke-width=\"2.5\"/><line x1=\"44\" y1=\"50\" x2=\"44\" y2=\"186\" stroke=\"#16213f\" stroke-width=\"2.5\"/></svg>"
+ }
+}

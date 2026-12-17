@@ -1,0 +1,58 @@
+{
+ "id": "pl07-mat-01",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "titulo": "Feira das porcentagens: desafio de descontos e acréscimos",
+ "bncc": [
+  "EF07MA02"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Desafio em equipes",
+ "objetivos": [
+  "Calcular porcentagens de um valor por cálculo mental e por estratégias pessoais",
+  "Resolver problemas de desconto e de acréscimo simples",
+  "Perceber que dois descontos seguidos de 10% não equivalem a um desconto de 20%"
+ ],
+ "materiais": [
+  "5 etiquetas de preço em cartolina (desenho da aula)",
+  "Cartões de desafio numerados de 1 a 5, um jogo por equipe",
+  "Calculadora (uma por equipe, só no desafio 5) ou celular da professora",
+  "Placar no quadro"
+ ],
+ "preparo": "Faça as 5 etiquetas, todas com valores criados para a aula, e prenda no quadro como numa vitrine. Monte os envelopes de desafio. Desafio 1: quanto custa a mochila com 25% de desconto? Desafio 2: e o tênis e o fone com desconto? Desafio 3: quanto fica a conta de luz paga com 10% de multa? Desafio 4: a bicicleta a prazo tem acréscimo de 8% e é paga em 3 parcelas iguais; de quanto é cada parcela? Desafio 5: uma loja dá 10% de desconto e, na semana seguinte, mais 10% sobre o novo preço. É o mesmo que 20%? Use um produto de R$ 100,00. Divida a turma em equipes de 4 ou 5.",
+ "etapas": [
+  {
+   "nome": "Atalhos de cabeça",
+   "min": 10,
+   "texto": "Pergunte: quanto é 10% de 80 reais? A maioria chega a 8. Construa com a turma a lista de atalhos: 10% é dividir por 10; 5% é a metade de 10% (4 reais); 20% é o dobro de 10%; 25% é a quarta parte (20 reais); 50% é a metade. Mostre que porcentagem é uma fração de denominador 100: 25% = 25/100 = 1/4. Treine 4 contas rápidas em voz alta com as etiquetas da vitrine, sem calculadora.",
+   "fig": "pl07-mat-01-vitrine",
+   "legenda": "Vitrine da feira com os valores do desafio e os atalhos de cálculo mental."
+  },
+  {
+   "nome": "Regras do desafio",
+   "min": 4,
+   "texto": "Cada equipe recebe o envelope com 5 desafios e resolve na ordem. Quando termina um, levanta a mão; a professora confere e, se estiver certo, libera o próximo. A equipe precisa mostrar no papel como pensou, não só o resultado. Primeira equipe a acertar cada desafio ganha 3 pontos; as demais que acertarem ganham 1. A calculadora só pode ser usada no desafio 5, para conferir."
+  },
+  {
+   "nome": "Desafios em equipes",
+   "min": 22,
+   "texto": "Enquanto as equipes trabalham, circule e peça estratégias diferentes. Respostas esperadas: mochila, 25% de 80 é 20, fica R$ 60,00; tênis, 10% de 150 é 15, fica R$ 135,00; fone, 20% de 45 é 9, fica R$ 36,00; conta de luz, 10% de 120 é 12, fica R$ 132,00; bicicleta, 8% de 600 é 48, total de R$ 648,00, parcelas de R$ 216,00. No desafio 5, a equipe calcula 100 menos 10% = 90 e depois 90 menos 10% = 81, então o desconto total foi de 19%, e não de 20%. Para quem terminar antes: se o preço sobe 10% e depois cai 10%, volta ao valor de antes? (Não: 100 vira 110 e depois 99.)"
+  },
+  {
+   "nome": "Socialização das estratégias",
+   "min": 10,
+   "texto": "Chame uma equipe por desafio para explicar no quadro o caminho que usou. Compare estratégias: para 25% de 80, uma equipe pode ter dividido por 4 e outra calculado 10% + 10% + 5% (8 + 8 + 4 = 20). Para o desafio 5, mostre que o segundo desconto é calculado sobre um valor menor (90), por isso vale menos que 10 reais. Pergunte: e se a turma tivesse 200 reais para comprar a mochila, o tênis e o fone com desconto, daria? (60 + 135 + 36 = 231, faltariam 31 reais.)"
+  },
+  {
+   "nome": "Placar e registro",
+   "min": 4,
+   "texto": "Some o placar e anuncie a equipe campeã. Cada aluno registra no caderno a tabela de atalhos e um exemplo de desconto e outro de acréscimo, com a conta feita do jeito que achou mais fácil."
+  }
+ ],
+ "avaliacao": "Recolha as folhas de resolução das equipes. Critério: acertar ao menos 4 dos 5 desafios com a estratégia registrada. Na socialização, observe quem consegue explicar por que dois descontos de 10% resultam em 19% e não em 20%.",
+ "adaptacao": "Para estudantes com dificuldade em cálculo, entregue uma tabela de apoio com 10%, 5% e 1% de cada preço já calculados, para que combinem os valores. Estudantes com baixa visão recebem as etiquetas impressas em tamanho grande na carteira. Em turma grande, distribua dois jogos de desafios iguais e faça dois placares.",
+ "casa": "Encontrar um folheto ou anúncio com desconto em porcentagem (pode ser foto do celular de um familiar ou anotação feita no mercado) e calcular o preço final de dois produtos, mostrando a conta.",
+ "desenhos": {
+  "pl07-mat-01-vitrine": "<svg viewBox=\"0 0 400 230\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"226\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M14 26 l14 -12 h96 a8 8 0 0 1 8 8 v64 a8 8 0 0 1 -8 8 h-96 l-14 -12z\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"28\" cy=\"54\" r=\"4\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"84\" y=\"38\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">Mochila</text><text x=\"84\" y=\"60\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\">R$ 80,00</text><text x=\"84\" y=\"82\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">desconto 25%</text><path d=\"M142 26 l14 -12 h96 a8 8 0 0 1 8 8 v64 a8 8 0 0 1 -8 8 h-96 l-14 -12z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"156\" cy=\"54\" r=\"4\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"212\" y=\"38\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">Tênis</text><text x=\"212\" y=\"60\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\">R$ 150,00</text><text x=\"212\" y=\"82\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">desconto 10%</text><path d=\"M270 26 l14 -12 h96 a8 8 0 0 1 8 8 v64 a8 8 0 0 1 -8 8 h-96 l-14 -12z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"284\" cy=\"54\" r=\"4\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"340\" y=\"38\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">Fone</text><text x=\"340\" y=\"60\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\">R$ 45,00</text><text x=\"340\" y=\"82\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">desconto 20%</text><path d=\"M78 124 l14 -12 h96 a8 8 0 0 1 8 8 v64 a8 8 0 0 1 -8 8 h-96 l-14 -12z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"92\" cy=\"152\" r=\"4\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"148\" y=\"136\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">Conta de luz</text><text x=\"148\" y=\"158\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\">R$ 120,00</text><text x=\"148\" y=\"180\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">+10% multa</text><path d=\"M206 124 l14 -12 h96 a8 8 0 0 1 8 8 v64 a8 8 0 0 1 -8 8 h-96 l-14 -12z\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"220\" cy=\"152\" r=\"4\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"276\" y=\"136\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">Bicicleta</text><text x=\"276\" y=\"158\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\">R$ 600,00</text><text x=\"276\" y=\"180\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">+8% a prazo</text><text x=\"200\" y=\"218\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">Atalhos: 10% = dividir por 10; 5% = metade de 10%; 25% = dividir por 4</text></svg>"
+ }
+}

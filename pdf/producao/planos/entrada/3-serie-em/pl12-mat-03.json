@@ -1,0 +1,60 @@
+{
+ "id": "pl12-mat-03",
+ "serie": "3ª série EM",
+ "materia": "Matemática",
+ "titulo": "Salto no pátio: média igual, dispersão diferente",
+ "bncc": [
+  "EM13MAT316",
+  "EM13MAT407"
+ ],
+ "duracao": "100 min",
+ "dinamica": "Ao ar livre",
+ "objetivos": [
+  "Coletar dados reais de uma medida feita no pátio e organizá-los em tabela",
+  "Calcular média, mediana, moda, amplitude, variância e desvio padrão de um conjunto de dados",
+  "Construir e comparar diagramas de caixa (box-plot), interpretando a dispersão dos dados"
+ ],
+ "materiais": [
+  "Trena ou fita métrica (pode ser costurada em barbante a cada 10 cm)",
+  "Giz ou fita crepe para a linha de partida",
+  "Prancheta ou caderno para a tabela",
+  "Calculadora",
+  "Box-plot do desenho no quadro"
+ ],
+ "preparo": "Escolha no pátio ou na quadra uma área plana, seca e sem obstáculos e marque 2 ou 3 pistas com a linha de partida e a fita esticada ao lado. Combine com a turma roupa e calçado confortáveis. Divida em grupos de 6 a 8 estudantes, cada um com um anotador e um medidor por rodada. Na sala, deixe no quadro os dados de exemplo dos grupos A e B: A = 160, 168, 172, 175, 175, 178, 182, 190 e B = 140, 150, 165, 175, 175, 185, 200, 210 (dados criados para a aula).",
+ "etapas": [
+  {
+   "nome": "Os dois grupos são iguais?",
+   "min": 10,
+   "texto": "Mostre os dados de exemplo dos grupos A e B e peça que calculem a média de cada um. As duas dão 175 cm (soma 1.400 dividida por 8). Pergunte: então os grupos saltam igual? A mediana também é 175 nos dois e a moda também. Deixe a turma olhar os números e perceber que o grupo B tem saltos muito curtos e muito longos. Diga que hoje vão medir o quanto os dados se espalham e que, antes, vão produzir dados de verdade lá fora."
+  },
+  {
+   "nome": "Salto parado no pátio",
+   "min": 30,
+   "texto": "No pátio, faça 3 minutos de aquecimento (polichinelos, agachamentos leves, saltinhos). Regras: pés paralelos atrás da linha, balançar os braços e saltar para a frente com os dois pés juntos; mede-se da linha até a marca do calcanhar mais próximo da linha. Cada estudante salta 2 vezes e vale o melhor salto. O anotador registra em centímetros, o medidor confere a leitura e os papéis giram. Quem não pode saltar por motivo de saúde é medidor, anotador ou juiz da linha."
+  },
+  {
+   "nome": "Centro e dispersão com o exemplo",
+   "min": 20,
+   "texto": "De volta à sala, calcule com a turma o desvio padrão do grupo A. Desvios em relação à média: -15, -7, -3, 0, 0, 3, 7, 15. Quadrados: 225, 49, 9, 0, 0, 9, 49, 225, soma 566. Variância: 566 dividido por 8 = 70,75. Desvio padrão: raiz de 70,75, cerca de 8,41 cm. Peça que façam o mesmo para B (soma dos quadrados 3.900, variância 487,5, desvio cerca de 22,08). Depois monte o box-plot: mínimo, Q1 (mediana da metade de baixo), mediana, Q3 (mediana da metade de cima) e máximo. Explique que aqui usamos o desvio padrão da população, dividindo por 8.",
+   "fig": "pl12-mat-03-caixas",
+   "legenda": "Box-plots dos grupos A e B do exemplo: mesma mediana, caixas e bigodes de tamanhos muito diferentes."
+  },
+  {
+   "nome": "Os dados do pátio",
+   "min": 25,
+   "texto": "Cada grupo ordena seus dados reais e calcula média, mediana, moda (se houver), amplitude, variância, desvio padrão, Q1 e Q3. Em seguida, desenha o seu box-plot numa escala comum que você marca no quadro (por exemplo, de 80 a 260 cm), para que todos os grupos fiquem comparáveis. Circule conferindo as somas e perguntando: algum salto ficou muito longe dos outros? Ele puxa mais a média ou a mediana? Peça que cada grupo escreva uma frase sobre o que o desvio padrão diz do grupo."
+  },
+  {
+   "nome": "Galeria das caixas",
+   "min": 15,
+   "texto": "Os grupos colam ou desenham os box-plots um abaixo do outro no quadro. Pergunte: qual grupo é mais homogêneo? Onde a caixa é mais larga? O que o bigode comprido indica? Feche com a ideia central: medidas de centro dizem onde os dados estão e medidas de dispersão dizem o quanto eles se espalham; duas turmas com a mesma média podem ser bem diferentes. Lembre que a aula comparou saltos, não pessoas: cada corpo tem sua história e o salto muda com treino."
+  }
+ ],
+ "avaliacao": "Recolha a folha do grupo com a tabela e os cálculos. Critérios: dados ordenados, média e mediana corretas, desvio padrão calculado com o passo a passo, box-plot com os cinco valores na escala comum e uma frase de interpretação que use a palavra dispersão ou desvio.",
+ "adaptacao": "Estudantes com deficiência física ou restrição médica participam como medidores, anotadores, juízes da linha ou fazem outra medida, como o alcance do braço sentado, com o mesmo tratamento estatístico. Para estudantes com deficiência visual, use fita métrica com marcas em relevo (nós no barbante) e leitura em voz alta. Em dia de chuva, troque o salto pela medida do palmo ou da envergadura na sala. Para quem tem dificuldade com as contas, use calculadora e uma tabela-guia com as colunas desvio e desvio ao quadrado.",
+ "casa": "Anotar, durante 7 dias, quantos minutos de tela usa por dia (ou outro dado do cotidiano), calcular a média e o desvio padrão e escrever se o próprio uso é estável ou espalhado.",
+ "desenhos": {
+  "pl12-mat-03-caixas": "<svg viewBox=\"0 0 380 252\"><rect x=\"2\" y=\"2\" width=\"376\" height=\"248\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"190\" y=\"22\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Saltos (cm) de dois grupos: mesma média, 175</text><line x1=\"132.0\" y1=\"70\" x2=\"166.0\" y2=\"70\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"200.0\" y1=\"70\" x2=\"234.0\" y2=\"70\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"132.0\" y1=\"60\" x2=\"132.0\" y2=\"80\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"234.0\" y1=\"60\" x2=\"234.0\" y2=\"80\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"166.0\" y=\"52\" width=\"34.0\" height=\"36\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"183.0\" y1=\"52\" x2=\"183.0\" y2=\"88\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"126.0\" y=\"74\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"end\" font-weight=\"bold\">A</text><line x1=\"64.0\" y1=\"140\" x2=\"123.5\" y2=\"140\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"242.5\" y1=\"140\" x2=\"302.0\" y2=\"140\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"64.0\" y1=\"130\" x2=\"64.0\" y2=\"150\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"302.0\" y1=\"130\" x2=\"302.0\" y2=\"150\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"123.5\" y=\"122\" width=\"119.0\" height=\"36\" rx=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"183.0\" y1=\"122\" x2=\"183.0\" y2=\"158\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"58.0\" y=\"144\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"end\" font-weight=\"bold\">B</text><line x1=\"30.0\" y1=\"182\" x2=\"336.0\" y2=\"182\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"30.0\" y1=\"178\" x2=\"30.0\" y2=\"186\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"30.0\" y=\"200\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">130</text><line x1=\"81.0\" y1=\"178\" x2=\"81.0\" y2=\"186\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"81.0\" y=\"200\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">145</text><line x1=\"132.0\" y1=\"178\" x2=\"132.0\" y2=\"186\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"132.0\" y=\"200\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">160</text><line x1=\"183.0\" y1=\"178\" x2=\"183.0\" y2=\"186\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"183.0\" y=\"200\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">175</text><line x1=\"234.0\" y1=\"178\" x2=\"234.0\" y2=\"186\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"234.0\" y=\"200\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">190</text><line x1=\"285.0\" y1=\"178\" x2=\"285.0\" y2=\"186\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"285.0\" y=\"200\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">205</text><line x1=\"336.0\" y1=\"178\" x2=\"336.0\" y2=\"186\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"336.0\" y=\"200\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">220</text><text x=\"44\" y=\"222\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">A: Q1 170, mediana 175, Q3 180, amplitude 30, desvio 8,41</text><text x=\"44\" y=\"238\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">B: Q1 157,5, mediana 175, Q3 192,5, amplitude 70, desvio 22,08</text></svg>"
+ }
+}

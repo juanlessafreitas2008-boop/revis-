@@ -1,0 +1,59 @@
+{
+ "id": "pl05-mat-04",
+ "serie": "5º ano",
+ "materia": "Matemática",
+ "titulo": "Caça ao tesouro no pátio cartesiano",
+ "bncc": [
+  "EF05MA14",
+  "EF05MA15"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Ao ar livre",
+ "objetivos": [
+  "Relacionar diferentes formas de localizar objetos no plano (filas e colunas, células de planilha e coordenadas)",
+  "Localizar e marcar pontos no 1º quadrante do plano cartesiano usando pares ordenados",
+  "Descrever deslocamentos com mudanças de direção, sentido e giros de um quarto de volta"
+ ],
+ "materiais": [
+  "Giz ou barbante e fita crepe para marcar uma malha de 7 por 7 linhas no pátio",
+  "16 cartões de pista e 4 cartões de tesouro (pode ser um bilhete de parabéns)",
+  "Folhas com uma malha pequena de 0 a 6 para registro, uma por grupo",
+  "Lápis"
+ ],
+ "preparo": "Antes da aula, risque no pátio (ou na quadra) uma malha com 7 linhas verticais e 7 horizontais, com cerca de um passo largo entre elas, e numere de 0 a 6 nos dois eixos, como no desenho. Prepare 4 rotas diferentes, uma por grupo, cada uma com 3 pistas e 1 tesouro. Rota do grupo A: pistas em (2, 1), (2, 4), (5, 4) e tesouro em (5, 2). Para as outras rotas, use pontos diferentes e confira que não se cruzam no mesmo ponto. Em cada pista, o cartão indica o próximo ponto.",
+ "etapas": [
+  {
+   "nome": "Endereços na sala",
+   "min": 8,
+   "texto": "Ainda na sala, pergunte: como dizer a alguém onde está a carteira da Ana sem apontar? A turma deve chegar a algo como fila 3, carteira 2. Mostre que uma planilha do computador faz o mesmo com letras e números (célula B3) e que, num mapa, usamos coordenadas. Apresente a regra do plano cartesiano: o par (2, 1) quer dizer andar 2 para a direita no eixo x e depois subir 1 no eixo y, sempre a partir do ponto (0, 0). Pergunte: (2, 1) e (1, 2) são o mesmo lugar? Marque os dois no quadro para conferir."
+  },
+  {
+   "nome": "Montando o plano no pátio",
+   "min": 7,
+   "texto": "No pátio, mostre a malha riscada e peça que dois estudantes caminhem sobre os eixos dizendo os números em voz alta. Combine que todos começam no ponto (0, 0), a origem, sempre de frente para o eixo x. Faça dois testes coletivos: um estudante vai até (3, 2) e outro até (2, 3), e a turma confere se a ordem foi respeitada."
+  },
+  {
+   "nome": "Caça ao tesouro",
+   "min": 20,
+   "texto": "Cada grupo recebe o envelope com o primeiro par ordenado da sua rota. Um estudante caminha pela malha até o ponto, pega o cartão e lê a próxima coordenada; o grupo marca cada ponto na malha pequena e liga os pontos na ordem. Revezem quem caminha a cada pista. Ao achar o tesouro, o grupo escreve na folha os deslocamentos da rota, por exemplo, para o grupo A: da pista 1 à pista 2, subir 3; da pista 2 à pista 3, andar 3 para a direita; da pista 3 ao tesouro, descer 2. Circule perguntando: quantos passos no total? Em qual trecho vocês mudaram de direção?",
+   "fig": "pl05-mat-04-tesouro",
+   "legenda": "A rota do grupo A no plano cartesiano: três pistas e o tesouro, com os pares ordenados de cada ponto."
+  },
+  {
+   "nome": "Robô humano",
+   "min": 10,
+   "texto": "Em duplas, um estudante é o programador e o outro é o robô, que começa na origem olhando para o eixo x. O programador só pode usar três comandos: ande (número de casas), vire à esquerda e vire à direita, sempre um quarto de volta. Exemplo: ande 3, vire à esquerda, ande 2. Onde o robô parou? Em (3, 2). A dupla inventa um percurso, executa e registra o ponto final como par ordenado; depois troca os papéis."
+  },
+  {
+   "nome": "Conferência na sala",
+   "min": 5,
+   "texto": "De volta à sala, projete ou desenhe a rota do grupo A e compare com as malhas dos grupos. Pergunte: o que aconteceria se alguém trocasse a ordem do par? Peça que cada grupo diga o par ordenado do seu tesouro e o caminho mais curto da origem até ele."
+  }
+ ],
+ "avaliacao": "Malha do grupo com os 4 pontos da rota marcados corretamente e os deslocamentos descritos com direção e quantidade de casas (critério: no máximo um erro de ordem no par). No robô humano, observe quem usa corretamente os giros de um quarto de volta.",
+ "adaptacao": "Estudantes cadeirantes participam percorrendo a malha com espaçamento maior ou atuando como programadores e leitores de pista. Para estudantes com deficiência visual, marque os eixos com fita grossa ou corda no chão, perceptível ao toque dos pés, e numere os cruzamentos com tampinhas. Em dia de chuva, faça a malha no chão da sala com fita crepe.",
+ "casa": "Desenhar a planta simples de um cômodo da casa numa malha de 0 a 6 e escrever as coordenadas de três objetos (por exemplo, cama em (1, 5)).",
+ "desenhos": {
+  "pl05-mat-04-tesouro": "<svg viewBox=\"0 0 340 220\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"216\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M40 196v-168M68 196v-168M96 196v-168M124 196v-168M152 196v-168M180 196v-168M208 196v-168M40 196h168M40 168h168M40 140h168M40 112h168M40 84h168M40 56h168M40 28h168\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"1\" opacity=\"0.4\"/><path d=\"M40 196h178 M40 196v-178\" stroke=\"#16213f\" stroke-width=\"3\" fill=\"none\"/><polyline points=\"40,196 96,196 96,168 96,84 180,84 180,140\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/><circle cx=\"96\" cy=\"168\" r=\"7\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"96\" cy=\"84\" r=\"7\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"84\" r=\"7\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"170\" y=\"132\" width=\"20\" height=\"16\" rx=\"3\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M170 138h20\" stroke=\"#16213f\" stroke-width=\"2\"/> <g font-family=\"Arial\" fill=\"#16213f\"><g font-size=\"11\" text-anchor=\"middle\"><text x=\"40\" y=\"211\">0</text><text x=\"68\" y=\"211\">1</text><text x=\"96\" y=\"211\">2</text><text x=\"124\" y=\"211\">3</text><text x=\"152\" y=\"211\">4</text><text x=\"180\" y=\"211\">5</text><text x=\"208\" y=\"211\">6</text><text x=\"30\" y=\"172\">1</text><text x=\"30\" y=\"144\">2</text><text x=\"30\" y=\"116\">3</text><text x=\"30\" y=\"88\">4</text><text x=\"30\" y=\"60\">5</text><text x=\"30\" y=\"32\">6</text></g><g font-size=\"12\"><text x=\"232\" y=\"70\">pista 1: <tspan font-weight=\"bold\">(2, 1)</tspan></text><text x=\"232\" y=\"92\">pista 2: <tspan font-weight=\"bold\">(2, 4)</tspan></text><text x=\"232\" y=\"114\">pista 3: <tspan font-weight=\"bold\">(5, 4)</tspan></text><text x=\"232\" y=\"136\">tesouro: <tspan font-weight=\"bold\">(5, 2)</tspan></text></g><text x=\"232\" y=\"44\" font-size=\"13\" font-weight=\"bold\">Rota do grupo A</text> <text x=\"232\" y=\"170\" font-size=\"11\">(x, y): primeiro anda</text><text x=\"232\" y=\"184\" font-size=\"11\">para a direita, depois</text><text x=\"232\" y=\"198\" font-size=\"11\">sobe.</text> <text x=\"214\" y=\"200\" font-size=\"12\" font-weight=\"bold\">x</text><text x=\"48\" y=\"24\" font-size=\"12\" font-weight=\"bold\">y</text></g></svg>"
+ }
+}

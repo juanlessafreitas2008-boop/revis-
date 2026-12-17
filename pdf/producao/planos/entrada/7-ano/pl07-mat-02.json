@@ -1,0 +1,59 @@
+{
+ "id": "pl07-mat-02",
+ "serie": "7º ano",
+ "materia": "Matemática",
+ "titulo": "Balança de cabide: resolvendo equações com tampinhas",
+ "bncc": [
+  "EF07MA18",
+  "EF07MA13"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Mão na massa",
+ "objetivos": [
+  "Compreender a igualdade como equilíbrio entre dois lados",
+  "Resolver equações do 1º grau da forma ax + b = c, fazendo a mesma operação nos dois membros",
+  "Traduzir problemas do cotidiano para uma equação e resolvê-la"
+ ],
+ "materiais": [
+  "Um cabide, dois copos plásticos e barbante para cada grupo (ou uma balança para a turma toda)",
+  "Tampinhas de garrafa iguais (cerca de 30 por grupo)",
+  "Saquinhos plásticos pequenos e iguais, opacos ou com fita por fora",
+  "Folha de registro por grupo"
+ ],
+ "preparo": "Monte uma balança de cabide de exemplo: fure os copos dos dois lados e prenda com barbante nas pontas do cabide, de modo que fiquem na mesma altura. Prepare saquinhos misteriosos com a mesma quantidade de tampinhas dentro: para a primeira situação, 4 tampinhas em cada saquinho; para a segunda, 3. Feche com fita para ninguém ver o conteúdo. Organize grupos de 4.",
+ "etapas": [
+  {
+   "nome": "O que é estar em equilíbrio",
+   "min": 8,
+   "texto": "Mostre a balança de cabide vazia e equilibrada. Coloque 5 tampinhas de um lado e pergunte o que precisa fazer do outro lado para voltar ao equilíbrio. Depois tire 2 de um lado só e pergunte o que acontece. Deixe a turma concluir a regra que será usada a aula toda: o que eu fizer de um lado tenho de fazer do outro para manter o equilíbrio. Explique que a equação é uma balança escrita: o sinal de igual é o ponto de equilíbrio."
+  },
+  {
+   "nome": "Descobrindo o saquinho",
+   "min": 12,
+   "texto": "Coloque num copo 2 saquinhos misteriosos e 3 tampinhas soltas; no outro, 11 tampinhas. Mostre que fica em equilíbrio. Pergunte: quantas tampinhas há em cada saquinho? Escreva a equação 2x + 3 = 11 e explique que x representa o número desconhecido de tampinhas em cada saquinho, a incógnita. Resolva tirando 3 tampinhas soltas de cada lado (2x = 8) e repartindo as 8 em 2 grupos iguais (x = 4). Abra os saquinhos para conferir. Comente que a balança de cabide pode pender um pouco por causa do peso do saquinho; o que vale é a conta.",
+   "fig": "pl07-mat-02-balanca",
+   "legenda": "A balança da equação 2x + 3 = 11 e os dois passos para descobrir x."
+  },
+  {
+   "nome": "Grupos na balança",
+   "min": 15,
+   "texto": "Cada grupo monta a sua balança ou usa a da turma em rodízio, e resolve 2 situações, desenhando e escrevendo a equação na folha. Situação A: 3 saquinhos e 1 tampinha de um lado, 1 saquinho e 7 tampinhas do outro (3x + 1 = x + 7). A dica é tirar 1 saquinho de cada lado e depois 1 tampinha: 2x = 6, x = 3. Situação B, sem balança: 4 saquinhos de que se tiram 2 tampinhas dão 18 tampinhas (4x - 2 = 18), então 4x = 20 e x = 5. Peça que registrem cada passo na forma: o que fiz nos dois lados e como ficou a equação."
+  },
+  {
+   "nome": "Do problema para a equação",
+   "min": 10,
+   "texto": "Escreva no quadro: Pedro comprou 3 cadernos iguais, pagou com uma nota de 50 reais e recebeu 14 reais de troco. Quanto custou cada caderno? Pergunte o que é a incógnita (preço do caderno, x) e qual balança representa a situação: 3x + 14 = 50. Os grupos resolvem (3x = 36, x = 12) e conferem substituindo: 3 vezes 12 é 36, mais 14 dá 50. Se houver tempo, proponha: 5 pacotes iguais de figurinha pesam o mesmo que 2 pacotes mais 18 figurinhas soltas (5x = 2x + 18, x = 6)."
+  },
+  {
+   "nome": "Fechamento",
+   "min": 5,
+   "texto": "Peça que cada grupo diga, em uma frase, qual foi a regra da balança que usaram para resolver as equações. Registre no quadro: posso somar, subtrair, multiplicar ou dividir os dois lados pelo mesmo número, e a igualdade continua valendo. Lembre que sempre se confere a resposta substituindo o valor de x na equação."
+  }
+ ],
+ "avaliacao": "Recolha as folhas de registro. O grupo atingiu o objetivo se escreveu as equações das situações A e B, mostrou as operações feitas nos dois membros e conferiu a resposta. No problema dos cadernos, observe quem identifica a incógnita sem ajuda.",
+ "adaptacao": "Estudantes com deficiência visual podem manipular as tampinhas e contar pelo tato, com a balança na mesa à frente. Para quem tem dificuldade com a escrita algébrica, permita primeiro desenhar saquinhos e bolinhas antes de escrever x. Sem cabides, use uma régua apoiada em um lápis como gangorra ou apenas o desenho da balança no quadro.",
+ "casa": "Criar uma situação com saquinhos e tampinhas, desenhar a balança, escrever a equação correspondente e resolvê-la, conferindo a resposta.",
+ "desenhos": {
+  "pl07-mat-02-balanca": "<svg viewBox=\"0 0 400 220\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"216\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M200 22 v10\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M193 22 q7 -12 14 0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M60 40 L200 32 L340 40\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"40\" x2=\"60\" y2=\"74\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"340\" y1=\"40\" x2=\"340\" y2=\"74\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M14 74 h92 l-10 30 h-72z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M294 74 h92 l-10 30 h-72z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M25 72 q-3 -16 4 -22 l-3 -6 h20 l-3 6 q7 6 4 22z\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"36\" y=\"66\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">x</text><path d=\"M51 72 q-3 -16 4 -22 l-3 -6 h20 l-3 6 q7 6 4 22z\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"62\" y=\"66\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">x</text><circle cx=\"84\" cy=\"66\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"96\" cy=\"66\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"54\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"306\" cy=\"66\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"321\" cy=\"66\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"336\" cy=\"66\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"351\" cy=\"66\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"366\" cy=\"66\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"381\" cy=\"66\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"306\" cy=\"53\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"321\" cy=\"53\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"336\" cy=\"53\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"351\" cy=\"53\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"366\" cy=\"53\" r=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"60\" y=\"124\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">2 saquinhos + 3</text><text x=\"340\" y=\"124\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">11 tampinhas</text><text x=\"200\" y=\"124\" font-family=\"Arial\" font-size=\"18\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">=</text><rect x=\"20\" y=\"138\" width=\"360\" height=\"70\" rx=\"10\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"200\" y=\"158\" font-family=\"Arial\" font-size=\"14\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">2x + 3 = 11</text><text x=\"200\" y=\"178\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">tiro 3 tampinhas de cada prato:  2x = 8</text><text x=\"200\" y=\"198\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">divido em 2 partes iguais:  x = 4</text></svg>"
+ }
+}

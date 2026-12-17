@@ -1,0 +1,59 @@
+{
+ "id": "pl07-cie-02",
+ "serie": "7º ano",
+ "materia": "Ciências",
+ "titulo": "Epidemia de mentirinha: simulando o efeito da vacinação na turma",
+ "bncc": [
+  "EF07CI10",
+  "EF07CI09"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Experimento",
+ "objetivos": [
+  "Simular a transmissão de uma doença contagiosa em diferentes coberturas vacinais",
+  "Explicar o que é imunidade coletiva e por que ela protege quem não pode se vacinar",
+  "Argumentar sobre a importância da vacinação para a saúde pública com base em dados da simulação"
+ ],
+ "materiais": [
+  "30 cartões dobrados (ou um por aluno), com V (vacinado) ou N (não vacinado)",
+  "Fita crepe ou prendedor para cada aluno prender o cartão quando ficar doente",
+  "Tabela das rodadas desenhada no quadro",
+  "Caderneta de vacinação de exemplo (pode ser uma cópia em branco ou a da própria professora)"
+ ],
+ "preparo": "Arrume as carteiras em 5 fileiras de 6 (ou no formato da sua sala) e faça 3 jogos de cartões: cenário 1, ninguém vacinado (todos N); cenário 2, metade vacinada (15 V e 15 N); cenário 3, dois terços vacinados (20 V e 10 N). Explique que é uma doença inventada para a aula, que passa só pelo contato com quem senta logo à frente, atrás ou ao lado. Desenhe a tabela com as colunas cenário, rodadas até parar e total de doentes.",
+ "etapas": [
+  {
+   "nome": "Como uma doença se espalha",
+   "min": 7,
+   "texto": "Pergunte: quando um colega está gripado, por que outros da sala também ficam? Explique que algumas doenças passam de pessoa para pessoa e que a vacina ensina o sistema de defesa do corpo a reconhecer o causador da doença antes do contato, reduzindo muito a chance de adoecer e de transmitir. Conte que a turma vai fazer um experimento de simulação, como os cientistas fazem em computador, para ver o que acontece quando muitos ou poucos estão vacinados."
+  },
+  {
+   "nome": "Cenários 1 e 2",
+   "min": 15,
+   "texto": "Distribua os cartões do cenário 1 virados para baixo, sem escolha. Você escolhe o paciente zero, de preferência no meio da sala, e ele prende o cartão D. A cada rodada, diga: quem não é vacinado e tem um vizinho doente à frente, atrás ou ao lado, levanta e vira doente. Conte em voz alta as rodadas até ninguém mais adoecer e registre na tabela (no cenário 1, a sala toda adoece). Recolha, embaralhe e repita com o cenário 2. Registre quantos adoeceram e em quantas rodadas a doença parou."
+  },
+  {
+   "nome": "Cenário 3: a barreira",
+   "min": 12,
+   "texto": "Faça o cenário 3, com 20 vacinados. A doença costuma parar cedo, porque os não vacinados ficam cercados por vacinados. Mostre o desenho de exemplo: o paciente zero tem um único vizinho não vacinado, os dois adoecem e na rodada seguinte não há mais ninguém para contaminar. Pergunte aos alunos com N que não adoeceram: vocês estavam protegidos por quê? Apresente o nome do fenômeno: imunidade coletiva, ou proteção de rebanho. Explique que ela protege quem não pode tomar certas vacinas, como bebês muito pequenos e pessoas com algumas doenças.",
+   "fig": "pl07-cie-02-sala",
+   "legenda": "Exemplo do cenário 3: com 20 de 30 vacinados, a doença atinge 2 pessoas e para na primeira rodada."
+  },
+  {
+   "nome": "Lendo os dados",
+   "min": 10,
+   "texto": "Com a tabela completa, a turma compara os três cenários e responde em duplas: o que aconteceu com o número de doentes quando a vacinação aumentou? Por que a doença parou mais cedo? Esta simulação é perfeita? (Não: na vida real as pessoas circulam, nenhuma vacina é 100% eficaz e cada doença passa de um jeito.) Conte que o Brasil tem o Programa Nacional de Imunizações, criado em 1973, que oferece vacinas de graça pelo SUS, e que a varíola foi declarada erradicada do mundo em 1980 graças à vacinação. Mostre a caderneta e as idades indicadas para as vacinas."
+  },
+  {
+   "nome": "Argumento em 3 linhas",
+   "min": 6,
+   "texto": "Cada aluno escreve um argumento de 3 linhas para convencer alguém a manter a vacinação em dia, usando um dado da simulação da turma e a ideia de imunidade coletiva. Leia dois em voz alta e comente se usam o dado de forma correta."
+  }
+ ],
+ "avaliacao": "Recolha as respostas das duplas e o argumento individual. Critérios: o aluno relaciona maior cobertura vacinal a menos doentes, usa um número da tabela da turma e explica com as próprias palavras por que pessoas não vacinadas ficam protegidas quando muitos ao redor estão vacinados.",
+ "adaptacao": "Estudantes com deficiência visual recebem o cartão com a letra em relevo (feita com cola ou barbante) e um colega descreve a sala a cada rodada. Quem tem mobilidade reduzida pode levantar a mão em vez de ficar de pé. Em turma muito grande, use grupos de 30 e um aluno ajudante como contador de rodadas. Trate com cuidado: ninguém é culpado por adoecer, e situações de saúde pessoais dos alunos não devem ser expostas.",
+ "casa": "Com ajuda de um adulto, conferir a própria caderneta de vacinação e anotar o nome de 2 vacinas já tomadas e a doença que cada uma previne. Se não tiver a caderneta, procurar 2 vacinas do calendário do adolescente em material da unidade de saúde.",
+ "desenhos": {
+  "pl07-cie-02-sala": "<svg viewBox=\"0 0 400 230\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"226\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"130\" y=\"22\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">A sala em fileiras (exemplo)</text><g stroke=\"#16213f\" stroke-width=\"2\"><rect x=\"24\" y=\"32\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#ffffff\"/><rect x=\"60\" y=\"32\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#a8e0a0\"/><rect x=\"96\" y=\"32\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#a8e0a0\"/><rect x=\"132\" y=\"32\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#a8e0a0\"/><rect x=\"168\" y=\"32\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#ffffff\"/><rect x=\"204\" y=\"32\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#a8e0a0\"/><rect x=\"24\" y=\"68\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#a8e0a0\"/><rect x=\"60\" y=\"68\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#a8e0a0\"/><rect x=\"96\" y=\"68\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#ff9ecf\"/><rect x=\"132\" y=\"68\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#a8e0a0\"/><rect x=\"168\" y=\"68\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#a8e0a0\"/><rect x=\"204\" y=\"68\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#ffffff\"/><rect x=\"24\" y=\"104\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#a8e0a0\"/><rect x=\"60\" y=\"104\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#a8e0a0\"/><rect x=\"96\" y=\"104\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#ff9ecf\"/><rect x=\"132\" y=\"104\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#a8e0a0\"/><rect x=\"168\" y=\"104\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#a8e0a0\"/><rect x=\"204\" y=\"104\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#a8e0a0\"/><rect x=\"24\" y=\"140\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#ffffff\"/><rect x=\"60\" y=\"140\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#a8e0a0\"/><rect x=\"96\" y=\"140\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#a8e0a0\"/><rect x=\"132\" y=\"140\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#a8e0a0\"/><rect x=\"168\" y=\"140\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#ffffff\"/><rect x=\"204\" y=\"140\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#ffffff\"/><rect x=\"24\" y=\"176\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#a8e0a0\"/><rect x=\"60\" y=\"176\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#ffffff\"/><rect x=\"96\" y=\"176\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#a8e0a0\"/><rect x=\"132\" y=\"176\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#a8e0a0\"/><rect x=\"168\" y=\"176\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#ffffff\"/><rect x=\"204\" y=\"176\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#a8e0a0\"/></g><g font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\"><text x=\"39\" y=\"52\">N</text><text x=\"75\" y=\"52\">V</text><text x=\"111\" y=\"52\">V</text><text x=\"147\" y=\"52\">V</text><text x=\"183\" y=\"52\">N</text><text x=\"219\" y=\"52\">V</text><text x=\"39\" y=\"88\">V</text><text x=\"75\" y=\"88\">V</text><text x=\"111\" y=\"88\">D</text><text x=\"147\" y=\"88\">V</text><text x=\"183\" y=\"88\">V</text><text x=\"219\" y=\"88\">N</text><text x=\"39\" y=\"124\">V</text><text x=\"75\" y=\"124\">V</text><text x=\"111\" y=\"124\">D</text><text x=\"147\" y=\"124\">V</text><text x=\"183\" y=\"124\">V</text><text x=\"219\" y=\"124\">V</text><text x=\"39\" y=\"160\">N</text><text x=\"75\" y=\"160\">V</text><text x=\"111\" y=\"160\">V</text><text x=\"147\" y=\"160\">V</text><text x=\"183\" y=\"160\">N</text><text x=\"219\" y=\"160\">N</text><text x=\"39\" y=\"196\">V</text><text x=\"75\" y=\"196\">N</text><text x=\"111\" y=\"196\">V</text><text x=\"147\" y=\"196\">V</text><text x=\"183\" y=\"196\">N</text><text x=\"219\" y=\"196\">V</text></g><circle cx=\"111\" cy=\"119\" r=\"18\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"3\"/><rect x=\"258\" y=\"40\" width=\"26\" height=\"26\" rx=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"271\" y=\"58\" font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">V</text><text x=\"292\" y=\"58\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"start\">vacinado</text><rect x=\"258\" y=\"74\" width=\"26\" height=\"26\" rx=\"6\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"271\" y=\"92\" font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">N</text><text x=\"292\" y=\"92\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"start\">não vacinado</text><rect x=\"258\" y=\"108\" width=\"26\" height=\"26\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"271\" y=\"126\" font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">D</text><text x=\"292\" y=\"126\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"start\">doente</text><text x=\"322\" y=\"150\" font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">20 de 30 vacinados:</text><text x=\"322\" y=\"166\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">só 2 adoecem e</text><text x=\"322\" y=\"182\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">a doença para na</text><text x=\"322\" y=\"198\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">rodada 1</text></svg>"
+ }
+}

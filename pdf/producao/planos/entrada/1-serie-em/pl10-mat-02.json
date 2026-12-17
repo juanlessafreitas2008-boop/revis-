@@ -1,0 +1,59 @@
+{
+ "id": "pl10-mat-02",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "titulo": "Experimento da folha dobrada: a progressão geométrica que chega à Lua",
+ "bncc": [
+  "EM13MAT508",
+  "EM13MAT304"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Experimento",
+ "objetivos": [
+  "Registrar em tabela uma sequência gerada por um experimento e reconhecer nela uma progressão geométrica",
+  "Associar a PG de razão 2 à função exponencial de domínio discreto",
+  "Comparar crescimento exponencial com crescimento linear usando estimativas de espessura"
+ ],
+ "materiais": [
+  "Folhas de papel sulfite usadas (rascunho), 2 por grupo",
+  "Régua",
+  "Calculadora do celular",
+  "Tabela para registro no caderno"
+ ],
+ "preparo": "Separe folhas de rascunho do mesmo tamanho (A4). Copie no quadro a tabela com as colunas: número de dobras, número de camadas, espessura estimada (mm), área do retângulo visível (cm²). Combine que a espessura de uma folha comum é de aproximadamente 0,1 mm (uma resma de 500 folhas tem cerca de 5 cm, e 50 mm ÷ 500 = 0,1 mm).",
+ "etapas": [
+  {
+   "nome": "Aposta da turma",
+   "min": 6,
+   "texto": "Mostre uma folha e pergunte: se fosse possível dobrá-la ao meio 42 vezes, que altura teria a pilha? A altura da sala? De um prédio? Até a Lua? Anote as apostas no quadro sem comentar. Diga que hoje a turma vai fazer o experimento e usar a Matemática para continuar de onde as mãos não conseguem."
+  },
+  {
+   "nome": "Dobrar, contar e medir",
+   "min": 16,
+   "texto": "Em grupos de 4, cada grupo dobra a folha ao meio alternando a direção a cada dobra, uma dobra por vez. A cada dobra, o grupo conta as camadas pela borda, calcula a espessura (camadas × 0,1 mm) e mede com a régua os lados do retângulo visível para calcular a área. Os grupos vão perceber que depois de 6 ou 7 dobras o papel não dobra mais. Registre no quadro os resultados de um grupo: 0 dobra, 1 camada; 1, 2; 2, 4; 3, 8; 4, 16; 5, 32. A área começa em 21 × 29,7 = 623,7 cm² e cai pela metade a cada dobra.",
+   "fig": "pl10-mat-02-camadas",
+   "legenda": "As camadas dobram a cada dobra: 1, 2, 4, 8, 16, 32. Na tabela, a regra geral 2^n."
+  },
+  {
+   "nome": "Achando a regra",
+   "min": 10,
+   "texto": "Pergunte: o que acontece de uma linha para a outra? Na PA do cofrinho a gente somava; aqui se multiplica por 2. Apresente a progressão geométrica de razão q = 2 e escreva a regra: camadas(n) = 2^n e espessura(n) = 0,1 × 2^n mm, em que o sinal ^ indica a potência (2^n é 2 elevado a n). Peça que confiram: 7 dobras dão 128 camadas e 12,8 mm, pouco mais de 1 cm. Mostre que a área segue outra PG, de razão 1/2: área(n) = 623,7 × (1/2)^n. Explique que os pontos dessa tabela pertencem à função exponencial f(x) = 2^x, só que aqui x é natural."
+  },
+  {
+   "nome": "A calculadora vai à Lua",
+   "min": 12,
+   "texto": "Agora a calculadora continua o experimento. Com 10 dobras: 1 024 camadas, cerca de 10 cm. Com 20 dobras: 1 048 576 camadas, cerca de 105 m, altura de um prédio de uns 35 andares. Com 30 dobras: cerca de 107 km. Com 42 dobras: 0,1 × 2^42 mm, cerca de 440 mil km, mais do que a distância média entre a Terra e a Lua, que é de aproximadamente 384 mil km. Volte às apostas do início. Compare: se, em vez de dobrar, empilhássemos uma folha nova a cada passo (uma PA de razão 0,1 mm), depois de 42 passos a pilha teria 43 folhas e só 4,3 mm."
+  },
+  {
+   "nome": "Para onde mais isso vai",
+   "min": 6,
+   "texto": "Pergunte onde mais aparece o \"dobra a cada etapa\": uma mensagem que cada pessoa repassa para duas, bactérias que se dividem, juros que rendem sobre juros. Cada aluno escreve no caderno a diferença entre crescer somando (PA, função afim) e crescer multiplicando (PG, função exponencial), com um exemplo de cada."
+  }
+ ],
+ "avaliacao": "Confira a tabela de cada grupo (camadas e áreas corretas até a 5ª dobra) e o registro final individual. Considere atingido quando o aluno escreve a regra 2^n, explica que a razão multiplica e dá exemplo correto de crescimento linear e exponencial.",
+ "adaptacao": "Para estudantes com dificuldade motora, outro colega dobra e ele conta e registra. Para quem tem dificuldade com potências grandes, use a calculadora e foque na interpretação. Estudantes com baixa visão podem contar as camadas pelo tato na borda da folha.",
+ "casa": "Montar a tabela de uma mensagem que cada pessoa repassa para 3 amigos no dia seguinte: quantas pessoas a recebem no 1º, 2º, ..., 6º dia? Escrever a regra.",
+ "desenhos": {
+  "pl10-mat-02-camadas": "<svg viewBox=\"0 0 350 194\"><rect x=\"2\" y=\"2\" width=\"346\" height=\"190\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><g font-family=\"Arial\" fill=\"#16213f\"><line x1=\"40\" y1=\"160\" x2=\"220\" y2=\"160\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"220,160 213,163 213,157\" fill=\"#16213f\"/><line x1=\"40\" y1=\"160\" x2=\"40\" y2=\"14\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"40,14 43,21 37,21\" fill=\"#16213f\"/><text x=\"46\" y=\"24\" font-size=\"11\">camadas</text><text x=\"150\" y=\"186\" font-size=\"11\">dobras</text><rect x=\"52\" y=\"155.8\" width=\"20\" height=\"4.2\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"62\" y=\"174\" font-size=\"11\" text-anchor=\"middle\">0</text><text x=\"62\" y=\"149.8\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">1</text><rect x=\"80\" y=\"151.6\" width=\"20\" height=\"8.4\" rx=\"3\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"90\" y=\"174\" font-size=\"11\" text-anchor=\"middle\">1</text><text x=\"90\" y=\"145.6\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">2</text><rect x=\"108\" y=\"143.2\" width=\"20\" height=\"16.8\" rx=\"3\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"118\" y=\"174\" font-size=\"11\" text-anchor=\"middle\">2</text><text x=\"118\" y=\"137.2\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">4</text><rect x=\"136\" y=\"126.4\" width=\"20\" height=\"33.6\" rx=\"3\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"146\" y=\"174\" font-size=\"11\" text-anchor=\"middle\">3</text><text x=\"146\" y=\"120.4\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">8</text><rect x=\"164\" y=\"92.8\" width=\"20\" height=\"67.2\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"174\" y=\"174\" font-size=\"11\" text-anchor=\"middle\">4</text><text x=\"174\" y=\"86.8\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">16</text><rect x=\"192\" y=\"25.599999999999994\" width=\"20\" height=\"134.4\" rx=\"3\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"202\" y=\"174\" font-size=\"11\" text-anchor=\"middle\">5</text><text x=\"202\" y=\"19.599999999999994\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">32</text><rect x=\"232\" y=\"14\" width=\"108\" height=\"166\" rx=\"10\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"256\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">dobras</text><text x=\"312\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">camadas</text><line x1=\"240\" y1=\"40\" x2=\"332\" y2=\"40\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"256\" y=\"54\" font-size=\"11\" text-anchor=\"middle\">0</text><text x=\"312\" y=\"54\" font-size=\"11\" text-anchor=\"middle\">1</text><text x=\"256\" y=\"74\" font-size=\"11\" text-anchor=\"middle\">1</text><text x=\"312\" y=\"74\" font-size=\"11\" text-anchor=\"middle\">2</text><text x=\"256\" y=\"94\" font-size=\"11\" text-anchor=\"middle\">2</text><text x=\"312\" y=\"94\" font-size=\"11\" text-anchor=\"middle\">4</text><text x=\"256\" y=\"114\" font-size=\"11\" text-anchor=\"middle\">3</text><text x=\"312\" y=\"114\" font-size=\"11\" text-anchor=\"middle\">8</text><text x=\"256\" y=\"134\" font-size=\"11\" text-anchor=\"middle\">7</text><text x=\"312\" y=\"134\" font-size=\"11\" text-anchor=\"middle\">128</text><text x=\"256\" y=\"154\" font-size=\"11\" text-anchor=\"middle\">10</text><text x=\"312\" y=\"154\" font-size=\"11\" text-anchor=\"middle\">1 024</text><text x=\"256\" y=\"174\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">n</text><text x=\"312\" y=\"174\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">2^n</text><line x1=\"281\" y1=\"20\" x2=\"281\" y2=\"172\" stroke=\"#16213f\" stroke-width=\"2\"/></g></svg>"
+ }
+}

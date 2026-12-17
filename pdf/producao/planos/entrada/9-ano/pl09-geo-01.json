@@ -1,0 +1,60 @@
+{
+ "id": "pl09-geo-01",
+ "serie": "9º ano",
+ "materia": "Geografia",
+ "titulo": "Mão na massa: a anamorfose de quadradinhos da população mundial",
+ "bncc": [
+  "EF09GE14",
+  "EF09GE15"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Mão na massa",
+ "objetivos": [
+  "Construir uma anamorfose geográfica em que o tamanho de cada região representa sua população",
+  "Comparar a anamorfose com o mapa-múndi comum e explicar as diferenças",
+  "Transformar os mesmos dados em gráfico de barras e interpretar a desigualdade na distribuição da população"
+ ],
+ "materiais": [
+  "Papel quadriculado ou folhas com quadrados de 2 cm desenhados",
+  "Lápis de cor ou canetinhas de 6 cores",
+  "Tesoura e cola",
+  "1 cartolina por grupo",
+  "Mapa-múndi do livro didático ou atlas"
+ ],
+ "preparo": "Escreva no quadro a tabela da aula, com dados aproximados da ONU para a população mundial em 2023, arredondados para um total de 100%: Ásia 59%, África 18%, Europa 9%, América Latina e Caribe 8%, América do Norte 5%, Oceania 1%. Divida a turma em grupos de 4 e separe para cada grupo 100 quadrados de papel do mesmo tamanho (ou uma folha quadriculada para recortar).",
+ "etapas": [
+  {
+   "nome": "O mapa que mente sem mentir",
+   "min": 6,
+   "texto": "Mostre o mapa-múndi e pergunte: qual continente parece mais importante neste mapa? Ele é o que tem mais gente? Explique que o mapa comum mostra a área, e que a anamorfose é um mapa em que o tamanho de cada lugar muda conforme um dado, como população, riqueza ou emissão de poluentes. Hoje cada grupo vai fazer uma anamorfose da população com 100 quadradinhos, em que 1 quadradinho vale 1% das pessoas do planeta."
+  },
+  {
+   "nome": "Pintar e contar",
+   "min": 12,
+   "texto": "Cada grupo pinta os 100 quadrados com uma cor por região, seguindo a tabela: 59 quadrados para a Ásia, 18 para a África, 9 para a Europa, 8 para a América Latina e Caribe, 5 para a América do Norte e 1 para a Oceania. Antes de pintar, peça que confiram a soma: 59 + 18 + 9 + 8 + 5 + 1 = 100. Circule perguntando: quantos quadrados a Ásia tem a mais que todas as outras regiões juntas? (59 contra 41, ou seja, 18 a mais)."
+  },
+  {
+   "nome": "Montar a anamorfose",
+   "min": 14,
+   "texto": "Os grupos colam os quadrados na cartolina, encostados uns nos outros, tentando manter a posição de cada região no mundo: Américas à esquerda, Europa no alto ao centro, África abaixo dela, Ásia à direita e Oceania embaixo, à direita. Os blocos podem ficar com formato estranho, e essa é a graça. Mostre o desenho como exemplo, deixando claro que cada grupo pode montar o seu formato, desde que a quantidade de quadrados esteja certa.",
+   "fig": "pl09-geo-01-anamorfose",
+   "legenda": "Um exemplo de anamorfose da população: cada quadradinho vale 1% da população mundial (dados aproximados da ONU, 2023)."
+  },
+  {
+   "nome": "Galeria e comparação",
+   "min": 10,
+   "texto": "Os grupos expõem as cartolinas ao lado do mapa-múndi. Faça perguntas: que região cresceu em relação ao mapa comum? Qual encolheu? (A Ásia incha; a Oceania, que no mapa tem área grande, vira um único quadrado; a Europa, pequena em área, ganha 9 quadrados.) Que problemas uma região muito populosa enfrenta para garantir moradia, alimento e emprego? Anote as conclusões no quadro."
+  },
+  {
+   "nome": "Da anamorfose ao gráfico",
+   "min": 8,
+   "texto": "Peça que cada estudante transforme os mesmos dados num gráfico de barras no caderno, com uma barra por região e altura proporcional aos quadradinhos (por exemplo, 1 quadradinho do caderno para cada 1%). Feche perguntando: o que o gráfico mostra melhor e o que a anamorfose mostra melhor? Destaque que o mesmo dado pode virar mapa, tabela ou gráfico, e que escolher a forma de mostrar também é escolher o que destacar."
+  }
+ ],
+ "avaliacao": "Observe a cartolina (100 quadrados com a quantidade certa por região e legenda com o valor de cada quadrado) e o gráfico de barras individual. Critério: barras proporcionais aos dados e uma frase explicando por que a anamorfose é diferente do mapa-múndi.",
+ "adaptacao": "Para estudantes com deficiência visual, use quadrados de papelão ou EVA que possam ser tocados, e diferentes texturas no lugar das cores. Para dificuldade motora, os quadrados já vêm recortados. Em turma grande, cada grupo faz só duas regiões e a turma monta uma anamorfose coletiva na parede. Sem cartolina, monte no caderno com quadrinhos pintados.",
+ "casa": "Escolher outro dado (por exemplo, quantos colegas da turma moram em cada bairro) e desenhar uma anamorfose de quadradinhos com legenda explicando quanto vale cada quadrado.",
+ "desenhos": {
+  "pl09-geo-01-anamorfose": "<svg viewBox=\"0 0 400 200\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"196\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"200\" y=\"22\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">O mundo pelo tamanho da população</text><text x=\"200\" y=\"38\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">1 quadradinho = 1% das pessoas do planeta</text><path d=\"M40 70h11v11h-11zM51 70h11v11h-11zM62 70h11v11h-11zM40 81h11v11h-11zM51 81h11v11h-11z\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"57\" y=\"62\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">Am. do Norte 5</text><path d=\"M52 120h11v11h-11zM63 120h11v11h-11zM74 120h11v11h-11zM52 131h11v11h-11zM63 131h11v11h-11zM74 131h11v11h-11zM52 142h11v11h-11zM63 142h11v11h-11z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"70\" y=\"168\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">Am. Latina</text><text x=\"70\" y=\"181\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">e Caribe 8</text><path d=\"M150 66h11v11h-11zM161 66h11v11h-11zM172 66h11v11h-11zM150 77h11v11h-11zM161 77h11v11h-11zM172 77h11v11h-11zM150 88h11v11h-11zM161 88h11v11h-11zM172 88h11v11h-11z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"166\" y=\"58\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">Europa 9</text><path d=\"M144 112h11v11h-11zM155 112h11v11h-11zM166 112h11v11h-11zM177 112h11v11h-11zM144 123h11v11h-11zM155 123h11v11h-11zM166 123h11v11h-11zM177 123h11v11h-11zM144 134h11v11h-11zM155 134h11v11h-11zM166 134h11v11h-11zM177 134h11v11h-11zM144 145h11v11h-11zM155 145h11v11h-11zM166 145h11v11h-11zM177 145h11v11h-11zM144 156h11v11h-11zM155 156h11v11h-11z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"166\" y=\"180\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">África 18</text><path d=\"M228 58h11v11h-11zM239 58h11v11h-11zM250 58h11v11h-11zM261 58h11v11h-11zM272 58h11v11h-11zM283 58h11v11h-11zM294 58h11v11h-11zM305 58h11v11h-11zM228 69h11v11h-11zM239 69h11v11h-11zM250 69h11v11h-11zM261 69h11v11h-11zM272 69h11v11h-11zM283 69h11v11h-11zM294 69h11v11h-11zM305 69h11v11h-11zM228 80h11v11h-11zM239 80h11v11h-11zM250 80h11v11h-11zM261 80h11v11h-11zM272 80h11v11h-11zM283 80h11v11h-11zM294 80h11v11h-11zM305 80h11v11h-11zM228 91h11v11h-11zM239 91h11v11h-11zM250 91h11v11h-11zM261 91h11v11h-11zM272 91h11v11h-11zM283 91h11v11h-11zM294 91h11v11h-11zM305 91h11v11h-11zM228 102h11v11h-11zM239 102h11v11h-11zM250 102h11v11h-11zM261 102h11v11h-11zM272 102h11v11h-11zM283 102h11v11h-11zM294 102h11v11h-11zM305 102h11v11h-11zM228 113h11v11h-11zM239 113h11v11h-11zM250 113h11v11h-11zM261 113h11v11h-11zM272 113h11v11h-11zM283 113h11v11h-11zM294 113h11v11h-11zM305 113h11v11h-11zM228 124h11v11h-11zM239 124h11v11h-11zM250 124h11v11h-11zM261 124h11v11h-11zM272 124h11v11h-11zM283 124h11v11h-11zM294 124h11v11h-11zM305 124h11v11h-11zM228 135h11v11h-11zM239 135h11v11h-11zM250 135h11v11h-11z\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"300\" y=\"166\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Ásia 59</text><path d=\"M340 160h11v11h-11z\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"345\" y=\"184\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">Oceania 1</text></svg>"
+ }
+}

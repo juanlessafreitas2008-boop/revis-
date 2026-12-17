@@ -1,0 +1,59 @@
+{
+ "id": "pl04-mat-02",
+ "serie": "4º ano",
+ "materia": "Matemática",
+ "titulo": "Missões da festa: repartir ou medir na divisão",
+ "bncc": [
+  "EF04MA07",
+  "EF04MA04"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Desafio em equipes",
+ "objetivos": [
+  "Resolver problemas de divisão com divisor de até dois algarismos nos sentidos de repartir igualmente e de medir (quantas vezes cabe)",
+  "Usar estratégias diferentes: estimativa, subtrações sucessivas e algoritmo",
+  "Conferir a divisão pela multiplicação e decidir o que fazer com o resto"
+ ],
+ "materiais": [
+  "Envelopes com 4 cartões de missão por equipe",
+  "Folha de resolução dividida em quatro quadros",
+  "Tampinhas ou palitos para quem quiser representar",
+  "Placar no quadro"
+ ],
+ "preparo": "Escreva os cartões de missão da etapa 3, um conjunto por equipe. Desenhe no quadro uma tabela de pontos com 4 colunas: resposta certa, duas estratégias, prova real, resto explicado. Divida a turma em equipes de 4.",
+ "etapas": [
+  {
+   "nome": "Repartir ou medir?",
+   "min": 8,
+   "texto": "Conte que a turma vai organizar uma festa e mostre o desenho. Na primeira pergunta, já se sabe em quantos pratos dividir e se procura quanto vai em cada um (repartir). Na segunda, já se sabe quanto cabe em cada mesa e se procura quantas mesas são necessárias (medir). Pergunte: nas duas, que conta resolve? Por que, nas mesas, a resposta é 13 e não 12?",
+   "fig": "pl04-mat-02-festa",
+   "legenda": "Repartir 96 doces em 8 pratos e medir quantas mesas de 6 lugares recebem 75 pessoas."
+  },
+  {
+   "nome": "Três caminhos para a mesma conta",
+   "min": 10,
+   "texto": "Resolva 96 ÷ 8 no quadro de três jeitos. Estimativa: 8 × 10 = 80, faltam 16, e 8 × 2 = 16, então 10 + 2 = 12. Subtrações sucessivas: tirar 8 de 96 até chegar a zero, contando quantas vezes (12). Algoritmo: 9 dezenas divididas por 8 dá 1 dezena e sobra 1 dezena; 16 unidades divididas por 8 dá 2. Termine com a prova real: 8 × 12 = 96. Diga que as equipes podem escolher o caminho, mas precisam mostrar dois."
+  },
+  {
+   "nome": "Desafio das missões",
+   "min": 20,
+   "texto": "Cada equipe abre o envelope e resolve as 4 missões. Missão A: 168 copos vêm em pacotes de 12; quantos pacotes? (14, medir). Missão B: 250 balas divididas igualmente entre 24 alunos; quantas para cada um e quantas sobram? (10 para cada, sobram 10, repartir). Missão C: 195 figurinhas guardadas em 15 envelopes iguais; quantas em cada? (13, repartir). Missão D: 75 convidados, mesas de 6 lugares; quantas mesas? (13, medir). Pontuação por missão: 1 ponto pela resposta, 1 por duas estratégias, 1 pela prova real, 1 por explicar o resto. Circule perguntando: esta missão é de repartir ou de medir?"
+  },
+  {
+   "nome": "Debate do resto",
+   "min": 8,
+   "texto": "Cada equipe apresenta uma missão. Destaque as missões B e D: nas balas, as 10 que sobram podem ficar para a professora ou ser sorteadas, mas não entram na conta de cada aluno; nas mesas, as 3 pessoas que sobram precisam de mais uma mesa, por isso 13. Pergunte: em que situações o resto obriga a aumentar a resposta? Registre no quadro a conclusão da turma."
+  },
+  {
+   "nome": "Bilhete de saída",
+   "min": 4,
+   "texto": "Cada aluno resolve sozinho, num papel: \"91 alunos vão ao passeio em grupos de 7. Quantos grupos?\" e faz a prova real (7 × 13 = 91). Recolha na porta para ver quem já domina a divisão e quem precisa de outra aula com material concreto."
+  }
+ ],
+ "avaliacao": "Placar da equipe e bilhete de saída individual. Critério: identifica se o problema é de repartir ou de medir, chega ao quociente correto por pelo menos uma estratégia, faz a prova real e interpreta o resto de acordo com a situação.",
+ "adaptacao": "Para quem ainda não domina o algoritmo, ofereça tampinhas e números menores na mesma situação (24 doces em 4 pratos). Estudantes com deficiência visual podem usar palitos organizados em montes e ditar a resposta. Em turma grande, cada equipe resolve só 2 missões e troca com a equipe vizinha para conferir.",
+ "casa": "Inventar um problema de repartir e um de medir com coisas de casa (pregadores, colheres, pacotes de biscoito), resolver e escrever a prova real.",
+ "desenhos": {
+  "pl04-mat-02-festa": "<svg viewBox=\"0 0 340 196\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"192\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"24\" font-family=\"Arial\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">Duas perguntas de divisão</text><rect x=\"10\" y=\"34\" width=\"156\" height=\"150\" rx=\"12\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"174\" y=\"34\" width=\"156\" height=\"150\" rx=\"12\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"88\" y=\"52\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">REPARTIR</text><text x=\"252\" y=\"52\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">MEDIR</text><ellipse cx=\"30\" cy=\"74\" rx=\"15\" ry=\"11\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"30\" y=\"78\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">12</text><ellipse cx=\"64\" cy=\"74\" rx=\"15\" ry=\"11\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"64\" y=\"78\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">12</text><ellipse cx=\"98\" cy=\"74\" rx=\"15\" ry=\"11\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"98\" y=\"78\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">12</text><ellipse cx=\"132\" cy=\"74\" rx=\"15\" ry=\"11\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"132\" y=\"78\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">12</text><ellipse cx=\"30\" cy=\"114\" rx=\"15\" ry=\"11\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"30\" y=\"118\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">12</text><ellipse cx=\"64\" cy=\"114\" rx=\"15\" ry=\"11\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"64\" y=\"118\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">12</text><ellipse cx=\"98\" cy=\"114\" rx=\"15\" ry=\"11\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"98\" y=\"118\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">12</text><ellipse cx=\"132\" cy=\"114\" rx=\"15\" ry=\"11\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"132\" y=\"118\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">12</text><rect x=\"181\" y=\"66\" width=\"18\" height=\"20\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"190\" y=\"80\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">6</text><rect x=\"202\" y=\"66\" width=\"18\" height=\"20\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"211\" y=\"80\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">6</text><rect x=\"223\" y=\"66\" width=\"18\" height=\"20\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"232\" y=\"80\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">6</text><rect x=\"244\" y=\"66\" width=\"18\" height=\"20\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"253\" y=\"80\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">6</text><rect x=\"265\" y=\"66\" width=\"18\" height=\"20\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"274\" y=\"80\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">6</text><rect x=\"286\" y=\"66\" width=\"18\" height=\"20\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"295\" y=\"80\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">6</text><rect x=\"307\" y=\"66\" width=\"18\" height=\"20\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"316\" y=\"80\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">6</text><rect x=\"181\" y=\"94\" width=\"18\" height=\"20\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"190\" y=\"108\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">6</text><rect x=\"202\" y=\"94\" width=\"18\" height=\"20\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"211\" y=\"108\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">6</text><rect x=\"223\" y=\"94\" width=\"18\" height=\"20\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"232\" y=\"108\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">6</text><rect x=\"244\" y=\"94\" width=\"18\" height=\"20\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"253\" y=\"108\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">6</text><rect x=\"265\" y=\"94\" width=\"18\" height=\"20\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"274\" y=\"108\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">6</text><rect x=\"286\" y=\"94\" width=\"18\" height=\"20\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"295\" y=\"108\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">3</text><text x=\"88\" y=\"146\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">96 doces em 8 pratos:</text><text x=\"88\" y=\"162\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">quantos em cada?</text><text x=\"88\" y=\"177\" font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">12 em cada prato</text><text x=\"252\" y=\"146\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">75 pessoas, 6 por mesa:</text><text x=\"252\" y=\"162\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\">quantas mesas?</text><text x=\"252\" y=\"177\" font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#16213f\">12 cheias + 1 = 13</text></svg>"
+ }
+}

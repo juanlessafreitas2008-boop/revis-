@@ -1,0 +1,64 @@
+{
+ "id": "pl09-cie-02",
+ "serie": "9º ano",
+ "materia": "Ciências",
+ "titulo": "Caçada às mariposas de papel: a seleção natural em jogo",
+ "bncc": [
+  "EF09CI11",
+  "EF09CI10"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Jogo",
+ "objetivos": [
+  "Simular como a seleção natural atua sobre variantes de uma mesma população",
+  "Representar em gráfico a mudança na frequência das variantes ao longo de gerações",
+  "Comparar a explicação de Darwin com a de Lamarck para a mudança das espécies"
+ ],
+ "materiais": [
+  "Folhas de jornal (2 por grupo)",
+  "Recortes de jornal em forma de mariposa (cerca de 40 por grupo)",
+  "Recortes de papel colorido liso do mesmo tamanho (cerca de 40 por grupo)",
+  "Prendedores de roupa (o bico do predador)",
+  "Celular para cronometrar",
+  "Ficha de registro e papel quadriculado"
+ ],
+ "preparo": "Recorte as mariposas, todas do mesmo tamanho (cerca de 3 cm). Em cada grupo de 5, separe 20 de jornal e 20 coloridas para a geração 0 e deixe o restante numa reserva. Escreva no quadro a tabela: geração, capturadas de cada tipo, sobreviventes de cada tipo, nova geração.",
+ "etapas": [
+  {
+   "nome": "O mistério das mariposas",
+   "min": 6,
+   "texto": "Conte o caso histórico, bem documentado, da mariposa Biston betularia na Inglaterra: durante a Revolução Industrial, a fuligem escureceu troncos de árvores e as formas escuras da mariposa ficaram mais comuns nessas regiões. Pergunte: as mariposas mudaram de cor de propósito? Ou aconteceu outra coisa? Anote as explicações da turma em duas colunas, sem julgar ainda."
+  },
+  {
+   "nome": "Montagem do tabuleiro",
+   "min": 6,
+   "texto": "Cada grupo abre o jornal na mesa ou no chão e espalha as 40 mariposas, 20 de jornal e 20 coloridas, sem esconder nenhuma por baixo. Funções: 2 predadores, 1 cronometrista, 1 contador, 1 anotador. Regras do predador: pega uma mariposa por vez com o prendedor, sem passar a mão no tabuleiro, por 15 segundos, e coloca a presa num copo.",
+   "fig": "pl09-cie-02-tabuleiro",
+   "legenda": "Tabuleiro do jogo: no fundo de jornal, as mariposas de jornal se camuflam e as coloridas aparecem."
+  },
+  {
+   "nome": "Três gerações de caçada",
+   "min": 20,
+   "texto": "Rodada 1: os predadores caçam por 15 segundos e o contador registra as capturas de cada tipo. As sobreviventes se reproduzem: o grupo monta a nova geração de 40 mariposas mantendo a proporção das sobreviventes. Exemplo: sobraram 16 de jornal e 8 coloridas, então 16 de 24 são de jornal, cerca de 66,7%, e 66,7% de 40 dá cerca de 27; a nova geração fica com 27 de jornal e 13 coloridas (use a reserva). Na rodada seguinte do exemplo, sobraram 22 de jornal e 4 coloridas: 22 de 26 é cerca de 84,6%, e a nova geração fica com 34 de jornal e 6 coloridas. Repita até a geração 2 e troque os predadores a cada rodada para ninguém ficar só olhando."
+  },
+  {
+   "nome": "Gráfico e análise",
+   "min": 10,
+   "texto": "Cada grupo faz no quadriculado um gráfico de colunas com os dois tipos em cada geração. Compare os grupos: em todos a variante camuflada aumentou? Pergunte: alguma mariposa mudou de cor durante o jogo? (Não: a cor de cada uma era fixa.) O que mudou foi a proporção de cada tipo na população, porque o ambiente favoreceu quem já nascia camuflado e essa característica passa para os descendentes.",
+   "fig": "pl09-cie-02-grafico",
+   "legenda": "Exemplo de resultado: a variante de jornal passa de 20 para 34 em duas gerações."
+  },
+  {
+   "nome": "Darwin ou Lamarck?",
+   "min": 8,
+   "texto": "Volte às explicações da abertura e classifique-as. Lamarck propôs que os seres se transformam pelo uso e desuso de partes do corpo e que essas mudanças adquiridas passam aos filhos (\"a mariposa escureceu porque precisava\"). Darwin propôs que já existe variação na população e que o ambiente seleciona as variantes mais vantajosas, que deixam mais descendentes. Pergunte qual explicação o jogo representou e por quê. Feche lembrando que hoje se sabe que a variação vem de mutações e da reprodução sexuada."
+  }
+ ],
+ "avaliacao": "Ficha do grupo com a tabela das 3 gerações, o gráfico e uma resposta escrita: por que a proporção de mariposas de jornal aumentou? Critério: usar as ideias de variação, ambiente, sobrevivência e herança, e diferenciar corretamente Darwin de Lamarck.",
+ "adaptacao": "Estudantes com deficiência visual podem ser contadores, com mariposas coloridas de papel mais grosso, que dá para diferenciar pelo toque. Para dificuldade motora, o predador usa a mão em vez do prendedor. Sem jornal, use tecido estampado e mariposas recortadas de revista com estampa parecida.",
+ "casa": "Escrever um pequeno texto explicando, como se fosse Darwin, por que a maioria das lagartas de uma horta é verde, e depois a mesma explicação como se fosse Lamarck.",
+ "desenhos": {
+  "pl09-cie-02-tabuleiro": "<svg viewBox=\"0 0 340 194\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"190\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"22\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">O tabuleiro: fundo de jornal</text><rect x=\"16\" y=\"32\" width=\"308\" height=\"128\" rx=\"8\" fill=\"#efe9dc\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"26\" y1=\"44\" x2=\"314\" y2=\"44\" stroke=\"#b9b2a3\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"26\" y1=\"54\" x2=\"314\" y2=\"54\" stroke=\"#b9b2a3\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"26\" y1=\"64\" x2=\"314\" y2=\"64\" stroke=\"#b9b2a3\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"26\" y1=\"74\" x2=\"314\" y2=\"74\" stroke=\"#b9b2a3\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"26\" y1=\"84\" x2=\"314\" y2=\"84\" stroke=\"#b9b2a3\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"26\" y1=\"94\" x2=\"314\" y2=\"94\" stroke=\"#b9b2a3\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"26\" y1=\"104\" x2=\"314\" y2=\"104\" stroke=\"#b9b2a3\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"26\" y1=\"114\" x2=\"314\" y2=\"114\" stroke=\"#b9b2a3\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"26\" y1=\"124\" x2=\"314\" y2=\"124\" stroke=\"#b9b2a3\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"26\" y1=\"134\" x2=\"314\" y2=\"134\" stroke=\"#b9b2a3\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"26\" y1=\"144\" x2=\"314\" y2=\"144\" stroke=\"#b9b2a3\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"26\" y1=\"154\" x2=\"314\" y2=\"154\" stroke=\"#b9b2a3\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M52 66 q-14 -12 -16 2 q4 10 16 2 q12 8 16 -2 q-2 -14 -16 -2z\" fill=\"#efe9dc\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M98 120 q-14 -12 -16 2 q4 10 16 2 q12 8 16 -2 q-2 -14 -16 -2z\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M150 74 q-14 -12 -16 2 q4 10 16 2 q12 8 16 -2 q-2 -14 -16 -2z\" fill=\"#efe9dc\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M204 130 q-14 -12 -16 2 q4 10 16 2 q12 8 16 -2 q-2 -14 -16 -2z\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M262 70 q-14 -12 -16 2 q4 10 16 2 q12 8 16 -2 q-2 -14 -16 -2z\" fill=\"#efe9dc\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M290 124 q-14 -12 -16 2 q4 10 16 2 q12 8 16 -2 q-2 -14 -16 -2z\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M124 98 q-14 -12 -16 2 q4 10 16 2 q12 8 16 -2 q-2 -14 -16 -2z\" fill=\"#efe9dc\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M230 98 q-14 -12 -16 2 q4 10 16 2 q12 8 16 -2 q-2 -14 -16 -2z\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"30\" y=\"168\" width=\"16\" height=\"14\" rx=\"3\" fill=\"#efe9dc\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"52\" y=\"180\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\">de jornal (camuflada)</text><rect x=\"196\" y=\"168\" width=\"16\" height=\"14\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"218\" y=\"180\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\">lisa colorida</text></svg>",
+  "pl09-cie-02-grafico": "<svg viewBox=\"0 0 340 200\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"196\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"22\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Exemplo de resultado: 40 mariposas por geração</text><line x1=\"40\" y1=\"176\" x2=\"320\" y2=\"176\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"176\" x2=\"40\" y2=\"40\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"34\" y=\"180.0\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">0</text><line x1=\"40\" y1=\"176.0\" x2=\"320\" y2=\"176.0\" stroke=\"#d8d0c0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"34\" y=\"148.0\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">10</text><line x1=\"40\" y1=\"144.0\" x2=\"320\" y2=\"144.0\" stroke=\"#d8d0c0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"34\" y=\"116.0\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">20</text><line x1=\"40\" y1=\"112.0\" x2=\"320\" y2=\"112.0\" stroke=\"#d8d0c0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"34\" y=\"84.0\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">30</text><line x1=\"40\" y1=\"80.0\" x2=\"320\" y2=\"80.0\" stroke=\"#d8d0c0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"34\" y=\"52.0\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">40</text><line x1=\"40\" y1=\"48.0\" x2=\"320\" y2=\"48.0\" stroke=\"#d8d0c0\" stroke-width=\"1\" stroke-linecap=\"round\"/><rect x=\"64\" y=\"112.0\" width=\"30\" height=\"64.0\" rx=\"3\" fill=\"#efe9dc\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"79\" y=\"107.0\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">20</text><rect x=\"98\" y=\"112.0\" width=\"30\" height=\"64.0\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"113\" y=\"107.0\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">20</text><text x=\"96\" y=\"192\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">geração 0</text><rect x=\"154\" y=\"89.6\" width=\"30\" height=\"86.4\" rx=\"3\" fill=\"#efe9dc\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"169\" y=\"84.6\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">27</text><rect x=\"188\" y=\"134.4\" width=\"30\" height=\"41.6\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"203\" y=\"129.4\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">13</text><text x=\"186\" y=\"192\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">geração 1</text><rect x=\"244\" y=\"67.19999999999999\" width=\"30\" height=\"108.80000000000001\" rx=\"3\" fill=\"#efe9dc\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"259\" y=\"62.19999999999999\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">34</text><rect x=\"278\" y=\"156.8\" width=\"30\" height=\"19.200000000000003\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"293\" y=\"151.8\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">6</text><text x=\"276\" y=\"192\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">geração 2</text></svg>"
+ }
+}

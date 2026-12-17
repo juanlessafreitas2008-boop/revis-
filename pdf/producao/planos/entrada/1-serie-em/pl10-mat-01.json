@@ -1,0 +1,59 @@
+{
+ "id": "pl10-mat-01",
+ "serie": "1ª série EM",
+ "materia": "Matemática",
+ "titulo": "Gincana do cofrinho: a progressão aritmética como função de pontos",
+ "bncc": [
+  "EM13MAT507"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Gincana",
+ "objetivos": [
+  "Reconhecer uma progressão aritmética e determinar sua razão",
+  "Deduzir o termo geral de uma PA e associá-lo a uma função afim de domínio discreto",
+  "Calcular a soma dos termos de uma PA pela ideia de somar pares de extremos"
+ ],
+ "materiais": [
+  "Quadro",
+  "5 envelopes com as tarefas impressas ou copiadas à mão",
+  "Papel quadriculado ou caderno",
+  "Régua",
+  "Placar no canto do quadro"
+ ],
+ "preparo": "Copie as cinco tarefas da etapa 3 em tiras de papel, uma por envelope, e numere os envelopes. Desenhe no quadro um placar com 5 colunas. Faça as contas antes, conferindo as respostas indicadas no plano.",
+ "etapas": [
+  {
+   "nome": "O cofrinho da Bia",
+   "min": 7,
+   "texto": "Conte a situação inventada: Bia guardou R$ 5 na primeira semana do ano e decidiu guardar, a cada semana, R$ 3 a mais que na anterior. Escreva no quadro 5, 8, 11, ... e pergunte quanto ela guarda na 4ª semana (14) e na 10ª. Deixe que tentem contar de 3 em 3 e pergunte: e na 52ª semana, vamos contar tudo? Diga que a gincana vai construir um atalho e combine a notação: a(n) é o valor guardado na semana n. Apresente os nomes: sequência em que se soma sempre o mesmo número é uma progressão aritmética, e esse número é a razão (r = 3)."
+  },
+  {
+   "nome": "Regras da gincana",
+   "min": 4,
+   "texto": "Forme 5 equipes. A cada 5 minutos, ao seu sinal, as equipes abrem o envelope seguinte. Quem termina primeiro levanta a mão; você confere e, se estiver certo, a equipe ganha 3 pontos, a segunda 2 e as demais com resposta certa 1. Cada tarefa precisa ter a explicação escrita, não só o número."
+  },
+  {
+   "nome": "Cinco envelopes",
+   "min": 25,
+   "texto": "Envelope 1: quais sequências são PA e qual a razão? (2, 5, 8, 11) PA de razão 3; (10, 7, 4, 1) PA de razão menos 3; (1, 2, 4, 8) não é PA; (3, 3, 3, 3) PA de razão 0. Envelope 2: escrever uma fórmula para o valor da semana n. Espera-se a(n) = 5 + 3(n menos 1), que simplifica para a(n) = 3n + 2; daí a(10) = 32 e a(52) = 158. Envelope 3: marcar no papel quadriculado os pontos (1, 5), (2, 8), (3, 11), (4, 14), (5, 17), (6, 20) e responder: os pontos estão alinhados? Pode ligar com uma linha cheia? Envelope 4: quanto Bia juntou nas 10 primeiras semanas? Dica: some a primeira com a última semana, a segunda com a penúltima. Resposta: 5 pares de 37, total R$ 185. Envelope 5: em que semana ela guarda R$ 50? (3n + 2 = 50, n = 16) e quanto terá juntado até lá (16 × 55 ÷ 2 = R$ 440)."
+  },
+  {
+   "nome": "PA ou função afim?",
+   "min": 10,
+   "texto": "Corrija o envelope 3 com o desenho. Os pontos ficam sobre a reta y = 3x + 2, mas só existem para n = 1, 2, 3...: não há semana 2,5. Por isso a PA é uma função afim de domínio discreto, e a razão faz o papel da taxa de variação. Depois formalize a soma com o envelope 4: S(n) = (a(1) + a(n)) · n ÷ 2. Conte que, segundo uma história famosa, o matemático Gauss, ainda menino, somou de 1 a 100 com esse truque de pares e chegou a 5050.",
+   "fig": "pl10-mat-01-grafico",
+   "legenda": "Valores guardados por Bia em cada semana: pontos alinhados sobre a reta y = 3x + 2, mas só nos números naturais."
+  },
+  {
+   "nome": "Placar e desafio final",
+   "min": 4,
+   "texto": "Anuncie a equipe campeã. Deixe um desafio rápido para o caderno: se Bia começasse com R$ 2 e aumentasse R$ 4 por semana, quanto guardaria na semana 20? (a(20) = 2 + 19 × 4 = 78). Quem terminar confere com o colega."
+  }
+ ],
+ "avaliacao": "Recolha as folhas dos envelopes 2 e 4 de cada equipe. Considere que o objetivo foi atingido quando a equipe chega ao termo geral com justificativa e usa a ideia de pares na soma. No desafio final, observe individualmente quem aplica a fórmula sem precisar listar todos os termos.",
+ "adaptacao": "Para estudantes com dificuldade em cálculo, permita calculadora no envelope 4 e 5, o foco é o raciocínio. Ofereça o quadriculado já com eixos desenhados para quem tem dificuldade motora. Estudantes cegos podem marcar os pontos com tampinhas coladas numa folha com barbante como eixo.",
+ "casa": "Criar uma situação do dia a dia que forme uma PA (economia, treino, leitura de páginas), escrever os 5 primeiros termos, o termo geral e o 20º termo.",
+ "desenhos": {
+  "pl10-mat-01-grafico": "<svg viewBox=\"0 0 320 196\"><rect x=\"2\" y=\"2\" width=\"316\" height=\"192\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><g font-family=\"Arial\" fill=\"#16213f\"><line x1=\"50\" y1=\"168\" x2=\"300\" y2=\"168\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"300,168 293,171 293,165\" fill=\"#16213f\"/><line x1=\"50\" y1=\"168\" x2=\"50\" y2=\"14\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"50,14 53,21 47,21\" fill=\"#16213f\"/><text x=\"250\" y=\"160\" font-size=\"11\">semana n</text><text x=\"56\" y=\"22\" font-size=\"11\">R$ guardado</text><line x1=\"46\" y1=\"138\" x2=\"290\" y2=\"138\" stroke=\"#c9c2b8\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"22\" y=\"142\" font-size=\"11\">5</text><line x1=\"46\" y1=\"108\" x2=\"290\" y2=\"108\" stroke=\"#c9c2b8\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"22\" y=\"112\" font-size=\"11\">10</text><line x1=\"46\" y1=\"78\" x2=\"290\" y2=\"78\" stroke=\"#c9c2b8\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"22\" y=\"82\" font-size=\"11\">15</text><line x1=\"46\" y1=\"48\" x2=\"290\" y2=\"48\" stroke=\"#c9c2b8\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text x=\"22\" y=\"52\" font-size=\"11\">20</text><line x1=\"50\" y1=\"156\" x2=\"289.4\" y2=\"42.60000000000001\" stroke=\"#e0708c\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><circle cx=\"88\" cy=\"138\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"88\" y=\"184\" font-size=\"11\" text-anchor=\"middle\">1</text><text x=\"76\" y=\"128\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">5</text><circle cx=\"126\" cy=\"120\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"126\" y=\"184\" font-size=\"11\" text-anchor=\"middle\">2</text><text x=\"114\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">8</text><circle cx=\"164\" cy=\"102\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"164\" y=\"184\" font-size=\"11\" text-anchor=\"middle\">3</text><text x=\"152\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">11</text><circle cx=\"202\" cy=\"84\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"202\" y=\"184\" font-size=\"11\" text-anchor=\"middle\">4</text><text x=\"190\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">14</text><circle cx=\"240\" cy=\"66\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"240\" y=\"184\" font-size=\"11\" text-anchor=\"middle\">5</text><text x=\"228\" y=\"56\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">17</text><circle cx=\"278\" cy=\"48\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"278\" y=\"184\" font-size=\"11\" text-anchor=\"middle\">6</text><text x=\"266\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">20</text><rect x=\"68\" y=\"30\" width=\"96\" height=\"26\" rx=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"116\" y=\"48\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">a(n) = 3n + 2</text></g></svg>"
+ }
+}

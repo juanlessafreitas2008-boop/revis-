@@ -1,0 +1,59 @@
+{
+ "id": "pl02-mat-05",
+ "serie": "2º ano",
+ "materia": "Matemática",
+ "titulo": "Detetives das formas: as pegadas dos sólidos",
+ "bncc": [
+  "EF02MA14",
+  "EF02MA15"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Investigação",
+ "objetivos": [
+  "Reconhecer e nomear cubo, bloco retangular, pirâmide, cone, cilindro e esfera em objetos do dia a dia",
+  "Comparar os sólidos pelas suas características (rola ou não rola, tem faces planas, tem pontas)",
+  "Relacionar as faces planas dos sólidos às figuras planas círculo, quadrado, retângulo e triângulo"
+ ],
+ "materiais": [
+  "Caixa de papelão com objetos: dado ou caixinha cúbica, caixa de creme dental ou de sapato, lata ou rolo de papel, chapéu de aniversário ou casquinha, bola",
+  "Uma pirâmide de base quadrada feita de papel (molde dobrado) ou de massinha",
+  "Folhas brancas e lápis de cor para contornar as faces",
+  "Ficha de investigação com duas perguntas por sólido: rola? que pegada deixa?"
+ ],
+ "preparo": "Junte os objetos na caixa misteriosa e faça a pirâmide de papel antes. Divida a turma em 6 grupos de detetives e prepare para cada grupo uma ficha de investigação com as colunas: nome do objeto, rola ou não rola, desenho da pegada.",
+ "etapas": [
+  {
+   "nome": "A caixa misteriosa",
+   "min": 8,
+   "texto": "Com os olhos fechados, uma criança põe a mão na caixa, pega um objeto e descreve sem dizer o nome: é redondo, tem uma ponta, é liso. A turma tenta adivinhar. Depois de 4 ou 5 rodadas, coloque os objetos em fila na mesa e apresente o nome do sólido de cada um: o dado parece um cubo, a caixa de creme dental é um bloco retangular, a lata é um cilindro, o chapéu é um cone, a bola é uma esfera."
+  },
+  {
+   "nome": "Rola ou não rola?",
+   "min": 10,
+   "texto": "Cada grupo recebe um ou dois objetos e testa numa mesa inclinada com um caderno: o objeto rola? Para que lado? Em seguida a turma compara: a esfera rola para qualquer lado, o cilindro e o cone rolam deitados, mas o cone faz uma curva e volta, e o cubo, o bloco e a pirâmide só deslizam. Pergunte: o que os que rolam têm em comum? Ajude a perceber a parte curva (arredondada)."
+  },
+  {
+   "nome": "Pegadas dos sólidos",
+   "min": 20,
+   "texto": "Agora os detetives investigam as faces planas. Cada grupo apoia o sólido na folha e contorna com lápis cada lado plano, como se fosse a pegada que ele deixa. Perguntas para as mesas: quantas pegadas diferentes o bloco retangular deixa? A pirâmide deixa que figuras? A esfera deixa alguma pegada? Os grupos registram na ficha o nome do sólido, se rola e o desenho das pegadas, pintando cada figura plana de uma cor. Troque os objetos entre os grupos para que todos investiguem pelo menos 3 sólidos.",
+   "fig": "pl02-mat-05-pegadas",
+   "legenda": "Alguns sólidos e as pegadas que deixam no papel: o cubo deixa quadrados, o cilindro e o cone deixam círculos, a pirâmide de base quadrada deixa um quadrado e triângulos."
+  },
+  {
+   "nome": "Mural das descobertas",
+   "min": 8,
+   "texto": "Monte no quadro uma tabela com os sólidos e as pegadas encontradas pelos grupos. Confira junto: o cubo deixa só quadrados; o bloco retangular deixa retângulos (às vezes também quadrados); o cilindro deixa dois círculos; o cone, um círculo; a pirâmide, um quadrado e quatro triângulos; a esfera não deixa pegada plana, porque não tem face plana. Peça que as crianças nomeiem as figuras planas enquanto apontam."
+  },
+  {
+   "nome": "Caça no ambiente",
+   "min": 4,
+   "texto": "Para fechar, as crianças olham ao redor e dizem objetos da sala que lembram os sólidos estudados: a lixeira lembra um cilindro, o armário lembra um bloco retangular. Anote as ideias no quadro e peça que cada criança escolha uma para desenhar em casa."
+  }
+ ],
+ "avaliacao": "Recolha as fichas de investigação e confira se os grupos registraram corretamente se o sólido rola e quais figuras planas aparecem nas pegadas. Na conversa final, observe se a criança nomeia os sólidos e as figuras planas e relaciona um objeto real ao sólido certo.",
+ "adaptacao": "Esta investigação é muito boa para estudantes cegos: deixe que explorem os sólidos pelo tato e contornem as faces com cola colorida ou barbante para sentir a pegada. Para quem tem dificuldade motora no contorno, um colega segura o sólido firme. Se faltar objeto, use massinha ou molde de papel dos sólidos.",
+ "casa": "Encontrar em casa um objeto que lembre cada um destes sólidos: cubo, cilindro e esfera, desenhar e escrever o nome do objeto e do sólido.",
+ "desenhos": {
+  "pl02-mat-05-pegadas": "<svg viewBox=\"0 0 400 226\"><rect x=\"2\" y=\"2\" width=\"396\" height=\"222\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M40 44 h32 v32 h-32z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M40 44 l12.8 -12.8 h32 l-12.8 12.8z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M72 44 l12.8 -12.8 v32 l-12.8 12.8z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"60\" y=\"100\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">cubo</text><ellipse cx=\"160\" cy=\"44\" rx=\"18\" ry=\"7\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M142 44 v36 a18 7 0 0 0 36 0 v-36\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"160\" y=\"100\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">cilindro</text><path d=\"M250 34 L232 80 a18 7 0 0 0 36 0 z\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"250\" y=\"100\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">cone</text><path d=\"M340 30 L318 78 L348 84 z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M340 30 L348 84 L364 72 z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"340\" y=\"100\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#16213f\">pirâmide</text><line x1=\"14\" y1=\"112\" x2=\"386\" y2=\"112\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"200\" y=\"130\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">pegadas no papel (o contorno das faces planas)</text><rect x=\"44\" y=\"146\" width=\"32\" height=\"32\" rx=\"2\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"60\" y=\"200\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">quadrado</text><circle cx=\"160\" cy=\"162\" r=\"16\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"160\" y=\"200\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">círculo</text><circle cx=\"250\" cy=\"162\" r=\"16\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"250\" y=\"200\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">círculo</text><rect x=\"316\" y=\"150\" width=\"24\" height=\"24\" rx=\"2\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><path d=\"M346 174 l12 -24 l12 24 z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"343\" y=\"200\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">quadrado e</text><text x=\"343\" y=\"214\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">triângulos</text></svg>"
+ }
+}

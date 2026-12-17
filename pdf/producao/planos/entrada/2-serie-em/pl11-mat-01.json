@@ -1,0 +1,59 @@
+{
+ "id": "pl11-mat-01",
+ "serie": "2ª série EM",
+ "materia": "Matemática",
+ "titulo": "Banco Reta contra Banco Curva: jogo dos juros simples e compostos",
+ "bncc": [
+  "EM13MAT303",
+  "EM13MAT304"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Jogo",
+ "objetivos": [
+  "Calcular montantes em juros simples e em juros compostos para diferentes prazos",
+  "Comparar o crescimento linear dos juros simples com o crescimento exponencial dos juros compostos em tabela e gráfico",
+  "Decidir, com base em cálculos, qual aplicação é mais vantajosa conforme o prazo"
+ ],
+ "materiais": [
+  "5 cartões de prazo (6, 12, 18, 24 e 30 meses) num saquinho",
+  "Calculadora ou celular, um por equipe",
+  "Tabela de registro no quadro",
+  "Gráfico do desenho, projetado ou copiado no quadro no final"
+ ],
+ "preparo": "Escreva no quadro as ofertas de dois bancos fictícios: Banco Reta paga juros simples de 6% ao mês sobre R$ 1.000; Banco Curva paga juros compostos de 4% ao mês sobre R$ 1.000. Prepare uma tabela com as colunas prazo, montante no Reta, montante no Curva e equipe que acertou. Organize 5 equipes e deixe os cartões de prazo no saquinho. Tenha à mão os valores conferidos: 6 meses: R$ 1.360,00 e R$ 1.265,32; 12 meses: R$ 1.720,00 e R$ 1.601,03; 18 meses: R$ 2.080,00 e R$ 2.025,82; 24 meses: R$ 2.440,00 e R$ 2.563,30; 30 meses: R$ 2.800,00 e R$ 3.243,40.",
+ "etapas": [
+  {
+   "nome": "Qual banco você escolhe?",
+   "min": 6,
+   "texto": "Leia as duas ofertas e faça uma votação rápida: quem escolhe o Banco Reta levanta a mão. A maioria costuma escolher o Reta porque 6% parece maior que 4%. Não corrija agora. Anote o resultado da votação no canto do quadro e diga que o jogo vai testar essa intuição."
+  },
+  {
+   "nome": "Como cada banco calcula",
+   "min": 10,
+   "texto": "Mostre o cálculo de 2 meses nos dois bancos. No Reta, o juro é sempre 6% de R$ 1.000, ou seja, R$ 60 por mês: em 2 meses, M = 1000 + 60 x 2 = R$ 1.120. No Curva, o juro incide sobre o montante do mês anterior: 1000 x 1,04 = 1040 no primeiro mês e 1040 x 1,04 = 1081,60 no segundo. Escreva as fórmulas M = C(1 + i.t) e M = C(1 + i)^t e mostre no celular como calcular 1,04 elevado a t."
+  },
+  {
+   "nome": "Rodadas do jogo",
+   "min": 18,
+   "texto": "Em cada rodada, uma equipe sorteia um cartão de prazo. Antes de calcular, cada equipe aposta em qual banco rende mais naquele prazo e escreve a aposta num papel. Depois, todas calculam os dois montantes. A primeira equipe que mostrar os dois valores corretos, com duas casas decimais, ganha 2 pontos; cada equipe que apostou certo ganha 1 ponto. A professora confere com os valores do preparo e registra na tabela. Na rodada de 24 meses, a virada aparece: R$ 2.440,00 no Reta contra R$ 2.563,30 no Curva."
+  },
+  {
+   "nome": "O gráfico conta a história",
+   "min": 10,
+   "texto": "Projete o gráfico ou desenhe-o no quadro com os pontos da tabela. Pergunte: \"Por que a linha do Reta é reta e a do Curva é curva?\". Conduza à explicação: nos juros simples o acréscimo mensal é sempre o mesmo (função afim), nos compostos o acréscimo cresce porque o juro rende juro (função exponencial). Mostre a virada perto do mês 21, quando o Curva passa a render mais: 1000 x 1,04^21 dá cerca de R$ 2.278,77, contra R$ 2.260,00 no Reta.",
+   "fig": "pl11-mat-01-grafico",
+   "legenda": "Montantes dos dois bancos de 0 a 30 meses; a curva dos juros compostos ultrapassa a reta no mês 21."
+  },
+  {
+   "nome": "Pensando como consumidor",
+   "min": 6,
+   "texto": "Faça a pergunta inversa: e quando a pessoa deve dinheiro, como no rotativo do cartão ou num empréstimo, que tipo de juro costuma ser cobrado? Comente que dívidas em atraso costumam crescer com juros compostos e, por isso, um pequeno atraso por muitos meses pesa muito. Cada aluno escreve no caderno a conclusão do jogo em uma frase, citando um prazo e os dois valores."
+  }
+ ],
+ "avaliacao": "Na tabela do quadro, acompanhe quantas equipes acertaram os montantes. Na frase final do caderno, considere adequado quando o aluno conclui que o banco mais vantajoso depende do prazo e justifica com valores calculados.",
+ "adaptacao": "Para estudantes com discalculia, entregue uma tabela parcialmente preenchida e peça que completem só alguns meses, usando a calculadora. Estudantes cegos podem trabalhar com a calculadora falante do celular e com um gráfico em relevo feito com barbante colado em papelão. Em turma sem celulares suficientes, uma equipe calcula o Reta e outra o Curva e depois comparam.",
+ "casa": "Pesquisar com um adulto de casa a taxa de juros de uma loja, cartão ou empréstimo e calcular quanto uma dívida de R$ 500 viraria em 6 meses com essa taxa, em juros compostos.",
+ "desenhos": {
+  "pl11-mat-01-grafico": "<svg viewBox=\"0 0 500 296\"><rect x=\"2\" y=\"2\" width=\"496\" height=\"292\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"250\" y=\"24\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">R$ 1.000 aplicados: simples a 6% a.m. x compostos a 4% a.m.</text><line x1=\"60.0\" y1=\"250.0\" x2=\"440.0\" y2=\"250.0\" stroke=\"#16213f\" stroke-width=\"1\" stroke-dasharray=\"2 4\" stroke-linecap=\"round\"/><text x=\"54\" y=\"254.0\" font-family=\"Arial\" font-size=\"10\" fill=\"#16213f\" text-anchor=\"end\">1.000</text><line x1=\"60.0\" y1=\"200.0\" x2=\"440.0\" y2=\"200.0\" stroke=\"#16213f\" stroke-width=\"1\" stroke-dasharray=\"2 4\" stroke-linecap=\"round\"/><text x=\"54\" y=\"204.0\" font-family=\"Arial\" font-size=\"10\" fill=\"#16213f\" text-anchor=\"end\">1.600</text><line x1=\"60.0\" y1=\"150.0\" x2=\"440.0\" y2=\"150.0\" stroke=\"#16213f\" stroke-width=\"1\" stroke-dasharray=\"2 4\" stroke-linecap=\"round\"/><text x=\"54\" y=\"154.0\" font-family=\"Arial\" font-size=\"10\" fill=\"#16213f\" text-anchor=\"end\">2.200</text><line x1=\"60.0\" y1=\"100.0\" x2=\"440.0\" y2=\"100.0\" stroke=\"#16213f\" stroke-width=\"1\" stroke-dasharray=\"2 4\" stroke-linecap=\"round\"/><text x=\"54\" y=\"104.0\" font-family=\"Arial\" font-size=\"10\" fill=\"#16213f\" text-anchor=\"end\">2.800</text><line x1=\"60.0\" y1=\"50.0\" x2=\"440.0\" y2=\"50.0\" stroke=\"#16213f\" stroke-width=\"1\" stroke-dasharray=\"2 4\" stroke-linecap=\"round\"/><text x=\"54\" y=\"54.0\" font-family=\"Arial\" font-size=\"10\" fill=\"#16213f\" text-anchor=\"end\">3.400</text><text x=\"60.0\" y=\"268\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">0</text><text x=\"136.0\" y=\"268\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">6</text><text x=\"212.0\" y=\"268\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">12</text><text x=\"288.0\" y=\"268\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">18</text><text x=\"364.0\" y=\"268\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">24</text><text x=\"440.0\" y=\"268\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">30</text><line x1=\"60.0\" y1=\"250\" x2=\"440.0\" y2=\"250\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"40\" x2=\"60.0\" y2=\"250\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"250\" y=\"286\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">meses</text><polyline points=\"60,250 85,240 111,230 136,220 161,210 187,200 212,190 237,180 263,170 288,160 313,150 339,140 364,130 389,120 415,110 440,100\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><polyline points=\"60,250 85,243 111,236 136,228 161,219 187,210 212,200 237,189 263,177 288,165 313,151 339,136 364,120 389,102 415,83 440,63\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"4\"/><circle cx=\"326\" cy=\"144\" r=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"318.0\" y=\"130.16666666666669\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\" font-weight=\"bold\">virada no mês 21</text><rect x=\"78\" y=\"48\" width=\"170\" height=\"44\" rx=\"8\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"88\" y1=\"62\" x2=\"112\" y2=\"62\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"118\" y=\"66\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">Banco Reta (simples)</text><line x1=\"88\" y1=\"80\" x2=\"112\" y2=\"80\" stroke=\"#e0708c\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"118\" y=\"84\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">Banco Curva (compostos)</text></svg>"
+ }
+}

@@ -2499,6 +2499,7 @@
       .ft-fig { margin: 8px 0; }
       .ft-fig-g svg { width: min(100%, 300px); }
       .ft-leg { font-size: 0.78rem; opacity: 0.75; margin-top: 4px; }
+      .aula-fig { text-align: center; margin: 6pt 0 10pt; } .aula-fig svg { width: min(100%, 320px); height: auto; } .aula-fig p { font-size: 10pt; opacity: 0.75; text-align: center !important; text-indent: 0 !important; }
       .ft-caca { overflow-x: auto; margin: 6px 0; }
       .ft-caca table { border-collapse: collapse; background: #fff; }
       .ft-caca td { width: 26px; height: 26px; text-align: center; font-weight: 800; font-size: 0.82rem; border: 1px solid #d7d2e2; }
@@ -4881,6 +4882,29 @@
               render();
             });
         }
+        /* aulas prontas: a lista vem do biblioteca.json (resumo); a aula completa, de aulas/<série>-<matéria>.json ao abrir */
+        const AULA_MAT = { "Português": "por", "Matemática": "mat", "Ciências": "cie", "História": "his", "Geografia": "geo", "Inglês": "ing", "Arte": "art", "Educação Física": "edf", "Computação": "com" };
+        const AULAF = {},
+          AULAC = {};
+        function aulaCheia(id) {
+          if (AULAF[id]) return AULAF[id];
+          const r = BIB && BIB.aulas.find((x) => x.id === id);
+          if (!r) return null;
+          if (r.etapas) return r;
+          const arq = `aulas/${/EM/.test(r.serie) ? r.serie[0] + "-serie-em" : r.serie[0] + "-ano"}-${AULA_MAT[r.materia] || "por"}.json`;
+          if (!AULAC[arq])
+            AULAC[arq] = fetch(new URL(arq, location.href))
+              .then((x) => x.json())
+              .then((l) => {
+                l.forEach((a) => (AULAF[a.id] = a));
+                render();
+              })
+              .catch(() => {
+                AULAF[id] = { ...r, objetivos: [], materiais: [], etapas: [], avaliacao: "", adaptacao: "", casa: "Não foi possível abrir esta aula agora. Confira a internet e tente de novo." };
+                render();
+              });
+          return null;
+        }
         function telaBiblio(quem) {
           carregarBib();
           if (!BIB) return carregando("Abrindo a biblioteca…");
@@ -4907,7 +4931,8 @@
             V.bBusca = "";
           }
           if (V.aula) {
-            const a = BIB.aulas.find((x) => x.id === V.aula);
+            const a = aulaCheia(V.aula);
+            if (!a) return carregando("Abrindo a aula…");
             return telaAula(a);
           }
           if (V.apostila) return telaApostila(BIB.alunos.find((x) => x.id === V.apostila));
@@ -4955,7 +4980,7 @@
             corpo = `${lupa("Pesquisar aula: tema, matéria, BNCC…")}<div class="filtros2"><label><span class="rotulo">Série</span><select class="inp" id="f-serie-b"><option value="">Todas as séries (${BIB.aulas.length})</option>${series.map((x) => `<option value="${x}" ${x === sf ? "selected" : ""}>${x} (${BIB.aulas.filter((a) => a.serie === x).length})</option>`).join("")}</select></label>
  <label><span class="rotulo">Matéria</span><select class="inp" id="f-mat-b"><option value="">Todas as matérias</option>${mats.map((x) => `<option value="${esc(x)}" ${x === mf ? "selected" : ""}>${esc(x)} (${BIB.aulas.filter((a) => a.materia === x && (!sf || a.serie === sf)).length})</option>`).join("")}</select></label></div>
 
- <div class="grupo-t"><span>${lista.length}</span>${lista.length === 1 ? "Aula pronta" : "Aulas prontas"}</div><div class="aulas cartoes">${lista.map((a) => `<button class="cartao2 aula" data-aula="${a.id}" data-busca="${esc(nrm([a.titulo, a.serie, a.materia, (a.bncc || []).join(" "), (a.objetivos || []).join(" "), (a.materiais || []).join(" ")].join(" ")))}"><span class="vai">↗</span><b class="t">${esc(a.titulo)}</b><span class="etiquetas"><span class="etq" style="--c:${corMat(a.materia)}">${esc(a.materia)}</span><span class="etq borda">${esc(a.serie)}</span><span class="etq borda">⏱ ${esc(a.duracao)}</span></span></button>`).join("") || '<div class="aviso">Nenhuma aula com esses filtros ainda.</div>'}</div><p class="sub" style="margin-top:12px">${BIB.aulas.length} aulas prontas nesta versão. ${esc(BIB.aviso || "")}</p>`;
+ <div class="grupo-t"><span>${lista.length}</span>${lista.length === 1 ? "Aula pronta" : "Aulas prontas"}</div><div class="aulas cartoes">${lista.map((a) => `<button class="cartao2 aula" data-aula="${a.id}" data-busca="${esc(nrm([a.titulo, a.serie, a.materia, (a.bncc || []).join(" "), a.din || "", (a.objetivos || []).join(" "), (a.materiais || []).join(" ")].join(" ")))}"><span class="vai">↗</span><b class="t">${esc(a.titulo)}</b><span class="etiquetas"><span class="etq" style="--c:${corMat(a.materia)}">${esc(a.materia)}</span><span class="etq borda">${esc(a.serie)}</span><span class="etq borda">⏱ ${esc(a.duracao)}</span>${a.din ? `<span class="etq borda">${esc(a.din)}</span>` : ""}</span></button>`).join("") || '<div class="aviso">Nenhuma aula com esses filtros ainda.</div>'}</div><p class="sub" style="margin-top:12px">${BIB.aulas.length} aulas prontas nesta versão. ${esc(BIB.aviso || "")}</p>`;
           }
           if (aba === "alunos") {
             if (V.bTurma) return telaTurma(V.bTurma, quem);
@@ -5222,16 +5247,17 @@
         }
         function telaAula(a) {
           V.p = V.p || { n: 10 };
-          return `<div class="formulario"><button class="chip" id="voltar-bib">← voltar</button><h2 class="tit" style="margin-top:12px">${esc(a.titulo)}</h2><p class="sub">${esc(a.serie)} · ${esc(a.materia)} · ${esc(a.duracao)}</p>
+          return `<div class="formulario"><button class="chip" id="voltar-bib">← voltar</button><h2 class="tit" style="margin-top:12px">${esc(a.titulo)}</h2><p class="sub">${esc(a.serie)} · ${esc(a.materia)} · ${esc(a.duracao)}${a.dinamica ? " · Dinâmica: " + esc(a.dinamica) : ""}</p>
  <div style="max-width:420px;margin-bottom:14px"><button class="btn" id="aula-word">Baixar Word</button>${botoesPDF("aula")}</div>
  <div class="folha" style="padding:3cm 2cm 2cm 3cm;max-width:820px">${htmlAula(a)}</div></div>`;
         }
         function htmlAula(a) {
           return `<h4>${esc(S.prof.escola || "NOME DA ESCOLA")}</h4><p style="text-align:center">${esc(a.materia)} · ${esc(a.serie)} · Plano de aula</p><h4 style="margin:12pt 0">${esc(a.titulo)}</h4>
- <p><b>Habilidades BNCC:</b> ${a.bncc.map(esc).join("; ")}</p><p><b>Duração:</b> ${esc(a.duracao)}</p>
+ <p><b>Habilidades BNCC:</b> ${a.bncc.map(esc).join("; ")}</p><p><b>Duração:</b> ${esc(a.duracao)}</p>${a.dinamica ? `<p><b>Dinâmica:</b> ${esc(a.dinamica)}</p>` : ""}
  <p style="margin-top:12pt"><b>OBJETIVOS</b></p>${a.objetivos.map((o) => `<p>• ${esc(o)}</p>`).join("")}
  <p style="margin-top:12pt"><b>MATERIAIS</b></p><p>${a.materiais.map(esc).join("; ")}.</p>
- <p style="margin-top:12pt"><b>DESENVOLVIMENTO</b></p>${a.etapas.map((e, i) => `<p style="text-indent:1.25cm"><b>${i + 1}. ${esc(e.nome)} (${e.min} min).</b> ${esc(e.texto)}</p>`).join("")}
+ ${a.preparo ? `<p style="margin-top:12pt"><b>ANTES DA AULA</b></p><p style="text-indent:1.25cm">${esc(a.preparo)}</p>` : ""}
+ <p style="margin-top:12pt"><b>DESENVOLVIMENTO</b></p>${a.etapas.map((e, i) => `<p style="text-indent:1.25cm"><b>${i + 1}. ${esc(e.nome)} (${e.min} min).</b> ${esc(e.texto)}</p>${e.fig && a.desenhos && a.desenhos[e.fig] ? `<div class="aula-fig">${a.desenhos[e.fig]}<p>${esc(e.legenda || "")}</p></div>` : ""}`).join("")}
  <p style="margin-top:12pt"><b>AVALIAÇÃO</b></p><p style="text-indent:1.25cm">${esc(a.avaliacao)}</p>
  <p style="margin-top:12pt"><b>ADAPTAÇÃO E INCLUSÃO</b></p><p style="text-indent:1.25cm">${esc(a.adaptacao)}</p>
  <p style="margin-top:12pt"><b>TAREFA DE CASA</b></p><p style="text-indent:1.25cm">${esc(a.casa)}</p>
@@ -5320,7 +5346,7 @@
           if (de === "esp") return ["ficha", { ...ESPA[V.espItem], gabarito: true, nome: S.user.papel === "prof" ? "" : filho()?.nome || "" }];
           if (de === "aula") {
             const i = BIB.aulas.findIndex((x) => x.id === V.aula);
-            return ["plano", { ...BIB.aulas[i], numero: i + 1, ...prof }];
+            return ["plano", { ...(aulaCheia(V.aula) || BIB.aulas[i]), numero: i + 1, ...prof }];
           }
           return ["material", { ...V.p.doc, ...prof }];
         }
@@ -5486,7 +5512,8 @@
             "onchange",
           );
           on("aula-word", () => {
-            const a = BIB.aulas.find((x) => x.id === V.aula);
+            const a = aulaCheia(V.aula);
+            if (!a) return;
             const html = `<html><head><meta charset="utf-8"><style>@page{size:21cm 29.7cm;margin:3cm 2cm 2cm 3cm}body{font-family:Arial;font-size:12pt;line-height:1.5}h4{text-align:center;font-size:12pt}p{margin:0 0 8pt;text-align:justify}</style></head><body>${htmlAula(a)}</body></html>`;
             try {
               const l = document.createElement("a");
