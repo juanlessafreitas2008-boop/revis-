@@ -1,0 +1,203 @@
+{
+ "id": "k12-ing-17",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Inglês",
+ "faixa": "Inglês · 3ª série EM",
+ "titulo": "Job interviews and résumés in English",
+ "resumo": "Ler um currículo e uma entrevista de emprego em inglês, usar linguagem formal e apresentar qualidades com exemplos.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13LGG402",
+  "EM13LGG104"
+ ],
+ "desenhos": {
+  "k12-ing-17-curriculo": "<svg viewBox=\"0 0 360 300\"><rect x=\"2\" y=\"2\" width=\"356\" height=\"296\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"60\" y=\"10\" width=\"240\" height=\"280\" rx=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"50\" r=\"22\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"134\" y=\"46\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">Rafael Costa</text><text x=\"134\" y=\"64\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">Salvador, Bahia</text><rect x=\"76\" y=\"84\" width=\"208\" height=\"18\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"82\" y=\"98\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">Objective</text><text x=\"82\" y=\"116\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">Summer job as a library assistant</text><rect x=\"76\" y=\"126\" width=\"208\" height=\"18\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"82\" y=\"140\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">Education</text><text x=\"82\" y=\"158\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">Final year of high school</text><rect x=\"76\" y=\"168\" width=\"208\" height=\"18\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"82\" y=\"182\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">Experience</text><text x=\"82\" y=\"200\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">Volunteer at a book fair (2 weeks)</text><text x=\"82\" y=\"214\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">Helped in the school reading club</text><rect x=\"76\" y=\"224\" width=\"208\" height=\"18\" rx=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"82\" y=\"238\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\" font-weight=\"bold\">Skills</text><text x=\"82\" y=\"256\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">Organized, punctual, good with people</text><text x=\"82\" y=\"270\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"start\" fill=\"#16213f\">Languages: Portuguese, English</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Em uma entrevista de emprego em inglês, usamos linguagem formal e frases completas. Para falar de experiências, o present perfect e o simple past ajudam: \"I have worked as a volunteer\" e \"Last year, I organized a book fair\". Para falar de qualidades, damos exemplos: em vez de só dizer \"I am organized\", diga \"I am organized: I planned the schedule of our reading club\". O currículo (résumé, ou CV) resume objetivo, formação, experiência e habilidades em tópicos curtos."
+  },
+  {
+   "t": "figura",
+   "nome": "k12-ing-17-curriculo",
+   "legenda": "Currículo de um estudante inventado, com as seções mais comuns.",
+   "grande": true
+  },
+  {
+   "t": "texto",
+   "titulo": "The interview",
+   "paragrafos": [
+    "Interviewer: Good morning, Rafael. Please, have a seat. Can you tell me a little about yourself?",
+    "Rafael: Good morning. I'm in my final year of high school, and I love reading. I have helped in my school reading club for two years.",
+    "Interviewer: Why do you want to work at our library this summer?",
+    "Rafael: Because I would like to learn how a public library works, and I enjoy helping people find books they like.",
+    "Interviewer: What is your greatest strength?",
+    "Rafael: I'm very organized. For example, last year I volunteered at a book fair and I was responsible for the schedule of the activities.",
+    "Interviewer: And a weakness?",
+    "Rafael: Sometimes I get nervous when I speak in public, but I'm working on it. I joined a debate group to practice.",
+    "Interviewer: Thank you, Rafael. We will contact you next week.",
+    "Rafael: Thank you for your time. I look forward to hearing from you."
+   ]
+  },
+  {
+   "t": "tabela",
+   "titulo": "Interview tips",
+   "cab": [
+    "Do",
+    "Don't"
+   ],
+   "linhas": [
+    [
+     "Arrive on time and greet the interviewer",
+     "Interrupt the interviewer"
+    ],
+    [
+     "Give examples of your skills",
+     "Only say \"I'm good at everything\""
+    ],
+    [
+     "Show what you are doing to improve",
+     "Speak badly about other people"
+    ],
+    [
+     "Thank the interviewer at the end",
+     "Check your phone during the interview"
+    ]
+   ]
+  },
+  {
+   "t": "questao",
+   "enunciado": "What job is Rafael applying for?",
+   "alternativas": [
+    "A job at a bookstore",
+    "A summer job as a library assistant",
+    "A job as a teacher",
+    "An internship at a bank"
+   ],
+   "correta": 1,
+   "fig": "k12-ing-17-curriculo"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual seção do currículo aparece \"Volunteer at a book fair\"?",
+   "alternativas": [
+    "Experience",
+    "Skills",
+    "Objective",
+    "Education"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "For how long has Rafael helped in his school reading club?",
+   "linha": true,
+   "resposta": "For two years."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Why does Rafael want to work at the library?",
+   "alternativas": [
+    "Because the library is near his house",
+    "Because he needs to read for a test",
+    "Because he wants to learn how a public library works and enjoys helping people find books",
+    "Because his friends work there"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Como Rafael prova que é organizado?",
+   "alternativas": [
+    "Diz que é bom em tudo",
+    "Mostra o boletim escolar",
+    "Fala que acorda cedo",
+    "Dá o exemplo da feira de livros em que cuidou da programação"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é o ponto fraco que Rafael menciona e o que ele está fazendo para melhorar?",
+   "linha": true,
+   "resposta": "Ele fica nervoso quando fala em público; entrou em um grupo de debate para praticar."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em \"I have helped in my school reading club for two years\", o present perfect indica uma ação que:",
+   "alternativas": [
+    "começou no passado e continua até agora",
+    "acontecerá no futuro",
+    "aconteceu em um momento exato e terminou",
+    "nunca aconteceu"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em \"Last year I volunteered at a book fair\", por que se usa o simple past?",
+   "alternativas": [
+    "Porque a ação continua até hoje",
+    "Porque o tempo está definido e terminado (last year)",
+    "Porque é uma ordem",
+    "Porque é uma hipótese"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Traduza a frase de despedida de Rafael: \"I look forward to hearing from you.\"",
+   "linha": true,
+   "resposta": "Aguardo seu retorno (fico no aguardo de notícias suas)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Which answer is the MOST appropriate in a job interview?",
+   "alternativas": [
+    "I'm good at everything.",
+    "I don't know, I just need money.",
+    "I'm responsible: I have never missed a day at my volunteer job.",
+    "My last boss was terrible."
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela tabela de dicas, o que NÃO se deve fazer em uma entrevista?",
+   "alternativas": [
+    "Agradecer no final",
+    "Dar exemplos das suas habilidades",
+    "Chegar no horário",
+    "Olhar o celular durante a entrevista"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Rewrite in a more formal way: \"Hey! I wanna work here.\"",
+   "linha": true,
+   "resposta": "Good morning. I would like to work here. / I would like to apply for this position."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Responda em inglês, com uma frase e um exemplo, à pergunta: \"What is your greatest strength?\"",
+   "linhas": 2,
+   "resposta": "Resposta pessoal. Exemplo: I'm a good team player. For example, I organized a group project at school and everybody did their part."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Monte em inglês a seção \"Skills\" do seu currículo, com três habilidades verdadeiras sobre você.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplos: good communication; basic knowledge of spreadsheets; responsible and punctual; Languages: Portuguese (native), English (intermediate)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Por que é melhor dar exemplos concretos do que apenas listar qualidades em uma entrevista? Responda em português.",
+   "linhas": 2,
+   "resposta": "Porque o exemplo comprova a qualidade e mostra como a pessoa age na prática; qualquer pessoa pode dizer que é organizada, mas um caso real torna a resposta mais convincente."
+  }
+ ]
+}

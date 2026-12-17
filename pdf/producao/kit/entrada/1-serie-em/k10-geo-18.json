@@ -1,0 +1,173 @@
+{
+ "id": "k10-geo-18",
+ "colecao": "Kit de atividades",
+ "serie": "1ª série EM",
+ "materia": "Geografia",
+ "faixa": "Geografia · 1ª série EM",
+ "titulo": "Setores da economia e as mudanças no trabalho",
+ "resumo": "Classificar atividades nos setores primário, secundário e terciário, ler um gráfico de empregos e discutir automação, informalidade e trabalho por aplicativos.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13CHS401",
+  "EM13CHS403"
+ ],
+ "desenhos": {
+  "k10-geo-18-cadeia": "<svg viewBox=\"0 0 480 200\"><rect x=\"2\" y=\"2\" width=\"476\" height=\"196\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"240\" y=\"24\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">O caminho do café até a xícara</text><rect x=\"16\" y=\"44\" width=\"130\" height=\"112\" rx=\"14\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"175\" y=\"44\" width=\"130\" height=\"112\" rx=\"14\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"334\" y=\"44\" width=\"130\" height=\"112\" rx=\"14\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"81\" y1=\"120\" x2=\"81\" y2=\"80\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"70\" cy=\"88\" rx=\"10\" ry=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><ellipse cx=\"92\" cy=\"98\" rx=\"10\" ry=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"76\" cy=\"108\" r=\"4\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"86\" cy=\"112\" r=\"4\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"81\" y=\"140\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">colheita</text><polygon points=\"200,120 200,90 220,100 220,90 240,100 240,76 252,76 252,120\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"262\" y=\"98\" width=\"24\" height=\"22\" rx=\"3\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"240\" y=\"140\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">torra e embalagem</text><rect x=\"372\" y=\"86\" width=\"54\" height=\"34\" rx=\"4\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><polygon points=\"366,86 399,66 432,86\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"392\" y=\"100\" width=\"14\" height=\"20\" rx=\"2\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"399\" y=\"140\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">venda na cafeteria</text><line x1=\"148\" y1=\"100\" x2=\"172\" y2=\"100\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M163.9 103.9 L172 100 L163.9 96.1\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"307\" y1=\"100\" x2=\"331\" y2=\"100\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M322.9 103.9 L331 100 L322.9 96.1\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"81\" y=\"180\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">PRIMÁRIO</text><text x=\"240\" y=\"180\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">SECUNDÁRIO</text><text x=\"399\" y=\"180\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">TERCIÁRIO</text></svg>",
+  "k10-geo-18-grafico": "<svg viewBox=\"0 0 480 284\"><rect x=\"2\" y=\"2\" width=\"476\" height=\"280\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"240\" y=\"24\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Empregos em uma cidade inventada</text><line x1=\"60\" y1=\"230\" x2=\"450\" y2=\"230\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"230\" x2=\"60\" y2=\"50\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"194.0\" x2=\"450\" y2=\"194.0\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 6\"/><text x=\"52\" y=\"198.0\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">2 mil</text><line x1=\"56\" y1=\"158.0\" x2=\"450\" y2=\"158.0\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 6\"/><text x=\"52\" y=\"162.0\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">4 mil</text><line x1=\"56\" y1=\"122.0\" x2=\"450\" y2=\"122.0\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 6\"/><text x=\"52\" y=\"126.0\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">6 mil</text><line x1=\"56\" y1=\"86.0\" x2=\"450\" y2=\"86.0\" stroke=\"#16213f\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 6\"/><text x=\"52\" y=\"90.0\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"end\" fill=\"#16213f\">8 mil</text><rect x=\"90\" y=\"158.0\" width=\"38\" height=\"72.0\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"109\" y=\"152.0\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">4 000</text><rect x=\"136\" y=\"176.0\" width=\"38\" height=\"54.0\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"155\" y=\"170.0\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">3 000</text><rect x=\"182\" y=\"176.0\" width=\"38\" height=\"54.0\" rx=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"201\" y=\"170.0\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">3 000</text><text x=\"155\" y=\"248\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1980</text><rect x=\"280\" y=\"212.0\" width=\"38\" height=\"18.0\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"299\" y=\"206.0\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">1 000</text><rect x=\"326\" y=\"176.0\" width=\"38\" height=\"54.0\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"345\" y=\"170.0\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">3 000</text><rect x=\"372\" y=\"86.0\" width=\"38\" height=\"144.0\" rx=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"391\" y=\"80.0\" font-family=\"Arial\" font-size=\"11\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">8 000</text><text x=\"345\" y=\"248\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">2020</text><rect x=\"70\" y=\"258\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"90\" y=\"270\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">primário</text><rect x=\"200\" y=\"258\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"220\" y=\"270\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">secundário</text><rect x=\"330\" y=\"258\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"350\" y=\"270\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"start\" fill=\"#16213f\">terciário</text></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "As atividades econômicas são agrupadas em três setores. O primário retira recursos da natureza: agricultura, pecuária, pesca, extrativismo vegetal e mineral. O secundário transforma matérias-primas em produtos: indústria e construção civil. O terciário reúne o comércio e os serviços: escolas, hospitais, transportes, bancos, turismo, tecnologia. Exemplo: no caminho do café, quem colhe os grãos trabalha no setor primário; quem torra e embala, no secundário; quem vende o cafezinho, no terciário. Com a tecnologia, o número de empregos em cada setor muda ao longo do tempo."
+  },
+  {
+   "t": "figura",
+   "nome": "k10-geo-18-cadeia",
+   "legenda": "Uma mesma cadeia produtiva passa pelos três setores da economia.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Um pescador artesanal que vende o peixe que pescou trabalha principalmente em qual setor?",
+   "alternativas": [
+    "Secundário",
+    "Terciário",
+    "Primário",
+    "Quaternário"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma fábrica que monta bicicletas a partir de peças de metal pertence ao setor:",
+   "alternativas": [
+    "secundário",
+    "primário",
+    "terciário",
+    "extrativista"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Uma professora, um motorista de ônibus e um caixa de supermercado trabalham no setor:",
+   "alternativas": [
+    "primário",
+    "secundário",
+    "extrativo",
+    "terciário"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual setor está a extração de minério de ferro de uma mina? Que tipo de atividade é essa?",
+   "linha": true,
+   "resposta": "Setor primário; é extrativismo mineral."
+  },
+  {
+   "t": "figura",
+   "nome": "k10-geo-18-grafico",
+   "legenda": "Número de pessoas empregadas em cada setor de uma cidade inventada, em 1980 e em 2020.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pelo gráfico, quantas pessoas estavam empregadas no total na cidade em 1980? E que porcentagem delas trabalhava no setor primário?",
+   "linha": true,
+   "resposta": "10 000 pessoas (4 000 + 3 000 + 3 000); 40% no setor primário (4 000 ÷ 10 000).",
+   "fig": "k10-geo-18-grafico"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em 2020, que fração do total de empregos estava no setor terciário?",
+   "linha": true,
+   "resposta": "2/3, cerca de 67% (8 000 de 12 000)."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Entre 1980 e 2020, os empregos no setor primário dessa cidade:",
+   "alternativas": [
+    "dobraram",
+    "caíram 75% (de 4 000 para 1 000)",
+    "ficaram iguais",
+    "caíram 25%"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O crescimento do comércio e dos serviços, que passam a reunir a maior parte dos trabalhadores, é chamado de:",
+   "alternativas": [
+    "terciarização da economia",
+    "ruralização",
+    "êxodo urbano",
+    "desindustrialização do campo"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na cidade do gráfico, a produção agrícola pode ter aumentado mesmo com menos trabalhadores no campo. O que explica isso?",
+   "alternativas": [
+    "A volta do trabalho manual",
+    "O abandono das lavouras",
+    "A mecanização e o uso de novas tecnologias, que fazem cada trabalhador produzir mais",
+    "O fim das exportações"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "A Terceira Revolução Industrial, também chamada de Revolução Técnico-Científico-Informacional, tem como marca:",
+   "alternativas": [
+    "a máquina a vapor movida a carvão",
+    "a informática, as telecomunicações e a robótica",
+    "a invenção da roda",
+    "o trabalho escravo nas lavouras"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O desemprego causado pela substituição de trabalhadores por máquinas e sistemas automáticos, em que certas funções deixam de existir, é chamado de:",
+   "alternativas": [
+    "desemprego sazonal",
+    "desemprego por férias",
+    "pleno emprego",
+    "desemprego estrutural"
+   ],
+   "correta": 3
+  },
+  {
+   "t": "questao",
+   "enunciado": "O que caracteriza o trabalho informal?",
+   "alternativas": [
+    "Trabalho sem registro em carteira, em geral sem direitos como férias remuneradas e 13º salário",
+    "Trabalho feito sem uniforme",
+    "Trabalho realizado só aos fins de semana",
+    "Trabalho em empresas públicas"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "Em qual setor está um desenvolvedor de aplicativos para celular?",
+   "linha": true,
+   "resposta": "No setor terciário (serviços). Alguns autores chamam as atividades de informação e tecnologia de setor quaternário."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Muitas pessoas hoje trabalham como entregadoras ou motoristas ligadas a aplicativos. Cite uma vantagem e uma desvantagem desse tipo de trabalho para o trabalhador.",
+   "linhas": 3,
+   "resposta": "Vantagem: flexibilidade de horário ou forma rápida de conseguir renda. Desvantagem: em geral não há vínculo empregatício, a renda varia, as jornadas podem ser longas e faltam direitos como férias, 13º salário e proteção em caso de acidente."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Escolha uma profissão que pode ser muito transformada pela automação nos próximos anos e explique que novas habilidades esse trabalhador poderia desenvolver.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Exemplo: caixas de supermercado e operadores de telemarketing podem ser substituídos por sistemas automáticos; esses trabalhadores poderiam desenvolver habilidades digitais, de atendimento personalizado, de manutenção dos sistemas ou de outras áreas em crescimento."
+  }
+ ]
+}

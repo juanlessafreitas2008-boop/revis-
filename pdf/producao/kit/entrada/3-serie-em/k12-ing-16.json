@@ -1,0 +1,178 @@
+{
+ "id": "k12-ing-16",
+ "colecao": "Kit de atividades",
+ "serie": "3ª série EM",
+ "materia": "Inglês",
+ "faixa": "Inglês · 3ª série EM",
+ "titulo": "Algorithms and filter bubbles",
+ "resumo": "Ler um texto de divulgação em inglês sobre algoritmos de recomendação, entender a ideia de bolha de filtros e analisar conectivos.",
+ "tipo": "lista",
+ "bncc": [
+  "EM13LGG702",
+  "EM13LGG704"
+ ],
+ "desenhos": {
+  "k12-ing-16-bolha": "<svg viewBox=\"0 0 480 240\"><rect x=\"2\" y=\"2\" width=\"476\" height=\"236\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"240\" y=\"22\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">Inside the filter bubble</text><circle cx=\"170\" cy=\"122\" r=\"88\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><circle cx=\"170\" cy=\"104\" r=\"14.0\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M150.0 154.0 Q170 116.0 190.0 154.0 Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"96\" y=\"72\" width=\"44\" height=\"26\" rx=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"118\" y=\"90\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A</text><rect x=\"200\" y=\"72\" width=\"44\" height=\"26\" rx=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"222\" y=\"90\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A</text><rect x=\"96\" y=\"160\" width=\"44\" height=\"26\" rx=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"118\" y=\"178\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A</text><rect x=\"200\" y=\"160\" width=\"44\" height=\"26\" rx=\"6\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"222\" y=\"178\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">A</text><rect x=\"340\" y=\"50\" width=\"44\" height=\"26\" rx=\"6\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"362\" y=\"68\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">B</text><rect x=\"392\" y=\"120\" width=\"44\" height=\"26\" rx=\"6\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"414\" y=\"138\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">C</text><rect x=\"336\" y=\"186\" width=\"44\" height=\"26\" rx=\"6\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"358\" y=\"204\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">D</text><line x1=\"336\" y1=\"66\" x2=\"272\" y2=\"96\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><path d=\"M277.7 89.0 L272 96 L281.0 96.1\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"388\" y1=\"132\" x2=\"266\" y2=\"126\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><path d=\"M274.3 122.5 L266 126 L273.9 130.3\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"334\" y1=\"196\" x2=\"266\" y2=\"166\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><path d=\"M275.0 165.7 L266 166 L271.8 172.9\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"370\" y=\"236\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">other views stay outside</text><text x=\"170\" y=\"236\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\">similar content only</text></svg>",
+  "k12-ing-16-ciclo": "<svg viewBox=\"0 0 480 200\"><rect x=\"2\" y=\"2\" width=\"476\" height=\"196\" rx=\"16\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"240\" y=\"22\" font-family=\"Arial\" font-size=\"15\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">How the algorithm learns</text><rect x=\"170\" y=\"36\" width=\"140\" height=\"40\" rx=\"12\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"240\" y=\"61\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">You click</text><rect x=\"330\" y=\"100\" width=\"140\" height=\"44\" rx=\"12\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"400\" y=\"119\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">The app records</text><text x=\"400\" y=\"135\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">your choice</text><rect x=\"170\" y=\"150\" width=\"140\" height=\"40\" rx=\"12\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"240\" y=\"175\" font-family=\"Arial\" font-size=\"13\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">It shows more</text><rect x=\"10\" y=\"100\" width=\"140\" height=\"44\" rx=\"12\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"80\" y=\"119\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">You see only</text><text x=\"80\" y=\"135\" font-family=\"Arial\" font-size=\"12\" text-anchor=\"middle\" fill=\"#16213f\" font-weight=\"bold\">similar posts</text><line x1=\"312\" y1=\"60\" x2=\"380\" y2=\"96\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M371.0 95.7 L380 96 L374.7 88.7\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"380\" y1=\"146\" x2=\"312\" y2=\"168\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M318.5 161.8 L312 168 L320.9 169.2\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"168\" y1=\"168\" x2=\"100\" y2=\"148\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M108.9 146.5 L100 148 L106.7 154.0\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"100\" y1=\"96\" x2=\"168\" y2=\"60\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M162.7 67.3 L168 60 L159.0 60.3\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+ },
+ "blocos": [
+  {
+   "t": "dica",
+   "titulo": "Vamos entender",
+   "texto": "Textos de divulgação sobre tecnologia usam vocabulário próprio (feed, algorithm, data, to track) e conectivos para organizar ideias: as a result (como resultado), however (no entanto), in other words (em outras palavras), therefore (portanto). Para ler bem, identifique o problema apresentado, as causas e as soluções propostas. Exemplo: em \"Apps track what we like. As a result, they show us more of the same\", \"as a result\" liga a causa (o rastreamento) à consequência (mais do mesmo)."
+  },
+  {
+   "t": "texto",
+   "titulo": "Inside the filter bubble",
+   "paragrafos": [
+    "Every time you like a video, follow a page or spend a few extra seconds on a post, the app is learning about you. Recommendation algorithms track these choices and use the data to decide what appears next in your feed. As a result, your feed seems to be made just for you.",
+    "This can be useful: you find music, recipes and news about things you enjoy. However, it also has a hidden cost. If the algorithm only shows content similar to what you already like, you may end up in a \"filter bubble\". In other words, you rarely see ideas that are different from yours, and you may start to believe that everybody thinks like you.",
+    "Filter bubbles can make people less tolerant and more likely to believe false information, especially when a post confirms what they already think. Therefore, digital literacy experts suggest some habits: follow sources with different points of view, search for news directly on reliable websites, check your privacy settings and, from time to time, ask yourself: \"Why am I seeing this?\""
+   ]
+  },
+  {
+   "t": "figura",
+   "nome": "k12-ing-16-ciclo",
+   "legenda": "O ciclo da recomendação: cada clique ensina o algoritmo a mostrar mais do mesmo.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "What is the main topic of the text?",
+   "alternativas": [
+    "How to become famous on social media",
+    "How recommendation algorithms can trap us in a filter bubble",
+    "The history of the internet",
+    "How to create a strong password"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Segundo o 1º parágrafo, cite duas ações do usuário que o aplicativo usa para aprender sobre ele.",
+   "linha": true,
+   "resposta": "Duas entre: curtir um vídeo, seguir uma página, passar alguns segundos a mais em um post."
+  },
+  {
+   "t": "questao",
+   "enunciado": "No texto, \"track\" (em \"algorithms track these choices\") significa:",
+   "alternativas": [
+    "apagar",
+    "rastrear, registrar",
+    "comprar",
+    "esconder"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "Pela figura do ciclo, o que acontece depois que o aplicativo registra a sua escolha?",
+   "alternativas": [
+    "Ele mostra mais conteúdo parecido",
+    "Ele apaga a sua conta",
+    "Ele mostra opiniões contrárias",
+    "Ele para de funcionar"
+   ],
+   "correta": 0,
+   "fig": "k12-ing-16-ciclo"
+  },
+  {
+   "t": "questao",
+   "enunciado": "No texto, a que se refere a palavra \"feed\"?",
+   "linha": true,
+   "resposta": "À sequência de publicações (posts, vídeos, notícias) que o aplicativo mostra para o usuário."
+  },
+  {
+   "t": "questao",
+   "enunciado": "O conectivo \"However\", no início da 2ª frase do 2º parágrafo, introduz:",
+   "alternativas": [
+    "um exemplo",
+    "uma conclusão",
+    "uma ideia de contraste (o lado negativo)",
+    "uma ideia de tempo"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "Explique, com base no texto, o que é uma \"filter bubble\".",
+   "linha": true,
+   "resposta": "É a situação em que o algoritmo só mostra conteúdos parecidos com o que a pessoa já gosta, e ela raramente vê ideias diferentes das suas."
+  },
+  {
+   "t": "figura",
+   "nome": "k12-ing-16-bolha",
+   "legenda": "Dentro da bolha, a pessoa só recebe conteúdos parecidos (A); outros pontos de vista (B, C, D) ficam de fora.",
+   "grande": true
+  },
+  {
+   "t": "questao",
+   "enunciado": "Na figura da bolha, o que representam as caixas B, C e D?",
+   "alternativas": [
+    "Os amigos que a pessoa segue",
+    "Os anúncios mais caros",
+    "Os posts que a pessoa mais curtiu",
+    "Conteúdos e pontos de vista diferentes, que não chegam até a pessoa"
+   ],
+   "correta": 3,
+   "fig": "k12-ing-16-bolha"
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual expressão do texto tem o mesmo papel de \"isto é\" em português?",
+   "alternativas": [
+    "In other words",
+    "As a result",
+    "However",
+    "From time to time"
+   ],
+   "correta": 0
+  },
+  {
+   "t": "questao",
+   "enunciado": "According to the text, filter bubbles can make people:",
+   "alternativas": [
+    "more tolerant",
+    "less likely to believe false information",
+    "less tolerant and more likely to believe false information",
+    "stop using the internet"
+   ],
+   "correta": 2
+  },
+  {
+   "t": "questao",
+   "enunciado": "O conectivo \"Therefore\", no 3º parágrafo, introduz o quê?",
+   "linha": true,
+   "resposta": "Uma conclusão ou consequência: as sugestões de hábitos para sair da bolha."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Cite dois hábitos sugeridos no texto para escapar da bolha de filtros.",
+   "linha": true,
+   "resposta": "Dois entre: seguir fontes com pontos de vista diferentes; procurar notícias diretamente em sites confiáveis; verificar as configurações de privacidade; perguntar-se \"Why am I seeing this?\"."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Qual é a intenção da pergunta \"Why am I seeing this?\" no final do texto?",
+   "alternativas": [
+    "Reclamar do aplicativo",
+    "Estimular uma atitude crítica sobre o que aparece no feed",
+    "Pedir ajuda técnica",
+    "Mostrar que o feed é aleatório"
+   ],
+   "correta": 1
+  },
+  {
+   "t": "questao",
+   "enunciado": "O texto diz que o feed \"seems to be made just for you\". Por que o verbo \"seems\" é importante nessa frase?",
+   "linhas": 2,
+   "resposta": "Porque indica que é só uma impressão: o feed parece feito sob medida, mas na verdade é montado por um algoritmo a partir dos dados de comportamento, com interesses de quem criou o aplicativo."
+  },
+  {
+   "t": "questao",
+   "enunciado": "Você acha que está dentro de alguma bolha de filtros? Dê um exemplo da sua experiência e diga o que poderia fazer para ampliar o que vê nas redes.",
+   "linhas": 3,
+   "resposta": "Resposta pessoal. Espera-se um exemplo concreto (só aparecem vídeos de um tipo de música, de um time, de uma opinião política) e uma ação coerente com o texto, como seguir fontes diferentes ou buscar notícias em sites confiáveis."
+  }
+ ]
+}
