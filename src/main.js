@@ -11,6 +11,7 @@ import { criarHud } from './motion/hud.js';
 import { armarEntrada } from './motion/entrada.js';
 import { ligarPalco } from './motion/palco.js';
 import { ligarNav } from './motion/nav.js';
+import { ligarRastreamento } from './motion/rastreamento.js';
 
 const reduzido = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const hero = document.querySelector('.hero');
@@ -36,6 +37,7 @@ if (palco) {
 
 document.documentElement.classList.add('armada'); // solta a trava da primeira pintura (estilo crítico no <head>)
 ligarNav(nav);
+ligarRastreamento();
 
 // nuvens da segunda parte: param quando a seção sai da tela (regra do site: deriva pausa fora da tela)
 if ('IntersectionObserver' in window) {
