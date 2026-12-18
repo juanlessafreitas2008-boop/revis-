@@ -1,0 +1,65 @@
+{
+ "id": "pl10-edf-01",
+ "serie": "1ª série EM",
+ "materia": "Educação Física",
+ "titulo": "Experimento do coração acelerado: circuito, pulso e recuperação",
+ "bncc": [
+  "EM13LGG503"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Experimento",
+ "objetivos": [
+  "Medir a frequência cardíaca em repouso, logo após o esforço e durante a recuperação",
+  "Relacionar a intensidade do exercício à resposta do coração",
+  "Construir e interpretar um gráfico com os próprios dados",
+  "Valorizar a atividade física regular como cuidado com a saúde, respeitando as diferenças entre os corpos"
+ ],
+ "materiais": [
+  "Relógio com ponteiro de segundos ou cronômetro do celular da professora",
+  "Apito",
+  "4 placas com o nome das estações do circuito",
+  "Um banco baixo ou degrau firme, colchonetes se houver",
+  "Ficha de registro e folha quadriculada para o gráfico, uma por aluno"
+ ],
+ "preparo": "Monte 4 estações na quadra ou no pátio: polichinelo, corrida estacionária, agachamento até a cadeira imaginária e subida e descida do degrau. Confira com a coordenação quem tem atestado ou alguma restrição médica e combine com esses alunos a função de cronometrista ou de registro. Copie no quadro a ficha: repouso, logo após, 1 minuto depois, 3 minutos depois. Deixe água disponível.",
+ "etapas": [
+  {
+   "nome": "Hipótese",
+   "min": 5,
+   "texto": "Pergunte: o que acontece com o coração quando corremos? Quanto tempo ele leva para voltar ao normal? Cada aluno escreve na ficha um palpite de quantas batidas por minuto terá em repouso e logo após o circuito. Explique que hoje a turma vai testar essas hipóteses com um experimento, medindo o próprio corpo."
+  },
+  {
+   "nome": "Aprender a medir",
+   "min": 8,
+   "texto": "Ensine a achar o pulso no punho, do lado do polegar, com os dedos indicador e médio (o polegar não, porque ele tem pulsação própria e confunde a contagem). Quem não encontrar pode usar o pescoço, ao lado da traqueia, apertando de leve e só de um lado. Com todos sentados há pelo menos 3 minutos, você dá o sinal de início e de fim de 15 segundos; cada um conta as batidas e multiplica por 4. Exemplo: 18 batidas em 15 segundos são 72 por minuto. Registre o repouso na ficha."
+  },
+  {
+   "nome": "Circuito",
+   "min": 12,
+   "texto": "Divida a turma em 4 grupos, um por estação. Cada estação dura 2 minutos, com 1 minuto para trocar, até todos passarem pelas 4. Peça esforço forte, mas que permita falar frases curtas. Insista na técnica: no agachamento, joelhos na direção dos pés; no degrau, subir com o pé inteiro. Ao apito final, todos param onde estão e medem imediatamente o pulso por 15 segundos. Anotam o valor de \"logo após\"."
+  },
+  {
+   "nome": "Recuperação",
+   "min": 8,
+   "texto": "Os alunos caminham devagar e alongam braços e pernas. Com 1 minuto e com 3 minutos depois do fim do circuito, você dá o sinal e todos medem de novo. Enquanto esperam, pergunte: por que o coração acelera? Ajude a concluir que os músculos em esforço precisam de mais oxigênio, e o coração bate mais rápido para levar mais sangue até eles."
+  },
+  {
+   "nome": "Gráfico e análise",
+   "min": 12,
+   "texto": "Mostre o gráfico de exemplo e peça que cada aluno faça o seu na folha quadriculada, com os quatro momentos. Explique a estimativa simples da frequência máxima, 220 menos a idade (para 15 anos, 220 - 15 = 205), lembrando que é só uma aproximação com erro grande, que não serve como diagnóstico. A faixa de 60% a 80% desse valor, de 123 a 164 batidas para 15 anos, é usada como referência de exercício moderado a intenso. Pergunte: o seu pico ficou nessa faixa? Quanto caiu no primeiro minuto? Comente que uma queda rápida na recuperação costuma melhorar com treino regular, e que cada corpo tem um ponto de partida, então ninguém compara número para julgar o colega.",
+   "fig": "pl10-edf-01-grafico",
+   "legenda": "Dados de exemplo: o pulso sobe com o circuito e desce na recuperação; a faixa verde vai de 123 a 164 batidas, 60% a 80% da máxima estimada para 15 anos."
+  },
+  {
+   "nome": "Conclusão do experimento",
+   "min": 5,
+   "texto": "Retome as hipóteses: acertaram o palpite? Cada aluno completa na ficha: \"Meu coração passou de ... para ... batidas por minuto e, depois de 3 minutos, voltou para .... Isso mostra que...\". Feche com a ideia de que conhecer o próprio corpo ajuda a escolher a intensidade da atividade física e a cuidar da saúde."
+  }
+ ],
+ "avaliacao": "Recolha a ficha e o gráfico. Considere adequado quando o aluno registra os quatro valores com a conta (batidas em 15 s vezes 4), desenha o gráfico com os momentos na ordem certa e escreve uma conclusão que relacione esforço, aumento do pulso e recuperação.",
+ "adaptacao": "Estudantes com restrição médica ou deficiência física fazem versões adaptadas das estações (movimentos de braço sentado, por exemplo) ou atuam como cronometristas e medem o próprio pulso em repouso. Para estudantes cegos, a contagem é feita pelo tato e anotada por um colega. Em dias de muito calor, reduza cada estação para 1 minuto e garanta água e sombra.",
+ "casa": "Medir o pulso em repouso, ao acordar, por três dias seguidos, e anotar se os valores ficaram parecidos ou mudaram e o que pode explicar a diferença.",
+ "desenhos": {
+  "pl10-edf-01-grafico": "<svg viewBox=\"0 0 420 246\"><rect x=\"2\" y=\"2\" width=\"416\" height=\"242\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><g font-family=\"Arial\" fill=\"#16213f\"><text x=\"210\" y=\"22\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">BATIMENTOS POR MINUTO NO EXPERIMENTO (EXEMPLO)</text><rect x=\"60\" y=\"63.6\" width=\"320\" height=\"45.1\" fill=\"#a8e0a0\" stroke=\"none\"/><text x=\"376\" y=\"77.6\" font-size=\"10\" text-anchor=\"end\">zona de 60% a 80%</text><text x=\"376\" y=\"90.6\" font-size=\"10\" text-anchor=\"end\">da FC máxima estimada</text><line x1=\"60\" y1=\"200\" x2=\"384\" y2=\"200\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"36\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"54\" y=\"204.0\" font-size=\"10\" text-anchor=\"end\">40</text><line x1=\"56\" y1=\"200.0\" x2=\"60\" y2=\"200.0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"54\" y=\"160.0\" font-size=\"10\" text-anchor=\"end\">80</text><line x1=\"56\" y1=\"156.0\" x2=\"60\" y2=\"156.0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"54\" y=\"116.0\" font-size=\"10\" text-anchor=\"end\">120</text><line x1=\"56\" y1=\"112.0\" x2=\"60\" y2=\"112.0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"54\" y=\"72.0\" font-size=\"10\" text-anchor=\"end\">160</text><line x1=\"56\" y1=\"68.0\" x2=\"60\" y2=\"68.0\" stroke=\"#16213f\" stroke-width=\"2\"/><polyline points=\"100,164.8 180,76.8 260,112.0 340,142.8\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"4\"/><circle cx=\"100\" cy=\"164.8\" r=\"6\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"100\" y=\"153.8\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">72</text><text x=\"100\" y=\"216\" font-size=\"11\" text-anchor=\"middle\">repouso</text><circle cx=\"180\" cy=\"76.8\" r=\"6\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"180\" y=\"65.8\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">152</text><text x=\"180\" y=\"216\" font-size=\"11\" text-anchor=\"middle\">logo após</text><circle cx=\"260\" cy=\"112.0\" r=\"6\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"260\" y=\"101.0\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">120</text><text x=\"260\" y=\"216\" font-size=\"11\" text-anchor=\"middle\">1 min depois</text><circle cx=\"340\" cy=\"142.8\" r=\"6\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"340\" y=\"131.8\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">92</text><text x=\"340\" y=\"216\" font-size=\"11\" text-anchor=\"middle\">3 min depois</text><text x=\"210\" y=\"234\" font-size=\"11\" text-anchor=\"middle\">Conta: batidas em 15 segundos x 4. Ex.: 18 x 4 = 72.</text></g></svg>"
+ }
+}

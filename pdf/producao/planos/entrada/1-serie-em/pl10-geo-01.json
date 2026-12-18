@@ -1,0 +1,59 @@
+{
+ "id": "pl10-geo-01",
+ "serie": "1ª série EM",
+ "materia": "Geografia",
+ "titulo": "Roda dos fusos: a turma vira planeta para descobrir que horas são no mundo",
+ "bncc": [
+  "EM13CHS106",
+  "EM13CHS206"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Jogo",
+ "objetivos": [
+  "Relacionar a rotação da Terra à sucessão dos dias e à existência dos fusos horários",
+  "Calcular diferenças de horário a partir da regra de 15 graus por hora",
+  "Reconhecer os quatro fusos do Brasil e o caráter político dos limites dos fusos"
+ ],
+ "materiais": [
+  "24 folhas com as horas (0h a 23h) escritas em letra grande",
+  "Uma lanterna ou a luz do celular da professora",
+  "8 cartões de pergunta para a corrida (texto nas etapas)",
+  "Quadro para o placar"
+ ],
+ "preparo": "Escreva as 24 folhas e os 8 cartões. Afaste as carteiras para abrir uma roda no meio da sala. Se a turma tiver menos de 24 alunos, alguns seguram duas folhas; se tiver mais, os demais formam as equipes juízes da corrida. Teste a lanterna.",
+ "etapas": [
+  {
+   "nome": "Bom dia ou boa noite?",
+   "min": 5,
+   "texto": "Conte: \"Uma estudante em Brasília toma café às 7h e recebe a mensagem de um primo no Japão desejando boa noite\". Pergunte como os dois podem estar certos ao mesmo tempo. Anote as hipóteses. Lembre que a Terra gira em torno de si mesma de oeste para leste e leva cerca de 24 horas para dar uma volta, e que hoje a turma vai ser o planeta."
+  },
+  {
+   "nome": "A roda humana",
+   "min": 15,
+   "texto": "Monte a roda com 24 alunos de costas para o centro, cada um segurando sua hora, em ordem crescente no sentido anti-horário visto de cima, que é o sentido da rotação. Apague a luz e acenda a lanterna de um lado da sala: é o Sol. O aluno que fica de frente para a luz segura o 12h. Peça que a roda gire devagar no sentido anti-horário e pare em três momentos. Em cada parada, pergunte: quem está no meio-dia agora? Quem está à meia-noite? Quem acabou de ver o Sol nascer? Mostre que os vizinhos do lado leste já viveram aquela hora e os do lado oeste ainda vão viver.",
+   "fig": "pl10-geo-01-roda",
+   "legenda": "Vista do Polo Norte: a Terra gira de oeste para leste, a metade voltada para o Sol tem dia e cada fatia de 15 graus corresponde a 1 hora."
+  },
+  {
+   "nome": "A regra dos 15 graus",
+   "min": 8,
+   "texto": "No quadro, faça a conta com a turma: 360 graus divididos por 24 horas dá 15 graus por hora. Conte que em 1884 uma conferência internacional escolheu o meridiano de Greenwich como 0 grau. Regra: para leste, soma; para oeste, subtrai. Mostre que os fusos reais seguem fronteiras políticas: o Brasil tem 4 fusos (2 horas a menos que Greenwich em Fernando de Noronha, 3 horas a menos em Brasília, 4 a menos no Amazonas, Mato Grosso, Mato Grosso do Sul, Rondônia e Roraima, 5 a menos no Acre e no sudoeste do Amazonas), enquanto a China, bem larga, usa um só horário, e a Índia adota um fuso de meia hora (5h30 a mais que Greenwich)."
+  },
+  {
+   "nome": "Corrida dos relógios",
+   "min": 17,
+   "texto": "Divida a turma em 4 equipes. Leia um cartão por vez; a equipe tem 1 minuto para escrever a resposta e a conta numa folha e levantar. Acerto com conta certa vale 2 pontos, acerto sem conta vale 1. Cartões: (1) 12h em Greenwich, que horas a 45 graus oeste? 9h. (2) 12h em Greenwich, que horas a 60 graus leste? 16h. (3) 10h em Brasília, que horas em Tóquio (9 horas a mais que Greenwich)? 22h. (4) 10h em Brasília, que horas em Rio Branco? 8h. (5) 10h em Brasília, que horas em Fernando de Noronha? 11h. (6) Um voo de exemplo sai de Manaus às 14h, hora local, e dura 4 horas: que horas chega em São Paulo, pela hora de São Paulo? 19h, porque 14h em Manaus são 15h em São Paulo. (7) Uma partida começa às 20h em Brasília: que horas em Londres em janeiro, quando Londres está na hora de Greenwich? 23h. (8) 10h em Brasília, que horas em Nova Délhi? 18h30. Depois de cada cartão, uma equipe explica a conta no quadro."
+  },
+  {
+   "nome": "A linha da data",
+   "min": 5,
+   "texto": "Volte à roda e mostre a folha da meia-noite: ali, em algum lugar do planeta, um dia acaba e outro começa. Explique que a Linha Internacional de Data, perto do meridiano de 180 graus, é o lugar combinado para trocar o dia no calendário: quem a cruza para oeste avança um dia. Retome a pergunta da estudante e do primo e peça que a turma responda com a regra aprendida."
+  }
+ ],
+ "avaliacao": "Placar e folhas de resposta das equipes. Na saída, cada aluno resolve sozinho no caderno: \"São 15h em Brasília. Que horas são em Rio Branco e em Tóquio?\" (13h e 3h do dia seguinte). Considere adequado quando acerta as duas e mostra a soma ou a subtração.",
+ "adaptacao": "Estudantes cadeirantes participam da roda na posição que preferirem, e a roda gira em volta deles quando for mais fácil. Para baixa visão, use folhas com números bem grandes e contraste forte. Quem tem dificuldade com contas pode usar a roda de papel (desenho) e contar as fatias com o dedo. Sem lanterna, use a janela como Sol.",
+ "casa": "Escolher três cidades de três continentes, pesquisar quantas horas estão à frente ou atrás de Greenwich e montar uma tabela dizendo que horas seriam nelas quando forem 18h em Brasília.",
+ "desenhos": {
+  "pl10-geo-01-roda": "<svg viewBox=\"0 0 340 240\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"236\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><g font-family=\"Arial\" fill=\"#16213f\"><text x=\"170\" y=\"24\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">A TERRA VISTA DE CIMA DO POLO NORTE</text><path d=\"M128 54 A78 78 0 0 0 128 210 Z\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M128 54 A78 78 0 0 1 128 210 Z\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"128\" y1=\"132\" x2=\"206.0\" y2=\"132.0\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"128\" y1=\"132\" x2=\"203.3\" y2=\"111.8\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"128\" y1=\"132\" x2=\"195.5\" y2=\"93.0\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"128\" y1=\"132\" x2=\"183.2\" y2=\"76.8\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"128\" y1=\"132\" x2=\"167.0\" y2=\"64.5\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"128\" y1=\"132\" x2=\"148.2\" y2=\"56.7\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"128\" y1=\"132\" x2=\"128.0\" y2=\"54.0\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"128\" y1=\"132\" x2=\"107.8\" y2=\"56.7\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"128\" y1=\"132\" x2=\"89.0\" y2=\"64.5\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"128\" y1=\"132\" x2=\"72.8\" y2=\"76.8\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"128\" y1=\"132\" x2=\"60.5\" y2=\"93.0\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"128\" y1=\"132\" x2=\"52.7\" y2=\"111.8\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"128\" y1=\"132\" x2=\"50.0\" y2=\"132.0\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"128\" y1=\"132\" x2=\"52.7\" y2=\"152.2\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"128\" y1=\"132\" x2=\"60.5\" y2=\"171.0\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"128\" y1=\"132\" x2=\"72.8\" y2=\"187.2\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"128\" y1=\"132\" x2=\"89.0\" y2=\"199.5\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"128\" y1=\"132\" x2=\"107.8\" y2=\"207.3\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"128\" y1=\"132\" x2=\"128.0\" y2=\"210.0\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"128\" y1=\"132\" x2=\"148.2\" y2=\"207.3\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"128\" y1=\"132\" x2=\"167.0\" y2=\"199.5\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"128\" y1=\"132\" x2=\"183.2\" y2=\"187.2\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"128\" y1=\"132\" x2=\"195.5\" y2=\"171.0\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"128\" y1=\"132\" x2=\"203.3\" y2=\"152.2\" stroke=\"#16213f\" stroke-width=\"1\"/><text x=\"220.0\" y=\"136.0\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">12h</text><text x=\"193.1\" y=\"70.9\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">15h</text><text x=\"128.0\" y=\"44.0\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">18h</text><text x=\"62.9\" y=\"70.9\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">21h</text><text x=\"36.0\" y=\"136.0\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">0h</text><text x=\"62.9\" y=\"201.1\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">3h</text><text x=\"128.0\" y=\"228.0\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">6h</text><text x=\"193.1\" y=\"201.1\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">9h</text><circle cx=\"128\" cy=\"132\" r=\"5\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><text x=\"168\" y=\"128\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">0°</text><text x=\"98\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">180°</text><path d=\"M98 88 A54 54 0 0 0 80 152\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M74 146 l6 10 l6 -9 z\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><circle cx=\"292\" cy=\"132\" r=\"20\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"292\" y=\"166\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">Sol</text><line x1=\"244\" y1=\"120\" x2=\"266\" y2=\"124\" stroke=\"#16213f\" stroke-width=\"2\"/><line x1=\"244\" y1=\"144\" x2=\"266\" y2=\"140\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"262\" y=\"66\" font-size=\"11\" text-anchor=\"middle\">leste = mais tarde</text><text x=\"262\" y=\"206\" font-size=\"11\" text-anchor=\"middle\">oeste = mais cedo</text><text x=\"262\" y=\"226\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\">15° = 1 hora</text></g></svg>"
+ }
+}

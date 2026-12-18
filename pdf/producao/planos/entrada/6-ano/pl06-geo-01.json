@@ -1,0 +1,59 @@
+{
+ "id": "pl06-geo-01",
+ "serie": "6º ano",
+ "materia": "Geografia",
+ "titulo": "Gincana da escala: quanto mede de verdade?",
+ "bncc": [
+  "EF06GE08"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Gincana",
+ "objetivos": [
+  "Medir distâncias num mapa usando a escala gráfica",
+  "Converter medidas do mapa em distâncias reais com a escala numérica",
+  "Comparar o caminho pelas ruas com a distância em linha reta",
+  "Reconhecer por que a escala gráfica continua valendo quando o mapa é ampliado ou reduzido"
+ ],
+ "materiais": [
+  "Mapa do bairro do exemplo (desenho) copiado no quadro em quadriculado ou impresso, um por equipe",
+  "Tiras de papel e régua",
+  "6 envelopes com as provas da gincana",
+  "Placar no quadro"
+ ],
+ "preparo": "Copie o desenho no quadro (ou imprima uma cópia por equipe), mantendo a escala gráfica: cada lado de quadradinho vale 100 metros. Escreva as 6 provas da etapa 3 em papéis e coloque cada uma num envelope numerado. Divida a turma em 5 ou 6 equipes e desenhe o placar no quadro.",
+ "etapas": [
+  {
+   "nome": "Por que o mapa encolhe?",
+   "min": 8,
+   "texto": "Pergunte: se a gente desenhasse o bairro do tamanho real, quanto papel seria preciso? Explique que todo mapa é uma redução, e que a escala diz quantas vezes o real foi reduzido. Mostre as duas formas: a escala gráfica (a barrinha com 0, 100, 200, 300 m) e a escala numérica, por exemplo 1:10 000, que se lê \"um para dez mil\": 1 centímetro no mapa vale 10 000 centímetros no terreno, ou seja, 100 metros."
+  },
+  {
+   "nome": "Ensaio no quadro",
+   "min": 8,
+   "texto": "Faça junto com a turma: no mapa do bairro, quantos lados de quadradinho a gente anda pela rua da Escola (E) até a Praça (P)? São 4, então 400 metros. Depois a conversão numérica: num mapa 1:10 000, uma distância de 4 cm vale 4 x 10 000 = 40 000 cm; como 1 m tem 100 cm, isso dá 400 m. Escreva o passo a passo no canto do quadro para as equipes consultarem: medir, multiplicar pela escala, transformar centímetros em metros ou quilômetros.",
+   "fig": "pl06-geo-01-bairro",
+   "legenda": "Bairro do exemplo: as ruas formam quadradinhos, e cada lado vale 100 m na escala gráfica."
+  },
+  {
+   "nome": "A gincana",
+   "min": 22,
+   "texto": "Cada equipe pega um envelope, resolve no caderno e traz a resposta à mesa da professora; acertou, marca 10 pontos e pega o próximo envelope. Prova 1: Escola até Praça e depois até a Feira (F), pelas ruas (resposta: 400 m + 300 m = 700 m). Prova 2: com uma tira de papel, meça a distância em linha reta da Escola até a Feira e compare com a escala gráfica (5 lados, 500 m); quanto o caminho pelas ruas é mais longo? (200 m). Prova 3: mapa 1:10 000, 4 cm no mapa (400 m). Prova 4: mapa 1:50 000, 3 cm (150 000 cm = 1 500 m = 1,5 km). Prova 5, de volta: uma trilha real de 2 km, num mapa 1:25 000, ocupa quantos centímetros? (200 000 cm dividido por 25 000 = 8 cm). Prova 6: qual mapa mostra mais detalhes, um de 1:10 000 ou um de 1:1 000 000, e por quê?"
+  },
+  {
+   "nome": "O mapa ampliado",
+   "min": 6,
+   "texto": "Desafio final para todas as equipes juntas: se a gente ampliar a cópia do mapa na fotocopiadora, a escala numérica 1:10 000 continua certa? E a escala gráfica? Deixe que discutam. Conclua: quando o mapa aumenta, a barrinha aumenta junto, por isso a escala gráfica continua valendo; a escala numérica deixa de valer, porque o centímetro do papel mudou."
+  },
+  {
+   "nome": "Placar e correção",
+   "min": 6,
+   "texto": "Corrija as provas no quadro, pedindo a uma equipe diferente que explique cada uma. Na prova 6, destaque que 1:10 000 reduz menos o terreno, por isso cabe menos área e aparecem mais detalhes, como ruas e praças; 1:1 000 000 cabe um estado inteiro, mas some o detalhe. Anuncie a equipe vencedora pelo placar."
+  }
+ ],
+ "avaliacao": "Recolha a folha de cada equipe e verifique se as conversões estão com o passo a passo (multiplicação pela escala e troca de unidade). Critério individual no caderno: resolver sozinho uma prova parecida, por exemplo 6 cm num mapa 1:20 000 (resposta: 1 200 m) e o caminho pelas ruas do Posto de saúde (S) até a Praça (7 lados, 700 m), e explicar com as próprias palavras a diferença entre escala gráfica e numérica.",
+ "adaptacao": "Para estudantes com deficiência visual, faça o mapa em relevo com barbante colado nas ruas e tampinhas nos pontos, e use uma tira de papelão com marcas em relevo como régua. Quem tem dificuldade com multiplicação pode usar a tabela da etapa 2 como modelo. Em turma grande, use 8 equipes e duplique os envelopes. Sem impressão, todas as provas podem ser feitas olhando o mapa do quadro.",
+ "casa": "Desenhar o caminho de casa até a escola num quadriculado, combinando uma escala gráfica (por exemplo, cada quadradinho vale 50 passos) e calcular a distância aproximada.",
+ "desenhos": {
+  "pl06-geo-01-bairro": "<svg viewBox=\"0 0 340 270\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"266\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"26\" font-family=\"Arial\" font-size=\"15\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">Bairro do exemplo</text><path d=\"M33 77h24v24h-24zM33 107h24v24h-24zM33 167h24v24h-24zM63 47h24v24h-24zM63 77h24v24h-24zM63 137h24v24h-24zM63 167h24v24h-24zM93 47h24v24h-24zM93 107h24v24h-24zM93 137h24v24h-24zM123 77h24v24h-24zM123 107h24v24h-24zM123 167h24v24h-24zM153 47h24v24h-24zM153 77h24v24h-24zM153 137h24v24h-24zM153 167h24v24h-24zM183 47h24v24h-24zM183 107h24v24h-24zM183 137h24v24h-24zM213 77h24v24h-24zM213 107h24v24h-24zM213 167h24v24h-24z\" fill=\"#a8e0a0\"/><path d=\"M33 47h24v24h-24zM33 137h24v24h-24zM63 107h24v24h-24zM93 77h24v24h-24zM93 167h24v24h-24zM123 47h24v24h-24zM123 137h24v24h-24zM153 107h24v24h-24zM183 77h24v24h-24zM183 167h24v24h-24zM213 47h24v24h-24zM213 137h24v24h-24z\" fill=\"#f6c86e\"/><path d=\"M30 44V194M60 44V194M90 44V194M120 44V194M150 44V194M180 44V194M210 44V194M240 44V194M30 44H240M30 74H240M30 104H240M30 134H240M30 164H240M30 194H240\" fill=\"none\" stroke=\"#16213f\" stroke-width=\"1.5\"/><path d=\"M258 40 q14 25 0 50 q-14 25 0 50 q14 25 0 54\" fill=\"none\" stroke=\"#94dbe3\" stroke-width=\"8\"/><text x=\"284\" y=\"128\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">rio</text><circle cx=\"60\" cy=\"74\" r=\"10\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"60\" y=\"78\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">E</text><circle cx=\"180\" cy=\"74\" r=\"10\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"180\" y=\"78\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">P</text><circle cx=\"180\" cy=\"164\" r=\"10\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"180\" y=\"168\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">F</text><circle cx=\"60\" cy=\"164\" r=\"10\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"60\" y=\"168\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">S</text><rect x=\"30\" y=\"218\" width=\"30\" height=\"8\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1.5\"/><rect x=\"60\" y=\"218\" width=\"30\" height=\"8\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"1.5\"/><rect x=\"90\" y=\"218\" width=\"30\" height=\"8\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"30\" y=\"240\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">0</text><text x=\"60\" y=\"240\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">100</text><text x=\"90\" y=\"240\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">200</text><text x=\"120\" y=\"240\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">300 m</text><circle cx=\"150\" cy=\"220\" r=\"7\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"150\" y=\"224\" font-family=\"Arial\" font-size=\"9\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">E</text><text x=\"161\" y=\"224\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">Escola</text><circle cx=\"240\" cy=\"220\" r=\"7\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"240\" y=\"224\" font-family=\"Arial\" font-size=\"9\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">P</text><text x=\"251\" y=\"224\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">Praça</text><circle cx=\"150\" cy=\"240\" r=\"7\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"150\" y=\"244\" font-family=\"Arial\" font-size=\"9\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">F</text><text x=\"161\" y=\"244\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">Feira</text><circle cx=\"240\" cy=\"240\" r=\"7\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"1.5\"/><text x=\"240\" y=\"244\" font-family=\"Arial\" font-size=\"9\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">S</text><text x=\"251\" y=\"244\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">Posto de saúde</text></svg>"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "id": "pl08-geo-01",
+ "serie": "8º ano",
+ "materia": "Geografia",
+ "titulo": "Pirâmides de papel quadriculado: o retrato da idade de uma população",
+ "bncc": [
+  "EF08GE03"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Mão na massa",
+ "objetivos": [
+  "Construir uma pirâmide etária a partir de uma tabela de dados",
+  "Classificar populações em jovem, adulta ou envelhecida pela forma da pirâmide",
+  "Calcular o crescimento vegetativo e a taxa por mil habitantes",
+  "Relacionar a forma da pirâmide com natalidade, mortalidade e expectativa de vida"
+ ],
+ "materiais": [
+  "Folhas de papel quadriculado (ou folhas comuns com quadradinhos de 1 cm desenhados), uma por grupo",
+  "Lápis de cor azul e rosa (ou duas cores quaisquer), régua e cola",
+  "3 cartões de dados, cada um com a tabela de um município de exemplo (A, B e C)",
+  "Fita adesiva para a galeria na parede"
+ ],
+ "preparo": "Copie 3 cartões de dados e avise que os municípios são exemplos criados para a aula. Cada cartão traz a porcentagem da população total em 5 faixas de idade, de cima para baixo (60 anos ou mais, 45 a 59, 30 a 44, 15 a 29, 0 a 14), para homens e para mulheres. Município A: homens 3, 5, 8, 12, 22; mulheres 4, 6, 8, 12, 20. Município B: homens 6, 9, 12, 12, 10; mulheres 8, 10, 12, 11, 10. Município C: homens 11, 12, 10, 8, 7; mulheres 14, 13, 10, 8, 7. Em cada cartão os 10 números somam 100. Inclua também, no verso, o movimento de um ano numa população de 10.000 habitantes: A teve 210 nascimentos e 60 óbitos; B, 140 nascimentos e 70 óbitos; C, 90 nascimentos e 110 óbitos. Divida a turma em 6 grupos (dois grupos por município).",
+ "etapas": [
+  {
+   "nome": "Quem mora aqui?",
+   "min": 5,
+   "texto": "Pergunte: se pudéssemos tirar uma foto de todas as idades da nossa cidade, teria mais crianças ou mais idosos? Ouça palpites e explique que a pirâmide etária é essa foto: cada andar é uma faixa de idade, à esquerda ficam os homens e à direita as mulheres, e a largura mostra quantas pessoas há. Diga que hoje cada grupo vai construir uma pirâmide com as próprias mãos."
+  },
+  {
+   "nome": "Construção da pirâmide",
+   "min": 20,
+   "texto": "Cada grupo recebe o cartão do seu município. Passo a passo: 1) trace uma linha vertical no meio da folha; 2) escreva as faixas de idade de baixo (0 a 14) para cima (60 ou mais); 3) para cada faixa, pinte de azul, à esquerda da linha, um quadradinho para cada 1% de homens, e de rosa, à direita, um quadradinho para cada 1% de mulheres; 4) escreva o número na ponta de cada barra. Exemplo: no Município A, a faixa de 0 a 14 anos tem 22 quadradinhos azuis e 20 rosa. Circule pelos grupos e confira se a faixa mais nova ficou embaixo, erro comum na primeira pirâmide.",
+   "fig": "pl08-geo-01-piramides",
+   "legenda": "Pirâmides dos municípios de exemplo A e C: cada número é a porcentagem da população total naquela faixa de idade."
+  },
+  {
+   "nome": "Galeria e classificação",
+   "min": 10,
+   "texto": "Os grupos colam as pirâmides na parede, lado a lado. A turma caminha pela galeria e responde no caderno: qual pirâmide tem a base mais larga? Qual tem o topo mais largo? Em qual delas os andares têm quase a mesma largura? Concluam juntos: A é uma população jovem (muitas crianças, poucos idosos), B é adulta, em transição, e C é envelhecida. Pergunte também: por que em C há mais mulheres que homens nas idades altas? Puxe a ideia de que, em geral, as mulheres vivem mais que os homens."
+  },
+  {
+   "nome": "A conta do crescimento",
+   "min": 10,
+   "texto": "Explique que crescimento vegetativo é nascimentos menos óbitos em um ano, sem contar quem chega ou sai da cidade. Cada grupo faz a conta do seu município no verso do cartão e depois a taxa por mil: divide o resultado por 10.000 e multiplica por 1.000. Resultados: A tem 210 menos 60, igual a 150, ou 15 por mil; B tem 140 menos 70, igual a 70, ou 7 por mil; C tem 90 menos 110, igual a menos 20, ou menos 2 por mil. Pergunte: o que acontece com uma população que tem mais óbitos que nascimentos? Relacione cada resultado com a forma da pirâmide."
+  },
+  {
+   "nome": "E o Brasil?",
+   "min": 5,
+   "texto": "Conte que, segundo os Censos do IBGE, a parte da população brasileira com 65 anos ou mais passou de 7,4% em 2010 para 10,9% em 2022. Pergunte: a pirâmide do Brasil está ficando parecida com a de qual município da aula? Que serviços uma cidade precisa planejar quando a população envelhece? Anote no quadro as ideias (saúde, transporte acessível, previdência, lazer para idosos)."
+  }
+ ],
+ "avaliacao": "Recolha a pirâmide e o verso do cartão. Critérios: barras na escala certa (1 quadradinho para cada 1%), faixas na ordem correta, classificação do município justificada pela base e pelo topo e cálculo do crescimento vegetativo e da taxa por mil sem erro.",
+ "adaptacao": "Para estudantes com baixa visão, use quadradinhos maiores (2 cm) ou monte as barras com tiras de papel recortadas. Quem tem dificuldade com contas pode usar calculadora na etapa do crescimento. Estudantes com deficiência motora podem ditar as medidas para um colega pintar. Sem papel quadriculado, a turma desenha os quadradinhos com régua numa folha comum.",
+ "casa": "Perguntar a idade de 10 pessoas da família ou da vizinhança, contar quantas estão em cada faixa de idade da aula e dizer se o grupo pesquisado parece mais jovem ou mais envelhecido.",
+ "desenhos": {
+  "pl08-geo-01-piramides": "<svg viewBox=\"0 0 438 242\"><rect x=\"2\" y=\"2\" width=\"434\" height=\"238\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><g font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\"><text x=\"110\" y=\"32\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Município A</text><rect x=\"99.5\" y=\"44\" width=\"10.5\" height=\"22\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"110\" y=\"44\" width=\"14.0\" height=\"22\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"95.5\" y=\"59\" font-size=\"11\" text-anchor=\"end\">3</text><text x=\"128.0\" y=\"59\" font-size=\"11\">4</text><rect x=\"92.5\" y=\"70\" width=\"17.5\" height=\"22\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"110\" y=\"70\" width=\"21.0\" height=\"22\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"88.5\" y=\"85\" font-size=\"11\" text-anchor=\"end\">5</text><text x=\"135.0\" y=\"85\" font-size=\"11\">6</text><rect x=\"82.0\" y=\"96\" width=\"28.0\" height=\"22\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"110\" y=\"96\" width=\"28.0\" height=\"22\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"78.0\" y=\"111\" font-size=\"11\" text-anchor=\"end\">8</text><text x=\"142.0\" y=\"111\" font-size=\"11\">8</text><rect x=\"68.0\" y=\"122\" width=\"42.0\" height=\"22\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"110\" y=\"122\" width=\"42.0\" height=\"22\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"64.0\" y=\"137\" font-size=\"11\" text-anchor=\"end\">12</text><text x=\"156.0\" y=\"137\" font-size=\"11\">12</text><rect x=\"33.0\" y=\"148\" width=\"77.0\" height=\"22\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"110\" y=\"148\" width=\"70.0\" height=\"22\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"29.0\" y=\"163\" font-size=\"11\" text-anchor=\"end\">22</text><text x=\"184.0\" y=\"163\" font-size=\"11\">20</text><text x=\"90\" y=\"186\" font-size=\"11\" text-anchor=\"end\">homens</text><text x=\"130\" y=\"186\" font-size=\"11\">mulheres</text><text x=\"322\" y=\"32\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Município C</text><rect x=\"283.5\" y=\"44\" width=\"38.5\" height=\"22\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"322\" y=\"44\" width=\"49.0\" height=\"22\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"279.5\" y=\"59\" font-size=\"11\" text-anchor=\"end\">11</text><text x=\"375.0\" y=\"59\" font-size=\"11\">14</text><rect x=\"280.0\" y=\"70\" width=\"42.0\" height=\"22\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"322\" y=\"70\" width=\"45.5\" height=\"22\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"276.0\" y=\"85\" font-size=\"11\" text-anchor=\"end\">12</text><text x=\"371.5\" y=\"85\" font-size=\"11\">13</text><rect x=\"287.0\" y=\"96\" width=\"35.0\" height=\"22\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"322\" y=\"96\" width=\"35.0\" height=\"22\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"283.0\" y=\"111\" font-size=\"11\" text-anchor=\"end\">10</text><text x=\"361.0\" y=\"111\" font-size=\"11\">10</text><rect x=\"294.0\" y=\"122\" width=\"28.0\" height=\"22\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"322\" y=\"122\" width=\"28.0\" height=\"22\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"290.0\" y=\"137\" font-size=\"11\" text-anchor=\"end\">8</text><text x=\"354.0\" y=\"137\" font-size=\"11\">8</text><rect x=\"297.5\" y=\"148\" width=\"24.5\" height=\"22\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"322\" y=\"148\" width=\"24.5\" height=\"22\" rx=\"3\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"293.5\" y=\"163\" font-size=\"11\" text-anchor=\"end\">7</text><text x=\"350.5\" y=\"163\" font-size=\"11\">7</text><text x=\"302\" y=\"186\" font-size=\"11\" text-anchor=\"end\">homens</text><text x=\"342\" y=\"186\" font-size=\"11\">mulheres</text><text x=\"232\" y=\"59\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">60+</text><text x=\"232\" y=\"85\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">45-59</text><text x=\"232\" y=\"111\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">30-44</text><text x=\"232\" y=\"137\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">15-29</text><text x=\"232\" y=\"163\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">0-14</text><text x=\"232\" y=\"30\" font-size=\"11\" text-anchor=\"middle\">idade</text><rect x=\"16\" y=\"198\" width=\"186\" height=\"30\" rx=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"109\" y=\"218\" font-size=\"11\" text-anchor=\"middle\">base larga: população jovem</text><rect x=\"222\" y=\"198\" width=\"200\" height=\"30\" rx=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"322\" y=\"218\" font-size=\"11\" text-anchor=\"middle\">topo largo: envelhecida</text></g></svg>"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "id": "pl12-geo-02",
+ "serie": "3ª série EM",
+ "materia": "Geografia",
+ "titulo": "Estações das projeções: a laranja, a Groenlândia e o mapa de cabeça para baixo",
+ "bncc": [
+  "EM13CHS106",
+  "EM13CHS102"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Estações",
+ "objetivos": [
+  "Explicar por que toda projeção cartográfica deforma a superfície da Terra de algum modo",
+  "Comparar o que as projeções de Mercator e de Peters preservam e deformam",
+  "Comparar áreas reais de continentes e países usando uma escala de quadradinhos",
+  "Reconhecer que a posição do norte e do centro nos mapas é uma convenção ligada a visões de mundo"
+ ],
+ "materiais": [
+  "2 ou 3 laranjas ou tangerinas (ou bolas de papel amassado cobertas com fita crepe)",
+  "Papel quadriculado ou folha com quadrados de 1 cm desenhados à régua",
+  "Tesoura e cola",
+  "Imagens dos mapas de Mercator e de Peters (no livro didático, no atlas ou impressas)",
+  "Um mapa-múndi comum, que será virado de cabeça para baixo"
+ ],
+ "preparo": "Monte 4 mesas como no desenho 2, cada uma com a ficha da estação e o material. Na estação 2, escreva a escala: 1 quadradinho de 1 cm vale cerca de 1 milhão de km², e as áreas aproximadas: Groenlândia 2,2 milhões, Brasil 8,5 milhões e África 30,3 milhões de km². Na estação 3, deixe lado a lado as imagens dos dois mapas. Na estação 4, prenda o mapa-múndi de cabeça para baixo. Combine um sinal sonoro para a troca e divida a turma em 4 grupos.",
+ "etapas": [
+  {
+   "nome": "O mapa mente?",
+   "min": 6,
+   "texto": "Mostre o mapa-múndi comum e pergunte: qual parece maior, a Groenlândia ou o Brasil? E a Groenlândia ou a África? Peça que cada estudante anote o palpite. Explique a regra do dia: nenhum mapa é uma fotografia da Terra; todo mapa é um desenho feito com escolhas. Apresente as 4 estações e o sentido do rodízio."
+  },
+  {
+   "nome": "Rodízio das estações",
+   "min": 28,
+   "texto": "Os grupos passam 7 minutos em cada estação. Estação 1: descascar a laranja tentando tirar a casca inteira e deitá-la plana na mesa; anotam o que acontece (a casca rasga ou estica) e concluem que não dá para achatar uma esfera sem deformar. Estação 2: recortar quadradinhos para montar retângulos com as áreas da Groenlândia (cerca de 2), do Brasil (8 e meio) e da África (30) e colar lado a lado. Estação 3: comparar Mercator e Peters e completar a frase: Mercator mantém as formas e os ângulos, por isso servia à navegação, mas aumenta as áreas perto dos polos; Peters mantém as proporções das áreas, mas estica e achata as formas. Estação 4: olhar o mapa invertido e responder: o que mudou na Terra? Nada. Então por que estranhamos?",
+   "fig": "pl12-geo-02-estacoes",
+   "legenda": "O mapa das estações e o sentido do rodízio: laranja, quadradinhos, Mercator e Peters, mapa invertido."
+  },
+  {
+   "nome": "O que os quadradinhos mostraram",
+   "min": 6,
+   "texto": "Peça que os grupos mostrem os quadrados colados e compare com o desenho. A África tem cerca de 14 vezes a área da Groenlândia e cerca de 3 vezes e meia a do Brasil, e o Brasil tem cerca de 4 vezes a área da Groenlândia. Volte aos palpites do início e pergunte quantos acertaram. Explique: na projeção de Mercator, quanto mais perto do polo, mais a área é aumentada, e a Groenlândia está muito perto do polo norte.",
+   "fig": "pl12-geo-02-areas",
+   "legenda": "Áreas aproximadas em quadrados proporcionais: Groenlândia, Brasil e África na mesma escala."
+  },
+  {
+   "nome": "Mapas e visões de mundo",
+   "min": 10,
+   "texto": "Feche com uma roda de conversa: se não existe mapa sem deformação, quem escolhe qual deformação usar? Comente que a Europa aparece no centro e no alto da maioria dos mapas-múndi que circulam, uma convenção que reforça uma visão de mundo centrada na Europa, e que existem mapas com o sul em cima, como o desenho América invertida, do artista uruguaio Joaquín Torres García. Cada estudante escreve no caderno: qual mapa eu usaria para navegar, para comparar o tamanho dos países e para contar a história do meu continente, e por quê?"
+  }
+ ],
+ "avaliacao": "Recolha as fichas das estações e o registro final. Critérios: explica com a experiência da laranja que toda projeção deforma; compara corretamente o que Mercator e Peters preservam; usa os quadradinhos para comparar áreas; justifica a escolha de mapa para cada finalidade e reconhece que a orientação do mapa é uma convenção.",
+ "adaptacao": "Para estudantes cegos, a estação 1 funciona pelo tato, e na estação 2 use quadrados de papelão para comparar as áreas com as mãos; descreva os mapas em voz alta. Para estudantes com dificuldade motora, deixe os quadradinhos já recortados. Sem laranjas, use uma bola de papel coberta de fita crepe e tente abrir a fita na mesa. Em turmas grandes, duplique as estações e faça 8 grupos.",
+ "casa": "Procurar dois mapas-múndi diferentes (no livro, num atlas, num jogo ou no celular) e comparar o tamanho da Groenlândia e da África em cada um, escrevendo qual parece usar Mercator.",
+ "desenhos": {
+  "pl12-geo-02-areas": "<svg viewBox=\"0 0 500 310\"><rect x=\"2\" y=\"2\" width=\"496\" height=\"306\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"250\" y=\"24\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Áreas reais desenhadas como quadrados proporcionais</text><rect x=\"30\" y=\"207.8\" width=\"44.2\" height=\"44.2\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"52.1\" y=\"185.8\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Groenlândia</text><text x=\"52.1\" y=\"199.8\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">2,2 mi km²</text><rect x=\"114.2\" y=\"164.5\" width=\"87.5\" height=\"87.5\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"157.95\" y=\"142.5\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Brasil</text><text x=\"157.95\" y=\"156.5\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">8,5 mi km²</text><rect x=\"241.7\" y=\"86.9\" width=\"165.1\" height=\"165.1\" rx=\"4\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"324.25\" y=\"64.9\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">África</text><text x=\"324.25\" y=\"78.9\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">30,3 mi km²</text><text x=\"250\" y=\"278\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\">No mapa de Mercator, Groenlândia e África parecem quase do mesmo tamanho.</text><text x=\"250\" y=\"294\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Na verdade, a África tem cerca de 14 vezes a área da Groenlândia.</text></svg>",
+  "pl12-geo-02-estacoes": "<svg viewBox=\"0 0 520 258\"><rect x=\"2\" y=\"2\" width=\"516\" height=\"254\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"260\" y=\"24\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Mapa das estações (7 min em cada, troca no sinal)</text><rect x=\"30\" y=\"44\" width=\"220\" height=\"90\" rx=\"12\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"140\" y=\"72\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">1. Laranja</text><g font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\"><text x=\"140\" y=\"96\">descascar e tentar</text><text x=\"140\" y=\"112\">achatar sem rasgar</text></g><rect x=\"270\" y=\"44\" width=\"220\" height=\"90\" rx=\"12\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"380\" y=\"72\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">2. Quadradinhos</text><g font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\"><text x=\"380\" y=\"96\">área em papel</text><text x=\"380\" y=\"112\">quadriculado</text></g><rect x=\"270\" y=\"150\" width=\"220\" height=\"90\" rx=\"12\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"380\" y=\"178\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">3. Mercator x Peters</text><g font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\"><text x=\"380\" y=\"202\">o que cada mapa</text><text x=\"380\" y=\"218\">preserva e deforma</text></g><rect x=\"30\" y=\"150\" width=\"220\" height=\"90\" rx=\"12\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"140\" y=\"178\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">4. Mapa invertido</text><g font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\"><text x=\"140\" y=\"202\">por que o norte</text><text x=\"140\" y=\"218\">fica em cima?</text></g><line x1=\"252\" y1=\"89\" x2=\"268\" y2=\"89\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"268,89 260.3,93.6 260.3,84.4\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"380\" y1=\"136\" x2=\"380\" y2=\"148\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"380,148 375.4,140.3 384.6,140.3\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"268\" y1=\"195\" x2=\"252\" y2=\"195\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"252,195 259.7,190.4 259.7,199.6\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"140\" y1=\"148\" x2=\"140\" y2=\"136\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"140,136 144.6,143.7 135.4,143.7\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/></svg>"
+ }
+}

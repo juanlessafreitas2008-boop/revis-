@@ -1,0 +1,62 @@
+{
+ "id": "pl06-geo-02",
+ "serie": "6º ano",
+ "materia": "Geografia",
+ "titulo": "Chuva na cidade e no campo: o experimento do escoamento",
+ "bncc": [
+  "EF06GE04"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Experimento",
+ "objetivos": [
+  "Comparar o escoamento superficial da água da chuva em superfícies urbanas e rurais",
+  "Medir e registrar resultados em tabela e gráfico de barras",
+  "Relacionar a impermeabilização do solo às enchentes e à bacia hidrográfica"
+ ],
+ "materiais": [
+  "3 assadeiras ou tampas de caixa iguais, forradas com plástico",
+  "Terra, folhas secas ou grama, e um pedaço de plástico ou papelão plastificado (superfície lisa)",
+  "Garrafa PET de 500 mL com furinhos na tampa (o regador)",
+  "3 potes iguais para recolher a água e um copo medidor ou garrafa marcada de 50 em 50 mL",
+  "Livros para inclinar as bandejas e panos para secar"
+ ],
+ "preparo": "Na véspera, prepare as 3 bandejas: uma com a superfície lisa (representa asfalto, telhado e calçada), uma com terra nua bem socada (lavoura arada ou terreno sem cobertura) e uma com terra coberta de folhas ou grama (mata ou pasto). Teste a inclinação com dois livros: a água deve escorrer para o pote. Marque a garrafa de 50 em 50 mL com caneta. Faça o experimento numa mesa perto da janela ou no pátio.",
+ "etapas": [
+  {
+   "nome": "Por que a rua alaga?",
+   "min": 6,
+   "texto": "Pergunte: quando chove forte, onde aparece mais água acumulada, na rua asfaltada ou no campinho de terra? Para onde vai a água que não fica na rua? Anote as respostas no quadro em duas colunas: \"fica no chão\" e \"escorre\". Apresente os nomes: infiltração (a água entra no solo) e escoamento superficial (a água corre por cima)."
+  },
+  {
+   "nome": "Montagem e hipóteses",
+   "min": 8,
+   "texto": "Mostre as 3 bandejas e o desenho da montagem. Divida a turma em 3 equipes, uma para cada bandeja: a equipe segura o pote, lê a medida e registra. Antes de chover, cada aluno escreve no caderno sua hipótese: em qual bandeja vai escorrer mais água e em qual vai escorrer menos? Peça que justifiquem com uma frase.",
+   "fig": "pl06-geo-02-montagem",
+   "legenda": "Montagem: a garrafa furada faz a chuva, a bandeja inclinada é o terreno e o pote recolhe a água que escorre."
+  },
+  {
+   "nome": "Faz chover",
+   "min": 14,
+   "texto": "Um aluno de cada equipe despeja os 500 mL devagar, sempre na mesma altura e no mesmo ritmo, para que o teste seja justo (pergunte por que isso importa). Esperem 2 minutos e meçam a água do pote com o copo medidor. Cada equipe registra numa tabela no quadro: superfície, água despejada (500 mL), água que escorreu, água que ficou (500 menos o que escorreu). Observe também a cor da água: na terra nua ela sai barrenta, porque leva solo junto."
+  },
+  {
+   "nome": "Do número ao gráfico",
+   "min": 12,
+   "texto": "Monte com a turma um gráfico de barras com os números reais da sala. Se precisar de modelo, mostre o exemplo do desenho: de 500 mL, 420 mL escorreram da bandeja lisa (84%), 250 mL da terra nua (50%) e 150 mL da terra com folhas (30%). Explique que os números da turma podem ser outros, mas a ordem costuma se repetir. Pergunte: as hipóteses se confirmaram? O que a vegetação faz com a água? O que a terra nua perdeu junto com a água?",
+   "fig": "pl06-geo-02-grafico",
+   "legenda": "Exemplo de resultado: quanto mais lisa e sem cobertura a superfície, mais água escorre."
+  },
+  {
+   "nome": "Da bandeja à bacia hidrográfica",
+   "min": 10,
+   "texto": "Desenhe no quadro uma bacia hidrográfica simples: a nascente, o rio principal, os afluentes e a foz, com morros em volta (os divisores de água). Explique que toda a chuva que cai na bacia escorre para o mesmo rio. Compare: na cidade, com muito asfalto e telhado, a água chega ao rio mais rápido e em maior quantidade, e o rio transborda; no campo com vegetação, mais água infiltra e abastece o lençol freático. Peça ideias para a cidade: praças e parques, calçadas com grama, árvores, reservatórios para guardar a água da chuva."
+  }
+ ],
+ "avaliacao": "Recolha a tabela e o gráfico de cada aluno. Critérios: registrou corretamente as três medidas e calculou a água que ficou (500 menos o que escorreu); o gráfico tem título, nomes das barras e valores; e escreveu uma conclusão de 2 ou 3 linhas que relaciona a superfície lisa ao escoamento maior e às enchentes na cidade.",
+ "adaptacao": "Estudantes com deficiência visual podem tocar as três superfícies antes e depois e sentir o peso dos potes. Para quem tem dificuldade com porcentagem, basta comparar os mililitros. Em turma grande, monte 6 bandejas (2 de cada) e compare os resultados das duplicatas. Sem copo medidor, marque a garrafa com fita a cada meio copo e conte as marcas.",
+ "casa": "Observar a rua ou o quintal num dia de chuva (ou lembrar o último): onde a água empoçou, onde escorreu e onde sumiu no chão. Fazer um desenho com setas mostrando o caminho da água.",
+ "desenhos": {
+  "pl06-geo-02-montagem": "<svg viewBox=\"0 0 340 284\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"280\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"24\" font-family=\"Arial\" font-size=\"14\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">Montagem de cada bandeja</text><rect x=\"26\" y=\"128\" width=\"70\" height=\"22\" rx=\"4\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><rect x=\"30\" y=\"108\" width=\"62\" height=\"20\" rx=\"4\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M40 104 L250 150 L246 162 L36 116 Z\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M58 109 q9 -12 18 4 M108 120 q9 -12 18 4 M158 131 q9 -12 18 4\" fill=\"none\" stroke=\"#4c9a46\" stroke-width=\"3\"/><path d=\"M244 162 h52 l-6 40 h-40 z\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M250 186 h40\" fill=\"none\" stroke=\"#94dbe3\" stroke-width=\"2\"/><text x=\"300\" y=\"186\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\">pote</text><rect x=\"100\" y=\"50\" width=\"56\" height=\"26\" rx=\"8\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M114 78 l-4 10 M124 78 l-2 12 M134 78 l2 12 M144 78 l4 10\" fill=\"none\" stroke=\"#3a8fb7\" stroke-width=\"2\"/><text x=\"128\" y=\"67\" font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">500 mL</text><text x=\"162\" y=\"62\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\">garrafa furada</text><text x=\"61\" y=\"172\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">livros</text><text x=\"48\" y=\"210\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\">Superfície de cada bandeja:</text><text x=\"70\" y=\"232\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\">lisa (cidade)</text><text x=\"70\" y=\"250\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\">terra nua (lavoura arada)</text><text x=\"70\" y=\"268\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\">terra com folhas (mata, pasto)</text><rect x=\"48\" y=\"222\" width=\"14\" height=\"12\" rx=\"3\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"48\" y=\"240\" width=\"14\" height=\"12\" rx=\"3\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"48\" y=\"258\" width=\"14\" height=\"12\" rx=\"3\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/></svg>",
+  "pl06-geo-02-grafico": "<svg viewBox=\"0 0 340 260\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"256\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"170\" y=\"24\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">Exemplo: água que escorreu (de 500 mL)</text><rect x=\"80\" y=\"76\" width=\"50\" height=\"134\" rx=\"4\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"105\" y=\"68\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">420 mL</text><text x=\"105\" y=\"228\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">lisa</text><text x=\"105\" y=\"244\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">84%</text><rect x=\"160\" y=\"130\" width=\"50\" height=\"80\" rx=\"4\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"185\" y=\"122\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">250 mL</text><text x=\"185\" y=\"228\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">terra nua</text><text x=\"185\" y=\"244\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">50%</text><rect x=\"240\" y=\"162\" width=\"50\" height=\"48\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"265\" y=\"154\" font-family=\"Arial\" font-size=\"12\" font-weight=\"bold\" fill=\"#16213f\" text-anchor=\"middle\">150 mL</text><text x=\"265\" y=\"228\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">com folhas</text><text x=\"265\" y=\"244\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\">30%</text><line x1=\"60\" y1=\"210\" x2=\"320\" y2=\"210\" stroke=\"#16213f\" stroke-width=\"3\"/><line x1=\"60\" y1=\"50\" x2=\"320\" y2=\"50\" stroke=\"#16213f\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><text x=\"58\" y=\"54\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">500</text><text x=\"58\" y=\"214\" font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"end\">0</text></svg>"
+ }
+}

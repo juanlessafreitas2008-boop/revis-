@@ -1,0 +1,59 @@
+{
+ "id": "pl08-com-01",
+ "serie": "8º ano",
+ "materia": "Computação",
+ "titulo": "Achar e ordenar: desafio de busca binária e ordenação com cartas",
+ "bncc": [
+  "EF08CO03",
+  "EF08CO02"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Desafio em equipes",
+ "objetivos": [
+  "Comparar a busca linear e a busca binária em uma lista, contando os passos de cada uma",
+  "Executar o algoritmo de ordenação por seleção e contar as comparações",
+  "Explicar por que a busca binária só funciona em listas ordenadas",
+  "Descrever a busca binária em passos de um algoritmo"
+ ],
+ "materiais": [
+  "Cartas de papel numeradas (15 por equipe, com os números da aula, e mais 8 com números quaisquer)",
+  "Folha de placar para anotar cartas viradas e comparações",
+  "Quadro para o algoritmo"
+ ],
+ "preparo": "Prepare para cada equipe 15 cartas com os números 3, 8, 12, 15, 21, 26, 30, 37, 41, 48, 52, 60, 67, 75 e 89 e mais 8 cartas com números diferentes entre 1 e 99. Organize a turma em equipes de 4: um embaralhador, um virador, um contador de passos e um secretário, trocando os papéis a cada rodada.",
+ "etapas": [
+  {
+   "nome": "O problema da lista de chamada",
+   "min": 5,
+   "texto": "Pergunte: se a escola tivesse uma lista com mil nomes fora de ordem, como você acharia o seu? E se a lista estivesse em ordem alfabética? Ouça as estratégias e explique que procurar e ordenar estão entre as tarefas que os computadores mais fazem, e que existem algoritmos clássicos para isso. Anuncie o desafio: vence a equipe que achar e ordenar com menos passos."
+  },
+  {
+   "nome": "Desafio 1: achar o 67",
+   "min": 15,
+   "texto": "Rodada A: o embaralhador mistura as 15 cartas e as coloca viradas para baixo em fila. O virador vira uma carta por vez até achar o 67, e o contador anota quantas viradas fez. Rodada B: as cartas ficam em ordem crescente, viradas para baixo. Agora a regra é: vire a carta do meio; se for menor que 67, descarte ela e todas à esquerda; se for maior, descarte ela e todas à direita; repita no pedaço que sobrou. Com os números da aula, a busca binária vira 37, 60, 75 e encontra o 67 na 4ª virada, enquanto a busca linear em ordem precisaria virar 13 cartas. Pergunte: e se procurássemos o 3? A linear acharia na 1ª, mas a binária nunca passa de 4 viradas com 15 cartas.",
+   "fig": "pl08-com-01-busca",
+   "legenda": "Os quatro passos da busca binária para achar o 67, comparados com as 13 viradas da busca linear."
+  },
+  {
+   "nome": "Desafio 2: ordenação por seleção",
+   "min": 15,
+   "texto": "Cada equipe recebe as 8 cartas embaralhadas e viradas para baixo. Regra do comparador: só se pode desvirar duas cartas de cada vez, dizer qual é a menor e virá-las de novo; cada olhada conta como 1 comparação. Algoritmo da seleção: compare as cartas para descobrir a menor de todas, coloque-a na primeira posição, depois procure a menor entre as que sobraram e coloque na segunda, e assim por diante. O contador anota as comparações. Mostre que, comparando sempre a menor encontrada até agora com a próxima, são 7 comparações na primeira volta, 6 na segunda e assim por diante: 7 + 6 + 5 + 4 + 3 + 2 + 1 = 28. As equipes conferem se chegaram perto desse número."
+  },
+  {
+   "nome": "Do jogo para o algoritmo",
+   "min": 10,
+   "texto": "Escreva com a turma a busca binária em passos, como num programa: guarde início igual a 0 e fim igual a 14 (as posições da lista, começando do zero, como nas linguagens de programação); enquanto início for menor ou igual a fim: calcule meio como a parte inteira de (início + fim) dividido por 2; se a carta do meio for o alvo, achou; se for menor que o alvo, início recebe meio + 1; se for maior, fim recebe meio menos 1. Simule no quadro com o 67: meio 7 (37), depois 11 (60), depois 13 (75), depois 12 (67). Pergunte: o que acontece se a lista não estiver ordenada? (o algoritmo descarta metades erradas e pode não achar o número)"
+  },
+  {
+   "nome": "Fechamento: quanto cresce?",
+   "min": 5,
+   "texto": "Mostre a força da busca binária: com 15 cartas são no máximo 4 viradas; com 31 cartas, 5; com uma lista de 1.000 nomes em ordem, no máximo 10 comparações, enquanto a busca linear pode precisar de 1.000. Por isso dicionários, agendas de contatos e bancos de dados mantêm as informações em ordem. Peça que cada equipe registre no placar a sua melhor marca nos dois desafios."
+  }
+ ],
+ "avaliacao": "Recolha a folha de placar e observe a execução das regras. Critérios: a equipe aplica a regra da carta do meio sem pular passos, conta corretamente as comparações da seleção e cada aluno consegue explicar, com as próprias palavras, por que a lista precisa estar ordenada para a busca binária.",
+ "adaptacao": "Para estudantes com baixa visão, use cartas grandes com números em negrito ou cartas com números em relevo feitos com cola. Estudantes com dificuldade em matemática podem começar com 7 cartas e depois passar para 15. Em turma grande, faça equipes de 5 com um juiz que confere as regras. Sem cartas, escreva os números em pedaços de papel dobrados.",
+ "casa": "Pedir a alguém da família que pense num número de 1 a 100 e adivinhá-lo usando a ideia da busca binária, perguntando apenas maior ou menor. Anotar em quantas tentativas acertou (com 100 números, nunca deve passar de 7).",
+ "desenhos": {
+  "pl08-com-01-busca": "<svg viewBox=\"0 0 430 232\"><rect x=\"2\" y=\"2\" width=\"426\" height=\"228\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><g font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\"><text x=\"214\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Busca binária: procurar o 67 em 15 cartas em ordem</text><rect x=\"18\" y=\"70\" width=\"22\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"29\" y=\"92\" font-size=\"11\" text-anchor=\"middle\">3</text><text x=\"29\" y=\"118\" font-size=\"11\" text-anchor=\"middle\">1</text><rect x=\"44\" y=\"70\" width=\"22\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"55\" y=\"92\" font-size=\"11\" text-anchor=\"middle\">8</text><text x=\"55\" y=\"118\" font-size=\"11\" text-anchor=\"middle\">2</text><rect x=\"70\" y=\"70\" width=\"22\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"81\" y=\"92\" font-size=\"11\" text-anchor=\"middle\">12</text><text x=\"81\" y=\"118\" font-size=\"11\" text-anchor=\"middle\">3</text><rect x=\"96\" y=\"70\" width=\"22\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"107\" y=\"92\" font-size=\"11\" text-anchor=\"middle\">15</text><text x=\"107\" y=\"118\" font-size=\"11\" text-anchor=\"middle\">4</text><rect x=\"122\" y=\"70\" width=\"22\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"133\" y=\"92\" font-size=\"11\" text-anchor=\"middle\">21</text><text x=\"133\" y=\"118\" font-size=\"11\" text-anchor=\"middle\">5</text><rect x=\"148\" y=\"70\" width=\"22\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"159\" y=\"92\" font-size=\"11\" text-anchor=\"middle\">26</text><text x=\"159\" y=\"118\" font-size=\"11\" text-anchor=\"middle\">6</text><rect x=\"174\" y=\"70\" width=\"22\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"185\" y=\"92\" font-size=\"11\" text-anchor=\"middle\">30</text><text x=\"185\" y=\"118\" font-size=\"11\" text-anchor=\"middle\">7</text><rect x=\"200\" y=\"70\" width=\"22\" height=\"34\" rx=\"4\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"211\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">37</text><text x=\"211\" y=\"118\" font-size=\"11\" text-anchor=\"middle\">8</text><rect x=\"226\" y=\"70\" width=\"22\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"237\" y=\"92\" font-size=\"11\" text-anchor=\"middle\">41</text><text x=\"237\" y=\"118\" font-size=\"11\" text-anchor=\"middle\">9</text><rect x=\"252\" y=\"70\" width=\"22\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"263\" y=\"92\" font-size=\"11\" text-anchor=\"middle\">48</text><text x=\"263\" y=\"118\" font-size=\"11\" text-anchor=\"middle\">10</text><rect x=\"278\" y=\"70\" width=\"22\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"289\" y=\"92\" font-size=\"11\" text-anchor=\"middle\">52</text><text x=\"289\" y=\"118\" font-size=\"11\" text-anchor=\"middle\">11</text><rect x=\"304\" y=\"70\" width=\"22\" height=\"34\" rx=\"4\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"315\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">60</text><text x=\"315\" y=\"118\" font-size=\"11\" text-anchor=\"middle\">12</text><rect x=\"330\" y=\"70\" width=\"22\" height=\"34\" rx=\"4\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"341\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">67</text><text x=\"341\" y=\"118\" font-size=\"11\" text-anchor=\"middle\">13</text><rect x=\"356\" y=\"70\" width=\"22\" height=\"34\" rx=\"4\" fill=\"#ff9ecf\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"367\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">75</text><text x=\"367\" y=\"118\" font-size=\"11\" text-anchor=\"middle\">14</text><rect x=\"382\" y=\"70\" width=\"22\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"393\" y=\"92\" font-size=\"11\" text-anchor=\"middle\">89</text><text x=\"393\" y=\"118\" font-size=\"11\" text-anchor=\"middle\">15</text><circle cx=\"211\" cy=\"54\" r=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"211\" y=\"58\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">1</text><circle cx=\"315\" cy=\"42\" r=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"315\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">2</text><circle cx=\"367\" cy=\"54\" r=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"367\" y=\"58\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">3</text><circle cx=\"341\" cy=\"42\" r=\"8\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"341\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">4</text><text x=\"18\" y=\"136\" font-size=\"11\">posição</text><rect x=\"18\" y=\"148\" width=\"190\" height=\"70\" rx=\"8\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"113\" y=\"168\" text-anchor=\"middle\" font-weight=\"bold\">Busca linear</text><text x=\"113\" y=\"186\" font-size=\"11\" text-anchor=\"middle\">vira da 1ª até a 13ª:</text><text x=\"113\" y=\"204\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">13 cartas viradas</text><rect x=\"222\" y=\"148\" width=\"190\" height=\"70\" rx=\"8\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"317\" y=\"168\" text-anchor=\"middle\" font-weight=\"bold\">Busca binária</text><text x=\"317\" y=\"186\" font-size=\"11\" text-anchor=\"middle\">37, 60, 75 e achou o 67:</text><text x=\"317\" y=\"204\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\">4 cartas viradas</text></g></svg>"
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "pl12-geo-01",
+ "serie": "3ª série EM",
+ "materia": "Geografia",
+ "titulo": "Experimento da bacia de papel: chuva, rios, poluição e asfalto",
+ "bncc": [
+  "EM13CHS206",
+  "EM13CHS304"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Experimento",
+ "objetivos": [
+  "Identificar em um modelo os elementos de uma bacia hidrográfica: divisor de águas, nascente, afluente, rio principal e foz",
+  "Explicar por que uma ação feita rio acima afeta todos que vivem rio abaixo",
+  "Relacionar a impermeabilização do solo nas cidades ao aumento de enchentes",
+  "Localizar a escola na bacia hidrográfica do lugar onde vive a turma"
+ ],
+ "materiais": [
+  "Por grupo: 1 folha de papel sulfite ou de embrulho, 1 bandeja ou tampa de caixa forrada com saco plástico",
+  "Canetinhas hidrocor laváveis (azul, preta, vermelha)",
+  "Borrifador de água (pode ser frasco de produto de limpeza bem lavado ou garrafa com furos na tampa)",
+  "Pó de suco ou de café e um pedaço de saco plástico",
+  "Mapa do município ou do estado com rios (livro didático ou atlas)"
+ ],
+ "preparo": "Faça você mesma um modelo antes para ver quanto borrifar: a tinta precisa escorrer sem encharcar o papel. Separe os kits por grupo de 4 ou 5 e forre as bandejas. Descubra antes, no mapa ou no site do órgão de águas do seu estado, em qual rio e em qual bacia a escola está, para usar no fechamento. Se houver um córrego perto da escola, anote o nome.",
+ "etapas": [
+  {
+   "nome": "Para onde vai a chuva da escola?",
+   "min": 5,
+   "texto": "Pergunte: quando chove forte no pátio, para onde vai a água? E depois do bueiro? Deixe que a turma siga o caminho em voz alta até chegar a um rio e, depois, ao mar. Apresente a ideia: toda a área cuja água da chuva escoa para um mesmo rio forma uma bacia hidrográfica. Diga que cada grupo vai construir uma bacia em miniatura e fazer chover sobre ela."
+  },
+  {
+   "nome": "Montando o relevo",
+   "min": 10,
+   "texto": "Mostre o desenho dos 3 passos. Cada grupo amassa a folha, abre sem esticar e apoia na bandeja, criando morros e vales. Com a canetinha, pintam as cristas, que são as linhas mais altas por onde a água se divide, e marcam com um ponto os topos dos morros. Antes de chover, cada grupo desenha a lápis, numa folha à parte, por onde acha que a água vai correr. Essa é a previsão que será conferida.",
+   "fig": "pl12-geo-01-passos",
+   "legenda": "Os 3 passos do experimento e as duas variações: poluição rio acima e asfalto."
+  },
+  {
+   "nome": "Fazendo chover",
+   "min": 12,
+   "texto": "Um estudante por vez borrifa água sobre o relevo, de cima, como chuva fina. A tinta das cristas escorre e desenha os caminhos da água até os vales e até a borda da bandeja. Peça que comparem com a previsão. Então, usando o desenho da bacia, os grupos nomeiam no próprio modelo: as cristas são os divisores de águas, os pontos onde a água começa a correr são as nascentes, os riozinhos que se juntam são os afluentes, o caminho mais grosso é o rio principal e o ponto onde a água sai da bandeja é a foz. Pergunte: a água de um lado do divisor pode ir para outra bacia?",
+   "fig": "pl12-geo-01-bacia",
+   "legenda": "Elementos da bacia que os grupos devem encontrar no modelo: divisor, nascentes, afluentes, rio principal e foz."
+  },
+  {
+   "nome": "Rio acima, rio abaixo",
+   "min": 13,
+   "texto": "Variação 1, poluição: cada grupo escolhe um ponto alto e coloca ali uma pitada de pó de suco, que representa lixo, esgoto ou agrotóxico de uma lavoura. Borrifam de novo e observam a mancha descer pelo rio e chegar à foz. Pergunte: quem foi atingido? Só quem jogou o pó? Variação 2, asfalto: cubram metade do relevo com o pedaço de plástico, que representa ruas, telhados e calçadas, e borrifem a mesma quantidade nas duas metades. Na parte com plástico, a água escorre mais rápido e chega toda de uma vez à parte baixa, sem infiltrar. Relacione com as enchentes nos bairros baixos das cidades."
+  },
+  {
+   "nome": "A bacia onde a gente mora",
+   "min": 10,
+   "texto": "Mostre no mapa o rio mais próximo da escola e a bacia de que ele faz parte. Conte que o Brasil é dividido em 12 regiões hidrográficas e que a gestão da água é feita por bacia, com comitês que reúnem governo, usuários e moradores. Cada grupo escreve duas propostas para cuidar da bacia do lugar, uma de cada variação do experimento, como proteger as nascentes e as margens com vegetação, tratar o esgoto, criar áreas verdes e calçadas que deixem a água infiltrar."
+  }
+ ],
+ "avaliacao": "Recolha a folha de cada grupo com a previsão, a comparação com o resultado, os 5 elementos da bacia nomeados e as duas propostas. Critérios: elementos identificados corretamente no modelo, explicação de que a poluição rio acima atinge quem vive rio abaixo e relação correta entre impermeabilização e enchentes.",
+ "adaptacao": "Para estudantes cegos, faça um relevo com papel mais grosso e deixe que sintam com os dedos as cristas e os vales antes e depois de molhar; a água escorrendo pode ser percebida pelo tato. Estudantes com dificuldade motora podem ser responsáveis pelas anotações e pela previsão. Se não houver borrifador, use um copo com furos de prego no fundo. Sem bandejas, faça o experimento no pátio, sobre sacos plásticos abertos.",
+ "casa": "Observar uma rua do bairro em dia de chuva (ou lembrar de um) e descrever para onde a água escorre, onde ela empoça e o que poderia ajudar a água a infiltrar ali.",
+ "desenhos": {
+  "pl12-geo-01-bacia": "<svg viewBox=\"0 0 500 290\"><rect x=\"2\" y=\"2\" width=\"496\" height=\"286\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"250\" y=\"24\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Bacia hidrográfica: a chuva daqui vai para o mesmo rio</text><path d=\"M40 70 Q120 36 250 48 Q380 38 460 74 Q470 150 420 220 Q330 250 250 244 Q140 250 70 210 Q30 150 40 70Z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-dasharray=\"8 6\"/><path d=\"M250 60 C246 110 262 160 250 238\" fill=\"none\" stroke=\"#94dbe3\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M90 90 C140 120 190 150 252 170\" fill=\"none\" stroke=\"#94dbe3\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M420 96 C360 120 300 130 254 140\" fill=\"none\" stroke=\"#94dbe3\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M120 200 C170 190 210 200 250 214\" fill=\"none\" stroke=\"#94dbe3\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M400 196 C350 186 300 200 252 220\" fill=\"none\" stroke=\"#94dbe3\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"250\" cy=\"60\" r=\"5\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"90\" r=\"5\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"420\" cy=\"96\" r=\"5\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"200\" r=\"5\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"400\" cy=\"196\" r=\"5\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"244\" r=\"8\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"300\" y=\"54\" width=\"150\" height=\"20\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"56\" y=\"120\" width=\"140\" height=\"20\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"270\" y=\"160\" width=\"110\" height=\"20\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"170\" y=\"258\" width=\"160\" height=\"20\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><rect x=\"20\" y=\"258\" width=\"140\" height=\"20\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><g font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\"><text x=\"375\" y=\"68\">divisor de águas</text><text x=\"126\" y=\"134\">afluente</text><text x=\"325\" y=\"174\">rio principal</text><text x=\"250\" y=\"272\">foz (saída da bacia)</text><text x=\"90\" y=\"272\">nascente = ponto azul</text></g></svg>",
+  "pl12-geo-01-passos": "<svg viewBox=\"0 0 550 240\"><rect x=\"2\" y=\"2\" width=\"546\" height=\"236\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"270\" y=\"24\" font-family=\"Arial\" font-size=\"14\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">O experimento em 3 passos</text><rect x=\"20\" y=\"40\" width=\"160\" height=\"160\" rx=\"12\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"100\" y=\"62\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">1. Amassar</text><g font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\"><text x=\"100\" y=\"132\">amasse a folha e</text><text x=\"100\" y=\"147\">abra sem esticar,</text><text x=\"100\" y=\"162\">deixando morros</text><text x=\"100\" y=\"177\">e vales</text></g><rect x=\"195\" y=\"40\" width=\"160\" height=\"160\" rx=\"12\" fill=\"#c9a8ff\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"275\" y=\"62\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">2. Marcar</text><g font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\"><text x=\"275\" y=\"132\">pinte com canetinha</text><text x=\"275\" y=\"147\">as cristas (divisores)</text><text x=\"275\" y=\"162\">e o ponto mais alto</text><text x=\"275\" y=\"177\">de cada morro</text></g><rect x=\"370\" y=\"40\" width=\"160\" height=\"160\" rx=\"12\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><text x=\"450\" y=\"62\" font-family=\"Arial\" font-size=\"13\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">3. Chover</text><g font-family=\"Arial\" font-size=\"11\" fill=\"#16213f\" text-anchor=\"middle\"><text x=\"450\" y=\"132\">borrife água de cima;</text><text x=\"450\" y=\"147\">a tinta escorre e</text><text x=\"450\" y=\"162\">desenha os rios</text><text x=\"450\" y=\"177\">até a bandeja</text></g><path d=\"M40 110 l20 -26 l16 14 l22 -30 l18 24 l20 -12 l24 30 Z\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M215 110 l20 -26 l16 14 l22 -30 l18 24 l20 -12 l24 30 Z\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M235 84 l16 14 l22 -30 l18 24 l20 -12\" fill=\"none\" stroke=\"#e0708c\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M390 110 l20 -26 l16 14 l22 -30 l18 24 l20 -12 l24 30 Z\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M448 72 C444 86 438 96 432 110\" fill=\"none\" stroke=\"#94dbe3\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"182\" y1=\"120\" x2=\"193\" y2=\"120\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"193,120 185.3,124.6 185.3,115.4\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><line x1=\"357\" y1=\"120\" x2=\"368\" y2=\"120\" stroke=\"#16213f\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"368,120 360.3,124.6 360.3,115.4\" fill=\"#16213f\" stroke=\"#16213f\" stroke-width=\"1\"/><text x=\"270\" y=\"222\" font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\" text-anchor=\"middle\" font-weight=\"bold\">Variação: pó de suco = poluição; plástico = asfalto</text></svg>"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "id": "pl08-ing-02",
+ "serie": "8º ano",
+ "materia": "Inglês",
+ "titulo": "Planet cards: jogo de cartas para comparar planetas em inglês",
+ "bncc": [
+  "EF08LI15"
+ ],
+ "duracao": "50 min",
+ "dinamica": "Jogo",
+ "objetivos": [
+  "Formar comparativos (bigger than, hotter than) e superlativos (the biggest) de adjetivos curtos",
+  "Usar more e the most com adjetivos longos para dar opinião",
+  "Ler e comparar números grandes escritos no padrão do inglês",
+  "Tirar conclusões a partir dos dados reais dos planetas"
+ ],
+ "materiais": [
+  "Um baralho de 8 cartas de planetas por dupla, feito em papel ou cartolina (dados abaixo)",
+  "Quadro com a tabela dos adjetivos",
+  "Folha de registro das frases, uma por dupla"
+ ],
+ "preparo": "Faça um baralho por dupla, ou peça na aula anterior que cada dupla copie as cartas. Cada carta traz o nome em inglês, o diâmetro, a distância média até o Sol e a temperatura média (dados da NASA, arredondados): Mercury 4,879 km, 57.9 million km, 167 °C; Venus 12,104 km, 108.2 million km, 464 °C; Earth 12,756 km, 149.6 million km, 15 °C; Mars 6,792 km, 228.0 million km, menos 65 °C; Jupiter 142,984 km, 778.5 million km, menos 110 °C; Saturn 120,536 km, 1,432.0 million km, menos 140 °C; Uranus 51,118 km, 2,867.0 million km, menos 195 °C; Neptune 49,528 km, 4,515.0 million km, menos 200 °C. Lembre que em inglês a vírgula separa os milhares e o ponto separa os decimais.",
+ "etapas": [
+  {
+   "nome": "Warm-up: que planeta é?",
+   "min": 7,
+   "texto": "Pergunte em inglês e deixe a turma adivinhar: It is the planet where we live (Earth). It is red (Mars). It has beautiful rings (Saturn). Depois mostre as cartas de Júpiter e da Terra e pergunte: which planet is bigger? Escreva a resposta completa no quadro: Jupiter is bigger than Earth. Comente que o diâmetro de Júpiter é mais de 11 vezes o da Terra (142,984 dividido por 12,756 dá cerca de 11,2)."
+  },
+  {
+   "nome": "Como se forma a comparação",
+   "min": 10,
+   "texto": "Monte a tabela do desenho no quadro e explique as regras. Adjetivo curto ganha er e than: small, smaller than; cold, colder than. Se termina em consoante, vogal, consoante, dobra a última letra: big, bigger; hot, hotter. Far vira farther. No superlativo, the e est: the biggest, the hottest, the farthest. Adjetivo longo usa more e the most: Saturn is more beautiful than Mars, in my opinion. Leia em voz alta os números das cartas com a turma: one hundred forty-two thousand, nine hundred eighty-four kilometers.",
+   "fig": "pl08-ing-02-cartas",
+   "legenda": "Duas cartas do baralho dos planetas e a tabela de comparativos e superlativos usada no jogo."
+  },
+  {
+   "nome": "O jogo das cartas",
+   "min": 20,
+   "texto": "As duplas embaralham e dividem as 8 cartas, 4 para cada um, viradas para baixo. Na sua vez, o jogador olha só a carta de cima, escolhe uma categoria e diz, por exemplo: diameter, bigger wins. Os dois viram as cartas e quem venceu diz a frase completa: Saturn is bigger than Mars. Na temperatura, quem escolhe anuncia se ganha a mais quente (hotter) ou a mais fria (colder). Na distância, ganha a farther from the Sun. Quem falar a frase certa leva as duas cartas; se errar a forma, o adversário pode corrigir e roubar a rodada. Cada dupla anota na folha todas as frases ditas. Ganha quem tiver mais cartas quando o tempo acabar."
+  },
+  {
+   "nome": "Desafio dos superlativos",
+   "min": 8,
+   "texto": "Com as cartas abertas na mesa, as duplas completam no caderno: the biggest planet is ___ (Jupiter); the smallest planet is ___ (Mercury); the hottest planet is ___ (Venus); the farthest planet from the Sun is ___ (Neptune); by the mean temperatures on the cards, the coldest planet is ___ (Neptune). Pergunta de inferência: Mercury is the closest to the Sun, so why is Venus the hottest? Explique que Vênus tem uma atmosfera muito densa, rica em gás carbônico, que segura o calor. Comente também que Urano registra as temperaturas mínimas mais baixas, embora a média das cartas seja maior que a de Netuno."
+  },
+  {
+   "nome": "Wrap-up: minha opinião",
+   "min": 5,
+   "texto": "Cada aluno escreve duas frases: uma comparação com dado das cartas (Earth is hotter than Mars) e uma opinião com adjetivo longo (I think Saturn is the most interesting planet because of its rings). Algumas duplas leem para a turma, que confere se a forma está correta."
+  }
+ ],
+ "avaliacao": "Recolha a folha de registro de cada dupla e as duas frases finais. Critérios: comparativo com er e than ou more e than usado corretamente, superlativo com the, duplicação de letras em big e hot e dados das cartas citados sem erro.",
+ "adaptacao": "Para estudantes com baixa visão, faça cartas grandes com números em fonte maior. Estudantes com dificuldade de fala podem apontar o adjetivo na tabela e montar a frase por escrito. Em turma grande, jogue em quartetos, duas duplas contra duas. Sem cópias, escreva a tabela dos planetas no quadro e jogue com papeizinhos com o nome de cada planeta.",
+ "casa": "Escolher 3 objetos ou animais de casa e escrever 4 frases comparando tamanho, peso ou velocidade, com pelo menos um superlativo.",
+ "desenhos": {
+  "pl08-ing-02-cartas": "<svg viewBox=\"0 0 440 244\"><rect x=\"2\" y=\"2\" width=\"436\" height=\"240\" rx=\"14\" fill=\"#fff8ef\" stroke=\"#16213f\" stroke-width=\"3\"/><g font-family=\"Arial\" font-size=\"12\" fill=\"#16213f\"><rect x=\"14\" y=\"14\" width=\"124\" height=\"216\" rx=\"12\" fill=\"#f6c86e\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"76\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">Jupiter</text><circle cx=\"76\" cy=\"70\" r=\"28\" fill=\"#f5b47c\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M50 60 h52 M49 74 h54 M54 86 h44\" stroke=\"#16213f\" stroke-width=\"2\"/><ellipse cx=\"86\" cy=\"80\" rx=\"7\" ry=\"4\" fill=\"#e0708c\" stroke=\"#16213f\" stroke-width=\"1.5\"/><rect x=\"22\" y=\"102\" width=\"108\" height=\"120\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"28\" y=\"120\" font-size=\"11\" font-weight=\"bold\">Diameter</text><text x=\"28\" y=\"134\" font-size=\"11\">142,984 km</text><text x=\"28\" y=\"156\" font-size=\"11\" font-weight=\"bold\">From the Sun</text><text x=\"28\" y=\"170\" font-size=\"11\">778.5 million km</text><text x=\"28\" y=\"192\" font-size=\"11\" font-weight=\"bold\">Temperature</text><text x=\"28\" y=\"206\" font-size=\"11\">-110 °C</text><rect x=\"152\" y=\"14\" width=\"124\" height=\"216\" rx=\"12\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"214\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">Earth</text><circle cx=\"214\" cy=\"70\" r=\"12\" fill=\"#94dbe3\" stroke=\"#16213f\" stroke-width=\"3\"/><path d=\"M207 63 q5 -2 7 3 q-4 4 -8 1z M216 72 q5 0 6 4 q-5 3 -7 -1z\" fill=\"#a8e0a0\" stroke=\"#16213f\" stroke-width=\"1\"/><rect x=\"160\" y=\"102\" width=\"108\" height=\"120\" rx=\"6\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"166\" y=\"120\" font-size=\"11\" font-weight=\"bold\">Diameter</text><text x=\"166\" y=\"134\" font-size=\"11\">12,756 km</text><text x=\"166\" y=\"156\" font-size=\"11\" font-weight=\"bold\">From the Sun</text><text x=\"166\" y=\"170\" font-size=\"11\">149.6 million km</text><text x=\"166\" y=\"192\" font-size=\"11\" font-weight=\"bold\">Temperature</text><text x=\"166\" y=\"206\" font-size=\"11\">15 °C</text><rect x=\"290\" y=\"14\" width=\"136\" height=\"216\" rx=\"10\" fill=\"#fff\" stroke=\"#16213f\" stroke-width=\"2\"/><text x=\"358\" y=\"34\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Compare!</text><text x=\"300\" y=\"56\" font-size=\"11\" font-weight=\"bold\">big → bigger</text><text x=\"310\" y=\"71\" font-size=\"11\">→ the biggest</text><text x=\"300\" y=\"90\" font-size=\"11\" font-weight=\"bold\">small → smaller</text><text x=\"310\" y=\"105\" font-size=\"11\">→ the smallest</text><text x=\"300\" y=\"124\" font-size=\"11\" font-weight=\"bold\">hot → hotter</text><text x=\"310\" y=\"139\" font-size=\"11\">→ the hottest</text><text x=\"300\" y=\"158\" font-size=\"11\" font-weight=\"bold\">cold → colder</text><text x=\"310\" y=\"173\" font-size=\"11\">→ the coldest</text><text x=\"300\" y=\"192\" font-size=\"11\" font-weight=\"bold\">far → farther</text><text x=\"310\" y=\"207\" font-size=\"11\">→ the farthest</text></g></svg>"
+ }
+}
