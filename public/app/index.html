@@ -3092,12 +3092,13 @@
 
         /* IA */
         const iaReal = () => naNuvem() || !!S.cfg.key;
-        async function gemini(prompt, imgs = []) {
+        // opts.raciocinio força o modo (ex.: ler a foto é só transcrever, vai sempre no rápido)
+        async function gemini(prompt, imgs = [], opts = {}) {
           if (naNuvem()) {
-            const raciocinio = raciocinioDe(prompt);
+            const raciocinio = opts.raciocinio || raciocinioDe(prompt);
             IA_PROG = {
               ini: Date.now(),
-              esperado: (raciocinio === "caprichado" ? 24 : 9) + (imgs.length ? 6 : 0),
+              esperado: (raciocinio === "caprichado" ? ESPERA_IA.caprichado : ESPERA_IA.rapido) + (imgs.length ? ESPERA_IA.foto : 0),
               rotulo: raciocinio === "caprichado" ? "raciocínio caprichado" : "modo rápido",
             };
             try {
@@ -3110,14 +3111,18 @@
         }
         async function geminiNuvem(prompt, imgs, raciocinio) {
           {
-            // tenta de novo sozinho (até 2 vezes) antes de mostrar erro; plano/limite/pedido inválido não adiantam repetir
+            // o servidor já troca de chave e de modelo sozinho; aqui só repete 1 vez quando a falha veio rápida
+            // (rede, função acordando). Falha depois de muito tempo = IA lotada: repetir só dobraria a espera.
+            // plano/limite/pedido inválido não adiantam repetir
             let data, error;
-            for (let tentativa = 0; tentativa < 3; tentativa++) {
+            for (let tentativa = 0; tentativa < 2; tentativa++) {
+              const ini = Date.now();
               ({ data, error } = await SB.functions.invoke("ia", { body: { prompt, imgs, raciocinio } }));
               if (!error && data && data.resultado) break;
               const st = error && error.context && error.context.status;
               if (st && [400, 401, 402, 429].includes(st)) break;
-              await new Promise((r) => setTimeout(r, 1500 * (tentativa + 1)));
+              if (Date.now() - ini > 15000) break;
+              await new Promise((r) => setTimeout(r, 1200));
             }
             if (error) {
               let j = {};
@@ -3162,6 +3167,11 @@
           if (!r.ok) throw new Error(j.error?.message || "Erro na IA");
           return JSON.parse((j.candidates?.[0]?.content?.parts || []).map((p) => p.text).join(""));
         }
+        // segundos esperados por pedido na barra de progresso (medidos em 19/12/2026 com a função otimizada)
+        const ESPERA_IA = { rapido: 6, caprichado: 14, foto: 4 };
+        // conferência feita na MESMA chamada que gera (antes era uma 2ª chamada inteira, a revisar(), que dobrava o tempo na nuvem)
+        const CONFIRA =
+          'Antes de responder, confira cada questão: resolva você mesmo(a) (faça as contas), garanta que só UMA alternativa está certa e que "correta" é o índice (0-3) dela, que "resposta" bate com o gabarito, que o conteúdo está certo e a linguagem combina com a série, e que os códigos BNCC são da lista dada (se não houver lista, use só códigos reais da série).';
         const FQ =
           'Cada questão: {"enunciado":string,"tipo":"multipla"|"aberta","alternativas":[4 strings se multipla],"correta":0-3 se multipla,"resposta":string curta,"bncc":"código BNCC provável"}.';
         const ACOES = {
@@ -3224,7 +3234,7 @@
           });
           return d;
         }
-        /* revisão automática antes de entregar (só com a chave ligada) */
+        /* revisão automática antes de entregar (só com a chave própria em Configurações; na nuvem a conferência vai junto no pedido, ver CONFIRA) */
         async function revisar(json, contexto) {
           const r = await gemini(
             `Você é revisor(a) pedagógico(a). Revise este material (${contexto}). Corrija: conteúdo errado, gabarito errado ou ambíguo (confira o índice "correta"), linguagem inadequada à idade, códigos BNCC que não estejam na lista fornecida. Devolva SOMENTE o JSON corrigido, no mesmo formato. Material: ${JSON.stringify(json)}`,
@@ -3236,18 +3246,20 @@
             gemini(
               `Leia as fotos de uma revisão escolar (${serie}, ${mat}) e transcreva TODAS as questões. ${FQ} Responda só JSON {"titulo":string,"questoes":[...]}`,
               imgs,
+              // transcrever não precisa de raciocínio longo (antes, Matemática caía no caprichado só por aparecer no pedido)
+              { raciocinio: S.cfg && S.cfg.raciocinio === "caprichado" ? "caprichado" : "rapido" },
             ).then((r) => r || DEMO.leitura()),
           transformar: (qs, serie, mat, extra) =>
             gemini(
-              `Material de revisão BNCC, ${serie}, ${mat}. ${blocoBNCC(serie, mat, qs.map((q) => q.enunciado).join(" "))} Aplique a ação indicada a cada questão; prefira múltipla escolha com 4 alternativas. ${FQ} ${extra ? "Pedido: " + extra : ""} Questões: ${JSON.stringify(qs.map((q) => ({ acao: ACOES[q.acao || "palavras"], q })))} Responda só JSON {"questoes":[...]} na mesma ordem.`,
+              `Material de revisão BNCC, ${serie}, ${mat}. ${blocoBNCC(serie, mat, qs.map((q) => q.enunciado).join(" "))} Aplique a ação indicada a cada questão; prefira múltipla escolha com 4 alternativas. ${FQ} ${CONFIRA} ${extra ? "Pedido: " + extra : ""} Questões: ${JSON.stringify(qs.map((q) => ({ acao: ACOES[q.acao || "palavras"], q })))} Responda só JSON {"questoes":[...]} na mesma ordem.`,
             ).then((r) => r || DEMO.transformar(qs)),
           ferias: (serie, mat, tema, n) =>
             gemini(
-              `Caderno de exercícios extras (modo caderno) ${serie}, ${mat}${tema ? ", tema " + tema : ""}, ${n} questões BNCC. ${FQ} Responda só JSON {"titulo":string,"questoes":[...]}`,
+              `Caderno de exercícios extras (modo caderno) ${serie}, ${mat}${tema ? ", tema " + tema : ""}, ${n} questões BNCC. ${FQ} ${CONFIRA} Responda só JSON {"titulo":string,"questoes":[...]}`,
             ).then((r) => r || DEMO.ferias(serie, mat, n)),
           prof: (tipo, serie, mat, tema, n, esc, dinamica, detalhes, imgs) =>
             gemini(
-              `Produza um(a) ${tipo} para ${serie}, ${mat}, ${dinamica ? `com uma ideia DIFERENCIADA e DINÂMICA (jogo, experimento, investigação, debate, movimento ou tecnologia), viável numa escola pública com materiais simples, ${tema ? `sobre "${tema}"` : "escolhendo um tema importante da série"}` : `tema "${tema}"`}. ${blocoBNCC(serie, mat, tema, esc)} ${detalhes || ""} Em "habilidades" coloque só os códigos usados (lista vazia se for ideia nova). ${COM_QUESTOES.includes(tipo) ? `Exatamente ${n} questões.` : tipo === "Apostila" ? "Exercícios no formato de questões ao fim de cada capítulo." : "Se houver questões, poucas e no fim."} Referências ABNT NBR 6023 incluindo a BNCC. Responda só JSON {"titulo":string,"habilidades":[strings],"secoes":[{"titulo":string,"paragrafos":[strings]}],"questoes":[{"enunciado":string,"alternativas":[strings],"resposta":string}],"referencias":[strings]}`,
+              `Produza um(a) ${tipo} para ${serie}, ${mat}, ${dinamica ? `com uma ideia DIFERENCIADA e DINÂMICA (jogo, experimento, investigação, debate, movimento ou tecnologia), viável numa escola pública com materiais simples, ${tema ? `sobre "${tema}"` : "escolhendo um tema importante da série"}` : `tema "${tema}"`}. ${blocoBNCC(serie, mat, tema, esc)} ${detalhes || ""} Em "habilidades" coloque só os códigos usados (lista vazia se for ideia nova). ${COM_QUESTOES.includes(tipo) ? `Exatamente ${n} questões.` : tipo === "Apostila" ? "Exercícios no formato de questões ao fim de cada capítulo." : "Se houver questões, poucas e no fim."} Referências ABNT NBR 6023 incluindo a BNCC. ${CONFIRA} Responda só JSON {"titulo":string,"habilidades":[strings],"secoes":[{"titulo":string,"paragrafos":[strings]}],"questoes":[{"enunciado":string,"alternativas":[strings],"resposta":string}],"referencias":[strings]}`,
               imgs || [],
             ).then((r) => r || DEMO.prof(tipo, serie, mat, tema || "aula dinâmica", n, detalhes)),
           ideias: (pedido, serie, mat) =>
@@ -3260,6 +3272,15 @@
             ).then((r) => r || DEMO.ideia()),
         };
         const espera = (ms) => new Promise((r) => setTimeout(r, ms));
+        // conferência local, sem IA: tira questão vazia e vira "aberta" a múltipla escolha com gabarito fora das alternativas
+        const limparQuestoes = (qs) =>
+          (qs || [])
+            .filter((q) => q && q.enunciado)
+            .map((q) =>
+              q.alternativas && !(q.correta >= 0 && q.correta < q.alternativas.length)
+                ? { ...q, tipo: "aberta", alternativas: undefined, correta: undefined }
+                : q,
+            );
         const DEMO = {
           leitura: () => ({
             titulo: "Revisão de Ciências · Estados da água",
@@ -3379,12 +3400,13 @@
             fr.onload = () => {
               const im = new Image();
               im.onload = () => {
-                const k = Math.min(1, 1600 / Math.max(im.width, im.height)),
+                // 1280 px e qualidade 0,8: texto escolar continua legível e a foto sobe bem mais leve
+                const k = Math.min(1, 1280 / Math.max(im.width, im.height)),
                   c = document.createElement("canvas");
                 c.width = im.width * k;
                 c.height = im.height * k;
                 c.getContext("2d").drawImage(im, 0, 0, c.width, c.height);
-                const url = c.toDataURL("image/jpeg", 0.85);
+                const url = c.toDataURL("image/jpeg", 0.8);
                 ok({ url, mime: "image/jpeg", b64: url.split(",")[1] });
               };
               im.onerror = er;
@@ -3497,7 +3519,7 @@
         function seletorRaciocinio() {
           const rc = (S.cfg && S.cfg.raciocinio) || "auto";
           const op = (v, t) => `<button type="button" class="rc-op${rc === v ? " on" : ""}" data-raciocinio="${v}" aria-pressed="${rc === v}">${t}</button>`;
-          const dica = { auto: "Caprichado em Matemática, Física e Química; rápido no resto.", rapido: "Cerca de 5 a 10 segundos.", caprichado: "Cerca de 20 a 30 segundos, pensa melhor antes de responder." }[rc];
+          const dica = { auto: "Caprichado em Matemática, Física e Química; rápido no resto.", rapido: "Cerca de 5 a 10 segundos.", caprichado: "Cerca de 10 a 20 segundos, pensa melhor antes de responder." }[rc];
           return `<div class="rc"><span class="l">Raciocínio da Nuvi</span><div class="rc-ops">${op("auto", "Automático")}${op("rapido", "Rápido")}${op("caprichado", "Caprichado")}</div><p class="rc-dica">${dica}</p></div>`;
         }
         function ligarRaciocinio() {
@@ -5743,6 +5765,7 @@
             g.erro = "";
             g.carregando = "Lendo as questões da foto…";
             render();
+            carregarBNCC(); // já baixa a BNCC enquanto a foto é lida (o próximo passo precisa dela)
             try {
               if (!iaReal()) await espera(1100);
               const r = await ia.ler(g.fotos, f.serie, g.materia);
@@ -5781,14 +5804,9 @@
               if (!iaReal()) await espera(1400);
               await bnccP;
               let r = await ia.transformar(g.questoes, f.serie, g.materia, g.extra);
-              if (iaReal()) r = await revisar(r, `revisão escolar, ${f.serie}, ${g.materia}`);
-              r.questoes = (r.questoes || [])
-                .filter((q) => q && q.enunciado)
-                .map((q) =>
-                  q.alternativas && !(q.correta >= 0 && q.correta < q.alternativas.length)
-                    ? { ...q, tipo: "aberta", alternativas: undefined, correta: undefined }
-                    : q,
-                );
+              // 2ª passada só com chave própria (igual ao modo professor); na nuvem a conferência já vem no mesmo pedido
+              if (S.cfg.key) r = await revisar(r, `revisão escolar, ${f.serie}, ${g.materia}`);
+              r.questoes = limparQuestoes(r.questoes);
               g.antes = g.questoes;
               g.novas = r.questoes;
               const m = {
@@ -5835,7 +5853,7 @@
                 filhoId: f.id,
                 titulo: r.titulo,
                 materia: mat,
-                questoes: r.questoes,
+                questoes: limparQuestoes(r.questoes),
                 criado: HOJE(),
                 feito: false,
               };

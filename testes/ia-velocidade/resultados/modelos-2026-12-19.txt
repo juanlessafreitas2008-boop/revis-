@@ -1,0 +1,19 @@
+modelos: gemini-3-flash-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.1-flash-lite-preview, gemini-3.1-flash-lite, gemini-3-pro-image-preview, gemini-3-pro-image, gemini-3.1-flash-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-lite-image, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-3.1-flash-tts-preview, gemini-3.8-flash-tts, gemini-3.8-flash-lite-tts, gemini-3.1-flash-live-preview
+gemini-3.5-flash think=minimal: ERRO TimeoutError: The operation was aborted due to timeout (60.0s)
+gemini-3.5-flash think=low: HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually t (1.9s)
+gemini-3.5-flash think=null: ERRO TimeoutError: The operation was aborted due to timeout (60.0s)
+gemini-3-flash-preview think=minimal: HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually t (4.5s)
+gemini-3-flash-preview think=low: 14.2s json=true q=5 out=568 thought=816
+gemini-3-flash-preview think=null: 4.7s json=true q=5 out=553 thought=627
+gemini-3.5-flash-lite think=minimal: 1.8s json=true q=5 out=630 thought=0
+gemini-3.5-flash-lite think=low: 1.7s json=true q=5 out=602 thought=0
+gemini-3.5-flash-lite think=null: 1.6s json=true q=5 out=564 thought=0
+gemini-3.6-flash think=minimal: 51.1s json=true q=5 out=656 thought=0
+gemini-3.6-flash think=low: ERRO TimeoutError: The operation was aborted due to timeout (60.0s)
+gemini-3.6-flash think=null: 37.1s json=true q=5 out=597 thought=1938
+gemini-3.7-flash think=minimal: HTTP 400 INVALID_ARGUMENT Thinking level MINIMAL is not supported for this model. Please retry with other  (0.4s)
+gemini-3.7-flash think=low: ERRO TimeoutError: The operation was aborted due to timeout (60.0s)
+gemini-3.7-flash think=null: 57.9s json=true q=5 out=601 thought=1165
+gemini-3.8-flash think=minimal: HTTP 400 INVALID_ARGUMENT Thinking level MINIMAL is not supported for this model. Please retry with other  (0.4s)
+gemini-3.8-flash think=low: 12.0s json=true q=5 out=576 thought=0
+gemini-3.8-flash think=null: 13.8s json=true q=5 out=649 thought=1176

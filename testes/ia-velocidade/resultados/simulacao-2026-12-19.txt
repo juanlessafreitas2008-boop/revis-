@@ -1,0 +1,5 @@
+1-normal (3.5-flash responde em 5 s) | antes: 5.9 s · HTTP 200 gemini-3.5-flash | depois: 5.6 s · HTTP 200 gemini-3.5-flash
+2-lotado (3.5-flash 503 em 3 s; 3-flash ok em 5 s) | antes: 27.0 s · HTTP 200 gemini-3-flash-preview | depois: 8.6 s · HTTP 200 gemini-3-flash-preview
+3-lento (3.5-flash responde so em 30 s; 3-flash ok em 5 s) | antes: 30.9 s · HTTP 200 gemini-3.5-flash | depois: 14.6 s · HTTP 200 gemini-3-flash-preview
+4-travado (3.5-flash nao responde; 3-flash ok em 5 s) | antes: >= 155 s · sem resposta (o Supabase corta a função em 150 s) | depois: 14.6 s · HTTP 200 gemini-3-flash-preview
+5-dois lotados (503 em 3 s nos dois; lite ok em 2 s) | antes: 45.0 s · HTTP 200 gemini-3.5-flash-lite | depois: 8.6 s · HTTP 200 gemini-3.5-flash-lite

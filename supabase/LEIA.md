@@ -14,8 +14,18 @@ URL: https://gjfycnjiasdozawkcnup.supabase.co
 ## Função `ia` (Edge Function)
 - Código: `functions/ia/index.ts` (o mesmo que está publicado).
 - Segredos: `GEMINI_KEY_1` … `GEMINI_KEY_5` (Edge Functions → Secrets). Pode pôr até 10.
-- Rodízio: começa pela próxima chave da fila; se uma falhar (limite, inválida, fora do ar), tenta a seguinte;
-  se todas falharem no gemini-3.5-flash, tenta o gemini-3.5-flash-lite.
+- Rodízio: começa pela próxima chave da fila; chave com limite/inválida (429/401/403) troca para a seguinte.
+- Modelos (dez/2026): gemini-3.5-flash → gemini-3-flash-preview → gemini-3.5-flash-lite. Ordem trocável sem mexer
+  no código pelo segredo opcional `GEMINI_MODELOS` (ex.: `gemini-3-flash-preview,gemini-3.5-flash,gemini-3.5-flash-lite`).
+- Velocidade: cada tentativa tem tempo máximo (20 s no rápido, 40 s no caprichado; o pedido inteiro no máximo 50/80 s).
+  Modelo lotado/fora do ar (503, 500, 404, tempo esgotado) pula direto para o próximo modelo e fica alguns segundos
+  no fim da fila. Se o modelo da vez demora (9 s no rápido, 20 s no caprichado), o próximo começa junto e vale quem
+  responder primeiro. Modelo que não aceita thinkingLevel "minimal" (3.7/3.8) passa a usar "low" sozinho.
+- Raciocínio: "rapido" = thinkingLevel minimal; "caprichado" = thinkingLevel low (antes era ilimitado).
+- Contagem de uso (`contar_uso`) e rodízio gravam depois da resposta (EdgeRuntime.waitUntil). O log mostra
+  `ia ok: <modelo> chave N em X ms`.
+- Publicar: `npx supabase functions deploy ia --project-ref gjfycnjiasdozawkcnup` (só com o "pode" do Juan),
+  ou Dashboard → Edge Functions → ia → Code → colar o arquivo → Deploy. Não precisa mudar banco.
 - Sem nenhuma chave, o app usa os exemplos (modo demonstração) em vez de dar erro.
 
 ## Login
