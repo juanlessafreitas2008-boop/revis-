@@ -1,0 +1,7 @@
+{
+  "nodeModulesDir": "none",
+  "imports": {
+    "jsr:@supabase/supabase-js@2": "./mock-supabase.ts",
+    "jsr:@supabase/functions-js/edge-runtime.d.ts": "./vazio.ts"
+  }
+}

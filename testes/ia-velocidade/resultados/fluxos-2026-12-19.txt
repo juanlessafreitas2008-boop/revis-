@@ -1,0 +1,27 @@
+R1 familia-foto-mat       depois   10.8 s ok=true [ler:6.2s/gemini-3-flash-preview + transformar:4.6s/gemini-3-flash-preview]
+R1 caderno-mat-10q        depois    9.5 s ok=true [ferias:9.5s/gemini-3-flash-preview]
+R1 caderno-port-10q       depois    4.9 s ok=true [ferias:4.9s/gemini-3-flash-preview]
+R1 professor-lista-mat    depois    9.7 s ok=true [prof:9.7s/gemini-3-flash-preview]
+R1 professor-nova-pergunta depois    4.4 s ok=true [ferias:4.4s/gemini-3-flash-preview]
+R1 familia-foto-mat       antes   144.7 s ok=true [ler:116.2s/gemini-3.5-flash + transformar:13.9s/gemini-3-flash-preview + revisar:14.6s/gemini-3-flash-preview]
+R1 caderno-mat-10q        antes    52.4 s ok=true [ferias:52.4s/gemini-3.5-flash]
+R1 caderno-port-10q       antes      80 s ok=true [ferias:80s/gemini-3.5-flash]
+R1 professor-lista-mat    antes      13 s ok=true [prof:13s/gemini-3-flash-preview]
+R1 professor-nova-pergunta antes     6.9 s ok=true [ferias:6.9s/gemini-3-flash-preview]
+R2 familia-foto-mat       depois   20.2 s ok=true [ler:12.8s/gemini-3-flash-preview + transformar:7.4s/gemini-3-flash-preview]
+R2 caderno-mat-10q        depois     11 s ok=true [ferias:11s/gemini-3-flash-preview]
+R2 caderno-port-10q       depois    7.9 s ok=true [ferias:7.9s/gemini-3-flash-preview]
+R2 professor-lista-mat    depois      8 s ok=true [prof:8s/gemini-3.5-flash-lite]
+R2 professor-nova-pergunta depois   22.9 s ok=true [ferias:22.9s/gemini-3-flash-preview]
+R2 familia-foto-mat       antes    80.2 s ok=true [ler:14.5s/gemini-3-flash-preview + transformar:14.6s/gemini-3-flash-preview + revisar:51.1s/gemini-3-flash-preview]
+R2 caderno-mat-10q        antes     8.3 s ok=true [ferias:8.3s/gemini-3.5-flash-lite]
+R2 caderno-port-10q       antes     7.1 s ok=true [ferias:7.1s/gemini-3-flash-preview]
+R2 professor-lista-mat    antes     8.3 s ok=true [prof:8.3s/gemini-3.5-flash-lite]
+R2 professor-nova-pergunta antes     6.9 s ok=true [ferias:6.9s/gemini-3-flash-preview]
+
+RESUMO (média em s, só fluxos que deram certo)
+familia-foto-mat         antes 112.4 s (2/2 ok)   depois 15.5 s (2/2 ok)
+caderno-mat-10q          antes 30.4 s (2/2 ok)    depois 10.3 s (2/2 ok)
+caderno-port-10q         antes 43.6 s (2/2 ok)    depois 6.4 s (2/2 ok)
+professor-lista-mat      antes 10.7 s (2/2 ok)    depois 8.9 s (2/2 ok)
+professor-nova-pergunta  antes 6.9 s (2/2 ok)     depois 13.6 s (2/2 ok)

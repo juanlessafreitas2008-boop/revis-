@@ -1,0 +1,2270 @@
+{
+ "linhas": [
+  {
+   "rodada": 1,
+   "fluxo": "familia-foto-mat",
+   "versao": "depois",
+   "s": 10.8,
+   "ok": true,
+   "chamadas": "ler:6.2s/gemini-3-flash-preview + transformar:4.6s/gemini-3-flash-preview",
+   "qualidade": {
+    "questoes": 7,
+    "multipla": 7,
+    "gabaritoForaDoLugar": 0
+   }
+  },
+  {
+   "rodada": 1,
+   "fluxo": "caderno-mat-10q",
+   "versao": "depois",
+   "s": 9.5,
+   "ok": true,
+   "chamadas": "ferias:9.5s/gemini-3-flash-preview",
+   "qualidade": {
+    "questoes": 10,
+    "multipla": 6,
+    "gabaritoForaDoLugar": 0
+   }
+  },
+  {
+   "rodada": 1,
+   "fluxo": "caderno-port-10q",
+   "versao": "depois",
+   "s": 4.9,
+   "ok": true,
+   "chamadas": "ferias:4.9s/gemini-3-flash-preview",
+   "qualidade": {
+    "questoes": 10,
+    "multipla": 6,
+    "gabaritoForaDoLugar": 0
+   }
+  },
+  {
+   "rodada": 1,
+   "fluxo": "professor-lista-mat",
+   "versao": "depois",
+   "s": 9.7,
+   "ok": true,
+   "chamadas": "prof:9.7s/gemini-3-flash-preview",
+   "qualidade": {
+    "questoes": 10,
+    "multipla": 0,
+    "gabaritoForaDoLugar": 0
+   }
+  },
+  {
+   "rodada": 1,
+   "fluxo": "professor-nova-pergunta",
+   "versao": "depois",
+   "s": 4.4,
+   "ok": true,
+   "chamadas": "ferias:4.4s/gemini-3-flash-preview",
+   "qualidade": {
+    "questoes": 1,
+    "multipla": 1,
+    "gabaritoForaDoLugar": 0
+   }
+  },
+  {
+   "rodada": 1,
+   "fluxo": "familia-foto-mat",
+   "versao": "antes",
+   "s": 144.7,
+   "ok": true,
+   "chamadas": "ler:116.2s/gemini-3.5-flash + transformar:13.9s/gemini-3-flash-preview + revisar:14.6s/gemini-3-flash-preview",
+   "qualidade": {
+    "questoes": 7,
+    "multipla": 7,
+    "gabaritoForaDoLugar": 0
+   }
+  },
+  {
+   "rodada": 1,
+   "fluxo": "caderno-mat-10q",
+   "versao": "antes",
+   "s": 52.4,
+   "ok": true,
+   "chamadas": "ferias:52.4s/gemini-3.5-flash",
+   "qualidade": {
+    "questoes": 10,
+    "multipla": 7,
+    "gabaritoForaDoLugar": 0
+   }
+  },
+  {
+   "rodada": 1,
+   "fluxo": "caderno-port-10q",
+   "versao": "antes",
+   "s": 80,
+   "ok": true,
+   "chamadas": "ferias:80s/gemini-3.5-flash",
+   "qualidade": {
+    "questoes": 10,
+    "multipla": 5,
+    "gabaritoForaDoLugar": 0
+   }
+  },
+  {
+   "rodada": 1,
+   "fluxo": "professor-lista-mat",
+   "versao": "antes",
+   "s": 13,
+   "ok": true,
+   "chamadas": "prof:13s/gemini-3-flash-preview",
+   "qualidade": {
+    "questoes": 10,
+    "multipla": 0,
+    "gabaritoForaDoLugar": 0
+   }
+  },
+  {
+   "rodada": 1,
+   "fluxo": "professor-nova-pergunta",
+   "versao": "antes",
+   "s": 6.9,
+   "ok": true,
+   "chamadas": "ferias:6.9s/gemini-3-flash-preview",
+   "qualidade": {
+    "questoes": 1,
+    "multipla": 1,
+    "gabaritoForaDoLugar": 0
+   }
+  },
+  {
+   "rodada": 2,
+   "fluxo": "familia-foto-mat",
+   "versao": "depois",
+   "s": 20.2,
+   "ok": true,
+   "chamadas": "ler:12.8s/gemini-3-flash-preview + transformar:7.4s/gemini-3-flash-preview",
+   "qualidade": {
+    "questoes": 7,
+    "multipla": 7,
+    "gabaritoForaDoLugar": 0
+   }
+  },
+  {
+   "rodada": 2,
+   "fluxo": "caderno-mat-10q",
+   "versao": "depois",
+   "s": 11,
+   "ok": true,
+   "chamadas": "ferias:11s/gemini-3-flash-preview",
+   "qualidade": {
+    "questoes": 10,
+    "multipla": 7,
+    "gabaritoForaDoLugar": 0
+   }
+  },
+  {
+   "rodada": 2,
+   "fluxo": "caderno-port-10q",
+   "versao": "depois",
+   "s": 7.9,
+   "ok": true,
+   "chamadas": "ferias:7.9s/gemini-3-flash-preview",
+   "qualidade": {
+    "questoes": 10,
+    "multipla": 6,
+    "gabaritoForaDoLugar": 0
+   }
+  },
+  {
+   "rodada": 2,
+   "fluxo": "professor-lista-mat",
+   "versao": "depois",
+   "s": 8,
+   "ok": true,
+   "chamadas": "prof:8s/gemini-3.5-flash-lite",
+   "qualidade": {
+    "questoes": 10,
+    "multipla": 0,
+    "gabaritoForaDoLugar": 0
+   }
+  },
+  {
+   "rodada": 2,
+   "fluxo": "professor-nova-pergunta",
+   "versao": "depois",
+   "s": 22.9,
+   "ok": true,
+   "chamadas": "ferias:22.9s/gemini-3-flash-preview",
+   "qualidade": {
+    "questoes": 1,
+    "multipla": 1,
+    "gabaritoForaDoLugar": 0
+   }
+  },
+  {
+   "rodada": 2,
+   "fluxo": "familia-foto-mat",
+   "versao": "antes",
+   "s": 80.2,
+   "ok": true,
+   "chamadas": "ler:14.5s/gemini-3-flash-preview + transformar:14.6s/gemini-3-flash-preview + revisar:51.1s/gemini-3-flash-preview",
+   "qualidade": {
+    "questoes": 7,
+    "multipla": 7,
+    "gabaritoForaDoLugar": 0
+   }
+  },
+  {
+   "rodada": 2,
+   "fluxo": "caderno-mat-10q",
+   "versao": "antes",
+   "s": 8.3,
+   "ok": true,
+   "chamadas": "ferias:8.3s/gemini-3.5-flash-lite",
+   "qualidade": {
+    "questoes": 10,
+    "multipla": 6,
+    "gabaritoForaDoLugar": 0
+   }
+  },
+  {
+   "rodada": 2,
+   "fluxo": "caderno-port-10q",
+   "versao": "antes",
+   "s": 7.1,
+   "ok": true,
+   "chamadas": "ferias:7.1s/gemini-3-flash-preview",
+   "qualidade": {
+    "questoes": 10,
+    "multipla": 6,
+    "gabaritoForaDoLugar": 0
+   }
+  },
+  {
+   "rodada": 2,
+   "fluxo": "professor-lista-mat",
+   "versao": "antes",
+   "s": 8.3,
+   "ok": true,
+   "chamadas": "prof:8.3s/gemini-3.5-flash-lite",
+   "qualidade": {
+    "questoes": 10,
+    "multipla": 0,
+    "gabaritoForaDoLugar": 0
+   }
+  },
+  {
+   "rodada": 2,
+   "fluxo": "professor-nova-pergunta",
+   "versao": "antes",
+   "s": 6.9,
+   "ok": true,
+   "chamadas": "ferias:6.9s/gemini-3-flash-preview",
+   "qualidade": {
+    "questoes": 1,
+    "multipla": 1,
+    "gabaritoForaDoLugar": 0
+   }
+  }
+ ],
+ "saidas": {
+  "1-familia-foto-mat-depois": {
+   "ok": true,
+   "resultado": {
+    "questoes": [
+     {
+      "enunciado": "Resolva as seguintes operações matemáticas: a) 245 vezes 3; b) 168 dividido por 4; c) 1.320 somado a 485.",
+      "tipo": "multipla",
+      "alternativas": [
+       "a) 735; b) 42; c) 1.805",
+       "a) 635; b) 32; c) 1.705",
+       "a) 735; b) 44; c) 1.815",
+       "a) 725; b) 42; c) 1.795"
+      ],
+      "correta": 0,
+      "resposta": "a) 735; b) 42; c) 1.805",
+      "bncc": "EF04MA03"
+     },
+     {
+      "enunciado": "Em uma papelaria, cada pacote contém 12 canetas coloridas. Se um cliente comprar 6 desses pacotes, qual será o total de canetas adquiridas?",
+      "tipo": "multipla",
+      "alternativas": [
+       "62 canetas",
+       "72 canetas",
+       "82 canetas",
+       "18 canetas"
+      ],
+      "correta": 1,
+      "resposta": "72 canetas",
+      "bncc": "EF04MA06"
+     },
+     {
+      "enunciado": "Pedro possui uma coleção de 96 adesivos e deseja distribuí-los igualmente entre seus 8 primos. Quantos adesivos cada primo receberá?",
+      "tipo": "multipla",
+      "alternativas": [
+       "10 adesivos",
+       "11 adesivos",
+       "12 adesivos",
+       "14 adesivos"
+      ],
+      "correta": 2,
+      "resposta": "12 adesivos",
+      "bncc": "EF04MA07"
+     },
+     {
+      "enunciado": "Imagine uma barra de chocolate dividida em 4 pedaços iguais. Se você comer 1/4 dessa barra, quantos pedaços você terá consumido?",
+      "tipo": "multipla",
+      "alternativas": [
+       "4 pedaços",
+       "2 pedaços",
+       "3 pedaços",
+       "1 pedaço"
+      ],
+      "correta": 3,
+      "resposta": "1 pedaço",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Assinale a alternativa que apresenta a escrita por extenso correta do número 3.405:",
+      "tipo": "multipla",
+      "alternativas": [
+       "Três mil e quarenta e cinco",
+       "Trezentos e quarenta e cinco",
+       "Três mil, quatrocentos e cinco",
+       "Três mil, quatrocentos e cinquenta"
+      ],
+      "correta": 2,
+      "resposta": "Três mil, quatrocentos e cinco",
+      "bncc": "EF04MA01"
+     },
+     {
+      "enunciado": "Calcule o produto da multiplicação de 7 por 8:",
+      "tipo": "multipla",
+      "alternativas": [
+       "49",
+       "56",
+       "64",
+       "54"
+      ],
+      "correta": 1,
+      "resposta": "56",
+      "bncc": "EF04MA03"
+     },
+     {
+      "enunciado": "Qual das alternativas mostra a decomposição correta do número 2.738 em suas ordens?",
+      "tipo": "multipla",
+      "alternativas": [
+       "2.000 + 700 + 30 + 8",
+       "200 + 70 + 3 + 8",
+       "2.000 + 70 + 38",
+       "2.700 + 3 + 8"
+      ],
+      "correta": 0,
+      "resposta": "2.000 + 700 + 30 + 8",
+      "bncc": "EF04MA02"
+     }
+    ]
+   },
+   "chave": 1,
+   "modelo": "gemini-3-flash-preview",
+   "raciocinio": "caprichado",
+   "ms": 4479,
+   "tentativas": 1
+  },
+  "1-caderno-mat-10q-depois": {
+   "ok": true,
+   "resultado": {
+    "titulo": "Caderno de Exercícios: Frações Divertidas - 4º Ano",
+    "questoes": [
+     {
+      "enunciado": "Uma pizza foi dividida em 8 fatias iguais. João comeu 3 fatias. Qual fração representa a parte da pizza que João comeu?",
+      "tipo": "multipla",
+      "alternativas": [
+       "1/8",
+       "3/8",
+       "5/8",
+       "8/3"
+      ],
+      "correta": 1,
+      "resposta": "3/8",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Como escrevemos por extenso a fração 1/4?",
+      "tipo": "aberta",
+      "alternativas": [],
+      "correta": null,
+      "resposta": "Um quarto",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Maria tem duas barras de chocolate iguais. Ela dividiu a primeira em 2 partes e pegou 1 (1/2). A segunda ela dividiu em 4 partes e pegou 1 (1/4). Qual pedaço é maior?",
+      "tipo": "multipla",
+      "alternativas": [
+       "O pedaço de 1/2 é maior.",
+       "O pedaço de 1/4 é maior.",
+       "Os dois pedaços são iguais.",
+       "Não é possível comparar."
+      ],
+      "correta": 0,
+      "resposta": "1/2",
+      "bncc": "EF04MA10"
+     },
+     {
+      "enunciado": "Em uma caixa com 12 bombons, 1/3 deles são de morango. Quantos bombons de morango há na caixa?",
+      "tipo": "multipla",
+      "alternativas": [
+       "2 bombons",
+       "3 bombons",
+       "4 bombons",
+       "6 bombons"
+      ],
+      "correta": 2,
+      "resposta": "4 bombons",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Se uma barra de chocolate tem 10 quadradinhos e eu comi 2, qual fração representa o que eu comi?",
+      "tipo": "aberta",
+      "alternativas": [],
+      "correta": null,
+      "resposta": "2/10",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Na fração 5/8, como chamamos o número que fica na parte de baixo (o número 8)?",
+      "tipo": "multipla",
+      "alternativas": [
+       "Numerador",
+       "Inteiro",
+       "Divisor",
+       "Denominador"
+      ],
+      "correta": 3,
+      "resposta": "Denominador",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Qual das frações abaixo é a menor de todas?",
+      "tipo": "multipla",
+      "alternativas": [
+       "1/2",
+       "1/5",
+       "1/10",
+       "1/3"
+      ],
+      "correta": 2,
+      "resposta": "1/10",
+      "bncc": "EF04MA10"
+     },
+     {
+      "enunciado": "Se você juntar duas metades (1/2 + 1/2) de uma maçã, você terá qual parte da maçã?",
+      "tipo": "aberta",
+      "alternativas": [],
+      "correta": null,
+      "resposta": "Uma maçã inteira (1)",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Um círculo foi pintado de azul em 2 de suas 4 partes iguais. Qual fração simplificada representa a metade desse círculo que foi pintada?",
+      "tipo": "multipla",
+      "alternativas": [
+       "1/4",
+       "2/4",
+       "3/4",
+       "4/2"
+      ],
+      "correta": 1,
+      "resposta": "2/4",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Pedro tem 20 figurinhas e deu 1/2 para seu irmão. Com quantas figurinhas Pedro ficou?",
+      "tipo": "aberta",
+      "alternativas": [],
+      "correta": null,
+      "resposta": "10 figurinhas",
+      "bncc": "EF04MA09"
+     }
+    ]
+   },
+   "chave": 1,
+   "modelo": "gemini-3-flash-preview",
+   "raciocinio": "caprichado",
+   "ms": 9376,
+   "tentativas": 1
+  },
+  "1-caderno-port-10q-depois": {
+   "ok": true,
+   "resultado": {
+    "titulo": "Caderno de Exercícios Extras: Substantivos - 4º Ano",
+    "questoes": [
+     {
+      "enunciado": "Qual das palavras abaixo é um substantivo próprio e deve ser escrita com letra inicial maiúscula?",
+      "tipo": "multipla",
+      "alternativas": [
+       "cachorro",
+       "brasil",
+       "caneta",
+       "cidade"
+      ],
+      "correta": 1,
+      "resposta": "Brasil",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Classifique o substantivo 'alcateia'. Ele se refere a um conjunto de quais animais?",
+      "tipo": "aberta",
+      "alternativas": [],
+      "correta": null,
+      "resposta": "Lobos",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Assinale a alternativa onde todas as palavras são substantivos abstratos (sentimentos ou estados):",
+      "tipo": "multipla",
+      "alternativas": [
+       "Mesa, cadeira, lápis",
+       "Alegria, beleza, medo",
+       "Pedra, gato, rio",
+       "Menino, escola, livro"
+      ],
+      "correta": 1,
+      "resposta": "Alegria, beleza, medo",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Qual é o substantivo coletivo de 'peixes'?",
+      "tipo": "multipla",
+      "alternativas": [
+       "Enxame",
+       "Rebanho",
+       "Cardume",
+       "Constelação"
+      ],
+      "correta": 2,
+      "resposta": "Cardume",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Escreva o feminino da palavra 'carneiro'.",
+      "tipo": "aberta",
+      "alternativas": [],
+      "correta": null,
+      "resposta": "Ovelha",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Qual das palavras abaixo é um substantivo composto?",
+      "tipo": "multipla",
+      "alternativas": [
+       "Girassol",
+       "Sapato",
+       "Janela",
+       "Caderno"
+      ],
+      "correta": 0,
+      "resposta": "Girassol",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Passe a frase para o plural: 'O balão azul voou'.",
+      "tipo": "aberta",
+      "alternativas": [],
+      "correta": null,
+      "resposta": "Os balões azuis voaram",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Qual é o aumentativo correto da palavra 'fogo'?",
+      "tipo": "multipla",
+      "alternativas": [
+       "Fogão",
+       "Foguinho",
+       "Fogaréu",
+       "Fogãozinho"
+      ],
+      "correta": 2,
+      "common_name": "Fogaréu",
+      "resposta": "Fogaréu",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Identifique o substantivo derivado da palavra 'pedra':",
+      "tipo": "multipla",
+      "alternativas": [
+       "Pedreiro",
+       "Porta",
+       "Pão",
+       "Prato"
+      ],
+      "correta": 0,
+      "resposta": "Pedreiro",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Como chamamos os substantivos que dão nome a seres em geral da mesma espécie, escritos com letra minúscula?",
+      "tipo": "aberta",
+      "alternativas": [],
+      "correta": null,
+      "resposta": "Substantivos comuns",
+      "bncc": "EF04LP07"
+     }
+    ]
+   },
+   "chave": 1,
+   "modelo": "gemini-3-flash-preview",
+   "raciocinio": "rapido",
+   "ms": 4818,
+   "tentativas": 1
+  },
+  "1-professor-lista-mat-depois": {
+   "ok": true,
+   "resultado": {
+    "titulo": "Lista de Exercícios: Introdução às Frações - 4º Ano",
+    "habilidades": [
+     "EF04MA09",
+     "EF04MA10"
+    ],
+    "secoes": [
+     {
+      "titulo": "Explorando as Frações Unitárias",
+      "paragrafos": [
+       "Nesta atividade, vamos praticar o reconhecimento de frações como partes de um todo e sua localização na reta numérica.",
+       "Lembre-se: frações unitárias como 1/2, 1/4 e 1/10 representam partes de uma unidade que foi dividida igualmente."
+      ]
+     }
+    ],
+    "questoes": [
+     {
+      "enunciado": "Se você dividir uma pizza inteira em 2 partes exatamente iguais e comer uma dessas partes, qual fração da pizza você comeu?",
+      "alternativas": [
+       "1/2 (metade)",
+       "1/3 (um terço)",
+       "1/4 (um quarto)",
+       "1/5 (um quinto)"
+      ],
+      "resposta": "0"
+     },
+     {
+      "enunciado": "Na reta numérica, imagine o espaço entre o número 0 e o número 1. Qual fração está localizada exatamente na metade do caminho entre 0 e 1?",
+      "alternativas": [
+       "1/10",
+       "1/2",
+       "1/5",
+       "1/100"
+      ],
+      "resposta": "1"
+     },
+     {
+      "enunciado": "Maria dividiu uma folha de papel em 4 partes iguais para fazer desenhos. Como chamamos cada uma dessas partes?",
+      "alternativas": [
+       "Um meio",
+       "Um décimo",
+       "Um quarto",
+       "Um centésimo"
+      ],
+      "resposta": "2"
+     },
+     {
+      "enunciado": "O sistema monetário brasileiro utiliza centavos. A moeda de 10 centavos representa qual fração de 1 Real?",
+      "alternativas": [
+       "1/10 (um décimo)",
+       "1/2 (um meio)",
+       "1/100 (um centésimo)",
+       "1/4 (um quarto)"
+      ],
+      "resposta": "0"
+     },
+     {
+      "enunciado": "Se dividirmos uma régua de 1 metro em 100 partes iguais, cada centímetro representará qual fração do metro?",
+      "alternativas": [
+       "1/10",
+       "1/100",
+       "1/5",
+       "1/2"
+      ],
+      "resposta": "1"
+     },
+     {
+      "enunciado": "Qual das frações abaixo é a MENOR, considerando que dividimos o mesmo inteiro em partes diferentes?",
+      "alternativas": [
+       "1/2",
+       "1/3",
+       "1/5",
+       "1/10"
+      ],
+      "resposta": "3"
+     },
+     {
+      "enunciado": "Um chocolate foi dividido em 3 partes iguais. João comeu uma dessas partes. A fração que representa o que João comeu é:",
+      "alternativas": [
+       "1/2",
+       "1/4",
+       "1/3",
+       "1/10"
+      ],
+      "resposta": "2"
+     },
+     {
+      "enunciado": "Na reta numérica, a fração 1/10 está localizada mais próxima de qual número?",
+      "alternativas": [
+       "Do número 1",
+       "Do número 2",
+       "Do número 5",
+       "Do número 0"
+      ],
+      "resposta": "3"
+     },
+     {
+      "enunciado": "Se você tem 5 maçãs iguais e quer dar uma parte igual para 5 amigos, que fração do total de maçãs cada amigo receberá?",
+      "alternativas": [
+       "1/5",
+       "1/2",
+       "1/10",
+       "1/4"
+      ],
+      "resposta": "0"
+     },
+     {
+      "enunciado": "No sistema decimal, o número 0,10 (dez centésimos) pode ser representado pela fração 10/100. Simplificando para uma fração unitária usual, ela equivale a:",
+      "alternativas": [
+       "1/2",
+       "1/10",
+       "1/5",
+       "1/4"
+      ],
+      "resposta": "1"
+     }
+    ],
+    "referencias": [
+     "BRASIL. Ministério da Educação. Base Nacional Comum Curricular. Brasília, 2018.",
+     "ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. NBR 6023: Informação e documentação: Referências: Elaboração. Rio de Janeiro, 2018."
+    ]
+   },
+   "chave": 1,
+   "modelo": "gemini-3-flash-preview",
+   "raciocinio": "caprichado",
+   "ms": 9653,
+   "tentativas": 1
+  },
+  "1-professor-nova-pergunta-depois": {
+   "ok": true,
+   "resultado": {
+    "titulo": "Caderno de Exercícios Extras: Frações - 4º Ano",
+    "questoes": [
+     {
+      "enunciado": "Sofia comprou uma pizza que veio dividida em 8 fatias iguais. Se ela e seu irmão comeram, ao todo, 5 fatias dessa pizza, qual fração representa a parte que eles comeram?",
+      "tipo": "multipla",
+      "alternativas": [
+       "3/8",
+       "5/8",
+       "8/5",
+       "1/8"
+      ],
+      "correta": 1,
+      "resposta": "5/8",
+      "bncc": "EF04MA09"
+     }
+    ]
+   },
+   "chave": 1,
+   "modelo": "gemini-3-flash-preview",
+   "raciocinio": "caprichado",
+   "ms": 4273,
+   "tentativas": 1
+  },
+  "1-familia-foto-mat-antes": {
+   "ok": true,
+   "resultado": {
+    "questoes": [
+     {
+      "enunciado": "Quais são os resultados corretos para as operações 245 × 3, 168 ÷ 4 e 1.320 + 485, respectivamente?",
+      "tipo": "multipla",
+      "alternativas": [
+       "735, 42 e 1.805",
+       "635, 42 e 1.705",
+       "735, 32 e 1.805",
+       "725, 42 e 1.905"
+      ],
+      "correta": 0,
+      "resposta": "735, 42 e 1.805",
+      "bncc": "EF04MA05"
+     },
+     {
+      "enunciado": "Um pacote contém 12 canetas coloridas. Se uma professora comprar 6 desses pacotes, quantas canetas ela terá no total?",
+      "tipo": "multipla",
+      "alternativas": [
+       "62 canetas",
+       "18 canetas",
+       "72 canetas",
+       "84 canetas"
+      ],
+      "correta": 2,
+      "resposta": "72 canetas",
+      "bncc": "EF04MA06"
+     },
+     {
+      "enunciado": "Para uma gincana escolar, 96 alunos foram divididos igualmente em 8 equipes. Quantos alunos há em cada equipe?",
+      "tipo": "multipla",
+      "alternativas": [
+       "10 alunos",
+       "11 alunos",
+       "12 alunos",
+       "14 alunos"
+      ],
+      "correta": 2,
+      "resposta": "12 alunos",
+      "bncc": "EF04MA07"
+     },
+     {
+      "enunciado": "Uma barra de chocolate foi dividida em 4 partes exatamente iguais. Se você comer apenas uma dessas partes, que fração da barra você terá consumido?",
+      "tipo": "multipla",
+      "alternativas": [
+       "1/2",
+       "1/3",
+       "1/4",
+       "1/10"
+      ],
+      "correta": 2,
+      "resposta": "1/4",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Assinale a alternativa que mostra a escrita por extenso correta do número 3.405.",
+      "tipo": "multipla",
+      "alternativas": [
+       "Três mil e quarenta e cinco",
+       "Três mil quatrocentos e cinco",
+       "Trezentos e quarenta e cinco",
+       "Três mil e quatrocentos"
+      ],
+      "correta": 1,
+      "resposta": "Três mil quatrocentos e cinco",
+      "bncc": "EF04MA01"
+     },
+     {
+      "enunciado": "Qual é o produto obtido ao multiplicarmos 7 por 8?",
+      "tipo": "multipla",
+      "alternativas": [
+       "49",
+       "54",
+       "56",
+       "63"
+      ],
+      "correta": 2,
+      "resposta": "56",
+      "bncc": "EF04MA05"
+     },
+     {
+      "enunciado": "Qual das opções abaixo representa a decomposição correta do número 2.738?",
+      "tipo": "multipla",
+      "alternativas": [
+       "200 + 700 + 30 + 8",
+       "2.000 + 70 + 30 + 8",
+       "2.000 + 700 + 30 + 8",
+       "2.000 + 700 + 3 + 8"
+      ],
+      "correta": 2,
+      "resposta": "2.000 + 700 + 30 + 8",
+      "bncc": "EF04MA02"
+     }
+    ]
+   },
+   "chave": 1,
+   "modelo": "gemini-3-flash-preview",
+   "raciocinio": "caprichado",
+   "tentativas": 1
+  },
+  "1-caderno-mat-10q-antes": {
+   "ok": true,
+   "resultado": {
+    "titulo": "Caderno de Exercícios Extras: Frações - 4º Ano",
+    "questoes": [
+     {
+      "enunciado": "Mariana dividiu uma pizza inteira em 4 partes iguais e comeu 1 fatia. Qual fração representa a parte da pizza que Mariana comeu?",
+      "tipo": "multipla",
+      "alternativas": [
+       "1/2",
+       "1/4",
+       "3/4",
+       "2/4"
+      ],
+      "correta": 1,
+      "resposta": "1/4",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Um bolo foi cortado em 8 pedaços iguais. Lucas e seus amigos comeram 3 pedaços. Qual fração representa a quantidade de bolo que SOBROU?",
+      "tipo": "multipla",
+      "alternativas": [
+       "3/8",
+       "5/8",
+       "8/3",
+       "1/8"
+      ],
+      "correta": 1,
+      "resposta": "5/8",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Uma barra de chocolate é dividida em 5 partes iguais. Se Ana comeu 2 partes, escreva a fração que representa a parte que Ana comeu e a fração que sobrou.",
+      "tipo": "aberta",
+      "resposta": "Comeu 2/5 e sobrou 3/5.",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "O que o número que fica na parte de baixo de uma fração (o denominador) indica?",
+      "tipo": "multipla",
+      "alternativas": [
+       "A quantidade de partes que foram tomadas ou pintadas.",
+       "O total de partes iguais em que o inteiro foi dividido.",
+       "O resultado de uma operação de adição.",
+       "A quantidade de inteiros que temos."
+      ],
+      "correta": 1,
+      "resposta": "O total de partes iguais em que o inteiro foi dividido.",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Qual das frações abaixo é equivalente à metade de um inteiro (1/2)?",
+      "tipo": "multipla",
+      "alternativas": [
+       "2/4",
+       "1/3",
+       "3/5",
+       "1/8"
+      ],
+      "correta": 0,
+      "resposta": "2/4",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Descreva como você representaria a fração 3/4 utilizando uma figura geométrica.",
+      "tipo": "aberta",
+      "resposta": "Dividindo uma figura (como um círculo ou retângulo) em 4 partes iguais e destacando/pintando 3 dessas partes.",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Em uma sala com 10 alunos, 5 são meninos. Qual fração com denominador 10 representa a quantidade de meninos nessa sala?",
+      "tipo": "multipla",
+      "alternativas": [
+       "1/10",
+       "5/10",
+       "10/5",
+       "5/5"
+      ],
+      "correta": 1,
+      "resposta": "5/10",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Uma tira de papel foi dividida em 10 partes iguais. Se pintarmos 7 partes, qual é a fração pintada e sua representação decimal?",
+      "tipo": "multipla",
+      "alternativas": [
+       "7/10 e 0,7",
+       "7/100 e 0,07",
+       "10/7 e 1,7",
+       "7/1 e 7,0"
+      ],
+      "correta": 0,
+      "resposta": "7/10 e 0,7",
+      "bncc": "EF04MA10"
+     },
+     {
+      "enunciado": "Numa caixa há 12 lápis de cor. Sabendo que 1/3 dos lápis são azuis, quantos lápis azuis há na caixa?",
+      "tipo": "aberta",
+      "resposta": "4 lápis azuis (12 dividido por 3 = 4).",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Em uma reta numérica entre os números 0 e 1, dividida em 4 partes iguais, onde se localiza a fração 2/4?",
+      "tipo": "multipla",
+      "alternativas": [
+       "Exatamente no meio (na metade) entre 0 e 1.",
+       "Junto da marcação do número 0.",
+       "Junto da marcação do número 1.",
+       "Logo após a marcação do número 1."
+      ],
+      "correta": 0,
+      "resposta": "Exatamente no meio (na metade) entre 0 e 1.",
+      "bncc": "EF04MA09"
+     }
+    ]
+   },
+   "chave": 4,
+   "modelo": "gemini-3.5-flash",
+   "raciocinio": "caprichado",
+   "tentativas": 1
+  },
+  "1-caderno-port-10q-antes": {
+   "ok": true,
+   "resultado": {
+    "titulo": "Caderno de Exercícios Extras: Substantivos (4º ano)",
+    "questoes": [
+     {
+      "enunciado": "Leia a frase a seguir: 'O cachorro Rex correu pelo parque.' Qual das palavras sublinhadas é um substantivo próprio e deve ser escrita com letra maiúscula?",
+      "tipo": "multipla",
+      "alternativas": [
+       "cachorro",
+       "Rex",
+       "parque",
+       "correu"
+      ],
+      "correta": 1,
+      "resposta": "Rex",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Classifique o substantivo 'flor' quanto à sua formação (simples ou composto) e escreva um exemplo de substantivo composto derivado dele.",
+      "tipo": "aberta",
+      "alternativas": [],
+      "correta": null,
+      "resposta": "'Flor' é um substantivo simples. Exemplo de composto: couve-flor (ou beija-flor).",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Assinale a alternativa que contém apenas substantivos coletivos:",
+      "tipo": "multipla",
+      "alternativas": [
+       "Alcatéia, pomar, rebanho",
+       "Cão, matilha, floresta",
+       "Peixe, cardume, mar",
+       "Abelha, enxame, mel"
+      ],
+      "correta": 0,
+      "resposta": "Alcatéia, pomar, rebanho",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Escreva o substantivo coletivo que corresponde ao grupo de plantas de uma mesma região ou de árvores frutíferas (pomar).",
+      "tipo": "aberta",
+      "alternativas": [],
+      "correta": null,
+      "resposta": "Flora (para plantas de uma região) ou Pomar (para árvores frutíferas).",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Qual das alternativas apresenta o plural correto dos substantivos 'pão' e 'carretel'?",
+      "tipo": "multipla",
+      "alternativas": [
+       "Pãos e carreteis",
+       "Pães e carretéis",
+       "Pões e carretéis",
+       "Pães e carretes"
+      ],
+      "correta": 1,
+      "resposta": "Pães e carretéis",
+      "bncc": "EF04LP05"
+     },
+     {
+      "enunciado": "Dê o feminino dos seguintes substantivos masculinos: 'atleta' e 'barão'.",
+      "tipo": "aberta",
+      "alternativas": [],
+      "correta": null,
+      "resposta": "A atleta (ou atleta) e baronesa.",
+      "bncc": "EF04LP05"
+     },
+     {
+      "enunciado": "Em qual das frases abaixo o substantivo destacado está no grau diminutivo expressando afeto/carinho?",
+      "tipo": "multipla",
+      "alternativas": [
+       "Comprei um copinho de plástico para a festa.",
+       "Aquele rapazinho é muito folgado.",
+       "Minha mãezinha preparou um bolo delicioso.",
+       "O insetinho era tão pequeno que mal dava para ver."
+      ],
+      "correta": 2,
+      "resposta": "Minha mãezinha preparou um bolo delicioso.",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Leia o texto: 'O girassol é uma planta alta.' A palavra 'girassol' é um substantivo composto. Explique por que ela é classificada assim, mesmo não tendo hífen.",
+      "tipo": "aberta",
+      "alternativas": [],
+      "correta": null,
+      "resposta": "Porque é formada pela junção de duas palavras (gira + sol), formando um novo significado.",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Assinale a opção em que a palavra destacada NÃO é um substantivo derivado:",
+      "tipo": "multipla",
+      "alternativas": [
+       "A padaria da esquina vende pães frescos.",
+       "O pedreiro construiu o muro de tijolos.",
+       "A pedra rolou montanha abaixo.",
+       "A laranjeira deu muitos frutos este ano."
+      ],
+      "correta": 2,
+      "resposta": "A pedra rolou montanha abaixo.",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Escreva uma frase utilizando um substantivo concreto no plural e um substantivo abstrato.",
+      "tipo": "aberta",
+      "alternativas": [],
+      "correta": null,
+      "resposta": "Exemplo: As crianças sentiram muita alegria ao brincar no parque.",
+      "bncc": "EF04LP07"
+     }
+    ]
+   },
+   "chave": 4,
+   "modelo": "gemini-3.5-flash",
+   "raciocinio": "rapido",
+   "tentativas": 1
+  },
+  "1-professor-lista-mat-antes": {
+   "ok": true,
+   "resultado": {
+    "titulo": "Lista de Exercícios de Matemática: Introdução às Frações e Decimais",
+    "habilidades": [
+     "EF04MA09",
+     "EF04MA10"
+    ],
+    "secoes": [
+     {
+      "titulo": "Explorando as Frações",
+      "paragrafos": [
+       "As frações são utilizadas para representar partes de um todo que foi dividido em pedaços iguais. Quando dividimos uma unidade em 2, 3, 4 ou mais partes, cada uma dessas partes é uma fração unitária.",
+       "Podemos encontrar frações no nosso dia a dia, como ao dividir uma pizza, observar as marcações em uma régua ou ao lidar com moedas do nosso sistema monetário."
+      ]
+     }
+    ],
+    "questoes": [
+     {
+      "enunciado": "Se você dividir uma folha de papel em duas partes exatamente iguais, cada uma dessas partes será representada por qual fração?",
+      "alternativas": [
+       "1/2",
+       "1/3",
+       "1/4",
+       "1/10"
+      ],
+      "resposta": "1/2"
+     },
+     {
+      "enunciado": "Na reta numérica, entre os números 0 e 1, qual das frações unitárias abaixo está localizada mais próxima do número 0?",
+      "alternativas": [
+       "1/2",
+       "1/4",
+       "1/5",
+       "1/10"
+      ],
+      "resposta": "1/10"
+     },
+     {
+      "enunciado": "Uma pizza foi cortada em 4 fatias iguais. Qual fração representa uma dessas fatias?",
+      "alternativas": [
+       "1/2",
+       "1/3",
+       "1/4",
+       "1/5"
+      ],
+      "resposta": "1/4"
+     },
+     {
+      "enunciado": "No sistema monetário brasileiro, a moeda de 10 centavos representa qual fração de 1 Real?",
+      "alternativas": [
+       "1/2 de Real",
+       "1/5 de Real",
+       "1/10 de Real",
+       "1/100 de Real"
+      ],
+      "resposta": "1/10 de Real"
+     },
+     {
+      "enunciado": "Se dividirmos 1 metro em 100 partes iguais, cada parte terá 1 centímetro. Qual fração do metro o centímetro representa?",
+      "alternativas": [
+       "1/10",
+       "1/100",
+       "1/5",
+       "1/2"
+      ],
+      "resposta": "1/100"
+     },
+     {
+      "enunciado": "O número decimal 0,1 (um décimo) pode ser escrito na forma de qual fração?",
+      "alternativas": [
+       "1/2",
+       "1/5",
+       "1/10",
+       "1/100"
+      ],
+      "resposta": "1/10"
+     },
+     {
+      "enunciado": "Qual das frações abaixo representa a maior parte de um chocolate inteiro?",
+      "alternativas": [
+       "1/2",
+       "1/4",
+       "1/5",
+       "1/10"
+      ],
+      "resposta": "1/2"
+     },
+     {
+      "enunciado": "Se uma barra de cereal é dividida em 5 pedaços iguais, como chamamos a fração que representa um desses pedaços?",
+      "alternativas": [
+       "Um meio",
+       "Um quarto",
+       "Um quinto",
+       "Um décimo"
+      ],
+      "resposta": "Um quinto"
+     },
+     {
+      "enunciado": "O valor de 0,01 correspondente a 1 centavo no sistema monetário. Qual fração de 1 Real esse valor representa?",
+      "alternativas": [
+       "1/10",
+       "1/100",
+       "1/2",
+       "1/5"
+      ],
+      "resposta": "1/100"
+     },
+     {
+      "enunciado": "Em uma reta numérica, se dividirmos o espaço entre 0 e 1 em três partes iguais, o primeiro marcador após o zero representa qual fração?",
+      "alternativas": [
+       "1/2",
+       "1/3",
+       "1/4",
+       "1/5"
+      ],
+      "resposta": "1/3"
+     }
+    ],
+    "referencias": [
+     "BRASIL. Ministério da Educação. Base Nacional Comum Curricular. Brasília, 2018.",
+     "ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. NBR 6023: Informação e documentação - Referências - Elaboração. Rio de Janeiro, 2018."
+    ]
+   },
+   "chave": 1,
+   "modelo": "gemini-3-flash-preview",
+   "raciocinio": "caprichado",
+   "tentativas": 1
+  },
+  "1-professor-nova-pergunta-antes": {
+   "ok": true,
+   "resultado": {
+    "titulo": "Caderno de Exercícios Extras - Frações (4º Ano)",
+    "questoes": [
+     {
+      "enunciado": "Maria comprou uma barra de chocolate que veio dividida em 8 quadradinhos iguais. Ela comeu 3 desses quadradinhos. Qual é a fração que representa a parte da barra de chocolate que Maria comeu?",
+      "tipo": "multipla",
+      "alternativas": [
+       "8/3",
+       "3/8",
+       "1/8",
+       "5/8"
+      ],
+      "correta": 1,
+      "resposta": "3/8",
+      "bncc": "EF04MA09"
+     }
+    ]
+   },
+   "chave": 2,
+   "modelo": "gemini-3-flash-preview",
+   "raciocinio": "caprichado",
+   "tentativas": 1
+  },
+  "2-familia-foto-mat-depois": {
+   "ok": true,
+   "resultado": {
+    "questoes": [
+     {
+      "enunciado": "Calcule os resultados das seguintes operações matemáticas: \nI. 245 vezes 3 \nII. 168 dividido por 4 \nIII. 1.320 somado com 485",
+      "tipo": "multipla",
+      "alternativas": [
+       "I. 735; II. 42; III. 1.805",
+       "I. 635; II. 42; III. 1.705",
+       "I. 735; II. 32; III. 1.805",
+       "I. 725; II. 42; III. 1.815"
+      ],
+      "correta": 0,
+      "resposta": "I. 735; II. 42; III. 1.805",
+      "bncc": "EF04MA03"
+     },
+     {
+      "enunciado": "Em uma papelaria, os pacotes de canetas são vendidos com 12 unidades cada. Se um professor comprar 6 desses pacotes para sua turma, quantas canetas ele terá no total?",
+      "tipo": "multipla",
+      "alternativas": [
+       "18 canetas",
+       "62 canetas",
+       "72 canetas",
+       "82 canetas"
+      ],
+      "correta": 2,
+      "resposta": "72 canetas",
+      "bncc": "EF04MA06"
+     },
+     {
+      "enunciado": "Pedro possui uma coleção de 96 adesivos e decidiu distribuí-los igualmente entre seus 8 primos. Quantos adesivos cada primo receberá?",
+      "tipo": "multipla",
+      "alternativas": [
+       "10 adesivos",
+       "11 adesivos",
+       "12 adesivos",
+       "14 adesivos"
+      ],
+      "correta": 2,
+      "resposta": "12 adesivos",
+      "bncc": "EF04MA07"
+     },
+     {
+      "enunciado": "Se dividirmos um chocolate em 4 partes iguais e comermos apenas uma dessas partes, qual fração representa a quantidade consumida?",
+      "tipo": "multipla",
+      "alternativas": [
+       "1/2",
+       "1/3",
+       "1/4",
+       "1/10"
+      ],
+      "correta": 2,
+      "resposta": "1/4",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Como se escreve corretamente por extenso a quantidade representada pelo número 3.405?",
+      "tipo": "multipla",
+      "alternativas": [
+       "Três mil e quarenta e cinco",
+       "Três mil, quatrocentos e cinco",
+       "Trezentos e quarenta e cinco",
+       "Trinta e quatro mil e cinco"
+      ],
+      "correta": 1,
+      "resposta": "Três mil, quatrocentos e cinco",
+      "bncc": "EF04MA01"
+     },
+     {
+      "enunciado": "Utilizando a tabuada e as relações entre as operações, determine o produto de 7 por 8:",
+      "tipo": "multipla",
+      "alternativas": [
+       "49",
+       "54",
+       "56",
+       "64"
+      ],
+      "correta": 2,
+      "resposta": "56",
+      "bncc": "EF04MA04"
+     },
+     {
+      "enunciado": "A decomposição correta do número 2.738, levando em conta o valor posicional de cada algarismo, é:",
+      "tipo": "multipla",
+      "alternativas": [
+       "200 + 70 + 30 + 8",
+       "2.000 + 700 + 3 + 8",
+       "2.000 + 700 + 30 + 8",
+       "20.000 + 700 + 30 + 8"
+      ],
+      "correta": 2,
+      "resposta": "2.000 + 700 + 30 + 8",
+      "bncc": "EF04MA02"
+     }
+    ]
+   },
+   "chave": 2,
+   "modelo": "gemini-3-flash-preview",
+   "raciocinio": "caprichado",
+   "ms": 7256,
+   "tentativas": 1
+  },
+  "2-caderno-mat-10q-depois": {
+   "ok": true,
+   "resultado": {
+    "titulo": "Caderno de Exercícios Extras: Frações - 4º Ano",
+    "questoes": [
+     {
+      "enunciado": "Ana comprou uma pizza e a dividiu em 8 fatias iguais. Ela comeu 3 fatias. Qual fração representa a quantidade de pizza que Ana comeu?",
+      "tipo": "multipla",
+      "alternativas": [
+       "3/5",
+       "8/3",
+       "3/8",
+       "1/8"
+      ],
+      "correta": 2,
+      "resposta": "3/8",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Como lemos a fração 1/4?",
+      "tipo": "multipla",
+      "alternativas": [
+       "Um quarto",
+       "Um quatro",
+       "Um sobre quatro",
+       "Quatro de um"
+      ],
+      "correta": 0,
+      "resposta": "Um quarto",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Se você dividir uma barra de chocolate em 4 partes iguais e der 1 parte para seu amigo, que fração da barra você deu a ele?",
+      "tipo": "aberta",
+      "alternativas": null,
+      "correta": null,
+      "resposta": "1/4",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Qual das frações abaixo é a maior?",
+      "tipo": "multipla",
+      "alternativas": [
+       "1/10",
+       "1/5",
+       "1/2",
+       "1/4"
+      ],
+      "correta": 2,
+      "resposta": "1/2",
+      "bncc": "EF04MA10"
+     },
+     {
+      "enunciado": "Em uma caixa com 12 lápis de cor, 1/3 dos lápis são azuis. Quantos lápis azuis há na caixa?",
+      "tipo": "multipla",
+      "alternativas": [
+       "3 lápis",
+       "4 lápis",
+       "6 lápis",
+       "2 lápis"
+      ],
+      "correta": 1,
+      "resposta": "4 lápis",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Um bolo foi cortado em 6 pedaços iguais. João comeu 2 pedaços e Maria comeu 1 pedaço. Qual fração do bolo eles comeram juntos?",
+      "tipo": "multipla",
+      "alternativas": [
+       "2/6",
+       "1/6",
+       "3/6",
+       "6/3"
+      ],
+      "correta": 2,
+      "resposta": "3/6",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Se dividirmos uma folha de papel em 10 partes iguais e pintarmos 7 dessas partes, qual é a fração que representa a parte pintada?",
+      "tipo": "aberta",
+      "alternativas": null,
+      "correta": null,
+      "resposta": "7/10",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Qual fração é equivalente a 2/4?",
+      "tipo": "multipla",
+      "alternativas": [
+       "1/2",
+       "1/3",
+       "1/4",
+       "2/2"
+      ],
+      "correta": 0,
+      "resposta": "1/2",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Marcos tem 10 figurinhas. Ele deu metade (1/2) para seu irmão. Com quantas figurinhas Marcos ficou?",
+      "tipo": "aberta",
+      "alternativas": null,
+      "correta": null,
+      "resposta": "5 figurinhas",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "O que o denominador (o número de baixo) de uma fração representa?",
+      "tipo": "multipla",
+      "alternativas": [
+       "A quantidade de partes que foram pintadas.",
+       "O número de partes iguais em que o inteiro foi dividido.",
+       "O resultado de uma soma de frações.",
+       "Apenas um número qualquer."
+      ],
+      "correta": 1,
+      "resposta": "O número de partes iguais em que o inteiro foi dividido.",
+      "bncc": "EF04MA09"
+     }
+    ]
+   },
+   "chave": 2,
+   "modelo": "gemini-3-flash-preview",
+   "raciocinio": "caprichado",
+   "ms": 10877,
+   "tentativas": 1
+  },
+  "2-caderno-port-10q-depois": {
+   "ok": true,
+   "resultado": {
+    "titulo": "Caderno de Exercícios Extras: Substantivos (4º Ano)",
+    "questoes": [
+     {
+      "enunciado": "Qual das palavras abaixo é um substantivo próprio e deve ser escrita com letra inicial maiúscula?",
+      "tipo": "multipla",
+      "alternativas": [
+       "cidade",
+       "brasil",
+       "menino",
+       "cachorro"
+      ],
+      "correta": 1,
+      "resposta": "Brasil",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Classifique o substantivo 'alcateia'. Ele se refere a um conjunto de quais animais?",
+      "tipo": "aberta",
+      "alternativas": [],
+      "correta": null,
+      "resposta": "Lobos",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Assinale a alternativa onde todas as palavras são substantivos femininos:",
+      "tipo": "multipla",
+      "alternativas": [
+       "O sol, o mar, o vento",
+       "A mesa, a chuva, a ideia",
+       "O lápis, a borracha, o caderno",
+       "A flor, o jardim, a árvore"
+      ],
+      "correta": 1,
+      "resposta": "A mesa, a chuva, a ideia",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Qual é o plural correto da palavra 'carretel'?",
+      "tipo": "multipla",
+      "alternativas": [
+       "carretels",
+       "carretes",
+       "carretéis",
+       "carretões"
+      ],
+      "correta": 2,
+      "resposta": "carretéis",
+      "bncc": "EF04LP05"
+     },
+     {
+      "enunciado": "Escreva o substantivo coletivo que representa um conjunto de muitos peixes.",
+      "tipo": "aberta",
+      "alternativas": [],
+      "correta": null,
+      "resposta": "Cardume",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Identifique o substantivo derivado na lista abaixo:",
+      "tipo": "multipla",
+      "alternativas": [
+       "Pedra",
+       "Flor",
+       "Pão",
+       "Padaria"
+      ],
+      "correta": 3,
+      "resposta": "Padaria",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Qual é o feminino da palavra 'cavalo'?",
+      "tipo": "aberta",
+      "alternativas": [],
+      "correta": null,
+      "resposta": "Égua",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Marque a opção que apresenta um substantivo composto:",
+      "tipo": "multipla",
+      "alternativas": [
+       "Girassol",
+       "Escola",
+       "Felicidade",
+       "Livro"
+      ],
+      "correta": 0,
+      "resposta": "Girassol",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "O substantivo 'ferro' é classificado como primitivo. Qual das palavras abaixo é um derivado dele?",
+      "tipo": "multipla",
+      "alternativas": [
+       "Ferreiro",
+       "Porta",
+       "Martelo",
+       "Madeira"
+      ],
+      "correta": 0,
+      "resposta": "Ferreiro",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Dê o plural da palavra 'pão'.",
+      "tipo": "aberta",
+      "alternativas": [],
+      "correta": null,
+      "resposta": "Pães",
+      "bncc": "EF04LP05"
+     }
+    ]
+   },
+   "chave": 5,
+   "modelo": "gemini-3-flash-preview",
+   "raciocinio": "rapido",
+   "ms": 7841,
+   "tentativas": 1
+  },
+  "2-professor-lista-mat-depois": {
+   "ok": true,
+   "resultado": {
+    "titulo": "Lista de Exercícios de Matemática: Frações (4º Ano)",
+    "habilidades": [
+     "EF04MA09"
+    ],
+    "secoes": [
+     {
+      "titulo": "Apresentação",
+      "paragrafos": [
+       "Esta lista de exercícios foi elaborada para ajudar os alunos do 4º ano a compreenderem o conceito de frações unitárias, sua representação e localização na reta numérica, conforme as diretrizes da BNCC."
+      ]
+     }
+    ],
+    "questoes": [
+     {
+      "enunciado": "Maria dividiu uma barra de chocolate em 2 partes iguais e comeu uma parte. Que fração representa a parte que Maria comeu?",
+      "alternativas": [
+       "1/3",
+       "1/2",
+       "1/4",
+       "2/2"
+      ],
+      "resposta": "1/2"
+     },
+     {
+      "enunciado": "Um bolo foi dividido em 4 pedaços iguais. João pegou 1 pedaço. Qual fração indica o pedaço que João pegou em relação ao bolo todo?",
+      "alternativas": [
+       "1/4",
+       "1/2",
+       "1/3",
+       "1/5"
+      ],
+      "resposta": "1/4"
+     },
+     {
+      "enunciado": "Observe uma pizza que foi cortada em 3 partes iguais. Se Ana comeu uma fatia, qual fração representa essa fatia?",
+      "alternativas": [
+       "1/2",
+       "1/4",
+       "1/3",
+       "3/1"
+      ],
+      "resposta": "1/3"
+     },
+     {
+      "enunciado": "Em uma fita métrica, o inteiro foi dividido em 5 partes iguais. Cada parte menor representa qual fração da unidade?",
+      "alternativas": [
+       "1/10",
+       "1/5",
+       "1/4",
+       "1/2"
+      ],
+      "resposta": "1/5"
+     },
+     {
+      "enunciado": "Uma fita de papel foi dividida em 10 partes exatamente iguais. Cada pedacinho dessa fita corresponde a qual fração da fita inteira?",
+      "alternativas": [
+       "1/2",
+       "1/5",
+       "1/10",
+       "1/100"
+      ],
+      "resposta": "1/10"
+     },
+     {
+      "enunciado": "Para medir uma distância muito pequena, a unidade foi dividida em 100 partes iguais. Cada uma dessas partes é chamada de centésimo e representada pela fração:",
+      "alternativas": [
+       "1/10",
+       "1/100",
+       "1/5",
+       "1/4"
+      ],
+      "resposta": "1/100"
+     },
+     {
+      "enunciado": "Na reta numérica entre o 0 e o 1, o espaço foi dividido em 2 partes iguais. O ponto que fica exatamente no meio representa qual número?",
+      "alternativas": [
+       "1/3",
+       "1/4",
+       "1/2",
+       "1/5"
+      ],
+      "resposta": "1/2"
+     },
+     {
+      "enunciado": "Considerando uma reta numérica de 0 a 1 dividida em 4 partes iguais, o primeiro traço após o zero representa qual fração?",
+      "alternativas": [
+       "1/4",
+       "1/2",
+       "1/3",
+       "1/10"
+      ],
+      "resposta": "1/4"
+     },
+     {
+      "enunciado": "Qual das seguintes frações é considerada uma fração unitária?",
+      "alternativas": [
+       "2/3",
+       "3/4",
+       "1/5",
+       "2/5"
+      ],
+      "resposta": "1/5"
+     },
+     {
+      "enunciado": "Se um chocolate for dividido entre 3 amigos de forma igual, cada um receberá que fração do chocolate?",
+      "alternativas": [
+       "1/2",
+       "1/3",
+       "1/4",
+       "1/10"
+      ],
+      "resposta": "1/3"
+     }
+    ],
+    "referencias": [
+     "BRASIL. Ministério da Educação. Base Nacional Comum Curricular. Brasília, 2018."
+    ]
+   },
+   "chave": 1,
+   "modelo": "gemini-3.5-flash-lite",
+   "raciocinio": "caprichado",
+   "ms": 7854,
+   "tentativas": 1
+  },
+  "2-professor-nova-pergunta-depois": {
+   "ok": true,
+   "resultado": {
+    "titulo": "Caderno de Exercícios Extras: Frações (4º Ano)",
+    "questoes": [
+     {
+      "enunciado": "Mariana comprou uma barra de chocolate que veio dividida em 4 partes iguais. Ela comeu apenas 1 dessas partes. Qual é a fração que representa a parte da barra de chocolate que Mariana comeu?",
+      "tipo": "multipla",
+      "alternativas": [
+       "1/2",
+       "1/4",
+       "1/3",
+       "2/4"
+      ],
+      "correta": 1,
+      "resposta": "1/4",
+      "bncc": "EF04MA09"
+     }
+    ]
+   },
+   "chave": 5,
+   "modelo": "gemini-3-flash-preview",
+   "raciocinio": "caprichado",
+   "ms": 22774,
+   "tentativas": 1
+  },
+  "2-familia-foto-mat-antes": {
+   "ok": true,
+   "resultado": {
+    "questoes": [
+     {
+      "enunciado": "Resolva as operações a seguir e assinale a alternativa que contém os resultados corretos para 245 × 3, 168 ÷ 4 e 1.320 + 485, respectivamente:",
+      "tipo": "multipla",
+      "alternativas": [
+       "735, 42 e 1.805",
+       "725, 42 e 1.805",
+       "735, 32 e 1.705",
+       "735, 42 e 1.800"
+      ],
+      "correta": 0,
+      "resposta": "735, 42 e 1.805",
+      "bncc": "EF04MA04"
+     },
+     {
+      "enunciado": "Um pacote contém 12 canetas coloridas. Se uma professora comprar 6 pacotes iguais a esse, quantas canetas ela terá no total?",
+      "tipo": "multipla",
+      "alternativas": [
+       "18 canetas",
+       "62 canetas",
+       "72 canetas",
+       "82 canetas"
+      ],
+      "correta": 2,
+      "resposta": "72 canetas",
+      "bncc": "EF04MA06"
+     },
+     {
+      "enunciado": "Carlos deseja distribuir 96 balas igualmente entre seus 8 sobrinhos. Quantas balas cada sobrinho receberá?",
+      "tipo": "multipla",
+      "alternativas": [
+       "10 balas",
+       "11 balas",
+       "12 balas",
+       "14 balas"
+      ],
+      "correta": 2,
+      "resposta": "12 balas",
+      "bncc": "EF04MA07"
+     },
+     {
+      "enunciado": "Se dividirmos uma pizza em 4 fatias iguais e comermos apenas uma dessas fatias, qual fração representa a parte consumida?",
+      "tipo": "multipla",
+      "alternativas": [
+       "1/2",
+       "1/3",
+       "1/4",
+       "1/10"
+      ],
+      "correta": 2,
+      "resposta": "1/4",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Qual é a escrita por extenso correta do número 3.405?",
+      "tipo": "multipla",
+      "alternativas": [
+       "Três mil e quarenta e cinco",
+       "Três mil quatrocentos e cinco",
+       "Trinta e quatro mil e cinco",
+       "Trezentos e quarenta e cinco"
+      ],
+      "correta": 1,
+      "resposta": "Três mil quatrocentos e cinco",
+      "bncc": "EF04MA01"
+     },
+     {
+      "enunciado": "Qual é o produto da operação de multiplicação entre os números 7 e 8?",
+      "tipo": "multipla",
+      "alternativas": [
+       "54",
+       "56",
+       "63",
+       "64"
+      ],
+      "correta": 1,
+      "resposta": "56",
+      "bncc": "EF04MA06"
+     },
+     {
+      "enunciado": "Assinale a alternativa que apresenta a decomposição correta do número 2.738 em somas de suas ordens:",
+      "tipo": "multipla",
+      "alternativas": [
+       "200 + 70 + 3 + 8",
+       "2.000 + 70 + 30 + 8",
+       "2.000 + 700 + 30 + 8",
+       "20.000 + 700 + 30 + 8"
+      ],
+      "correta": 2,
+      "resposta": "2.000 + 700 + 30 + 8",
+      "bncc": "EF04MA02"
+     }
+    ]
+   },
+   "chave": 3,
+   "modelo": "gemini-3-flash-preview",
+   "raciocinio": "caprichado",
+   "tentativas": 1
+  },
+  "2-caderno-mat-10q-antes": {
+   "ok": true,
+   "resultado": {
+    "titulo": "Caderno de Exercícios Extras de Matemática - Frações - 4º Ano",
+    "questoes": [
+     {
+      "enunciado": "Maria dividiu uma barra de chocolate em 4 pedaços iguais e comeu 1 pedaço. Qual fração representa a parte do chocolate que Maria comeu?",
+      "tipo": "multipla",
+      "alternativas": [
+       "1/4",
+       "1/3",
+       "3/4",
+       "4/1"
+      ],
+      "correta": 0,
+      "resposta": "1/4",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "João pintou 3 partes de um painel que foi dividido em 6 partes iguais. Escreva a fração que representa a parte pintada do painel.",
+      "tipo": "aberta",
+      "alternativas": [],
+      "correta": null,
+      "resposta": "3/6",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Qual das frações abaixo é equivalente a 1/2?",
+      "tipo": "multipla",
+      "alternativas": [
+       "1/3",
+       "2/4",
+       "3/5",
+       "4/6"
+      ],
+      "correta": 1,
+      "resposta": "2/4",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Em uma festa, uma pizza foi cortada em 8 pedaços iguais. Carlos comeu 2 pedaços e Ana comeu 3 pedaços. Que fração da pizza os dois comeram juntos?",
+      "tipo": "multipla",
+      "alternativas": [
+       "2/8",
+       "3/8",
+       "5/8",
+       "8/8"
+      ],
+      "correta": 2,
+      "resposta": "5/8",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Se você tem uma fita dividida em 5 partes iguais e usa 4 partes, qual fração representa a fita que sobrou?",
+      "tipo": "aberta",
+      "alternativas": [],
+      "correta": null,
+      "resposta": "1/5",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Observe a fração 3/4. Como chamamos o número 4, que fica na parte inferior da fração?",
+      "tipo": "multipla",
+      "alternativas": [
+       "Numerador",
+       "Denominador",
+       "Quociente",
+       "Resto"
+      ],
+      "correta": 1,
+      "resposta": "Denominador",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Ana comprou uma melancia e a dividiu em 10 pedaços iguais. Ela distribuiu 7 pedaços para seus amigos. Qual fração indica a quantidade de melancia que foi distribuída?",
+      "tipo": "multipla",
+      "alternativas": [
+       "3/10",
+       "7/10",
+       "10/7",
+       "7/3"
+      ],
+      "correta": 1,
+      "resposta": "7/10",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Escreva por extenso a fração que representa a metade de um inteiro.",
+      "tipo": "aberta",
+      "alternativas": [],
+      "correta": null,
+      "resposta": "um meio",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Pedro tem 12 bolinhas de gude e quer dar 1/3 delas para seu irmão. Quantas bolinhas Pedro dará ao irmão?",
+      "tipo": "multipla",
+      "alternativas": [
+       "3 bolinhas",
+       "4 bolinhas",
+       "6 bolinhas",
+       "9 bolinhas"
+      ],
+      "correta": 1,
+      "resposta": "4 bolinhas",
+      "bncc": "EF04MA09"
+     },
+     {
+      "enunciado": "Em uma jarra havia água cobrindo 3/4 de sua capacidade total. Foram adicionados mais 1/4 de água. Qual fração representa o total de água na jarra agora?",
+      "tipo": "aberta",
+      "alternativas": [],
+      "correta": null,
+      "resposta": "4/4 (ou 1 inteiro)",
+      "bncc": "EF04MA09"
+     }
+    ]
+   },
+   "chave": 1,
+   "modelo": "gemini-3.5-flash-lite",
+   "raciocinio": "caprichado",
+   "tentativas": 1
+  },
+  "2-caderno-port-10q-antes": {
+   "ok": true,
+   "resultado": {
+    "titulo": "Caderno de Exercícios Extras: Substantivos - 4º Ano",
+    "questoes": [
+     {
+      "enunciado": "Qual das palavras abaixo é um substantivo próprio e deve ser escrita com letra inicial maiúscula?",
+      "tipo": "multipla",
+      "alternativas": [
+       "rio",
+       "brasil",
+       "cidade",
+       "caneta"
+      ],
+      "correta": 1,
+      "resposta": "Brasil",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Classifique o substantivo 'matilha' quanto à sua formação coletiva.",
+      "tipo": "aberta",
+      "alternativas": [],
+      "correta": null,
+      "resposta": "Coletivo de cães.",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Assinale a alternativa em que todas as palavras são substantivos abstratos:",
+      "tipo": "multipla",
+      "alternativas": [
+       "Cadeira, mesa, lápis",
+       "Beleza, coragem, alegria",
+       "Pedra, mar, vento",
+       "Menino, cachorro, árvore"
+      ],
+      "correta": 1,
+      "resposta": "Beleza, coragem, alegria",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Escreva o substantivo feminino correspondente a 'padrinho'.",
+      "tipo": "aberta",
+      "alternativas": [],
+      "correta": null,
+      "resposta": "Madrinha",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "O substantivo 'guarda-chuva' é classificado como:",
+      "tipo": "multipla",
+      "alternativas": [
+       "Substantivo simples",
+       "Substantivo primitivo",
+       "Substantivo composto",
+       "Substantivo coletivo"
+      ],
+      "correta": 2,
+      "resposta": "Substantivo composto",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Qual é o plural da palavra 'pão'?",
+      "tipo": "multipla",
+      "alternativas": [
+       "Pãos",
+       "Pães",
+       "Pões",
+       "Pãezinhos"
+      ],
+      "correta": 1,
+      "resposta": "Pães",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Dê um exemplo de substantivo derivado da palavra 'pedra'.",
+      "tipo": "aberta",
+      "alternativas": [],
+      "correta": null,
+      "resposta": "Pedregulho ou pedreira",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Na frase 'O enxame voava baixo', a palavra destacada é um substantivo coletivo de:",
+      "tipo": "multipla",
+      "alternativas": [
+       "Peixes",
+       "Pássaros",
+       "Estrelas",
+       "Abelhas"
+      ],
+      "correta": 3,
+      "resposta": "Abelhas",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Passe a frase para o feminino: 'O ator é muito talentoso'.",
+      "tipo": "aberta",
+      "alternativas": [],
+      "correta": null,
+      "resposta": "A atriz é muito talentosa.",
+      "bncc": "EF04LP07"
+     },
+     {
+      "enunciado": "Qual destes substantivos é comum de dois gêneros (não muda a forma para masculino ou feminino)?",
+      "tipo": "multipla",
+      "alternativas": [
+       "O estudante / A estudante",
+       "O gato / A gata",
+       "O homem / A mulher",
+       "O pai / A mãe"
+      ],
+      "correta": 0,
+      "resposta": "O estudante / A estudante",
+      "bncc": "EF04LP07"
+     }
+    ]
+   },
+   "chave": 1,
+   "modelo": "gemini-3-flash-preview",
+   "raciocinio": "rapido",
+   "tentativas": 1
+  },
+  "2-professor-lista-mat-antes": {
+   "ok": true,
+   "resultado": {
+    "titulo": "Lista de Exercícios de Matemática: Frações (4º Ano)",
+    "habilidades": [
+     "EF04MA09"
+    ],
+    "secoes": [
+     {
+      "titulo": "Apresentação",
+      "paragrafos": [
+       "Esta lista de exercícios foi elaborada para auxiliar os alunos do 4º ano a compreenderem o conceito de frações unitárias, sua representação e a utilização da reta numérica como recurso de medida, em atendimento à habilidade EF04MA09 da BNCC."
+      ]
+     }
+    ],
+    "questoes": [
+     {
+      "enunciado": "1. João dividiu uma barra de chocolate em 2 partes iguais e comeu uma delas. Qual fração representa a parte que João comeu?",
+      "alternativas": [
+       "a) 1/3",
+       "b) 1/2",
+       "c) 1/4",
+       "d) 1/5"
+      ],
+      "resposta": "b) 1/2"
+     },
+     {
+      "enunciado": "2. Em uma pizza cortada em 4 pedaços iguais, Maria pegou apenas 1 pedaço. Que fração indica o pedaço que Maria pegou em relação à pizza inteira?",
+      "alternativas": [
+       "a) 1/2",
+       "b) 1/3",
+       "c) 1/4",
+       "d) 1/10"
+      ],
+      "resposta": "c) 1/4"
+     },
+     {
+      "enunciado": "3. Qual das seguintes frações representa a terça parte de um todo?",
+      "alternativas": [
+       "a) 1/2",
+       "b) 1/3",
+       "c) 1/5",
+       "d) 1/100"
+      ],
+      "resposta": "b) 1/3"
+     },
+     {
+      "enunciado": "4. Uma corda de 1 metro foi dividida em 5 partes iguais. Cada uma dessas partes mede:",
+      "alternativas": [
+       "a) 1/2 metro",
+       "b) 1/4 metro",
+       "c) 1/5 metro",
+       "d) 1/10 metro"
+      ],
+      "resposta": "c) 1/5 metro"
+     },
+     {
+      "enunciado": "5. Observando uma reta numérica de 0 a 1, dividida em 10 partes iguais, onde se localiza a fração 1/10?",
+      "alternativas": [
+       "a) No primeiro pequeno intervalo após o 0.",
+       "b) Exatamente no meio da reta.",
+       "c) Bem próximo ao número 1.",
+       "d) Antes do número 0."
+      ],
+      "resposta": "a) No primeiro pequeno intervalo após o 0."
+     },
+     {
+      "enunciado": "6. Qual fração é menor: 1/2 ou 1/10?",
+      "alternativas": [
+       "a) 1/2",
+       "b) 1/10",
+       "c) São iguais",
+       "d) Nenhuma das alternativas"
+      ],
+      "resposta": "b) 1/10"
+     },
+     {
+      "enunciado": "7. Se dividirmos um inteiro em 100 partes iguais, cada parte é chamada de:",
+      "alternativas": [
+       "a) Um meio (1/2)",
+       "b) Um quarto (1/4)",
+       "c) Um décimo (1/10)",
+       "d) Um centésimo (1/100)"
+      ],
+      "resposta": "d) Um centésimo (1/100)"
+     },
+     {
+      "enunciado": "8. Na reta numérica entre 0 e 1, a fração 1/4 está representada em qual posição em relação à fração 1/2?",
+      "alternativas": [
+       "a) À esquerda de 1/2",
+       "b) À direita de 1/2",
+       "c) No mesmo lugar",
+       "d) Depois do 1"
+      ],
+      "resposta": "a) À esquerda de 1/2"
+     },
+     {
+      "enunciado": "9. Ana usou 1/5 de uma fita e Beatriz usou 1/3 da mesma fita. Quem usou a maior quantidade?",
+      "alternativas": [
+       "a) Ana",
+       "b) Beatriz",
+       "c) Ambas usaram a mesma quantidade",
+       "d) Não é possível saber"
+      ],
+      "resposta": "b) Beatriz"
+     },
+     {
+      "enunciado": "10. Qual das frações abaixo representa uma unidade menor do que 1/3?",
+      "alternativas": [
+       "a) 1/2",
+       "b) 1/4",
+       "c) 1",
+       "d) 2/1"
+      ],
+      "resposta": "b) 1/4"
+     }
+    ],
+    "referencias": [
+     "BRASIL. Ministério da Educação. Base Nacional Comum Curricular. Brasília, 2018."
+    ]
+   },
+   "chave": 1,
+   "modelo": "gemini-3.5-flash-lite",
+   "raciocinio": "caprichado",
+   "tentativas": 1
+  },
+  "2-professor-nova-pergunta-antes": {
+   "ok": true,
+   "resultado": {
+    "titulo": "Caderno de Exercícios Extras: Frações - 4º Ano",
+    "questoes": [
+     {
+      "enunciado": "Uma barra de chocolate foi dividida em 8 partes iguais. Se Pedro comeu 3 dessas partes, qual fração representa a quantidade de chocolate que ele consumiu?",
+      "tipo": "multipla",
+      "alternativas": [
+       "1/8",
+       "3/8",
+       "5/8",
+       "8/3"
+      ],
+      "correta": 1,
+      "resposta": "3/8",
+      "bncc": "EF04MA09"
+     }
+    ]
+   },
+   "chave": 4,
+   "modelo": "gemini-3-flash-preview",
+   "raciocinio": "caprichado",
+   "tentativas": 1
+  }
+ }
+}
